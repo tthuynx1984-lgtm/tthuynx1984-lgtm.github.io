@@ -1,0 +1,49 @@
+1|30.7|Phụ lục số 82
+1|43.4|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ CAO SƠN
+1|56.4|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|69.0|ĐVT: 1.000 đồng/m²
+1|87.3|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|93.5|STT Tên đường, phố
+1|100.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|112.7|Giáp địa giới hành chính
+1|118.9|1 Đỉnh dốc suối Láo 2.000 1.400 850 1.340 540 440 1.170 470 390
+1|125.3|xã Đà Bắc
+1|137.8|2 Đỉnh dốc suối Láo Ngã ba suối Đen 1.500 910 830 570 460 430 500 410 230
+1|143.5|Đường Tỉnh lộ 433
+1|156.6|Hết đia phận xã (giáp địa giới
+1|162.9|3 Ngã ba Suối đen 400 220 160 160 140 130 120 110 100
+1|169.2|hành chính xã Tân Pheo)
+1|188.1|Giáp địa giới hành chính xã
+1|194.3|4 Ngã ba Ênh 400 220 160 160 140 130 120 110 100
+1|200.7|Quy Đức
+1|213.2|Ngã ba vào nhà văn hóa xóm
+1|219.4|5 Ngã ba Uỷ ban 1.200 840 510 810 320 270 710 280 230
+1|225.8|Nà Chiếu
+1|238.2|Ngã ba vào văn hóa thôn
+1|244.0|6 Đường liên xã Hết địa phận xóm Sơn Lập 800 440 320 290 170 140 220 130 120
+1|250.8|Nà Chiếu
+1|263.3|Giáp địa phận xóm Sơn
+1|269.6|7 Xóm Sưng 600 350 250 250 160 140 130 120 110
+1|275.9|Lập
+1|288.4|Giáp địa giới hành chính xã
+1|294.6|8 Địa phận xóm Sưng 400 220 160 160 140 130 120 110 100
+1|301.0|Tiền Phong
+1|313.5|9 Ngã ba cây xăng Ngã tư chợ Cao Sơn 1.200 840 510 810 320 270 710 280 230
+1|325.5|Đường trục xã Giáp với đường liên xã (khu
+1|332.3|10 Ngã ba 433 qua khu chợ 1.200 840 510 810 320 270 710 280 230
+1|338.7|nhà ông Tần)
+1|351.2|Giáp địa giới hành chính xã
+1|357.4|11 Ngã ba xóm Mít 400 220 160 160 140 130 120 110 100
+1|363.8|Hương Cần
+1|376.3|12 Ngã ba đường liên xã Ngã ba xóm Rằng 800 440 320 270 160 130 200 120 110
+1|388.9|13 Ngã ba xóm Rằng Hết địa phận xóm Lanh 600 350 250 250 160 140 130 120 110
+1|394.6|Đường liên thôn xóm
+1|401.5|14 Ngã ba đường tỉnh 433 Hết địa phận xóm Rằng 600 350 250 250 160 140 130 120 110
+1|414.1|Hết địa phận xóm Diều
+1|420.3|15 Ngã ba đường tỉnh 433 400 220 160 160 140 130 120 110 100
+1|426.7|Luông
+1|439.2|16 Ngã ba đường tỉnh 433 Ngã ba xóm Chầm 400 220 160 160 140 130 120 110 100
+1|452.7|Các tuyến đường khác
+1|465.3|17 chưa có tên trong bảng 250 220 200
+1|477.9|giá
+1|572.1|371 Bảng giá đất xã Cao Sơn

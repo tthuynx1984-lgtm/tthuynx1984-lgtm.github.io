@@ -1,0 +1,72 @@
+1|30.8|Phụ lục số 62
+1|44.3|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ THU CÚC
+1|58.1|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|71.4|ĐVT: 1.000 đồng/m²
+1|85.0|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|91.6|STT Tên đường, phố
+1|98.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|111.9|Giáp địa giới hành
+1|118.5|1 Cầu Giác 1.100 590 430 430 240 170 320 180 130
+1|125.2|chính xã Lai Đồng
+1|138.4|2 Cầu Giác Hết nhà ông Lem 1.800 990 720 720 400 290 540 300 220
+1|151.8|Hết nhà Huyền Hằng
+1|158.4|3 Giáp nhà ông Lem 3.500 1.930 1.400 1.400 770 560 1.050 580 420
+1|165.1|Trung Tâm 1
+1|178.5|Giáp nhà Huyền Hằng
+1|184.6|4 Đường Quốc lộ 32 Cầu Chiềng 1 900 500 360 360 200 140 270 150 110
+1|191.8|Trung Tâm 1
+1|205.1|Đường rẽ khu Đồng
+1|211.7|5 Cầu Chiềng 1 480 260 190 250 120 110 180 120 100
+1|218.5|Mai
+1|231.8|Giáp địa giới hành
+1|238.4|Đường rẽ khu Đồng
+1|245.0|6 chính xã Nghĩa Tâm, 480 260 190 250 120 110 180 120 100
+1|251.7|Mai
+1|258.4|tỉnh Lào Cai
+1|271.6|7 Ngã ba Thu Cúc Hết đất nhà ông Nhiều 3.600 1.980 1.440 1.440 790 580 1.080 590 430
+1|285.1|Hết nhà ông Thuế
+1|291.7|8 Giáp nhà ông Nhiều 1.800 990 720 720 400 290 540 300 220
+1|298.4|(Đồng Tăng)
+1|304.5|Đường Quốc lộ 32B
+1|311.7|Giáp địa giới hành
+1|318.3|Giáp nhà ông Thuế
+1|324.9|9 chính xã Mường Cơi, 480 260 190 250 120 110 180 120 100
+1|331.6|(Đồng Tăng)
+1|338.4|tỉnh Sơn La
+1|351.6|10 Giáp Quốc lộ 32B Tràn Cón 960 530 380 380 210 150 290 160 120
+1|364.9|11 Tràn Cón Ngã ba nhà ông Quay 480 260 190 250 120 110 180 120 100
+1|371.1|Đường tỉnh 316K
+1|378.3|Ngã ba khu Quẽ (nhà
+1|384.9|12 Quốc lộ 32 310 170 130 170 150 120 130 110 100
+1|391.6|ông Lạ)
+1|409.5|13 Quốc lộ 32 Đài tưởng niệm 1.140 630 460 460 250 180 340 190 140
+1|427.5|Trường Trung học cơ
+1|434.1|14 Quốc lộ 32 1.200 660 480 480 260 190 360 200 140
+1|440.9|sở Thu Cúc
+1|456.5|15 Quốc lộ 32 Nhà ông Chính 720 400 290 290 160 120 220 150 120
+1|473.6|16 Đường trục chính Quốc lộ 32 Nhà ông Doanh 960 530 380 380 210 150 290 160 130
+1|490.2|Nhà ông Hóa (Đuôi
+1|496.8|17 Quốc lộ 32 540 300 220 220 120 110 160 130 110
+1|503.5|đồng)
+1|516.8|Nhà văn hoá khu Tân
+1|523.4|18 Quốc lộ 32 360 200 140 150 130 110 120 110 100
+1|530.2|Lập
+1|543.4|19 Quốc lộ 32 Nhà ông Bằng 600 330 240 240 130 100 180 120 110
+1|571.4|290 Bảng giá đất xã Thu Cúc
+2|30.8|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.4|STT Tên đường, phố
+2|44.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|57.7|Quốc lộ 32B (nhà ông Hết nhà văn hoá Trung
+2|64.3|20 Đường trục chính 480 260 190 190 130 110 140 110 100
+2|71.0|Nhiều) Tâm 2
+2|84.4|Đất còn lại trong các
+2|97.7|khu dân cư: Bặn, Tân
+2|111.0|Lập, Giác 1, Trung
+2|124.2|21 Tâm 1, Trung Tâm 2, 300 170 120 150 130 120 120 110 100
+2|137.7|Giác 3, Ú, Đồng
+2|151.0|Tăng, Suối Rươm,
+2|164.3|Cón, Quẽ, Tiến Minh
+2|180.5|Các tuyến đường khác
+2|193.9|22 chưa có tên trong 240 120 100
+2|207.2|bảng giá
+2|571.4|291 Bảng giá đất xã Thu Cúc

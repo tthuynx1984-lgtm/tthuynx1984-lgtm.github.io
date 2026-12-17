@@ -1,0 +1,112 @@
+1|31.0|Phụ lục số 02
+1|45.0|BẢNG GIÁ ĐẤT CÁC KHU CÔNG NGHIỆP - CỤM CÔNG NGHIỆP TỈNH PHÚ THỌ
+1|59.5|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|80.5|ĐVT: 1.000 đồng/m²
+1|101.0|STT Tên khu, cụm công nghiệp Giá đất
+1|115.9|I Khu công nghiệp
+1|131.4|1 Khu công nghiệp Thụy Vân 580
+1|147.1|2 Khu công nghiệp Phú Hà 460
+1|162.8|3 Khu công nghiệp Phù Ninh 350
+1|178.5|4 Khu công nghiệp Trung Hà 500
+1|194.3|5 Khu công nghiệp Tam Nông 300
+1|210.0|6 Khu công nghiệp Cẩm Khê 440
+1|225.7|7 Khu công nghiệp Hạ Hòa 290
+1|241.4|8 Khu công nghiệp Lương Sơn 1.400
+1|257.1|9 Khu công nghiệp Nam Lương Sơn 1.105
+1|272.9|10 Khu công nghiệp Nhuận Trạch 1.053
+1|288.6|11 Khu công nghiệp Lạc Thịnh 484
+1|304.3|12 Khu công nghiệp Thanh Hà 540
+1|320.0|13 Khu công nghiệp Bờ trái Sông Đà 1.750
+1|335.8|14 Khu công nghiệp Yên Quang 1.105
+1|351.5|15 Khu công nghiệp Bình Phú 1.105
+1|367.2|16 Khu công nghiệp Khai Quang 2.400
+1|382.9|17 Khu công nghiệp Kim Hoa 2.400
+1|398.6|18 Khu công nghiệp Bình Xuyên 2.200
+1|414.4|19 Khu công nghiệp Bình Xuyên II 2.100
+1|430.1|20 Khu công nghiệp Bá Thiện 1.800
+1|445.8|21 Khu công nghiệp Bá Thiện II 1.800
+1|461.6|22 Khu công nghiệp Thăng Long Vĩnh Phúc 2.100
+1|477.3|23 Khu công nghiệp Tam Dương II - Khu A 1.400
+1|493.0|24 Khu công nghiệp Tam Dương I - Khu vực 3 1.400
+1|508.7|25 Khu công nghiệp Tam Dương I - Khu vực 2 1.300
+1|524.5|26 Khu công nghiệp Sông Lô II 1.200
+1|540.2|27 Khu công nghiệp Thái Hòa - Liễn Sơn - Liên Hòa 1.200
+1|571.2|6 Bảng giá đất các khu - cụm công nghiệp
+2|31.4|STT Tên khu, cụm công nghiệp Giá đất
+2|46.0|28 Khu công nghiệp Nam Bình Xuyên 2.100
+2|61.7|29 Khu công nghiệp Sơn Lôi 2.100
+2|77.5|30 Khu công nghiệp Đồng Sóc 1.800
+2|93.2|31 Khu công nghiệp Phúc Yên 2.400
+2|108.9|32 Khu công nghiệp Chấn Hưng 2.100
+2|124.9|II Cụm công nghiệp
+2|140.4|1 Cụm công nghiệp Bạch Hạc 550
+2|156.1|2 Cụm công nghiệp Thanh Minh 350
+2|171.8|3 Cụm công nghiệp Phú Hộ 350
+2|187.5|4 Cụm công nghiệp - tiểu thủ công nghiệp Hợp Hải - Kinh Kệ 350
+2|203.3|5 Cụm công nghiệp Bắc Lâm Thao 350
+2|219.0|6 Cụm công nghiệp - tiểu thủ công nghiệp Đồng Lạng 400
+2|234.7|7 Cụm công nghiệp - tiểu thủ công nghiệp Phú Gia 400
+2|250.4|8 Cụm công nghiệp Tử Đà - An Đạo 400
+2|266.1|9 Cụm công nghiệp Hoàng Xá 350
+2|281.9|10 Cụm công nghiệp Vạn Xuân 350
+2|297.6|11 Cụm công nghiệp Tam Nông 300
+2|313.3|12 Cụm công nghiệp - làng nghề Sóc Đăng 350
+2|329.0|13 Cụm công nghiệp Ngọc Quan 290
+2|344.8|14 Cụm công nghiệp Nam Đoan Hùng 290
+2|360.5|15 Cụm công nghiệp - làng nghề phía Nam Thanh Ba 300
+2|376.2|16 Cụm công nghiệp Bãi Ba - Đông Thành 350
+2|391.9|17 Cụm công nghiệp Bãi Ba 2 350
+2|407.6|18 Cụm công nghiệp Quảng Yên 290
+2|423.4|19 Cụm công nghiệp thị trấn Sông Thao 350
+2|439.1|20 Cụm công nghiệp Tiên Lương 290
+2|454.8|21 Cụm công nghiệp Thắng Sơn 320
+2|470.6|22 Cụm công nghiệp Thục Luyện 320
+2|486.3|23 Cụm công nghiệp Đồng Phì 320
+2|502.0|24 Cụm công nghiệp Ấm Hạ 320
+2|517.7|25 Cụm công nghiệp Hạ Hòa 320
+2|533.5|26 Cụm công nghiệp thị trấn Yên Lập 270
+2|549.2|27 Cụm công nghiệp Lương Sơn 250
+2|571.2|7 Bảng giá đất các khu - cụm công nghiệp
+3|31.4|STT Tên khu, cụm công nghiệp Giá đất
+3|46.0|28 Cụm công nghiệp Đồng Lạc 250
+3|61.7|29 Cụm công nghiệp Tân Phú 260
+3|77.5|30 Cụm công nghiệp Mỹ Thuận 260
+3|93.2|31 Cụm công nghiệp Thịnh Minh 1 780
+3|108.9|32 Cụm công nghiệp Đồng Tâm II 585
+3|124.6|33 Cụm công nghiệp Môi trường công nghệ cao Hòa Bình 585
+3|140.4|34 Cụm công nghiệp Chiềng Châu 528
+3|156.1|35 Cụm công nghiệp Đà Bắc 605
+3|171.8|36 Cụm công nghiệp Thanh Sơn 605
+3|187.5|37 Cụm công nghiệp Dũng Phong 576
+3|203.3|38 Cụm công nghiệp Đú Sáng 576
+3|219.0|39 Cụm công nghiệp Tu Lý 605
+3|234.7|40 Cụm công nghiệp Hòa Sơn 962
+3|250.4|41 Cụm công nghiệp Xóm Rụt 689
+3|266.1|42 Cụm công nghiệp Đông Lai Thanh Hối 605
+3|281.9|43 Cụm công nghiệp Phong Phú 605
+3|297.6|44 Cụm công nghiệp Phú Thành II 528
+3|313.3|45 Cụm công nghiệp Thanh Nông 576
+3|329.0|46 Cụm công nghiệp Đồng Tâm 585
+3|344.8|47 Cụm công nghiệp Chăm Mát, Dân Chủ 962
+3|360.5|48 Cụm công nghiệp Tiên Tiến 780
+3|376.2|49 Cụm công nghiệp Yên Mông khu 1 624
+3|391.9|50 Cụm công nghiệp Yên Mông khu 2 624
+3|407.6|51 Cụm công nghiệp Bảo Hiệu 2 605
+3|423.4|52 Cụm công nghiệp Hùng Vương - Phúc Thắng 2.400
+3|439.1|53 Cụm công nghiệp làng nghề Yên Đồng 1.800
+3|454.8|54 Cụm công nghiệp Đồng Thịnh 1.100
+3|470.6|55 Cụm công nghiệp làng nghề Tề Lỗ 1.800
+3|486.3|56 Cụm công nghiệp Thị trấn Yên Lạc 2.500
+3|502.0|57 Cụm công nghiệp Đồng Sóc 1.800
+3|517.7|58 Cụm công nghiệp làng nghề Minh Phương 2.500
+3|533.5|59 Cụm công nghiệp Đồng Văn 1.800
+3|549.2|60 Cụm công nghiệp Hoàng Lâu 1.400
+3|571.2|8 Bảng giá đất các khu - cụm công nghiệp
+4|31.4|STT Tên khu, cụm công nghiệp Giá đất
+4|46.0|61 Cụm công nghiệp Thổ Tang - Lũng Hòa 1.800
+4|61.7|62 Cụm công nghiệp làng nghề Vĩnh Sơn 1.800
+4|77.5|63 Cụm công nghiệp Lý Nhân 1.800
+4|93.2|64 Cụm công nghiệp Trung Nguyên 1.800
+4|108.9|65 Cụm công nghiệp Hợp Thịnh 1.400
+4|124.6|66 Cụm công nghiệp Đình Chu 1.400
+4|571.2|9 Bảng giá đất các khu - cụm công nghiệp

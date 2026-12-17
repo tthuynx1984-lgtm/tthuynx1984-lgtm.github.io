@@ -1,0 +1,190 @@
+1|30.6|Phụ lục số 78
+1|43.0|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ MƯỜNG HOA
+1|56.0|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|68.4|ĐVT: 1.000 đồng/m²
+1|86.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|93.9|TT Tên đường, phố
+1|100.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|114.6|Giáp địa giới hành chính xã Thửa 37, tờ bản đồ 77 (Ngòi
+1|120.7|1 330 310 280 270 250 220 240 220 200
+1|126.9|Thung Nai Hoa cũ)
+1|139.4|Hết nhà ông Huê Lai (Ngòi Thửa 21 tờ bản đồ 06 (xã Ngòi
+1|145.2|2 Đưởng tỉnh 435 350 310 280 280 270 240 250 240 210
+1|151.8|Hoa cũ) Hoa cũ)
+1|164.3|Thửa 21 tờ bản đồ 06
+1|170.4|3 Cảng Ngòi Hoa 330 310 280 270 250 220 240 220 200
+1|176.6|(xã Ngòi Hoa cũ)
+1|195.4|Giáp địa giới hành chính xã UBND xã Mường Hoa thửa số
+1|201.4|4 300 220 190 250 210 190 220 190 160
+1|207.7|Thung Nai 8 tờ bản đồ 21 (Trung Hòa cũ)
+1|232.6|UBND xã Mường Hoa thửa số Đỉnh dốc Cổng trời
+1|238.6|5 330 310 280 270 250 220 240 220 200
+1|244.9|8 tờ bản đồ 21 (Trung Hòa cũ) Tiếp giáp xã Mường Bi
+1|263.5|xóm Tớn Thưa, thửa 448, tờ
+1|269.8|Ngã ba (Trạm Y tế xã Trung
+1|275.8|6 70 giáp xóm Báy, xã Mường 300 220 190 250 210 190 220 190 160
+1|282.1|Hòa cũ)
+1|288.3|Bi
+1|300.8|Hết nhà ông Đinh Thanh Xim
+1|307.0|Ngã Ba trạm hạ thế (xóm
+1|313.0|7 (xóm Mường Kè), tờ 84, thửa 300 220 190 250 210 190 220 190 160
+1|319.4|Ngau), thửa 75, tờ 51
+1|325.5|140
+1|340.2|Đường liên xã Hết nhà ông Đinh Thanh Xim Hết nhà ông Đinh Công Thanh
+1|353.9|8 (xóm Mường Kè), tờ 84, thửa (xóm Tân Vinh) thửa 257, tờ 2 50 230 210 240 230 220 230 220 210
+1|366.4|140 101
+1|387.8|Hết nhà ông Đinh Công Thanh
+1|393.9|Lò than giáp địa giới hành
+1|400.0|9 (xóm Tân Vinh) thửa 257, tờ 210 190 180 170 160 150 1 70 1 60 1 50
+1|406.2|chính xã Mường Bi
+1|412.5|101
+1|436.5|Đoạn tiếp giáp với 2 bên trục
+1|448.9|đường liên xã, đường chính
+1|461.1|10 liên thôn còn lại (có nền 210 190 180 170 160 150 1 70 1 60 1 50
+1|473.6|đường rộng bằng hoặc trên 2,5
+1|485.9|m đã rải nhựa hoặc bê tông)
+1|504.7|Ngã ba đường tỉnh 435 Trường mầm non xã Ngòi Hoa
+1|510.8|11 330 310 280 270 250 220 240 220 200
+1|517.0|Thửa 72, tờ bản đồ 9) cũ Thửa 75, tờ bản đồ 9)
+1|529.0|Đường trục chính
+1|535.8|Hết Trường mầm non xã Ngòi Bến tàu xóm Nẻ (Thửa 72, tờ
+1|541.8|12 300 220 190 250 210 190 220 190 160
+1|548.1|Hoa cũ (Thửa 75, tờ bản đồ 9) bản đồ 16)
+1|572.2|354 Bảng giá đất xã Mường Hoa
+2|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|38.4|TT Tên đường, phố
+2|45.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|62.5|Nhà ông Dựng, Thửa 50, tờ Nhà ông Thuận, Thửa số 232,
+2|68.5|13 220 200 190 190 180 170 180 170 160
+2|74.8|bản đồ 63 (Trung Hòa cũ) tờ bản đồ 100 (Phú Vinh cũ)
+2|84.0|Đường trục chính
+2|94.2|Nhà ông Diệu, Thửa số 18, tờ Nhà ông Pháy, Thửa số 08, tờ
+2|100.2|14 300 220 190 250 210 190 220 190 160
+2|106.5|bản đồ 50 (Phú Vinh cũ) bản đồ 29 (Phú Vinh cũ)
+2|127.8|Đường liên xóm, đường
+2|140.1|trục xóm có nền đường
+2|152.5|rộng bằng hoặc trên 2,5 m
+2|164.9|đã rải nhựa hoặc bê tông
+2|177.2|nối với các tuyến đường
+2|189.6|liên xã tính từ ngã ba với
+2|195.6|15 250 230 210 240 230 220 230 220 210
+2|202.0|đường liên xã sâu vào
+2|214.3|150 m (Trừ đoạn đường
+2|226.7|liên xã đoạn từ ngã ba
+2|239.1|nhà ông Đinh Công Mợ
+2|251.4|xóm Ngau đi xóm Thỏi
+2|263.8|Láo)
+2|281.5|Thửa 106, tờ bản đồ 9
+2|287.7|16 Hết đất nhà ông Nhàn xóm Nẻ 260 220 190 210 180 160 190 160 140
+2|293.9|(Ngòi Hoa cũ)
+2|306.4|Hết đất nhà ông Nam Phượng
+2|312.6|Ngã ba xóm Liếm
+2|318.6|17 (xóm Liếm) thửa số 9, tờ bản 260 220 190 210 180 160 190 160 140
+2|325.0|(Thửa số 21, tờ bản đồ 6)
+2|331.1|đồ 23
+2|343.6|Ngã ba (nhà ông Cường Thủy
+2|349.8|Hết đất nhà ông Bượng (xóm
+2|355.8|18 xóm Nẻ) thửa đất số 8 tờ bản 260 220 190 210 180 160 190 160 140
+2|362.2|Nẻ) thửa 36, tờ bản đồ 10
+2|368.3|đồ 16
+2|380.8|Ngã ba (nhà ông Hiện Tuyết Cổng trường THCS xã Ngòi
+2|393.0|19 xóm Nẻ) thửa số 50 tờ bản đồ Hoa cũ thửa số đến thửa số 38, 260 220 190 210 180 160 190 160 140
+2|405.5|10 tờ bản đồ số 10
+2|417.7|Đường liên thôn xóm Ngã ba (nhà ông Quang Yến Hết đất nhà ông Minh Thúy
+2|424.1|20 260 220 190 210 180 160 190 160 140
+2|430.4|xóm Nẻ) thửa 60 tờ bản đồ 9 (xóm Nẻ) 172 tờ bản đồ 8
+2|442.9|Nhà ông Hiện xóm Ngòi thửa Hết đất nhà ông Mạnh Duy
+2|449.0|21 260 220 190 210 180 160 190 160 140
+2|455.2|số 02 tờ bản đồ 20 (xóm Ngòi) thửa 64, tờ 19
+2|467.7|Bến thuyền (nhà ông Huyên Ngã ba đất nhà ông Mạnh Duy
+2|473.8|22 260 220 190 210 180 160 190 160 140
+2|480.1|Chiến) thửa 02, tờ 19 xóm Ngòi thửa 64, tờ 19
+2|492.5|Ngã ba với đường liên xã Hết đất nhà ông Quyền xóm
+2|498.7|23 260 220 190 210 180 160 190 160 140
+2|504.9|Phong Phú - Trung Hòa Thăm
+2|517.4|Ngã ba với đường liên xã Đất quy hoạch xây dựng trụ sở
+2|523.5|24 260 220 190 210 180 160 190 160 140
+2|529.8|Phong Phú - Trung Hòa Công an xã
+2|542.2|Ngã ba với đường tỉnh 435 Hết đất nhà ông Định Hon
+2|548.4|25 220 200 190 190 180 170 180 170 160
+2|554.6|Thửa 25, tờ 33 (xóm Mu) thửa 02 tờ 35
+2|572.2|355 Bảng giá đất xã Mường Hoa
+3|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|38.4|TT Tên đường, phố
+3|45.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|59.0|Ngã ba với đường tỉnh 435 Ngã ba với đường ra bến tàu
+3|71.2|26 (ông Liến Lân) thửa 13, tờ bản (nhà bà Liên xóm Nẻ) thửa 7 220 200 190 190 180 170 180 170 160
+3|83.7|đồ 16 tờ bản đồ 15
+3|96.2|Ngã ba với đường tỉnh 435
+3|102.5|Nhà ông Dăn Huệ xóm Nẻ
+3|108.5|27 (ông Nam Nhi) thửa 69, tờ bản 220 200 190 190 180 170 180 170 160
+3|114.8|thửa 01, tờ bản đồ 8
+3|120.9|đồ 8
+3|133.4|Ngã ba với đường xóm Ngòi - Nhà ông Bân Thẳm xóm Ngòi
+3|139.5|28 220 200 190 190 180 170 180 170 160
+3|145.8|Ba Khan 69
+3|158.1|29 Quy hoạch trụ sở Ủy ban Nhà ông Thạng xóm Thung 220 200 190 190 180 170 180 170 160
+3|170.5|30 Nhà ông Khem xóm Ong Nhà ông Niệu xóm Ong 220 200 190 190 180 170 180 170 160
+3|183.0|Hết đường bê tông vào khu
+3|189.1|31 Nhà ông Liên xóm Ong 220 200 190 190 180 170 180 170 160
+3|195.4|sản xuất xóm Ong
+3|207.9|Hết đường bê tông đi gốc Thị
+3|214.0|32 Nhà ông Vượng Mải 220 200 190 190 180 170 180 170 160
+3|220.2|khu sản xuất xóm Thăm
+3|232.8|Tiếp giáp với 2 bên trục đường
+3|245.2|liên thôn xóm Mu (có nền
+3|257.4|33 đường rộng bằng hoặc trên 2,5 Nhà ông Đỏi (xóm Mu) 220 200 190 190 180 170 180 170 160
+3|269.9|m đã rải nhựa hoặc bê tông)
+3|282.3|nhà ông Hỏn
+3|294.7|Nhà ông Ụn (Thửa số 39, tờ Thửa 102, tờ bản đồ 84
+3|300.9|34 Đường liên thôn xóm 220 200 190 190 180 170 180 170 160
+3|307.1|bản đồ 50 Phú Vinh cũ) (Phú Vinh cũ)
+3|319.6|Suối Cái- xóm Tân Vinh
+3|325.8|Nhà bà Diệp (Thửa số 45, tờ
+3|331.8|35 (xã Phú Vinh cũ) thửa 422, tờ 220 200 190 190 180 170 180 170 160
+3|338.2|bản đồ 83 Phú Vinh cũ)
+3|344.3|83
+3|358.2|Thửa số 121, tờ bản đồ 98 Thửa 208, tờ bản đồ 98
+3|364.2|36 210 190 180 170 160 150 1 70 1 60 1 50
+3|370.6|(Phú Vinh cũ) (Phú Vinh cũ)
+3|385.8|Nhà ông Nhự (Thửa số 196, tờ Ông Iu (Thửa 26, tờ bản đồ 21
+3|391.8|37 220 200 190 190 180 170 180 170 160
+3|398.2|bản đồ 70 Phú Vinh cũ) Phú Vinh cũ)
+3|413.5|Nhà ông Quang (Thửa số 84, Nhà ông Kiều (Thửa 48, tờ
+3|419.5|38 220 200 190 190 180 170 180 170 160
+3|425.8|tờ bản đồ 57 Phú Vinh cũ) bản đồ 35 Phú Vinh cũ)
+3|441.1|Nhà ông Đỏi (Thửa số 39, tờ Đất ông chẩu (Thửa 33, tờ bản
+3|447.1|39 220 200 190 190 180 170 180 170 160
+3|453.4|bản đồ 48 Phú Vinh cũ) đồ 46 Phú Vinh cũ)
+3|468.7|Nhà bà Tưng (Thửa số 10, tờ Nhà ông Cạ (Thửa 3, tờ bản
+3|474.7|40 220 200 190 190 180 170 180 170 160
+3|481.0|bản đồ 49 Phú Vinh cũ) đồ 6 Phú Vinh cũ)
+3|496.3|Nhà ông Miền (Thửa số 03, tờ Nhà ông Dặp (Thửa 51, tờ bản
+3|502.3|41 220 200 190 190 180 170 180 170 160
+3|508.6|bản đồ 39 Phú Vinh cũ) đồ 28 Phú Vinh cũ)
+3|528.7|Nhà ông Nghiêm (Thửa số 42, Nhà ông Xiện (Thửa 405, tờ
+3|534.7|42 220 200 190 190 180 170 180 170 160
+3|541.0|tờ bản đồ 49 Phú Vinh cũ) bản đồ 50 Phú Vinh cũ)
+3|572.2|356 Bảng giá đất xã Mường Hoa
+4|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|38.4|TT Tên đường, phố
+4|45.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|65.2|Nhà ông Cường (Thửa số 133, Nhà bà Xuyến (Thửa 60, tờ
+4|71.2|43 220 200 190 190 180 170 180 170 160
+4|77.6|tờ bản đồ 84 Phú Vinh cũ) bản đồ 66 Phú Vinh cũ)
+4|96.2|Nhà ông Thực (Thửa số 85, tờ Nhà ông Đông (Thửa 27, tờ
+4|102.3|44 220 200 190 190 180 170 180 170 160
+4|108.6|bản đồ 65 Phú Vinh cũ) bản đồ 77 Phú Vinh cũ)
+4|120.6|Đường liên thôn xóm Nhà ông Động (Thửa số 230, Nhà ông Sáng (Thửa 21, tờ
+4|127.2|45 220 200 190 190 180 170 180 170 160
+4|133.4|tờ bản đồ 65 Phú Vinh cũ) bản đồ 65 Phú Vinh cũ)
+4|145.9|Nhà ông Mử (Thửa số 28, tờ Nhà ông Tuyến (Thửa 28, tờ
+4|152.0|46 220 200 190 190 180 170 180 170 160
+4|158.3|bản đồ 77 Phú Vinh cũ) bản đồ 86 Phú Vinh cũ)
+4|170.7|Nhà ông Thải (Thửa số 31, tờ Nhà ông Lịch (Thửa 16, tờ bản
+4|176.9|47 220 200 190 190 180 170 180 170 160
+4|183.1|bản đồ 66 Phú Vinh cũ) đồ 67 Phú Vinh cũ)
+4|195.6|Các tuyến đường khác
+4|207.9|48 chưa có tên trong bảng 200 180 160
+4|220.3|giá
+4|572.2|357 Bảng giá đất xã Mường Hoa

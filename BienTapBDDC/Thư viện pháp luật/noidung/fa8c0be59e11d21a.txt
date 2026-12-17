@@ -1,0 +1,125 @@
+1|30.6|Phụ lục số 100
+1|43.5|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ MƯỜNG VANG
+1|56.7|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|69.5|ĐVT: 1.000 đồng/m²
+1|82.4|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|89.9|STT Tên đường, phố
+1|96.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|110.6|Xóm Tôm Dưới giáp ranh Hết trường Trung học cơ sở
+1|116.9|1 1.200 700 550 900 500 350 800 450 300
+1|123.3|xã Nhân Nghĩa cũ Tân Lập
+1|136.0|Giáp Trường Trung học cơ
+1|148.7|sở Tân Lập đi về phía Trụ
+1|155.0|2 Hết địa phận xã Tân Lập cũ 1.000 600 450 700 400 250 600 350 250
+1|161.4|sở 2 UBND xã Mường
+1|174.2|Vang
+1|186.8|Điểm bắt đầu địa phận xã Đường vào Trạm y tế xã
+1|193.1|3 800 500 300 600 400 250 500 300 200
+1|199.5|Tuân Đạo cũ Tuân Đạo cũ
+1|205.4|Đường liên xã Nhân
+1|212.2|Đường vào nhà văn hóa
+1|218.1|Nghĩa Mường Vang Đường vào Trạm y tế xã
+1|224.9|4 xóm Mọi Mới đang sử dụng 1.200 700 550 900 500 350 800 450 300
+1|230.8|nhánh 1 Tuân Đạo cũ
+1|237.7|hiện nay
+1|250.4|Đường vào nhà văn hóa
+1|256.7|Điểm tiếp giáp với đất
+1|263.1|5 xóm Mọi Mới đang sử dụng 800 500 300 600 400 250 500 300 200
+1|269.5|Trường tiểu học Quý Hòa
+1|275.8|hiện nay
+1|288.5|Hết đất sân thể thao xóm
+1|294.9|6 Trường tiểu học Quý Hòa 1.200 700 550 900 500 350 800 450 300
+1|301.3|Khả
+1|314.0|Điểm tiếp giáp sân thể thao
+1|320.4|7 Ngầm Khả 800 500 300 600 400 250 500 300 200
+1|326.7|xóm Khả
+1|339.4|Cầu Khung giáp địa giới
+1|345.8|8 Ngầm Bến Đa 1.000 600 450 700 400 250 600 350 250
+1|352.2|hành chính xã Nhân Nghĩa
+1|358.0|Đường liên xã Nhân
+1|364.9|Điểm tiếp giáp với nhà ông
+1|370.8|9 Nghĩa Mường Vang Ngầm Bến Đa 2.200 1.700 1.400 1.600 1.200 1.000 1.400 1.000 800
+1|377.6|Chúc xóm Chiềng Vang 1
+1|383.5|nhánh 2
+1|390.3|Đất nhà ông Chúc xóm Nhà ông Hiển xóm Chạo
+1|396.7|10 700 450 300 600 420 300 500 270 200
+1|403.0|Chiềng Vang 1 Nạc
+1|415.8|Cách 12 m từ đường liên xã
+1|428.5|11 Mường Vang Nhân Nghĩa Hết đất xóm Chiềng Vang 2 1.000 600 450 700 400 250 600 350 250
+1|434.4|Đường liên xã Mường
+1|441.2|nhánh 2
+1|447.1|Vang Thượng Cốc
+1|454.0|Điểm hết đất xóm Chiềng
+1|460.3|12 Hết đất xã Mường Vang 700 450 300 600 420 300 500 270 200
+1|466.7|Vang 2
+1|485.8|13 Đường trục xã Giáp đường liên xã nhánh 1 Giáp đường liên xã nhánh 2 2.200 1.700 1.400 1.600 1.200 1.000 1.400 1.000 800
+1|504.8|Hộ ông Chựng xóm Sào Trường Tiểu học chi xóm
+1|511.2|14 500 350 250 350 250 200 250 200 150
+1|517.6|Mọng Đanh
+1|529.8|Đường liên thôn xóm Trường Tiểu học chi xóm
+1|536.7|15 Hết địa phận xóm Đào 500 350 250 350 250 200 250 200 150
+1|543.0|Đanh
+1|555.7|16 Ông Vịa xóm Chạo Nạc Hết địa phận xóm Quàn 500 350 250 350 250 200 250 200 150
+1|571.9|423 Bảng giá đất xã Mường Vang
+2|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|38.2|STT Tên đường, phố
+2|45.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|58.8|Nhà ông Viện xóm Rậm
+2|65.2|17 Ngầm Suối Cáo 500 350 250 350 250 200 250 200 150
+2|71.5|Kẻm
+2|84.3|18 Nhà văn hóa xóm Thang Nhà ông Thỉn xóm Thang 500 350 250 350 250 200 250 200 150
+2|97.0|19 Xóm Thung 1 Xóm Thung 2 400 300 200 300 200 150 250 200 150
+2|109.7|20 Xóm Vẹ Hết xóm Thêu 400 300 200 300 200 150 250 200 150
+2|122.0|21 Đường liên thôn xóm Xóm Ngọc Hết xóm Củ 400 300 200 300 200 150 250 200 150
+2|135.2|22 Ngầm Khả Hết xóm Rọi 400 300 200 300 200 150 250 200 150
+2|147.9|Đường liên xã Nhân Nghĩa -
+2|154.2|23 Hết xóm Đồi Đong 400 300 200 300 200 150 250 200 150
+2|160.6|Mường Vang nhánh 1
+2|173.3|Đường liên xã Nhân Nghĩa -
+2|179.7|24 Hết xóm Đấc 400 300 200 300 200 150 250 200 150
+2|186.0|Mường Vang nhánh 2
+2|198.7|Các khu nhà ở, khu dân
+2|204.9|*
+2|211.4|cư và khu tái định cư
+2|223.4|Các thửa đất liền kề tiếp
+2|236.1|giáp đường quy hoạch 10,5
+2|242.3|25 5.200 2.100 1.600
+2|248.8|m phía ngoài (đường liên
+2|261.5|xã)
+2|274.1|Nhóm thửa đất tiếp giáp
+2|286.7|26 đường nội bộ phía trong quy 4.200 1.700 1.300
+2|299.6|hoạch 16,5 m
+2|312.2|27 Các thửa liền kề 4.800 1.900 1.400
+2|325.0|Các thửa đất biệt thự (có vị
+2|337.3|Khu nhà ở tại Đồng trí tiếp giáp hai đường quy
+2|344.0|28 4.150 1.700 1.200
+2|350.0|Quền, xóm Chiềng Vang hoạch, vừa đối diện khu đất
+2|362.7|2, xã Tân Lập cây xanh, công cộng)
+2|375.8|Nhóm thửa đất tiếp giáp
+2|388.4|29 đường nội bộ phía trong quy 4.150 1.700 1.200
+2|401.2|hoạch 13,5 m
+2|413.9|30 Các thửa liền kề 3.400 1.400 1.000
+2|426.7|Các thửa đất biệt thự (có vị
+2|439.4|trí vừa tiếp giáp một đường
+2|452.0|31 quy hoạch, vừa tiếp giáp 3.100 1.200 900
+2|464.9|khu đất cây xanh, công
+2|477.6|cộng)
+2|490.3|Khu tái định cư dự án
+2|503.0|Khu dân cư nông thôn
+2|509.3|32 600 200 200
+2|515.8|mới hạ tầng tái định cư và
+2|528.5|nhà ở Quý Hòa
+2|541.1|Khu tái định cư xóm Rài
+2|547.3|33 500 350 250
+2|553.8|Tuân Đạo
+2|571.9|424 Bảng giá đất xã Mường Vang
+3|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|38.2|STT Tên đường, phố
+3|45.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|58.8|Khu tái định cư xóm Sào
+3|65.1|34 500 350 250
+3|71.5|Mọng (xã Tuân Đạo cũ)
+3|84.3|Các tuyến đường khác
+3|96.9|35 chưa có tên trong bảng 300 260 240
+3|109.7|giá
+3|571.9|425 Bảng giá đất xã Mường Vang

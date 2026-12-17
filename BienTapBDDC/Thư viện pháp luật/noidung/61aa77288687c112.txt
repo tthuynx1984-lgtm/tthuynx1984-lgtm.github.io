@@ -1,0 +1,57 @@
+1|38.3|Phụ lục số 132
+1|46.8|BẢNG GIÁ ĐẤT Ở, ĐẤT THƯƠNG MẠI DỊCH VỤ, ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ LIÊN HÒA
+1|55.2|(Kèm theo Nghị quyết số: 85 /NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|63.7|ĐVT: 1.000 đồng/m²
+1|72.3|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+1|76.7|STT Tên đường phố
+1|81.6|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số tờ Số thửa Số tờ Số thửa
+1|91.7|Giáp xã Thái Hòa (Giáp xã Liễn Sơn cũ) Trụ sở Đảng ủy xã Liên Hòa 2 .750 1 .700 9 00 2 .000 1 .200 6 00 1 .500 9 00 5 00 42 10 36 117
+1|103.0|1 Đường tỉnh lộ 307 Trụ sở Đảng ủy xã Liên Hòa Đến Cầu Đen 3 .850 2 .000 1 .200 2 .800 1 .400 8 00 2 .100 1 .100 6 00 36 87 71 9
+1|114.8|Đến Cầu Đen Hết địa phận xã Liên Hòa 5 .280 2 .600 1 .600 3 .900 2 .000 1 .200 2 .900 1 .500 9 00 71 10 65 11
+1|128.7|2 Đường nối từ đường Hợp Châu - Đồng Tĩnh đi thị trấn Lập Thạch cũ Địa phận xã Liên Hòa 3 .850 2 .000 1 .200 2 .500 1 .500 8 00 1 .900 1 .400 6 00
+1|143.0|Từ nhà ông Hạnh Đến hết địa phận xã Liên Hòa 1 .320 9 00 7 00 8 00 8 00 6 00 7 00 7 00 5 00 35 94 2 17
+1|148.5|3 Đường liên xã
+1|154.5|Từ nhà ông Bình Vĩnh Đến hết địa phận xã Liên Hòa 1 .650 1 .000 7 00 1 .000 8 00 5 00 8 00 6 00 4 00 45 16 23 19
+1|165.9|Đường nội thị trong TDP Cộng Hòa từ nhà ông Hải Hương qua nhà
+1|169.1|4 Từ nhà ông Hải Hương Qua nhà ông Đăng Lập đến nhà ông Dũng Thúy 9 90 8 00 7 00 7 00 6 00 5 00 5 00 4 00 4 00 36 155 54 174
+1|173.0|ông Đăng Lập đến nhà ông Dũng Thúy
+1|183.6|Đường từ TL 307 đi Đường nối từ đường Hợp Châu - Đồng Tĩnh
+1|186.9|5 Từ tỉnh lộ 307 Đường nối từ đường Hợp Châu - Đồng Tĩnh 2 .750 1 .400 1 .000 1 .800 9 00 6 00 1 .400 7 00 5 00 62 164 85 35
+1|190.7|qua KCN Á Mỹ
+1|201.4|Đường Đoạn từ Cầu Đen qua trường Tiểu học thị trấn Hoa Sơn đến
+1|204.7|6 Cầu Đen Nhà văn hóa Quảng Khuân 1 .650 1 .000 7 00 1 .100 8 00 5 00 8 00 6 00 4 00 63 213 40 87
+1|208.5|nhà văn hóa Quảng Khuân
+1|221.5|7 Đường Từ tỉnh lộ 307 (giáp chợ Miễu) qua cổng ông Doanh Tỉnh lộ 307 Đến nút giao với đường Rừng Kính 2 .750 1 .400 9 00 2 .000 1 .000 6 00 1 .500 8 00 5 00 79 147 17 78
+1|234.9|Đường Từ Xưởng xẻ nhà Hải Thuận qua nhà ông Nhung Năm Đến
+1|238.1|8 Từ Xưởng xẻ nhà Hải Thuận qua nhà ông Nhung Năm Đến giáp xã Thái Hòa 8 80 8 00 7 00 8 00 6 00 5 00 6 00 5 00 4 00 19 140 47 32
+1|242.0|giáp xã Thái Hòa
+1|252.7|Đường Từ ngã ba thị trấn Hoa Sơn cũ Đến hết địa phận thị trấn Hoa
+1|255.9|9 Từ ngã ba thị trấn Hoa Sơn Đến hết địa phận thị trấn Hoa Sơn cũ 4 .070 2 .000 1 .300 3 .200 1 .600 1 .000 2 .400 1 .200 8 00
+1|259.7|Sơn cũ
+1|270.4|Đường Từ nhà ông Xuân Ngà qua nhà ông Thoa Cậy Đến nhà ông
+1|273.7|10 Từ nhà ông Xuân Ngà qua nhà ông Thoa Cậy Đến nhà ông Doanh 1 .100 8 00 6 00 7 00 6 00 4 00 6 00 5 00 4 00 97 6 79 147
+1|277.5|Doanh
+1|288.2|Đường Từ nhà Thoa Cậy qua nhà văn hóa TDP Xích Thổ Đến nhà
+1|291.4|11 Từ nhà Thoa Cậy qua nhà văn hóa TDP Xích Thổ Đến nhà ông Dũng Tám 9 90 8 00 7 00 7 00 6 00 5 00 5 00 4 00 4 00 97 39 94 79
+1|295.3|ông Dũng Tám
+1|306.1|12 Đường Từ tỉnh lộ 307 Đến cổng trường cấp 3 Liễn Sơn Từ tỉnh lộ 307 Đến cổng trường cấp 3 Liễn Sơn 3 .300 2 .200 1 .100 2 .300 1 .500 8 00 1 .700 1 .100 6 00 97 72 101 72
+1|317.6|13 Tuyến từ TL 307 đi Quảng Khuân - Thái Hòa Từ tỉnh lộ 307 Đến hết địa phận xã Liên Hòa 2 .750 1 .400 1 .000 1 .700 9 00 6 00 1 .400 7 00 5 00 128 62 79 49
+1|329.1|Ngã ba Hoa Lư Cây xăng Bình Thủy 3 .700 1 .500 1 .200 2 .700 1 .400 8 00 2 .000 1 .000 6 00 12 7 18 124
+1|340.4|14 Đường đê xã Liên Hòa Cây xăng Bình Thủy Hết NVH Liên Hòa 2 .000 8 00 5 00 1 .500 8 00 5 00 1 .100 6 00 3 00 18 165
+1|352.2|Hết NVH Liên Hòa Hết địa phận xã Liên Hòa 1 .500 8 00 5 00 1 .100 6 00 3 00 8 00 4 00 2 00
+1|363.7|15 Đường TL 306 Tiếp giáp xã Lập Thạch Tiếp giáp xã Tiên Lữ 2 .200 1 .100 7 00 1 .600 8 00 5 00 1 .200 6 00 4 00 11 4 44 97
+1|375.2|16 Đường TL306B Từ Ba Hàng, Tử Du Đê Sông Phó Đáy 1 .650 9 00 6 00 1 .000 6 00 5 00 8 00 5 00 4 00 12 484 46 254
+1|385.5|Đường liên xã từ cây xăng Bình Thủy đi qua NVH Ngọc Liễn đến
+1|388.9|17 Đường đê Liên Hòa Hết địa phận xã Liên Hòa 1 .100 8 00 6 00 8 00 6 00 4 00 6 00 5 00 3 00
+1|392.6|hết địa phận xã Liên Hòa
+1|402.2|18 Khu đất đấu giá QSDĐ, tái định cư, đất dịch vụ và giao đất ở tại xứ Đồng Giếng Tang - Cửa Đình, khu Hòa Bình, Thị trấn Hoa Sơn cũ 1 4.300 7 .200 1 0.500 5 .300 7 .900 4 .000
+1|413.7|19 Khu đấu giá QSDĐ tại khu Đồng Khoai, TDP Hòa Bình, thị trấn Hoa Sơn (KH SDĐ) cũ 1 1.000 7 .700 6 .600 5 .500
+1|425.3|20 Khu đấu giá QSDĐ khu vực Tân Thái (cũ) TDP Hoa Lư, thị trấn Hoa Sơn cũ 7 .700 6 .600 4 .600 3 .900
+1|436.8|22 Khu đất dịch vụ, đấu giá QSDĐ tại khu đồng Giếng Vườn, xã Liên Hoà cũ 1 .100 7 00 6 00
+1|448.3|23 Đất dịch vụ tại khu vực xóm Muỗi, xã Liên Hoà cũ 1 .100 7 00 6 00
+1|459.8|24 Khu TĐC tại xã Liên Hòa cũ phục vụ GPMB công trình Đường vành đai 2 vùng phía Tây đô thị Vĩnh Phúc, giai đoạn 01 (đoạn từ ĐT.305 đi ĐT.306) 2 .970 1 .800 1 .500
+1|471.4|Tiếp giáp đường TL 306B 7 .700 4 .600 3 .900
+1|477.1|25 Khu đấu giá QSDĐ Đồng Cạn, xã Bàn Giản cũ
+1|482.9|Tiếp giáp đường nội khu đấu giá 3 .850 2 .300 1 .900 13 403 19 799
+1|495.7|26 Khu TĐC tại xã Bàn Giản cũ phục vụ GPMB công trình Đường vành đai 2 vùng phía Tây đô thị Vĩnh Phúc, giai đoạn 01 (đoạn từ ĐT.305 đi ĐT.306) 3 .300 2 .000 1 .700 13 403 19 799
+1|565.4|572 Bảng giá đất xã Liên Hòa

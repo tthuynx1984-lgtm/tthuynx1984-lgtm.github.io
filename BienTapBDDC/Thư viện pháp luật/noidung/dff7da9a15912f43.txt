@@ -1,0 +1,74 @@
+1|31.4|Phụ lục số 56
+1|46.7|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ HƯƠNG CẦN
+1|61.1|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|74.3|ĐVT: 1.000 đồng/m²
+1|87.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|94.3|STT Tên đường, phố
+1|101.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|115.1|Giáp địa giới hành
+1|121.6|1 Cầu Trắng 1.500 800 600 600 300 200 500 300 200
+1|128.3|chính xã Yên Sơn
+1|145.0|2 Đường Quốc lộ 70B Cầu Trắng Cầu Suối Hem 4.000 2.000 1.600 1.600 900 600 1.200 700 500
+1|162.5|Giáp địa giới hành
+1|169.0|3 Cầu Suối Hem 3.500 1.900 1.400 1.400 800 600 1.100 600 400
+1|175.7|chính xã Cự Đồng
+1|191.5|Đường Hương Cần - Văn Giáp địa giới hành
+1|198.0|4 Quốc lộ 70B 3.600 2.000 1.400 1.400 800 600 1.100 600 400
+1|204.7|Miếu (ĐT316L) chính xã Văn Miếu
+1|219.3|Hết nghĩa trang, khu
+1|225.6|5 Quốc lộ 70B 1.200 700 500 500 300 200 400 200 140
+1|232.5|Lèo
+1|244.6|Giáp địa giới hành
+1|251.1|6 Nghĩa trang, khu Lèo 2.200 1.200 900 900 500 400 700 400 300
+1|257.8|chính xã Văn Miếu
+1|262.3|Đường liên xã
+1|274.6|7 Giáp Quốc lộ 70B Hết ngã tư Đông Vượng 600 330 240 240 160 150 180 140 130
+1|292.8|Giáp địa giới hành
+1|299.3|8 Ngã tư Đông Vượng 400 220 160 180 150 120 150 120 110
+1|306.0|chính xã Tu Vũ
+1|318.6|Hết nhà ông Đinh Văn
+1|325.1|9 Quốc lộ 70B 1.800 1.000 700 700 400 300 500 300 200
+1|331.8|Việt
+1|349.6|10 Quốc lộ 70B Nhà văn hoá Khu Hem 1.400 800 600 600 300 200 400 200 100
+1|367.6|Hết nhà ông Đinh Xuân
+1|374.1|11 Quốc lộ 70B 1.200 700 500 500 300 200 400 200 100
+1|380.8|Quân
+1|393.0|Giáp địa giới hành Giáp địa giới hành
+1|406.0|12 chính xã Yên Sơn (khu chính xã Văn Miếu 500 280 200 200 160 150 150 130 120
+1|419.5|Náy) (khu Hạ Thành)
+1|426.1|Đường trục xã
+1|434.7|13 Quốc lộ 70B Nghĩa trang, khu Ong 500 280 200 200 160 150 150 130 120
+1|453.9|14 Hộ ông Bắc Hộ ông Lan, xóm Ong 1.600 900 600 600 400 300 500 300 200
+1|470.4|Hộ ông Dũng, khu
+1|476.8|15 Hộ ông Nhâm 1.600 900 600 600 400 300 500 300 200
+1|483.6|Đồng Sang
+1|498.6|Hộ ông Thuần, khu Tân Hộ ông Thanh, xóm
+1|505.0|16 1.600 900 600 600 400 300 500 300 200
+1|511.8|Hương Ong
+1|530.4|17 Nhà ông Chiến Trà Hết đất ông Đạo 400 220 160 180 150 120 150 120 110
+1|550.4|* Khu dân cư, khu đấu giá
+1|571.6|277 Bảng giá đất xã Hương Cần
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.4|STT Tên đường, phố
+2|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|57.3|Đất khu tập trung dân cư
+2|70.5|nông thôn: Khu Đồn, Lịch 1,
+2|83.8|Đồng Kẹm, Xén, Đồng Quán,
+2|97.0|Các khu Khu Đồng Tiến,
+2|103.4|18 1.000 400 300
+2|110.2|Đồng Đa, Hem, Trại, Ong,
+2|123.4|Tân Hương, Khoảng, khu
+2|136.6|Đông Vượng, khu Pheo, khu
+2|149.8|5
+2|162.8|Đất khu dân cư các khu: 1,
+2|175.8|19 Soi Trại, 5, 7 (trừ khu Tâm 500 200 150
+2|189.3|Ván)
+2|205.0|Khu Đồng Bóp, Pheo, Trung Thịnh, Đông
+2|211.9|20 Đất khu quy hoạch mới, khu 400 160 120
+2|218.2|Vượng, Đông Thịnh, Đồng Bóp, xóm Đành
+2|228.1|tập trung dân cư nông thôn
+2|237.9|21 Đất quy hoạch mới khu Pheo, khu Đông Vượng 400 160 120
+2|255.0|Các tuyến đường khác chưa
+2|268.1|22 có tên trong bảng giá thuộc 500 200 150
+2|281.4|khu Lịch 2, khu Lèo
+2|571.6|278 Bảng giá đất xã Hương Cần

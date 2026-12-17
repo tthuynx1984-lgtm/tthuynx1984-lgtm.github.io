@@ -1,0 +1,129 @@
+1|32.6|Phụ lục số 99
+1|47.3|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ THUNG NAI
+1|60.3|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|73.7|ĐVT: 1.000 đồng/m²
+1|87.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|93.5|STT Tên đường, phố
+1|100.6|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|113.8|Thửa đất 140, tờ 7 (xã Thu
+1|120.2|1 Thửa đất 171, tờ 5 2.520 1.820 1.120 1.620 1.170 720 1.460 1.030 760
+1|126.7|Phong cũ)
+1|132.9|Đường Quốc lộ 6
+1|140.1|Tờ 47 thửa 96 Bắc Phong
+1|146.6|2 Ngã ba xóm Khụ 8.120 7.000 5.320 7.540 5.740 4.580 4.600 3.920 3.030
+1|152.9|cũ
+1|166.4|Đầu đường xóm Mới khu Hết thửa đất số 9 tờ 14
+1|172.9|3 1.000 880 750 470 420 360 380 360 280
+1|179.2|cảng du lịch Thung Nai (Thung Nai cũ)
+1|193.1|Hết địa phận xóm Tiện dọc
+1|205.9|đường tỉnh 435B (hết địa
+1|212.4|4 Ngã ba xóm Nai 1.000 880 750 470 420 360 380 360 280
+1|218.7|phận xã Thung Nai giáp xã
+1|231.6|Mường Hoa)
+1|245.4|Trường tiểu học Bình
+1|251.3|5 Đường Tỉnh lộ 435 Cầu Cù Chính Lan 520 460 390 370 330 280 320 300 250
+1|258.2|Thanh
+1|271.7|Ngã 3 đường tỉnh 435 cũ Ngã 3 đường tỉnh 435 đi
+1|278.1|6 520 460 390 370 330 280 320 300 250
+1|284.5|(thửa đất số 238, tờ số 24) xóm Mu, Chiềng.
+1|297.9|Trường tiểu học Bình Hết khu du lịch sinh thái
+1|304.4|7 1.000 880 750 470 420 360 380 360 280
+1|310.8|Thanh Bình Thanh
+1|324.2|Ngã 3 đường tỉnh 435 cũ Ngã ba Bình Thanh (Thửa
+1|330.7|8 1.000 880 750 470 420 360 380 360 280
+1|337.1|(thửa đất số 238, tờ số 24) đất số 43, tờ 25)
+1|350.5|Ngã ba đường tỉnh 435 đi
+1|357.0|9 Đường Tỉnh lộ 435B Cầu xóm Mu đi xóm Tiện 320 270 180 260 220 140 200 170 120
+1|363.4|xóm Mu
+1|377.0|Ngã 3 trường Tiểu học Và
+1|383.5|Cầu treo xóm Mu đi xóm
+1|389.9|10 THCS dân tộc và bán trú 320 270 180 260 220 140 200 170 120
+1|396.4|Chiềng
+1|402.7|Thung Nai
+1|419.9|Ngã ba xóm Khụ (thửa đất
+1|426.3|11 Cầu xóm Dệ 650 580 420 510 440 340 400 350 270
+1|432.7|298, tờ 47)
+1|450.9|12 Ngã ba Bắc Sơn Bai Khộp 650 580 420 510 440 340 400 350 270
+1|462.4|Đường trục xã
+1|467.8|13 Bai Khộp Ngã tư xóm Dệ 430 380 280 340 300 230 340 300 230
+1|483.4|Thửa đất tờ 36 thửa 11
+1|489.9|14 Ngã ba Đảng ủy xã 650 580 420 510 440 340 400 350 270
+1|496.2|(Bắc Phong cũ)
+1|509.7|Thửa đất 22 tờ 48 (Bắc
+1|516.1|15 Cầu xóm Dệ 650 580 420 510 440 340 400 350 270
+1|522.5|Phong cũ)
+1|536.0|Thửa đất 32 tờ 58 (Bắc
+1|542.4|16 Ngã ba Hải Phong 650 580 420 510 440 340 400 350 270
+1|548.8|Phong cũ)
+1|571.8|420 Bảng giá đất xã Thung Nai
+2|30.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.4|STT Tên đường, phố
+2|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|58.1|Đường liên xã từ xóm
+2|71.0|Thung, xã Suối Hoa, huyện
+2|77.5|Các thửa đất 2 bên đường
+2|83.8|17 Tân Lạc đi xóm Dài, xã 630 440 320 420 290 180 360 260 220
+2|90.3|của tuyến đường
+2|96.7|Bắc Phong, huyện Cao
+2|109.5|Phong cũ
+2|116.3|Đường trục xã
+2|124.1|Đường khu dân cư mới
+2|137.0|QH13, QH13B, QH13C thị
+2|143.3|Các thửa đất 2 bên đường
+2|149.8|18 trấn Cao Phong, xã Bắc 630 440 320 420 290 180 360 260 220
+2|156.2|của tuyến đường
+2|162.7|Phong, huyện Cao Phong
+2|175.5|cũ
+2|189.5|Đường nội thôn ,xóm Mới
+2|195.9|19 320 260 170 260 210 140 200 160 120
+2|202.3|xóm Nai, xóm Tiệm
+2|215.7|Ngã ba chi Mầm non xóm
+2|222.2|20 Đầu cầu Treo Xóm Chiềng 230 190 150 190 160 140 170 140 120
+2|228.6|Chiềng
+2|242.0|Trường Mầm non xóm
+2|248.5|21 Cống (thửa 5 tờ 63) 230 190 150 190 160 140 170 140 120
+2|254.9|Chiềng
+2|268.3|Các trục thôn của xóm Mu,
+2|274.8|22 230 190 150 190 150 130 170 140 120
+2|281.1|xóm Chiềng
+2|294.6|Đường C30 ngã ba xóm
+2|301.1|23 Cầu khu du lịch xóm Mỗ 460 350 230 320 250 160 300 220 140
+2|307.4|Mỗ
+2|320.8|24 Ngã ba xóm Mỗ Hết đường đi Xóm Mỗ 460 350 230 320 250 160 300 220 140
+2|334.3|Các thửa đất tờ 38 thửa 25,
+2|347.2|25 Ngã ba đi xóm Cáp tờ 39 thửa 117, tờ 39 thửa 460 350 230 320 250 160 300 220 140
+2|360.0|39
+2|366.5|Đường trục thôn
+2|373.7|Cổng chào khu du lịch xóm
+2|380.2|26 Cầu khu du lịch xóm Mỗ 1.000 880 750 470 420 360 380 360 280
+2|386.5|Mỗ
+2|406.4|27 Ngã ba đài tưởng niệm Hết đường bê tông xóm Mỗ 460 350 230 320 250 160 300 220 140
+2|426.5|Các điểm tờ thửa số (tờ 16
+2|439.3|28 Ngã ba ngầm xóm Giang thửa 203, tờ 16 thửa 83, tờ 460 350 230 320 250 160 300 220 140
+2|452.2|16 thửa 84
+2|466.1|Các điểm tờ thửa số (tờ 27
+2|472.6|Ngã ba xóm Lòn (tờ 26
+2|478.9|29 thửa 116, tờ 36 thửa 16, tờ 460 350 230 320 250 160 300 220 140
+2|485.4|thửa 29)
+2|491.8|26 thửa 59)
+2|512.3|Các điểm tờ thửa số (tờ 23
+2|518.7|Ngã ba xóm Lòn đi cảng
+2|525.2|30 thửa 41, tờ 22 thửa 36, tờ 4 460 350 230 320 250 160 300 220 140
+2|531.5|thủy nội địa
+2|538.0|thửa 11 xã Thung Nai cũ)
+2|571.8|421 Bảng giá đất xã Thung Nai
+3|30.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|37.4|STT Tên đường, phố
+3|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|57.9|Các thửa đất 2 bên đường
+3|70.7|31 liên xóm Hải Phong - xóm 430 380 280 340 300 230 340 300 230
+3|83.3|Đường trục thôn Dệ - xóm Khụ
+3|97.3|Ngã ba điểm trường Tiểu Thửa đất số 5 tờ 63 xã (Bắc
+3|103.7|32 430 380 280 340 300 230 340 300 230
+3|110.1|học và THCS xóm Dài Phong cũ)
+3|124.1|Các tuyến đường khác
+3|137.0|chưa có tên trong bảng
+3|149.8|33 giá của xóm Dài, xóm 390 290 260
+3|162.7|Môn, các đường nối
+3|175.5|xóm còn lại của xã
+3|571.8|422 Bảng giá đất xã Thung Nai

@@ -1,0 +1,43 @@
+1|32.1|Phụ lục số 88
+1|47.8|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ BAO LA
+1|64.1|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|78.9|ĐVT: 1.000 đồng/m²
+1|92.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|99.4|STT Tên đường phố
+1|106.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|120.6|Giáp địa giới hành chính
+1|127.4|1 Suối Hùng 500 420 340 310 270 210 280 240 190
+1|134.1|xã Mai Hạ
+1|148.0|2 Suối Hùng Ngã ba Pù Pét 800 700 590 350 290 240 490 430 360
+1|154.5|Đường Tỉnh lộ 439
+1|162.0|Hết địa giới hành chính xã
+1|168.8|3 Ngã ba cây sữa xóm Páo 550 480 400 390 330 280 350 290 250
+1|175.5|Bao La
+1|189.4|4 Ngã ba cây sữa xóm Páo Hết thửa đất nhà ông Hòa 380 310 230 270 220 160 240 190 150
+1|203.6|Hết khu dân cư xóm Bước,
+1|217.0|5 Ngã ba Pù Pét địa giới Xăm Khòe - Bao La 750 650 550 330 280 220 460 410 340
+1|230.5|cũ
+1|251.7|Giáp địa giới hành chính Hết địa giới xã Bao La (giáp
+1|258.4|6 400 330 310 280 230 180 260 210 160
+1|265.2|xã Mai Hạ Thành Sơn - Thanh Hóa)
+1|286.0|7 Ngã ba đi xóm Bạnh Khu nghỉ dưỡng Avana 450 380 300 320 270 220 280 240 190
+1|300.2|Đi vòng qua nghĩa trang
+1|313.7|8 Ngã ba Nà Chào Phày Mòn đến ngã ba Quyết 380 310 230 270 220 160 240 190 150
+1|320.1|Đường trục xã
+1|327.1|Thắng
+1|341.6|Địa giới Xăm Khòe-Bao
+1|348.3|Hết địa giới xã Bao La (giáp
+1|355.1|9 La cũ (xóm Bước- Xóm 380 310 230 270 220 160 240 190 150
+1|361.8|xã Pà Cò)
+1|368.5|Băng)
+1|382.7|10 Ngã ba cây thị xóm Nám Hết xóm Te 380 310 230 270 220 160 240 190 150
+1|396.7|Ngã 4 nhà ông Nghiệp đi
+1|403.4|11 Ngã tư nhà ông Tướm 450 380 300 320 270 220 280 240 190
+1|410.2|theo các tuyến nội xóm
+1|424.3|Đi vòng đường nội xóm đến
+1|431.0|12 Ngã ba ba nhà ông Vình 450 380 300 320 270 220 280 240 190
+1|437.8|ngã ba 3 nhà ông Long
+1|452.0|Các tuyến đường khác
+1|465.5|13 chưa có tên trong bảng 250 190 170
+1|478.9|giá
+1|560.6|387 Bảng giá đất xã Bao La

@@ -1,0 +1,292 @@
+1|55.0|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|69.9|Độc lập - Tự do - Hạnh phúc
+1|72.9|TỈNH PHÚ THỌ
+1|100.6|Số: /2025/QĐ-UBND Phú Thọ, ngày tháng năm 2025
+1|158.6|QUYẾT ĐỊNH
+1|174.7|Ban hành Quy định phạm vi vùng phụ cận đối với
+1|190.7|công trình thủy lợi khác trên địa bàn tỉnh Phú Thọ
+1|226.3|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|250.4|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số
+1|268.6|64/2025/QH15 được sửa đổi, bổ sung bởi Luật số 87/2025/QH15;
+1|292.7|Căn cứ Luật Thủy lợi số 08/2017/QH14;
+1|316.7|Căn cứ Luật Tài nguyên nước số 28/2023/QH15;
+1|341.0|Căn cứ Nghị định số 67/2018/NĐ-CP ngày 14 tháng 5 năm 2018 của
+1|359.0|Chính phủ quy định chi tiết một số điều của Luật Thủy lợi; Nghị định số
+1|377.1|40/2023/NĐ-CP ngày 27 tháng 6 năm 2023 của Chính phủ sửa đổi, bổ sung
+1|395.2|một số điều của Nghị định số 67/2018/NĐ-CP ngày 14 tháng 5 năm 2018
+1|413.3|của Chính phủ quy định chi tiết một số điều của Luật Thủy lợi;
+1|437.5|Căn cứ Nghị định số 114/2018/NĐ-CP ngày 04 tháng 9 năm 2018
+1|455.7|của Chính phủ về quản lý an toàn đập, hồ chứa nước;
+1|479.8|Căn cứ Nghị định 53/2024/NĐ-CP ngày 16 tháng 5 năm 2024 của
+1|497.8|Chính phủ quy định chi tiết thi hành một số điều của Luật Tài nguyên nước;
+1|522.0|Căn cứ Thông tư số 05/2018/TT-BNNPTNT ngày 15 tháng 5 năm 2018
+1|540.1|của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định chi tiết một
+1|558.2|số Điều của Luật Thủy lợi; Thông tư số 03/2022/TT-BNNPTNT ngày 16
+1|576.3|tháng 6 năm 2022 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn
+1|594.3|sửa đổi, bổ sung một số điều của Thông tư số 05/2018/TT- BNNPTNT ngày
+1|612.5|15 tháng 5 năm 2018 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông
+1|630.6|thôn quy định chi tiết một số điều của Luật Thủy lợi;
+1|654.7|Theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường;
+1|678.9|Ủy ban nhân dân ban hành Quyết định quy định phạm vi vùng phụ cận
+1|696.9|đối với công trình thủy lợi khác trên địa bàn tỉnh Phú Thọ.
+1|721.1|Điều 1. Ban hành kèm theo Quyết định này Quy định phạm vi vùng
+1|739.2|phụ cận đối với công trình thủy lợi khác trên địa bàn tỉnh Phú Thọ.
+2|57.7|Điều 2. Điều khoản thi hành.
+2|82.0|1. Quyết định này có hiệu lực kể từ ngày 17 tháng 11 năm 2025 và
+2|100.0|thay thế các Quyết định: số 27/2019/QĐ-UBND ngày 31 tháng 12 năm
+2|118.1|2019 của UBND tỉnh Phú Thọ ban hành quy định phạm vi vùng phụ cận
+2|136.1|đối với công trình thủy lợi khác trên địa bàn tỉnh Phú Thọ; số 03/2019/QĐ-
+2|154.2|UBND ngày 11 tháng 01 năm 2019 của UBND tỉnh Vĩnh Phúc ban hành
+2|172.3|quy định phạm vi vùng phụ cận đối với công trình thủy lợi trên địa bàn
+2|190.5|tỉnh Vĩnh Phúc; số 09/2024/QĐ-UBND ngày 14 tháng 5 năm 2024 của Uỷ
+2|208.6|ban nhân dân tỉnh Hòa Bình quy định phạm vi bảo vệ công trình thủy lợi
+2|226.7|trên địa bàn tỉnh Hòa Bình.
+2|250.9|2. Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc các sở, ngành
+2|269.0|có liên quan; Giám đốc Công ty TNHH Nhà nước Một thành viên Khai thác
+2|287.1|công trình thủy lợi Phú Thọ; Giám đốc Công ty TNHH MTV Khai thác công
+2|305.2|trình thủy lợi Hòa Bình; Giám đốc các Công ty TNHH MTV thủy lợi: Liễn
+2|323.3|Sơn, Lập Thạch, Tam Đảo, Phúc Yên; Chủ tịch Ủy ban nhân dân các xã,
+2|341.4|phường; các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết
+2|359.6|định này./.
+2|390.0|Nơi nhận: TM. ỦY BAN NHÂN DÂN
+2|402.4|- Văn phòng Chính phủ;
+2|406.5|KT. CHỦ TỊCH
+2|415.1|- Bộ Nông nghiệp & Môi trường;
+2|422.6|PHÓ CHỦ TỊCH
+2|427.7|- Cục KTVB và Quản lý xử lý VPHC - Bộ Tư pháp;
+2|440.5|- Vụ Pháp chế - Bộ Nông nghiệp và Môi trường ;
+2|453.1|- TTTU, TT HĐND tỉnh;
+2|465.7|- Chủ tịch, các PCT UBND tỉnh;
+2|478.4|- MTTQ VN tỉnh, Đoàn ĐBQH tỉnh;
+2|491.0|- Các Sở, ban, ngành thuộc tỉnh ;
+2|503.7|- UBND các xã, phường ;
+2|516.3|- Báo và Phát thanh,Truyền hình Phú Thọ;
+2|519.5|Đinh Công Sứ
+2|528.9|- Cổng TTĐT Chính phủ;
+2|541.6|- Cổng thông tin điện tử tỉnh, Công báo tỉnh;
+2|554.2|- CVNCTH;
+2|566.9|- Lưu: VT, NN8 .
+2|571.1|(HQ)
+3|53.8|UỶ BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+3|68.8|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+3|103.1|QUY ĐỊNH
+3|119.2|Phạm vi vùng phụ cận đối với công trình thủy lợi khác
+3|135.3|trên địa bàn tỉnh Phú Thọ
+3|157.1|(Ban hành kèm theo Quyết định số /2025/QĐ-UBND ngày tháng
+3|173.3|năm 2025 của UBND tỉnh Phú Thọ)
+3|207.7|Chương
+3|223.7|QUY ĐỊNH CHUNG
+3|242.8|Điều 1. Phạm vi điều chỉnh
+3|261.7|Quy định này quy định phạm vi vùng phụ cận đối với các công trình thủy
+3|277.8|lợi thuộc khoản 7 Điều 40 Luật Thủy lợi trên địa bàn tỉnh Phú Thọ.
+3|297.1|Điều 2. Đối tượng áp dụng
+3|316.0|Quy định này áp dụng đối với các cơ quan, tổ chức, cá nhân có liên quan
+3|332.1|đến hoạt động quản lý, khai thác, bảo vệ công trình thủy lợi trên địa bàn tỉnh Phú
+3|348.2|Thọ.
+3|367.5|Điều 3. Nguyên tắc quy định phạm vi vùng phụ cận đối với công trình
+3|383.6|thủy lợi khác
+3|402.4|1. Quy định phạm vi vùng phụ cận đối với một số công trình thủy lợi khác
+3|418.7|nhằm xác định phạm vi bảo vệ công trình thủy lợi, đảm bảo thuận lợi trong quá
+3|434.7|trình quản lý, khai thác và bảo vệ công trình thủy lợi; đảm bảo hài hòa lợi ích giữa
+3|450.8|việc bảo vệ công trình thủy lợi với việc sử dụng đất cho mục đích phát triển kinh
+3|466.9|tế - xã hội.
+3|486.0|2. Phạm vi vùng phụ cận đối với công trình thủy lợi khác được xác định
+3|502.1|trên cơ sở quy định phạm vi bảo vệ công trình thủy lợi được quy định tại khoản
+3|518.1|3, 4, 5 Điều 40 Luật Thủy lợi; đảm bảo an toàn công trình, không gây lãng phí.
+3|556.7|Chương II
+3|572.7|QUY ĐỊNH CỤ THỂ
+3|599.1|Điều 4. Phạm vi vùng phụ cận công trình thủy lợi
+3|618.9|1. Tràn xả lũ, tràn sự cố: Phạm vi vùng phụ cận của tràn xả lũ, tràn sự cố
+3|634.9|nằm độc lập với đập của hồ chứa được tính từ phần xây đúc ngoài cùng (đối với
+3|651.0|tràn kiên cố) và từ mép ngoài cùng của tràn (đối với tràn có kết cấu bằng đất) trở
+3|667.2|ra mỗi bên tối thiểu 50 m đối với tràn của hồ chứa nước lớn; 30 m đối với tràn của
+3|683.3|hồ chứa nước vừa; 10 m đối với tràn của hồ chứa nước nhỏ.
+3|703.3|2. Đập dâng nước: Phạm vi vùng phụ cận của đập dâng được tính từ phần
+3|719.4|xây đúc cuối cùng của đập trở ra về phía thượng lưu và hạ lưu. Cụ thể: Đối với
+3|735.6|đập cấp I tối thiểu là 100 m; đập cấp II tối thiểu là 50 m; đập cấp III tối thiểu là
+3|751.7|30 m; đập cấp IV tối thiểu là 10 m; vùng phụ cận đối với hai vai đập tính từ vị trí
+3|767.8|giao cắt của đập với mặt đất tự nhiên hoặc với công trình liền kề trở ra, đối với
+4|53.6|đập cấp I tối thiểu 20 m, đập cấp II tối thiểu 15 m, đập cấp III tối thiểu 10 m, đập
+4|69.7|cấp IV tối thiểu 3 m.
+4|89.8|3. Trạm bơm:
+4|109.9|a) Khu vực trạm bơm đã có hàng rào bảo vệ: Phạm vi vùng phụ cận tính từ
+4|125.9|điểm xây đúc ngoài cùng của hàng rào bảo vệ trở vào.
+4|146.1|b) Khu vực trạm bơm chưa có hàng rào bảo vệ: Phạm vi vùng phụ cận được
+4|162.2|tính là toàn bộ diện tích đất được Nhà nước giao khi xây dựng công trình đưa vào
+4|178.3|sử dụng.
+4|198.4|4. Vùng phụ cận của kênh tưới, tiêu (kể cả luồng tiêu) được quy định như
+4|214.5|sau: Phạm vi bảo vệ của kênh đất tính từ chân mái ngoài của kênh trở ra đối với
+4|230.6|kênh nổi có đắp bờ và tính từ điểm giao mái trong của kênh với mặt đất tự nhiên
+4|246.7|trở ra đối với kênh chìm. Phạm vi bảo vệ kênh kiên cố được tính từ phần xây đúc
+4|262.8|ngoài cùng của thành kênh trở ra.
+4|281.8|a) Kênh có lưu lượng nhỏ hơn 0,5 m3/s, phạm vi bảo vệ từ 0,5 m đến 01 m
+4|299.0|đối với kênh đất và từ 0,3 m đến 0,5 m đối với kênh đã kiên cố;
+4|318.0|b) Kênh có lưu lượng từ 0,5 m3/s đến dưới 2 m3/s, phạm vi bảo vệ từ 01 m
+4|335.2|đến 1,5 m đối với kênh đất và từ 0,5 m đến 01 m đối với kênh đã kiên cố;
+4|355.3|c) Vùng phụ cận của luồng tiêu khi chưa xác định được lưu lượng (kể cả
+4|371.4|các luồng tiêu đã kiên cố) được tính từ mép luồng tiêu ra mỗi bên qui định cụ thể
+4|387.4|như sau:
+4|407.6|- Đối với luồng tiêu có bề rộng mặt cắt ngang phía trên nhỏ hơn 5 m phạm
+4|423.7|vi bảo vệ mỗi bên là 2 m;
+4|443.9|- Đối với luồng tiêu có bề rộng mặt cắt ngang phía trên từ 5 m đến 20 m
+4|459.9|phạm vi bảo vệ mỗi bên từ 3 đến 5 m;
+4|480.0|- Đối với luồng tiêu có bề rộng mặt cắt ngang phía trên trên 20 m phạm vi
+4|496.1|bảo vệ mỗi bên là 5 m;
+4|516.2|d) Các công trình trên kênh (gồm: Cống lấy nước; dốc nước, công trình
+4|532.3|điều tiết mực nước và lưu lượng; công trình đo nước; cầu máng, xy phông, cống
+4|548.4|luồn; công trình xả nước khi có sự cố và xả nước cuối kênh; cầu qua kênh): Phạm
+4|564.5|vi vùng phụ cận xác định như đối với kênh.
+4|584.7|e) Đối với những đoạn kênh, tuyến kênh có bờ kết hợp làm đường giao
+4|600.7|thông, phạm vi vùng phụ cận ngoài việc đảm bảo quy định trên còn phù hợp với
+4|616.8|quy định về hành lang bảo vệ công trình giao thông.
+4|637.0|f) Khi kênh đi dưới đường dây tải điện hoặc đi song song với đường dây
+4|653.1|tải điện, phạm vi vùng phụ cận ngoài việc đảm bảo quy định trên còn phải tuân
+4|669.1|thủ theo các quy định của pháp luật hiện hành về an toàn điện.
+4|689.2|g) Đường ống dẫn nước:
+4|709.3|- Đối với đường ống có đường kính trong ≥1.000 mm: Phạm vi vùng phụ cận
+4|725.4|tính từ mép ngoài đường ống theo phương thẳng đứng trở ra mỗi bên là 05m;
+4|745.5|- Đối với đường ống có đường kính trong <1.000 mm: Phạm vi vùng phụ cận
+4|761.7|tính từ mép ngoài đường ống theo phương thẳng đứng trở ra mỗi bên là 03m.
+5|53.6|5. Bờ bao thủy lợi:
+5|72.7|a) Bờ bao độc lập: Phạm vi vùng phụ cận tính từ chân bờ trở ra mỗi phía 02m.
+5|91.7|b) Bờ bao và bờ kênh kết hợp: Phạm vi vùng phụ cận xác định như đối với
+5|107.9|kênh.
+5|127.0|6. Cống thủy lợi
+5|146.1|a) Cống lớn: Phạm vi vùng phụ cận được giới hạn từ phần xây đúc cuối
+5|162.2|cùng của cống trở ra mỗi phía 15m;
+5|181.3|b) Cống vừa: Phạm vi vùng phụ cận được giới hạn từ phần xây đúc cuối
+5|197.3|cùng của cống trở ra mỗi phía 10m;
+5|216.4|c) Cống nhỏ: Phạm vi vùng phụ cận được giới hạn từ phần xây đúc cuối
+5|232.6|cùng của cống trở ra mỗi phía 05m.
+5|251.7|7. Trường hợp trong một cụm công trình thủy lợi có công trình đất kết hợp
+5|267.8|với công trình xây đúc thì phạm vi bảo vệ công trình xác định theo thứ tự lần lượt
+5|283.9|như sau: công trình xây đúc kiên cố, công trình đất.
+5|303.0|8. Trường hợp công trình thủy lợi nằm trong khu vực bảo tồn thiên nhiên,
+5|319.0|nằm trong phạm vi bảo vệ di tích lịch sử, văn hóa hoặc khu vực an ninh quốc
+5|335.2|phòng thì thực hiện theo quy định pháp luật về bảo tồn thiên nhiên, bảo vệ di tích
+5|351.3|lịch sử, văn hóa và bảo vệ khu vực an ninh quốc phòng.
+5|370.4|9. Phạm vi vùng phụ cận của những công trình không có trong quy định
+5|386.5|này phải tuân theo Luật Thủy lợi và các quy định pháp luật khác có liên quan.
+5|435.1|Chương III
+5|451.2|TỔ CHỨC THỰC HIỆN
+5|486.3|Điều 5. Trách nhiệm của các sở, ban, ngành, đơn vị
+5|505.2|1. Sở Nông nghiệp và Môi trường
+5|524.3|a) Hướng dẫn, kiểm tra, đôn đốc các địa phương, tổ chức, cá nhân trực tiếp
+5|540.3|quản lý, khai thác công trình thủy lợi triển khai thực hiện quy định này và các quy
+5|556.5|định khác về quản lý, khai thác, bảo vệ công trình thủy lợi có liên quan. Tổng hợp
+5|572.6|kết quả thực hiện hằng năm, báo cáo Bộ Nông nghiệp và Môi trường và Ủy ban
+5|588.7|nhân dân tỉnh theo quy định.
+5|607.8|b) Hướng dẫn các tổ chức, cá nhân trực tiếp quản lý khai thác công trình thủy
+5|623.9|lợi rà soát hiện trạng sử dụng đất trong hành lang bảo vệ công trình; phối hợp với
+5|640.0|các cơ quan có liên quan tổ chức thực hiện việc bồi thường, hỗ trợ và tái định cư
+5|656.2|đối với các trường hợp bị thu hồi đất trong phạm vi bảo vệ công trình thủy lợi theo
+5|672.3|quy định của pháp luật;
+5|691.3|c) Tổ chức kiểm tra chuyên ngành về quản lý, khai thác và bảo vệ công
+5|707.4|trình thủy lợi. Kịp thời xử lý theo thẩm quyền hoặc báo cáo cấp có thẩm quyền xử
+5|723.5|lý các trường hợp vi phạm pháp luật về phạm vi bảo vệ công trình thủy lợi trên
+5|739.6|địa bàn tỉnh.
+5|758.7|d) Chủ trì, phối hợp với các tổ chức, cá nhân có liên quan trong việc phổ
+6|53.6|biến các quy định của pháp luật về quản lý, khai thác và bảo vệ các công trình
+6|69.7|thủy lợi; đào tạo, bồi dưỡng nghiệp vụ cho người làm công tác quản lý, khai thác
+6|85.7|và bảo vệ công trình thủy lợi.
+6|104.9|2. Sở Tài chính
+6|124.0|a) Phối hợp với Sở Nông nghiệp và Môi trường, Ủy ban nhân dân cấp xã
+6|140.1|và các tổ chức, cá nhân quản lý, khai thác công trình thủy lợi trong quá trình xem
+6|156.2|xét, chấp thuận chủ trương đầu tư các dự án liên quan đến phạm vi bảo vệ công
+6|172.3|trình thủy lợi.
+6|191.3|b) Cân đối bố trí nguồn kinh phí phục vụ công tác cắm mốc chỉ giới xác
+6|207.4|định phạm vi bảo vệ công trình thủy lợi, công tác giải tỏa vi phạm, hỗ trợ, bồi
+6|223.6|thường khi nhà nước thu hồi đất theo quy định hiện hành.
+6|242.7|3. Sở Xây dựng: Phối hợp với Sở Nông nghiệp và Môi trường, Ủy ban nhân
+6|258.8|dân cấp xã trong việc xác định phạm vi bảo vệ công trình thủy lợi có kết hợp giao
+6|274.9|thông, thực hiện cắm biển báo, chỉ giới đảm bảo an toàn giao thông đối với các
+6|291.0|tuyến đường được giao quản lý.
+6|310.0|4. Sở Văn hóa, Thể thao và Du lịch, Sở Công thương, Bộ chỉ huy Quân sự
+6|326.2|tỉnh: Phối hợp với Sở Nông nghiệp và Môi trường và Ủy ban nhân dân cấp xã
+6|342.3|trong việc quy hoạch, xác định lộ giới, phạm vi bảo vệ công trình thủy lợi nằm
+6|358.4|trong khu vực do đơn vị mình quản lý theo quy định hiện hành.
+6|377.5|5. Sở Khoa học và Công nghệ phối hợp với Sở Nông nghiệp và Môi trường
+6|393.6|và Ủy ban nhân dân cấp xã chỉ đạo, hướng dẫn công tác tuyên truyền, phổ biến
+6|409.7|các quy định của pháp luật về khai thác và bảo vệ công trình thủy lợi và Quy định
+6|425.9|này để nhân dân biết, thực hiện.
+6|444.9|6. Công an tỉnh phối hợp với Sở Nông nghiệp và Môi trường, Ủy ban nhân
+6|461.0|dân cấp xã có công trình thủy lợi và các tổ chức, cá nhân trực tiếp quản lý khai
+6|477.1|thác công trình thủy lợi chỉ đạo, ngăn chặn các hành vi phá hoại, cản trở công tác
+6|493.2|di dời nhà và công trình trong phạm vi bảo vệ công trình thủy lợi.
+6|512.5|Điều 6. Trách nhiệm của Ủy ban nhân dân các xã, phường
+6|531.3|1. Phối hợp với Sở Nông nghiệp và Môi trường hướng dẫn việc thực hiện
+6|547.5|quy định này.
+6|566.6|2. Tuyên truyền, phổ biến, kiểm tra, đôn đốc việc thực hiện quy định này
+6|582.7|trên địa bàn; chỉ đạo các tổ chức, cá nhân trực tiếp quản lý, khai thác công trình
+6|598.8|thủy lợi, các đơn vị có liên quan trên địa bàn thực hiện quy định này và các quy
+6|614.9|định của pháp luật về khai thác và bảo vệ công trình thủy lợi để nhân dân biết,
+6|631.0|thực hiện.
+6|650.2|3. Tham gia, phối hợp với đơn vị quản lý khai thác công trình trong việc
+6|666.3|xây dựng phương án bảo vệ công trình, phương án cắm mốc chỉ giới phạm vi bảo
+6|682.3|vệ công trình và trong việc thực hiện cắm mốc chỉ giới trên thực địa.
+6|701.4|4. Tổ chức thực hiện việc thu hồi đất, giao đất theo thẩm quyền; Tổ chức
+6|717.5|thực hiện công tác di dời nhà và công trình nằm trong phạm vi bảo vệ công trình
+6|733.6|thủy lợi sau khi phê duyệt.
+6|752.7|5. Thực hiện bảo vệ công trình thủy lợi tại địa phương theo quy định của
+6|768.9|pháp luật; tiếp nhận, quản lý và bảo vệ các mốc chỉ giới phạm vi bảo vệ công trình
+7|53.6|thủy lợi khi được bàn giao; phối hợp với các các tổ chức, cá nhân trực tiếp quản
+7|69.7|lý, khai thác công trình thủy lợi, các đơn vị có liên quan rà soát hiện trạng sử dụng
+7|85.7|đất trong phạm vi bảo vệ công trình thủy lợi để kiến nghị với cơ quan nhà nước
+7|101.9|có thẩm quyền xử lý theo quy định.
+7|121.0|6. Kịp thời xử lý những hành vi lấn chiếm, sử dụng trái phép hành lang bảo
+7|137.1|vệ công trình thủy lợi trên địa bàn theo thẩm quyền. Trường hợp vượt thẩm quyền
+7|153.2|phải báo cáo cấp có thẩm quyền cấp trên để xử lý. Chịu trách nhiệm khi để xảy ra
+7|169.3|hiện tượng lấn, chiếm, sử dụng trái phép phần đất thuộc phạm vi hành lang bảo
+7|185.3|vệ công trình thủy lợi tại địa phương và xử lý các hành vi vi phạm hành lang bảo
+7|201.4|vệ công trình thủy lợi theo thẩm quyền.
+7|220.9|Điều 7. Trách nhiệm của các tổ chức, cá nhân trực tiếp khai thác công
+7|237.0|trình thủy lợi
+7|255.8|1. Lập phương án bảo vệ công trình thủy lợi theo quy định tại Điều 41 Luật
+7|271.9|Thủy lợi.
+7|291.0|2. Lập phương án cắm mốc chỉ giới phạm vi bảo vệ các công trình thủy lợi
+7|307.0|đối với các công trình đang khai thác phải cắm mốc chỉ giới, trình Ủy ban nhân
+7|323.2|dân tỉnh phê duyệt; phối hợp với chính quyền địa phương tổ chức cắm mốc chỉ
+7|339.3|giới trên thực địa, phối hợp quản lý, bảo vệ mốc giới và trực tiếp quản lý, bảo vệ
+7|355.4|mốc chỉ giới, lưu trữ hồ sơ cắm mốc theo quy định tại Điều 24 Thông tư số
+7|371.5|05/2018/TT-BNNPTNT ngày 15 tháng 5 năm 2018 của Bộ trưởng Bộ Nông
+7|387.6|nghiệp và Phát triển nông thôn quy định chi tiết một số điều của Luật Thủy lợi.
+7|406.7|3. Chủ trì, phối hợp với Ủy ban nhân dân cấp xã nơi có công trình, rà soát
+7|422.9|hiện trạng sử dụng đất trong hành lang bảo vệ công trình, kiến nghị với cơ quan
+7|438.9|nhà nước có thẩm quyền xử lý theo quy định hiện hành.
+7|458.0|4. Thường xuyên kiểm tra, phát hiện, ngăn chặn kịp thời các hành vi vi
+7|474.1|phạm phạm vi bảo vệ công trình thủy lợi và báo cáo các cấp có thẩm quyền để xử
+7|490.2|lý vi phạm; phối hợp với các sở, ban, ngành, Ủy ban nhân dân các cấp tổ chức
+7|506.3|tuyên truyền việc thực hiện quy định này trên địa bàn có công trình được giao
+7|522.3|quản lý, khai thác.
+7|541.5|5. Giám sát việc thực hiện các nội dung trong giấy phép của tổ chức, cá
+7|557.6|nhân được cấp phép hoạt động trong phạm vi bảo vệ công trình thủy lợi.
+7|576.7|6. Lập và bàn giao hồ sơ quản lý phạm vi bảo vệ công trình cho Ủy ban
+7|592.8|nhân dân cấp xã để phối hợp quản lý, khai thác.
+7|612.1|Điều 8. Quy định chuyển tiếp
+7|631.0|1. Công trình, dự án đã được cơ quan nhà nước có thẩm quyền cấp quyết
+7|647.2|định giao đất, cho thuê đất hoặc cho phép xây dựng áp dụng theo các Quyết định
+7|663.3|về phạm vi bảo vệ công trình thủy lợi trước ngày Quy định này có hiệu lực được
+7|679.3|tiếp tục duy trì hiện trạng và thực hiện theo các quy định, quyết định đã được phê
+7|695.4|duyệt trước đó.
+7|714.5|2. Việc điều chỉnh, cải tạo, mở rộng hoặc thay đổi mục đích sử dụng đối
+7|730.6|với các công trình quy định tại Khoản 1 điều này sau ngày Quy định này có hiệu
+7|746.7|lực phải tuân thủ theo các quy định về phạm vi vùng phụ cận công trình theo
+7|762.9|Quyết định này.
+8|53.6|3. Đối với những công trình thủy lợi đã được xây dựng nhưng chưa bàn
+8|69.7|giao cho đơn vị quản lý, khai thác, vận hành hoặc công trình đang hoạt động
+8|85.7|nhưng chưa có vùng phụ cận: Các chủ đầu tư, tổ chức, cá nhân khai thác công
+8|101.9|trình thủy lợi có trách nhiệm giữ nguyên hiện trạng công trình; xác định những
+8|118.0|trường hợp công trình thủy lợi phải cắm mốc chỉ giới bảo vệ công trình; xác định
+8|134.1|phạm vi vùng phụ cận, lập hồ sơ phương án cắm mốc chỉ giới, gửi Sở Nông nghiệp
+8|150.2|và Môi trường thẩm định, trình Ủy ban nhân dân tỉnh phê duyệt theo quy định tại
+8|166.3|Thông tư số 05/2018/TT-BNNPTNT ngày 15 tháng 5 năm 2018 của Bộ trưởng
+8|182.3|Bộ Nông nghiệp và Phát triển nông thôn; Thông tư số 03/2022/TT-BNNPTNT
+8|198.4|ngày 16 tháng 6 năm 2022 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn
+8|214.6|sửa đổi, bổ sung một số điều của Thông tư số 05/2018/TT-BNNPTNT ngày 15
+8|230.7|tháng 5 năm 2018 thực hiện cắm mốc chỉ giới phạm vi bảo vệ công trình theo quy
+8|246.8|định tại Điều 43 Luật Thủy lợi.
+8|266.1|Điều 9. Điều khoản thi hành
+8|285.0|Trong quá trình thực hiện, nếu có khó khăn, vướng mắc hoặc có những
+8|301.0|nội dung cần sửa đổi, bổ sung đề nghị các sở, ngành, địa phương và các tổ chức,
+8|317.2|cá nhân có liên quan kịp thời phản ánh về Sở Nông nghiệp và Môi trường để
+8|333.3|tổng hợp báo cáo Ủy ban nhân dân tỉnh xem xét, quyết định./.

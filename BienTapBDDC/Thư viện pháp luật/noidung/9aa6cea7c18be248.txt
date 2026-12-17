@@ -1,0 +1,204 @@
+1|31.7|Phụ lục số 107
+1|46.7|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ YÊN PHÚ
+1|60.9|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|74.3|ĐVT: 1.000 đồng/m²
+1|87.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|96.1|STT Tên đường, phố
+1|103.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|118.1|Giáp địa giới xã Thượng
+1|124.4|1 Giáp địa giới xã Lạc Sơn 5.500 3.000 2.000 3.450 2.500 1.500 3.020 1.500 1.000
+1|130.7|Đường Quốc lộ 12B Cốc
+1|144.2|2 Giáp địa giới xã Lạc Sơn Cầu Vụ Bản 5.500 3.000 2.000 3.450 2.500 1.500 3.020 1.500 1.000
+1|157.6|Hết cổng trạm y tế Xuất
+1|163.9|3 Đường Quốc lộ 12B 4.700 1.760 1.030 3.450 1.300 760 3.020 1.140 660
+1|170.8|Hóa
+1|183.8|Hết cổng trạm y tế Xuất
+1|189.9|4 Đường Tỉnh lộ 12C Nhà văn hóa Thượng Bầu 3.700 1.540 920 2.730 1.140 680 2.410 1.000 590
+1|197.1|Hóa
+1|210.1|Giáp địa giới xã Nhân
+1|216.5|5 Nhà văn hóa Thượng Bầu 3.000 1.010 690 2.200 750 500 1.930 650 450
+1|223.3|Nghĩa
+1|236.4|Hết nhà ông Nườm xóm
+1|242.8|6 Giáp địa giới xã Lạc Sơn 1.600 800 400 1.180 400 180 1.040 350 250
+1|249.6|Đá
+1|255.6|Đường Tỉnh lộ 443
+1|262.7|Hết nhà ông Nườm xóm Giáp địa giới xã Lạc
+1|269.1|7 600 400 250 500 300 250 400 200 180
+1|275.9|Đá Lương
+1|289.0|Đường liên xã Yên Phú - Giáp địa giới xã Nhân
+1|295.3|8 Giáp đường tỉnh 443 600 400 250 500 300 250 400 200 180
+1|302.2|Nhân Nghĩa Nghĩa
+1|315.3|Hết nhà ông Anh Xóm
+1|321.6|9 Đầu cầu cứng Vụ Bản 3.200 1.430 540 2.350 1.060 400 2.060 920 350
+1|328.5|Cọi
+1|341.6|Hết trường cấp 2 Yên
+1|347.9|10 Đường tỉnh 443 1.540 520 230 1.140 390 180 1.000 340 150
+1|354.8|Phú
+1|367.8|Cầu Ngầm xóm Trắng Nhà ông Kỳ xóm Trắng
+1|374.2|11 310 260 180 250 200 170 230 200 160
+1|380.4|Đường trục thôn, xóm Cát Cát
+1|394.0|12 Ông Anh xóm Cọi Đập Bợ 310 260 180 250 200 170 230 200 160
+1|407.3|Nhà ông Sung xóm Vành
+1|413.7|13 Trường cấp 2 Yên Phú 310 260 180 250 200 170 230 200 160
+1|420.6|Rả
+1|433.6|Nhà ông Diệng xóm Nhà ông Nhướm xóm
+1|440.0|14 300 250 170 230 190 150 220 190 150
+1|446.8|Cuốc Cuốc
+1|459.9|Đường nhánh liên thôn
+1|466.3|15 Đường liên xã Hết xóm Rộc 300 250 170 230 190 150 220 190 150
+1|473.1|Rộc
+1|486.2|Đường nhánh liên thôn
+1|492.6|16 Đường liên xã Hết xóm Khi 300 250 170 230 190 150 220 190 150
+1|499.4|Khi
+1|512.5|Đường nhánh liên thôn
+1|518.8|17 Đường liên xã Hết xóm Cuốc 300 250 170 230 190 150 220 190 150
+1|525.7|Cuốc
+1|538.8|Đường nhánh liên thôn
+1|545.1|18 Đường liên xã Hết xóm Khướng 300 250 170 230 190 150 220 190 150
+1|552.0|Khướng
+1|571.6|447 Bảng giá đất xã Yên Phú
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|39.2|STT Tên đường, phố
+2|46.2|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|61.2|Đường nhánh liên thôn
+2|67.5|19 Đường liên xã Hết xóm Khen 300 250 170 230 190 150 220 190 150
+2|74.4|Khen
+2|87.4|20 Nhà ông Dân xóm Khi Nhà Lạnh xóm Khi 300 250 170 230 190 150 220 190 150
+2|107.0|21 Đường vào xóm Khi 1 cũ Nhà ông Chạnh xóm Khi 300 250 170 230 190 150 220 190 150
+2|127.0|Hộ ông Cường xóm Nam Hộ bà Lý xóm Nam Hòa
+2|133.3|22 2.000 680 460 1.470 500 340 1.290 440 300
+2|140.2|Hòa 2 2
+2|153.2|Nhà ông Giang xóm Ninh
+2|159.6|23 Nhà ông Sắc xóm Rộc 2.000 680 460 1.470 500 340 1.290 440 300
+2|166.4|Sơn
+2|179.5|Nhà ông Tề xóm Nam
+2|185.9|24 Đường vào SanKoh 2.000 680 460 1.470 500 340 1.290 440 300
+2|192.7|Hòa 2
+2|205.8|Cổng Làng văn hóa xóm Nhà văn hóa xóm Nam
+2|212.2|25 2.000 680 460 1.470 500 340 1.290 440 300
+2|219.0|Nam Hòa 1 Hòa 1
+2|232.1|Hết đất nhà ông Nghĩa
+2|238.5|26 Đường vào xóm Đanh 2.000 680 460 1.470 500 340 1.290 440 300
+2|245.3|xóm Nam Hòa 1
+2|258.4|Nhà ông Dũng Hà xóm Cổng trạm y tế Xuất Hóa
+2|264.7|27 2.000 680 460 1.470 500 340 1.290 440 300
+2|271.6|Ngã Ba cũ
+2|284.7|Thửa đất hộ Khánh Hà Hết thửa đất hộ ông Diệu
+2|291.0|28 2.000 680 460 1.470 500 340 1.290 440 300
+2|297.9|xóm Vỏ xóm Vỏ
+2|311.0|Thửa đất hộ Kỳ Chung Hết thửa đất hộ ông
+2|317.1|29 Đường trục thôn, xóm 2.000 680 460 1.470 500 340 1.290 440 300
+2|324.2|xóm Ngải Chỉnh xóm Ngải
+2|337.1|30 Ông Toàn xóm Ngải Hộ ông Nam xóm Ngải 2.000 680 460 1.470 500 340 1.290 440 300
+2|350.4|Hộ ông Thế xóm Ninh Hộ ông Bằng xóm Ninh
+2|356.8|31 2.000 680 460 1.470 500 340 1.290 440 300
+2|363.6|Sơn Sơn
+2|376.7|Hộ ông Tùng xóm Ninh Hộ ông Được xóm Ninh
+2|383.1|32 2.000 680 460 1.470 500 340 1.290 440 300
+2|389.9|Sơn Sơn
+2|403.0|Hộ bà Hồng xóm Ninh Hộ bà Thu xóm Ninh
+2|409.4|33 2.000 680 460 1.470 500 340 1.290 440 300
+2|416.2|Sơn Sơn
+2|429.3|Hộ ông Thông xóm Ninh Hộ ông Phúc xóm Ninh
+2|435.7|34 2.000 680 460 1.470 500 340 1.290 440 300
+2|442.5|Sơn Sơn
+2|455.6|Hộ ông Khắc xóm Ninh Hộ ông Minh xóm Ninh
+2|462.0|35 2.000 680 460 1.470 500 340 1.290 440 300
+2|468.8|Sơn Sơn
+2|481.8|36 Hộ ông Toàn xóm Vỏ Hộ ông Chắm xóm Vỏ 2.000 680 460 1.470 500 340 1.290 440 300
+2|495.1|Nhà văn hóa xóm Hộ ông Thành xóm
+2|501.4|37 1.320 440 330 980 350 250 870 350 220
+2|508.3|Chuông cũ Chuông Bắp
+2|521.3|38 Hộ ông Sắc xóm Rộc Hộ ông Kè xóm Rộc 1.320 440 330 980 350 250 870 350 220
+2|534.6|Hộ ông Tề xóm Nam Hộ ông Hải xóm Nam
+2|540.9|39 1.320 440 330 980 350 250 870 350 220
+2|547.8|Hòa 2 Hòa 2 (giáp lò gạch)
+2|571.6|448 Bảng giá đất xã Yên Phú
+3|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|39.2|STT Tên đường, phố
+3|46.2|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|61.2|Hộ ông Châu xóm Nam Hộ ông Thành Chính
+3|67.5|40 1.320 440 330 980 350 250 870 350 220
+3|74.4|Hòa 1 xóm Nam Hòa 1
+3|87.5|Hộ ông Nghĩa xóm Nam Hộ ông Tiến xóm Nam
+3|93.8|41 1.320 440 330 980 350 250 870 350 220
+3|100.7|Hòa 1 Hòa 1
+3|113.8|Hộ ông Xuân xóm Nam Hộ ông Hải xóm Nam
+3|120.1|42 1.320 440 330 980 350 250 870 350 220
+3|127.0|Hòa 2 Hòa 2
+3|140.0|Hộ ông Đức xóm Ninh Nhà văn hóa xóm Ninh
+3|146.4|43 1.320 440 330 980 350 250 870 350 220
+3|153.2|Sơn Sơn
+3|166.3|Hộ ông Trung xóm Ninh Hộ ông Hoàn xóm Ninh
+3|172.7|44 1.320 440 330 980 350 250 870 350 220
+3|179.5|Sơn Sơn
+3|192.5|45 Hộ ông Tuấn xóm Vỏ Hộ ông Quyết xóm Ngải 1.320 440 330 980 350 250 870 350 220
+3|212.2|46 Chi Mầm non xóm Vỏ Hộ ông Viền giáp cầu Vỏ 1.320 440 330 980 350 250 870 350 220
+3|232.0|47 Hộ ông Diệu xóm Vỏ Hộ ông Nhan xóm Vỏ 1.320 440 330 980 350 250 870 350 220
+3|251.7|48 Hộ ông Thụ xóm Ngã Ba Hộ ông Thơ xóm Ngã Ba 1.320 440 330 980 350 250 870 350 220
+3|277.9|49 Hộ ông Tú xóm Ngã Ba Hộ Long Lê xóm Ngã Ba 1.320 440 330 980 350 250 870 350 220
+3|297.9|Hộ ông Đạnh xóm Hộ ông Suất xóm
+3|303.9|50 Đường trục thôn, xóm 1.320 440 330 980 350 250 870 350 220
+3|311.1|Thượng Bầu Thượng Bầu
+3|324.2|Hộ ông Tiệp xóm Hộ ông Hương xóm
+3|330.5|51 1.320 440 330 980 350 250 870 350 220
+3|337.4|Thượng Bầu Thượng Bầu
+3|350.4|Hộ ông Quách Thương Giáp ruộng xóm Thượng
+3|356.8|52 1.320 440 330 980 350 250 870 350 220
+3|363.6|xóm Thượng Bầu Bầu
+3|376.7|Hộ ông Sáng xóm Hộ ông Chức xóm
+3|383.1|53 1.320 440 330 980 350 250 870 350 220
+3|389.9|Thượng Bầu Thượng Bầu
+3|403.0|Hộ ông Lợi xóm Thượng
+3|409.4|54 Nhà văn hóa xóm Bầu cũ 1.320 440 330 980 350 250 870 350 220
+3|416.2|Bầu
+3|429.3|Hộ ông Vinh xóm
+3|435.7|55 Nhà văn hóa xóm Bầu cũ 1.320 440 330 980 350 250 870 350 220
+3|442.5|Thượng Bầu
+3|455.5|56 Hộ ông Bích xóm Vốc Nhà văn hóa xóm Vốc 1.320 440 330 980 350 250 870 350 220
+3|468.8|Hộ ông Dùng xóm Hộ ông Sủn xóm Chuông
+3|475.2|57 1.320 440 330 980 350 250 870 350 220
+3|482.0|Chuông Bắp Bắp
+3|495.0|58 Hộ bà Diềm xóm Bắp 2 Lớp học xóm Bắp 2 1.320 440 330 980 350 250 870 350 220
+3|508.3|Ngã ba nhà ông Quách
+3|514.6|59 Đường tỉnh 443 310 260 180 250 200 170 230 200 160
+3|521.5|Văn Phúc xóm Vành Rả
+3|534.6|Nhà ông Nguyễn Đăng Nhà ông Bùi Văn Y xóm
+3|540.9|60 310 260 180 250 200 170 230 200 160
+3|547.8|Phúc xóm Vành Rả Vành
+3|571.6|449 Bảng giá đất xã Yên Phú
+4|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|39.2|STT Tên đường, phố
+4|46.2|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|60.9|Các khu nhà ở, khu dân
+4|67.3|*
+4|74.1|cư, khu tái định cư
+4|86.6|Nhóm thửa đất tiếp giáp
+4|93.1|61 6.220 2.490 1.870
+4|99.8|đường quy hoạch 16,5m
+4|119.4|Nhóm thửa đất tiếp giáp
+4|132.1|62 Khu nhà ở tại xóm đường quy hoạch 13,5 m 6.210 2.490 1.870
+4|145.3|Thượng Bầu có hướng nhìn ra QL 12B
+4|165.5|Nhóm thửa đất tiếp giáp
+4|178.6|63 đường quy hoạch 13,5 m 4.360 1.750 1.310
+4|191.9|nội bộ còn lại
+4|205.0|Khu dân cư xóm Cuốc
+4|211.5|64 1.240 500 380
+4|218.2|(mới)
+4|231.3|Các thửa đất khu tái định
+4|244.3|65 cư xóm Rộc, xóm Cuốc, 270 220 200
+4|257.7|xóm Khi
+4|270.7|Các thửa đất có mặt bám
+4|283.7|66 hồ và bám đường tỉnh 540 350 250
+4|289.9|Tái định cư xóm Nhụn
+4|297.1|443
+4|310.2|67 Các thửa đất còn lại 280 240 210
+4|323.4|Các thửa đất giáp đường
+4|329.4|68 Khu Tái định cư Đồng xe 540 350 250
+4|336.6|trục chính
+4|342.6|xóm Trắng Đá
+4|349.7|69 Các thửa đất còn lại 180 80 60
+4|362.9|Các tuyến đường khác
+4|376.0|70 chưa có tên trong bảng 400 270 250
+4|389.3|giá
+4|571.6|450 Bảng giá đất xã Yên Phú

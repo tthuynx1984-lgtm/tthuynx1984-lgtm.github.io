@@ -1,0 +1,77 @@
+1|30.6|Phụ lục số 97
+1|43.8|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ DŨNG TIẾN
+1|57.0|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|69.9|ĐVT: 1.000 đồng/m²
+1|82.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|89.2|STT Tên đường, phố
+1|96.2|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|108.9|Giáp địa giới hành chính Giáp địa giới hành chính
+1|115.3|1 Đường Tỉnh lộ 12B 1.650 1.400 1.200 1.050 750 560 920 560 470
+1|121.7|xã Hợp Kim xã An Nghĩa
+1|134.6|Giáp địa giới hành chính
+1|140.9|2 Hết khu dân cư xóm Thông 2.700 2.160 1.760 370 300 250 320 260 220
+1|147.4|xã Kim Bôi
+1|153.3|Đường Tỉnh lộ 12C
+1|160.3|Giáp khu dân cư xóm
+1|166.6|3 Hết khu dân cư xóm Vọ 2.700 2.160 1.760 370 300 250 320 260 220
+1|173.1|Thông
+1|185.9|Giáp địa giới hành chính Giáp địa giới hành chính
+1|192.3|4 2.300 1.840 1.500 310 260 210 280 220 150
+1|198.8|xã Kim Bôi xã Hợp Kim
+1|211.7|Giáp địa giới hành chính Hết khu dân cư xóm Mý
+1|217.5|5 Đường Tỉnh lộ 449 500 460 410 350 240 190 280 240 190
+1|224.5|xã Hợp Kim Thượng
+1|237.3|Giáp địa giới hành chính Giáp địa giới hành chính
+1|243.7|6 280 240 200 190 160 140 160 140 120
+1|250.2|xã Hợp Kim xã An Bình
+1|263.0|Giáp địa giới hành chính
+1|275.9|7 Ngầm Gốc Kỵ xã Hưng Thi, huyện Lạc 1.100 900 280 750 560 470 660 470 380
+1|281.7|Đường liên xã từ My
+1|288.7|Thủy
+1|294.6|Hòa đi xã An Bình
+1|301.6|Đầu cầu treo (xóm Mý
+1|307.9|8 Cổng làng Mý Đông 1.100 900 280 750 560 470 660 470 380
+1|314.4|Đông) đi xã Hưng Thi
+1|327.2|9 Chợ xã Mỵ Hòa Ngầm Gốc Kỵ 1.650 1.400 1.200 1.050 750 560 920 560 470
+1|339.6|Đường liên thôn Trường mầm non xóm Má
+1|346.4|10 Đường Tỉnh lộ 12C 1.600 1.310 1.070 840 660 470 750 520 380
+1|352.9|Mư
+1|367.3|Đường giao thông các
+1|380.2|xóm: Bãi Khoai, Mư,
+1|393.0|Đồng Hòa, Mý Đồng,
+1|405.8|Cành, Ba Giang, Mỵ
+1|418.7|11 Thanh, Mỵ, Khoang, Má 500 460 410 350 240 190 280 240 190
+1|431.5|Mư, Thượng, Thông, Vọ,
+1|444.4|Cuối, Chạo, Lựng, Pang,
+1|457.2|Đường ngõ xóm Nghìa, và các khu đất có vị
+1|470.1|trí còn lại trên địa bàn xã
+1|493.9|Đường giao thông nông
+1|506.8|thôn các xóm: Ba Lầm, Mý
+1|519.6|12 Thượng, Nuông, Dăm, 190 160 140 130 120 110 120 110 100
+1|532.5|Suối Thượng và các khu
+1|545.3|đất còn lại trên địa bàn xã
+1|571.8|414 Bảng giá đất xã Dũng Tiến
+2|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.0|STT Tên đường, phố
+2|44.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|63.0|Lô đất mặt tiền đường tỉnh
+2|69.5|13 3.000 560 450
+2|75.9|12C
+2|95.2|Các thửa góc thuộc lô đất
+2|101.6|14 3.300 620 500
+2|108.1|mặt tiền đường 12C
+2|120.9|Lô đất mặt tiền nội bộ rộng
+2|133.3|Khu dân cư nông thôn 15 m; lô có mặt tiền hướng
+2|140.1|15 1.800 340 280
+2|146.1|xã Cuối Hạ (hạng mục khu cây xanh CX-24, CX-
+2|158.9|đất Tái định cư) 25, CX-26)
+2|172.3|Các thửa góc thuộc lô đất
+2|185.1|mặt tiền nội bộ rộng 15 m;
+2|198.0|16 lô có mặt tiền hướng khu 2.040 390 310
+2|210.8|cây xanh CX-24, CX-25,
+2|223.7|CX-26)
+2|236.6|17 Các lô đất còn lại 1.260 250 200
+2|249.5|Các tuyến đường khác
+2|262.3|18 chưa có tên trong bảng 250 200 180
+2|275.1|giá
+2|571.8|415 Bảng giá đất xã Dũng Tiến

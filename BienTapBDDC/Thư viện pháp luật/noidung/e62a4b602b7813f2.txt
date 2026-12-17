@@ -1,0 +1,125 @@
+1|37.7|Phụ lục số 122
+1|44.9|BẢNG GIÁ ĐẤT Ở, ĐẤT THƯƠNG MẠI DỊCH VỤ, ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ SÔNG LÔ
+1|52.0|(Kèm theo Nghị quyết số: 85 /2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|59.2|ĐVT: 1.000 đồng/m²
+1|66.1|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+1|69.7|STT Tên đường phố
+1|73.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số thửa Số tờ Số thửa Số tờ
+1|80.5|Đến ngã tư thôn Thiều Xuân ( nhà ông
+1|84.0|Từ giáp địa phận xã Lập Thạch 5.500 3.300 900 2.900 2.000 800 2.000 1.500 700 148 2 733 9
+1|87.6|chính)
+1|96.2|Từ ngã tư Thiều Xuân (nhà ông chính) Đến trường THCS Đồng Thịnh 6.800 4.080 900 4.100 2.900 800 2.700 2.100 700 323 9 896 16
+1|107.4|Từ trường THCS Đồng Thịnh Đến ngã tư giao đường 307B 7.800 4.680 900 4.700 3.300 800 3.100 2.400 700
+1|117.4|1 Đất khu dân cư hai bên đường Tỉnh Lộ 306 Từ đường 307B Đến ngã 3 Ngân hàng Nông nghiệp 6.800 4.080 900 4.100 2.900 800 2.700 2.100 700
+1|130.0|Từ ngã 3 Ngân hàng Nông nghiệp Đến trường THCS xã Đức Bác 5.900 3.540 900 3.500 2.500 800 2.400 1.800 700
+1|141.3|Từ trường THCS Đức Bác Đến trụ sở UBND xã Đức Bác cũ 6.200 3.720 900 3.500 2.500 800 2.400 1.800 700 267 19 643 24
+1|152.6|Từ trụ sở UBND xã Đức Bác cũ Đến đê Sông Lô 6.800 4.080 900 4.100 2.900 800 2.700 2.100 700 643 24 507 33
+1|163.7|Đoạn từ ngã Tư Xuân Lôi Đường tỉnh lộ 306B, (nhà bà Lý Đễ) 4.000 2.400 900 2.900 2.000 800 2.000 1.500 700
+1|168.6|2 Đất khu dân cư hai bên đường Tỉnh Lộ 306B
+1|174.6|Đường tỉnh lộ 306B, (nhà bà Lý Đễ) Đến đê tả Sông Lô (phà then) 3.500 2.100 900 2.900 2.000 800 2.000 1.500 700
+1|185.1|3 Đất khu dân cư hai bên đường Tỉnh Lộ 307B 8.000 4.800 900 4.700 3.300 800 3.100 2.400 600
+1|196.0|Đoạn từ Trạm viễn thông Đến cổng ông thông thứ giáp thôn Yên Mỹ 2.900 1.740 900 1.700 1.300 700 1.200 900 500 722 24 196 8
+1|206.9|Đoạn từ Trường THCS Đức Bác Đến hết địa phận xã Sông Lô giáp xã Sơn Đông 2.500 1.500 900 1.400 1.000 700 900 700 500 193 19 183 29
+1|217.9|Đoạn Từ TL306- ông Cửu- Lan sinh- Cầu chui Cao tốc 2.500 1.500 900 1.000 800 700 700 600 500
+1|228.8|Đoạn Từ - ông Chỉ - Bà Lê - Dậu Thuý- Cầu chui Cao tốc 2.500 1.500 900 1.000 800 700 700 600 500
+1|239.7|Đoạn Từ cổng làng Yên Lương đi Hầu Tình 2.500 1.500 900 1.000 800 700 700 600 500
+1|250.6|Đê Tả Sông Lô- Bưu Điện Tứ Yên - Ông Lựu 2.500 1.500 900 1.000 800 700 700 600 500
+1|261.5|Xuyến Thuỷ - NVH thôn An Khang 2.500 1.500 900 1.000 800 700 700 600 500
+1|272.5|THCS- Cổng làng Yên Phú - Đê Tả Sông Lô 2.500 1.500 900 1.000 800 700 700 600 500
+1|283.4|Trụ sở Công an xã - Cổng Ông Ngân 2.500 1.500 900 1.000 800 700 700 600 500
+1|294.3|Trụ sở Công an xã - Cổng Ông Công - Tuấn Chín - Ông Huấn thứ 2.500 1.500 900 1.000 800 700 700 600 500
+1|305.2|Cổng làng Yên Phú -nhà ông Duy xã đội 2.500 1.500 900 1.000 800 700 700 600 500
+1|316.2|Trạm Y tế Tứ Yên- Hương huệ - đê tả Sông Lô 2.500 1.500 900 1.000 800 700 700 600 500
+1|327.1|Ông Hoàng Anh - Thôn Yên Mỹ - Dương Thọ 2.500 1.500 900 1.000 800 700 700 600 500
+1|336.7|Từ ngã 3 Ngân hàng Nông nghiệp Qua ngã tư gốc đa thôn Đồng Tâm đến cổng nghĩa trang
+1|340.6|4.900 2.940 900 2.900 2.000 900 2.000 1.500 700
+1|343.8|ba bậc
+1|349.6|4 Đường Trục xã Cổng nghĩa trang ba bậc đến đê tả Sông Lô và nhánh rẽ đi UBND xã Tứ Yên (cũ) đến đê tả
+1|356.0|3.500 2.100 900 2.900 2.000 900 2.000 1.500 700
+1|359.1|Sông Lô
+1|368.4|Từ cổng làng thôn An Khang đi Nghĩa trang 3 bậc 2.500 1.500 900 1.000 800 700 700 600 500
+1|377.0|Từ trường THCS Yên Thạch đi ngã ba ruộng mồ đoạn tiếp giáp với đường TTY tế và đoạn
+1|381.0|2.500 1.500 900 1.000 800 700 700 600 500
+1|384.1|nhà Nam Thành đi ông Tước
+1|393.0|Đường từ Cầu Đồng giáp địa phận xã Tam Sơn đi nhà bà Dung tiếp giáp tỉnh lộ 306 2.500 1.500 900 1.000 800 700 700 600 500
+1|403.9|Từ Nhà ông Nhưng đi nghĩa trang gò năng đến tiếp giáp xã Tam Sơn 2.500 1.500 900 1.000 800 700 700 600 500
+1|414.8|Từ nhà bà Nguyệt Quốc đi cống Dội tiếp giáp xã Tam Sơn 2.500 1.500 900 1.000 800 700 700 600 500
+1|425.0|Đoạn từ giáp địa phận xã Tiên Lữ - Tiến Bộ - Chiến Thắng - Quyết Thắng - Minh Tân đến
+1|429.1|khu TĐC đường Nút giao Văn Quán 2.500 1.500 900 1.000 800 700 700 600 500
+1|441.7|Đoạn từ ngã 3 thôn Quyết Thắng (cổng nhà ông Công Hải) - Yên Tĩnh đến ngã tư Cây Đa
+1|445.8|thôn Đồng Tâm 2.500 1.500 900 1.000 800 700 700 600 500
+1|460.7|Đoạn từ ngã 4 Kho Chùa thôn Thượng Yên - Yên Phú - Cầu Chui đến Giáp xã Sơn Đông 2.500 1.500 900 1.000 800 700 700 600 500
+1|472.1|Đoạn từ ngã 3 thôn Tiến Bộ - thôn Yên Thái - ngã 4 Kho Chùa thôn Thượng Yên - Ngã 3
+1|476.2|thôn Bằng Phú 2.500 1.500 900 1.000 800 700 700 600 500
+1|487.3|Đoạn từ ngã 3 thôn Hiệp Lực - NVH thôn Hiệp Lực - ngã 3 thôn Bằng Phú - Yên Bình - Cầu
+1|491.3|2.500 1.500 900 1.000 800 700 700 600 500
+1|494.4|vượt Cao Tốc
+1|503.4|Địa phận xã Yên Thạch cũ 5.900 3.500 1.000 3.500 2.500 700 2.400 1.800 500
+1|514.6|Đất đấu giá QSDĐ và đất giãn dân khu đồng Nhà Dâm, thôn Đồng Mặt cắt đường > 13,5m 8.000 6.200 4.200
+1|520.3|5
+1|523.9|Tâm Mặt cắt đường ≤ 13,5m 5.000 3.900 2.600
+1|537.6|Đất đấu giá QSDĐ và đất giãn dân khu đồng Nhà Môi, thôn Chiến Mặt cắt đường > 13,5m 10.400 6.200 4.200
+1|543.4|6
+1|547.0|Thắng Mặt cắt đường ≤ 13,5m 6.500 3.900 2.600
+1|565.4|555 Bảng giá đất xã Sông Lô
+2|37.3|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+2|40.9|STT Tên đường phố
+2|45.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số thửa Số tờ Số thửa Số tờ
+2|53.9|7 Khu tái định cư 500KV An Khang 2.600 1.600 1.000
+2|65.2|8 Khu tái định cư 500KV khu nhà Tiếng 8.000 5.600 3.900
+2|76.5|9 Khu tái định cư 500KV Vàng Bầu 6.800 4.800 3.400
+2|87.8|Khu tái định cư phục vụ KCN Sông Lô I, xã Sông Lô Khu vực Tiếp giáp TL 306 6.500 3.900 2.600
+2|93.4|11
+2|97.0|Đồng Thịnh các vị trí còn lại 3.900 2.300 1.600
+2|110.3|Khu tái định cư phục vụ KCN Sông Lô I, xã Sông Lô Khu vực Tứ Tiếp giáp đường trục xã 4.000 2.800 2.000
+2|116.0|11
+2|119.6|Yên các vị trí còn lại 2.800 2.000 1.400
+2|132.9|Khu tái định cư phục vụ KCN Sông Lô II, xã Sông Lô Khu vực Tiếp giáp đường trục xã 4.500 3.200 2.200
+2|138.5|12
+2|142.1|Yên Thạch các vị trí còn lại 3.000 2.100 1.500
+2|155.4|13 Khu tái định cư phục vụ KCN Sông Lô II, xã Sông Lô Khu vực Đồng Thịnh 9.000 3.900 2.600
+2|166.7|Tiếp giáp TL 307b 11.000 7.700 5.400
+2|172.4|14 Khu tái định cư Ngọc Me
+2|178.0|các vị trí còn lại 6.600 4.600 3.200
+2|189.3|Tiếp giáp đường trục xã 4.600 3.200 2.200
+2|194.9|15 Khu tái định cư phục Đường sắt Lào Cai- Hà Nội - Hải Phòng
+2|200.6|các vị trí còn lại 3.000 2.100 1.500
+2|211.9|Tiếp giáp đường 306 7.500 5.300 3.700
+2|217.5|16 Khu tái định cư phục Mở rộng Đường TL 306 đi Cầu VĨnh Phú
+2|223.1|các vị trí còn lại 4.800 3.400 2.400
+2|236.9|Từ giáp xã Sơn Đông Đến ngã ba cổng gỗ thôn Khoái Thượng 4.900 2.900 900 2.900 2.000 700 2.000 1.500 500
+2|244.3|Đất khu dân cư hai bên đường liên xã, Đất khu dân cư hai bên
+2|247.7|17 đường đê Sông Lô Từ ngã ba cổng gỗ thôn Khoái Thượng Đến bến cát Thế anh 5.500 3.300 900 2.900 2.000 700 2.000 1.500 500
+2|261.5|Từ bến cát Thế anh Đến giáp xã Tam Sơn 3.600 2.160 900 2.900 2.000 700 2.000 1.500 500
+2|272.3|19 Khu tái định cư đường cao tốc khu vực Đồng Thịnh cũ 2.600 1.800 1.300
+2|283.6|20 Đất khu tái định cư đường cao tốc khu vực Tứ Yên cũ 4.500 3.200 2.200
+2|294.9|Tiếp giáp TL 306 6.800 4.800 3.400
+2|300.5|20 Khu tái định cư đường cao tốc Nội Bài - Lào Cai (Khu Sầu Giang
+2|306.2|các vị trí còn lại 4.000 2.800 2.000
+2|317.5|Khu đất dịch vụ, giãn dân, đấu giá QSD đất khu vực Bãi Dưới, Lâm Các Lô từ A1-A25; B1-B5; C1-C10 6.500 3.900 2.600
+2|323.1|21
+2|326.7|Ngoài, Cầu Chu Các Lô từ A26-A43; B6-B37 5.200 3.100 2.100
+2|340.0|Các Lô từ A1-A9 11.100 6.700 4.400
+2|345.7|23 Khu đất đấu giá khu vực Chợ cũ
+2|351.3|Các Lô từ A10-A17 6.500 3.900 2.600
+2|362.6|Khu đất dịch vụ, đất giãn dân, đất đấu giá QSDĐ khu vực Đè Tiếp giáp đường trục xã 4.500 3.200 2.200
+2|368.2|24
+2|371.8|Ngang xã Đức Bác vị trí còn lại 3.000 2.100 1.500
+2|385.2|Tiếp giáp đường trục xã 4.500 3.200 2.200
+2|390.8|24 Khu đồng Ngọc Khánh, thôn Quyết Thắng,
+2|396.4|vị trí còn lại 3.000 2.100 1.500
+2|407.7|Tiếp giáp đường trục xã 4.500 3.200 2.200
+2|413.4|25 Khu đất Khu đồng Cửa Chùa Đồng
+2|419.0|vị trí còn lại 3.000 2.100 1.500
+2|430.3|Các khu đất đấu giá, giãn dân, tái đinh cư còn lại trên địa bàn xã Tiếp giáp đường trục xã 4.200 2.900 2.000
+2|436.0|26
+2|439.6|Sông Lô vị trí còn lại 2.800 2.000 1.400
+2|452.9|Khu đất dịch vụ, đất giãn dân, đất đấu giá QSD đất tại xã Tứ Yên, Tiếp giáp đường trục xã 4.500 3.200 2.200
+2|458.5|27
+2|462.1|huyện Sông Lô vị trí còn lại 3.000 2.100 1.500
+2|478.3|29 Đất dân cư 2 bên đường ĐH 53 Long Cương phà Then Từ đường tỉnh lộ 306 Long Cương Đường tỉnh lộ 306B, Đoạn nhà bà Lý Đễ 3.900 2.300 900 2.300 1.600 700 1.600 1.200 500
+2|491.8|Băng 1 giáp đường TL306B và Đường liên xã 4.500 3.200 2.200
+2|497.6|30 Khu tái định cư Ao Cả
+2|503.6|Các thửa đất còn lại 3.000 2.100 1.500
+2|515.5|31 Đường Trung tâm y tế Lập Thạch - Đê Sông Lô 4.200 2.520 900 2.100 1.800 1.400 1.300
+2|565.4|556 Bảng giá đất xã Sông Lô

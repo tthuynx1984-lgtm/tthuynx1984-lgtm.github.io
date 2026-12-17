@@ -1,0 +1,30 @@
+1|30.9|Phụ lục số 03
+1|44.3|BẢNG GIÁ ĐẤT SÔNG, NGÒI, KÊNH, RẠCH, SUỐI ĐỂ KHAI THÁC CÁT, SỎI TỈNH PHÚ THỌ
+1|58.1|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|82.4|ĐVT: 1.000 đồng/m²
+1|96.3|STT Tên sông, ngòi, kênh, rạch, suối Giá đất
+1|111.4|1 Sông Bứa 124
+1|128.7|2 Sông Chảy 182
+1|146.0|3 Sông Đà 111
+1|163.3|4 Sông Hồng 89
+1|180.6|5 Sông Lô 222
+1|197.9|6 Sông Dân 111
+1|215.2|7 Sông Mây 89
+1|232.4|8 Sông Cầu Bòn 89
+1|249.7|9 Sông Tranh 89
+1|267.0|10 Sông Phan 89
+1|284.3|11 Sông Ba Hanh 89
+1|301.6|12 Sông Cà Lồ 89
+1|318.9|13 Sông Phó Đáy 89
+1|336.1|14 Sông Bá Hạ 89
+1|353.4|15 Sông Bưởi 89
+1|370.7|16 Sông Bôi 89
+1|388.0|17 Sông Bùi 89
+1|405.3|18 Sông Lạng 89
+1|422.6|19 Sông Đập 89
+1|439.8|20 Sông Thanh Hà 89
+1|457.1|21 Sông Mã 89
+1|474.4|22 Ngòi Lao 55
+1|491.7|23 Ngòi Giành 55
+1|509.0|24 Các sông, ngòi, kênh, rạch, suối còn lại trên địa bàn tỉnh 50
+1|569.5|10 Bảng giá đất sông, ngòi, kênh, rạch, suối

@@ -1,0 +1,1231 @@
+1|53.2|ỦY BAN NHÂN DÂN CỘNG HÕA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|68.9|TỈNH PHÖ THỌ Độc lập - Tự do - Hạnh phúc
+1|101.7|Số: 41/2026/QĐ-UBND Phú Thọ, ngày 20 tháng 7 năm 2026
+1|133.0|QUYẾT ĐỊNH
+1|150.8|Ban hành Bộ tiêu chí xã nông thôn mới; Tiêu chí xã nông thôn mới hiện đại
+1|168.4|tỉnh Phú Thọ giai đoạn 2026-2030
+1|210.4|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|230.5|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15
+1|247.5|được sửa đổi, bổ sung bởi Luật số 87/2025/QH15;
+1|267.4|Căn cứ Nghị quyết số 257/2025/QH15 ngày 11 tháng 12 năm 2025 của
+1|284.5|Quốc hội phê duyệt chủ trương đầu tư Chương trình mục tiêu quốc gia xây dựng
+1|301.5|nông thôn mới, giảm nghèo bền vững và phát triển kinh tế - xã hội vùng đồng
+1|318.4|bào dân tộc thiểu số và miền núi giai đoạn 2026-2035;
+1|338.5|Căn cứ Nghị định số 78/2025/NĐ-CP ngày 01 tháng 4 năm 2025 của
+1|355.5|Chính phủ về quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn
+1|372.4|thi hành Luật Ban hành văn bản quy phạm pháp luật, được sửa đổi, bổ sung bởi
+1|389.5|Nghị định số 187/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ;
+1|409.5|Căn cứ Quyết định số 51/2025/QĐ-TTg ngày 29 tháng 12 năm 2025 của Thủ
+1|426.5|tướng Chính phủ ban hành Bộ tiêu chí quốc gia về nông thôn mới giai đoạn 2026-
+1|443.5|2030;
+1|463.5|Căn cứ Quyết định số 19/2026/QĐ-TTg ngày 28 tháng 4 năm 2026 của Thủ
+1|480.5|tướng Chính phủ quy định điều kiện, trình tự, thủ tục, hồ sơ xét, công nhận,
+1|497.5|công bố và thu hồi quyết định công nhận xã đạt chuẩn nông thôn mới, xã đạt
+1|514.5|nông thôn mới hiện đại và tỉnh, thành phố hoàn thành nhiệm vụ xây dựng nông
+1|531.5|thôn mới giai đoạn 2026-2030;
+1|551.5|Theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường;
+1|571.6|Ủy ban nhân dân ban hành Quyết định ban hành Bộ tiêu chí xã nông thôn mới;
+1|588.5|Tiêu chí xã nông thôn mới hiện đại tỉnh Phú Thọ giai đoạn 2026-2030.
+1|608.5|Điều 1. Ban hành kèm theo Quyết định này:
+1|628.6|1. Bộ tiêu chí xã nông thôn mới tỉnh Phú Thọ giai đoạn 2026-2030 tại
+1|645.5|Phụ lục I.
+1|665.5|2. Tiêu chí xã nông thôn mới hiện đại tỉnh Phú Thọ giai đoạn 2026-2030
+1|682.6|tại Phụ lục II.
+1|703.0|Điều 2. Phạm vi điều chỉnh và đối tượng áp dụng
+1|724.1|1. Phạm vi điều chỉnh
+1|745.1|Quyết định này quy định Bộ tiêu chí xã nông thôn mới; Tiêu chí xã nông
+1|762.0|thôn mới hiện đại tỉnh Phú Thọ giai đoạn 2026-2030. Bộ tiêu chí, tiêu chí ban
+2|53.6|hành kèm theo Quyết định này là căn cứ để đánh giá mức độ đạt các tiêu chí, nội
+2|70.6|dung tiêu chí; phục vụ công tác thẩm tra, thẩm định, xét công nhận và xem xét
+2|87.7|thu hồi quyết định công nhận xã đạt chuẩn nông thôn mới, xã đạt chuẩn nông
+2|104.6|thôn mới hiện đại theo Quyết định số 19/2026/QĐ-TTg ngày 28 tháng 4 năm
+2|121.7|2026 của Thủ tướng Chính phủ.
+2|142.7|2. Đối tượng áp dụng
+2|163.6|Quyết định này áp dụng đối với các sở, ban, ngành, đoàn thể tỉnh; Ủy ban
+2|180.7|nhân dân các xã; doanh nghiệp, hợp tác xã, cộng đồng dân cư và các cơ quan, tổ
+2|197.6|chức, cá nhân có liên quan trong quá trình triển khai thực hiện Bộ tiêu chí xã
+2|214.6|nông thôn mới; Tiêu chí xã nông thôn mới hiện đại tỉnh Phú Thọ giai đoạn
+2|231.8|2026-2030.
+2|252.8|Điều 3. Tổ chức thực hiện
+2|273.7|1. Các sở, ban, ngành, đoàn thể cấp tỉnh được giao phụ trách tiêu chí, nội
+2|290.6|dung tiêu chí theo phân công tại Phụ lục I, Phụ lục II kèm theo Quyết định này
+2|307.8|có trách nhiệm:
+2|328.6|a) Căn cứ hướng dẫn của bộ, cơ quan trung ương và điều kiện thực tế của
+2|345.7|địa phương để hướng dẫn chuyên môn; theo dõi, đánh giá, thẩm định các tiêu
+2|362.7|chí, nội dung tiêu chí thuộc lĩnh vực được phân công;
+2|383.6|b) Thường xuyên kiểm tra, đôn đốc, phối hợp với Ủy ban nhân dân các xã
+2|400.7|trong quá trình triển khai thực hiện. Các đoàn thể được phân công phối hợp có
+2|417.7|trách nhiệm tuyên truyền, vận động, giám sát và phối hợp thực hiện tiêu chí theo
+2|434.7|chức năng, nhiệm vụ.
+2|455.7|2. Sở Nông nghiệp và Môi trường
+2|476.6|a) Là cơ quan đầu mối, chủ trì hướng dẫn chung, theo dõi, đôn đốc, tổng
+2|493.7|hợp kết quả thực hiện Bộ tiêu chí xã nông thôn mới; Tiêu chí xã nông thôn mới
+2|510.7|hiện đại tỉnh Phú Thọ giai đoạn 2026-2030; phối hợp với các sở, ban, ngành,
+2|527.6|đơn vị liên quan xử lý khó khăn, vướng mắc trong quá trình tổ chức thực hiện.
+2|544.7|Định kỳ 6 tháng và hằng năm tổng hợp, báo cáo Ủy ban nhân dân tỉnh về kết
+2|561.9|quả thực hiện xây dựng nông thôn mới trên phạm vi toàn tỉnh.
+2|582.7|b) Tiếp nhận hồ sơ, tham mưu tổ chức thẩm định, trình công nhận xã đạt
+2|599.8|chuẩn nông thôn mới, xã đạt chuẩn nông thôn mới hiện đại theo quy định.
+2|620.7|c) Trong quá trình triển khai thực hiện, nếu có vấn đề phát sinh, chủ trì,
+2|637.7|phối hợp với các Sở, ban, ngành, đơn vị liên quan và các địa phương nghiên cứu,
+2|654.7|rà soát, tổng hợp báo cáo Ủy ban nhân dân tỉnh; trường hợp cần thiết, tham mưu
+2|671.7|Ủy ban nhân dân tỉnh sửa đổi, bổ sung Quyết định này đảm bảo theo trình tự, thủ
+2|688.8|tục quy định của Luật Ban hành văn bản quy phạm pháp luật.
+2|709.8|3. Ủy ban nhân dân các xã
+2|730.7|a) Căn cứ Bộ tiêu chí xã nông thôn mới; Tiêu chí xã nông thôn mới hiện
+2|747.8|đại tỉnh Phú Thọ giai đoạn 2026 - 2030 và hướng dẫn của các sở, ban, ngành,
+2|764.7|đơn vị liên quan, chủ động rà soát đánh giá mức độ đạt chuẩn các tiêu chí, nội
+3|53.6|dung tiêu chí; tổ chức triển khai thực hiện xây dựng nông thôn mới, nông thôn
+3|70.7|mới hiện đại trên địa bàn xã, đảm bảo thực chất, hiệu quả.
+3|91.6|b) Căn cứ điều kiện thực tế, đặc thù của địa phương, ban hành Kế hoạch
+3|108.7|thực hiện xây dựng nông thôn mới trên địa bàn xã và lộ trình về đích xã đạt
+3|125.6|chuẩn nông thôn mới, nông thôn mới hiện đại giai đoạn 2026 - 2030. Định kỳ 6
+3|142.6|tháng và hằng năm tổng hợp, báo cáo Ủy ban nhân dân tỉnh, cơ quan chủ trì về
+3|159.7|xây dựng nông thôn mới cấp tỉnh (Sở Nông nghiệp và Môi trường) kết quả thực
+3|176.7|hiện xây dựng nông thôn mới trên địa bàn xã.
+3|197.6|c) Chủ trì, phối hợp với Ủy ban Mặt trận Tổ quốc Việt Nam và các tổ
+3|214.6|chức chính trị - xã hội cùng cấp hàng năm tổ chức kiểm tra, đôn đốc việc thực
+3|231.7|hiện xây dựng nông thôn mới trên địa bàn. Định kỳ 6 tháng và hằng năm cập
+3|248.6|nhật, công khai báo cáo kết quả thực hiện xây dựng nông thôn mới trên địa bàn
+3|265.8|xã trên Cổng thông tin điện tử xã.
+3|286.8|Điều 4. Hiệu lực và trách nhiệm thi hành
+3|307.8|1. Quyết định này có hiệu lực thi hành từ ngày 01 tháng 8 năm 2026.
+3|328.6|2. Quyết định số 36/2022/QĐ-UBND ngày 07 tháng 10 năm 2022 của Ủy ban
+3|345.7|nhân dân tỉnh Vĩnh Phúc được sửa đổi, bổ sung tại Quyết định số 31/2024/QĐ-
+3|362.6|UBND ngày 12 tháng 6 năm 2024 quy định cụ thể một số tiêu chí, chỉ tiêu của Bộ
+3|379.6|tiêu chí quốc gia về xã nông thôn mới, xã nông thôn mới nâng cao, huyện nông
+3|396.7|thôn mới, huyện nông thôn mới nâng cao theo phân cấp tại Quyết định số 211/QĐ-
+3|413.6|TTg ngày 01/3/2024 của Thủ tướng Chính phủ để thực hiện trên địa bàn tỉnh Vĩnh
+3|430.8|Phúc hết hiệu lực kể từ ngày Quyết định này có hiệu lực thi hành.
+3|451.7|3. Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc Sở Nông nghiệp và
+3|468.7|Môi trường, Thủ trưởng sở, ban, ngành, đoàn thể cấp tỉnh, Chủ tịch Ủy ban nhân
+3|485.6|dân cấp xã và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết
+3|502.8|định này./.
+3|540.6|TM. ỦY BAN NHÂN DÂN
+3|556.7|KT. CHỦ TỊCH
+3|572.8|PHÓ CHỦ TỊCH
+3|610.3|Đinh Công Sứ
+4|41.4|Phụ lục I
+4|56.3|BỘ TIÊU CHÍ XÃ NÔNG THÔN MỚI TỈNH PHÖ THỌ GIAI ĐOẠN 2026 - 2030
+4|70.8|(Kèm theo Quyết định số 41/2026/QĐ-UBND ngày 20 tháng 7 năm 2026 của UBND tỉnh Phú Thọ)
+4|91.2|Phân công
+4|103.9|đơn vị chủ
+4|107.2|Yêu cầu đối với từng nhóm xã
+4|116.5|Tên Chỉ trì phụ Các quy định,
+4|121.4|Nội dung
+4|129.1|TT tiêu tiêu trách tiêu hướng dẫn
+4|135.4|tiêu chí
+4|141.8|chí chung chí, nội thực hiện
+4|151.8|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+4|167.2|chí
+4|192.0|1.1. Có quy hoạch
+4|204.8|chung xã hoặc quy
+4|217.4|hoạch đô thị được phê
+4|222.3|Có quy hoạch chung xã
+4|229.2|duyệt, được công bố Đạt Có quy hoạch chung xã
+4|236.2|hoặc quy hoạch đô thị
+4|242.7|công khai đúng thời hạn
+4|255.3|và ban hành kế hoạch
+4|268.0|thực hiện quy hoạch
+4|307.9|Có quy hoạch chi tiết cụ
+4|321.8|1.2. Có quy hoạch chi thể hóa quy hoạch chung Thông tư số
+4|328.7|Có quy hoạch chi tiết cụ thể hóa
+4|335.7|tiết xây dựng trung tâm đô thị hoặc quy hoạch phân 10/2026/TT-
+4|342.7|Quy Đạt quy hoạch chung xã được cấp Không quy định Sở Xây
+4|349.6|1 xã hoặc quy hoạch chi khu (nếu có) hoặc quy BXD ngày
+4|356.6|hoạch có thẩm quyền phê duyệt dựng
+4|362.3|tiết điểm dân cư mới hoạch chung xã được cấp 31/3/2026 của
+4|377.3|có thẩm quyền phê duyệt Bộ Xây dựng
+4|421.8|Có quy chế quản lý kiến
+4|435.7|trúc đô thị hoặc quy chế Có quy chế quản lý kiến trúc
+4|439.0|1.3. Có quy chế quản lý
+4|449.6|kiến trúc được phê quản lý kiến trúc điểm dân điểm dân cư nông thôn hoặc nội
+4|463.5|duyệt hoặc được tích Đạt cư nông thôn hoặc nội dung dung quy hoạch chung xã có Không quy định
+4|477.0|hợp trong quy hoạch quy hoạch chung xã có tích tích hợp Quy chế quản lý kiến
+4|489.6|chung xã hợp Quy chế quản lý kiến trúc điểm dân cư nông thôn
+4|505.3|trúc điểm dân cư nông thôn
+5|41.5|Phân công
+5|54.1|đơn vị chủ
+5|57.5|Yêu cầu đối với từng nhóm xã
+5|66.8|Tên Chỉ trì phụ Các quy định,
+5|71.8|Nội dung
+5|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+5|85.7|tiêu chí
+5|92.2|chí chung chí, nội thực hiện
+5|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+5|117.5|chí
+5|150.4|a) Bảo đảm kết nối giao a) Bảo đảm kết nối giao thông a) Bảo đảm kết nối giao
+5|164.3|thông tuân thủ quy định; tuân thủ quy định; thông tuân thủ quy định;
+5|181.2|b) Có 100% đường xã b) Có 100% đường xã được đầu b) Có 100% đường xã được
+5|195.2|được đầu tư xây dựng hoặc tư xây dựng hoặc nâng cấp cải đầu tư xây dựng hoặc nâng
+5|209.1|nâng cấp cải tạo đạt chuẩn tạo đạt chuẩn quy hoạch được cấp cải tạo đạt chuẩn quy
+5|223.0|quy hoạch được duyệt, phù duyệt; hoạch được duyệt;
+5|236.9|hợp với tốc độ đô thị hóa; c) Có 100% đường xã có cấp kỹ c) Có 100% đường xã có cấp
+5|253.8|2.1. Hệ thống đường c) Có 100% đường xã đạt thuật tối thiểu đạt cấp B theo kỹ thuật tối thiểu đạt cấp B
+5|267.6|giao thông nông thôn cấp kỹ thuật đường đô thị Tiêu chuẩn quốc gia Đường theo Tiêu chuẩn quốc gia
+5|280.4|trên địa bàn xã đảm bảo theo Tiêu chuẩn quốc gia giao thông nông thôn – Yêu cầu Đường giao thông nông thôn
+5|293.0|kết nối và được bảo trì Đường đô thị - Yêu cầu thiết kế; bảo đảm có đủ các – Yêu cầu thiết kế; Thông tư số
+5|305.7|Hạ tầng hằng năm; tỷ lệ đường
+5|309.5|thiết kế; công trình hạ tầng kỹ thuật cần d) Có tối thiểu 50% chiều 10/2026/TT-
+5|316.9|kinh xã đạt chuẩn theo quy Sở Xây
+5|323.3|2 Đạt d) Có tối thiểu 50% chiều thiết; dài đường xã được trồng cây BXD ngày
+5|330.8|tế - xã hoạch đạt 100%, tỷ lệ dựng
+5|337.7|dài đường xã được trồng d) Có tối thiểu 50% chiều dài xanh dọc tuyến đường; 31/3/2026 của
+5|343.6|hội km đường xã được
+5|351.7|trồng cây xanh dọc cây xanh dọc tuyến đường; đường xã được trồng cây xanh đ) Đường thôn, ngõ, xóm Bộ Xây dựng
+5|368.1|tuyến đường đạt ≥50%; đ) Có 100% đường thôn, dọc tuyến đường; được cứng hóa (bê tông hóa
+5|381.5|đường thôn, ngõ, xóm ngõ, xóm được cứng hóa đ) Có tối thiểu 90% đường hoặc nhựa hóa);
+5|394.1|được cứng hóa
+5|398.9|(bê tông hóa hoặc nhựa thôn, ngõ, xóm được cứng hóa e) Có 100% đường giao
+5|412.9|hóa); (bê tông hóa hoặc nhựa hóa); thông nông thôn trên địa bàn
+5|426.8|e) Có 100% đường giao e) Có 100% đường giao thông được tổ chức thực hiện công
+5|440.7|thông nông thôn trên địa nông thôn trên địa bàn được tổ tác bảo trì hằng năm theo
+5|454.6|bàn được tổ chức thực hiện chức thực hiện công tác bảo trì quy định.
+5|471.6|công tác bảo trì hằng năm theo quy định.
+5|485.5|theo quy định.
+6|41.5|Phân công
+6|54.1|đơn vị chủ
+6|57.5|Yêu cầu đối với từng nhóm xã
+6|66.8|Tên Chỉ trì phụ Các quy định,
+6|71.8|Nội dung
+6|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+6|85.7|tiêu chí
+6|92.2|chí chung chí, nội thực hiện
+6|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+6|117.5|chí
+6|130.4|a) Các công trình thủy lợi a) Các công trình thủy lợi do xã a) Các công trình thủy lợi do
+6|144.4|do xã quản lý được bảo trì quản lý được bảo trì hằng năm; xã quản lý được bảo trì hằng
+6|158.3|hằng năm; b) Diện tích đất b) Diện tích đất sản xuất nông năm; b) Diện tích đất sản
+6|172.2|sản xuất nông nghiệp được nghiệp được tưới và tiêu nước xuất nông nghiệp được tưới
+6|186.2|tưới và tiêu nước chủ động chủ động đạt tỷ lệ ≥80%; và tiêu nước chủ động phù
+6|190.7|2.2. Các công trình thủy
+6|200.1|đạt tỷ lệ ≥90%; c) Có áp dụng các biện pháp hợp với điều kiện địa hình,
+6|203.3|lợi do xã quản lý được
+6|214.0|bảo trì hằng năm, đảm c) Có áp dụng công nghệ tưới tiết kiệm đối với cây trồng thủy văn, tập quán canh tác
+6|227.9|bảo diện tích đất sản Đạt tiên tiến, phù hợp với phát chủ lực. Trong đó, tỷ lệ diện địa phương. Thông tư số
+6|241.2|xuất nông nghiệp được triển nông nghiệp đô thị. tích cây trồng chủ lực của địa 14/2026/TT-
+6|252.0|Hạ tầng tưới và tiêu nước chủ Trong đó, tỷ lệ diện tích phương (lúa, bưởi, cam, chè, Sở Nông BNNMT ngày
+6|264.6|kinh động nghiệp và
+6|269.7|cây trồng chủ lực của địa mía, rau) được tưới tiên tiến, 27/02/2026 của
+6|277.4|tế - xã Môi
+6|283.6|phương (lúa, bưởi, cam, tiết kiệm nước đạt 10%. Bộ Nông
+6|290.0|hội trường
+6|297.5|chè, mía, rau) được tưới nghiệp và Môi
+6|311.3|tiên tiến, tiết kiệm nước đạt trường
+6|325.3|15%.
+6|347.2|Đánh giá mức “Tốt” khi Đánh giá mức “Đạt” khi
+6|354.2|2.3. Đảm bảo yêu cầu Đánh giá mức “Khá” khi đảm
+6|361.1|đảm bảo tất cả các yêu cầu đảm bảo tất cả các yêu cầu
+6|368.1|chủ động về phòng, bảo tất cả các yêu cầu bắt buộc
+6|375.1|Đạt bắt buộc và kết quả chấm bắt buộc và kết quả chấm
+6|382.0|chống thiên tai theo và kết quả chấm điểm đạt từ 70
+6|388.9|điểm đạt từ 85 điểm trở điểm đạt từ 50 điểm đến
+6|394.7|phương châm 4 tại chỗ điểm đến dưới 85 điểm
+6|402.8|lên. dưới 70 điểm
+7|41.5|Phân công
+7|54.1|đơn vị chủ
+7|57.5|Yêu cầu đối với từng nhóm xã
+7|66.8|Tên Chỉ trì phụ Các quy định,
+7|71.8|Nội dung
+7|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+7|85.7|tiêu chí
+7|92.2|chí chung chí, nội thực hiện
+7|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+7|117.5|chí
+7|130.4|a) Có hệ thống điện đảm a) Có hệ thống điện đảm bảo
+7|144.4|bảo yêu cầu kỹ thuật, an a) Có hệ thống điện đảm bảo yêu cầu kỹ thuật, an toàn, tin
+7|158.3|toàn, tin cậy của ngành yêu cầu kỹ thuật, an toàn, tin cậy của ngành điện. Có hệ
+7|172.2|điện. Có hệ thống dây dẫn cậy của ngành điện. Có hệ thống dây dẫn sau công tơ
+7|179.2|Thông tư số
+7|186.2|sau công tơ về hộ gia đình, thống dây dẫn sau công tơ về hộ về hộ gia đình, hệ thống
+7|189.4|2.4. Tỷ lệ hộ có đăng ký
+7|193.1|17/2026/TT-
+7|200.1|trực tiếp và được sử hệ thống bảng điện và sau gia đình, hệ thống bảng điện và bảng điện và sau bảng điện Sở Công
+7|207.0|BCT ngày
+7|214.0|dụng điện sinh hoạt, sản ≥98% bảng điện của hộ sử dụng sau bảng điện của hộ sử dụng của hộ sử dụng điện đảm Thương
+7|221.0|31/3/2026
+7|227.4|xuất đảm bảo an toàn, điện đảm bảo an toàn; điện đảm bảo an toàn; bảo an toàn;
+7|234.9|của Bộ Công
+7|240.0|tin cậy và ổn định b) Đạt tỷ lệ hộ có đăng ký b) Đạt tỷ lệ hộ có đăng ký trực b) Đạt tỷ lệ hộ có đăng ký
+7|248.8|Thương
+7|255.8|trực tiếp và được sử dụng tiếp và được sử dụng điện sinh trực tiếp và được sử dụng
+7|269.7|điện sinh hoạt, sản xuất hoạt, sản xuất đảm bảo an toàn, điện sinh hoạt, sản xuất đảm
+7|283.6|đảm bảo an toàn, tin cậy và tin cậy và ổn định đạt ≥ 99%. bảo an toàn, tin cậy và ổn
+7|297.5|ổn định đạt ≥ 99%. định đạt ≥ 98%.
+8|41.5|Phân công
+8|54.1|đơn vị chủ
+8|57.5|Yêu cầu đối với từng nhóm xã
+8|66.8|Tên Chỉ trì phụ Các quy định,
+8|71.8|Nội dung
+8|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+8|85.7|tiêu chí
+8|92.2|chí chung chí, nội thực hiện
+8|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+8|117.5|chí
+8|130.4|Được công nhận đạt tiêu Được công nhận đạt tiêu chí khi Được công nhận đạt tiêu chí
+8|143.3|chí khi đáp ứng một trong đáp ứng một trong các yêu cầu khi đáp ứng một trong các
+8|155.9|các yêu cầu sau: sau: yêu cầu sau:
+8|168.5|a) Có chợ đạt tiêu chí quy định
+8|172.4|a) Có chợ đạt chuẩn chợ a) Có chợ đạt tiêu chí quy
+8|181.2|tại Mục 1, Phụ lục II và đáp
+8|185.0|kinh doanh thực phẩm theo định tại Mục 1 Phụ lục II
+8|193.8|ứng các Yêu cầu chung theo
+8|197.7|TCVN 11856:2017 đáp kèm theo Thông tư số
+8|206.6|tiêu chuẩn đánh giá chợ kinh
+8|210.3|ứng các yêu cầu quy định 17/2026/TT-BCT;
+8|219.2|doanh thực phẩm quy định tại
+8|223.0|tại Mục 3 Phụ lục II kèm b) Có một trong các loại hình
+8|231.8|Mục 4, Phụ lục II kèm theo Thông tư số
+8|235.6|theo Thông tư số cơ sở bán lẻ khác phù hợp
+8|244.5|17/2026/TT-BCT; Thông tư số 17/2026/TT-BCT; quy định tại Mục 2 Phụ lục II 17/2026/TT-
+8|257.1|2.5. Cơ sở hạ tầng b) Có siêu thị hạng 3, kinh b) Có chợ đạt tiêu chí quy định kèm theo Thông tư số Sở Công BCT ngày
+8|267.4|Đạt tại Mục 1, Phụ lục II và chợ có
+8|273.5|thương mại nông thôn doanh tổng hợp trở lên 17/2026/TT-BCT. Thương 31/3/2026
+8|282.4|ít nhất 01 (một) khu vực kinh
+8|286.3|theo quy định tại khoản a của Bộ Công
+8|295.0|Hạ tầng Mục 2 Phụ lục II kèm theo doanh đáp ứng Yêu cầu đối với Thương
+8|307.7|kinh Thông tư số 17/2026/TT- cơ sở kinh doanh thực phẩm tại
+8|320.3|tế - xã BCT. chợ quy định tại Mục 5, Phụ lục
+8|333.1|hội II kèm theo Thông tư số
+8|345.7|17/2026/TT-BCT.
+8|358.1|c) Có siêu thị mini trở lên theo
+8|372.1|quy định tại khoản b, Mục 2
+8|386.0|Phụ lục II kèm theo Thông tư
+8|399.9|số 17/2026/TT-BCT.
+8|424.9|Hướng dẫn số
+8|435.1|2.6. Có hạ tầng viễn
+8|438.8|3781/HD-
+8|447.7|thông đảm bảo phủ Sở Khoa
+8|452.7|BKHCN ngày
+8|459.7|sóng, internet đến 100% Đạt Đạt Đạt Đạt học và
+8|466.6|01/6/2026 của
+8|473.0|khu dân cư nông thôn, Công nghệ
+8|480.6|Bộ Khoa học và
+8|485.7|vùng sản xuất
+8|494.4|Công nghệ
+9|41.5|Phân công
+9|54.1|đơn vị chủ
+9|57.5|Yêu cầu đối với từng nhóm xã
+9|66.8|Tên Chỉ trì phụ Các quy định,
+9|71.8|Nội dung
+9|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+9|85.7|tiêu chí
+9|92.2|chí chung chí, nội thực hiện
+9|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+9|117.5|chí
+9|132.0|Thông tư số
+9|135.2|Bình
+9|145.9|3.1. Tốc độ tăng thu quân từ 52/2026/TT-
+9|154.2|Thống kê
+9|159.8|nhập bình quân đầu 9,5- ≥9,5 %/năm ≥9,5 %/năm ≥9,5 %/năm BTC ngày
+9|166.9|tỉnh
+9|173.2|người 12%/ 14/5/2026 của
+9|185.9|năm Bộ Tài chính
+9|203.8|a) Có ít nhất 01 vùng
+9|217.7|nguyên liệu tập trung đối
+9|231.6|Phát với cây trồng hoặc vật nuôi
+9|245.6|triển chủ lực của xã; trường hợp
+9|252.5|Thông tư số
+9|257.1|3 kinh tế 3.2. Vùng nguyên liệu xã không có cây trồng, vật
+9|266.4|14/2026/TT-
+9|269.8|nông tập trung đối với cây nuôi chủ lực hoặc có tỷ a) Có ít nhất 01 vùng nguyên Sở Nông
+9|280.4|thôn trồng, vật nuôi chủ lực a) Có ít nhất 01 vùng nguyên BNNMT ngày
+9|287.3|trọng nông nghiệp ≤10% liệu tập trung đối với cây nghiệp và
+9|294.3|của xã được chứng Đạt liệu tập trung đối với cây trồng 27/02/2026 của
+9|301.3|theo số liệu thống kê, kế trồng hoặc vật nuôi chủ lực Môi
+9|307.7|nhận chất lượng, gắn hoặc vật nuôi chủ lực của xã; Bộ Nông
+9|314.0|hoạch phát triển kinh tế - xã của xã; trường
+9|320.3|với chế biến và tiêu thụ nghiệp và Môi
+9|329.1|hội hoặc tài liệu được cơ
+9|333.1|sản phẩm trường
+9|343.0|quan có thẩm quyền xác
+9|356.9|nhận tại thời điểm đánh giá
+9|370.9|thì không xem xét đánh giá
+9|384.8|nội dung tại tiêu chí 3.2;
+10|41.5|Phân công
+10|54.1|đơn vị chủ
+10|57.5|Yêu cầu đối với từng nhóm xã
+10|66.8|Tên Chỉ trì phụ Các quy định,
+10|71.8|Nội dung
+10|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+10|85.7|tiêu chí
+10|92.2|chí chung chí, nội thực hiện
+10|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+10|117.5|chí
+10|130.4|b) Có ít nhất 30% diện tích hoặc sản lượng vùng nguyên liệu được chứng nhận chất lượng
+10|144.4|hợp lệ (VietGAP, hữu cơ, HACCP, ISO 22000, chứng nhận sản phẩm an toàn…);
+10|158.3|c) Có liên kết chế biến và tiêu thụ ổn định theo chuỗi giá trị, được xác minh bằng hợp đồng,
+10|172.2|thỏa thuận hoặc biên bản ghi nhớ đã thực hiện trên thực tế; trong đó, sản phẩm từ vùng
+10|186.2|nguyên liệu được tổ chức tiêu thụ thông qua hợp tác xã (sau đây viết tắt là HTX), doanh
+10|200.1|nghiệp hoặc cơ sở sơ chế, chế biến gắn với thị trường đầu ra, hoặc có cơ sở sơ chế, chế biến
+10|214.0|tham gia chuỗi, có hoạt động thu mua, sơ chế hoặc chế biến sản phẩm từ vùng nguyên liệu
+10|227.9|và gắn với tiêu thụ sản phẩm trên thị trường. Thời gian liên kết đảm bảo ổn định là: tối
+10|241.8|thiểu 05 năm trở lên đối với sản phẩm nông nghiệp có chu kỳ nuôi, trồng, khai thác từ 01
+10|255.8|năm trở lên; tối thiểu 03 năm đối với sản phẩm nông nghiệp có chu kỳ nuôi, trồng, khai
+10|269.7|thác dưới 01 năm;
+10|283.6|d) Có hồ sơ quản lý vùng nguyên liệu do UBND xã lưu giữ, cập nhật dữ liệu số (bản đồ
+10|297.5|vùng, danh sách hộ, chứng nhận, hợp đồng) trên hệ thống quản lý của ngành nông nghiệp
+10|311.3|và môi trường hoặc theo hướng dẫn của cơ quan cấp tỉnh.
+10|349.0|Thông tư số
+10|356.0|Có ≥03 mô hình nông Có ≥01 mô hình nông
+10|359.8|3.3. Có mô hình nông Có ≥02 mô hình nông nghiệp 14/2026/TT-
+10|366.2|Phát
+10|369.8|nghiệp ứng dụng công nghiệp ứng dụng công nghiệp ứng dụng công nghệ Sở Nông
+10|376.7|triển ứng dụng công nghệ cao hiệu BNNMT ngày
+10|383.7|nghệ cao hoặc mô hình ≥01 mô nghệ cao hiệu quả hoặc cao hiệu quả hoặc ≥01 mô nghiệp và
+10|390.7|kinh tế quả hoặc ≥01 mô hình kinh tế 27/02/2026 của
+10|397.6|kinh tế xanh hoặc mô hình ≥01 mô hình kinh tế xanh hình kinh tế xanh hoặc ≥01 Môi
+10|404.1|nông xanh hoặc ≥01 mô hình kinh tế Bộ Nông
+10|410.5|hình kinh tế tuần hoàn hoặc ≥01 mô hình kinh tế mô hình kinh tế tuần hoàn trường
+10|416.7|thôn tuần hoàn hiệu quả nghiệp và Môi
+10|423.1|hiệu quả tuần hoàn hiệu quả hiệu quả
+10|432.4|trường
+11|41.5|Phân công
+11|54.1|đơn vị chủ
+11|57.5|Yêu cầu đối với từng nhóm xã
+11|66.8|Tên Chỉ trì phụ Các quy định,
+11|71.8|Nội dung
+11|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+11|85.7|tiêu chí
+11|92.2|chí chung chí, nội thực hiện
+11|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+11|117.5|chí
+11|146.6|a) Có kế hoạch phát triển sản
+11|160.6|phẩm OCOP giai đoạn 2026-
+11|174.5|2030;
+11|188.4|a) Có kế hoạch phát triển sản phẩm OCOP giai đoạn 2026 - b) Có sản phẩm OCOP được
+11|202.4|2030; công nhận đạt 3 sao trở lên
+11|214.1|3.4. Có kế hoạch và b) Có ít nhất 01 sản phẩm OCOP 4 sao trở lên còn thời hạn, còn thời hạn;
+11|226.7|thực hiện hiệu quả kế
+11|230.2|hoặc có ít nhất 02 sản phẩm OCOP 3 sao còn thời hạn và có c) Tỷ lệ chủ thể là các HTX,
+11|239.3|hoạch phát triển sản
+11|244.1|lộ trình cụ thể trong kế hoạch để phát triển ít nhất 01 sản doanh nghiệp nhỏ và vừa; tỷ
+11|251.8|phẩm OCOP gắn với Đạt
+11|257.9|phẩm OCOP 4 sao trở lên; lệ phụ nữ, đồng bào dân tộc
+11|264.6|đặc trưng, thế mạnh của
+11|271.8|c) Tỷ lệ chủ thể là các HTX, doanh nghiệp nhỏ và vừa; tỷ lệ thiểu số, người khuyết tật
+11|277.4|địa phương
+11|285.8|phụ nữ, đồng bào dân tộc thiểu số, người khuyết tật (nếu có) (nếu có) điều hành hoạt
+11|299.7|điều hành hoạt động sản xuất, kinh doanh duy trì bằng kết động sản xuất, kinh doanh
+11|313.6|quả ở thời điểm ngày 31 tháng 12 của năm trước liền kề năm duy trì tối thiểu bằng kết quả
+11|327.5|đánh giá. ở thời điểm ngày 31 tháng
+11|341.5|12 của năm trước liền kề
+11|355.4|năm đánh giá.
+11|391.9|3.5. Các mô hình du a) 100% điểm du lịch nông Thông tư số
+11|404.6|Phát lịch nông thôn (nếu có) a) 100% điểm du lịch nông thôn trên địa bàn xã được công thôn trên địa bàn xã được 14/2026/TT-
+11|417.2|triển trong quy hoạch chung nhận là điểm du lịch hoặc là điểm du lịch cộng đồng hoặc công nhận là điểm du lịch Sở Nông BNNMT ngày
+11|429.9|xã được đầu tư hạ tầng nghiệp và
+11|433.6|kinh tế Đạt được công nhận là sản phẩm OCOP; hoặc là điểm du lịch cộng 27/02/2026 của
+11|442.5|đồng bộ kết nối và hoạt Môi
+11|448.9|nông b) Có sự tăng trưởng về quy mô lượng khách du lịch hằng đồng hoặc được công nhận Bộ Nông
+11|455.1|động hiệu quả gắn với trường
+11|461.5|thôn đặc trưng của địa năm (trong 02 năm trước liền kề năm đánh giá). là sản phẩm OCOP. Trong nghiệp và Môi
+11|477.2|phương đó, ít nhất 01 điểm du lịch trường
+12|41.5|Phân công
+12|54.1|đơn vị chủ
+12|57.5|Yêu cầu đối với từng nhóm xã
+12|66.8|Tên Chỉ trì phụ Các quy định,
+12|71.8|Nội dung
+12|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+12|85.7|tiêu chí
+12|92.2|chí chung chí, nội thực hiện
+12|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+12|117.5|chí
+12|130.4|đặc trưng, thể hiện bản sắc
+12|144.4|độc đáo của xã được công
+12|158.3|nhận sản phẩm OCOP;
+12|175.8|b) Có sự tăng trưởng về quy
+12|189.8|mô lượng khách du lịch hằng
+12|203.7|năm (trong 02 năm trước liền
+12|217.6|kề năm đánh giá).
+12|251.9|Thông tư
+12|265.8|52/2026/TT-
+12|272.8|3.6. Xã có hợp tác xã Có ≥01 hợp tác xã đạt các Có ≥01 hợp tác xã đạt các yêu Có ≥01 hợp tác xã đạt các Sở Tài
+12|279.8|Đạt BTC ngày
+12|286.7|hoạt động hiệu quả yêu cầu theo quy định cầu theo quy định yêu cầu theo quy định chính
+12|293.7|14/5/2026 của
+12|307.6|Bộ Tài chính
+12|347.2|Thông tư số
+12|361.1|14/2026/TT-
+12|368.1|Có ≥01 tổ khuyến nông cộng Sở Nông
+12|375.1|3.7. Có tổ khuyến nông Có ≥01 tổ khuyến nông cộng BNNMT ngày
+12|382.0|đồng được chấm điểm đánh nghiệp và
+12|389.0|cộng đồng hoạt động ≥01 Không quy định đồng được chấm điểm đánh giá 27/02/2026 của
+12|395.9|giá hiệu quả hoạt động đạt Môi
+12|402.4|hiệu quả hiệu quả hoạt động đạt ≥70 điểm Bộ Nông
+12|408.7|≥60 điểm trường
+12|416.8|nghiệp và Môi
+12|430.8|trường
+12|462.0|Hướng dẫn số
+12|472.2|Phát
+12|475.9|286-HD/
+12|484.8|triển 3.8. Tỷ lệ hộ nông dân
+12|489.8|Hội nông HNDTW ngày
+12|496.8|kinh tế sản xuất, kinh doanh ≥40% ≥60% ≥50% ≥40%
+12|503.7|dân tỉnh 24/3/2026 của
+12|510.1|nông giỏi theo quy định
+12|517.5|Hội nông dân
+12|522.8|thôn
+12|531.5|Trung ương
+13|41.5|Phân công
+13|54.1|đơn vị chủ
+13|57.5|Yêu cầu đối với từng nhóm xã
+13|66.8|Tên Chỉ trì phụ Các quy định,
+13|71.8|Nội dung
+13|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+13|85.7|tiêu chí
+13|92.2|chí chung chí, nội thực hiện
+13|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+13|117.5|chí
+13|142.9|Thông tư
+13|146.3|3.9. Có hoạt động phát
+13|152.5|Sở Tài
+13|156.8|triển kinh tế tư nhân trên 52/2026/TT-
+13|165.2|chính; Bảo
+13|170.8|địa bàn gắn với tạo việc Đạt Đạt Đạt Đạt BTC ngày
+13|177.9|hiểm xã
+13|184.2|làm, thu nhập cho người 14/5/2026 của
+13|190.6|hội tỉnh
+13|196.8|lao động địa phương Bộ Tài chính
+13|225.8|Thông tư
+13|239.7|52/2026/TT-
+13|253.6|BTC ngày
+13|267.5|14/5/2026 của
+13|274.6|Ban quản
+13|281.0|3.10. Có khu công Bộ Tài chính;
+13|287.3|lý các Khu
+13|293.6|nghiệp hoặc cụm công Thông tư số
+13|299.9|công
+13|306.3|nghiệp hoặc làng nghề 17/2026/TT-
+13|312.5|nghiệp
+13|318.9|được công nhận hoặc
+13|323.2|tỉnh, Sở BCT ngày
+13|331.5|khu vực sản xuất dịch
+13|337.1|≥01 ≥01 ≥01 ≥01 Công 31/3/2026
+13|344.2|vụ quy mô phù hợp
+13|350.6|Thương, của Bộ Công
+13|356.8|được quy hoạch, đầu tư
+13|363.2|Sở Nông Thương; Thông
+13|369.5|xây dựng đảm bảo đáp
+13|375.8|nghiệp và
+13|378.9|tư số
+13|382.1|ứng các quy định của
+13|388.5|Môi
+13|392.8|pháp luật 14/2026/TT-
+13|401.1|trường
+13|406.8|BNNMT ngày
+13|420.7|27/02/2026 của
+13|434.6|Bộ Nông nghiệp
+13|448.5|và Môi trường
+13|463.2|Văn bản số
+13|473.4|Đào tạo
+13|477.1|2558/BNV-
+13|486.0|nguồn 4.1. Tỷ lệ lao động qua
+13|491.0|CTTN&
+13|498.0|4 nhân lực đào tạo có bằng cấp, ≥27% ≥40% ≥35% ≥27% Sở Nội vụ
+13|504.9|BĐG ngày
+13|511.3|nông chứng chỉ
+13|518.7|20/3/2026 của
+13|524.0|thôn
+13|532.7|Bộ Nội vụ
+14|41.5|Phân công
+14|54.1|đơn vị chủ
+14|57.5|Yêu cầu đối với từng nhóm xã
+14|66.8|Tên Chỉ trì phụ Các quy định,
+14|71.8|Nội dung
+14|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+14|85.7|tiêu chí
+14|92.2|chí chung chí, nội thực hiện
+14|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+14|117.5|chí
+14|132.7|Thông tư số
+14|146.6|4.2. Tỷ lệ người trong 42/2026/TT-
+14|155.6|Sở Giáo
+14|160.6|độ tuổi theo học các BGDĐT ngày
+14|167.6|Đạt 60% 50% 40% dục và Đào
+14|174.5|trình độ sau trung học 29/5/2026
+14|180.9|tạo
+14|187.2|phổ thông Của Bộ Giáo
+14|202.4|dục và Đào tạo
+14|224.7|a) Tỷ lệ thôn đạt danh hiệu a) Tỷ lệ thôn đạt danh hiệu văn a) Tỷ lệ thôn đạt danh hiệu
+14|238.6|văn hóa đạt 85%; hóa đạt 80%; văn hóa đạt 75%;
+14|258.8|b) Cộng đồng, chủ sở hữu di sản văn hóa trên địa bàn (nếu có) được tập huấn, bồi dưỡng,
+14|272.7|nâng cao kiến thức trong việc bảo tồn và phát huy giá trị di sản: Tổ chức trực tiếp hoặc cử
+14|286.6|tham gia các lớp tập huấn do cấp có thẩm quyền tổ chức ít nhất 01 lớp/năm;
+14|300.5|c) Di sản văn hóa phi vật thể của địa phương (nếu có): Có hoạt động thực hành, truyền dạy
+14|308.0|Hướng dẫn số
+14|314.5|trong gia đình và tổ chức truyền dạy trong cộng đồng với sự tham gia của Nghệ nhân nhân
+14|321.9|1984/HD-
+14|325.3|Văn
+14|328.4|dân, Nghệ nhân ưu tú, nghệ nhân, người thực hành và cộng đồng chủ thể di sản ít nhất 01
+14|331.5|Sở Văn
+14|335.8|hóa, BVHTTDL
+14|342.3|5.1. Xã đạt tiêu chí về lần/năm; hóa, Thể
+14|349.7|5 Giáo Đạt ngày 14/4/2026
+14|356.8|phát triển văn hóa thao và Du
+14|362.9|dục, Y d) Hoạt động quản lý về d) Hoạt động quản lý về văn d) Hoạt động quản lý về văn của Bộ Văn hóa,
+14|369.4|lịch
+14|375.8|tế văn hóa, nghệ thuật của hóa, nghệ thuật của UBND cấp hóa, nghệ thuật của UBND Thể thao và Du
+14|390.8|UBND cấp xã được tin học xã được tin học hóa, chuyển đổi cấp xã được tin học hóa, lịch
+14|404.7|hóa, chuyển đổi số: Văn số: Văn bản được xử lý trên chuyển đổi số: Văn bản
+14|418.6|bản được xử lý trên môi môi trường mạng; tuyên truyền được xử lý trên môi trường
+14|432.6|trường mạng; tuyên truyền qua nền tảng số; số hóa dữ liệu mạng; tuyên truyền qua nền
+14|446.5|qua nền tảng số; số hóa dữ quản lý; ứng dụng mã QR; báo tảng số; báo cáo định kỳ số.
+14|460.4|liệu quản lý; ứng dụng mã cáo định kỳ số.
+14|474.3|QR; báo cáo định kỳ số.
+15|41.5|Phân công
+15|54.1|đơn vị chủ
+15|57.5|Yêu cầu đối với từng nhóm xã
+15|66.8|Tên Chỉ trì phụ Các quy định,
+15|71.8|Nội dung
+15|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+15|85.7|tiêu chí
+15|92.2|chí chung chí, nội thực hiện
+15|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+15|117.5|chí
+15|130.4|a) Tỉ lệ trường học các cấp a) Tỉ lệ trường học các cấp
+15|144.4|(mầm non, tiểu học, trung (mầm non, tiểu học, trung
+15|151.3|a) Tỉ lệ trường học các cấp
+15|158.3|học cơ sở hoặc trường phổ học cơ sở hoặc trường phổ
+15|165.2|(mầm non, tiểu học, trung học
+15|172.2|thông có nhiều cấp học có thông có nhiều cấp học có
+15|179.2|cơ sở hoặc trường phổ thông có
+15|186.2|cấp học cao nhất là trung cấp học cao nhất là trung học
+15|193.1|nhiều cấp học có cấp học cao
+15|200.1|học cơ sở) đạt chuẩn quốc cơ sở) đạt chuẩn quốc gia đạt
+15|207.0|nhất là trung học cơ sở) đạt
+15|214.0|gia đạt 90%; 70%;
+15|221.0|chuẩn quốc gia đạt 80%;
+15|227.9|b) Tỉ lệ người trong độ tuổi b) Tỉ lệ người trong độ tuổi
+15|234.9|b) Tỉ lệ người trong độ tuổi Thông tư số
+15|241.8|hoàn thành cấp trung học hoàn thành cấp trung học
+15|248.8|hoàn thành cấp trung học phổ 42/2026/TT-
+15|255.8|phổ thông và tương đương phổ thông và tương đương Sở Giáo
+15|262.7|5.2. Xã đạt tiêu chí về thông và tương đương đạt 85%; BGDĐT ngày
+15|268.2|Văn Đạt đạt 90%; đạt 80%; dục và Đào
+15|276.6|phát triển giáo dục c) Tỉ lệ học sinh hoàn thành 29/5/2026
+15|280.8|hóa, c) Tỉ lệ học sinh hoàn c) Tỉ lệ học sinh hoàn thành tạo
+15|290.6|Giáo trung học cơ sở được tiếp tục của Bộ Giáo
+15|297.5|thành trung học cơ sở được trung học cơ sở được tiếp
+15|304.5|dục, Y học trung học phổ thông và các dục và Đào tạo
+15|311.3|tiếp tục học trung học phổ tục học trung học phổ thông
+15|318.3|tế trình độ khác đạt 85%;
+15|325.3|thông và các trình độ khác và các trình độ khác đạt
+15|339.2|đạt 90%; 80%;
+15|361.1|d) Đảm bảo đạt các nội dung: Đạt chuẩn phổ cập giáo dục mầm non cho trẻ em từ 3 đến 5
+15|375.1|tuổi; Duy trì, nâng cao chất lượng đạt chuẩn phổ cập giáo dục mầm non cho trẻ em từ 5 đến
+15|388.9|6 tuổi; Giáo dục bắt buộc hết trung học cơ sở; Có trung tâm học tập cộng đồng và được
+15|402.8|nâng cấp thành trung tâm học tập số; Đạt chuẩn xóa mù chữ mức độ 2.
+15|426.0|Quyết định số
+15|434.4|5.3. Xã đạt tiêu chí
+15|439.9|Đạt Đạt Đạt Đạt Sở Y tế 1102/QĐ/BYT
+15|447.0|quốc gia về y tế
+15|453.8|ngày 21/4/2026
+16|41.5|Phân công
+16|54.1|đơn vị chủ
+16|57.5|Yêu cầu đối với từng nhóm xã
+16|66.8|Tên Chỉ trì phụ Các quy định,
+16|71.8|Nội dung
+16|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+16|85.7|tiêu chí
+16|92.2|chí chung chí, nội thực hiện
+16|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+16|117.5|chí
+16|130.4|của Bộ Y tế
+16|136.6|5.4. Trạm y tế xã theo
+16|149.3|mô hình đơn vị sự
+16|161.9|nghiệp công lập, bảo
+16|174.5|đảm cung ứng dịch vụ
+16|187.2|cơ bản, thiết yếu về Đạt Đạt Đạt Đạt
+16|199.8|phòng bệnh, chăm sóc
+16|212.6|sức khỏe ban đầu, khám
+16|225.2|bệnh, chữa bệnh và các
+16|237.8|dịch vụ chăm sóc xã hội
+16|273.4|Thông tư số
+16|287.3|14/2026/TT-
+16|296.9|Sở Nông
+16|301.3|BNNMT ngày
+16|309.5|6.1. Tỷ lệ nghèo đa nghiệp và
+16|315.2|≤2% ≤2% ≤5% ≤13% 27/02/2026 của
+16|322.3|chiều Môi
+16|329.1|Bộ Nông
+16|334.9|trường
+16|343.0|nghiệp và Môi
+16|350.9|Giảm
+16|356.9|trường
+16|363.5|nghèo
+16|376.1|6 và An
+16|388.9|sinh xã
+16|401.5|hội
+16|413.0|Thông tư số
+16|426.9|10/2026/TT-
+16|435.2|6.2. Tỷ lệ hộ có nhà ở Sở Xây
+16|440.8|≥75% ≥95% ≥85% ≥75% BXD ngày
+16|447.9|kiên cố dựng
+16|454.8|31/3/2026 của
+16|468.7|Bộ Xây dựng
+17|41.5|Phân công
+17|54.1|đơn vị chủ
+17|57.5|Yêu cầu đối với từng nhóm xã
+17|66.8|Tên Chỉ trì phụ Các quy định,
+17|71.8|Nội dung
+17|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+17|85.7|tiêu chí
+17|92.2|chí chung chí, nội thực hiện
+17|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+17|117.5|chí
+17|159.5|Có tỷ lệ hộ được sử dụng Thông tư số
+17|166.4|Có tỷ lệ hộ được sử dụng nước
+17|173.4|nước sạch theo quy chuẩn 14/2026/TT-
+17|180.4|sạch theo quy chuẩn đạt ≥70%, Sở Nông
+17|187.4|6.3. Tỷ lệ hộ được sử đạt ≥80%, trong đó, tỷ lệ Có tỷ lệ hộ được sử dụng BNNMT ngày
+17|194.3|trong đó, tỷ lệ hộ được sử dụng nghiệp và
+17|201.3|dụng nước sạch theo Đạt hộ được sử dụng nước sạch nước sạch theo quy chuẩn 27/02/2026 của
+17|208.2|nước sạch theo quy chuẩn từ Môi
+17|214.7|quy chuẩn theo quy chuẩn từ công đạt ≥40%. Bộ Nông
+17|221.1|công trình cấp nước tập trung trường
+17|229.1|trình cấp nước tập trung nghiệp và Môi
+17|236.1|đạt ≥5%.
+17|243.0|đạt ≥10%. trường
+18|41.5|Phân công
+18|54.1|đơn vị chủ
+18|57.5|Yêu cầu đối với từng nhóm xã
+18|66.8|Tên Chỉ trì phụ Các quy định,
+18|71.8|Nội dung
+18|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+18|85.7|tiêu chí
+18|92.2|chí chung chí, nội thực hiện
+18|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+18|117.5|chí
+18|130.4|1. Tỷ lệ hộ đạt tiêu chuẩn
+18|144.4|“5 không”:
+18|158.3|a) Không nghèo: đạt ≥98% 1. Tỷ lệ hộ đạt tiêu chuẩn
+18|165.2|1. Tỷ lệ hộ đạt tiêu chuẩn
+18|172.2|b) Không bạo lực: đạt “5 không”:
+18|179.2|“5 không”:
+18|186.2|≥90% a) Không nghèo: đạt ≥87%
+18|193.1|a) Không nghèo: đạt ≥95%
+18|200.1|c) Không vi phạm pháp b) Không bạo lực: đạt ≥80%
+18|207.0|b) Không bạo lực: đạt ≥85%
+18|214.0|luật và tệ nạn xã hội: đạt c) Không vi phạm pháp luật
+18|221.0|c) Không vi phạm pháp luật và
+18|227.9|≥85% và tệ nạn xã hội: đạt ≥75%
+18|234.9|tệ nạn xã hội: đạt ≥80%
+18|241.8|d) Không có trẻ em suy d) Không có trẻ em suy dinh
+18|248.8|d) Không có trẻ em suy dinh
+18|255.8|dinh dưỡng và bỏ học: đạt dưỡng và bỏ học: đạt ≥75%
+18|262.7|dưỡng và bỏ học: đạt ≥80%
+18|269.7|≥85% e) Không lãng phí: đạt ≥75%
+18|276.6|e) Không lãng phí: đạt ≥80%
+18|283.6|e) Không lãng phí: đạt 2. Tỷ lệ hộ đạt tiêu chuẩn
+18|290.6|2. Tỷ lệ hộ đạt tiêu chuẩn “3 Hướng dẫn số
+18|297.5|≥85% “3 sạch”:
+18|304.5|sạch”: 53/HD-ĐCT
+18|307.7|Giảm
+18|311.3|2. Tỷ lệ hộ đạt tiêu chuẩn a) Sạch nhà, trong đó:
+18|318.3|nghèo 6.4. Tỷ lệ hộ đạt tiêu a) Sạch nhà, trong đó: Hội Liên ngày 11/5/2026
+18|325.3|“3 sạch”: - Được sử dụng nước sạch
+18|332.2|và An chuẩn "5 không, 3 sạch, Đạt - Được sử dụng nước sạch theo hiệp phụ của Trung ương
+18|339.2|a) Sạch nhà, trong đó: theo quy chuẩn đạt ≥40%
+18|345.7|sinh xã 3 an" quy chuẩn đạt ≥70% nữ tỉnh Hội liên hiệp
+18|353.1|- Được sử dụng nước sạch - Có nhà tiêu hợp vệ sinh
+18|358.3|hội - Có nhà tiêu hợp vệ sinh theo phụ nữ Việt
+18|367.0|theo quy chuẩn đạt ≥80% theo hướng dẫn ngành y tế
+18|374.0|hướng dẫn ngành y tế đạt ≥75% Nam
+18|380.9|- Có nhà tiêu hợp vệ sinh đạt ≥70%
+18|387.9|- Thực hiện phân loại rác thải
+18|394.9|theo hướng dẫn ngành y tế - Thực hiện phân loại rác
+18|401.8|tại nguồn đạt ≥80%
+18|408.8|đạt ≥80% thải tại nguồn đạt ≥80%
+18|415.8|b) Sạch bếp: đạt ≥85%
+18|422.7|- Thực hiện phân loại rác b) Sạch bếp: đạt ≥80%
+18|429.7|c) Sạch ngõ: đạt ≥85%
+18|436.6|thải tại nguồn đạt ≥80% c) Sạch ngõ: đạt ≥80%
+18|443.6|3. Tỷ lệ hộ đạt tiêu chuẩn
+18|450.6|b) Sạch bếp: đạt ≥90% 3. Tỷ lệ hộ đạt tiêu chuẩn
+18|457.5|“3 an”:
+18|464.5|c) Sạch ngõ: đạt ≥90% “3 an”:
+18|471.4|a) An toàn: đạt ≥80%
+18|478.4|3. Tỷ lệ hộ đạt tiêu chuẩn a) An toàn: đạt ≥70%
+18|485.4|b) An tâm: đạt ≥80%
+18|492.3|“3 an”: b) An tâm: đạt ≥75%
+18|499.3|c) An sinh: đạt ≥80%
+18|506.2|a) An toàn: đạt ≥90% c) An sinh: đạt ≥70%
+18|520.2|b) An tâm: đạt ≥85%
+18|534.1|c) An sinh: đạt ≥85%
+19|41.5|Phân công
+19|54.1|đơn vị chủ
+19|57.5|Yêu cầu đối với từng nhóm xã
+19|66.8|Tên Chỉ trì phụ Các quy định,
+19|71.8|Nội dung
+19|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+19|85.7|tiêu chí
+19|92.2|chí chung chí, nội thực hiện
+19|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+19|117.5|chí
+19|135.8|Văn bản số
+19|139.3|6.5. Đảm bảo bình đẳng
+19|149.8|giới và phòng ngừa, 2558/BNV-
+19|163.7|ứng phó với bạo lực Đạt Đạt Đạt Đạt Sở Nội vụ CTTN&BĐG
+19|177.4|trên cơ sở giới ngày 20/3/2026
+19|191.6|của Bộ Nội vụ
+19|226.6|6.6. Có hoạt động
+19|236.6|phòng, chống xâm hại Quyết định số
+19|248.9|Giảm trẻ em; chăm sóc, nuôi 1102/QĐ-BYT
+19|257.4|Đạt ≥90% ≥90% ≥90% Sở Y tế
+19|261.6|nghèo dưỡng, trợ giúp trẻ em ngày 21/4/2026
+19|274.2|và An có hoàn cảnh đặc biệt của Bộ Y tế
+19|286.9|sinh xã trên địa bàn (nếu có)
+19|299.6|hội
+19|325.5|Thông tư số
+19|339.4|14/2026/TT-
+19|349.0|Sở Nông
+19|353.3|BNNMT ngày
+19|360.3|6.7. Đảm bảo an toàn 100% số hộ gia đình, cơ sở sản xuất, kinh doanh thực phẩm tại địa bàn xã tuân thủ các quy nghiệp và
+19|367.3|Đạt 27/02/2026 của
+19|374.2|thực phẩm định về đảm bảo an toàn thực phẩm Môi
+19|381.2|Bộ Nông
+19|386.9|trường
+19|395.1|nghiệp và Môi
+19|408.9|trường
+19|452.8|Hướng dẫn số
+19|463.2|Khoa
+19|466.8|7.1. Điểm bưu chính 3781/HD-
+19|473.8|học công Có ít nhất 01 điểm cung cấp dịch vụ bưu chính thuộc mạng bưu chính công cộng có khả Sở Khoa
+19|480.7|phục vụ công cộng và BKHCN ngày
+19|487.6|7 nghệ và Đạt năng hỗ trợ phục vụ người dân thực hiện dịch vụ công trực tuyến đáp ứng các điều kiện học và
+19|494.6|chính quyền số tại địa 01/6/2026 của
+19|501.1|Chuyển theo hướng dẫn của Bộ Khoa học và Công nghệ Công nghệ
+19|507.4|bàn Bộ Khoa học và
+19|513.7|đổi số
+19|522.5|Công nghệ
+20|41.5|Phân công
+20|54.1|đơn vị chủ
+20|57.5|Yêu cầu đối với từng nhóm xã
+20|66.8|Tên Chỉ trì phụ Các quy định,
+20|71.8|Nội dung
+20|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+20|85.7|tiêu chí
+20|92.2|chí chung chí, nội thực hiện
+20|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+20|117.5|chí
+20|131.5|a) Hồ sơ công việc về nông nghiệp và môi trường của xã (tại xã) được xử lý trên môi
+20|145.3|trường điện tử (trừ hồ sơ công việc thuộc phạm vi bí mật nhà nước) và sử dụng chữ ký số
+20|159.4|chuyên dùng công vụ (dùng cho cá nhân, tổ chức) để giải quyết công việc đạt tỷ lệ 100%; Thông tư số
+20|174.3|b) Hồ sơ, tài liệu công việc về nông nghiệp và môi trường phát sinh mới được tạo lập và xử 14/2026/TT-
+20|184.8|Sở Nông
+20|188.3|7.2. Tỷ lệ số hóa dữ liệu lý trên môi trường điện tử đạt tỷ lệ 100%; hoàn thành số hóa tài liệu lưu trữ; BNNMT ngày
+20|197.4|nghiệp và
+20|203.1|về nông nghiệp và môi Đạt c) Tỷ lệ thủ tục hành chính về nông nghiệp và môi trường cung cấp dịch vụ công trực tuyến 27/02/2026 của
+20|210.2|Môi
+20|216.5|trường trên tổng số thủ tục hành chính về nông nghiệp và môi trường của xã đạt 100%; Bộ Nông
+20|222.8|trường
+20|230.9|d) Tỷ lệ số hóa hồ sơ, kết quả giải quyết thủ tục hành chính điện tử về nông nghiệp và môi nghiệp và Môi
+20|244.8|trường của xã đạt 100%; trường
+20|260.7|e) Tỷ lệ khai thác, sử dụng lại thông tin, dữ liệu số hóa về nông nghiệp và môi trường của
+20|269.8|Khoa
+20|274.7|xã đạt ≥95%;
+20|282.4|học
+20|292.6|công 1. Về năng lực và kỹ năng 1. Về năng lực và kỹ năng số
+20|306.5|nghệ và số a) Kỹ năng số cho chủ thể kinh
+20|320.3|Chuyển a) Kỹ năng số cho chủ thể doanh đạt ≥50%.
+20|333.1|đổi số kinh doanh đạt ≥60%; b) Kỹ năng số cho cán bộ quản
+20|348.3|b) Kỹ năng số cho cán bộ lý đạt ≥40%.
+20|362.2|quản lý đạt ≥50%; c) Kỹ năng số cơ bản cho người
+20|376.1|c) Kỹ năng số cơ bản cho dân đạt ≥60%. Thông tư số
+20|390.1|người dân đạt ≥80%; d) Kỹ năng an toàn thông tin số 17/2026/TT-
+20|400.5|Sở Công
+20|404.0|7.3. Triển khai hiệu quả d) Kỹ năng an toàn thông đạt ≥30%. BCT ngày
+20|413.2|Thương
+20|417.9|hoạt động thương mại Đạt tin số đạt ≥50%; 2. Hệ sinh thái cộng đồng Không quy định 31/3/2026
+20|431.2|điện tử 2. Hệ sinh thái cộng đồng thương mại điện tử địa phương của Bộ Công
+20|444.0|thương mại điện tử địa a) Có ≥02 tổ hỗ trợ thương mại Thương
+20|456.6|phương điện tử cộng đồng.
+20|469.3|a) Có ≥04 tổ hỗ trợ thương b) Có ≥01 nhóm hỗ trợ kết nối
+20|481.9|mại điện tử cộng đồng; trên nền tảng số hỗ trợ bán hàng.
+20|494.5|b) Có ≥02 nhóm hỗ trợ kết c) Có ≥01 chủ thể tiêu biểu dẫn
+20|507.2|nối trên nền tảng số hỗ trợ dắt và hỗ trợ cộng đồng thương
+20|519.8|bán hàng; mại điện tử địa phương.
+20|532.5|c) Có ≥02 chủ thể tiêu biểu d) Có ≥01 phiên livestream bán
+20|545.1|dẫn dắt và hỗ trợ cộng hàng/năm do chính quyền địa
+21|41.5|Phân công
+21|54.1|đơn vị chủ
+21|57.5|Yêu cầu đối với từng nhóm xã
+21|66.8|Tên Chỉ trì phụ Các quy định,
+21|71.8|Nội dung
+21|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+21|85.7|tiêu chí
+21|92.2|chí chung chí, nội thực hiện
+21|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+21|117.5|chí
+21|130.6|đồng thương mại điện tử
+21|143.3|địa phương;
+21|155.9|d) Có ≥02 phiên livestream
+21|168.5|bán hàng/năm do chính
+21|181.2|quyền địa
+21|222.4|phương chủ trì; phương chủ trì.
+21|235.0|e) Có ≥02 đơn vị cung ứng e) Có ≥01 đơn vị cung ứng dịch
+21|247.7|dịch vụ bưu chính, chuyển vụ bưu chính, chuyển phát hoặc
+21|260.3|phát hoặc logistics trên địa logistics trên địa bàn xã.
+21|272.9|bàn xã; 3. Mức độ triển khai hoạt động
+21|285.7|3. Mức độ triển khai hoạt thương mại điện tử.
+21|298.3|động thương mại điện tử. a) Tỷ lệ chủ thể kinh doanh tại
+21|311.0|a) Tỷ lệ chủ thể kinh doanh địa bàn có nền tảng thương mại
+21|323.6|tại địa bàn có nền tảng điện tử kinh doanh trực tiếp
+21|336.2|TMĐT kinh doanh trực (website, ứng dụng thương mại
+21|344.3|Thông tư số
+21|348.9|tiếp (website, ứng dụng điện tử bán hàng) và/hoặc gian
+21|358.3|17/2026/TT-
+21|361.5|Khoa thương mại điện tử bán hàng trực tuyến trên nền tảng
+21|368.1|Sở Công
+21|372.2|học hàng) và/hoặc gian hàng thương mại điện tử trung gian BCT ngày
+21|380.7|Thương
+21|386.1|công trực tuyến trên nền tảng (sàn thương mại điện tử) đã 31/3/2026
+21|399.4|nghệ và thương mại điện tử trung được Bộ Công Thương, Sở của Bộ Công
+21|412.2|Chuyển gian (sàn thương mại điện Công Thương xác nhận đăng Thương
+21|424.8|đổi số tử) đã được Bộ Công ký, thông báo đạt ≥ 25%;
+21|437.5|Thương, Sở Công Thương b) Tỷ lệ số hóa sản phẩm OCOP
+21|450.1|xác nhận đăng ký, thông và các sản phẩm công nghiệp
+21|462.7|báo đạt ≥30%; nông thôn trên nền tảng số
+21|475.4|b) Tỷ lệ số hóa sản phẩm thương mại điện tử đạt ≥60%;
+21|488.0|OCOP và các sản phẩm c) Có trên 80% sản phẩm OCOP
+21|500.7|công nghiệp nông thôn trên (3 sao trở lên) và sản phẩm công
+21|513.3|nền tảng số thương mại điện nghiệp nông thôn tiêu biểu (từ
+21|526.1|tử đạt ≥80%; cấp tỉnh trở lên) có mã QR và
+21|538.7|c) 100% sản phẩm OCOP (3 truy xuất nguồn gốc, minh bạch
+21|551.3|sao trở lên) và sản phẩm hóa quy trình sản xuất trên môi
+22|41.5|Phân công
+22|54.1|đơn vị chủ
+22|57.5|Yêu cầu đối với từng nhóm xã
+22|66.8|Tên Chỉ trì phụ Các quy định,
+22|71.8|Nội dung
+22|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+22|85.7|tiêu chí
+22|92.2|chí chung chí, nội thực hiện
+22|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+22|117.5|chí
+22|130.6|công nghiệp nông thôn tiêu trường trực tuyến;
+22|143.3|biểu (từ cấp tỉnh trở lên) có d) Tổng giá trị giao dịch thương
+22|155.9|mã QR và truy xuất nguồn mại điện tử của chủ thể kinh
+22|168.5|gốc, minh bạch hóa quy doanh trên địa bàn xã đạt ≥120 tỷ
+22|181.2|trình sản xuất trên môi đồng.
+22|193.8|trường trực tuyến;
+22|206.6|d) Tổng giá trị giao dịch
+22|219.2|thương mại điện tử của chủ
+22|231.8|thể kinh doanh trên địa bàn
+22|244.5|xã đạt ≥300 tỷ đồng.
+22|266.2|Hướng dẫn số
+22|280.1|3781/HD-
+22|289.1|≥01 Sở Khoa
+22|294.1|7.4. Có mô hình thôn BKHCN ngày
+22|301.0|mô ≥01 mô hình ≥01 mô hình Không quy định học và
+22|308.0|thông minh 01/6/2026 của
+22|314.5|hình Công nghệ
+22|321.9|Bộ Khoa học và
+22|335.8|Công nghệ
+22|373.6|8.1. Hệ thống thu gom, Hệ thống thu gom, vận
+22|380.6|Hệ thống thu gom, vận chuyển, Hệ thống thu gom, vận
+22|387.1|vận chuyển, xử lý chất chuyển, xử lý chất thải rắn
+22|394.5|xử lý chất thải rắn (nếu có) trên chuyển, xử lý chất thải rắn
+22|399.7|thải rắn (nếu có) trên địa (nếu có) trên địa bàn phải Thông tư số
+22|408.4|địa bàn phải đảm bảo yêu cầu (nếu có) trên địa bàn phải
+22|412.4|bàn đảm bảo yêu cầu về đảm bảo yêu cầu về bảo vệ 14/2026/TT-
+22|422.4|bảo vệ môi trường; tỷ lệ về bảo vệ môi trường; Tỷ lệ đảm bảo yêu cầu về bảo vệ Sở Nông
+22|429.3|môi trường; Tỷ lệ chất thải BNNMT ngày
+22|436.3|chất thải rắn sinh hoạt chất thải rắn sinh hoạt được môi trường; Tỷ lệ chất thải nghiệp và
+22|443.2|8 Đạt rắn sinh hoạt được phân 27/02/2026 của
+22|450.2|được phân loại, thu phân loại, thu gom, xử lý rắn sinh hoạt được phân loại, Môi
+22|457.2|loại, thu gom, xử lý ≥90%; Bộ Nông
+22|462.9|gom, xử lý đạt ≥80%; tỷ ≥85%; Tỷ lệ chất thải rắn sinh thu gom, xử lý ≥80%; Tỷ lệ trường
+22|471.1|Tỷ lệ chất thải rắn sinh nghiệp và Môi
+22|475.6|Môi lệ chất thải rắn sinh hoạt hoạt chôn lấp trực tiếp/tổng chất thải rắn sinh hoạt chôn
+22|485.0|hoạt chôn lấp trực trường
+22|488.2|trường chôn lấp trực tiếp ≤50%
+22|492.0|lượng chất thải rắn phát sinh lấp trực tiếp/tổng lượng chất
+22|498.9|và cảnh tổng lượng chất thải rắn tiếp/tổng lượng chất thải
+22|505.9|≤45%. thải rắn phát sinh ≤50%.
+22|512.8|quan phát sinh rắn phát sinh ≤40%.
+22|526.2|nông
+23|41.5|Phân công
+23|54.1|đơn vị chủ
+23|57.5|Yêu cầu đối với từng nhóm xã
+23|66.8|Tên Chỉ trì phụ Các quy định,
+23|71.8|Nội dung
+23|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+23|85.7|tiêu chí
+23|92.2|chí chung chí, nội thực hiện
+23|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+23|117.5|chí
+23|130.6|thôn
+23|145.0|8.2. Tỷ lệ chất thải chăn
+23|158.9|nuôi, chất thải hữu cơ,
+23|172.8|phụ phẩm nông nghiệp
+23|186.8|được thu gom, xử lý, tái ≥90% ≥95% ≥95% ≥90%
+23|200.7|chế thành sản phẩm,
+23|214.6|nguyên liệu, nhiên liệu,
+23|228.5|phân bón
+23|260.9|Môi Thông tư số
+23|267.2|8.3. Tỷ lệ cơ sở sản xuất,
+23|273.5|trường
+23|277.2|kinh doanh, dịch vụ, làng Sở Nông 14/2026/TT-
+23|286.1|và cảnh
+23|291.1|nghề (nếu có) theo quy nghiệp và BNNMT ngày
+23|298.0|quan 100% 100% 100% 100%
+23|305.0|hoạch và tuân thủ quy Môi 27/02/2026 của
+23|311.5|nông
+23|317.8|định của pháp luật về trường Bộ Nông
+23|324.2|thôn
+23|330.4|bảo vệ môi trường nghiệp và Môi
+24|41.5|Phân công
+24|54.1|đơn vị chủ
+24|57.5|Yêu cầu đối với từng nhóm xã
+24|66.8|Tên Chỉ trì phụ Các quy định,
+24|71.8|Nội dung
+24|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+24|85.7|tiêu chí
+24|92.2|chí chung chí, nội thực hiện
+24|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+24|117.5|chí
+24|130.4|a) Có phương án thoát a) Có phương án thoát nước a) Có phương án thoát nước trường
+24|144.4|nước mặt và thu gom, xử mặt và thu gom, xử lý nước thải mặt và thu gom, xử lý nước
+24|158.3|lý nước thải sinh hoạt phù sinh hoạt phù hợp với địa hình thải sinh hoạt phù hợp với
+24|172.2|hợp với địa hình và khu và khu dân cư; có giải pháp xây địa hình và khu dân cư; có
+24|186.2|dân cư; có giải pháp xây dựng công trình và phi công giải pháp xây dựng công
+24|200.1|dựng công trình và phi trình nhằm giảm thiểu ngập úng trình và phi công trình nhằm
+24|214.0|công trình nhằm giảm và ô nhiễm môi trường; giảm thiểu ngập úng và ô
+24|219.2|8.4. Có phương án và
+24|227.9|thiểu ngập úng và ô nhiễm b) Đảm bảo tỷ lệ nước thải sinh nhiễm môi trường;
+24|231.8|thực hiện phương án phù
+24|241.8|hợp về thoát nước, thu môi trường; hoạt được thu gom và xử lý b) Đảm bảo tỷ lệ nước thải
+24|255.8|gom và xử lý nước thải b) Đảm bảo tỷ lệ nước thải bằng các biện pháp phù hợp (phi sinh hoạt được thu gom và
+24|263.4|Đạt
+24|269.7|sinh hoạt tại các khu dân sinh hoạt được thu gom và tập trung) đạt ≥50%; xử lý bằng các biện pháp phù
+24|282.4|cư nông thôn trên địa xử lý bằng các biện pháp hợp (phi tập trung) đạt
+24|295.0|bàn xã đảm bảo yêu cầu phù hợp (phi tập trung) đạt ≥50%;
+24|307.7|về bảo vệ môi trường
+24|311.3|≥50%;
+24|325.3|c) Có ít nhất 01 công trình
+24|339.2|xử lý nước thải sinh hoạt
+24|353.1|tập trung áp dụng biện pháp
+24|367.0|kỹ thuật phù hợp, nước thải
+24|380.9|đầu ra đạt quy chuẩn kỹ
+24|394.9|thuật môi trường.
+24|421.6|8.5. Cảnh quan, không
+24|434.4|gian xanh - sạch - đẹp,
+24|438.0|Có phương án và tổ chức thực hiện việc xây dựng cảnh quan, môi trường xanh - sạch - đẹp,
+24|447.0|an toàn; có mô hình cải
+24|451.9|an toàn phù hợp với đặc điểm kinh tế, sinh thái, văn hóa của địa phương, có sự tham gia
+24|459.6|tạo, phục hồi cảnh Đạt
+24|465.8|của cộng đồng, lồng ghép trong quy ước, hương ước theo quy định tại Thông tư số
+24|472.3|quan, xử lý chất lượng
+24|479.7|14/2026/TT-BNNMT ngày 27/02/2026 của Bộ Nông nghiệp và Môi trường
+24|484.9|nước mặt ao hồ, kênh
+24|497.6|mương trên địa bàn
+25|41.5|Phân công
+25|54.1|đơn vị chủ
+25|57.5|Yêu cầu đối với từng nhóm xã
+25|66.8|Tên Chỉ trì phụ Các quy định,
+25|71.8|Nội dung
+25|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+25|85.7|tiêu chí
+25|92.2|chí chung chí, nội thực hiện
+25|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+25|117.5|chí
+25|136.6|9.1. Đảng bộ, chính
+25|145.9|Văn bản số
+25|149.3|quyền, Mặt trận Tổ
+25|159.8|quốc và các tổ chức 4275/SNV-
+25|173.8|chính trị - xã hội xã Đạt Đạt Đạt Đạt Sở Nội vụ XDCQ ngày
+25|183.0|Xây
+25|187.2|được đánh giá, xếp loại 21/5/2026 của
+25|195.8|dựng
+25|199.8|hoàn thành tốt nhiệm vụ Sở Nội vụ
+25|208.4|hệ thống
+25|212.6|trở lên
+25|221.0|chính
+25|227.3|9
+25|233.7|trị và
+25|240.0|9.2. Trung tâm phục vụ
+25|246.3|Hành
+25|249.4|Được công nhận “Đạt” khi đáp ứng đầy đủ 05 nhóm tiêu chí được quy định tại Hướng dẫn số
+25|252.6|hành chính công hoạt
+25|256.4|chính Hướng dẫn số
+25|263.3|động hiệu quả, tỷ lệ thủ 2857/HD-BTP ngày 29/4/2026 của Bộ Tư pháp gồm: (1) Nhóm tiêu chí về công khai, minh Văn phòng
+25|270.3|công 2857/HD-BTP
+25|277.2|tục hành chính được Đạt bạch; (2) Nhóm tiêu chí về tiếp nhận, giải quyết TTHC; (3) Nhóm tiêu chí về bố trí điều kiện UBND
+25|284.2|ngày 29/4/2026
+25|290.7|thực hiện theo dịch vụ đảm bảo; (4) Nhóm tiêu chí về đánh giá chất lượng; (5) Nhóm tiêu chí về xử lý phản ánh, tỉnh
+25|298.1|của Bộ Tư pháp
+25|303.3|công trực tuyến toàn kiến nghị và vi phạm
+25|315.9|trình đạt ≥90%
+25|346.3|Thông tư
+25|355.9|Nội dung, mức độ đạt chuẩn các tiêu chí, chỉ tiêu tiếp cận pháp luật quy định tại Thông tư
+25|360.2|15/2025/TT-
+25|368.6|10.1. Xã đạt chuẩn tiếp số 15/2025/TT-BTP ngày 11/9/2025 của Bộ Tư pháp hướng dẫn thi hành Quyết định số Sở Tư
+25|374.1|Đạt BTP ngày
+25|381.2|cận pháp luật 27/2025/QĐ-TTg ngày 04/8/2025 của Thủ tướng Chính phủ quy định về xã, phường, đặc Pháp
+25|388.0|11/9/2025 của
+25|393.9|khu đạt chuẩn tiếp cận pháp luật
+25|401.2|Tiếp Bộ Tư pháp
+25|413.8|cận
+25|426.6|pháp
+25|432.7|10.2. An ninh, trật tự
+25|439.2|luật và
+25|445.3|10 được bảo đảm; phong
+25|451.9|An
+25|458.0|trào toàn dân bảo vệ an Hướng dẫn số
+25|464.5|ninh,
+25|470.6|ninh Tổ quốc hoạt động
+25|474.9|Quốc 07/HD-BCA-
+25|483.3|hiệu quả; lực lượng Công an
+25|488.8|phòng Đạt Đạt Đạt Đạt V05 ngày
+25|495.9|tham gia bảo vệ an ninh, tỉnh
+25|502.8|27/3/2026 của
+25|508.5|trật tự ở cơ sở phát huy
+25|516.7|Bộ Công an
+25|521.3|hiệu quả, đảm bảo số
+25|533.9|lượng, chất lượng, điều
+25|546.6|kiện hoạt động
+26|41.5|Phân công
+26|54.1|đơn vị chủ
+26|57.5|Yêu cầu đối với từng nhóm xã
+26|66.8|Tên Chỉ trì phụ Các quy định,
+26|71.8|Nội dung
+26|79.4|TT tiêu tiêu trách tiêu hướng dẫn
+26|85.7|tiêu chí
+26|92.2|chí chung chí, nội thực hiện
+26|102.1|Xã nhóm 1 Xã nhóm 2 Xã nhóm 3 dung tiêu
+26|117.5|chí
+26|139.4|Hướng dẫn số
+26|153.4|10.3. Có hệ thống 07/HD-BCA-
+26|161.6|Công an
+26|166.3|Tiếp camera AI giám sát an Đạt Đạt Đạt Đạt V05 ngày
+26|174.4|tỉnh
+26|179.0|cận ninh trên địa bàn toàn xã 27/3/2026 của
+26|191.7|pháp
+26|195.0|Bộ Công an
+26|204.3|luật và
+26|217.0|An
+26|226.1|Hướng dẫn số
+26|229.5|ninh, 10.4. Xây dựng lực
+26|240.0|Quốc lượng dân quân "vững Bộ Chỉ 3132/HD-BQP
+26|254.0|phòng mạnh, rộng khắp" và Đạt Đạt Đạt Đạt huy Quân ngày 12/5/2026
+26|267.4|hoàn thành các chỉ tiêu sự tỉnh của Bộ Quốc
+26|280.0|quân sự, quốc phòng phòng
+27|58.6|Phụ lục II
+27|75.9|TIÊU CHÍ XÃ NÔNG THÔN MỚI HIỆN ĐẠI
+27|93.1|TỈNH PHÖ THỌ GIAI ĐOẠN 2026 – 2030
+27|109.8|(Kèm theo Quyết định số 41/2026/QĐ-UBND ngày 20 tháng 7 năm 2026 của UBND tỉnh Phú Thọ)
+27|142.3|Xã được đánh giá đạt chuẩn nông thôn mới hiện đại khi đáp ứng đầy
+27|158.3|đủ các điều kiện sau:
+27|180.2|1. Đạt chuẩn nông thôn mới và đáp ứng đầy đủ mức đạt chuẩn đối với xã
+27|196.3|nhóm 1 theo Bộ tiêu chí xã nông thôn mới tỉnh Phú Thọ giai đoạn 2026-2030.
+27|218.3|2. Thu nhập bình quân đầu người của xã tại thời điểm xét, công nhận xã
+27|234.4|nông thôn mới hiện đại phải cao hơn từ 10% trở lên so với mức thu nhập bình
+27|250.6|quân đầu người áp dụng theo quy định đối với xã nhóm 1 trên địa bàn tỉnh Phú
+27|266.7|Thọ tại cùng thời điểm.
+27|288.8|3. Đạt các tiêu chí xã nông thôn mới hiện đại khi đáp ứng các yêu cầu sau:
+27|327.2|Đơn vị phụ
+27|335.5|Chỉ
+27|343.6|TT Tên tiêu chí Nội dung tiêu chí trách,
+27|351.9|tiêu
+27|360.1|hướng dẫn
+27|395.4|1.1. Tỷ lệ thôn được phủ sóng di động 5G và Sở Khoa
+27|411.8|Bảo đảm hạ có hạ tầng sẵn sàng cung cấp dịch vụ băng rộng 100% học và
+27|428.3|tầng số và sử cố định Công nghệ
+27|445.1|dụng nguồn
+27|448.5|1.2. Tỷ lệ hộ có đăng ký trực tiếp và được sử
+27|453.2|1
+27|461.5|năng lượng
+27|465.0|dụng điện sinh hoạt, sản xuất đảm bảo an toàn,
+27|473.1|Sở Công
+27|477.9|mới hoặc năng
+27|481.4|tin cậy và ổn định đạt 100%; trong đó, có hộ Đạt
+27|489.6|Thương
+27|494.3|lượng tái tạo
+27|497.9|dân sử dụng nguồn năng lượng mới hoặc năng
+27|514.3|lượng tái tạo
+27|538.0|≥01 Sở Nông
+27|546.4|2.1. Có mô hình nông nghiệp thông minh hoặc
+27|554.5|mô nghiệp và
+27|562.8|Phát triển đồng kinh tế số nông thôn hoạt động hiệu quả
+27|570.9|hình Môi trường
+27|581.7|bộ kinh tế, văn
+27|596.7|hóa, giáo dục, Sở Khoa
+27|613.1|y tế trên cơ sở học và
+27|629.7|ứng dụng khoa Công nghệ
+27|646.1|2 học, công nghệ 2.2. Tỷ lệ người dân ở nông thôn trong độ tuổi chủ trì; Sở
+27|654.1|≥10%
+27|662.5|đổi mới sáng lao động được đào tạo kỹ năng số Nội vụ, Sở
+27|679.0|tạo và chuyển Giáo dục
+27|695.4|đổi số và Đào tạo
+27|711.8|phối hợp
+27|732.8|Sở Khoa
+27|741.0|2.3. Tỷ lệ người dân trưởng thành có tài khoản
+27|749.2|≥85% học và
+27|757.5|thanh toán số
+27|765.5|Công nghệ
+28|74.7|Đơn vị phụ
+28|83.0|Chỉ
+28|91.3|TT Tên tiêu chí Nội dung tiêu chí trách,
+28|99.4|tiêu
+28|107.7|hướng dẫn
+28|144.1|2.4. 100% người dân thuộc diện quản lý trên
+28|160.5|địa bàn xã được tạo lập hồ sơ quản lý sức khỏe
+28|176.8|cá nhân trên nền tảng hồ sơ sức khỏe điện tử và Đạt Sở Y tế
+28|193.4|kết nối liên thông với sổ sức khỏe điện tử trên
+28|209.8|ứng dụng VNeID theo hướng dẫn của Bộ Y tế
+28|233.0|Sở Giáo
+28|241.3|2.5. Tỷ lệ trường học áp dụng quản lý, giảng
+28|249.4|100% dục và Đào
+28|257.7|dạy và học tập trên nền tảng số
+28|265.9|tạo
+28|297.4|Sở Văn
+28|305.8|2.6. 100% cán bộ văn hóa xã được tập huấn,
+28|312.9|Đạt hóa, Thể
+28|322.3|bồi dưỡng về chuyên môn nghiệp vụ có nội
+28|330.4|thao và Du
+28|338.7|dung ứng dụng chuyển đổi số
+28|346.8|lịch
+28|393.6|3.1. Tỷ lệ nghèo đa chiều ≤1,0%
+28|415.8|Sở Nông
+28|432.2|3.2. Tỷ lệ hộ gia đình được sử dụng nước sạch nghiệp và
+28|448.5|theo quy chuẩn đạt ≥90% trong đó, tỷ lệ hộ Môi trường
+28|457.1|Giảm nghèo và Đạt
+28|465.3|3 được sử dụng nước sạch theo quy chuẩn từ
+28|473.5|An sinh xã hội
+28|482.5|công trình cấp nước tập trung đạt ≥50%
+28|521.3|3.3. Tỷ lệ lao động qua đào tạo có bằng cấp,
+28|529.4|≥ 50% Sở Nội vụ
+28|537.7|chứng chỉ
+28|580.5|4.1. 100% người dân được tuyên truyền về thực
+28|594.6|hiện nếp sống văn minh, quy tắc ứng xử văn Đạt
+28|610.3|hóa trong cộng đồng
+28|619.1|Môi trường
+28|635.5|sống an toàn, Sở Văn
+28|649.9|lành mạnh, 4.2. Tỷ lệ hộ gia đình văn hóa đạt ≥93,5%; hóa, Thể
+28|656.7|Đạt
+28|660.3|4
+28|664.8|thôn, tổ dân phố văn hóa đạt ≥85%
+28|668.4|giàu bản sắc thao và Du
+28|684.7|văn hóa truyền lịch
+28|701.3|thống
+28|707.9|4.3. Có tối thiểu 40% hộ gia đình và 50% người
+28|722.2|dân trên địa bàn xã tham gia luyện tập thể dục, Đạt
+28|737.8|thể thao thường xuyên
+29|74.7|Đơn vị phụ
+29|83.0|Chỉ
+29|91.3|TT Tên tiêu chí Nội dung tiêu chí trách,
+29|99.4|tiêu
+29|107.7|hướng dẫn
+29|152.8|5.1. Có mô hình bảo vệ môi trường nông thôn
+29|159.5|Đạt
+29|167.7|theo hướng xanh, tuần hoàn hoặc giảm phát thải
+29|178.4|Cảnh quan, Sở Nông
+29|194.8|5 môi trường nghiệp và
+29|209.0|nông thôn 5.2. Tỷ lệ chất thải rắn sinh hoạt và chất thải rắn Môi trường
+29|223.3|không nguy hại trên địa bàn được thu gom, xử ≥95%
+29|238.9|lý theo quy định
+29|284.8|Xây dựng hệ Đảng bộ, chính quyền, Mặt trận Tổ quốc và các
+29|301.3|6 thống chính trị tổ chức chính trị - xã hội xã được đánh giá, xếp Đạt Sở Nội vụ
+29|317.7|vững mạnh loại hoàn thành xuất sắc nhiệm vụ

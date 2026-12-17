@@ -1,0 +1,204 @@
+1|58.6|HỘI ĐỒNG NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|72.4|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|107.2|Số: 44/2025/NQ-HĐND Phú Thọ, ngày 25 tháng 11 năm 2025
+1|139.0|NGHỊ QUYẾT
+1|155.2|Quy định chính sách hỗ trợ liên kết sản xuất và tiêu thụ
+1|171.3|sản phẩm nông nghiệp trên địa bàn tỉnh Phú Thọ
+1|220.9|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|243.2|Căn cứ Luật Ban hành văn bản quy phạm pháp Luật số 64/2025/QH15
+1|262.5|được sửa đổi, bổ sung bởi Luật số 87/2025/QH15;
+1|284.8|Căn cứ Luật Ngân sách nhà nước số 89/2025/QH15;
+1|307.2|Căn cứ Nghị định số 98/2018/NĐ-CP ngày 05 tháng 7 năm 2018 của
+1|326.5|Chính phủ về chính sách khuyến khích phát triển hợp tác, liên kết trong sản xuất
+1|345.8|và tiêu thụ sản phẩm nông nghiệp;
+1|368.0|Căn cứ Nghị định số 83/2018/NĐ-CP ngày 24 tháng 5 năm 2018 của
+1|387.3|Chính phủ về Khuyến nông;
+1|409.6|Căn cứ Nghị định 131/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của Chính
+1|429.0|phủ về quy định phân định thẩm quyền của chính quyền địa phương 02 cấp
+1|448.3|trong lĩnh vực quản lý nhà nước của Bộ Nông nghiệp và Môi trường;
+1|470.6|Căn cứ Thông tư số 152/2016/TT-BTC ngày 17 tháng 10 năm 2016 của
+1|489.9|Bộ trưởng Bộ Tài chính quy định quản lý và sử dụng kinh phí hỗ trợ đào tạo
+1|509.3|trình độ sơ cấp và đào tạo dưới 3 tháng;
+1|531.6|Xét Tờ trình số 9331/TTr-UBND ngày 17 tháng 11 năm 2025 của Ủy ban
+1|550.9|nhân dân tỉnh; Báo cáo thẩm tra của Ban Kinh tế - Ngân sách Hội đồng nhân
+1|570.2|dân tỉnh; ý kiến thảo luận của đại biểu Hội đồng nhân dân tỉnh tại kỳ họp;
+1|592.5|Hội đồng nhân dân ban hành Nghị quyết quy định chính sách hỗ trợ liên
+1|611.9|kết sản xuất và tiêu thụ sản phẩm nông nghiệp trên địa bàn tỉnh Phú Thọ.
+1|634.5|Điều 1. Phạm vi điều chỉnh, đối tượng áp dụng
+1|656.5|1. Phạm vi điều chỉnh
+1|678.9|Nghị quyết này quy định chính sách hỗ trợ liên kết sản xuất và tiêu thụ
+1|698.2|sản phẩm trồng trọt, chăn nuôi, thủy sản, lâm nghiệp (sau đây gọi là sản phẩm
+1|717.5|nông nghiệp) trên địa bàn tỉnh Phú Thọ theo quy định tại khoản 2 Điều 17 Nghị
+1|736.8|định số 98/2018/NĐ-CP.
+2|66.4|2. Đối tượng áp dụng
+2|88.7|a) Nông dân, chủ trang trại, người được ủy quyền đối với hộ nông dân,
+2|108.1|tổ hợp tác (sau đây gọi chung là nông dân).
+2|130.4|b) Cá nhân, người được ủy quyền đối với nhóm cá nhân, hộ gia đình đăng
+2|149.7|ký hộ kinh doanh (sau đây gọi chung là cá nhân).
+2|171.9|c) Hợp tác xã, liên hiệp hợp tác xã (sau đây gọi chung là hợp tác xã).
+2|194.2|d) Doanh nghiệp.
+2|216.5|đ) Các tổ chức, cá nhân khác có liên quan trong việc thực hiện Nghị quyết này.
+2|239.1|Điều 2. Chính sách hỗ trợ liên kết sản xuất và tiêu thụ sản phẩm nông
+2|258.4|nghiệp trên địa bàn tỉnh Phú Thọ
+2|280.5|1. Điều kiện hỗ trợ
+2|302.8|Dự án liên kết/kế hoạch đề nghị hỗ trợ liên kết phải đáp ứng đồng thời các
+2|322.2|điều kiện sau:
+2|344.5|a) Dự án liên kết/kế hoạch đề nghị hỗ trợ liên kết được cơ quan có thẩm
+2|363.8|quyền phê duyệt theo quy định và đáp ứng các điều kiện quy định tại Điều 11
+2|383.1|Nghị định số 98/2018/NĐ-CP.
+2|405.4|b) Quy mô dự án liên kết/kế hoạch đề nghị hỗ trợ liên kết đối với từng ngành
+2|424.8|hàng, sản phẩm được quy định tại Phụ lục ban hành kèm theo Nghị quyết này.
+2|447.1|2. Nguyên tắc hỗ trợ
+2|469.4|a) Đối với mỗi dự án liên kết hoặc kế hoạch đề nghị hỗ trợ liên kết, các
+2|488.7|bên tham gia liên kết ở nội dung nào thì được hưởng chính sách hỗ trợ ở nội
+2|508.1|dung đó, thực hiện theo thỏa thuận trong hợp đồng liên kết. Cơ quan nhà
+2|527.4|nước có thẩm quyền căn cứ vào các nội dung liên kết theo hợp đồng trong dự
+2|546.7|án/kế hoạch đề nghị hỗ trợ liên kết để quyết định hỗ trợ theo quy định tại
+2|566.0|Nghị quyết này.
+2|588.3|b) Trường hợp cùng một thời điểm, nội dung, địa bàn triển khai nếu có
+2|607.7|nhiều chính sách ưu đãi, hỗ trợ khác nhau, đối tượng thụ hưởng được lựa chọn
+2|627.0|áp dụng chính sách ưu đãi, hỗ trợ có lợi nhất.
+2|649.3|c) Các đối tượng được hưởng chính sách hỗ trợ phải đảm bảo đầy đủ điều
+2|668.7|kiện được hỗ trợ và hồ sơ thanh toán theo quy định.
+2|691.0|3. Nội dung và mức hỗ trợ
+2|713.3|a) Hỗ trợ chi phí tư vấn xây dựng liên kết: Chủ trì liên kết được ngân sách
+2|732.6|nhà nước hỗ trợ 100% chi phí tư vấn xây dựng liên kết, bao gồm: Tư vấn,
+2|751.9|nghiên cứu để xây dựng hợp đồng liên kết, dự án liên kết, phương án, kế hoạch
+3|66.4|sản xuất kinh doanh, phát triển thị trường. Mức hỗ trợ tối đa 250 triệu đồng/dự
+3|85.7|án liên kết hoặc tối đa 100 triệu đồng/kế hoạch đề nghị hỗ trợ liên kết.
+3|108.1|b) Hỗ trợ hạ tầng phục vụ liên kết: Dự án liên kết được ngân sách nhà
+3|127.4|nước hỗ trợ 30% vốn đầu tư mới máy móc, trang thiết bị và xây dựng các công
+3|146.7|trình hạ tầng đầu tư phục vụ liên kết, bao gồm: Nhà xưởng, bến bãi, kho tàng
+3|165.9|phục vụ sản xuất, sơ chế, bảo quản, chế biến và tiêu thụ sản phẩm nông nghiệp.
+3|185.2|Tổng mức hỗ trợ tối đa 6,0 tỷ đồng/dự án liên kết.
+3|207.5|c) Hỗ trợ đào tạo nghề, tập huấn kỹ thuật, nâng cao nghiệp vụ
+3|229.9|Hỗ trợ đào tạo nghề: Nội dung và mức hỗ trợ áp dụng theo khoản 1 Điều
+3|249.2|7 Thông tư số 152/2016/TT-BTC.
+3|271.5|Hỗ trợ kinh phí tập huấn kỹ thuật, nâng cao nghiệp vụ quản lý, kỹ thuật
+3|290.8|sản xuất, năng lực quản lý hợp đồng, quản lý chuỗi và phát triển thị trường:
+3|310.2|Áp dụng theo quy định tại Điều 27 Nghị định số 83/2018/NĐ-CP. Mức hỗ trợ
+3|329.5|tối đa 100 triệu đồng/dự án liên kết hoặc kế hoạch đề nghị hỗ trợ liên kết.
+3|351.8|d) Hỗ trợ giống, vật tư, bao bì, nhãn mác sản phẩm tối đa không quá 03
+3|371.1|vụ hoặc 03 chu kỳ sản xuất thông qua dịch vụ tập trung của hợp tác xã.
+3|393.4|Hỗ trợ tối đa 100% chi phí mua giống và vật tư thiết yếu đối với địa bàn
+3|412.8|xã khu vực III theo quy định về phân định vùng đồng bào dân tộc thiểu số và
+3|432.1|miền núi theo từng giai đoạn do Chính phủ ban hành; hỗ trợ tối đa 70% chi phí
+3|451.4|mua giống và vật tư thiết yếu đối với địa bàn còn lại. Mức hỗ trợ tối đa 700 triệu
+3|470.7|đồng/dự án liên kết hoặc kế hoạch đề nghị hỗ trợ liên kết.
+3|493.1|Hỗ trợ 100% chi phí mua bao bì, nhãn mác sản phẩm. Mức hỗ trợ tối đa
+3|512.4|50 triệu đồng/dự án liên kết hoặc kế hoạch đề nghị hỗ trợ liên kết.
+3|534.7|đ) Hỗ trợ tối đa 40% chi phí chuyển giao, ứng dụng khoa học kỹ thuật
+3|554.0|mới, áp dụng quy trình kỹ thuật và quản lý chất lượng đồng bộ theo chuỗi (GAP,
+3|573.3|hữu cơ, ISO, HACCP,…). Mức hỗ trợ tối đa 450 triệu đồng/dự án liên kết hoặc
+3|592.7|kế hoạch đề nghị hỗ trợ liên kết.
+3|615.0|4. Phương thức hỗ trợ
+3|637.3|Thực hiện hỗ trợ sau đầu tư theo hạng mục đầu tư đã hoàn thành được
+3|656.7|nghiệm thu.
+3|679.0|5. Nguồn kinh phí
+3|701.3|Từ nguồn vốn Chương trình mục tiêu quốc gia Xây dựng nông thôn mới,
+3|720.6|Chương trình mục tiêu tái cơ cấu kinh tế nông nghiệp và phòng chống giảm nhẹ
+3|739.9|thiên tai, ổn định đời sống dân cư và nguồn vốn từ các chương trình, chính sách,
+3|759.2|dự án hợp pháp khác.
+4|66.6|Điều 3. Hiệu lực thi hành
+4|88.7|1. Nghị quyết này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026.
+4|111.1|2. Các Nghị quyết sau đây hết hiệu lực kể từ ngày Nghị quyết này có hiệu
+4|130.4|lực thi hành:
+4|152.7|a) Nghị quyết số 226/2019/NQ-HĐND ngày 11/12/2019 của Hội đồng
+4|171.9|nhân dân tỉnh Hoà Bình về phê duyệt chính sách hỗ trợ liên kết sản xuất và tiêu
+4|191.2|thụ sản phẩm nông nghiệp trên địa bàn tỉnh Hòa Bình giai đoạn 2020-2025;
+4|213.5|b) Nghị quyết số 86/2019/NQ-HĐND ngày 11/12/2019 của Hội đồng
+4|232.9|nhân dân tỉnh Vĩnh Phúc về quy định chính sách hỗ trợ liên kết sản xuất và tiêu
+4|252.2|thụ sản phẩm nông nghiệp trên địa bàn tỉnh Vĩnh Phúc.
+4|274.5|3. Các đối tượng đang được hưởng chính sách hỗ trợ liên kết sản xuất và tiêu
+4|293.8|thụ sản phẩm nông nghiệp theo Nghị quyết của Hội đồng nhân dân các tỉnh: Phú
+4|313.2|Thọ, Hoà Bình, Vĩnh Phúc ban hành trước khi sáp nhập tiếp tục thực hiện cho đến
+4|332.5|khi kết thúc dự án liên kết hoặc kế hoạch đề nghị hỗ trợ liên kết được phê duyệt.
+4|354.8|4. Trong quá trình thực hiện, nếu các văn bản quy phạm pháp luật viện
+4|374.1|dẫn tại Nghị quyết này được sửa đổi, bổ sung hoặc thay thế thì thực hiện theo
+4|393.4|văn bản mới được sửa đổi, bổ sung hoặc thay thế đó.
+4|416.0|Điều 4. Tổ chức thực hiện
+4|438.1|1. Ủy ban nhân dân tỉnh tổ chức triển khai thực hiện Nghị quyết.
+4|460.4|2. Thường trực Hội đồng nhân dân, các Ban Hội đồng nhân dân, các
+4|479.7|Tổ đại biểu Hội đồng nhân dân và đại biểu Hội đồng nhân dân tỉnh giám sát việc
+4|499.1|thực hiện Nghị quyết.
+4|521.4|Nghị quyết này được Hội đồng nhân dân tỉnh Phú Thọ, Khoá XIX, kỳ họp
+4|540.7|chuyên đề thứ Tư thông qua ngày 25 tháng 11 năm 2025./.
+4|581.6|CHỦ TỊCH
+4|613.8|Bùi Đức Hinh
+5|66.8|PHỤ LỤC
+5|83.6|DANH MỤC CÁC SẢN PHẨM NÔNG NGHIỆP
+5|99.5|ĐƯỢC HƯỞNG CHÍNH SÁCH HỖ TRỢ
+5|115.6|(Ban hành kèm theo Nghị quyết số: 44/2025/NQ-HĐND ngày 25 tháng 11 năm 2025
+5|131.6|của Hội đồng nhân dân tỉnh Phú Thọ)
+5|167.5|TT Ngành hàng Tên sản phẩm Quy mô liên kết
+5|189.8|I Các sản phẩm chủ lực
+5|211.7|Dự án/kế hoạch đề nghị hỗ trợ liên kết có quy mô
+5|219.3|Lúa chất lượng cao
+5|226.7|từ 50 ha trở lên.
+5|246.1|Dự án/kế hoạch đề nghị hỗ trợ liên kết có quy mô
+5|253.5|Cây có múi
+5|261.0|từ 30 ha trở lên.
+5|280.9|Dự án/kế hoạch đề nghị hỗ trợ liên kết có quy mô
+5|288.3|Chuối
+5|295.9|từ 30 ha trở lên.
+5|306.3|1 Trồng trọt
+5|317.8|Dự án/kế hoạch đề nghị hỗ trợ liên kết sản xuất,
+5|332.8|chế biến, tiêu thụ sản phẩm gắn với xây dựng
+5|340.3|Chè
+5|347.7|thương hiệu chè Phú Thọ có quy mô từ 10 ha trở
+5|362.7|lên (không bao gồm chè đen).
+5|384.7|Dự án/kế hoạch đề nghị hỗ trợ liên kết có quy mô
+5|392.2|Mía
+5|399.7|từ 5 ha trở lên.
+5|419.5|Dự án/kế hoạch đề nghị hỗ trợ liên kết sản xuất,
+5|434.5|Trâu, bò thịt chế biến, tiêu thụ sản phẩm có quy mô từ 200
+5|449.4|con/năm trở lên.
+5|467.9|Dự án/kế hoạch đề nghị hỗ trợ liên kết sản xuất,
+5|482.9|Lợn thịt chế biến, tiêu thụ sản phẩm có quy mô từ 3.000
+5|497.7|con/năm trở lên.
+5|520.1|Dự án/kế hoạch đề nghị hỗ trợ liên kết liên kết có
+5|527.5|2 Chăn nuôi Dê thịt
+5|534.9|quy mô từ 500 con/năm trở lên.
+5|557.3|Dự án/kế hoạch đề nghị hỗ trợ liên kết sản xuất,
+5|572.1|Bò sữa chế biến, tiêu thụ sản phẩm có quy mô từ 100
+5|587.1|con/năm trở lên.
+5|605.6|Dự án/kế hoạch đề nghị hỗ trợ liên kết sản xuất,
+5|620.5|Gà thịt chế biến, tiêu thụ sản phẩm có quy mô từ 25.000
+5|635.5|con/năm trở lên.
+5|657.7|Dự án/kế hoạch đề nghị hỗ trợ liên kết sản xuất có
+5|665.2|Gà đẻ trứng
+5|672.7|quy mô từ 10.000 con/năm trở lên.
+5|697.9|Dự án/kế hoạch đề nghị hỗ trợ liên kết có quy mô:
+5|718.9|- Nuôi cá lồng từ 30 lồng nuôi cá trở lên và thể tích
+5|732.7|3 Thủy sản Cá nước ngọt lồng tối thiểu 50m3/lồng.
+5|754.8|- Nuôi trong ao, hồ, đầm, sông có quy mô liên kết
+5|769.7|từ 10 ha trở lên.
+6|71.3|TT Ngành hàng Tên sản phẩm Quy mô liên kết
+6|97.1|Tre, bương, luồng, Dự án/kế hoạch đề nghị hỗ trợ liên kết có quy mô
+6|104.9|4 Lâm nghiệp
+6|112.0|lâm sản ngoài gỗ từ 100 ha trở lên.
+6|135.9|II Các sản phẩm đặc sản, đặc trưng, có lợi thế
+6|158.3|Dự án/kế hoạch đề nghị hỗ trợ liên kết sản xuất, sơ
+6|173.2|chế và tiêu thụ sản phẩm có quy mô từ 5 ha trở
+6|188.2|Rau, củ, quả lên đối với rau, củ, quả trồng ngoài trời; quy mô
+6|203.2|từ 2 ha trở lên đối với rau, củ, quả trồng trong
+6|218.1|nhà màng, nhà lưới
+6|247.3|Dự án/kế hoạch đề nghị hỗ trợ liên kết có quy mô
+6|254.7|1 Trồng trọt Dược liệu
+6|262.2|từ 5 ha trở lên.
+6|294.6|Dự án/kế hoạch đề nghị hỗ trợ liên kết có quy mô
+6|302.1|Thanh long
+6|309.6|từ 5 ha trở lên.
+6|334.6|Dự án/kế hoạch đề nghị hỗ trợ liên kết có quy mô
+6|342.1|Lúa đặc sản
+6|349.6|từ 30 ha trở lên.
+6|374.8|Dự án/kế hoạch đề nghị hỗ trợ liên kết có quy mô
+6|382.3|Gà nhiều cựa
+6|389.7|từ 3.000 con/năm trở lên.
+6|406.8|2 Chăn nuôi
+6|411.6|Dự án/kế hoạch đề nghị hỗ trợ liên kết sản xuất,
+6|426.6|Ong mật chế biến và tiêu thụ có quy mô từ 1.000 đàn/năm trở
+6|441.5|lên.
+6|464.5|Dự án/kế hoạch đề nghị hỗ trợ liên kết sản xuất, sơ
+6|471.9|3 Lâm nghiệp Quế
+6|479.4|chế và tiêu thụ sản phẩm có quy mô từ 200 ha trở lên.

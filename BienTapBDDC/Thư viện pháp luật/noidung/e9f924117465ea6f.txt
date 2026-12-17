@@ -1,0 +1,1767 @@
+1|64.6|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|80.2|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|104.9|Số: 01/2026/QĐ-UBND Phú Thọ, ngày 06 tháng 01 năm 2026
+1|150.2|QUYẾT ĐỊNH
+1|166.3|Ban hành định mức kinh tế - kỹ thuật thống kê, kiểm kê đất đai và lập bản đồ
+1|182.3|hiện trạng sử dụng đất trên địa bàn tỉnh Phú Thọ
+1|220.4|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15 ngày 16
+1|236.5|tháng 6 năm 2025;
+1|258.6|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15
+1|274.6|ngày 19 tháng 02 năm 2025; Luật sửa đổi, bổ sung một số điều của Luật Ban
+1|290.7|hành văn bản quy phạm pháp luật số 87/2025/QH15 ngày 25 tháng 6 năm 2025;
+1|312.9|Căn cứ Luật Đất đai số 31/2024/QH15 ngày 18 tháng 01 năm 2024; Luật sửa
+1|329.0|đổi, bổ sung một số điều của Luật Đất đai, Luật Nhà ở, Luật Kinh doanh bất động
+1|345.1|sản và Luật Các tổ chức tín dụng số 43/2024/QH15 ngày 29 tháng 6 năm 2024;
+1|367.2|Căn cứ Nghị quyết số 202/2025/QH15 ngày 12 tháng 6 năm 2025 của
+1|383.2|Quốc hội về sắp xếp đơn vị hành chính cấp tỉnh;
+1|405.3|Căn cứ Nghị định số 32/2019/NĐ-CP ngày 10 tháng 4 năm 2019 của
+1|421.4|Chính phủ quy định giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm,
+1|437.6|dịch vụ công sử dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên;
+1|459.7|Căn cứ Nghị định số 60/2021/NĐ-CP ngày 21 tháng 6 năm 2021 của
+1|475.8|Chính phủ quy định về cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập;
+1|491.9|Nghị định số 111/2025/NĐ-CP ngày 22 tháng 5 năm 2025 của Chính phủ về
+1|507.9|việc sửa đổi, bổ sung một số điều của Nghị định số 60/2021/NĐ-CP ngày 21
+1|524.0|tháng 6 năm 2021 của Chính phủ quy định về cơ chế tự chủ tài chính của đơn vị
+1|540.2|sự nghiệp công lập;
+1|562.3|Căn cứ Nghị định số 101/2024/NĐ-CP ngày 30 tháng 7 năm 2024 của
+1|578.4|Chính phủ quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận
+1|594.5|quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất và hệ thống thông tin
+1|610.6|quốc gia về đất đai;
+1|632.7|Căn cứ Nghị định số 102/2024/NĐ-CP ngày 30 tháng 7 năm 2024 của
+1|648.9|Chính phủ quy định chi tiết thi hành một số điều của Luật Đất đai;
+1|670.9|Căn cứ Nghị định số 151/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của
+1|687.0|Chính phủ quy định về phân định thẩm quyền của chính quyền địa phương 02
+1|703.1|cấp, phân quyền, phân cấp trong lĩnh vực đất đai;
+1|725.2|Căn cứ Nghị định số 226/2025/NĐ-CP ngày 15 tháng 8 năm 2025 của
+1|741.2|Chính phủ sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết thi
+1|757.3|hành Luật Đất đai;
+2|65.3|Căn cứ Thông tư số 16/2021/TT-BTNMT ngày 27 tháng 9 năm 2021 của Bộ
+2|81.4|trưởng Bộ Tài nguyên và Môi trường quy định về xây dựng định mức kinh tế - kỹ thuật
+2|97.5|thuộc phạm vi quản lý nhà nước của Bộ Tài nguyên và Môi trường;
+2|119.6|Căn cứ Thông tư số 08/2024/TT-BTNMT ngày 31 tháng 7 năm 2024 của
+2|135.8|Bộ trưởng Bộ Tài nguyên và Môi trường quy định về thống kê, kiểm kê đất đai
+2|151.9|và lập bản đồ hiện trạng sử dụng đất;
+2|173.9|Căn cứ Thông tư số 23/2025/TT-BNNMT ngày 20 tháng 6 năm 2025 của
+2|190.0|Bộ trưởng Bộ Nông nghiệp và Môi trường quy định phân cấp, phân định thẩm
+2|206.1|quyền quản lý nhà nước trong lĩnh vực đất đai;
+2|228.2|Theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường tại Tờ trình số
+2|244.4|1006/TTr-SNN&MT ngày 13 tháng 12 năm 2025, Báo cáo số 886/BC-SNN&MT
+2|260.5|ngày 31 tháng 12 năm 2025;
+2|282.6|Ủy ban nhân dân ban hành Quyết định Định mức kinh tế kỹ thuật thống kê,
+2|298.6|kiểm kê đất đai và lập bản đồ hiện trạng sử dụng đất trên địa bàn tỉnh Phú Thọ.
+2|342.8|Điều 1. Ban hành kèm theo Quyết định này là quy định định mức kinh tế -
+2|358.9|kỹ thuật thống kê, kiểm kê đất đai và lập bản đồ hiện trạng sử dụng đất trên địa
+2|375.1|bàn tỉnh Phú Thọ.
+2|397.4|Điều 2. Điều khoản thi hành
+2|419.2|1. Quyết định có hiệu lực kể từ ngày 20 tháng 01 năm 2026 và thay thế
+2|435.3|Quyết định số 06/2025/QĐ-UBND ngày 05 tháng 3 năm 2025 của Ủy ban nhân
+2|451.4|dân tỉnh Phú Thọ ban hành quy định định mức kinh tế - kỹ thuật thống kê, kiểm
+2|467.5|kê đất đai và lập bản đồ hiện trạng sử dụng đất trên địa bàn tỉnh Phú Thọ; Quyết
+2|483.7|định số 05/2025/QĐ-UBND ngày 15 tháng 01 năm 2025 của Ủy ban nhân dân
+2|499.8|tỉnh Hòa Bình ban hành Quy định định mức kinh tế - kỹ thuật thống kê, kiểm kê
+2|515.9|đất đai và lập bản đồ hiện trạng sử dụng đất trên địa bàn tỉnh Hòa Bình.
+2|537.9|2. Các dự án, công trình về thống kê, kiểm kê đất đai và lập bản đồ hiện
+2|554.0|trạng sử dụng đất đã triển khai thực hiện trước ngày Quyết định này có hiệu lực
+2|570.1|thi hành thì thực hiện như sau:
+2|592.2|a) Đối với khối lượng công việc đã thực hiện trước ngày Quyết định này
+2|608.4|có hiệu lực thi hành thuộc địa bàn các xã, phường của tỉnh Phú Thọ cũ thì thực
+2|624.5|hiện theo Quyết định số 06/2025/QĐ-UBND ngày 05 tháng 3 năm 2025 của Ủy
+2|640.6|ban nhân dân tỉnh Phú Thọ về định mức kinh tế - kỹ thuật thống kê, kiểm kê đất
+2|656.7|đai và lập bản đồ hiện trạng sử dụng đất trên địa bàn tỉnh Phú Thọ;
+2|678.7|b) Đối với khối lượng công việc đã thực hiện trước ngày Quyết định này
+2|694.8|có hiệu lực thi hành thuộc địa bàn các xã, phường của tỉnh Hòa Bình thì thực
+2|711.0|hiện theo Quyết định số 05/2025/QĐ-UBND ngày 15 tháng 01 năm 2025 của
+2|727.1|Ủy ban nhân dân tỉnh Hòa Bình về định mức kinh tế - kỹ thuật thống kê, kiểm
+2|743.2|kê đất đai và lập bản đồ hiện trạng sử dụng đất trên địa bàn tỉnh Hòa Bình;
+3|65.3|c) Đối với khối lượng công việc đã thực hiện trước ngày Quyết định này có
+3|81.4|hiệu lực thi hành thuộc địa bàn các xã, phường của tỉnh Vĩnh Phúc thì thực hiện
+3|97.5|theo dự án, thiết kế kỹ thuật - dự toán đã được cơ quan có thẩm quyền phê duyệt.
+3|119.8|Điều 3. Tổ chức thực hiện
+3|141.8|Chánh Văn phòng Ủy ban nhân dân tỉnh; Thủ trưởng các sở, ban, ngành;
+3|157.9|Chủ tịch Ủy ban nhân dân các xã, phường và các tổ chức, cá nhân liên quan chịu
+3|173.9|trách nhiệm thi hành Quyết định này.
+3|212.3|TM. ỦY BAN NHÂN DÂN
+3|227.3|KT. CHỦ TỊCH
+3|242.2|PHÓ CHỦ TỊCH
+3|274.5|Phan Trọng Tấn
+4|72.5|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+4|88.1|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+4|140.1|QUY ĐỊNH
+4|156.2|Định mức kinh tế - kỹ thuật thống kê, kiểm kê đất đai
+4|172.3|và lập bản đồ hiện trạng sử dụng đất trên địa bàn tỉnh Phú Thọ
+4|188.1|(Ban hành kèm theo Quyết định số: 01/2026/QĐ-UBND)
+4|225.1|Chương I
+4|246.1|QUY ĐỊNH CHUNG
+4|268.6|Điều 1. Phạm vi điều chỉnh
+4|290.5|Quyết định này quy định định mức lao động, vật tư, thiết bị, năng lượng
+4|306.6|sử dụng trong thực hiện thống kê đất đai định kỳ hằng năm; kiểm kê đất đai và
+4|322.6|lập bản đồ hiện trạng sử dụng đất định kỳ 5 năm và kiểm kê đất đai chuyên đề
+4|338.7|(kể cả kiểm kê chuyên đề thực hiện gắn với việc kiểm kê đất đai định kỳ) do Ủy
+4|354.8|ban nhân dân các cấp thuộc tỉnh Phú Thọ thực hiện.
+4|377.1|Điều 2. Đối tượng áp dụng
+4|399.1|Cơ quan quản lý nhà nước về đất đai; các cơ quan, tổ chức, cá nhân có liên
+4|415.2|quan đến việc lập dự toán, thanh quyết toán kinh phí thực hiện thống kê, kiểm kê
+4|431.3|đất đai và lập bản đồ hiện trạng sử dụng đất trên địa bàn tỉnh Phú Thọ sử dụng
+4|447.3|nguồn ngân sách nhà nước.
+4|469.7|Điều 3. Quy định viết tắt
+4|501.7|Nội dung viết tắt Viết tắt
+4|519.2|Cơ sở dữ liệu CSDL
+4|537.2|Định mức kinh tế - kỹ thuật Định mức KTKT
+4|555.2|Đơn vị tính sản phẩm ĐVT
+4|573.2|Bản đồ địa chính BĐĐC
+4|591.2|Bản đồ kiểm kê đất đai BĐKK
+4|609.2|Hiện trạng sử dụng đất HTSDĐ
+4|627.3|Biến động đất đai BĐĐĐ
+4|645.3|Thống kê đất đai TKĐĐ
+4|663.3|Kiểm kê đất đai KKĐĐ
+4|681.3|Địa chính viên Hạng IV, Bậc 4 ĐCVIV.4
+4|699.3|Địa chính viên Hạng IV, Bậc 6 ĐCVIV.6
+4|717.3|Địa chính viên Hạng III, Bậc 2 ĐCVIII.2
+4|735.3|Địa chính viên Hạng III, Bậc 3 ĐCVIII.3
+4|753.3|Địa chính viên Hạng III, Bậc 4 ĐCVIII.4
+5|67.6|Nội dung viết tắt Viết tắt
+5|85.1|Địa chính viên Hạng III, Bậc 5 ĐCVIII.5
+5|103.1|Lao động kỹ thuật LĐKT
+5|121.1|Ủy ban nhân dân UBND
+5|139.1|Văn phòng đăng ký đất đai VPĐKĐĐ
+5|162.5|Điều 4. Các thành phần của định mức kinh tế - kỹ thuật thống kê,
+5|178.6|kiểm kê đất đai và lập bản đồ hiện trạng sử dụng đất
+5|200.5|1. Định mức lao động: là chi phí lao động trực tiếp để sản xuất ra một sản
+5|216.5|phẩm (thực hiện một bước công việc). Nội dung của định mức lao động gồm:
+5|238.7|a) Nội dung công việc: liệt kê mô tả nội dung công việc, quy định các
+5|254.8|thao tác cơ bản, chủ yếu để thực hiện bước công việc.
+5|276.9|b) Định biên: xác định cấp bậc lao động kỹ thuật để thực hiện từng nội
+5|293.0|dung công việc theo quy định tại Thông tư số 52/2015/TTLT-BTNMT-BNV
+5|309.1|ngày 08 tháng 12 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường và Bộ
+5|325.2|trưởng Bộ Nội vụ ban hành Thông tư liên tịch quy định mã số và tiêu chuẩn
+5|341.2|chức danh nghề nghiệp viên chức chuyên ngành địa chính và Thông tư số
+5|357.4|12/2022/TT-BTNMT ngày 24 tháng 10 năm 2022 của Bộ trưởng Bộ Tài nguyên
+5|373.5|và Môi trường sửa đổi, bổ sung một số quy định về tiêu chuẩn chức danh nghề
+5|389.6|nghiệp viên chức ngành tài nguyên và môi trường.
+5|411.7|c) Định mức: quy định thời gian lao động trực tiếp sản xuất một đơn vị
+5|427.8|sản phẩm (thực hiện một bước công việc); đơn vị tính là ngày công cá nhân hoặc
+5|443.9|ngày công nhóm/đơn vị sản phẩm; ngày công (ca) tính bằng 08 giờ làm việc;
+5|466.1|Các mức ngoại nghiệp thể hiện dưới dạng phân số, trong đó: Tử số là mức
+5|482.1|lao động kỹ thuật (tính theo công nhóm hoặc công cá nhân) và Mẫu số là mức
+5|498.2|lao động phổ thông, tính theo công cá nhân;
+5|520.3|Lao động phổ thông là cán bộ các thôn, bản, ấp, tổ dân phố, những người
+5|536.4|am hiểu tình hình đất đai ở địa bàn được thuê mướn để thực hiện các công việc
+5|552.5|giản đơn trong công tác thống kê, kiểm kê đất đai và lập bản đồ hiện trạng sử
+5|568.5|dụng đất;
+5|590.7|Mức lao động kỹ thuật ngừng nghỉ việc do thời tiết của lao động kỹ thuật
+5|606.8|ngoại nghiệp được tính thêm 0,25 mức ngoại nghiệp quy định tại các bảng mức.
+5|651.0|2. Định mức vật tư và thiết bị
+5|673.1|a) Định mức vật tư và thiết bị bao gồm định mức sử dụng vật liệu, định
+5|689.2|mức sử dụng dụng cụ và định mức sử dụng thiết bị (máy móc;
+5|711.4|Định mức sử dụng vật liệu là số lượng các vật liệu cần thiết sử dụng để
+5|727.5|sản xuất ra một đơn vị sản phẩm (thực hiện một bước công việc);
+5|749.5|Định mức sử dụng dụng cụ là số ca mà người lao động trực tiếp sử dụng
+5|765.6|các dụng cụ cần thiết để sản xuất ra một đơn vị sản phẩm (thực hiện một bước
+6|65.3|công việc);
+6|87.4|Định mức sử dụng thiết bị là số ca mà người lao động trực tiếp sử dụng
+6|103.5|các thiết bị cần thiết để sản xuất ra một đơn vị sản phẩm (thực hiện một bước
+6|119.6|công việc).
+6|141.8|b) Thời hạn sử dụng dụng cụ, thiết bị thực hiện theo quy định tại Thông tư
+6|157.9|số 23/2023/TT-BTC ngày 25 tháng 4 năm 2023 của Bộ trưởng Bộ Tài chính và
+6|173.9|các quy định của pháp luật có liên quan.
+6|196.0|c) Điện năng tiêu hao của các dụng cụ, thiết bị dùng điện được tính trên
+6|212.1|cơ sở công suất của dụng cụ, thiết bị, 08 giờ làm việc trong 1 ngày công (ca) và
+6|228.2|định mức sử dụng dụng cụ, thiết bị. Mức điện năng trong các bảng định mức đã
+6|244.4|được tính theo công thức sau: Mức điện = (Công suất thiết bị/giờ x 08 giờ x số
+6|260.5|ca sử dụng thiết bị) + 5% hao hụt.
+6|282.8|Điều 5. Quy định về đơn vị tính trong định mức
+6|304.6|1. “Bộ/xã” tính cho sản phẩm là báo cáo hoặc bản đồ hoặc bộ tài liệu cần
+6|320.7|hoàn thành theo quy định cho 01 xã.
+6|342.8|2. “Khoanh/xã” tính cho xã có số lượng khoanh biến động trung bình về
+6|358.9|hình thể, loại đất, loại đối tượng sử dụng đất và đối tượng quản lý đất trong năm
+6|375.1|thống kê hoặc trong kỳ kiểm kê.
+6|397.2|3. “Bộ/tỉnh” tính cho sản phẩm là báo cáo hoặc bản đồ hoặc bộ tài liệu
+6|413.2|hoặc đối tượng kiểm kê chuyên đề cần hoàn thành theo quy định cho cấp tỉnh.
+6|435.3|4. “Thửa/tỉnh” tính cho số lượng thửa biến động trung bình về hình thể,
+6|451.4|loại đất, loại đối tượng sử dụng đất và đối tượng quản lý đất trong năm thống kê
+6|467.5|hoặc trong kỳ kiểm kê của cấp tỉnh.
+6|489.7|5. Khoanh đất tại Quy định này được thực hiện theo quy định tại khoản 1
+6|505.8|Điều 20 Thông tư số 08/2024/TT-BTNMT ngày 31 tháng 07 năm 2024 của Bộ
+6|521.9|trưởng Bộ Tài nguyên và Môi trường.
+6|543.9|6. Hệ số quy mô diện tích, hệ số điều chỉnh khu vực và hệ số tỷ lệ bản đồ
+6|560.0|ở cấp xã theo Phụ lục số I dưới đây:
+6|582.1|a) Hệ số quy mô diện tích cấp xã (K )
+6|587.6|dtx
+6|624.1|Diện tích tự Hệ số
+6|631.6|STT Công thức tính
+6|638.7|nhiên (ha) (K )
+6|643.1|dtx
+6|660.1|Hệ số của xã cần tính = 0,5+((1,0-0,5)/(1000 -
+6|667.6|1 ≤100 - 1.000 0,5 - 1,00
+6|675.1|100))x(diện tích của xã cần tính-100)
+6|696.5|Hệ số của xã cần tính = 1,01+((1,1 - 1,01)/(2000 -
+6|704.1|2 >1.000 - 2.000 1,01 - 1,10
+6|711.5|1000)) x (diện tích của xã cần tính - 1000)
+6|730.0|Hệ số của xã cần tính =1,11+((1,2 - 1,11)/(5.000 -
+6|737.4|3 >2.000 - 5.000 1,11 - 1,20
+6|744.9|2000))x(diện tích của xã cần tính - 2000)
+7|69.0|Diện tích tự Hệ số
+7|76.5|STT Công thức tính
+7|83.7|nhiên (ha) (K )
+7|88.1|dtx
+7|102.1|>5.000 - Hệ số của xã cần tính =1,21+((1,3 - 1,21)/(10.000 -
+7|109.6|4 1,21 - 1,30
+7|117.1|10.000 5000))x(diện tích của xã cần tính - 5000)
+7|140.6|>10.000 - Hệ số của xã cần tính =1,31+((1,4 - 1,31)/(150.000 -
+7|148.1|5 1,31 - 1,40
+7|155.6|150.000 10.000))x(diện tích của xã cần tính - 10.000)
+7|179.2|b) Hệ số điều chỉnh khu vực (K )
+7|184.7|kv
+7|204.7|STT Diện tích tự nhiên (ha) Hệ số (K )
+7|209.1|kv
+7|226.1|1 Các xã khu vực miền núi 0,9
+7|247.6|2 Các xã khu vực đồng bằng 1,0
+7|269.1|3 Các xã nằm trong khu vực phát triển đô thị 1,1
+7|290.5|4 Các phường 1,2
+7|315.1|c) Hệ số tỷ lệ bản đồ cấp xã (K )
+7|320.6|tlx
+7|341.2|Tỷ lệ Diện tích tự
+7|347.8|STT K Công thức tính
+7|351.8|tlx
+7|355.0|bản đồ nhiên (ha)
+7|375.5|≤ 1.000 1,00 Hệ số K của xã cần tính = 1,0
+7|379.5|tlx
+7|395.9|K của xã cần tính =1,01+((1,15-1,01) /(2.000-
+7|399.9|>1.000 - 2.000 1,01 - 1,15 tlx
+7|409.7|1 1/5000 1.000))x(diện tích của xã cần tính-1.000)
+7|430.0|K của xã cần tính =1,16+((1,25-1,16)/(3.000-
+7|434.0|>2.000 - 3.000 1,16 - 1,25 tlx
+7|443.8|2.000))x(diện tích của xã cần tính-2.000)
+7|464.4|K của xã cần tính = 0,95 + ((1,0-0,95)/(7.000-
+7|468.5|>3.000 - 7.000 0,95 - 1,00 tlx
+7|478.2|3.000)) x (diện tích của của xã cần tính -3.000)
+7|499.7|K của xã cần tính = 1,01+((1,15-1,01)/(10.000-
+7|503.8|2 1/10.000 >7.000 - 10.000 1,01 - 1,15 tlx
+7|513.5|7.000)) x (diện tích của xã cần tính -7.000)
+7|534.5|K của xã cần tính = 1,16 + ((1,25-1,16)/(12.000-
+7|538.6|>10.000 -12.000 1,16 - 1,25 tlx
+7|548.3|10.000)) x (diện tích của xã cần tính -10.000)
+7|567.0|K của xã cần tính =0,95+((1,0-0,95)/(20.000-
+7|571.1|> 12.000 - 20.000 0,95 - 1,00 tlx
+7|580.8|12.000))x(diện tích của xã cần tính-12.000)
+7|601.0|K của xã cần tính =1,01+((1,15-1,01)/(50.000-
+7|605.0|3 1/25.000 > 20.000 - 50.000 1,01 - 1,15 tlx
+7|614.8|20.000))x(diện tích của xã cần tính-20.000)
+7|636.5|K của xã cần tính = 1,16+((1,25-1,16) / (100.000-
+7|640.6|>50.000 - 100.000 1,16 - 1,25 tlx
+7|650.3|50.000)) x (diện tích của xã cần tính-50.000)
+8|70.0|Chương II
+8|91.0|ĐỊNH MỨC LAO ĐỘNG
+8|112.0|Mục 1
+8|130.0|THỐNG KÊ ĐẤT ĐAI
+8|170.8|Điều 6. Thống kê đất đai cấp xã
+8|192.8|1. Công tác chuẩn bị
+8|214.9|a) Thu thập các hồ sơ, tài liệu, bản đồ, số liệu liên quan đến biến động đất
+8|230.9|đai trong năm thống kê trên địa bàn cấp xã, hồ sơ địa giới đơn vị hành chính cấp
+8|247.0|xã; số liệu kiểm kê đất đai của kỳ trước hoặc số liệu thống kê đất đai được thực
+8|263.1|hiện trong năm trước của cấp xã; tiếp nhận Danh sách các trường hợp biến động
+8|279.2|trong năm thống kê đất đai và kỳ kiểm kê đất đai do Văn phòng đăng ký đất đai
+8|295.4|chuyển đến;
+8|317.5|b) Xác định phạm vi thống kê đất đai ở cấp xã theo quy định;
+8|339.6|c) Phân loại, đánh giá và lựa chọn các hồ sơ, tài liệu, bản đồ, số liệu thu thập.
+8|361.6|2. Rà soát, cập nhật, chỉnh lý các biến động đất đai trong năm thống kê
+8|383.7|a) Các trường hợp thay đổi về loại đất, đối tượng sử dụng đất, đối tượng
+8|399.8|được giao quản lý đất tại danh sách các trường hợp biến động trong năm thống
+8|415.9|kê đất đai do Văn phòng đăng ký đất đai chuyển đến; cập nhật thông tin trước và
+8|432.1|sau biến động của khoanh đất vào Danh sách các trường hợp biến động trong
+8|448.2|năm thống kê đất đai và kỳ kiểm kê đất đai theo quy định;
+8|470.3|b) Khoanh vẽ nội nghiệp vào bản đồ kiểm kê đất đai và biên tập tổng hợp
+8|486.3|các thửa đất thành các khoanh đất theo quy định;
+8|508.4|c) Tính toán diện tích trong năm thống kê đất đai theo từng khoanh đất,
+8|524.5|cập nhật các khoanh đất có thay đổi lên bản đồ kiểm kê đất đai.
+8|546.7|3. Xử lý, tổng hợp số liệu thống kê đất đai của cấp xã và lập các biểu theo
+8|562.8|quy định và lập Danh sách các khoanh đất thống kê, kiểm kê đất đai.
+8|584.9|4. Phân tích, đánh giá hiện trạng sử dụng đất, nguyên nhân biến động đất
+8|600.9|đai trong năm thống kê đất đai so với số liệu thống kê đất đai của năm liền trước
+8|617.1|và kiểm kê đất đai của kỳ liền trước, đề xuất các giải pháp tăng cường quản lý,
+8|633.1|nâng cao hiệu quả sử dụng đất trên địa bàn cấp xã.
+8|655.3|5. Xây dựng báo cáo kết quả thống kê đất đai cấp xã với nội dung chính
+8|677.4|a) Khái quát về điều kiện tự nhiên, kinh tế - xã hội; tình hình tổ chức thực
+8|693.5|hiện, nguồn số liệu, tài liệu sử dụng để tổng hợp thống kê đất đai tại cấp xã và
+8|709.6|đánh giá độ tin cậy của tài liệu, số liệu thu thập;
+8|731.6|b) Đánh giá hiện trạng sử dụng đất; phân tích biến động đất đai trong năm
+8|747.7|thống kê đất đai;
+9|65.3|c) Đánh giá cụ thể đối với trường hợp thay đổi về địa giới đơn vị hành
+9|81.4|chính, việc chưa thống nhất về địa giới đơn vị hành chính (nếu có);
+9|103.5|d) Đề xuất, kiến nghị.
+9|125.6|6. Hoàn thiện, phê duyệt kết quả thống kê đất đai cấp xã.
+9|147.8|7. In sao và giao nộp kết quả thống kê đất đai theo quy định.
+9|186.2|Bảng 01
+9|209.9|Định mức
+9|217.5|STT Nội dung công việc Đơn vị tính Định biên
+9|224.6|Công/ĐVT
+9|241.5|1 Công tác chuẩn bị
+9|261.8|Thu thập các hồ sơ, tài liệu, bản đồ, số liệu
+9|276.7|liên quan đến biến động đất đai trong năm
+9|291.7|thống kê trên địa bàn cấp xã, hồ sơ địa giới
+9|306.6|đơn vị hành chính cấp xã; số liệu kiểm kê
+9|321.6|đất đai của kỳ trước hoặc số liệu thống kê
+9|329.0|1.1 Bộ/xã 1ĐCVIV.4 1,00
+9|336.6|đất đai được thực hiện trong năm trước của
+9|351.4|cấp xã; tiếp nhận Danh sách các trường hợp
+9|366.4|biến động trong năm thống kê đất đai và kỳ
+9|381.3|kiểm kê đất đai do Văn phòng đăng ký đất
+9|396.3|đai chuyển đến
+9|415.5|Xác định phạm vi thống kê đất đai ở cấp xã
+9|423.0|1.2 Bộ/xã 1ĐCVIV.4 1,00
+9|430.4|theo quy định
+9|446.4|Phân loại, đánh giá và lựa chọn các hồ sơ,
+9|453.8|1.3 Bộ/xã 1ĐCVIV.4 1,00
+9|461.4|tài liệu, bản đồ, số liệu thu thập
+9|477.3|Rà soát, cập nhật, chỉnh lý các biến động
+9|484.8|2
+9|492.2|đất đai trong năm thống kê
+9|508.2|Rà soát các trường hợp thay đổi về loại đất,
+9|523.2|đối tượng sử dụng đất, đối tượng được giao
+9|538.1|2.1 quản lý đất tại danh sách các trường hợp Bộ/xã 1ĐCVIV.4 1,50
+9|553.1|biến động trong năm thống kê đất đai do
+9|567.9|Văn phòng đăng ký đất đai chuyển đến
+9|583.9|Cập nhật thông tin trước và sau biến động
+9|591.9|2.2
+9|598.9|của khoanh đất vào Danh sách các trường
+9|606.3|Khoanh/xã 1ĐCVIV.4 4,00
+9|613.8|hợp biến động trong năm thống kê đất đai
+9|628.8|và kỳ kiểm kê đất đai
+9|644.8|Khoanh vẽ nội nghiệp vào bản đồ kiểm kê
+9|659.7|đất đai và biên tập tổng hợp các thửa đất
+9|674.7|thành các khoanh đất theo quy định; Tính
+9|682.1|2.3 Khoanh/xã 1ĐCVIV.4 2,40
+9|689.7|toán diện tích trong năm thống kê đất đai
+9|704.5|theo từng khoanh đất, cập nhật các khoanh
+9|719.5|đất có thay đổi lên bản đồ kiểm kê đất đai
+9|735.5|Xử lý, tổng hợp số liệu thống kê đất đai của
+9|750.4|3 cấp xã và lập các biểu theo quy định và lập Bộ/xã 1ĐCVIV.4 3,00
+9|765.4|Danh sách các khoanh đất thống kê, kiểm
+10|66.5|Định mức
+10|74.1|STT Nội dung công việc Đơn vị tính Định biên
+10|81.2|Công/ĐVT
+10|97.1|kê đất đai
+10|115.1|Phân tích, đánh giá hiện trạng sử dụng đất,
+10|130.0|nguyên nhân biến động đất đai trong năm
+10|145.0|thống kê đất đai so với số liệu thống kê đất
+10|160.0|4 đai của năm liền trước và kiểm kê đất đai Bộ/xã 1ĐCVIV.4 3,00
+10|174.9|của kỳ liền trước, đề xuất các giải pháp
+10|189.9|tăng cường quản lý, nâng cao hiệu quả sử
+10|204.8|dụng đất trên địa bàn cấp xã
+10|220.7|Xây dựng báo cáo kết quả thống kê đất đai
+10|228.2|5 Bộ/xã 1ĐCVIV.4 4,00
+10|235.7|cấp xã
+10|251.7|Hoàn thiện, phê duyệt kết quả thống kê đất
+10|259.2|6 Bộ/xã 1ĐCVIV.4 0,50
+10|266.6|đai cấp xã
+10|282.6|In sao và giao nộp kết quả thống kê đất đai
+10|290.0|7 Bộ/xã 1ĐCVIV.4 0,50
+10|297.6|theo quy định
+10|319.9|Ghi chú:
+10|340.4|(1) Định mức tại Bảng 01 nêu trên (không bao gồm công việc tại điểm 2.2 và
+10|355.4|2.3) tính cho xã trung bình (xã đồng bằng có diện tích bằng 1.000 ha). Khi tính định
+10|370.3|mức cho từng xã cụ thể thì căn cứ vào diện tích tự nhiên và mức độ khó khăn thực tế
+10|385.3|của xã đó để tính theo công thức sau:
+10|406.2|M = M x K x K
+10|410.6|X tbx dtx kv
+10|427.2|Trong đó:
+10|448.2|- M là mức lao động của xã cần tính;
+10|452.6|X
+10|469.1|- M là mức lao động của xã trung bình;
+10|473.5|tbx
+10|490.1|- K hệ số quy mô diện tích cấp xã (được xác định theo điểm a khoản 6 Điều 5
+10|494.5|dtx
+10|504.9|của định mức);
+10|525.9|- K là hệ số điều chỉnh khu vực (được xác định theo điểm b khoản 6 Điều 5
+10|530.4|kv
+10|540.8|của định mức).
+10|561.8|(2) Định mức tại điểm 2.2 và 2.3 Bảng 01 tính cho xã có 16 khoanh biến động
+10|576.8|về hình thể, loại đất, loại đối tượng sử dụng đất và đối tượng quản lý đất cần thống kê
+10|591.7|(khi tính cho một khoanh đất thì mức công tại điểm 2.2 và 2.3 chia cho 16 khoanh).
+10|606.7|Trường hợp xã có mức độ biến động lớn hơn hoặc nhỏ hơn 16 khoanh thì lấy mức tính
+10|621.6|cho một khoanh đất x số lượng khoanh thực tế.
+10|643.0|Điều 7. Thống kê đất đai cấp tỉnh
+10|664.8|1. Công tác chuẩn bị
+10|686.9|a) Thu thập các hồ sơ, tài liệu, số liệu liên quan đến biến động đất đai
+10|703.0|trong năm thống kê trên địa bàn cấp tỉnh, hồ sơ quy hoạch, kế hoạch sử dụng đất
+10|719.2|của cấp tỉnh, hồ sơ địa giới đơn vị hành chính cấp tỉnh; số liệu kiểm kê đất đai
+10|735.2|của kỳ trước hoặc số liệu thống kê đất đai được thực hiện trong năm trước của
+10|751.3|cấp tỉnh và các tài liệu khác có liên quan;
+11|65.3|b) Xác định phạm vi thống kê đất đai ở cấp tỉnh theo quy định;
+11|87.4|c) Phân loại, đánh giá và lựa chọn các hồ sơ, tài liệu, số liệu thu thập.
+11|109.5|2. Rà soát, tổng hợp các biến động đất đai trong năm thống kê đối với các
+11|125.6|trường hợp có biến động về loại đất, đối tượng sử dụng đất, đối tượng được giao
+11|141.8|quản lý đất đã thực hiện thủ tục về giao đất, cho thuê đất, chuyển mục đích sử
+11|157.9|dụng đất, thu hồi đất trong năm thống kê đất đai đối với tổ chức trong nước; tổ
+11|173.9|chức tôn giáo, tổ chức tôn giáo trực thuộc; người gốc Việt Nam định cư ở nước
+11|190.0|ngoài, tổ chức kinh tế có vốn đầu tư nước ngoài; tổ chức nước ngoài có chức
+11|206.1|năng ngoại giao vào Danh sách các trường hợp biến động trong năm thống kê
+11|222.2|đất đai và kỳ kiểm kê đất đai để gửi Ủy ban nhân dân cấp xã, trừ các đơn vị cấp
+11|238.4|xã đã có cơ sở dữ liệu đất đai đang được quản lý, vận hành đồng bộ ở các cấp.
+11|260.5|3. Tiếp nhận kết quả thống kê đất đai của cấp xã và kết quả thống kê đất
+11|276.6|quốc phòng, đất an ninh do Bộ Quốc phòng và Bộ Công an chuyển đến
+11|298.6|a) Rà soát, kiểm tra kết quả thống kê đất đai của cấp xã về tính đầy đủ và
+11|314.7|nội dung thống kê đất đai theo quy định; chỉ đạo cấp xã chỉnh sửa, hoàn thiện số
+11|330.8|liệu, báo cáo kết quả thống kê đất đai (nếu có);
+11|352.9|b) Rà soát, đối chiếu số liệu đất quốc phòng, đất an ninh do Bộ Quốc
+11|369.1|phòng và Bộ Công an chuyên đến với số liệu địa phương tổng hợp; trường hợp
+11|385.2|số liệu có sự sai lệch thì đề nghị Bộ Quốc phòng và Bộ Công an xem xét để
+11|401.2|thống nhất.
+11|423.3|4. Xử lý, tổng hợp số liệu thống kê đất đai của cấp tỉnh và lập các biểu
+11|439.4|theo quy định.
+11|461.5|5. Phân tích, đánh giá hiện trạng sử dụng đất, nguyên nhân biến động đất
+11|477.7|đai trong năm thống kê đất đai so với số liệu thống kê đất đai của năm liền trước
+11|493.8|và kiểm kê đất đai của kỳ liền trước, đề xuất các giải pháp tăng cường quản lý,
+11|509.9|nâng cao hiệu quả sử dụng đất trên địa bàn cấp tỉnh.
+11|531.9|6. Xây dựng báo cáo kết quả thống kê đất đai cấp tỉnh với nội dung chính
+11|554.0|a) Khái quát về điều kiện tự nhiên, kinh tế - xã hội; tình hình tổ chức thực
+11|570.1|hiện, nguồn số liệu, tài liệu sử dụng để tổng hợp thống kê đất đai tại cấp tỉnh và
+11|586.2|đánh giá độ tin cậy của tài liệu, số liệu thu thập;
+11|608.4|b) Đánh giá hiện trạng sử dụng đất; đánh giá tình hình thực hiện quy
+11|624.5|hoạch, kế hoạch sử dụng đất trong năm thống kê đất đai; phân tích biến động đất
+11|640.6|đai trong năm thống kê đất đai;
+11|662.7|c) Đánh giá đối với trường hợp thay đổi về địa giới đơn vị hành chính,
+11|678.7|việc chưa thống nhất về địa giới đơn vị hành chính (nếu có);
+11|700.8|d) Đề xuất, kiến nghị biện pháp nâng cao hiệu quả quản lý, sử dụng đất.
+11|723.0|7. Chỉnh sửa, hoàn thiện số liệu, báo cáo kết quả thống kê đất đai cấp tỉnh
+11|739.1|trong trường hợp Bộ Nông nghiệp và Môi trường đề nghị theo quy định.
+12|65.3|8. Hoàn thiện, phê duyệt và công bố kết quả thống kê đất đai cấp tỉnh theo
+12|81.4|quy định.
+12|103.5|9. In sao và giao nộp kết quả thống kê đất đai theo quy định.
+12|122.6|Bảng 02
+12|143.3|Định mức
+12|150.8|STT Nội dung công việc ĐVT Định biên
+12|157.9|Công/ĐVT
+12|173.8|Công tác chuẩn bị: Thu thập các hồ sơ, tài liệu, số
+12|188.8|liệu liên quan đến biến động đất đai trong năm
+12|203.7|1 thống kê trên địa bàn cấp tỉnh. Xác định phạm vi Bộ/tỉnh 1ĐCVIII.3 2,10
+12|218.7|thống kê đất đai ở cấp tỉnh (nếu có). Phân loại, đánh
+12|233.7|giá và lựa chọn các hồ sơ, tài liệu, số liệu thu thập
+12|249.5|Rà soát, tổng hợp các biến động đất đai trong năm
+12|264.6|thống kê đối với các trường hợp có biến động về loại
+12|279.6|đất, đối tượng sử dụng đất, đối tượng được giao quản
+12|294.4|lý đất đã thực hiện thủ tục về giao đất, cho thuê đất,
+12|309.4|chuyển mục đích sử dụng đất, thu hồi đất trong năm
+12|324.3|thống kê đất đai đối với tổ chức trong nước; tổ chức
+12|339.3|tôn giáo, tổ chức tôn giáo trực thuộc; người gốc Việt
+12|346.8|2 Thửa/tỉnh 1ĐCVIII.3 25,20
+12|354.2|Nam định cư ở nước ngoài, tổ chức kinh tế có vốn đầu
+12|369.2|tư nước ngoài; tổ chức nước ngoài có chức năng ngoại
+12|384.2|giao vào Danh sách các trường hợp biến động trong
+12|399.1|năm thống kê đất đai và kỳ kiểm kê đất đai để gửi Ủy
+12|414.1|ban nhân dân cấp xã, trừ các đơn vị cấp xã đã có cơ sở
+12|429.0|dữ liệu đất đai đang được quản lý, vận hành đồng bộ ở
+12|444.0|các cấp.
+12|459.9|Tiếp nhận kết quả thống kê đất đai của cấp xã và
+12|474.8|3 kết quả thống kê đất quốc phòng, đất an ninh do
+12|489.8|Bộ Quốc phòng và Bộ Công an chuyển đến
+12|509.9|Rà soát, kiểm tra kết quả kiểm kê đất đai của cấp
+12|524.9|xã về tính đầy đủ và nội dung kiểm kê đất đai theo
+12|532.3|3.1 Bộ/tỉnh 1ĐCVIII.3 31,50
+12|539.7|quy định; chỉ đạo cấp xã chỉnh sửa, hoàn thiện số
+12|554.7|liệu, báo cáo kết quả kiểm kê đất đai (nếu có)
+12|574.8|Rà soát, đối chiếu số liệu đất quốc phòng, đất an
+12|589.8|ninh do Bộ Quốc phòng và Bộ Công an chuyển
+12|604.7|3.2 đến với số liệu do địa phương tổng hợp; trường Bộ/tỉnh 1ĐCVIII.3 2,00
+12|619.7|hợp số liệu có sự sai lệch thì đề nghị Bộ Quốc
+12|634.7|phòng và Bộ Công an xem xét để thống nhất.
+12|654.0|Xử lý, tổng hợp số liệu thống kê đất đai của cấp
+12|661.6|4 Bộ/tỉnh 2ĐCVIII.3 12,60
+12|669.0|tỉnh và lập các biểu theo quy định.
+12|688.5|Phân tích, đánh giá hiện trạng sử dụng đất, nguyên
+12|703.3|nhân biến động đất đai trong năm thống kê đất đai
+12|718.3|so với số liệu thống kê đất đai của năm liền trước
+12|725.8|5 Bộ/tỉnh 1ĐCVIII.3 23,10
+12|733.3|và kiểm kê đất đai của kỳ liền trước, đề xuất các
+12|748.2|giải pháp tăng cường quản lý, nâng cao hiệu quả
+12|763.2|sử dụng đất trên địa bàn cấp tỉnh.
+13|66.5|Định mức
+13|74.1|STT Nội dung công việc ĐVT Định biên
+13|81.2|Công/ĐVT
+13|101.8|6 Xây dựng báo cáo kết quả kiểm kê đất đai cấp tỉnh Bộ/tỉnh 2ĐCVIII.3 14,70
+13|127.4|Chỉnh sửa, hoàn thiện số liệu, báo cáo kết quả thống
+13|142.3|7 kê đất đai cấp tỉnh trong trường hợp Bộ Nông nghiệp Bộ/tỉnh 1ĐCVIII.3 3,00
+13|157.3|và Môi trường đề nghị theo quy định.
+13|184.5|Hoàn thiện, phê duyệt và công bố kết quả thống
+13|191.9|8 Bộ/tỉnh 2ĐCVIV.6 2,10
+13|199.5|kê đất đai cấp tỉnh theo quy định
+13|221.8|In sao và giao nộp kết quả thống kê đất đai theo
+13|229.4|9 Bộ/tỉnh 2ĐCVIV.6 2,10
+13|236.8|quy định.
+13|259.2|Ghi chú:
+13|279.7|(1) Định mức tại Bảng 02 nêu trên (không bao gồm công việc tại điểm 2) tính
+13|294.7|cho tỉnh Phú Thọ.
+13|315.7|(2) Định mức tại điểm 2 Bảng 02 tính cho số lượng thửa biến động về hình thể,
+13|330.6|loại đất, loại đối tượng sử dụng đất và đối tượng quản lý đất có liên quan đến tổ chức
+13|345.6|sử dụng đất cần thống kê trung bình hằng năm 390 thửa (khi tính mức cho một thửa
+13|360.4|đất thì mức công tại điểm 2 chia cho 390 thửa). Trường hợp có mức độ biến động lớn
+13|375.4|hơn hoặc nhỏ hơn 390 thửa thì lấy mức tính cho một thửa đất x số lượng thửa thực tế.
+14|70.0|Mục 2
+14|88.0|KIỂM KÊ ĐẤT ĐAI
+14|127.4|Điều 8. Kiểm kê đất đai cấp xã
+14|149.2|1. Công tác chuẩn bị
+14|171.3|a) Xây dựng kế hoạch thực hiện kiểm kê đất đai trên địa bàn cấp xã;
+14|193.4|b) Phổ biến, quán triệt nhiệm vụ đến các cán bộ và tuyên truyền cho
+14|209.6|người dân về kế hoạch thực hiện kiểm kê đất đai;
+14|231.7|c) Đánh giá thực trạng nguồn lực, thiết bị kỹ thuật; phân công trách nhiệm
+14|247.7|và sự phối hợp giữa các lực lượng liên quan của cấp xã để thực hiện đảm bảo về
+14|263.8|nội dung và thời gian theo quy định;
+14|285.9|d) Thu thập các hồ sơ, tài liệu, bản đồ, số liệu liên quan đến biến động đất
+14|302.0|đai trong kỳ kiểm kê đất đai trên địa bàn cấp xã, hồ sơ kết quả kiểm kê đất đai
+14|318.2|kỳ trước và kết quả thống kê đất đai hằng năm trong kỳ kiểm kê đất đai của cấp
+14|334.3|xã; rà soát cơ sở dữ liệu đất đai (nếu có); tiếp nhận Danh sách các trường hợp
+14|350.4|biến động trong năm thống kê đất đai và kỳ kiểm kê đất đai do Văn phòng đăng
+14|366.4|ký đất đai chuyển đến;
+14|388.5|đ) Xác định phạm vi kiểm kê đất đai ở cấp xã theo quy định.
+14|410.6|2. Rà soát, đối chiếu, lựa chọn các tài liệu, số liệu, bản đồ thu thập để sử
+14|426.7|dụng cho lập bản đồ kiểm kê đất đai
+14|448.9|a) Đối với cấp xã đã có cơ sở dữ liệu đất đai được xây dựng sau thời điểm
+14|465.0|lập bản đồ kiểm kê đất đai kỳ trước mà đang được vận hành thì sử dụng cơ sở
+14|481.1|dữ liệu đất đai để thực hiện lập bản đồ kiểm kê đất đai;
+14|503.1|b) Đối với cấp xã chưa có cơ sở dữ liệu đất đai nhưng đã có bản đồ địa
+14|519.2|chính thành lập sau thời điểm lập bản đồ kiểm kê đất đai kỳ trước thì sử dụng
+14|535.3|bản đồ địa chính để thực hiện lập bản đồ kiểm kê đất đai. Đối với cấp xã có bản
+14|551.5|đồ kiểm kê đất đai kỳ trước được lập từ bản đồ địa chính nhưng tại thời điểm
+14|567.6|kiểm kê đất đai chưa xây dựng cơ sở dữ liệu đất đai thì sử dụng bản đồ kiểm kê
+14|583.7|đất đai kỳ trước;
+14|605.7|c) Đối với cấp xã có bản đồ kiểm kê đất đai kỳ trước chưa được lập từ bản
+14|621.9|đồ địa chính và không có các nguồn tài liệu tại điểm a và điểm b khoản này thì
+14|637.9|sử dụng các nguồn tài liệu sau (nếu có): bình đồ ảnh mới thành lập trước thời
+14|654.0|điểm kiểm kê không quá 02 năm đã được nắn chỉnh về cơ sở toán học của bản
+14|670.2|đồ kiểm kê đất đai cần lập theo quy định; dữ liệu không gian đất đai nền; cơ sở
+14|686.3|dữ liệu nền địa lý quốc gia; hệ thống bản đồ địa hình quốc gia mới thành lập sau
+14|702.4|kỳ kiểm kê đất đai gần nhất có tỷ lệ lớn hơn hoặc bằng tỷ lệ bản đồ kiểm kê đất
+14|718.5|đai đã lập kỳ trước để lập bản đồ kiểm kê đất đai.
+14|740.5|3. In tài liệu phục vụ cho kiểm kê đất đai.
+14|762.6|4. Điều tra, rà soát, cập nhật, chỉnh lý các biến động đất đai trong kỳ kiểm kê
+15|65.3|a) Rà soát các trường hợp thay đổi về loại đất, đối tượng sử dụng đất, đối
+15|81.4|tượng được giao quản lý đất tại danh sách các trường hợp biến động trong kỳ
+15|97.5|kiểm kê đất đai do Văn phòng đăng ký đất đai chuyển đến; cập nhật thông tin
+15|113.6|trước và sau biến động của khoanh đất vào Danh sách các trường hợp biến động
+15|129.8|trong năm thống kê đất đai và kỳ kiểm kê đất đai;
+15|151.9|b) Rà soát khoanh vẽ nội nghiệp phục vụ lập bản đồ kiểm kê đất đai; tài
+15|167.9|liệu sử dụng cho điều tra kiểm kê đối với các trường hợp có biến động đã thực
+15|184.0|hiện thủ tục hành chính về đất đai và biên tập tổng hợp các thửa đất thành các
+15|200.1|khoanh đất theo quy định; in bản đồ kiểm kê đất đai phục vụ điều tra khoanh vẽ
+15|216.2|ngoại nghiệp;
+15|238.4|c) Điều tra đối soát ngoài thực địa, xác định ranh giới các khoanh đất theo
+15|254.5|loại đất, đối tượng sử dụng đất, đối tượng được giao quản lý đất;
+15|276.6|d) Chuyển vẽ, xử lý tiếp biên, đóng vùng các khoanh đất và cập nhật
+15|292.6|thông tin loại đất, đối tượng sử dụng đất, đối tượng được giao quản lý đất lên
+15|308.7|bản đồ kiểm kê đất đai dạng số từ kết quả điều tra thực địa theo chỉ tiêu kiểm kê
+15|324.8|chi tiết;
+15|346.9|đ) Chuyển vẽ, xử lý tiếp biên, đóng vùng các khoanh đất sau khi đã thực
+15|363.1|hiện theo quy định tại điểm b và điểm c khoản này để biên tập, lập bản đồ kiểm
+15|379.2|kê đất đai theo quy định;
+15|401.2|e) Lập Danh sách các khoanh đất thống kê, kiểm kê đất đai theo quy định.
+15|423.3|5. Xử lý, tổng hợp số liệu kiểm kê đất đai của cấp xã, lập các biểu quy định.
+15|445.4|6. Xây dựng báo cáo thuyết minh hiện trạng sử dụng đất với nội dung chính.
+15|467.5|a) Khái quát về tình hình quản lý đất đai của địa phương;
+15|489.7|b) Hiện trạng sử dụng đất theo từng loại đất trong các nhóm đất (nhóm đất
+15|505.8|nông nghiệp, nhóm đất phi nông nghiệp và nhóm đất chưa sử dụng);
+15|527.9|c) Hiện trạng sử dụng đất theo đối tượng sử dụng đất và đối tượng được
+15|543.9|giao quản lý đất;
+15|566.0|d) So sánh, phân tích, đánh giá hiện trạng sử dụng đất của kỳ kiểm kê đất
+15|582.1|đai với kỳ kiểm kê đất đai liền trước.
+15|604.2|7. Lập bản đồ hiện trạng sử dụng đất cấp xã và xây dựng báo cáo thuyết
+15|620.4|minh bản đồ hiện trạng sử dụng đất theo quy định.
+15|642.5|8. Xây dựng báo cáo kết quả kiểm kê đất đai cấp xã với nội dung chính.
+15|664.6|a) Khái quát về điều kiện tự nhiên, kinh tế - xã hội; tình hình tổ chức thực
+15|680.7|hiện, phương pháp điều tra, thu thập số liệu kiểm kê đất đai, nguồn gốc số liệu
+15|696.7|thu thập tại cấp xã và đánh giá độ tin cậy của số liệu thu thập;
+15|718.8|b) Đánh giá hiện trạng sử dụng đất theo các chỉ tiêu kiểm kê đất đai; phân
+15|735.0|tích nguyên nhân biến động về sử dụng đất của năm kiểm kê đất đai với số liệu
+15|751.1|của 02 kỳ kiểm kê đất đai gần nhất;
+16|65.3|c) Đánh giá tình hình chưa thống nhất về đường địa giới đơn vị hành
+16|81.4|chính thực hiện trong kỳ kiểm kê đất đai (nếu có);
+16|103.5|d) Đề xuất, kiến nghị biện pháp nâng cao hiệu quả quản lý, sử dụng đất.
+16|125.6|9. Hoàn thiện, phê duyệt kết quả kiểm kê đất đai của cấp xã.
+16|147.8|10. In sao và giao nộp kết quả kiểm kê đất đai theo quy định.
+16|163.7|Bảng 03
+16|193.0|Định mức
+16|200.5|STT Nội dung công việc ĐVT Định biên
+16|207.7|Công/ĐVT
+16|235.3|1 Công tác chuẩn bị
+16|257.5|Xây dựng kế hoạch thực hiện kiểm kê
+16|265.0|1.1 Bộ/xã 1ĐCVIV.4 2,00
+16|272.5|đất đai
+16|288.4|Đánh giá thực trạng nguồn lực, thiết bị
+16|303.3|kỹ thuật; phân công trách nhiệm và sự
+16|318.3|1.2 phối hợp giữa các lực lượng liên quan Bộ/xã 1ĐCVIV.4 2,00
+16|333.3|của cấp xã để thực hiện đảm bảo về
+16|348.2|nội dung và thời gian theo quy định
+16|365.2|Thu thập các hồ sơ, tài liệu, bản đồ, số
+16|380.2|liệu liên, hồ sơ, tiếp nhận Danh sách các
+16|395.1|1.3 trường hợp biến động trong năm thống Bộ/xã 1ĐCVIV.4 2,00
+16|410.1|kê đất đai và kỳ kiểm kê đất đai do Văn
+16|425.1|phòng đăng ký đất đai chuyển đến
+16|442.2|Xác định phạm vi kiểm kê đất đai ở Nhóm 2
+16|449.6|1.4 Bộ/xã 1,00
+16|457.1|cấp xã (1ĐCVIV.4+1ĐCVIII.2)
+16|473.6|Rà soát, đối chiếu, lựa chọn các tài
+16|481.1|Nhóm 2
+16|488.5|2 liệu, số liệu, bản đồ thu thập để sử Bộ/xã 1,00
+16|495.9|(1ĐCVIV.4+1ĐCVIII.2)
+16|503.5|dụng cho lập bản đồ kiểm kê đất đai
+16|522.7|3 In tài liệu phục vụ cho kiểm kê đất đai Bộ/xã 1ĐCVIV.6 1,00
+16|541.3|Điều tra, rà soát, cập nhật, chỉnh lý các
+16|548.9|4
+16|556.3|biến động đất đai trong kỳ kiểm kê
+16|574.2|Rà soát các trường hợp thay đổi về loại
+16|589.2|đất, đối tượng sử dụng đất, đối tượng
+16|604.1|được giao quản lý đất; cập nhật thông
+16|619.1|4.1 tin trước và sau biến động của khoanh
+16|634.0|đất vào Danh sách các trường hợp biến
+16|649.0|động trong năm thống kê và kỳ kiểm
+16|664.0|kê đất đai
+17|72.0|Định mức
+17|79.5|STT Nội dung công việc ĐVT Định biên
+17|86.7|Công/ĐVT
+17|108.1|Rà soát các trường hợp thay đổi về loại
+17|123.1|đất, đối tượng sử dụng đất, đối tượng
+17|138.1|được giao quản lý đất tại danh sách các
+17|152.9|trường hợp biến động trong kỳ kiểm kê
+17|167.9|đất đai do Văn phòng đăng ký đất đai
+17|175.4|Nhóm 2
+17|182.8|chuyển đến; cập nhật thông tin trước và
+17|188.0|4.1.1 Khoanh/xã (1ĐCVIV.6+1ĐCVIII.3) 3,00
+17|197.8|sau biến động của khoanh đất vào Danh
+17|212.7|sách các trường hợp biến động trong năm
+17|227.7|thống kê đất đai và kỳ kiểm kê đất đai tại
+17|242.7|Phụ lục IV ban hành kèm theo Thông tư
+17|257.6|số 08/2024/TT- BTNMT
+17|273.6|Rà soát khoanh vẽ nội nghiệp phục vụ
+17|288.6|lập bản đồ kiểm kê đất đai; tài liệu sử
+17|303.4|dụng cho điều tra kiểm kê đối với các
+17|318.4|4.1.2 trường hợp có biến động đã thực hiện
+17|325.9|Bộ/xã 1ĐCVIV.6 7,00
+17|333.3|thủ tục hành chính về đất đai và biên
+17|348.3|tập tổng hợp các thửa đất thành các
+17|363.3|khoanh đất theo quy định tại Điều 20
+17|378.2|Thông tư số 08/2024/TT-BTNMT
+17|394.2|In ấn bản đồ phục vụ điều tra khoanh
+17|402.2|4.1.3 Bộ/xã 1ĐCVIV.4 0,50
+17|409.2|vẽ ngoại nghiệp
+17|429.6|4.2 Điều tra, khoanh vẽ thực địa
+17|450.6|Lập kế hoạch điều tra, khoanh vẽ thực Nhóm 2
+17|458.1|Bộ/xã 1,00
+17|462.1|4.2.1
+17|465.6|địa (1ĐCVIV.6+1ĐCVIII.3)
+17|484.9|Điều tra đối soát ngoài thực địa, xác
+17|499.9|định ranh giới các khoanh đất theo loại Nhóm 2 15,00
+17|507.3|4.2.2 Khoanh/xã
+17|514.8|đất, đối tượng sử dụng đất, đối tượng (1ĐCVIV.6+1ĐCVIII.3) 15,00
+17|529.8|được giao quản lý đất
+17|545.7|Khoanh vẽ, chỉnh lý về ranh giới
+17|553.2|Nhóm 2
+17|560.6|khoanh đất (trừ trường hợp biến động Khoanh/xã 15,00
+17|568.2|4.2.3 (1ĐCVIV.4+1ĐCVIII.3)
+17|575.6|đã chỉnh lý nội nghiệp)
+17|591.6|Chuyển vẽ, xử lý tiếp biên, đóng vùng
+17|606.6|các khoanh đất và cập nhật thông tin loại
+17|621.5|4.3 đất, đối tượng sử dụng đất, đối tượng
+17|636.5|được giao quản lý đất lên bản đồ kiểm kê
+17|651.4|đất đai dạng số từ kết quả điều tra thực
+17|666.4|địa theo chỉ tiêu kiểm kê chi tiết
+17|682.3|Chuyển vẽ, xử lý tiếp biên, đóng vùng
+17|689.8|Khoanh/xã 1ĐVCIII.3 7,50
+17|694.7|4.3.1 các khoanh đất
+18|72.0|Định mức
+18|79.5|STT Nội dung công việc ĐVT Định biên
+18|86.7|Công/ĐVT
+18|109.5|Cập nhật thông tin loại đất, đối tượng
+18|124.5|sử dụng đất, đối tượng được giao quản
+18|139.5|4.3.2 lý đất lên bản đồ kiểm kê đất đai dạng Bộ/xã 1ĐCVIV.6 5,00
+18|154.4|số từ kết quả điều tra thực địa theo chỉ
+18|169.4|tiêu kiểm kê chi tiết
+18|189.4|Chuyển vẽ, xử lý tiếp biên, đóng vùng
+18|204.4|các khoanh đất sau khi đã thực hiện
+18|219.3|theo quy định tại điểm b và điểm c
+18|226.7|4.3.3 Bộ/xã 1ĐVCIII.3 8,00
+18|234.3|khoản này để biên tập, lập bản đồ kiểm
+18|249.2|kê đất đai theo quy định tại Điều 20
+18|264.2|Thông tư số 08/2024/TT-BTNMT
+18|288.6|Lập Danh sách các khoanh đất thống Nhóm 2
+18|296.0|4.4 Bộ/xã 2,00
+18|303.4|kê, kiểm kê đất đai (1ĐCVIV.6+1ĐCVIII.3)
+18|327.6|Xử lý, tổng hợp số liệu kiểm kê đất đai Nhóm 2
+18|335.1|5 Bộ/xã 6,00
+18|342.6|của cấp xã, lập các biểu (1ĐCVIV.4+1ĐCVIV.6)
+18|363.2|Xây dựng báo cáo thuyết minh hiện
+18|370.8|6 Bộ/xã 1ĐCVIV.6 10,00
+18|378.2|trạng sử dụng đất
+18|396.8|Xây dựng báo cáo kết quả kiểm kê đất Nhóm 2
+18|404.2|7 Bộ/xã 6,00
+18|411.7|đai cấp xã (1ĐCVIV.4+1ĐCVIII.3)
+18|428.0|Hoàn thiện, phê duyệt kết quả kiểm
+18|435.6|8 Bộ/xã 1ĐCVIV.4 2,00
+18|443.0|kê đất đai
+18|462.8|9 In sao và giao nộp kết quả kiểm kê đất đai Bộ/xã 1ĐCVIV.4 1,00
+18|489.1|Ghi chú:
+18|509.6|(1). Định mức tại Bảng 03 trên không bao gồm các nội dung lập bản đồ hiện
+18|524.6|trạng sử dụng đất và xây dựng báo cáo thuyết minh bản đồ hiện trạng sử dụng đất cấp
+18|539.5|xã.
+18|560.5|(2) Định mức tại Bảng 03 nêu trên (không bao gồm định mức công việc tại các
+18|575.5|điểm 4.1.1, 4.2.2, 4.2.3 và 4.3.1) tính cho xã trung bình (xã đồng bằng có diện tích bằng
+18|590.4|1.000 ha). Khi tính định mức cho từng xã cụ thể thì căn cứ vào diện tích tự nhiên và mức
+18|605.4|độ khó khăn thực tế của xã đó để tính theo công thức sau:
+18|625.2|M = M x K x K
+18|630.7|X tbx dtx kv
+18|647.3|Trong đó:
+18|668.2|- M là mức lao động của xã cần tính;
+18|672.6|X
+18|689.2|- M là mức lao động của xã trung bình;
+18|693.6|tbx
+18|710.2|- K là hệ số quy mô diện tích cấp xã (được xác định theo điểm a khoản 6 Điều
+18|714.6|dtx
+18|725.1|5 của định mức);
+18|746.1|- K là hệ số điều chỉnh khu vực (được xác định theo điểm b khoản 6 Điều 5
+18|750.5|kv
+18|760.9|của định mức).
+19|65.2|(3) Định mức tại điểm 4.1.1 Bảng 03 tính cho xã có mức độ biến động về hình thể,
+19|80.2|loại đất, loại đối tượng sử dụng đất và đối tượng quản lý đất cần kiểm kê trung bình 20
+19|95.1|khoanh/xã (khi tính mức cho một khoanh đất thì mức công tại điểm 4.1.1 chia cho 20
+19|110.1|khoanh). Trường hợp xã có mức độ biến động lớn hơn hoặc nhỏ hơn 20 khoanh thì lấy mức
+19|125.0|tính cho một khoanh đất x số lượng khoanh thực tế.
+19|146.0|(4) Định mức tại điểm 4.2.2 và 4.2.3 Bảng 03 tính cho công ngoại nghiệp, các
+19|160.9|định mức công việc còn lại là công nội nghiệp.
+19|181.9|(5) Định mức tại điểm 4.2.2 Bảng 03 tính cho xã có mức độ biến động về hình
+19|196.9|thể, loại đất, loại đối tượng sử dụng đất và đối tượng quản lý đất cần kiểm kê trung
+19|211.7|bình 150 khoanh/xã (khi tính mức cho một khoanh đất thì mức công tại điểm 4.2.2
+19|226.7|chia cho 150 khoanh). Trường hợp xã có mức độ biến động lớn hơn hoặc nhỏ hơn 150
+19|241.6|khoanh thì lấy mức tính cho một khoanh đất x số lượng khoanh thực tế.
+19|262.6|(6) Định mức tại điểm 4.2.3 Bảng 03 tính cho xã có mức độ biến động về ranh
+19|277.5|giới khoanh đất trung bình 75 khoanh/xã (trừ trường hợp biến động đã chỉnh lý nội
+19|292.5|nghiệp tại điểm 4.1 Bảng này và đã được thực hiện trên thực tế) (khi tính mức cho một
+19|307.5|khoanh đất thì mức công tại điểm 4.2.3 chia cho 75 khoanh). Trường hợp xã có mức
+19|322.4|độ biến động lớn hơn hoặc nhỏ hơn 75 khoanh thì lấy mức tính cho một khoanh đất x
+19|337.4|số lượng khoanh thực tế.
+19|358.3|(7) Định mức tại điểm 4.3.1 Bảng 03 tính cho xã có mức độ biến động cần
+19|373.3|chuyển vẽ trung bình 75 khoanh/xã (khi tính mức cho một khoanh đất thì mức công tại
+19|388.2|điểm 4.3.1 chia cho 75 khoanh). Trường hợp xã có mức độ biến động lớn hơn hoặc
+19|403.2|nhỏ hơn 75 khoanh thì lấy mức tính cho một khoanh đất x số lượng khoanh thực tế.
+19|424.5|Điều 9. Kiểm kê đất đai cấp tỉnh
+19|446.4|1. Công tác chuẩn bị
+19|468.5|a) Tổ chức tập huấn chuyên môn cho Ủy ban nhân dân cấp xã và các sở,
+19|484.5|ban, ngành của cấp tỉnh có liên quan;
+19|506.6|b) Thu thập các hồ sơ, tài liệu, bản đồ, số liệu liên quan đến biến động đất
+19|522.7|đai trong kỳ kiểm kê đất đai trên địa bàn cấp tỉnh, hồ sơ quy hoạch, kế hoạch sử
+19|538.9|dụng đất cấp tỉnh, hồ sơ địa giới đơn vị hành chính cấp tỉnh; hồ sơ kết quả kiểm
+19|555.0|kê đất đai kỳ trước, kết quả thống kê đất đai hằng năm trong kỳ kiểm kê đất đai
+19|571.1|của cấp tỉnh và các tài liệu khác có liên quan;
+19|593.1|c) Xác định phạm vi kiểm kê đất đai ở cấp tỉnh theo quy định;
+19|615.3|d) Phân loại, đánh giá và lựa chọn các hồ sơ, tài liệu, bản đồ, số liệu thu
+19|631.3|thập để sử dụng cho kiểm kê đất đai.
+19|653.4|2. Rà soát, tổng hợp các biến động đất đai trong kỳ kiểm kê đối với các
+19|669.6|trường hợp có thay đổi về loại đất, đối tượng sử dụng đất, đối tượng quản lý đất
+19|685.7|đã thực hiện thủ tục về giao đất, cho thuê đất, chuyển mục đích sử dụng đất, thu
+19|701.8|hồi đất trong kỳ kiểm kê đất đai đối với tổ chức trong nước; tổ chức tôn giáo, tổ
+19|717.9|chức tôn giáo trực thuộc; người gốc Việt Nam định cư ở nước ngoài, tổ chức
+19|733.9|kinh tế có vốn đầu tư nước ngoài; tổ chức nước ngoài có chức năng ngoại giao
+19|750.0|vào Danh sách các trường hợp biến động trong năm thống kê đất đai và kỳ kiểm
+20|65.3|kê đất đai để gửi Ủy ban nhân dân cấp xã, trừ các đơn vị hành chính đã xây
+20|81.4|dựng cơ sở dữ liệu đất đai sử dụng đồng bộ ở các cấp.
+20|103.5|3. In tài liệu phục vụ cho kiểm kê đất đai.
+20|125.6|4. Hướng dẫn, kiểm tra, đôn đốc, giải quyết khó khăn, vướng mắc trong
+20|141.8|quá trình tổ chức thực hiện kiểm kê đất đai của cấp xã.
+20|163.9|5. Tiếp nhận kết quả kiểm kê đất đai của cấp xã và kết quả kiểm kê đất
+20|179.9|quốc phòng, đất an ninh do Bộ Quốc phòng và Bộ Công an chuyển đến:
+20|202.0|a) Rà soát, kiểm tra kết quả kiểm kê đất đai của cấp xã về tính đầy đủ và
+20|218.1|nội dung kiểm kê đất đai theo quy định; chỉ đạo cấp xã chỉnh sửa, hoàn thiện số
+20|234.2|liệu, báo cáo kết quả kiểm kê đất đai (nếu có);
+20|256.4|b) Rà soát, đối chiếu số liệu đất quốc phòng, đất an ninh do Bộ Quốc
+20|272.5|phòng và Bộ Công an chuyển đến với số liệu do địa phương tổng hợp; trường
+20|288.6|hợp số liệu có sự sai lệch thì đề nghị Bộ Quốc phòng và Bộ Công an xem xét để
+20|304.6|thống nhất.
+20|326.7|6. Xử lý, tổng hợp số liệu kiểm kê đất đai của cấp tỉnh, lập các biểu và
+20|342.8|xây dựng báo cáo thuyết minh hiện trạng sử dụng đất theo quy định.
+20|364.9|7. Lập bản đồ hiện trạng sử dụng đất và xây dựng báo cáo thuyết minh
+20|381.1|bản đồ hiện trạng sử dụng đất cấp tỉnh theo quy định.
+20|403.2|8. Xây dựng báo cáo kết quả kiểm kê đất đai cấp tỉnh với nội dung chính
+20|425.2|a) Khái quát về điều kiện tự nhiên, kinh tế - xã hội; tình hình tổ chức thực
+20|441.3|hiện, nguồn số liệu, tài liệu sử dụng để tổng hợp kiểm kê đất đai tại cấp tỉnh;
+20|457.4|đánh giá độ tin cậy của tài liệu, số liệu thu thập;
+20|479.5|b) Đánh giá hiện trạng sử dụng đất; tình hình thực hiện kế hoạch sử dụng
+20|495.7|đất 05 năm cấp tỉnh; phân tích nguyên nhân biến động về sử dụng đất của năm
+20|511.8|kiểm kê đất đai với số liệu của 02 kỳ kiểm kê đất đai gần nhất;
+20|533.9|c) Đánh giá đối với trường hợp thay đổi về địa giới đơn vị hành chính,
+20|549.9|việc chưa thống nhất về địa giới đơn vị hành chính (nếu có);
+20|572.0|d) Đề xuất, kiến nghị biện pháp nâng cao hiệu quả quản lý, sử dụng đất.
+20|594.1|9. Hoàn thiện, phê duyệt kết quả kiểm kê đất đai của cấp tỉnh.
+20|616.2|10. Chỉnh sửa, hoàn thiện số liệu, báo cáo kết quả kiểm kê đất đai cấp tỉnh
+20|632.4|trong trường hợp Bộ Tài nguyên và Môi trường (nay hợp nhất thành Bộ Nông
+20|648.5|nghiệp và Môi trường) đề nghị theo quy định.
+20|670.6|11. In sao và giao nộp kết quả kiểm kê đất đai theo quy định.
+20|709.1|Bảng 04
+20|729.3|Định mức
+20|736.8|Đơn vị
+20|743.9|STT Nội dung công việc Định biên Công
+20|751.7|tính
+20|758.8|nhóm /ĐVT
+21|66.0|Định mức
+21|73.5|Đơn vị
+21|80.7|STT Nội dung công việc Định biên Công
+21|88.5|tính
+21|95.6|nhóm /ĐVT
+21|111.1|1 Công tác chuẩn bị
+21|126.5|Tổ chức tập huấn chuyên môn cho Ủy ban
+21|141.4|1.1 nhân dân cấp xã và các sở, ban, ngành của Bộ/tỉnh 1ĐCVIII.3 9,40
+21|156.4|cấp tỉnh có liên quan
+21|171.9|Thu thập các hồ sơ, tài liệu, bản đồ, số liệu
+21|186.8|liên quan đến biến động đất đai trong kỳ
+21|201.8|kiểm kê đất đai trên địa bàn cấp tỉnh, hồ sơ
+21|216.7|quy hoạch, kế hoạch sử dụng đất cấp tỉnh,
+21|231.7|1.2 hồ sơ địa giới đơn vị hành chính cấp tỉnh; Bộ/tỉnh 2ĐCVIII.3 5,64
+21|246.7|hồ sơ kết quả kiểm kê đất đai kỳ trước, kết
+21|261.6|quả thống kê đất đai hằng năm trong kỳ
+21|276.6|kiểm kê đất đai của cấp tỉnh và các tài liệu
+21|291.4|khác có liên quan
+21|306.9|1.3 Xác định phạm vi kiểm kê đất đai ở cấp tỉnh Bộ/tỉnh 2ĐCVIII.3 9,40
+21|322.4|Phân loại, đánh giá và lựa chọn các hồ sơ,
+21|337.3|1.4 tài liệu, bản đồ, số liệu thu thập để sử dụng Bộ/tỉnh 2ĐCVIII.3 5,64
+21|352.3|cho kiểm kê đất đai
+21|367.8|Chuẩn bị bản đồ, dữ liệu dạng số đối với
+21|382.6|trường hợp quy định tại các mục 2, 3 Phần
+21|390.1|1.5 Bộ/tỉnh 1ĐCVIII.3 13,16
+21|397.6|I Phụ lục số VI ban hành theo Thông tư số
+21|412.5|08/2024/TT-BTNMT
+21|428.0|Rà soát, tổng hợp các biến động đất đai
+21|443.0|trong kỳ kiểm kê đối với các trường hợp có
+21|457.9|thay đổi về loại đất, đối tượng sử dụng đất,
+21|472.9|đối tượng quản lý đất đã thực hiện thủ tục
+21|487.8|về giao đất, cho thuê đất, chuyển mục đích
+21|502.8|sử dụng đất, thu hồi đất trong kỳ kiểm kê
+21|517.7|đất đai đối với tổ chức trong nước; tổ chức
+21|532.7|tôn giáo, tổ chức tôn giáo trực thuộc; người
+21|540.1|2 Thửa/tỉnh 1ĐCVIII.3 25,56
+21|547.7|gốc Việt Nam định cư ở nước ngoài, tổ
+21|562.5|chức kinh tế có vốn đầu tư nước ngoài; tổ
+21|577.5|chức nước ngoài có chức năng ngoại giao
+21|592.4|vào Danh sách các trường hợp biến động
+21|607.4|trong năm thống kê đất đai và kỳ kiểm kê
+21|622.5|đất đai để gửi Ủy ban nhân dân cấp xã, trừ
+21|637.3|các đơn vị hành chính đã xây dựng cơ sở
+21|652.3|dữ liệu đất đai sử dụng đồng bộ ở các cấp
+21|667.7|3 In tài liệu phục vụ cho kiểm kê đất đai Bộ/tỉnh 1ĐCVIV.6 3,00
+21|684.3|Tiếp nhận kết quả kiểm kê đất đai của cấp
+21|699.3|xã và kết quả kiểm kê đất quốc phòng, đất
+21|706.7|4
+21|714.1|an ninh do Bộ Quốc phòng và Bộ Công an
+21|729.1|chuyển đến
+22|66.0|Định mức
+22|73.5|Đơn vị
+22|80.7|STT Nội dung công việc Định biên Công
+22|88.5|tính
+22|95.6|nhóm /ĐVT
+22|111.1|Rà soát, kiểm tra kết quả kiểm kê đất đai
+22|126.1|của cấp xã về tính đầy đủ và nội dung kiểm
+22|140.9|4.1 kê đất đai theo quy định; chỉ đạo cấp xã Bộ/tỉnh 2ĐCVIII.3 56,40
+22|155.9|chỉnh sửa, hoàn thiện số liệu, báo cáo kết
+22|170.8|quả kiểm kê đất đai
+22|186.5|Rà soát, đối chiếu số liệu đất quốc phòng, đất
+22|201.4|an ninh do Bộ Quốc phòng và Bộ Công an
+22|216.4|chuyển đến với số liệu do địa phương tổng
+22|223.9|4.2 Bộ/tỉnh 2ĐCVIII.3 22,56
+22|231.3|hợp; trường hợp số liệu có sự sai lệch thì đề
+22|246.3|nghị Bộ Quốc phòng và Bộ Công an xem xét
+22|261.3|để thống nhất
+22|276.9|Xử lý, tổng hợp số liệu kiểm kê đất đai của
+22|291.9|cấp tỉnh, lập các biểu và xây dựng báo cáo
+22|299.4|5
+22|306.8|thuyết minh hiện trạng sử dụng đất theo
+22|321.8|quy định
+22|339.7|Rà soát, xử lý số liệu của cấp xã đối với các
+22|354.7|5.1 khu vực tranh chấp, chồng, hở địa giới hành Bộ/tỉnh 2ĐCVIII.3 18,80
+22|369.7|chính (nếu có);
+22|392.7|Tổng hợp số liệu kiểm kê đất đai của cấp
+22|400.3|5.2 Bộ/tỉnh 1ĐCVIII.3 9,40
+22|407.7|tỉnh, lập các biểu quy định
+22|428.4|Xây dựng báo cáo thuyết minh hiện trạng sử
+22|435.8|5.3 Bộ/tỉnh 2ĐCVIII.3 69,56
+22|443.4|dụng đất
+22|463.9|Xây dựng báo cáo kết quả kiểm kê đất đai
+22|471.3|6 Bộ/tỉnh 2ĐCVIII.3 18,80
+22|478.9|cấp tỉnh
+22|499.4|Hoàn thiện, phê duyệt kết quả kiểm kê đất
+22|514.3|đai của cấp tỉnh; Chỉnh sửa, hoàn thiện số
+22|529.3|liệu, báo cáo kết quả kiểm kê đất đai cấp
+22|544.2|7 tỉnh trong trường hợp Bộ Tài nguyên và Bộ/tỉnh 1ĐCVIII.3 3,76
+22|559.2|Môi trường (nay hợp nhất thành Bộ Nông
+22|574.2|nghiệp và Môi trường) đề nghị; In sao và
+22|589.1|giao nộp kết quả kiểm kê đất đai
+22|610.9|Ghi chú:
+22|631.6|(1). Định mức tại Bảng 04 trên không bao gồm nội dung lập bản đồ hiện trạng
+22|646.5|sử dụng đất, xây dựng báo cáo thuyết minh bản đồ hiện trạng sử dụng đất cấp tỉnh.
+22|667.5|(2) Định mức tại Bảng 04 nêu trên (không bao gồm định mức công việc tại
+22|682.3|điểm 2) tính cho tỉnh Phú Thọ.
+22|703.3|(2) Định mức tại điểm 2 Bảng 04 tính cho số lượng thửa biến động về hình thể,
+22|718.2|loại đất, loại đối tượng sử dụng đất và đối tượng quản lý đất có liên quan đến tổ chức
+22|733.2|sử dụng đất đã thực hiện xong thủ tục hành chính trung bình trong năm kiểm kê 390
+22|748.2|thửa (khi tính mức cho một thửa đất thì mức công tại điểm 2 chia cho 390 thửa).
+23|65.2|Trường hợp tỉnh có mức độ biến động của năm kiểm kê lớn hơn hoặc nhỏ hơn 390
+23|80.2|thửa thì lấy mức tính cho một thửa đất x số lượng thửa thực tế.
+23|101.1|Riêng kỳ kiểm kê năm 2024 thì tính theo số lượng thửa đất biến động của cả 05
+23|116.1|năm từ năm 2020 đến 2024 và định mức được tính bằng mức công tại điểm 2 chia cho
+23|131.0|390 thửa x số thửa biến động thực tế của 05 năm.
+23|172.9|Mục 3
+23|190.9|KIỂM KÊ ĐẤT ĐAI CHUYÊN ĐỀ
+23|219.4|Điều 10. Kiểm kê đất đai các công ty nông, lâm trường
+23|241.3|1. Kiểm kê đất đai chuyên đề là việc kiểm kê chuyên sâu về một hoặc một
+23|257.4|số chỉ tiêu loại đất quy định tại Điều 9 Luật Đất đai, các Điều 4, 5 và 6 Nghị
+23|273.4|định số 102/2024/NĐ-CP; loại đối tượng sử dụng đất quy định tại khoản 3 Điều
+23|289.6|4 Thông tư số 08/2024/TT-BTNMT; loại đối tượng được giao quản lý đất quy
+23|305.7|định tại khoản 4 Điều 4 Thông tư số 08/2024/TT-BTNMT và các nội dung khác
+23|321.8|có liên quan theo yêu cầu của quản lý nhà nước về đất đai trong từng thời kỳ.
+23|343.9|2. Nội dung, hoạt động kiểm kê đất đai chuyên đề được thực hiện theo
+23|360.0|quyết định của Thủ trướng chính phủ, quyết định của Bộ trưởng Bộ Nông
+23|376.0|nghiệp và Môi trường, quyết định của Chủ tịch Ủy ban nhân dân cấp tỉnh.
+23|398.2|3. Việc kiểm kê đất đai chuyên đề tình hình quản lý sử dụng đất của các
+23|414.3|công ty nông, lâm nghiệp ở các cấp được thực hiện đồng thời gắn với kiểm kê
+23|430.4|đất đai theo quy định tại Mục 2 Chương II Thông tư số 08/2024/TT-BTNMT,
+23|446.5|trình tự các bước thực hiện theo Văn bản số 6237/BTNMT-ĐKDLTTĐĐ ngày
+23|462.6|16 tháng 9 năm 2024 của Bộ trưởng Bộ Tài nguyên và Môi trường.
+23|484.7|4. Công việc thực hiện ở cấp xã
+23|506.7|a) Công tác chuẩn bị: thu thập các hồ sơ, tài liệu, bản đồ, số liệu liên quan
+23|522.9|đến tình hình quản lý, sử dụng đất của các công ty nông, lâm nghiệp;
+23|545.0|b) Xác định phạm vi kiểm kê: về vị trí, ranh giới quản lý, sử dụng đất của
+23|561.1|các công ty nông, lâm nghiệp trên bản đồ kiểm kê đất đai và theo địa bàn cấp xã;
+23|583.2|c) Rà soát, cập nhật xác định loại đất theo đúng quy định tại Điều 9 Luật
+23|599.3|Đất đai năm 2024 và các Điều 4, 5 và 6 Nghị định số 102/2024/NĐ-CP và diện
+23|615.4|tích đất đang sử dụng đúng mục đích; đất sử dụng không đúng mục đích; đang
+23|631.6|giao, giao khoán, khoán trắng; cho thuê, cho mượn; liên doanh, liên kết, hợp tác
+23|647.7|đầu tư; bị lấn, bị chiếm; đang có tranh chấp theo quy định tại điểm a, khoản 1
+23|663.7|Điều 181 Luật Đất đai năm 2024 và đất chưa sử dụng;
+23|685.8|d) Đối soát ngoài thực địa về ranh giới các khoanh đất của từng công ty
+23|701.9|nông, lâm nghiệp theo loại đất; diện tích đất đang sử dụng đúng mục đích; đất sử
+23|718.0|dụng không đúng mục đích; đang giao, giao khoán, khoán trắng; cho thuê, cho
+23|734.2|mượn; liên doanh, liên kết, hợp tác đầu tư; bị lấn, bị chiếm; đang có tranh chấp;
+23|750.2|đất chưa sử dụng;
+24|65.3|đ) Chuyển vẽ, xử lý tiếp biên, đóng vùng các khoanh đất thực hiện theo
+24|81.4|quy định tại Điều 21 Thông tư số 08/2024/TT-BTNMT;
+24|103.5|e) Tổng hợp diện tích các đơn vị đang quản lý, sử dụng đất của các công
+24|119.6|ty nông, lâm nghiệp vào các Biểu 01a/KKNLT, 01b/KKNLT và 01c/KKNLT;
+24|141.8|g) Xây dựng báo cáo kiểm kê đất đai chuyên đề về tình hình quản lý, sử
+24|157.9|dụng đất của các công ty nông, lâm nghiệp; In và giao nộp sản phẩm.
+24|179.9|5. Công việc thực hiện ở cấp tỉnh
+24|202.0|a) Ủy ban nhân dân cấp tỉnh ban hành văn bản chỉ đạo đối với các công ty
+24|218.1|nông, lâm nghiệp về cung cấp các hồ sơ, tài liệu, số liệu, bản đồ, các tài liệu
+24|234.2|khác có liên quan và có trách nhiệm phối hợp với Ủy ban nhân dân cấp xã trong
+24|250.4|việc xác định vị trí, ranh giới quản lý, sử dụng đất, loại đất và diện tích đất đang
+24|266.5|sử dụng đúng mục đích; đất sử dụng không đúng mục đích; đang giao, giao
+24|282.6|khoán, khoán trắng; cho thuê, cho mượn; liên doanh, liên kết, hợp tác đầu tư; bị
+24|298.6|lấn, bị chiếm; đang có tranh chấp; đất chưa sử dụng của các công ty nông, lâm
+24|314.7|nghiệp trên bản đồ kiểm kê đất đai;
+24|336.8|b) Rà soát, kiểm tra kết quả kiểm kê đất đai của công ty nông lâm nghiệp
+24|352.9|theo phạm vi cấp xã về tính đầy đủ và nội dung kiểm kê đất đai theo quy định;
+24|375.1|c) Tổng hợp diện tích các đơn vị đang quản lý, sử dụng đất của các công
+24|391.2|ty nông, lâm nghiệp vào các Biểu 01a/KKNLT, 01b/KKNLT và 02/KKNLT;
+24|413.2|d) Xây dựng báo cáo kiểm kê đất đai chuyên đề về tình hình quản lý, sử
+24|429.3|dụng đất của các công ty nông, lâm nghiệp trên địa bàn cấp tỉnh; In và giao nộp
+24|445.4|sản phẩm.
+24|461.5|Bảng 05
+24|487.4|Định mức
+24|495.0|Đơn vị
+24|502.1|STT Nội dung công việc Định biên (Công
+24|509.9|tính
+24|517.1|nhóm/ĐVT)
+24|539.3|1 Công việc thực hiện ở cấp xã
+24|557.9|Công tác chuẩn bị: Thu thập các hồ
+24|572.9|sơ, tài liệu, bản đồ, số liệu liên quan
+24|580.3|1.1 Bộ/xã 1ĐCVIV.4 2,00
+24|587.7|đến tình hình quản lý, sử dụng đất
+24|602.7|của các công ty nông, lâm nghiệp
+24|618.3|Xác định phạm vi kiểm kê: về vị trí,
+24|625.8|Nhóm 2
+24|633.3|ranh giới quản lý, sử dụng đất của các
+24|640.7|1.2 Bộ/xã (1ĐCVIV.4+ 1,00
+24|648.3|công ty nông, lâm nghiệp trên bản đồ
+24|655.7|1ĐCVIII.2)
+24|663.1|kiểm kê đất đai và theo địa bàn cấp xã
+25|69.2|Định mức
+25|76.6|Đơn vị
+25|83.7|STT Nội dung công việc Định biên (Công
+25|91.6|tính
+25|98.7|nhóm/ĐVT)
+25|117.2|Rà soát, cập nhật xác định loại đất
+25|132.2|theo đúng quy định tại Điều 9 Luật
+25|147.1|Đất đai năm 2024 và các điều 4, 5 và
+25|162.1|6 Nghị định số 102/2024/NĐ-CP và
+25|177.1|diện tích đất đang sử dụng đúng mục
+25|191.9|đích; đất sử dụng không đúng mục
+25|206.9|1.3 đích; đang giao, giao khoán, khoán Bộ/xã 1ĐCVIV.6 2,00
+25|221.8|trắng; cho thuê, cho mượn; liên
+25|236.8|doanh, liên kết, hợp tác đầu tư; bị
+25|251.7|lấn, bị chiếm; đang có tranh chấp
+25|266.7|theo quy định tại điểm a, khoản 1
+25|281.7|Điều 181 Luật Đất đai năm 2024 và
+25|296.6|đất chưa sử dụng
+25|312.1|Đối soát ngoài thực địa về ranh giới
+25|327.0|các khoanh đất của từng công ty
+25|342.0|nông, lâm nghiệp theo loại đất; diện
+25|357.0|tích đất đang sử dụng đúng mục đích; Nhóm 2
+25|364.4|0,10
+25|371.8|1.4 đất sử dụng không đúng mục đích; Khoanh/xã (1ĐCVIV.6+
+25|379.4|0,10
+25|386.8|đang giao, giao khoán, khoán trắng; 1ĐCVIII.3)
+25|401.7|cho thuê, cho mượn; liên doanh, liên
+25|416.7|kết, hợp tác đầu tư; bị lấn, bị chiếm;
+25|431.7|đang có tranh chấp; đất chưa sử dụng
+25|447.1|Chuyển vẽ, xử lý tiếp biên, đóng vùng
+25|462.1|các khoanh đất thực hiện theo quy định
+25|469.5|1.5 Khoanh/xã 1ĐCVIII.3 0,10
+25|477.0|tại Điều 21 Thông tư số 08/2024/TT-
+25|492.0|BTNMT
+25|507.5|Tổng hợp diện tích các đơn vị đang
+25|522.3|quản lý, sử dụng đất của các công ty Nhóm 2
+25|537.3|1.6 nông, lâm nghiệp vào các Biểu Bộ/xã (1ĐCVIV.4+ 6,00
+25|552.2|01a/KKNLT, 01b/KKNLT và 1ĐCVIV.6)
+25|567.2|01c/KKNLT
+25|582.7|Xây dựng báo cáo kiểm kê đất đai
+25|597.6|chuyên đề về tình hình quản lý, sử
+25|605.1|1.7 Bộ/xã 1ĐCVIV.6 6,00
+25|612.6|dụng đất của các công ty nông, lâm
+25|627.5|nghiệp; In và giao nộp sản phẩm
+25|647.4|2 Công việc thực hiện ở cấp tỉnh
+25|666.5|Rà soát, tổng hợp diện tích các đơn vị
+25|681.5|đang quản lý, sử dụng đất của các
+25|696.5|2.1 công ty nông, lâm nghiệp vào các
+25|711.4|Biểu 01a/KKNLT, 01b/KKNLT và
+25|726.4|02/KKNLT
+26|69.2|Định mức
+26|76.6|Đơn vị
+26|83.7|STT Nội dung công việc Định biên (Công
+26|91.6|tính
+26|98.7|nhóm/ĐVT)
+26|121.9|Rà soát, kiểm tra kết quả kiểm kê đất
+26|136.7|đai của công ty nông lâm nghiệp theo
+26|144.3|2.1.1 Bộ/tỉnh 2ĐCVIII.3 18,00
+26|151.7|phạm vi cấp xã về tính đầy đủ và nội
+26|166.6|dung kiểm kê đất đai theo quy định
+26|186.7|Tổng hợp diện tích các đơn vị đang
+26|201.7|quản lý, sử dụng đất của các công ty
+26|216.7|2.1.2 nông, lâm nghiệp vào các Biểu Bộ/tỉnh 2ĐCVIII.3 9,40
+26|231.5|01a/KKNLT, 01b/KKNLT và
+26|246.5|02/KKNLT
+26|262.9|Xây dựng báo cáo kiểm kê đất đai
+26|277.8|chuyên đề về tình hình quản lý, sử
+26|292.8|2.2 dụng đất của các công ty nông, lâm Bộ/tỉnh 2ĐCVIII.3 18,80
+26|307.8|nghiệp trên địa bàn cấp tỉnh; In và
+26|322.6|giao nộp sản phẩm
+26|345.3|Ghi chú:
+26|366.0|(1) Định mức tại Mục 1 Bảng 05 nêu trên (không bao gồm định mức công việc
+26|380.8|tại các điểm 1.4; 1.5) tính cho xã phải kiểm kê chuyên đề diện tích của các Công ty
+26|395.8|nông, lâm nghiệp.
+26|416.7|(2) Trường hợp kiểm kê chuyên đề và kiểm kê đất đai định kỳ được thực hiện
+26|431.7|trong cùng một năm thì không tính định mức tại điểm 1.1 Bảng 05.
+26|452.7|(3) Định mức tại điểm 1.4, Mục 1 Bảng 05 tính cho công ngoại nghiệp, các định
+26|467.6|mức công việc còn lại là công nội nghiệp.
+26|488.6|(4) Định mức tại 1.4; 1.5 Bảng 05 tính cho 01 khoanh đất công ty nông, lâm
+26|503.5|nghiệp theo loại đất; diện tích đất đang sử dụng đúng mục đích; đất sử dụng không
+26|518.5|đúng mục đích; đang giao, giao khoán, khoán trắng; cho thuê, cho mượn; liên doanh,
+26|533.4|liên kết, hợp tác đầu tư; bị lấn, bị chiếm; đang có tranh chấp; đất chưa sử dụng. Khi
+26|548.4|thực hiện có số lượng khoanh đất bao nhiêu thì lấy mức tính cho một khoanh đất x số
+26|563.4|lượng khoanh thực tế.
+26|584.3|(5) Định mức tại Mục 2 Bảng 05 nêu trên tính cho tỉnh Phú Thọ khi thực hiện
+26|599.3|kiểm kê đất đai các công ty nông lâm nghiệp trên địa bàn tỉnh.
+26|620.5|Điều 11. Kiểm kê đất đai khu vực sạt lở, bồi đắp trong 5 năm theo
+26|636.6|chu kỳ kiểm kê đất đai
+26|658.6|1. Nội dung thực hiện: Kiểm kê toàn bộ diện tích đất sạt lở, bồi đắp trong
+26|674.7|5 năm theo chu kỳ kiểm kê đất đai bao gồm: Diện tích bị sạt lở (khu vực bờ
+26|690.7|sông, khu vực đồi núi, khu vực bờ biển), diện tích bồi đắp (khu vực bờ sông,
+26|706.8|khu vực bờ biển) theo các loại đất theo quy định tại Điều 9 Luật Đất đai năm
+26|722.9|2024 và các Điều 4, 5 và 6 Nghị định số 102/2024/ND-CP.
+27|65.3|Đối với kiểm kê diện tích đất khu vực sạt lở, bồi đắp trong 5 năm được rà
+27|81.4|soát, xác định khoanh vẽ trên bản đồ kiểm kê đất đai về vị trí, khu vực, loại đất
+27|97.5|và năm sạt lở, bồi đắp theo địa bàn đơn vị hành chính cấp xã, cụ thể:
+27|119.6|2. Công việc thực hiện ở cấp xã
+27|141.8|a) Công tác chuẩn bị: thu thập các hồ sơ, tài liệu, bản đồ, số liệu liên quan
+27|157.9|đến tình hình sạt lở, bồi đắp trong 5 năm theo chu kỳ kiểm kê đất đai;
+27|179.9|b) Xác định phạm vi kiểm kê: về vị trí, ranh giới, số lượng điểm sạt lở,
+27|196.0|bồi đắp trong 5 năm theo chu kỳ kiểm kê đất đai trên bản đồ kiểm kê đất đai và
+27|212.1|theo địa bàn cấp xã;
+27|234.2|c) Rà soát, cập nhật xác định loại đất theo đúng quy định tại Điều 9 Luật
+27|250.4|Đất đai và các điều 4, 5 và 6 Nghị định số 102/2024/NĐ-CP và diện tích đất bị
+27|266.5|sạt lở, bồi đắp theo địa bàn cấp xã;
+27|288.6|d) Đối soát ngoài thực địa về ranh giới các khoanh đất khu vực sạt lở, bồi đắp;
+27|310.6|đ) Chuyển vẽ ranh giới các khoanh đất lên bản đồ kiểm kê đất đai dạng số;
+27|332.7|e) Tổng hợp diện tích các khu vực sạt lở, bồi đắp vào các Biểu 01/KKSL,
+27|348.8|02/KKSL;
+27|370.9|g) Xây dựng báo cáo kiểm kê đất đai chuyên đề về diện tích đất bị sạt lở,
+27|387.1|bồi đắp trong vòng 5 năm theo chu kỳ kiểm kê đất đai; In và giao nộp sản phẩm.
+27|409.2|3. Công việc thực hiện ở cấp tỉnh
+27|431.3|a) Ủy ban nhân dân cấp tỉnh ban hành văn bản chỉ đạo đối địa phương về
+27|447.3|cung cấp các hồ sơ, tài liệu, số liệu, bản đồ, các tài liệu khác có liên quan và có
+27|463.4|trách nhiệm phối hợp với Ủy ban nhân dân cấp xã trong việc thực xác định vị trí,
+27|479.5|ranh giới quản lý, sử dụng đất, loại đất và diện tích đất đất sạt lở, bồi đắp;
+27|501.7|b) Rà soát, kiểm tra kết quả kiểm kê đất đai khu vực sạt lở, bồi đắp ở cấp xã;
+27|523.8|c) Tổng hợp diện tích các khu vực sạt lở, bồi đắp vào các Biểu 01/KKSL,
+27|539.9|02/KKSL;
+27|561.9|d) Xây dựng báo cáo kiếm kê đất đai chuyên đề về tình hình đát khu vực
+27|578.0|sạt lở, bồi đắp trên địa bàn cấp tỉnh; In và giao nộp sản phẩm.
+27|594.0|Bảng 06
+27|619.0|Định mức
+27|626.4|Đơn vị
+27|633.5|STT Nội dung công việc Định biên (Công
+27|641.4|tính
+27|648.5|nhóm/ĐVT)
+27|670.8|1 Công việc thực hiện ở cấp xã
+27|689.4|Công tác chuẩn bị: thu thập các hồ
+27|704.3|sơ, tài liệu, bản đồ, số liệu liên quan
+27|711.7|1.1 Bộ/xã 1ĐCVIV.4 2,00
+27|719.3|đến tình hình sạt lở, bồi đắp trong 5
+27|734.2|năm theo chu kỳ kiểm kê đất đai
+28|69.2|Định mức
+28|76.6|Đơn vị
+28|83.7|STT Nội dung công việc Định biên (Công
+28|91.6|tính
+28|98.7|nhóm/ĐVT)
+28|117.2|Xác định phạm vi kiểm kê: về vị trí,
+28|132.2|ranh giới, số lượng điểm sạt lở, bồi Nhóm 2
+28|147.2|1.2 đắp trong 5 năm theo chu kỳ kiểm Bộ/xã (1ĐCVIV.4+ 1,00
+28|163.3|kê đất đai trên bản đồ kiểm kê đất 1ĐCVIII.2)
+28|179.3|đai và theo địa bàn cấp xã
+28|194.8|Rà soát, cập nhật xác định loại đất
+28|209.7|theo đúng quy định tại Điều 9 Luật
+28|224.7|Đất đai năm 2024 và các điều 4, 5
+28|232.1|1.3 Bộ/xã 1ĐCVIV.6 2,00
+28|239.6|và 6 Nghị định số 102/2024/NĐ-CP
+28|254.6|và diện tích đất bị sạt lở, bồi đắp
+28|269.5|theo địa bàn cấp xã
+28|285.0|Nhóm 2
+28|292.4|Đối soát ngoài thực địa về ranh giới 0,10
+28|300.0|1.4 Khoanh/xã (1ĐCVIV.6+
+28|307.4|các khoanh đất khu vực sạt lở, bồi đắp 0,10
+28|314.8|1ĐCVIII.3)
+28|331.5|Chuyển vẽ ranh giới các khoanh đất
+28|346.4|1.5 khu vực sạt lở, bồi đắp lên bản đồ Khoanh/xã 1ĐCVIII.3 0,10
+28|361.4|kiểm kê đất đai dạng số
+28|378.6|Tổng hợp diện tích các khu vực sạt Nhóm 2
+28|393.4|1.6 lở, bồi đắp vào các Biểu 01/KKSL, Bộ/xã (1ĐCVIV.4+ 6,00
+28|408.4|02/KKSL 1ĐCVIV.6)
+28|424.4|Xây dựng báo cáo kiểm kê đất đai
+28|439.4|chuyên đề về diện tích đất bị sạt lở,
+28|454.4|1.7 bồi đắp trong vòng 5 năm theo chu Bộ/xã 1ĐCVIV.6 6,00
+28|470.5|kỳ kiểm kê đất đai; In và giao nộp
+28|486.6|sản phẩm
+28|506.4|2 Công việc thực hiện ở cấp tỉnh
+28|526.7|Rà soát, tổng hợp diện tích các khu
+28|541.7|2.1 vực sạt lở, bồi đắp vào các Biểu
+28|556.5|01/KKSL, 02/KKSL
+28|577.9|Rà soát, kiểm tra kết quả kiểm kê đất
+28|585.5|2.1.1 Bộ/tỉnh 2ĐCVIII.3 32,00
+28|592.9|đai khu vực sạt lở, bồi đắp ở cấp xã
+28|615.0|Tổng hợp diện tích các khu vực sạt
+28|630.0|2.1.2 lở, bồi đắp vào các Biểu 01/KKSL, Bộ/tỉnh 2ĐCVIII.3 9,40
+28|644.9|02/KKSL
+28|662.5|Xây dựng báo cáo kiểm kê đất đai
+28|677.4|2.2 chuyên đề về khu vực sạt lở, bồi Bộ/tỉnh 2ĐCVIII.3 18,88
+28|692.4|đắp; In và giao nộp sản phẩm
+28|714.4|Ghi chú:
+28|735.0|(1) Định mức tại Mục 1 Bảng 06 nêu trên (không bao gồm định mức công việc
+28|749.9|tại các điểm 1.4; 1.5) tính cho xã khi thực hiện kiểm kê chuyên đề đất bị sạt lở, bãi bồi.
+28|770.9|(2) Trường hợp kiểm kê chuyên đề và kiểm kê đất đai định kỳ được thực hiện
+29|65.2|trong cùng một năm thì không tính định mức tại điểm 1.1 Bảng 06.
+29|86.2|(3) Định mức tại điểm 1.4, Mục 1 Bảng 06 tính cho công ngoại nghiệp, các định
+29|101.1|mức công việc còn lại là công nội nghiệp.
+29|122.1|(4) Định mức tại 1.4; 1.5 Bảng 06 tính cho 01 khoanh đất bị sạt lở, bãi bồi. Khi
+29|137.0|thực hiện có số lượng khoanh đất bao nhiêu thì lấy mức tính cho một khoanh đất x số
+29|152.0|lượng khoanh thực tế.
+29|172.9|(5) Định mức tại Mục 2 Bảng 06 nêu trên tính cho tỉnh Phú Thọ khi thực hiện
+29|187.9|kiểm kê chuyên đề đất bị sạt lở, bãi bồi trên địa bàn tỉnh.
+29|216.7|Mục 4
+29|234.7|LẬP BẢN ĐỒ HIỆN TRẠNG SỬ DỤNG ĐẤT
+29|269.2|Điều 12. Lập bản đồ hiện trạng sử dụng đất cấp xã
+29|291.1|Bảng 07
+29|312.8|Định mức (theo tỷ lệ bản đồ)
+29|327.3|STT Nội dung công việc ĐVT Định biên Công nhóm/ĐVT
+29|344.7|1/5.000 1/10.000 1/25.000
+29|364.3|Tổng hợp, khái quát hóa từ
+29|371.7|1 Bộ/xã 1ĐCVIII.3 8,00 10,00 12,00
+29|379.2|bản đồ kiểm kê đất đai
+29|399.2|Biên tập, trình bày bản đồ
+29|414.1|hiện trạng sử dụng đất cấp
+29|421.6|2 Bộ/xã 1ĐCVIII.3 6,00 7,00 8,00
+29|429.1|xã, chuẩn bị định dạng để
+29|444.0|phục vụ in bản đồ
+29|461.3|Xây dựng báo cáo thuyết
+29|476.3|3 minh bản đồ hiện trạng sử Bộ/xã 1ĐCVIII.3 5,00 5,00 5,00
+29|491.3|dụng đất
+29|510.3|Hoàn thiện và in bản đồ
+29|517.9|4 Bộ/xã 1ĐCVIII.2 2,00 2,00 2,00
+29|525.3|hiện trạng sử dụng đất
+29|545.7|Ghi chú: Định mức tại Bảng 07 nêu trên tính cho xã trung bình (lập bản đồ hiện
+29|560.6|trạng sử dụng đất ở các tỷ lệ 1/5.000, 1/10.000, 1/25.000 tương ứng với quy mô diện
+29|575.6|tích nhỏ hơn hoặc bằng 1.000 ha, 7.000 ha, 20.000 ha). Khi tính định mức cho từng xã
+29|590.5|cụ thể thì căn cứ vào tỷ lệ bản đồ hiện trạng sử dụng đất và diện tích tự nhiên thực tế
+29|605.5|của xã đó để tính theo công thức sau:
+29|623.4|M = M x K
+29|627.9|X tbx tlx
+29|641.4|Trong đó:
+29|659.4|- M là mức lao động của xã cần tính;
+29|663.9|X
+29|677.3|- M là mức lao động của xã trung bình;
+29|681.7|tbx
+29|695.3|- K là hệ số tỷ lệ bản đồ cấp xã (được xác định theo điểm c khoản 6 Điều 5
+29|699.7|tlx
+29|710.2|của định mức).
+30|87.7|Điều 13. Lập bản đồ hiện trạng sử dụng đất cấp tỉnh (tỷ lệ 1/100.000)
+30|109.4|Bảng 08
+30|125.2|Định mức
+30|132.7|Đơn vị
+30|139.9|STT Nội dung công việc Định biên Công
+30|147.7|tính
+30|154.7|nhóm/ĐVT
+30|174.4|Lập kế hoạch biên tập bản đồ hiện
+30|181.9|1 Bộ/tỉnh 1ĐCVIII.5 11,01
+30|189.3|trạng sử dụng đất cấp tỉnh
+30|209.8|Tích hợp, tiếp biên, tổng hợp, khái quát
+30|224.8|hóa bản đồ hiện trạng sử dụng đất cấp
+30|232.3|2
+30|239.7|tỉnh từ bản đồ hiện trạng sử dụng đất
+30|254.7|cấp xã
+30|273.7|Tích hợp, tiếp biên các mảnh bản đồ
+30|281.2|2.1 Bộ/tỉnh 1ĐCVIII.4 24,22
+30|288.7|hiện trạng sử dụng đất cấp xã
+30|312.8|Tổng hợp, khái quát hóa các yếu tố nội
+30|320.2|2.2 Bộ/tỉnh 2ĐCVIII.5 110,11
+30|327.7|dung bản đồ hiện trạng sử dụng đất
+30|351.7|Biên tập và trình bày bản đồ hiện trạng
+30|359.1|2.3 Bộ/tỉnh 1ĐCVIII.5 30,84
+30|366.6|sử dụng đất
+30|390.6|Xây dựng báo cáo thuyết minh bản đồ
+30|398.0|3 Bộ/tỉnh 1ĐCVIII.4 11,01
+30|405.4|hiện trạng sử dụng đất
+30|432.6|Hoàn thiện và in bản đồ hiện trạng sử
+30|440.0|4 Bộ/tỉnh 1ĐCVIII.4 11,01
+30|447.6|dụng đất cấp tỉnh
+30|474.9|Ghi chú: Định mức tại Bảng 08 tính cho lập bản đồ hiện trạng sử dụng đất cấp
+30|491.4|tỉnh của tỉnh Phú Thọ ở tỷ lệ 1/100.000.
+31|67.0|Chương III
+31|88.0|ĐỊNH MỨC VẬT TƯ VÀ THIẾT BỊ
+31|109.0|Mục 1
+31|127.0|THỐNG KÊ ĐẤT ĐAI
+31|149.6|Điều 14. Thống kê đất đai cấp xã
+31|171.4|1. Định mức dụng cụ lao động
+31|187.4|Bảng 09
+31|209.2|Thời hạn Định mức
+31|216.7|STT Danh mục dụng cụ Đơn vị tính
+31|223.9|(tháng) (Ca/xã)
+31|239.2|1 Bàn làm việc Cái 96 21,90
+31|256.8|2 Ghế văn phòng Cái 96 21,90
+31|274.3|3 Tủ để tài liệu Cái 96 21,90
+31|291.8|4 Ổn áp dùng chung 10A Cái 60 5,48
+31|309.3|5 Lưu điện Cái 60 21,90
+31|326.8|6 Quạt thông gió 0,04 kW Cái 60 5,48
+31|344.2|7 Quạt trần 0,1 kW Cái 60 5,48
+31|361.8|8 Đèn neon 0,04 kW Bộ 36 5,48
+31|379.3|9 Máy tính bấm số Cái 60 4,18
+31|396.8|10 USB 4GB Cái 12 2,00
+31|420.3|Ghi chú: Phân bổ dụng cụ cho từng nội dung công việc tính theo hệ số sau.
+31|447.2|Bảng 10
+31|470.5|STT Nội dung công việc Hệ số
+31|489.8|Rà soát các trường hợp thay đổi về loại đất, đối tượng sử dụng
+31|504.8|đất, đối tượng được giao quản lý đất tại danh sách các trường hợp
+31|519.7|biến động trong năm thống kê đất đai do Văn phòng đăng ký đất
+31|527.3|1 0,183
+31|534.7|đai chuyển đến; cập nhật thông tin trước và sau biến động của
+31|549.7|khoanh đất vào Danh sách các trường hợp biến động trong năm
+31|564.6|thống kê đất đai và kỳ kiểm kê đất đai
+31|585.7|Khoanh vẽ nội nghiệp vào bản đồ kiểm kê đất đai và biên tập tổng
+31|593.1|2 0,110
+31|600.6|hợp các thửa đất thành các khoanh đất theo quy định
+31|619.9|3 Tổng các nội dung công việc còn lại 0,707
+31|643.9|Ghi chú: Mức phân bổ dụng cụ của mục 3 Bảng 10 trên đây tính cho xã trung
+31|658.8|bình (xã đồng bằng có diện tích bằng 1.000 ha); khi tính mức cho từng xã cụ thể thì
+31|673.8|tính tương ứng theo công thức tính ở phần định mức lao động của mục thống kê đất
+31|688.7|đai cấp xã, được điều chỉnh hệ số quy mô diện tích cấp xã (K ) quy định tại điểm a
+31|693.1|dtx
+31|703.7|khoản 6 Điều 5 của định mức này và hệ số điều chỉnh khu vực (K ) quy định tại
+31|708.1|kv
+31|718.6|điểm b khoản 6 Điều 5 của định mức này.
+32|89.8|2. Định mức sử dụng thiết bị
+32|111.3|Bảng 11
+32|134.6|Công suất Định mức
+32|142.0|STT Danh mục thiết bị Đơn vị tính
+32|149.1|(kw/h) (Ca/xã)
+32|165.7|1 Máy in khổ A4 Cái 0,5 0,90
+32|183.1|2 Máy in khổ A3 Cái 0,5 0,45
+32|200.6|3 Máy vi tính để bàn Cái 0,4 21,90
+32|218.1|4 Máy điều hòa nhiệt độ Cái 2,2 5,48
+32|235.6|5 Máy photocopy A3 Cái 1,5 0,90
+32|253.2|6 Máy in Plotter Cái 0,4 0,48
+32|281.7|3. Định mức tiêu hao vật liệu
+32|297.7|Bảng 12
+32|321.7|STT Danh mục vật liệu Đơn vị tính Định mức (Ca/xã)
+32|339.2|1 Mực in A4 Laser Hộp 0,05
+32|356.7|2 Mực in A3 Laser Hộp 0,05
+32|374.2|3 Mực photocopy A3 Hộp 0,15
+32|391.6|4 Sổ ghi chép Quyển 2,00
+32|409.2|5 Cặp 3 dây Chiếc 3,00
+32|426.7|6 Giấy A4 Ram 1,00
+32|444.2|7 Giấy A3 Ram 0,20
+32|461.7|8 Giấy A0 Tờ 5,00
+32|490.3|4. Định mức tiêu hao năng lượng
+32|509.4|Bảng 13
+32|534.1|Định mức
+32|541.5|STT Danh mục năng lượng Đơn vị tính
+32|548.6|(Tính cho 1 xã)
+32|571.2|1 Điện năng tiêu hao sử dụng dụng cụ kWh 7,88
+32|591.9|2 Điện năng tiêu hao sử dụng thiết bị kWh 184,18
+32|613.7|Ghi chú:
+32|632.8|(1) Định mức dụng cụ, thiết bị, năng lượng trên tính cho xã trung bình (xã đồng
+32|649.2|bằng có diện tích bằng 1.000 ha); khi tính mức cho từng xã cụ thể thì tính tương ứng
+32|665.7|theo công thức tính ở phần định mức lao động của thống kê đất đai cấp xã.
+32|685.1|(2) Đối với xã có CSDL được khai thác sử dụng tại cấp xã thì rà soát cơ sở dữ
+32|701.5|liệu đất đai để xác định và tổng hợp các trường hợp biến động được tính bằng 0,8 lần
+32|718.1|định mức quy định Bảng 11, 12.
+33|68.6|Điều 15. Thống kê đất đai cấp tỉnh
+33|90.4|1. Định mức dụng cụ lao động
+33|106.4|Bảng 14
+33|129.8|Thời hạn Định mức
+33|137.2|STT Danh mục dụng cụ Đơn vị tính
+33|144.3|(tháng) (Ca/tỉnh)
+33|160.7|1 Bàn làm việc Cái 96 119,60
+33|178.3|2 Ghế văn phòng Cái 96 119,60
+33|195.8|3 Tủ để tài liệu Cái 96 119,60
+33|213.3|4 Ổn áp dùng chung 10A Cái 60 29,90
+33|230.8|5 Lưu điện Cái 60 119,60
+33|248.3|6 Máy hút ẩm 2kW Cái 60 11,96
+33|265.8|7 Máy hút bụi 1,5kW Cái 60 11,96
+33|283.3|8 Quạt thông gió 0,04 kW Cái 60 29,90
+33|300.8|9 Quạt trần 0,1 kW Cái 60 29,90
+33|318.3|10 Đèn neon 0,04 kW Bộ 30 119,60
+33|335.8|11 Máy tính bấm số Cái 60 11,96
+33|353.4|12 Đồng hồ treo tường Cái 36 29,90
+33|370.8|13 Ổ cứng ngoài lưu trữ dữ liệu (2T) Cái 36 29,90
+33|399.4|2. Định mức sử dụng thiết bị
+33|421.5|Bảng 15
+33|444.7|Công suất Định mức
+33|451.8|STT Danh mục thiết bị Đơn vị tính
+33|459.3|(kw/h) (Ca/tỉnh)
+33|475.8|1 Máy in khổ A4 Cái 0,50 2,00
+33|493.3|2 Máy in khổ A3 Cái 0,50 2,00
+33|510.8|3 Máy vi tính để bàn Cái 0,40 119,60
+33|528.2|4 Máy điều hòa nhiệt độ Cái 2,20 16,75
+33|545.7|5 Máy photocopy A3 Cái 1,50 2,00
+33|574.4|3. Định mức tiêu hao vật liệu
+33|590.4|Bảng 16
+33|613.7|Định mức
+33|621.1|STT Danh mục vật liệu Đơn vị tính
+33|628.2|(Ca/tỉnh)
+33|644.8|1 Mực in A4 Laser Hộp 0,50
+33|662.3|2 Mực in A3 Laser Hộp 0,50
+33|679.7|3 Mực photocopy Hộp 0,80
+33|697.2|4 Sổ ghi chép Quyển 6,00
+33|714.7|5 Cặp 3 dây Chiếc 18,00
+33|732.3|6 Giấy A4 Ram 5,00
+33|749.8|7 Giấy A3 Ram 2,00
+34|65.3|4. Định mức tiêu hao năng lượng
+34|86.8|Bảng 17
+34|111.5|Định mức
+34|119.0|STT Danh mục năng lượng Đơn vị tính
+34|126.1|(Tính cho tỉnh)
+34|148.6|1 Điện năng tiêu hao sử dụng dụng cụ kWh 406,96
+34|169.5|2 Điện năng tiêu hao sử dụng thiết bị kWh 717,52
+34|193.7|Ghi chú: Phân bổ dụng cụ, thiết bị và vật liệu theo nội dung công việc chỉ tính
+34|210.2|cho công việc có đơn vị tính là “Bộ/tỉnh”, không thực hiện phân bổ cho các công việc
+34|226.7|có đơn vị tính “Thửa/tỉnh”.
+34|256.9|Mục 2
+34|274.9|KIỂM KÊ ĐẤT ĐAI
+34|297.2|Điều 16. Kiểm kê đất đai cấp xã (không bao gồm công việc lập bản đồ
+34|313.3|hiện trạng sử dụng đất cấp xã).
+34|335.4|1. Định mức dụng cụ lao động
+34|354.4|Bảng 18
+34|374.6|Thời hạn Định mức
+34|382.0|STT Danh mục dụng cụ Đơn vị tính
+34|389.2|(tháng) (Ca/xã)
+34|405.7|1 Bàn làm việc Cái 96 88,00
+34|423.2|2 Ghế văn phòng Cái 96 88,00
+34|440.7|3 Tủ để tài liệu Cái 96 88,00
+34|458.3|4 Ổn áp dùng chung 10A Cái 60 22,00
+34|475.7|5 Lưu điện Cái 60 88,00
+34|493.2|6 Quạt thông gió 0,04 kW Cái 60 22,00
+34|510.7|7 Quạt trần 0,1 kW Cái 60 22,00
+34|528.2|8 Đèn neon 0,04 kW Bộ 30 88,00
+34|545.7|9 Máy tính bấm số Cái 60 11,00
+34|563.3|10 Thước nhựa 40cm Cái 24 2,93
+34|580.7|11 Thước nhựa 120cm Cái 24 2,93
+34|598.2|12 Cặp đựng tài liệu Cái 24 8,00
+34|615.7|13 Quần áo bảo hộ lao động Bộ 18 60,00
+34|633.3|14 Giầy bảo hộ Đôi 12 60,00
+34|650.8|15 Tất Đôi 6 60,00
+34|668.3|16 Mũ cứng Cái 12 60,00
+34|685.7|17 Quần áo mưa Bộ 6 60,00
+34|703.2|18 Bình đựng nước uống Cái 12 60,00
+34|720.7|19 USB (4GB) Cái 12 8,80
+34|761.0|Ghi chú: Phân bổ dụng cụ cho từng nội dung công việc tính theo hệ số sau.
+35|65.3|Bảng 19
+35|85.3|STT Nội dung công việc Hệ số
+35|107.6|Rà soát các trường hợp thay đổi về loại đất, đối tượng sử dụng
+35|122.5|1 đất, đối tượng được giao quản lý đất tại danh sách các trường 0,031
+35|137.5|hợp biến động trong kỳ kiểm kê đất đa
+35|159.3|Điều tra đối soát ngoài thực địa, xác định ranh giới các khoanh
+35|174.2|2 đất theo loại đất, đối tượng sử dụng đất, đối tượng được giao 0,153
+35|189.2|quản lý đất
+35|209.0|Khoanh vẽ, chỉnh lý về ranh giới khoanh đất (trừ trường hợp biến
+35|216.4|3 0,153
+35|223.9|động đã chỉnh lý nội nghiệp
+35|244.4|Chuyển vẽ ranh giới các khoanh đất từ kết quả khoanh vẽ thực
+35|251.8|4 0,077
+35|259.3|địa lên bản đồ KKĐĐ dạng số
+35|279.6|5 Tổng các nội dung công việc còn lại 0,586
+35|303.2|Ghi chú: Mức phân bổ dụng cụ của mục 5 Bảng 19 trên tính cho xã trung bình
+35|318.2|(xã đồng bằng có diện tích bằng 1.000 ha); khi tính mức cho từng xã cụ thể thì tính
+35|333.1|tương ứng theo công thức tính ở phần định mức lao động của mục Kiểm kê đất đai và
+35|348.1|lập bản đồ hiện trạng sử dụng đất cấp xã, được điều chỉnh hệ số quy mô diện tích cấp
+35|363.1|xã (K ) quy định tại điểm a khoản 6 Điều 5 của định mức này và hệ số điều chỉnh khu
+35|367.5|dtx
+35|378.0|vực (K ) quy định tại điểm b khoản 6 Điều 5 của định mức này.
+35|382.4|kv
+35|399.1|2. Định mức sử dụng thiết bị
+35|415.0|Bảng 20
+35|430.9|Công suất Định mức
+35|438.3|STT Danh mục thiết bị Đơn vị tính
+35|445.4|(kw/h) (Ca/xã)
+35|460.9|1 Máy in khổ A3 Cái 0,50 8,80
+35|476.4|2 Máy in khổ A4 Cái 0,50 8,80
+35|491.7|3 Máy vi tính để bàn Cái 0,40 88,00
+35|507.2|4 Máy điều hòa nhiệt độ Cái 2,20 22,00
+35|522.7|5 Máy photocopy A3 Cái 1,50 4,40
+35|550.3|3. Định mức tiêu hao vật liệu
+35|566.4|Bảng 21
+35|583.5|Định mức
+35|591.0|STT Danh mục vật liệu Đơn vị tính
+35|598.2|(Tính cho 1 xã)
+35|614.7|1 Băng dính to Cuộn 2,00
+35|632.2|2 Bút dạ màu Bộ 1,00
+35|649.6|3 Túi ni lông bọc tài liệu Cái 4,00
+35|667.1|4 Mực in A3 Laser Hộp 0,19
+35|684.6|5 Mực in A4 Laser Hộp 0,50
+35|702.1|6 Mực photocopy Hộp 0,22
+35|719.7|7 Sổ ghi chép Quyển 2,00
+35|737.2|8 Cặp 3 dây Chiếc 5,00
+35|754.6|9 Giấy A4 Ram 1,00
+36|66.0|Định mức
+36|73.5|STT Danh mục vật liệu Đơn vị tính
+36|80.7|(Tính cho 1 xã)
+36|97.1|10 Giấy A3 Ram 0,50
+36|114.7|11 Mực in Plotter Hộp 0,03
+36|132.2|12 Giấy in A0 Tờ 3,00
+36|160.7|4. Định mức tiêu hao năng lượng
+36|179.8|Bảng 22
+36|204.5|Định mức
+36|212.0|STT Danh mục năng lượng Đơn vị tính
+36|219.1|(Tính cho 1 xã)
+36|241.6|1 Điện năng tiêu hao sử dụng dụng cụ kWh 52,80
+36|262.4|2 Điện năng tiêu hao sử dụng thiết bị kWh 792,00
+36|287.0|Ghi chú:
+36|307.6|(1) Định mức thiêt bị, vật liệu, năng lượng của Bảng 20, Bảng 21, Bảng 22 trên
+36|322.5|đây tính cho xã trung bình (xã có diện tích bằng 1.000 ha); khi tính mức cho từng xã cụ
+36|337.5|thể thì tính tương ứng theo công thức tính ở phần định mức lao động của mục kiểm kê đất
+36|352.5|đai cấp xã được điều chỉnh hệ số quy mô diện tích cấp xã (K ) quy định tại điểm a khoản
+36|357.0|dtx
+36|367.4|6 Điều 5 của định mức này và hệ số điều chỉnh khu vực (K ) quy định tại điểm b khoản 6
+36|371.9|kv
+36|382.4|Điều 5 của định mức này.
+36|403.3|(2) Định mức thiết bị, vật liệu, năng lượng theo nội dung công việc tại Bảng 20,
+36|418.3|Bảng 21, Bảng 22 chỉ tính cho công việc có đơn vị tính là “Bộ/xã”, không thực hiện phân
+36|433.2|bổ cho các công việc có đơn vị tính “khoamh/xã” do phần lớn là công tác ngoại nghiệp.
+36|454.3|Điều 17. Kiểm kê đất đai cấp tỉnh (không bao gồm nội dung lập bản đồ
+36|470.4|hiện trạng sử dụng đất cấp tỉnh).
+36|492.5|1. Định mức dụng cụ lao động
+36|511.7|Bảng 23
+36|531.5|Thời hạn Định mức
+36|538.1|STT Danh mục dụng cụ Đơn vị tính
+36|545.1|(tháng) (Ca/tỉnh)
+36|560.9|1 Bàn làm việc Cái 96 474,88
+36|578.4|2 Ghế văn phòng Cái 96 474,88
+36|595.9|3 Tủ để tài liệu Cái 96 474,88
+36|613.5|4 Ổn áp dùng chung 10A Cái 60 118,72
+36|631.0|5 Lưu điện Cái 60 474,88
+36|648.4|6 Máy hút ẩm 2kW Cái 60 23,74
+36|665.9|7 Máy hút bụi 1,5kW Cái 60 23,74
+36|683.5|8 Quạt thông gió 0,04 kW Cái 60 118,72
+36|701.0|9 Quạt trần 0,1 kW Cái 60 118,72
+36|718.5|10 Đèn neon 0,04 kW Bộ 30 474,88
+36|736.0|11 Máy tính bấm số Cái 60 31,66
+36|753.4|12 Đồng hồ treo tường Cái 36 474,88
+37|65.7|Thời hạn Định mức
+37|72.4|STT Danh mục dụng cụ Đơn vị tính
+37|79.3|(tháng) (Ca/tỉnh)
+37|95.3|13 Ổ cứng ngoài lưu trữ dữ liệu (2T) Cái 36 20,00
+37|123.4|2. Định mức sử dụng thiết bị
+37|145.5|Bảng 24
+37|162.7|Công suất Định mức
+37|170.2|STT Danh mục thiết bị Đơn vị tính
+37|177.3|(kw/h) (Ca/tỉnh)
+37|192.8|1 Máy in khổ A3 Cái 0,50 2,00
+37|208.3|2 Máy in khổ A4 Cái 0,50 2,00
+37|223.6|3 Máy vi tính để bàn Cái 0,40 474,88
+37|239.1|4 Máy điều hòa nhiệt độ Cái 2,20 118,72
+37|254.6|5 Máy chiếu (Slide) Cái 0,50 2,00
+37|270.0|6 Máy photocopy A3 Cái 1,50 2,00
+37|297.6|3. Định mức tiêu hao vật liệu
+37|316.6|Bảng 25
+37|336.6|Định mức
+37|344.4|STT Danh mục vật liệu Đơn vị tính
+37|351.4|(Ca/tỉnh)
+37|366.9|1 Mực in A3 Laser Hộp 0,20
+37|382.4|2 Mực in A4 Laser Hộp 0,50
+37|397.8|3 Mực photocopy Hộp 0,15
+37|413.2|4 Sổ ghi chép Quyển 2,00
+37|428.7|5 Cặp 3 dây Chiếc 5,00
+37|444.2|6 Giấy A4 Ram 1,00
+37|459.6|7 Giấy A3 Ram 0,20
+37|487.2|4. Định mức tiêu hao năng lượng
+37|506.3|Bảng 26
+37|531.0|Định mức
+37|538.4|STT Danh mục năng lượng Đơn vị tính
+37|545.5|(Tính cho tỉnh)
+37|568.1|1 Điện năng tiêu hao sử dụng dụng cụ kWh 950,08
+37|588.9|2 Điện năng tiêu hao sử dụng thiết bị kWh 3.649,09
+37|613.2|Ghi chú: Định mức dụng cụ, thiết bị, vật liệu, năng lượng theo nội dung công
+37|629.7|việc chỉ tính cho công việc có các đơn vị tính là cho Bộ/tỉnh, không thực hiện phân bổ
+37|646.1|cho các công việc có đơn vị tính “Bộ/xã” và “Thửa/tỉnh”.
+37|676.3|Mục 3
+37|694.3|KIỂM KÊ ĐẤT ĐAI CHUYÊN ĐỀ
+37|716.9|Điều 18. Kiểm kê đất đai các công ty nông, lâm trường
+37|738.7|1. Định mức dụng cụ lao động
+38|65.2|Bảng 27
+38|86.5|Định mức
+38|90.2|Đơn vị Thời hạn
+38|97.7|STT Danh mục dụng cụ
+38|104.8|tính (tháng) (Ca/xã) (Ca/tỉnh)
+38|128.3|1 Bàn làm việc Cái 96 24,00 92,40
+38|151.5|2 Ghế văn phòng Cái 96 24,00 92,40
+38|174.8|3 Tủ để tài liệu Cái 96 6,00 23,10
+38|197.9|4 Ổn áp dùng chung 10A Cái 60 6,00 23,10
+38|221.1|5 Lưu điện Cái 60 24,00 92,40
+38|244.4|6 Máy hút ẩm 2kW Cái 60 1,20 4,62
+38|267.6|7 Máy hút bụi 1,5kW Cái 60 1,20 4,62
+38|290.7|8 Quạt thông gió 0,04 kW Cái 60 6,00 23,10
+38|314.0|9 Quạt trần 0,1 kW Cái 60 12,00 46,20
+38|337.2|10 Đèn neon 0,04 kW Bộ 30 24,00 92,40
+38|360.3|11 Máy tính bấm số Cái 60 1,20 4,62
+38|383.6|12 Đồng hồ treo tường Cái 36 24,00 92,40
+38|402.9|Ổ cứng ngoài lưu trữ dữ
+38|410.4|13 Cái 36 4,80 18,48
+38|417.8|liệu (1TB)
+38|445.4|2. Định mức sử dụng thiết bị
+38|461.4|Bảng 28
+38|488.7|Định mức
+38|493.2|Đơn vị Công suất
+38|500.2|STT Danh mục thiết bị
+38|506.8|tính (kw/h)
+38|512.7|(Ca/xã) (Ca/tỉnh)
+38|535.8|1 Máy in khổ A3 Cái 0,5 0,80 3,08
+38|559.0|2 Máy in khổ A4 Cái 0,5 0,80 3,08
+38|582.3|3 Máy vi tính để bàn Cái 0,4 24,00 92,40
+38|605.4|4 Máy điều hòa nhiệt độ Cái 2,2 12 46,20
+38|628.6|5 Máy chiếu (Slide) Cái 0,5 2,40 9,24
+38|651.9|6 Máy photocopy A3 Cái 1,5 1,60 6,16
+38|676.9|3. Định mức tiêu hao vật liệu
+38|698.3|Bảng 29
+38|720.3|Đơn vị Định mức
+38|728.1|STT Danh mục vật liệu
+38|735.5|tính (Tính cho xã) (Tính cho tỉnh)
+38|753.0|1 Mực in A3 Laser Hộp 0,28 0,10
+39|67.2|Đơn vị Định mức
+39|74.9|STT Danh mục vật liệu
+39|82.4|tính (Tính cho xã) (Tính cho tỉnh)
+39|99.9|2 Mực in A4 Laser Hộp 0,55 0,20
+39|117.4|3 Mực photocopy Hộp 0,28 0,10
+39|134.9|4 Sổ ghi chép Quyển 5,00 2,00
+39|152.5|5 Cặp 3 dây Chiếc 25,00 10,00
+39|170.0|6 Giấy A4 Ram 8,25 3,00
+39|187.5|7 Giấy A3 Ram 2,75 1,00
+39|216.1|4. Định mức tiêu hao năng lượng
+39|235.1|Bảng 30
+39|256.0|Định mức
+39|263.0|Đơn vị
+39|270.4|STT Danh mục năng lượng
+39|277.9|tính (Tính cho xã) (Tính cho tỉnh)
+39|303.3|1 Điện năng tiêu hao sử dụng dụng cụ kWh 52,8 203,28
+39|324.1|2 Điện năng tiêu hao sử dụng thiết bị kWh 323,20 552,13
+39|348.7|Ghi chú:
+39|369.3|(1) Định mức dụng cụ, thiết bị, vật liệu, năng lượng cấp xã trên tính cho xã có
+39|384.2|diện tích đất các công ty nông, lâm nghiệp cần thực hiện kiểm kê.
+39|405.2|(2) Phân bổ dụng cụ, thiết bị, vật liệu, năng lượng trên chỉ tính cho công việc có
+39|420.1|đơn vị tính là “Bộ/xã; Bộ/tỉnh”, không thực hiện phân bổ cho các công việc có đơn vị
+39|435.1|tính “khoanh/xã”.
+39|456.1|(3) Định mức dụng cụ, thiết bị, vật liệu, năng lương trên tính cho tỉnh Phú Thọ khi
+39|471.0|kiểm kê chuyên đề công ty nông, lâm nghiệp cần thực hiện kiểm kê.
+39|492.3|Điều 19. Kiểm kê đất đai khu vực sạt lở, bồi đắp trong 5 năm theo chu kỳ
+39|508.4|kiểm kê đất đai
+39|530.3|1. Định mức dụng cụ lao động
+39|546.2|Bảng 31
+39|567.1|Đơn vị Thời hạn Định mức
+39|575.1|STT Danh mục dụng cụ
+39|582.3|tính (tháng) (Ca/xã) (Ca/tỉnh)
+39|599.4|1 Bàn làm việc Cái 96 24,00 120,56
+39|616.9|2 Ghế văn phòng Cái 96 24,00 120,56
+39|634.5|3 Tủ để tài liệu Cái 96 6,00 30,14
+39|652.0|4 Ổn áp dùng chung 10A Cái 60 6,00 30,14
+39|669.5|5 Lưu điện Cái 60 24,00 120,56
+39|686.9|6 Máy hút ẩm 2kW Cái 60 1,20 6,03
+39|704.4|7 Máy hút bụi 1,5kW Cái 60 1,20 6,03
+39|721.9|8 Quạt thông gió 0,04 kW Cái 60 6,00 30,14
+39|739.5|9 Quạt trần 0,1 kW Cái 60 12,00 60,28
+39|757.0|10 Đèn neon 0,04 kW Bộ 30 24,00 120,56
+40|66.0|Đơn vị Thời hạn Định mức
+40|74.2|STT Danh mục dụng cụ
+40|81.3|tính (tháng) (Ca/xã) (Ca/tỉnh)
+40|98.5|11 Máy tính bấm số Cái 60 1,20 6,03
+40|116.0|12 Đồng hồ treo tường Cái 36 24,00 120,56
+40|132.4|Ổ cứng ngoài lưu trữ dữ
+40|139.9|13 Cái 36 4,80 24,11
+40|147.4|liệu (1T)
+40|174.9|2. Định mức sử dụng thiết bị
+40|190.9|Bảng 32
+40|211.7|Đơn vị Công suất Định mức
+40|219.9|STT Danh mục thiết bị
+40|227.0|tính (kw/h) (Ca/xã) (Ca/tỉnh)
+40|244.1|1 Máy in khổ A3 Cái 0,5 0,80 4,02
+40|261.6|2 Máy in khổ A4 Cái 0,5 0,80 4,02
+40|279.1|3 Máy vi tính để bàn Cái 0,4 24,00 120,56
+40|296.6|4 Máy điều hòa nhiệt độ Cái 2,2 12 60,28
+40|314.1|5 Máy chiếu (Slide) Cái 0,5 2,40 12,06
+40|331.6|6 Máy photocopy A3 Cái 1,5 1,60 8,04
+40|360.2|3. Định mức tiêu hao vật liệu
+40|376.3|Bảng 33
+40|398.4|Định mức
+40|405.6|Đơn vị
+40|412.4|STT Danh mục vật liệu
+40|419.4|tính (Tính cho xã) (Tính cho tỉnh)
+40|443.9|1 Mực in A3 Laser Hộp 0,28 0,10
+40|461.3|2 Mực in A4 Laser Hộp 0,55 0,20
+40|478.8|3 Mực photocopy Hộp 0,28 0,10
+40|496.3|4 Sổ ghi chép Quyển 5,00 2,00
+40|513.9|5 Cặp 3 dây Chiếc 25,00 10,00
+40|531.4|6 Giấy A4 Ram 8,25 3,00
+40|548.9|7 Giấy A3 Ram 2,75 1,00
+40|577.1|4. Định mức tiêu hao năng lượng
+40|596.1|Bảng 34
+40|617.1|Định mức
+40|620.4|Đơn vị
+40|627.9|STT Danh mục năng lượng
+40|635.3|tính (Tính cho xã) (Tính cho tỉnh)
+40|657.0|1 Điện năng tiêu hao sử dụng dụng cụ kWh 52,8 265,232
+40|677.8|2 Điện năng tiêu hao sử dụng thiết bị kWh 323,20 552,13
+40|702.4|Ghi chú:
+40|723.0|(1) Định mức dụng cụ, thiết bị, vật liệu, năng lượng cấp xã trên tính cho xã có
+40|737.9|diện tích đất bị sạt lở, bãi bồi thực hiện kiểm kê.
+40|758.9|(2) Phân bổ dụng cụ, thiết bị, vật liệu, năng lượng trên chỉ tính cho công việc có
+41|65.2|đơn vị tính là “Bộ/xã; Bộ/tỉnh”, không thực hiện phân bổ cho các công việc có đơn vị
+41|80.2|tính “khoanh/xã”.
+41|101.1|(3) Định mức dụng cụ, thiết bị, vật liệu, năng lương trên tính cho tỉnh Phú Thọ khi
+41|116.1|kiểm kê chuyên đề đất bị sạt lở, bãi bồi thực hiện kiểm kê.
+41|144.8|Mục 4
+41|162.8|LẬP BẢN ĐỒ HIỆN TRẠNG SỬ DỤNG ĐẤT
+41|197.3|Điều 20. Lập bản đồ hiện trạng sử dụng đất cấp xã
+41|219.2|1. Định mức dụng cụ lao động
+41|235.3|Bảng 35
+41|263.4|Định mức (Ca/xã)
+41|270.9|Đơn vị Thời hạn
+41|278.8|STT Danh mục dụng cụ
+41|285.9|tính (tháng)
+41|291.7|1/5.000 1/10.000 1/25.000
+41|315.2|1 Bàn làm việc Cái 96 21,00 24,00 27,00
+41|332.7|2 Ghế văn phòng Cái 96 21,00 24,00 27,00
+41|350.2|3 Giá để tài liệu Cái 96 21,00 24,00 27,00
+41|367.6|4 Ổn áp dùng chung 10A Cái 60 5,25 6,00 6,00
+41|385.2|5 Lưu điện Cái 60 21,00 24,00 27,00
+41|402.7|6 Quạt thông gió 0,04 kW Cái 60 5,25 6,00 6,95
+41|420.2|7 Quạt trần 0,1 kW Cái 60 5,25 6,00 6,95
+41|437.7|8 Đèn neon 0,04 kW Bộ 30 5,25 6,00 6,95
+41|455.3|9 Máy tính bấm số Cái 60 3,50 3,50 4,00
+41|472.7|10 Cặp đựng tài liệu Cái 24 3,50 3,50 3,50
+41|490.2|11 Đồng hồ treo tường Cái 36 5,25 6,00 13,90
+41|507.7|12 USB (4GB) Cái 12 3,50 3,50 3,50
+41|536.3|2. Định mức sử dụng thiết bị
+41|552.2|Bảng 36
+41|573.7|Đơn Công suất Định mức (Ca/xã)
+41|581.9|STT Danh mục thiết bị
+41|588.9|vị tính (kW/h) 1/5.000 1/10.000 1/25.000
+41|607.1|1 Máy quét (scan) A0 Cái 2,5 2,00 2,00 2,00
+41|627.5|2 Máy vi tính để bàn Cái 0,4 21,00 24,00 27,00
+41|647.8|3 Máy điều hòa nhiệt độ Cái 2,2 5,25 6,00 6,95
+41|668.2|4 Máy in Plotter Cái 0,4 0,50 0,50 0,50
+41|692.2|3. Định mức tiêu hao vật liệu
+41|713.5|Bảng 37
+41|735.0|Đơn vị Định mức (Tính cho 1 xã)
+41|743.1|STT Danh mục vật liệu
+41|750.6|tính 1/5.000 1/10.000 1/25.000
+41|766.0|1 Mực in Plotter Hộp 0,05 0,05 0,05
+42|65.7|Đơn vị Định mức (Tính cho 1 xã)
+42|73.9|STT Danh mục vật liệu
+42|81.3|tính 1/5.000 1/10.000 1/25.000
+42|96.7|2 Sổ ghi chép Quyển 0,40 0,40 0,50
+42|112.0|3 Cặp 3 dây Chiếc 1,00 1,00 1,00
+42|127.5|4 Giấy in A0 Tờ 5,00 5,00 5,00
+42|155.1|4. Định mức tiêu hao năng lượng
+42|174.2|Bảng 38
+42|194.0|Đơn Định mức (Tính theo tỷ lệ cho xã)
+42|202.1|STT Danh mục thiết bị
+42|209.2|vị tính 1/5.000 1/10.000 1/25.000
+42|226.6|1 Điện năng tiêu hao sử dụng dụng cụ kWh 7,56 8,64 8,64
+42|246.9|2 Điện năng tiêu hao sử dụng thiết bị kWh 201,20 224,00 246,00
+42|271.3|Ghi chú: Định mức dụng cụ, thiết bị, vật liệu, năng lượng trên tính cho xã trung
+42|286.2|bình (lập bản đồ hiện trạng sử dụng đất ở tỷ lệ 1/5.000 tương ứng với quy mô diện tích
+42|301.2|bằng 1.000 ha; tỷ lệ 1/10.000 tương ứng với quy mô diện tích bằng 7.000 ha; tỷ lệ
+42|316.2|1/25.000 tương ứng với quy mô diện tích bằng 20.000 ha); khi tính mức cụ thể cho
+42|331.0|từng xã thì tính tương ứng theo công thức tính ở phần định mức lao động “Lập bản đồ
+42|346.0|hiện trạng sử dụng đất cấp xã” của mục Kiểm kê đất đai và lập bản đồ hiện trạng sử
+42|360.9|dụng đất cấp xã, được điều chỉnh hệ số tỷ lệ bản đồ cấp xã (K ) quy định tại điểm c
+42|365.4|tlx
+42|375.9|khoản 6 Điều 5 định mức này.
+42|397.3|Điều 21. Lập bản đồ hiện trạng sử dụng đất cấp tỉnh
+42|419.1|1. Định mức dụng cụ lao động
+42|438.2|Bảng 39
+42|462.8|Đơn vị Thời hạn
+42|469.9|STT Danh mục dụng cụ Định mức (Ca/tỉnh)
+42|477.3|tính (tháng)
+42|500.3|1 Bàn làm việc Cái 96 308,31
+42|517.8|2 Ghế văn phòng Cái 96 308,31
+42|535.2|3 Giá để tài liệu Cái 96 308,31
+42|552.7|4 Ổn áp dùng chung 10A Cái 60 77,08
+42|570.2|5 Lưu điện Cái 60 308,31
+42|587.7|6 Máy hút ẩm 2 kW Cái 60 15,42
+42|605.3|7 Máy hút bụi 1,5 kW Cái 60 15,42
+42|622.8|8 Quạt thông gió 0,04 kW Cái 60 77,08
+42|640.2|9 Quạt trần 0,1 kW Cái 60 77,08
+42|657.7|10 Đèn neon 0,04kW Bộ 30 308,31
+42|675.3|11 Máy tính bấm số Cái 60 12,33
+42|692.8|12 Hòm đựng tài liệu Cái 60 11,86
+42|710.3|13 Cặp đựng tài liệu Cái 24 11,86
+42|727.8|14 Ống đựng bản đồ Cái 12 6,17
+42|745.2|15 Thước nhựa 120 cm Cái 24 10,28
+42|762.7|16 Đồng hồ treo tường Cái 36 308,31
+43|72.4|Đơn vị Thời hạn
+43|79.6|STT Danh mục dụng cụ Định mức (Ca/tỉnh)
+43|87.1|tính (tháng)
+43|110.0|17 Ổ cứng ngoài lưu trữ dữ liệu (2T) Cái 36 102,77
+43|138.5|2. Định mức sử dụng thiết bị
+43|154.5|Bảng 40
+43|179.8|Đơn vị Công suất
+43|186.9|STT Danh mục thiết bị Định mức (Ca/tỉnh)
+43|194.3|tính (kW/h)
+43|217.3|1 Máy vi tính Cái 0,40 308,31
+43|234.8|2 Máy điều hòa nhiệt độ Cái 2,20 77,08
+43|252.3|3 Máy chiếu Cái 0,50 2,50
+43|269.8|4 Máy tính xách tay Cái 0,50 2,50
+43|287.4|5 Máy in Plotter Cái 0,40 1,00
+43|315.9|3. Định mức tiêu hao vật liệu
+43|335.0|Bảng 41
+43|359.2|STT Danh mục vật liệu Đơn vị tính Định mức (Ca/tỉnh)
+43|382.0|1 Băng dính to Cuộn 0,30
+43|397.5|2 Mực in Plotter Hộp 0,05
+43|413.0|3 Sổ ghi chép Quyển 0,50
+43|428.5|4 Cặp 3 dây Chiếc 0,50
+43|443.9|5 Giấy in A0 Tờ 5,00
+43|471.5|4. Định mức tiêu hao năng lượng
+43|490.5|Bảng 42
+43|516.2|Định mức
+43|523.7|STT Danh mục năng lượng Đơn vị tính
+43|530.9|(Tính cho tỉnh)
+43|555.1|1 Điện năng tiêu hao sử dụng dụng cụ kWh 616,62
+43|576.7|2 Điện năng tiêu hao sử dụng thiết bị kWh 2.366,34

@@ -1,0 +1,68 @@
+1|32.0|Phụ lục số 66
+1|47.3|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ THƯỢNG LONG
+1|62.8|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|77.9|ĐVT: 1.000 đồng/m²
+1|92.0|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|98.3|STT Tên đường, phố
+1|105.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|118.0|Giáp địa giới hành chính Cổng trường mầm non
+1|124.3|1 5.000 2.800 2.000 2.000 1.100 800 1.500 800 600
+1|130.9|xã Đồng Thịnh cũ Phúc Khánh
+1|143.7|Cổng trường mầm non Cổng công ty khoáng sản
+1|149.6|2 Đường Quốc lộ 70B 4.000 2.200 1.600 1.600 900 600 1.200 700 500
+1|156.5|Phúc Khánh Thắng Lợi
+1|169.4|Cổng công ty khoáng sản Hết địa giới hành chính
+1|175.6|3 3.500 1.900 1.400 1.400 800 600 1.100 600 400
+1|182.2|Thắng Lợi xã Phúc Khánh cũ
+1|195.1|Ngã ba đường rẽ đi khu Dốc cửa chông khu Minh
+1|201.3|4 Đường 229 700 390 280 280 150 110 210 120 110
+1|207.9|Minh Tân Long
+1|220.8|Lối rẽ đi nghĩa trang Ba Cầu Trắng khu Quán, xã
+1|227.0|5 3.200 1.800 1.300 1.300 700 500 1.000 500 400
+1|233.6|Chôm Thượng Long cũ
+1|246.5|Cầu Trắng khu Quán, xã Điểm đầu khu đấu giá
+1|252.7|6 2.700 1.500 1.100 1.100 600 400 800 400 300
+1|259.3|Thượng Long cũ Đồng Chung
+1|272.1|Điểm đầu khu đấu giá
+1|278.4|7 Ngầm khu Móc Thiều 3.200 1.800 1.300 1.300 700 500 1.000 500 400
+1|285.0|Đồng Chung
+1|297.8|Dốc Cửa Chông khu
+1|304.1|8 Ngầm khu Móc Thiều 2.500 1.400 1.000 1.000 600 400 800 400 300
+1|310.2|Đường liên xã Minh Long
+1|323.5|Nhà văn hóa khu Đồng
+1|329.8|9 Nhà văn hóa khu Đình 1.000 550 400 500 280 200 400 220 160
+1|336.4|Hù
+1|349.2|Giáp đường ĐH97 (khu Hết khu Trung Lợi giáp
+1|355.4|10 1.600 900 600 600 400 300 500 300 200
+1|362.0|Tân Tiến) xã Yên Lập
+1|374.8|11 Ngầm khu Gò Vệ Khu đấu giá Sơn Nga 1.000 550 400 500 280 200 400 220 160
+1|387.7|Đường ĐH 98 (khu
+1|394.0|12 Đường ĐH 98 (khu Cảy) 1.000 550 400 400 280 160 300 165 120
+1|400.6|Trung Lợi)
+1|413.4|Ngã ba hồ Đồng Đường
+1|419.7|13 Ngã ba xóm Quang Trung 700 390 280 280 150 110 210 130 120
+1|426.3|khu Minh Thượng
+1|439.1|Ngã ba giáp nghĩa địa
+1|445.0|14 Đất hai bên đường liên thôn, Ngã ba xóm Bằng 600 330 240 240 130 100 180 110 100
+1|451.9|Minh Long
+1|457.8|liên xóm
+1|464.7|15 Đường ĐH 97 (khu Đo) Ngã ba Ao Bòng 650 360 260 260 140 100 200 120 110
+1|477.6|Nhà văn hóa khu Đồng Nhà văn hóa khu Dân
+1|483.9|16 1.000 550 400 400 280 160 300 210 120
+1|490.5|Chung Chủ
+1|503.4|* Khu đấu giá, tái định cư
+1|518.4|Khu vực đấu giá QSD đất ở
+1|524.8|17 5.000 2.500 2.000
+1|531.3|tại khu Quang Trung
+1|549.3|18 Khu tái định cư Đồi Giang 500 200 150
+1|571.8|300 Bảng giá đất xã Thượng Long
+2|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.0|STT Tên đường, phố
+2|44.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|56.7|Khu đất đấu giá thuộc khu
+2|62.9|19 600 250 200
+2|69.5|vực còn lại
+2|82.4|Các tuyến đường khác chưa
+2|88.7|20 500 200 150
+2|95.2|có tên trong bảng giá
+2|571.8|301 Bảng giá đất xã Thượng Long

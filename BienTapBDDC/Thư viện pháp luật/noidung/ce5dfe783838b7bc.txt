@@ -1,0 +1,210 @@
+1|55.8|ỦY BAN NHÂN DÂN CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|70.7|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|99.5|Số: /2025/QĐ-UBND Phú Thọ, ngày tháng 9 năm 2025
+1|143.3|QUYẾT ĐỊNH
+1|159.4|Quy định vị trí, chức năng, nhiệm vụ, quyền hạn
+1|175.5|và cơ cấu tổ chức của Trung tâm Phát triển quỹ đất khu vực Hòa Bình
+1|191.6|trực thuộc Ủy ban nhân dân tỉnh Phú Thọ
+1|232.1|Căn cứ Luật Tổ chức chính quyền địa phương ngày 16 tháng 6 năm 2025;
+1|254.2|Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 19 tháng 02 năm
+1|270.3|2025; Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm
+1|286.4|pháp luật ngày 25 tháng 6 năm 2025;
+1|308.5|Căn cứ Luật Đất đai ngày 18 tháng 01 năm 2024; Luật sửa đổi, bổ sung
+1|324.6|một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15,
+1|340.7|Luật Kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số
+1|356.8|32/2024/QH15 ngày 29 tháng 6 năm 2024;
+1|378.9|Căn cứ Nghị định số 102/2024/NĐ-CP ngày 30 tháng 7 năm 2024 của Chính
+1|395.0|phủ quy định chi tiết thi hành một số điều của Luật Đất đai;
+1|417.1|Căn cứ Nghị định số 120/2020/NĐ-CP ngày 07 tháng 10 năm 2020 của Chính
+1|433.2|phủ quy định về thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập;
+1|455.3|Căn cứ Nghị định số 60/2021/NĐ-CP ngày 21 tháng 6 năm 2021 của Chính
+1|471.4|phủ quy định cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập;
+1|493.5|Căn cứ Nghị định số 151/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của
+1|509.6|Chính phủ quy định về phân định thẩm quyền của chính quyền địa phương 02
+1|525.7|cấp, phân quyền, phân cấp trong lĩnh vực đất đai;
+1|547.8|Theo đề nghị của Giám đốc Trung tâm Phát triển quỹ đất khu vực Hòa Bình;
+1|569.9|Ủy ban nhân dân ban hành Quyết định Quy định vị trí, chức năng, nhiệm vụ,
+1|586.0|quyền hạn và cơ cấu tổ chức của Trung tâm Phát triển quỹ đất khu vực Hòa Bình.
+1|608.1|Điều 1. Vị trí và chức năng
+1|631.8|1. Trung tâm Phát triển quỹ đất khu vực Hòa Bình (sau đây viết tắt là Trung
+1|649.5|tâm) là đơn vị sự nghiệp công lập trực thuộc Ủy ban nhân dân tỉnh, có chức năng
+1|667.2|tạo lập, phát triển, quản lý, khai thác quỹ đất; tổ chức thực hiện việc bồi thường,
+1|684.9|hỗ trợ và tái định cư; tổ chức thực hiện việc đấu giá quyền sử dụng đất; cung cấp
+1|702.7|các dịch vụ bồi thường, hỗ trợ và tái định cư, các dịch vụ về lĩnh vực đo đạc và
+1|720.4|bản đồ, các dịch vụ khác về lĩnh vực nông nghiệp và môi trường; Thực hiện thu
+1|738.1|giá dịch vụ theo quy định của pháp luật; Tổ chức thực hiện quản lý, khai thác các
+1|755.8|công trình công cộng trên địa bàn tỉnh Phú Thọ khi được giao nhiệm vụ.
+2|63.5|2. Trung tâm Phát triển quỹ đất khu vực Hòa Bình có tư cách pháp nhân, có
+2|81.2|con dấu riêng, được mở tài khoản tại Kho bạc Nhà nước và Ngân hàng thương
+2|99.0|mại theo quy định của pháp luật; chấp hành sự chỉ đạo, quản lý về tổ chức và
+2|116.7|hoạt động của Ủy ban nhân dân tỉnh theo thẩm quyền.
+2|140.4|Trụ sở làm việc của Trung tâm Phát triển quỹ đất khu vực Hòa Bình: Đặt tại
+2|158.1|trụ sở 391, đường Trần Hưng Đạo, phường Hòa Bình, tỉnh Phú Thọ.
+2|181.8|Trụ sở làm việc của Chi nhánh Trung tâm Phát triển quỹ đất khu vực liên xã,
+2|199.5|phường: Đặt tại các đơn vị hành chính liên xã, phường.
+2|223.2|Điều 2. Nhiệm vụ và quyền hạn
+2|246.9|1. Quản lý quỹ đất, bao gồm:
+2|270.6|a) Đất đã thu hồi vì mục đích quốc phòng, an ninh và đất đã thu hồi để phát
+2|288.3|triển kinh tế - xã hội vì lợi ích quốc gia, công cộng mà chưa giao, chưa cho thuê
+2|306.0|sử dụng tại khu vực đô thị.
+2|329.7|b) Đất thu hồi trong trường hợp sau để đấu giá quyền sử dụng đất: Thực
+2|347.4|hiện dự án vùng phụ cận các điểm kết nối giao thông và các tuyến giao thông có
+2|365.2|tiềm năng phát triển; thực hiện dự án đầu tư xây dựng khu đô thị có công năng
+2|382.9|phục vụ hỗn hợp, đồng bộ hệ thống hạ tầng kỹ thuật, hạ tầng xã hội với nhà ở
+2|400.6|theo quy định của pháp luật về xây dựng để xây dựng mới hoặc cải tạo, chỉnh
+2|418.3|trang đô thị; dự án khu dân cư nông thôn.
+2|442.0|c) Đất thu hồi tại khu vực đô thị, gồm:
+2|465.7|Thu hồi đất do vi phạm pháp luật về đất đai: Sử dụng đất không đúng mục
+2|483.4|đích đã được Nhà nước giao, cho thuê, công nhận quyền sử dụng đất và đã bị xử
+2|501.1|phạt vi phạm hành chính về hành vi sử dụng đất không đúng mục đích mà tiếp
+2|518.8|tục vi phạm; người sử dụng đất hủy hoại đất và đã bị xử phạt vi phạm hành chính
+2|536.5|về hành vi hủy hoại đất mà tiếp tục vi phạm; đất được giao, cho thuê không đúng
+2|554.2|đối tượng hoặc không đúng thẩm quyền; đất do nhận chuyển nhượng, nhận tặng
+2|571.9|cho từ người được Nhà nước giao đất, cho thuê đất mà người được giao đất, cho
+2|589.7|thuê đất không được chuyển nhượng, tặng cho theo quy định của Luật Đất đai;
+2|607.4|đất được Nhà nước giao quản lý mà để bị lấn đất, chiếm đất; người sử dụng đất
+2|625.1|không thực hiện nghĩa vụ tài chính với Nhà nước; đất trồng cây hằng năm, đất
+2|642.8|nuôi trồng thủy sản không được sử dụng trong thời gian 12 tháng liên tục, đất
+2|660.5|trồng cây lâu năm không được sử dụng trong thời gian 18 tháng liên tục, đất
+2|678.2|trồng rừng không được sử dụng trong thời gian 24 tháng liên tục và đã bị xử phạt
+2|695.9|vi phạm hành chính mà không đưa đất vào sử dụng theo thời hạn ghi trong quyết
+2|713.6|định xử phạt vi phạm hành chính; đất được Nhà nước giao, cho thuê, cho phép
+2|731.3|chuyển mục đích sử dụng, công nhận quyền sử dụng đất, nhận chuyển nhượng
+2|749.0|quyền sử dụng đất để thực hiện dự án đầu tư mà không được sử dụng trong thời
+2|766.7|hạn 12 tháng liên tục kể từ khi nhận bàn giao đất trên thực địa hoặc tiến độ sử
+3|63.5|dụng đất chậm 24 tháng so với tiến độ ghi trong dự án đầu tư; trường hợp không
+3|81.2|đưa đất vào sử dụng hoặc chậm tiến độ sử dụng đất so với tiến độ ghi trong dự án
+3|99.0|đầu tư thì chủ đầu tư được gia hạn sử dụng không quá 24 tháng và phải nộp bổ
+3|116.7|sung cho Nhà nước khoản tiền tương ứng với mức tiền sử dụng đất, tiền thuê đất
+3|134.4|đối với thời gian được gia hạn; hết thời hạn được gia hạn mà chủ đầu tư vẫn chưa
+3|152.1|đưa đất vào sử dụng thì Nhà nước thu hồi đất mà không bồi thường về đất, tài sản
+3|169.8|gắn liền với đất và chi phí đầu tư vào đất còn lại.
+3|193.5|Thu hồi đất do chấm dứt việc sử dụng đất theo pháp luật: Tổ chức được Nhà
+3|211.2|nước giao đất không thu tiền sử dụng đất bị giải thể, phá sản hoặc bị chấm dứt
+3|228.9|hoạt động theo quy định của pháp luật; cá nhân sử dụng đất chết mà không có
+3|246.6|người nhận thừa kế sau khi đã thực hiện nghĩa vụ về tài sản theo quy định của
+3|264.3|pháp luật về dân sự; đất được Nhà nước giao, cho thuê có thời hạn nhưng không
+3|282.0|được gia hạn sử dụng đất; thu hồi đất trong trường hợp chấm dứt dự án đầu tư
+3|299.7|theo quy định của pháp luật về đầu tư.
+3|323.4|Thu hồi đất do người sử dụng đất giảm hoặc không còn nhu cầu sử dụng đất
+3|341.2|và có đơn tự nguyện trả lại đất.
+3|364.9|d) Đất chuyển giao về địa phương quản lý, xử lý, thu hồi do sắp xếp lại, xử
+3|382.6|lý nhà, đất theo quy định của pháp luật về quản lý, sử dụng tài sản công, trừ
+3|400.3|trường hợp nhà, đất đó được xử lý theo hình thức điều chuyển hoặc bố trí sử
+3|418.0|dụng vào mục đích của Nhà nước theo quy định của pháp luật về quản lý, sử
+3|435.7|dụng tài sản công.
+3|459.4|đ) Đất có nguồn gốc cổ phần hóa doanh nghiệp nhà nước được Nhà nước
+3|477.1|cho thuê trả tiền thuê đất hằng năm mà Nhà nước thu hồi đất giao quản lý;
+3|500.8|e) Đất sử dụng cho hoạt động khoáng sản được trả lại theo quy định trong
+3|518.5|hợp đồng thuê đất;
+3|542.2|g) Đất thu hồi trong trường hợp thực hiện dự án bố trí đất ở, đất sản xuất cho
+3|559.9|đồng bào dân tộc thiểu số để thực hiện chính sách đất đai đối với đồng bào dân
+3|577.7|tộc thiểu số theo quy định của Luật Đất đai.
+3|601.4|2. Lập và thực hiện dự án tạo quỹ đất để tổ chức đấu giá quyền sử dụng đất.
+3|625.1|3. Lập, tổ chức thực hiện phương án bồi thường, hỗ trợ, tái định cư khi Nhà
+3|642.8|nước thu hồi đất; lập dự án tạo quỹ đất để giao đất thực hiện chính sách đất đai
+3|660.5|đối với đồng bào dân tộc thiểu số; xây dựng bảng giá đất; xác định giá đất cụ thể
+3|678.2|theo yêu cầu của cơ quan nhà nước có thẩm quyền.
+3|701.9|4. Tổ chức thực hiện việc đầu tư xây dựng tạo lập và phát triển quỹ đất tái
+3|719.6|định cư để phục vụ Nhà nước thu hồi đất và phát triển kinh tế - xã hội trên địa
+3|737.3|bàn tỉnh Phú Thọ.
+3|761.0|5. Tổ chức thực hiện đấu giá quyền sử dụng đất theo quy định của pháp luật.
+4|63.5|6. Lập danh mục và tổ chức cho thuê ngắn hạn các khu đất, thửa đất được
+4|81.2|giao quản lý nhưng chưa có quyết định giao đất, cho thuê đất.
+4|105.0|7. Thực hiện các dịch vụ trong việc bồi thường, hỗ trợ, tái định cư khi Nhà
+4|122.7|nước thu hồi đất, các dịch vụ trong lĩnh vực đo đạc và bản đồ, các dịch vụ khác
+4|140.4|về về lĩnh vực nông nghiệp và môi trường.
+4|164.1|8. Liên doanh, liên kết, hợp tác với các tổ chức kinh tế, cá nhân để thực hiện
+4|181.8|nhiệm vụ được giao theo quy định của pháp luật về quản lý, sử dụng tài sản nhà
+4|199.5|nước; quy định của pháp luật về cơ chế tự chủ đối với đơn vị sự nghiệp công lập
+4|217.2|và quy định của pháp luật khác có liên quan.
+4|240.9|9. Ký hợp đồng thuê các tổ chức, cá nhân làm tư vấn hoặc thực hiện các
+4|258.6|nhiệm vụ được giao theo quy định của pháp luật.
+4|282.3|10. Thực hiện thu giá dịch vụ theo quy định của pháp luật.
+4|306.0|11. Tổ chức thực hiện quản lý, khai thác các công trình công cộng trên địa
+4|323.7|bàn tỉnh Phú Thọ khi được giao nhiệm vụ.
+4|347.4|12. Quản lý viên chức, người lao động, tài chính và tài sản thuộc Trung
+4|365.2|tâm theo quy định của pháp luật; thực hiện chế độ báo cáo theo quy định hiện
+4|382.9|hành và tình hình thực hiện nhiệm vụ về các lĩnh vực công tác được giao.
+4|406.6|13. Thực hiện các nhiệm vụ khác do Ủy ban nhân dân tỉnh giao.
+4|430.3|Điều 3. Cơ cấu tổ chức và số lượng người làm việc
+4|454.0|1. Lãnh đạo Trung tâm
+4|477.7|a) Trung tâm có Giám đốc và các Phó Giám đốc theo quy định của pháp luật.
+4|501.4|b) Giám đốc Trung tâm là người đứng đầu Trung tâm, chịu trách nhiệm
+4|519.1|trước Chủ tịch Ủy ban nhân dân tỉnh và trước pháp luật về toàn bộ hoạt động của
+4|536.8|Trung tâm.
+4|560.5|c) Phó Giám đốc Trung tâm chịu trách nhiệm trước Giám đốc Trung tâm
+4|578.2|và trước pháp luật về lĩnh vực công tác được phân công.
+4|601.9|d) Việc bổ nhiệm, bổ nhiệm lại, miễn nhiệm, điều động, luân chuyển, khen
+4|619.7|thưởng, kỷ luật, cho từ chức, cách chức, nghỉ hưu và thực hiện chế độ chính
+4|637.4|sách đối với Giám đốc và Phó Giám đốc Trung tâm thực hiện theo quy định của
+4|655.1|pháp luật và phân cấp quản lý tổ chức, cán bộ, công chức, viên chức của Ủy ban
+4|672.8|nhân dân tỉnh.
+4|696.5|2. Các phòng chuyên môn, nghiệp vụ
+4|720.2|a) Phòng Kế hoạch - Tài chính;
+4|743.9|b) Phòng Quản lý và Phát triển quỹ đất;
+4|767.6|c) Phòng Đo đạc và Định giá đất;
+5|63.5|d) Phòng Bồi thường và giải phóng mặt bằng.
+5|87.2|3. Chi nhánh Trung tâm Phát triển quỹ đất khu vực liên xã, phường gồm:
+5|111.0|a) Chi nhánh Trung tâm Phát triển quỹ đất khu vực Lương Sơn, thực hiện
+5|128.7|các nhiệm vụ tại khu vực các xã, phường sau: Phường Hòa Bình, phường Kỳ
+5|146.4|Sơn, phường Thống Nhất, phường Tân Hòa, xã Thịnh Minh, xã Lương Sơn, xã
+5|164.1|Liên Sơn, xã Cao Dương, xã Đà Bắc, xã Cao Sơn, xã Tiền Phong, xã Tân Pheo,
+5|181.8|xã Quy Đức, xã Đức Nhàn.
+5|205.5|b) Chi nhánh Trung tâm Phát triển quỹ đất khu vực Lạc Thủy, thực hiện các
+5|223.2|nhiệm vụ tại khu vực các xã sau: xã Lạc Thủy, xã An Nghĩa, xã An Bình, xã Kim
+5|240.9|Bôi, xã Mường Động, xã Nật Sơn, xã Hợp Kim, xã Dũng Tiến, xã Lạc Sơn, xã
+5|258.6|Ngọc Sơn, xã Mường Vang, xã Thượng Cốc, xã Đại Đồng, xã Quyết Thắng, xã
+5|276.3|Nhân Nghĩa, xã Yên Phú, xã Yên Thủy, xã Lạc Lương, xã Yên Trị.
+5|300.0|c) Chi nhánh Trung tâm Phát triển quỹ đất khu vực Tân Lạc, thực hiện các
+5|317.7|nhiệm vụ tại khu vực các xã sau: xã Tân Lạc, xã Mường Bi, xã Toàn Thắng, xã
+5|335.4|Vân Sơn, xã Mường Hoa, xã Cao Phong, xã Thung Nai, xã Mường Thàng, xã
+5|353.2|Mai Châu, xã Mai Hạ, xã Bao La, xã Tân Mai, xã Pà Cò.
+5|376.9|Chi nhánh Trung tâm Phát triển quỹ đất khu vực liên xã, phường có tư cách
+5|394.6|pháp nhân, có con dấu riêng, được mở tài khoản để hoạt động theo quy định của
+5|412.3|pháp luật đối với đơn vị sự nghiệp công lập; được Nhà nước bố trí văn phòng,
+5|430.0|trang thiết bị làm việc theo quy định của pháp luật. Chi nhánh có Giám đốc, các
+5|447.7|Phó Giám đốc theo quy định của pháp luật và các bộ phận chuyên môn.
+5|471.4|4. Số lượng người làm việc
+5|495.1|a) Số lượng người làm việc của Trung tâm trên cơ sở vị trí việc làm, gắn với
+5|512.8|chức năng, nhiệm vụ, cơ cấu tổ chức, phạm vi hoạt động theo Đề án vị trí việc
+5|530.5|làm được cấp có thẩm quyền phê duyệt.
+5|554.2|b) Căn cứ chức năng, nhiệm vụ, danh mục vị trí việc làm theo chức danh
+5|571.9|nghề nghiệp được cấp có thẩm quyền phê duyệt, Giám đốc Trung tâm có trách
+5|589.7|nhiệm xây dựng, điều chỉnh, bổ sung Đề án vị trí việc làm để làm cơ sở xác định
+5|607.4|số lượng người làm việc phù hợp với nhu cầu và nhiệm vụ được giao, trình cấp
+5|625.1|có thẩm quyền phê duyệt.
+5|648.8|Điều 4. Cơ chế tài chính
+5|672.5|Trung tâm thực hiện cơ chế tài chính theo quy định tại Nghị định số
+5|690.2|60/2021/NĐ-CP ngày 21 tháng 6 năm 2021 của Chính phủ quy định cơ chế tự
+5|707.9|chủ của đơn vị sự nghiệp công lập và các văn bản pháp luật khác có liên quan;
+5|725.6|các quy định của pháp luật hiện hành và hướng dẫn của cơ quan tài chính có
+5|743.3|thẩm quyền.
+6|63.5|Điều 5. Điều khoản thi hành
+6|88.9|1. Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành và chấm dứt
+6|106.6|hiệu lực thi hành của các Quyết định: số 873/QĐ-UBND ngày 21 tháng 4 năm
+6|124.3|2025 của Ủy ban nhân dân tỉnh Hòa Bình quy định vị trí, chức năng, nhiệm vụ,
+6|142.0|quyền hạn và cơ cấu tổ chức của Trung tâm Phát triển quỹ đất trực thuộc Sở
+6|159.7|Nông nghiệp và Môi trường tỉnh Hòa Bình; số 665/QĐ-UBND ngày 02 tháng 4
+6|177.4|năm 2025 của Ủy ban nhân dân tỉnh Hòa Bình quy định vị trí, chức năng, nhiệm
+6|195.1|vụ, quyền hạn, cơ cấu tổ chức của Trung tâm Kỹ thuật Tài nguyên và Môi trường
+6|212.8|trực thuộc Sở Nông nghiệp và Môi trường tỉnh Hòa Bình.
+6|236.5|2. Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc các Sở: Tài chính,
+6|254.2|Nội vụ; Giám đốc Trung tâm Phát triển quỹ đất khu vực Hòa Bình; Thủ trưởng
+6|271.9|các sở, ban, ngành; Chủ tịch Ủy ban nhân dân các xã, phường và các tổ chức, cá
+6|289.6|nhân có liên quan căn cứ Quyết định thực hiện./.
+6|332.0|Nơi nhận: TM. ỦY BAN NHÂN DÂN
+6|345.7|- Văn phòng Chính phủ; CHỦ TỊCH
+6|358.3|- Bộ Nông nghiệp và Môi trương;
+6|371.0|- Website Chính phủ;
+6|383.6|- Cục Kiểm tra văn bản và Xử lý vi phạm
+6|396.3|hành chính (Bộ Tư pháp);
+6|408.9|- Vụ pháp chế (Bộ Nội vụ);
+6|421.6|- TTTU, TTHĐND tỉnh;
+6|434.2|- CT, các PCT UBND tỉnh;
+6|444.7|- Các sở, ban, ngành; Trần Duy Đông
+6|459.5|- UBND các xã, phường;
+6|472.2|- CVP, các PCVP UBND tỉnh;
+6|484.8|- Trung tâm Thông tin - Công báo;
+6|497.5|- CV NCTH;
+6|510.1|- Lưu: VT, VX3.

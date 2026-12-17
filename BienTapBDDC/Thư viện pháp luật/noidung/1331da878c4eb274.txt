@@ -1,0 +1,132 @@
+1|31.3|Phụ lục số 55
+1|46.6|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ CỰ ĐỒNG
+1|60.1|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|72.3|ĐVT: 1.000 đồng/m²
+1|85.5|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|92.0|STT Tên đường, phố
+1|99.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|111.7|Địa giới hành chính xã
+1|118.2|1 Cầu Khoang Xanh 4.800 2.600 1.900 1.900 1.100 800 1.400 800 600
+1|124.6|Võ Miếu
+1|137.7|2 Cầu Khoang Xanh Cầu Đá Mài 3.600 2.000 1.400 1.400 800 600 1.100 600 400
+1|150.2|Đường Quốc lộ 70B Ngã ba giao đường tỉnh
+1|157.2|3 Cầu Đá Mài 2.200 1.200 900 900 500 300 600 400 300
+1|163.6|317C
+1|176.7|Ngã ba giao đường tỉnh Địa giới hành chính xã
+1|183.2|4 2.800 1.500 1.100 1.100 600 400 800 500 300
+1|189.7|317C Hương Cần
+1|202.8|Hết địa giới hành chính
+1|209.3|5 Đường tỉnh 317D Quốc lộ 70B 2.400 1.300 1.000 1.000 500 400 700 400 300
+1|215.8|xã Cự Đồng
+1|228.8|6 Quốc lộ 70B Đường rẽ khu Đá Bia 2.400 1.300 1.000 1.000 500 400 700 400 300
+1|241.3|Đường tỉnh 317C Hết địa giới hành chính
+1|248.3|7 Đường rẽ khu Đá Bia 3.600 2.000 1.400 1.400 800 600 1.100 600 400
+1|254.8|xã Cự Đồng
+1|267.8|Giáp địa giới hành chính Hết địa giới hành chính
+1|274.3|8 Đường tỉnh 317G 3.000 1.700 1.200 1.200 700 500 900 500 400
+1|280.8|xã Tu Vũ xã Cự Đồng
+1|300.4|Ngã ba khu 10 giáp quốc Giáp địa giới hành chính
+1|306.9|9 1.600 900 600 600 350 300 500 300 200
+1|313.3|lộ 70B (xã Tất Thắng cũ) xã Thanh Thủy
+1|332.9|Giáp địa giới hành chính
+1|339.4|10 Quốc lộ 70B 1.600 900 600 600 350 300 500 300 200
+1|345.9|xã Võ Miếu
+1|358.9|11 Hộ ông Quyền, khu 11 Hộ ông Sơn, khu Xem 800 440 320 320 180 130 240 130 120
+1|371.9|12 Hộ ông Chiến, khu Xem Hộ ông Dương, khu 3 800 440 320 320 180 130 240 130 120
+1|384.9|13 Hộ ông Đĩnh, khu 9 Hộ ông Dưỡng, khu 6 800 440 320 320 180 130 240 130 120
+1|397.8|Giáp địa giới hành chính
+1|403.9|14 Đường liên xã Quốc lộ 70B 800 440 320 330 180 130 260 130 120
+1|410.8|xã Cự Đồng
+1|423.9|Giáp địa giới hành chính
+1|430.4|15 Ngã tư chợ Cự Đồng 1.400 770 560 560 310 220 420 230 170
+1|436.8|xã Võ Miếu
+1|449.9|Giáp địa giới hành chính
+1|456.4|16 Ngã tư chợ Cự Đồng 1.500 830 600 600 330 240 450 250 180
+1|462.9|xã Tu Vũ
+1|476.0|Giáp địa giới hành chính
+1|482.4|17 Đường tỉnh 317C 3.600 2.000 1.400 1.400 800 600 1.100 600 400
+1|488.9|xã Tu Vũ
+1|502.0|Giáp địa giới hành chính Hết địa giới hành chính
+1|508.5|18 2.400 1.300 1.000 1.000 500 400 700 400 300
+1|515.0|xã Tu Vũ xã Cự Đồng
+1|528.1|19 Nhà ông Tự, khu 7 Nhà ông Thanh, khu 6 1.200 660 480 480 260 190 360 200 140
+1|540.5|20 Đường liên thôn Hộ ông Đĩnh, khu 9 Hộ ông Gia, khu 9 1.000 550 400 400 220 160 300 170 120
+1|554.0|21 Nhà ông Gia, khu 9 Nhà ông Sơn, khu Xem 800 440 320 320 180 130 240 130 120
+1|571.7|274 Bảng giá đất xã Cự Đồng
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.1|STT Tên đường, phố
+2|44.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|56.8|22 Nhà ông Sơn, khu Xem Nhà ông Hội, khu Xem 700 390 280 280 150 120 210 120 110
+2|69.8|23 Nhà ông Đắc, khu Xem Nhà ông An, khu 14 700 390 280 280 150 120 210 120 110
+2|82.8|24 Nhà văn hóa, khu 2 Nhà ông Văn, khu 1 800 440 320 350 180 130 280 130 120
+2|95.7|Đi xóm Chòi, xã Cự
+2|102.2|25 Nhà ông Năng, khu 7 800 440 320 350 180 130 280 130 120
+2|108.7|Thắng
+2|121.8|Nhà ông Đĩnh (Nguyệt),
+2|128.2|26 Đi nhà Văn hóa, khu 15 800 440 320 350 180 130 280 130 120
+2|134.7|khu 9
+2|147.8|Nhà ông Tiếp, khu Quyết
+2|154.3|27 Trường cấp hai 1.000 550 400 400 220 160 320 170 130
+2|160.8|Tiến
+2|173.8|28 Trường tiểu học Khu Quyết Tiến 1.000 550 400 400 220 160 320 170 130
+2|186.8|Nhà văn hóa khu Kim
+2|193.3|29 Hộ ông Vinh 1.000 550 400 400 220 160 320 170 130
+2|199.8|Thịnh
+2|212.5|Đường liên thôn Nhà ông Bằng, khu Liên
+2|219.4|30 Nhà ông Hoa 1.000 550 400 400 220 160 320 170 130
+2|225.8|Đồng
+2|238.9|Nhà văn hóa khu Đồng Nhà văn hóa khu Đồng
+2|245.4|31 1.000 550 400 400 220 160 320 170 130
+2|251.9|Cại Nghĩa đi Quốc lộ 70B
+2|265.0|Nhà ông Đồng, khu
+2|271.4|32 Nhà ông Luân Hường 1.000 550 400 400 220 160 320 170 130
+2|277.9|Chón
+2|291.0|33 Nhà ông Mùi, khu Chón Đi xã Thắng Sơn 1.000 550 400 400 220 160 320 170 130
+2|310.5|34 Nhà ông Phong Đi nhà bà Lan, khu Chón 1.000 550 400 400 220 160 320 170 130
+2|330.0|Đường rẽ liệt sỹ đi Đồng
+2|336.5|35 Bà Giếng đi Đồng Đằm 1.800 1.000 700 400 250 200 300 200 100
+2|343.0|Đằm
+2|356.1|Hết đất hộ ông Lê Văn
+2|362.5|36 Hộ ông Hải 2.600 1.400 1.000 1.000 550 400 780 430 310
+2|369.0|Khoa
+2|382.0|Khu dân cư, khu đấu
+2|388.5|*
+2|394.9|giá quyền sử dụng đất
+2|410.4|Dự án đấu giá quyền sử
+2|415.1|37 Băng 1: Vị trí đấu giá tiếp giáp đường tỉnh 317D 8.000 3.200 2.400
+2|423.4|dụng đất tại khu 3 và khu
+2|436.4|4 xã Cự Đồng (xã Tất
+2|444.6|38 Băng 2: Vị trí đấu giá tiếp giáp đường quy hoạch 5.000 2.500 2.000
+2|449.3|Thắng cũ)
+2|466.4|Vị trí đấu giá quyền sử
+2|479.3|39 dụng đất tại khu Đa Nghệ 2.800 1.100 800
+2|492.3|(Băng 2)
+2|505.4|Vị trí đấu giá quyền sử
+2|518.3|dụng đất tại khu Đá Bia
+2|524.8|40 2.800 1.100 800
+2|531.3|(Băng 2, 3) tiếp giáp với
+2|544.3|các đường quy hoạch
+2|571.7|275 Bảng giá đất xã Cự Đồng
+3|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|37.1|STT Tên đường, phố
+3|44.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|58.5|41 Vị trí đấu giá quyền sử Vị trí đấu tiếp giáp đường huyện 10.800 4.500 3.600
+3|73.6|42 dụng đất khu Giếng Ống Băng 2: Vị trí đấu giáp tiếp giáp đường quy hoạch 4.800 2.000 1.600
+3|93.1|43 Khu Đấu giá quyền sử Băng 1: Vị trí đấu giáp tiếp giáp đường huyện 10.800 4.500 3.600
+3|108.2|44 dụng đất khu Đá Bia Băng 2: Vị trí đấu giáp tiếp giáp đường quy hoạch 4.800 2.000 1.600
+3|127.6|45 Hạ tầng tái định cư Cụm Băng 1: Vị trí tái định cư tiếp giáp đường huyện 4.200 1.800 1.400
+3|142.8|46 công nghiệp Thắng Sơn Băng 2: Vị trí còn lại tiếp giáp đường quy hoạch 3.000 1.300 1.000
+3|160.5|Hạ tầng đấu giá quyền sử
+3|173.5|dụng đất tại khu 3 xã Cự
+3|180.0|47 8.000 3.200 2.400
+3|186.4|Đồng, vị trí tiếp giáp
+3|199.4|đường 317D
+3|212.5|Hạ tầng đấu giá quyền sử
+3|225.5|dụng đất tại khu 3 xã Cự
+3|232.0|48 5.500 2.200 1.700
+3|238.4|Đồng, vị trí tiếp giáp
+3|251.4|đường quy hoạch
+3|264.5|Các tuyến đường khác
+3|277.4|49 chưa có tên trong bảng 1.200 500 400
+3|290.4|giá
+3|571.7|276 Bảng giá đất xã Cự Đồng

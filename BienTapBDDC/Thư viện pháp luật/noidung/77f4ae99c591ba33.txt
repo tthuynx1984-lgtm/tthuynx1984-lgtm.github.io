@@ -1,0 +1,78 @@
+1|53.3|HỘI ĐỒNG NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|70.5|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|99.3|Số: 36/2026/NQ-HĐND Phú Thọ, ngày 18 tháng 11 năm 2026
+1|137.3|NGHỊ QUYẾT
+1|155.8|Quy định mức trợ cấp ngày công lao động đối với người không hưởng
+1|174.3|lương từ ngân sách nhà nước trong thời gian được huy động làm nhiệm vụ
+1|192.9|phòng, chống thiên tai, tham gia tập huấn, huấn luyện, diễn tập
+1|211.4|trên địa bàn tỉnh Phú Thọ
+1|248.7|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|272.1|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15 được
+1|290.7|sửa đổi, bổ sung bởi Luật số 87/2025/QH15;
+1|314.1|Căn cứ Luật Phòng, chống thiên tai số 33/2013/QH13 được sửa đổi, bổ sung
+1|332.7|bởi Luật số 60/2020/QH14, Luật số 18/2023/QH15, Luật số 47/2024/QH15, Luật
+1|351.2|số 55/2024/QH15, Luật số 146/2025/QH15;
+1|374.7|Căn cứ Luật Dân quân tự vệ số 48/2019/QH14 được sửa đổi, bổ sung bởi Luật
+1|393.3|số 98/2025/QH15, Luật số 14/2026/QH16;
+1|416.7|Căn cứ Luật Ngân sách nhà nước số 89/2025/QH15;
+1|440.3|Căn cứ Nghị định số 66/2021/NĐ-CP ngày 06 tháng 7 năm 2021 của Chính
+1|458.9|phủ quy định chi tiết thi hành một số điều của Luật Phòng, chống thiên tai và Luật
+1|477.3|sửa đổi, bổ sung một số điều của Luật Phòng, chống thiên tai và Luật Đê điều
+1|495.8|được sửa đổi, bổ sung bởi Nghị định số 200/2025/NĐ-CP, Nghị định số
+1|514.4|53/2026/NĐ-CP;
+1|537.8|Căn cứ Nghị định số 72/2020/NĐ-CP ngày 30 tháng 6 năm 2020 của Chính
+1|556.5|phủ quy định chi tiết một số điều của Luật Dân quân tự vệ về tổ chức xây dựng lực
+1|574.9|lượng và chế độ, chính sách đối với dân quân tự vệ được sửa đổi, bổ sung bởi Nghị
+1|593.4|định số 16/2025/NĐ-CP, Nghị định số 220/2025/NĐ-CP;
+1|616.9|Xét Tờ trình số 1103/TTr-UBND ngày 12 tháng 11 năm 2026 của Ủy ban
+1|635.5|nhân dân tỉnh; Báo cáo thẩm tra số 271/BC-BKTNS ngày 16 tháng 11 năm 2026
+1|654.0|của Ban Kinh tế - Ngân sách Hội đồng nhân dân tỉnh; Báo cáo tiếp thu, giải trình
+1|672.5|số 490/BC-UBND ngày 17 tháng 11 năm 2026 của Ủy ban nhân dân tỉnh và ý kiến
+1|691.0|thảo luận của đại biểu Hội đồng nhân dân tỉnh tại kỳ họp.
+1|714.5|Hội đồng nhân dân tỉnh ban hành Nghị quyết quy định mức trợ cấp ngày
+1|733.1|công lao động đối với người không hưởng lương từ ngân sách nhà nước trong
+1|751.6|thời gian được huy động làm nhiệm vụ phòng, chống thiên tai, tham gia tập huấn,
+1|770.1|huấn luyện, diễn tập trên địa bàn tỉnh Phú Thọ.
+2|51.6|Điều 1. Phạm vi điều chỉnh, đối tượng và nguyên tắc áp dụng
+2|72.9|1. Phạm vi điều chỉnh
+2|94.4|Nghị quyết này quy định mức trợ cấp ngày công lao động đối với người
+2|113.0|không hưởng lương từ ngân sách nhà nước trong thời gian được huy động làm
+2|131.5|nhiệm vụ phòng, chống thiên tai, tham gia tập huấn, huấn luyện, diễn tập trên địa
+2|149.9|bàn tỉnh Phú Thọ theo quy định tại điểm a khoản 1 Điều 33 Nghị định số
+2|168.4|66/2021/NĐ-CP được sửa đổi, bổ sung bởi Nghị định số 53/2026/NĐ-CP.
+2|190.0|2. Đối tượng áp dụng
+2|211.5|a) Người không hưởng lương từ ngân sách nhà nước trong thời gian được
+2|230.0|huy động làm nhiệm vụ phòng, chống thiên tai, tham gia tập huấn, huấn luyện,
+2|248.6|diễn tập theo quyết định của cơ quan, người có thẩm quyền theo quy định của
+2|267.1|pháp luật.
+2|288.6|b) Cơ quan, tổ chức, cá nhân có liên quan đến việc thực hiện Nghị quyết này.
+2|310.0|3. Nguyên tắc áp dụng
+2|331.6|a) Việc thực hiện chế độ trợ cấp bảo đảm đúng đối tượng, đúng thời gian
+2|350.1|thực hiện nhiệm vụ, không trùng lặp, công khai, minh bạch và đúng quy định của
+2|368.6|pháp luật.
+2|390.1|b) Trường hợp trong thời gian được huy động làm nhiệm vụ phòng, chống
+2|408.7|thiên tai, tham gia tập huấn, huấn luyện, diễn tập theo quy định tại Nghị quyết
+2|427.2|này, người được huy động đồng thời được hưởng khoản trợ cấp, hỗ trợ, bồi dưỡng
+2|445.7|hoặc thù lao khác chi trả cho ngày công lao động thực hiện chính nhiệm vụ đó thì
+2|464.3|chỉ được hưởng một khoản chi có mức cao nhất.
+2|486.0|Điều 2. Mức trợ cấp
+2|507.2|1. Mức trợ cấp ngày công lao động đối với đối tượng quy định tại điểm a
+2|525.7|khoản 2 Điều 1 Nghị quyết này là 327.600 đồng/người/ngày.
+2|547.3|2. Trường hợp huấn luyện, diễn tập và làm nhiệm vụ phòng, chống thiên tai
+2|565.8|vào ban đêm (từ 22 giờ ngày hôm trước đến 06 giờ ngày hôm sau) được tính tăng
+2|584.3|thêm 50% mức trợ cấp ngày công lao động quy định tại khoản 1 Điều này.
+2|606.1|Điều 3. Nguồn kinh phí thực hiện
+2|627.4|Kinh phí thực hiện do ngân sách nhà nước bảo đảm và các nguồn kinh phí
+2|645.9|hợp pháp khác theo quy định của pháp luật.
+2|667.6|Điều 4. Tổ chức thực hiện
+2|688.9|1. Ủy ban nhân dân tỉnh tổ chức triển khai thực hiện Nghị quyết bảo đảm
+2|707.4|đúng các quy định của pháp luật.
+2|728.9|2. Thường trực Hội đồng nhân dân, các Ban của Hội đồng nhân dân, các Tổ
+2|747.4|đại biểu Hội đồng nhân dân và đại biểu Hội đồng nhân dân tỉnh giám sát việc thực
+2|766.0|hiện Nghị quyết.
+3|51.3|3. Nghị quyết này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2027.
+3|74.9|Nghị quyết này được Hội đồng nhân dân tỉnh Phú Thọ khóa XX, nhiệm kỳ
+3|93.4|2026 – 2031, Kỳ họp thứ Bảy (kỳ họp chuyên đề) thông qua ngày 18 tháng 11 năm
+3|111.9|2026./.
+3|148.7|CHỦ TỊCH
+3|207.2|Bùi Đức Hinh

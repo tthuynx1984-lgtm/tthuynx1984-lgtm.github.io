@@ -1,0 +1,288 @@
+1|55.8|ỦY BAN NHÂN DÂN CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|70.7|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|98.3|Số: /2025/QĐ-UBND Phú Thọ, ngày tháng 8 năm 2025
+1|127.2|QUYẾT ĐỊNH
+1|143.3|Quy định vị trí, chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức
+1|159.4|của Chi cục Chăn nuôi, Thú y và Thủy sản trực thuộc Sở Nông nghiệp
+1|175.5|và Môi trường tỉnh Phú Thọ
+1|218.3|Căn cứ Luật Tổ chức chính quyền địa phương ngày 16 tháng 6 năm 2025;
+1|240.4|Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 19 tháng 02 năm
+1|256.5|2025; Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp
+1|272.6|luật ngày 25 tháng 6 năm 2025;
+1|294.7|Căn cứ Luật Thú y ngày 19 tháng 6 năm 2015;
+1|316.8|Căn cứ Luật Thuỷ sản ngày 05 tháng 12 năm 2017;
+1|338.9|Căn cứ Luật Chăn nuôi ngày 19 tháng 11 năm 2018;
+1|361.0|Căn cứ Nghị định số 150/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của
+1|377.1|Chính phủ quy định tổ chức các cơ quan chuyên môn thuộc Ủy ban nhân dân
+1|393.2|tỉnh, thành phố trực thuộc trung ương và Ủy ban nhân dân xã, phường, đặc khu
+1|409.3|thuộc tỉnh, thành phố thuộc trung ương;
+1|431.4|Căn cứ Thông tư số 19/2025/TT-BNNMT ngày 19 tháng 6 năm 2025 của Bộ
+1|447.5|trưởng Bộ Nông nghiệp và Môi trường hướng dẫn chức năng, nhiệm vụ, quyền
+1|463.6|hạn của cơ quan chuyên môn về Nông nghiệp và Môi trường thuộc Ủy ban nhân
+1|479.7|dân cấp tỉnh, thành phố trực thuộc trung ương và Ủy ban nhân dân xã, phường,
+1|495.8|đặc khu thuộc tỉnh, thành phố trực thuộc trung ương;
+1|517.9|Căn cứ Thông tư số 09/2025/TT-BNNMT ngày 19 tháng 6 năm 2025 của Bộ
+1|534.0|trưởng Bộ Nông nghiệp và Môi trường quy định phân quyền, phân cấp và phân
+1|550.1|định thẩm quyền trong lĩnh vực quản lý nhà nước về chăn nuôi và thú y;
+1|572.2|Theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường;
+1|594.3|Ủy ban nhân dân ban hành Quyết định quy định vị trí, chức năng, nhiệm vụ,
+1|610.4|quyền hạn và cơ cấu tổ chức của Chi cục Chăn nuôi, Thú y và Thủy sản trực
+1|626.5|thuộc Sở Nông nghiệp và Môi trường tỉnh Phú Thọ.
+1|647.6|Điều 1. Vị trí và chức năng
+1|668.7|1. Chi cục Chăn nuôi, Thú y và Thủy sản là tổ chức hành chính trực thuộc
+1|684.8|Sở Nông nghiệp và Môi trường, giúp Giám đốc Sở tham mưu cho Ủy ban nhân
+1|700.9|dân tỉnh thực hiện chức năng quản lý nhà nước chuyên ngành và tổ chức thực thi
+1|717.0|pháp luật về chăn nuôi, thú y và thủy sản trên địa bàn tỉnh.
+1|738.1|2. Chi cục Chăn nuôi, Thú y và Thủy sản có tư cách pháp nhân, có con dấu
+1|754.2|và có tài khoản riêng; chịu sự chỉ đạo, quản lý của Sở Nông nghiệp và Môi
+1|770.3|trường theo quy định của pháp luật; đồng thời chịu sự hướng dẫn, kiểm tra về
+2|56.9|chuyên môn, nghiệp vụ của cơ quan chuyên môn trực thuộc Bộ Nông nghiệp và
+2|73.0|Môi trường.
+2|94.1|3. Trụ sở làm việc
+2|115.2|Trụ sở Văn phòng Chi cục Chăn nuôi, Thú y và Thủy sản: Tại số 1590,
+2|131.3|đường Hùng Vương, phường Việt Trì, tỉnh Phú Thọ.
+2|152.4|Điều 2. Nhiệm vụ và quyền hạn
+2|173.5|1. Giúp Giám đốc Sở tham mưu trình Ủy ban nhân dân tỉnh:
+2|194.6|a) Dự thảo Nghị quyết của Hội đồng nhân dân tỉnh, quyết định của Ủy ban
+2|210.7|nhân dân tỉnh liên quan đến ngành, lĩnh vực thuộc phạm vi quản lý của Chi cục
+2|226.8|và các văn bản khác theo phân công của Sở Nông nghiệp và Môi trường;
+2|247.9|b) Dự thảo kế hoạch phát triển ngành, lĩnh vực; chương trình, biện pháp tổ
+2|264.0|chức thực hiện các nhiệm vụ về ngành, lĩnh vực trên địa bàn cấp tỉnh trong phạm
+2|280.1|vi quản lý của Chi cục;
+2|301.2|c) Dự thảo quyết định thực hiện xã hội hóa các hoạt động cung ứng dịch vụ sự
+2|317.3|nghiệp công theo ngành, lĩnh vực thuộc thẩm quyền của Ủy ban nhân dân tỉnh.
+2|338.4|2. Giúp Giám đốc Sở tham mưu trình Chủ tịch Ủy ban nhân dân tỉnh dự thảo
+2|354.5|các văn bản thuộc thẩm quyền ban hành của Chủ tịch Ủy ban nhân dân tỉnh theo
+2|370.6|phân công.
+2|391.7|3. Tổ chức thực hiện các văn bản quy phạm pháp luật, chiến lược, quy hoạch,
+2|407.8|kế hoạch, chương trình, đề án, dự án, tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc
+2|423.9|gia, định mức kinh tế - kỹ thuật trong lĩnh vực chăn nuôi, thú y, thủy sản đã được
+2|440.0|cấp có thẩm quyền phê duyệt; thông tin tuyên truyền, hướng dẫn, kiểm tra, theo
+2|456.1|dõi thi hành pháp luật về các lĩnh vực quản lý nhà nước được giao.
+2|477.2|4. Về chăn nuôi
+2|498.3|a) Tham mưu, giúp Giám đốc Sở trình cấp có thẩm quyền ban hành và tổ
+2|514.4|chức thực hiện chiến lược, kế hoạch phát triển chăn nuôi, quy định mật độ chăn
+2|530.5|nuôi của địa phương; Nghị quyết của Hội đồng nhân dân cấp tỉnh về khu vực
+2|546.6|không được phép chăn nuôi; Chính sách hỗ trợ khi di dời cơ sở chăn nuôi ra khỏi
+2|562.7|khu vực không được phép chăn nuôi;
+2|583.8|b) Tham mưu, giúp Giám đốc Sở chỉ đạo tổ chức thực hiện xây dựng vùng
+2|599.9|chăn nuôi, sản xuất, chế biến thức ăn chăn nuôi theo hướng công nghiệp; xây
+2|616.0|dựng cơ sở dữ liệu, cập nhật số liệu, khai thác, quản lý cơ sở dữ liệu quốc gia về
+2|632.1|chăn nuôi;
+2|653.2|c) Hướng dẫn, kiểm tra thực hiện hoạt động chăn nuôi trên địa bàn tỉnh theo
+2|669.3|quy định của pháp luật;
+2|690.4|d) Tham mưu, tổ chức thực hiện công tác thu thập, lưu trữ, bảo tồn, khai thác
+2|706.5|nguồn gen giống vật nuôi; Quản lý giống vật nuôi theo quy định của pháp luật;
+2|727.6|đ) Thực hiện quản lý thức ăn chăn nuôi và các vật tư khác thuộc lĩnh vực
+2|743.7|chăn nuôi theo quy định của pháp luật: Quản lý hoạt động của các cơ sở sản xuất,
+2|759.8|mua bán thức ăn chăn nuôi, sản phẩm xử lý chất thải chăn nuôi; Kiểm tra nhà
+2|775.9|nước về chất lượng thức ăn chăn nuôi nhập khẩu, thức ăn chăn nuôi sản xuất và
+3|56.9|buôn bán, lưu hành trên địa bàn tỉnh; tham mưu cấp, cấp lại, Giấy chứng nhận đủ
+3|73.0|điều kiện sản xuất thức ăn chăn nuôi, Giấy chứng nhận đủ điều kiện sản xuất sản
+3|89.1|phẩm xử lý chất thải chăn nuôi; Tham mưu giải quyết các thủ tục hành chính về
+3|105.2|thức ăn chăn nuôi theo quy định.
+3|126.3|5. Về thú y
+3|147.4|a) Tham mưu, giúp Giám đốc Sở trình Uỷ ban nhân dân tỉnh ban hành theo
+3|163.5|thẩm quyền hoặc trình cấp có thẩm quyền ban hành và tổ chức thực hiện: Chính
+3|179.6|sách hỗ trợ sản xuất, buôn bán, sử dụng thuốc thú y; các quy định, chính sách,
+3|195.7|hướng dẫn về hoạt động giết mổ, kiểm soát giết mổ động vật, kiểm tra vệ sinh thú
+3|211.8|y; kế hoạch phòng, chống dịch bệnh động vật; chương trình giám sát, khống chế,
+3|227.9|thanh toán dịch bệnh động vật, xây dựng vùng, cơ sở an toàn dịch bệnh động vật;
+3|249.0|b) Tham mưu, giúp Giám đốc Sở trình Uỷ ban nhân dân tỉnh chỉ đạo xây
+3|265.1|dựng và tổ chức thực hiện xây dựng vùng, cơ sở an toàn dịch bệnh động vật; cơ
+3|281.2|sở giết mổ động vật tập trung, sơ chế, chế biến các sản phẩm có nguồn gốc động
+3|297.3|vật theo hướng công nghiệp gắn với vùng chăn nuôi bảo đảm việc truy xuất
+3|313.4|nguồn gốc động vật, sản phẩm động vật; thực hiện phòng, chống dịch động vật
+3|329.5|trên cạn; thống kê, đánh giá thiệt hại do dịch bệnh động vật trên cạn gây ra; xây
+3|345.6|dựng cơ sở dữ liệu về giám sát dịch bệnh động vật và thông tin dự báo, cảnh báo
+3|361.7|dịch bệnh động vật tại địa phương; thực hiện chính sách hỗ trợ ổn định đời sống,
+3|377.8|khôi phục chăn nuôi sau dịch bệnh động vật trên cạn;
+3|398.9|c) Tham mưu, giúp Giám đốc Sở trình Uỷ ban nhân dân tỉnh quyết định công
+3|415.0|bố dịch bệnh, công bố hết dịch bệnh động vật trên cạn theo quy định; quyết định
+3|431.1|công nhận, thu hồi hoặc hủy bỏ quyết định công nhận, cấp, gia hạn, thu hồi giấy
+3|447.2|phép, giấy chứng nhận, chứng chỉ hành nghề trong lĩnh vực chăn nuôi và thú y
+3|463.3|thuộc thẩm quyền của Chủ tịch Uỷ ban nhân dân tỉnh theo quy định;
+3|484.4|d) Hướng dẫn, kiểm tra thực hiện hoạt động thú y trên địa bàn tỉnh theo quy
+3|500.5|định của pháp luật;
+3|521.6|đ) Hướng dẫn và tổ chức thực hiện kiểm dịch động vật, sản phẩm động vật
+3|537.7|vận chuyển ra khỏi địa bàn tỉnh; kiểm dịch động vật, sản phẩm động vật xuất
+3|553.8|khẩu, nhập khẩu, tạm nhập tái xuất, tạm xuất tái nhập, chuyển cửa khẩu, kho
+3|569.9|ngoại quan, quá cảnh qua lãnh thổ Việt Nam khi được ủy quyền theo quy định
+3|586.0|của pháp luật;
+3|607.1|e) Tổ chức chỉ đạo thực hiện nhiệm vụ quản lý, kiểm tra, kiểm soát giết mổ
+3|623.2|động vật theo quy trình và giám sát vệ sinh thú y tại các cơ sở giết mổ, sơ chế,
+3|639.3|bảo quản động vật, sản phẩm động vật; kiểm tra vệ sinh thú y;
+3|660.4|g) Quản lý hành nghề thú y; quản lý thuốc thú y theo quy định của pháp
+3|676.5|luật: Quản lý hoạt động của các cơ sở sản xuất, buôn bán thuốc thú y trên địa bàn
+3|692.6|tỉnh; kiểm tra hoạt động sản xuất, buôn bán, sử dụng thuốc thú y; kiểm tra chất
+3|708.7|lượng thuốc thú y lưu thông trên địa bàn tỉnh; cấp, cấp lại Giấy chứng nhận đủ
+3|724.8|điều kiện nhập khẩu thuốc thú y, Giấy chứng nhận đủ điều kiện sản xuất thuốc
+3|740.9|thú y, Giấy chứng nhận đủ điều kiện sản xuất thuốc thú y có chứa chất ma túy,
+3|757.0|tiền chất, Giấy chứng nhận đủ điều kiện buôn bán thuốc thú y.
+4|56.9|6. Về thủy sản
+4|78.0|a) Tham mưu, giúp Giám đốc Sở trình Ủy ban nhân dân tỉnh ban hành theo
+4|94.1|thẩm quyền hoặc trình cấp có thẩm quyền ban hành: Kế hoạch bảo vệ và phát
+4|110.2|triển nguồn lợi thủy sản trên địa bàn tỉnh theo quy định; quyết định công nhận và
+4|126.3|giao quyền quản lý trong bảo vệ nguồn lợi thủy sản tại khu vực thuộc địa bàn từ
+4|142.4|hai đơn vị hành chính cấp xã trở lên; ban hành Danh mục nghề, ngư cụ cấm sử
+4|158.5|dụng khai thác thủy sản, Danh mục khu vực cấm khai thác thủy sản có thời hạn
+4|174.6|trên địa bàn tỉnh;
+4|195.7|b) Tham mưu, giúp Giám đốc Sở chỉ đạo, tổ chức quản lý hoạt động thủy
+4|211.8|sản trên địa bàn tỉnh; tổ chức sản xuất, khai thác thủy sản; quản lý đối với khu
+4|227.9|bảo vệ nguồn lợi thủy sản; tổ chức thực hiện điều tra, đánh giá nguồn lợi thủy sản
+4|244.0|và môi trường sống của các loài thủy sản theo chuyên đề, nghề cá thương phẩm
+4|260.1|trên địa bàn tỉnh; tổ chức thực hiện hoạt động tái tạo nguồn lợi thủy sản và phục
+4|276.2|hồi môi trường sống của loài thủy sản, chống khai thác bất hợp pháp, không báo
+4|292.3|cáo và không theo quy định; điều tra, xác định bổ sung khu bảo vệ nguồn lợi thủy
+4|308.4|sản; hướng dẫn, kiểm tra công tác quản lý nguồn lợi thủy sản và hệ sinh thái thủy
+4|324.5|sinh trong rừng đặc dụng, rừng phòng hộ, khu bảo tồn đất ngập nước; công tác
+4|340.6|nuôi trồng thuỷ sản, khai thác thủy sản;
+4|361.7|c) Tham mưu, giúp Giám đốc Sở trình Ủy ban nhân dân tỉnh ban hành danh
+4|377.8|mục khu bảo vệ nguồn lợi thủy sản trên địa bàn tỉnh; quyết định thành lập Quỹ
+4|393.9|bảo vệ và phát triển nguồn lợi thủy sản cấp tỉnh; cấp, cấp lại, thu hồi quyết định
+4|410.0|công nhận, giấy phép, giấy chứng nhận, văn bản chấp thuận trong lĩnh vực thủy
+4|426.1|sản thuộc thẩm quyền của Chủ tịch Ủy ban nhân dân tỉnh theo quy định;
+4|447.2|d) Quản lý giống thủy sản, thức ăn thủy sản, sản phẩm xử lý môi trường
+4|463.3|nuôi trồng thủy sản; giám sát hoạt động khảo nghiệm thức ăn thủy sản, sản phẩm
+4|479.4|xử lý môi trường nuôi trồng thủy sản; giám sát việc tham gia hội chợ, triển lãm,
+4|495.5|nghiên cứu khoa học và xử lý giống thuỷ sản, thức ăn thủy sản, sản phẩm xử lý
+4|511.6|môi trường nuôi trồng thủy sản sau khi hội chợ, triển lãm kết thúc (đối với trường
+4|527.7|hợp nhập khẩu để trưng bày tại hội chợ, triển lãm) của tổ chức, cá nhân đăng ký
+4|543.8|nhập khẩu theo phân công của Chủ tịch Ủy ban nhân dân tỉnh; thực hiện các thủ
+4|559.9|tục hành chính về công nhận kết quả khảo nghiệm giống thủy sản; công nhận kết
+4|576.0|quả khảo nghiệm thức ăn thủy sản, sản phẩm xử lý môi trường nuôi trồng thủy
+4|592.1|sản; quan trắc, cảnh báo môi trường vùng nuôi trồng thủy sản; phòng, chống dịch
+4|608.2|bệnh thủy sản theo quy định của pháp luật;
+4|629.3|đ) Tổ chức thực hiện tuần tra, kiểm soát, phát hiện và xử lý vi phạm pháp
+4|645.4|luật về thủy sản trên địa bàn thuộc phạm vi quản lý theo quy định;
+4|666.5|e) Quản lý tàu cá, tàu công vụ thủy sản, bến cá, khu neo đậu tránh trú bão
+4|682.6|cho tàu cá theo phân cấp và quy định pháp luật; thực hiện kiểm tra, kiểm soát
+4|698.7|việc chấp hành quy định của pháp luật về khai thác thủy sản, bảo vệ nguồn lợi
+4|714.8|thủy sản, an toàn thực phẩm trên tàu cá, bến cá, bảo vệ môi trường, phòng, chống
+4|730.9|cháy, nổ tại bến cá; tổng hợp báo cáo số liệu về thủy sản theo quy định;
+4|752.0|g) Quản lý khai thác thủy sản nội địa trên địa bàn tỉnh theo quy định;
+4|773.1|h) Tổ chức thực hiện kiểm soát an toàn thực phẩm tại chợ thủy sản đầu mối
+5|56.9|trên địa bàn tỉnh; quản lý mua, bán, sơ chế, chế biến, bảo quản, xuất khẩu, nhập
+5|73.0|khẩu thủy sản, sản phẩm thủy sản trên địa bàn tỉnh theo quy định.
+5|94.1|7. Quản lý và sử dụng dự trữ địa phương về thuốc thú y, vật tư, hàng hóa
+5|110.2|thuộc lĩnh vực chăn nuôi, thú y trên địa bàn tỉnh sau khi được Ủy ban nhân dân
+5|126.3|tỉnh phê duyệt.
+5|147.4|8. Thực hiện việc ứng dụng công nghệ thông tin và chuyển đổi số; bảo tồn
+5|163.5|đa dạng sinh học trong lĩnh vực chăn nuôi và thuỷ sản.
+5|184.6|9. Tham mưu thực hiện nhiệm vụ cơ quan thường trực về phòng, chống dịch
+5|200.7|bệnh động vật, thủy sản trên địa bàn tỉnh và nhiệm vụ công tác khác theo phân
+5|216.8|công của Sở Nông nghiệp và quy định của pháp luật;
+5|237.9|10. Tổ chức thực hiện và chịu trách nhiệm về cấp, cấp lại, gia hạn, thu hồi
+5|254.0|giấy phép, giấy chứng nhận, quyết định công nhận, chứng chỉ hành nghề thuộc
+5|270.1|phạm vi quản lý của Chi cục theo quy định của pháp luật, phân công, ủy quyền
+5|286.2|của Sở Nông nghiệp và môi trường, Uỷ ban nhân dân cấp tỉnh và hướng dẫn của
+5|302.3|Bộ Nông nghiệp và Môi trường;
+5|323.4|11. Quản lý các doanh nghiệp, tổ chức kinh tế tập thể, kinh tế tư nhân, các
+5|339.5|hội và các tổ chức phi chính phủ hoạt động trong lĩnh vực chăn nuôi, thú y, thủy
+5|355.6|sản theo quy định của pháp luật.
+5|376.7|12. Thực hiện hợp tác quốc tế về các lĩnh vực thuộc phạm vi quản lý của Chi
+5|392.8|cục theo quy định của pháp luật.
+5|413.9|13. Hướng dẫn chuyên môn nghiệp vụ về lĩnh vực chăn nuôi, thú y và thuỷ
+5|430.0|sản đối với cơ quan chuyên môn thuộc Uỷ ban nhân dân cấp xã
+5|451.1|14. Tổ chức nghiên cứu, ứng dụng tiến bộ khoa học, kỹ thuật và công nghệ,
+5|467.2|đổi mới sáng tạo vào sản xuất trong lĩnh vực chăn nuôi, thú y, thủy sản trên địa
+5|483.3|bàn tỉnh; tham mưu Giám đốc Sở trình Ủy ban nhân dân tỉnh đề xuất nhiệm vụ
+5|499.4|khoa học và công nghệ lĩnh vực chăn nuôi, thú y, thủy sản thuộc phạm vi quản lý
+5|515.5|của Chi cục theo quy định của pháp luật.
+5|536.6|15. Kiểm tra các tổ chức, cá nhân trong việc thực hiện các quy định của pháp
+5|552.7|luật về chăn nuôi, thú y, thủy sản; Tiếp công dân, giải quyết khiếu nại, tố cáo,
+5|568.8|phòng, chống tham nhũng, lãng phí, tiêu cực theo quy định của pháp luật.
+5|589.9|16. Xây dựng dự thảo quy định chức năng, nhiệm vụ, quyền hạn của các
+5|606.0|phòng, đơn vị trực thuộc chi cục theo quy định.
+5|627.1|17. Quản lý tổ chức bộ máy, biên chế công chức, ngạch công chức và sếp
+5|643.2|ngạch công chức, vị trí việc làm, cơ cấu viên chức theo chức danh nghề nghiệp
+5|659.3|và số lượng người làm việc trong các đơn vị sự nghiệp công lập; thực hiện chế độ
+5|675.4|tiền lương và chính sách, chế độ đãi ngộ, đào tạo, bồi dưỡng, khen thưởng, kỷ luật
+5|691.5|đối với công chức, viên chức và người lao động thuộc phạm vi quản lý theo quy
+5|707.6|định của pháp luật.
+5|728.7|18. Quản lý và chịu trách nhiệm về tài chính, tài sản được giao theo quy định
+5|744.8|của pháp luật và phân công, phân cấp của Sở Nông nghiệp và Môi trường.
+5|765.9|19. Thực hiện công tác thông tin, báo cáo định kỳ và đột xuất về tình hình
+6|56.9|thực hiện nhiệm vụ được giao với Sở Nông nghiệp và Môi trường, Cục Chăn nuôi
+6|73.0|và Thú y, Cục Thủy sản và Kiểm ngư theo yêu cầu.
+6|94.1|20. Thực hiện các nhiệm vụ, quyền hạn theo phân cấp, ủy quyền, phân định
+6|110.2|thẩm quyền của cơ quan có thẩm quyền theo quy định của pháp luật.
+6|131.3|Điều 3. Cơ cấu tổ chức
+6|152.4|1. Lãnh đạo Chi cục Chăn nuôi, Thú y và Thủy sản có Chi cục trưởng và Phó
+6|168.5|Chi cục trưởng.
+6|189.6|a) Chi cục trưởng là người đứng đầu Chi cục, chịu trách nhiệm trước Giám
+6|205.7|đốc Sở Nông nghiệp và Môi trường và trước pháp luật về toàn bộ hoạt động của
+6|221.8|Chi cục.
+6|242.9|b) Phó Chi cục trưởng là người được Chi cục trưởng phân công chỉ đạo thực
+6|259.0|hiện một hoặc một số lĩnh vực công tác, chịu trách nhiệm trước Chi cục trưởng
+6|275.1|và trước pháp luật về nhiệm vụ được phân công. Khi Chi cục trưởng vắng mặt,
+6|291.2|một Phó Chi cục trưởng được Chi cục trưởng ủy quyền điều hành hoạt động của
+6|307.3|Chi cục.
+6|328.4|2. Các Phòng chuyên môn, nghiệp vụ trực thuộc:
+6|349.5|a) Phòng Hành chính - Tổng hợp;
+6|370.6|b) Phòng Chăn nuôi;
+6|391.7|c) Phòng Thú y;
+6|412.8|d) Phòng Thủy sản.
+6|433.9|3. Các đơn vị trực thuộc:
+6|455.0|a) Trạm Kiểm dịch, chẩn đoán, xét nghiệm bệnh động vật Phú Thọ - Khu
+6|471.1|vực I;
+6|492.2|b) Trạm Kiểm dịch, chẩn đoán, xét nghiệm bệnh động vật Phú Thọ - Khu
+6|508.3|vực II;
+6|529.4|c) Trạm Kiểm dịch, chẩn đoán, xét nghiệm bệnh động vật Phú Thọ - Khu
+6|545.5|vực III;
+6|566.6|d) Trạm Chăn nuôi, Thú y và Thủy sản Vĩnh Lạc;
+6|587.7|đ) Trạm Chăn nuôi, Thú y và Thủy sản Tam Đảo;
+6|608.8|e) Trạm Chăn nuôi, Thú y và Thủy sản Việt Trì;
+6|629.9|g) Trạm Chăn nuôi, Thú y và Thủy sản Thanh Ba;
+6|651.0|h) Trạm Chăn nuôi, Thú y và Thủy sản Yên Lập;
+6|672.1|i) Trạm Chăn nuôi, Thú y và Thủy sản Hòa Bình;
+6|693.2|k) Trạm Chăn nuôi, Thú y và Thủy sản Tân Lạc;
+6|714.3|l) Trạm Chăn nuôi, Thú y và Thủy sản Yên Thủy.
+6|735.4|Các đơn vị trực thuộc Chi cục có tư cách pháp nhân, có con dấu, chịu sự
+6|751.5|chỉ đạo, quản lý của Chi cục Chăn nuôi, Thú y và Thủy sản theo quy định của
+6|767.6|pháp luật.
+7|56.9|Điều 4. Biên chế
+7|78.0|1. Biên chế của Chi cục Chăn nuôi, Thú y và Thủy sản được xác định trên cơ
+7|94.1|sở vị trí việc làm được cơ quan có thẩm quyền phê duyệt và gắn với chức năng,
+7|110.2|nhiệm vụ, phạm vi hoạt động và nằm trong tổng số biên chế công chức, số lượng
+7|126.3|người làm việc của Sở Nông nghiệp và Môi trường được Ủy ban nhân dân tỉnh
+7|142.4|giao theo kế hoạch, chỉ tiêu biên chế hàng năm.
+7|163.5|2. Căn cứ chức năng nhiệm vụ, biên chế công chức, ngạch công chức và sếp
+7|179.6|ngạch công chức, vị trí việc làm, cơ cấu viên chức theo chức danh nghề nghiệp
+7|195.7|và số lượng người làm việc được cấp có thẩm quyền phê duyệt; hằng năm Chi cục
+7|211.8|rà soát, báo cáo trình Sở Nông nghiệp và Môi trường xây dựng kế hoạch số lượng
+7|227.9|công chức, viên chức, số lượng người làm việc đảm bảo thực hiện tốt nhiệm vụ
+7|244.0|được giao.
+7|265.1|Điều 5. Điều khoản thi hành
+7|286.2|1. Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành. Quyết định
+7|302.3|số 24/2025/QĐ-UBND ngày 01 tháng 4 năm 2025 của Ủy ban nhân dân tỉnh Phú
+7|318.4|Thọ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Chi cục
+7|334.5|Chăn nuôi và Thú y thuộc Sở Nông nghiệp và Môi trường tỉnh Phú Thọ; Quyết
+7|350.6|định số 641/QĐ-UBND ngày 01 tháng 4 năm 2025 của Ủy ban nhân dân tỉnh
+7|366.7|Hoà Bình về việc quy định vị trí, chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ
+7|382.8|chức của Chi cục Chăn nuôi, Thú y và Thủy sản trực thuộc Sở Nông nghiệp và
+7|398.9|Môi trường tỉnh Hòa Bình; Quyết định số 49/2025/QĐ-UBND ngày 01 tháng 4
+7|415.0|năm 2025 của Ủy ban nhân dân tỉnh Phú Thọ về việc quy định chức năng, nhiệm
+7|431.1|vụ, quyền hạn và cơ cấu tổ chức của Chi cục Thủy sản và Quản lý chất lượng
+7|447.2|Nông lâm sản Thủy sản thuộc Sở Nông nghiệp và Môi trường tỉnh Phú Thọ hết
+7|463.3|hiệu lực thi hành kể từ ngày Quyết định này có hiệu lực thi hành.
+7|484.4|2. Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc các Sở: Nông nghiệp
+7|500.5|và Môi trường, Nội vụ, Tài chính; Thủ trưởng các cơ quan, đơn vị có liên quan;
+7|516.6|Chủ tịch Ủy ban nhân các xã, phường; Chi cục trưởng Chi cục Chăn nuôi, Thú y
+7|532.7|và Thủy sản tỉnh Phú Thọ chịu trách nhiệm thi hành Quyết định này./.
+7|571.5|Nơi nhận: TM. ỦY BAN NHÂN DÂN
+7|585.1|- Văn phòng Chính phủ; KT. CHỦ TỊCH
+7|597.8|- Website Chính phủ;
+7|601.5|PHÓ CHỦ TỊCH
+7|610.4|- Bộ Nông nghiệp và Môi trường;
+7|623.1|- Cục Kiểm tra văn bản và Xử lý vi phạm
+7|635.7|hành chính (Bộ Tư pháp);
+7|648.4|- Vụ pháp chế (Bộ Nội vụ);
+7|661.0|- TTTU, TTHĐND tỉnh;
+7|673.7|- Đoàn Đại biểu Quốc hội tỉnh;
+7|686.3|- CT, các PCT UBND tỉnh;
+7|699.0|- Các sở, ban, ngành;
+7|710.9|- CVP, các PCVP; Đinh Công Sứ
+7|724.3|- UBND các xã, phường;
+7|736.9|- Trung tâm Thông tin - Công báo;
+7|749.5|- Lưu: VT, VX3.

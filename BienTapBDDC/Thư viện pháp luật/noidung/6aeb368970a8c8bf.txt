@@ -1,0 +1,122 @@
+1|38.6|Phụ lục số 139
+1|48.1|BẢNG GIÁ ĐẤT Ở, ĐẤT THƯƠNG MẠI DỊCH VỤ, ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ HỘI THỊNH
+1|57.5|(Kèm theo Nghị quyết số: 85 /NQ-HĐND ngày 30 tháng 12 năm 2025 của HĐND tỉnh Phú Thọ)
+1|66.9|ĐVT: 1.000 đồng/m²
+1|75.9|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+1|80.3|STT Tên đường phố
+1|85.2|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số thửa Số tờ Số thửa Số tờ
+1|95.3|Tiếp giáp ĐT 305 Cầu Thứa Thượng, xã Hội Thịnh 15.000 4.000 800 7 .300 2 .000 6 00 5 .500 1 .500 5 00 47 12 19 631
+1|100.8|1 Đường ĐT306: Vân Hội - Cầu Bì La
+1|106.9|Cầu Thứa Thượng Đến hết địa phận xã Duy Phiên cũ 9.000 4.000 800 6 .200 2 .700 6 00 4 .600 2 .100 5 00
+1|118.6|Ngã ba đi đường ĐT306 Ngã ba giao đường QL2C (nhà máy bê tông) 10.000 7.000 800 6 .400 4 .400 6 00 4 .800 3 .300 5 00 19 614 16 9
+1|124.1|2 Đường huyện ĐH 23 (Duy Phiên- Thanh Vân cũ)
+1|130.2|Tiếp giáp ĐT 306 QL2C (đi qua chợ Thanh Vân) 10.000 7.000 800 5 .500 3 .900 6 00 4 .100 2 .900 5 00 19 632 30 269
+1|141.8|3 Đường huyện ĐH23B (ĐH23- ĐT306-ĐT 305) Giao TL305 Hết thôn Đông, xã Duy Phiên 8.000 5.000 800 3 .900 3 .000 6 00 2 .900 2 .300 5 00 42 608 39 75
+1|153.5|4 Đường huyện ĐH28B (ĐT306- QL2C-ĐH28) Đoạn 1 Từ tiếp giáp ĐT306 Đến tiếp giáp đường QL2C 10.000 4.000 800 5 .400 2 .400 6 00 4 .000 1 .800 5 00 19 632 21 181
+1|164.4|Đường liên xã Hoàng Lâu - Duy Phiên (nối TL305 với TL306 qua
+1|167.8|5 Địa phận xã Duy Phiên cũ 8.000 5.000 800 3 .100 3 .000 6 00 2 .300 2 .300 5 00 41 269 33 567
+1|172.0|thôn Mai Nham)
+1|182.3|6 Đường Duy Phiên- An Hòa, huyện Tam Dương (Đoạn ĐT 306 (Km4 + 610) - ĐT 306 (Km6+610) Địa phận xã Duy Phiên 5.000 3.000 800 2 .000 1 .800 6 00 1 .500 1 .400 5 00 19 321 5 587
+1|193.9|7 Đường Hoàng Đan - Duy Phiên (ĐT309 đi xã Duy Phiên) Địa phận xã Duy Phiên cũ 5.000 3.000 800 3 .400 2 .100 6 00 2 .600 1 .500 5 00 12 291 9 85
+1|205.6|8 Đường Hợp Thịnh - Đạo Tú địa phận xã Duy Phiên cũ 15.000 12.000 800 1 1.000 8 .800 6 00 8 .300 6 .600 5 00 22 414 15 186
+1|217.5|9 Đường Duy Phiên - Hoàng Lâu, huyện Tam Dương Giao đường đi Hợp Thịnh - Đạo Tú Thôn Mai Nham 7.000 4.000 800 4 .100 3 .200 6 00 3 .100 2 .400 5 00 27 467 31 482
+1|228.9|10 Đường Tỉnh lộ 305 thuộc địa phận xã Hội Thịnh (từ tiếp giáp phường Vĩnh Yên đến tiếp giáp xã Hoàng An) 18.000 5.000 800 1 0.600 2 .900 6 00 7 .900 2 .200 5 00 41 340 40 1
+1|240.5|11 Khu đất dịch vụ, đấu giá, giãn dân thôn Chùa, xã Duy Phiên Các ô đất tiếp giáp mặt đường TL306 17.000 8.000 4 .500 3 .400
+1|251.5|Khu đất đấu giá QSDĐ và giao đất ở đồng Canh Nông thôn Giữa,
+1|254.8|12 Các ô đất tiếp giáp mặt đường TL305 17.000 8.000 4 .500 3 .400
+1|259.1|xã Duy Phiên
+1|268.6|Khu đất giãn dân, đấu giá QSDĐ tại đồng Cửa Chùa, thôn Chùa, xã
+1|271.8|13 Các ô đất tiếp giáp mặt đường TL306 17.000 8.000 4 .500 3 .400
+1|276.1|Duy Phiên
+1|286.2|14 Khu dân cư đấu giá QSDĐ đồng Cổng Vôi, thôn Thượng Các ô đất tiếp giáp mặt đường ĐH23 10.000 8.000 5 .500 4 .400 4 .100 3 .300
+1|297.9|15 Khu đất đấu giá QSDĐ và giao đất ở thôn Hạ, xã Duy Phiên, huyện Tam Dương cũ 17.000 8.000 4 .500 3 .400
+1|309.4|Khu đất dịch vụ, giãn dân và đấu giá QSDĐ tại xã Duy Phiên, huyện
+1|312.8|16 Các ô đất đất tiếp giáp đường Hợp Thịnh - Đạo Tú (cũ) 18.000 12.000 12.600 8.400 8.800 5.900
+1|317.0|Tam Dương
+1|327.9|17 Quốc lộ 2C (Địa phận xã Hội Thịnh) Tiếp giáp địa phận Phường Vĩnh Yên Hết địa phận xã Hội Thịnh 25.000 8.000 900 1 9.600 6 .300 7 00 1 4.700 4 .700 5 00
+1|341.4|Đoạn từ ngã năm đi đường ĐT306 đến Ngã ba giao đường QL 2C (Chợ Thanh Vân) 5.000 2.800 800 3 .200 1 .800 6 00 2 .400 1 .300 5 00 33 53 35 328
+1|352.8|18 Đường huyện ĐH 23 (Duy Phiên- Thanh Vân) Tiếp giáp ĐT 306 Ngã ba đi đường ĐT306 5.000 2.600 800 3 .100 1 .600 6 00 2 .400 1 .200 5 00
+1|366.8|Tiếp giáp QL 2C Tiếp giáp địa phận phường Định Trung 5.000 2.600 800 3 .200 1 .700 6 00 2 .400 1 .300 5 00
+1|378.4|Từ tiếp giáp ĐT306 Đến tiếp giáp đường QL2C 4.000 3.000 800 2 .200 1 .900 6 00 1 .600 1 .400 5 00
+1|386.1|19 Đường huyện ĐH28B (ĐT306- QL2C-ĐH28) Đến tiếp giáp đường ĐH28 (QL2C-Xuân
+1|392.2|Từ tiếp giáp QL2C 4.000 3.000 800 1 .400 2 .300 6 00 1 .100 1 .700 5 00 11 142 14 48
+1|396.2|Trường)
+1|406.0|20 ĐH28 Từ QL2C Tiếp giáp địa phận phường Vĩnh Phúc 7.000 3.000 800 2 .500 2 .300 6 00 1 .800 1 .700 5 00 27 129 25 189
+1|416.2|Khu đất đấu giá QSDĐ và giao đất ở khu đồng Gò Xoan, thôn Nhân
+1|419.6|21 Các ô đất tiếp QL2C 25.000 11.000 7 .700 5 .800 5.400 4.100
+1|423.8|Mỹ, xã Thanh Vân
+1|432.2|Khu đấu giá quyền sử dụng đất và giao đất ở Khu Đống Lâu thôn
+1|435.6|22 Các ô đất tiếp giáp đường ĐH23 11.000 7 .700 5.400
+1|439.8|Nhân Mỹ
+1|449.6|23 Đường vành đai 2 Địa phận xã Thanh Vân cũ Giáp Phường Vĩnh Phúc 11.000 7.700 5.400
+1|461.0|24 Khu tái định cư đường Vành đai 2 11.000 7.700 5.400
+1|471.4|Khu đất đấu giá QSDĐ và giao đất khu đồng Trũng Quán, Đồng
+1|474.8|25 Các ô đất tiếp giáp đường QL2C 25.000 11.000 17.500 7.700 12.300 5.400
+1|479.0|Ngoài
+1|488.8|Tiếp giáp địa phận phường Vĩnh Yên Cổng UBND xã Vân Hội (Cũ) 18.000 5.000 800 1 2.200 3 .400 6 00 9 .100 2 .500 5 00 24 14 15 28
+1|496.4|Tỉnh lộ 305 (Địa phận xã Vân Hội) (không bao gồm các thửa đất
+1|500.2|26 Cổng UBND xã Vân Hội (Cũ) Cầu Vân Tập 20.000 5.000 800 1 1.700 2 .900 6 00 8 .800 2 .200 5 00 15 28 6 55
+1|504.0|nằm trong quy hoạch khu dân cư nông thôn mới)
+1|512.1|Đoạn từ cầu Vân Tập Đến hết địa phận xã Vân Hội (Cũ) 20.000 5.000 800 1 1.700 2 .900 6 00 8 .800 2 .200 5 00 6 55 1 11
+1|522.9|Đường huyện ĐH27 (Hợp Thịnh - Yên Bình) Từ QL2 (điểm đen) Từ bờ hồ Hội Thịnh (giáp đường rẽ đi UBND xã
+1|526.4|27 Đến ĐT305 (xã Vân Hội cũ) 10.000 3.500 800 6 .800 2 .400 6 00 5 .100 1 .800 5 00 21 467 15 48
+1|530.5|qua bờ hồ Hợp Thịnh đến ĐT305 (xã Vân Hội) (Đoạn 2) Hội Thịnh)
+1|540.6|28 Đường từ tiếp giáp QL2C qua thôn Chấn Yên, xã Vân Hội đến ĐT306 (Thuộc địa phận xã Vân Hội) 8.000 3.000 800 5 .100 2 .100 6 00 3 .800 1 .500 5 00 11 294 17 70
+1|565.1|585 Bảng giá đất xã Hội Thịnh
+2|38.0|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+2|42.3|STT Tên đường phố
+2|47.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số thửa Số tờ Số thửa Số tờ
+2|60.0|Đường từ tiếp giáp với ĐT306 đến tiếp giáp với phường Đồng Tâm Đến tiếp giáp với phường Đồng Tâm (đoạn
+2|63.5|29 Từ tiếp giáp với ĐT306 8.000 3.000 800 5 .500 2 .100 6 00 4 .100 1 .500 5 00 18 362 17 122
+2|67.5|(đoạn đường bê tông đi UBND phường Đồng Tâm) đường bê tông đi UBND phường Đồng Tâm cũ)
+2|81.0|Đến hết địa giới xã Hội Thịnh (giáp thôn Đông
+2|84.6|30 Đường tỉnh lộ 306 (Địa phận xã Vân Hội) Đoạn từ Tiếp giáp ĐT305 15.000 4.000 800 8 .800 2 .300 6 00 6 .600 1 .800 5 00 16 541 3 51
+2|88.6|xã Duy Phiên cũ)
+2|99.2|31 Khu đất dịch vụ, giãn dân và đấu giá QSDĐ tại xã Vân Hội cũ – Đồng Cửa Minh (không bao gồm các thửa đất tiếp giáp đường Tỉnh lộ 305). 9.000 1 .300 1 .000
+2|110.3|Khu đất đấu giá QSDĐ và giao đất ở tại khu đồng Vân Tập, thôn
+2|113.5|32 Các ô đất tiếp giáp đường TL305 25.000 12.000 17.500 8.400 12.300 5.900
+2|117.8|Vân Tập, xã Vân Hội cũ
+2|127.3|Khu đất đấu giá QSDĐ và giao đất ở tại khu đồng Quán Trắng, thôn
+2|130.6|33 Các ô đất tiếp giáp đường TL306 20.000 11.000 14.000 7.700 9.800 5.400
+2|134.9|Chấn Yên, xã Vân Hội cũ
+2|145.0|34 Đường giao thông từ ĐT 305 (Vân Tập) - ĐH 27 (Vân Sau), xã Vân Hội cũ 5.000 3.500 2.500 15 59 7 284
+2|156.6|35 Đường giao thông xã Vân Hội, đoạn từ ĐT.305 - Vân Nội - Vân Sau - Vân Giữa, xã Vân Hội cũ 5.000 3.500 2.500 23 296 16 420
+2|168.2|36 Đường giao thông xã Vân Hội đoạn từ ĐT 305 - Vân Sau - Vân Nội 5.000 3.500 2.500 16 509 15 90
+2|179.9|37 Đường vành đai 2 thành phố Vĩnh Yên, đoạn từ QL2C đến đường song song đường sắt tuyến phía Bắc (đoạn qua địa phận xã Vân Hội) 12.000 8.400 5.900 4 33 17 320
+2|191.5|38 Khu đất đấu giá, giãn dân và tái định cư tại khu Đồng My, thôn Vân Tập, xã Vân Hội cũ 25.000 17.500 12.300
+2|203.2|39 Khu đất giãn dân đấu giá QSDĐ tại khu đồng My, thôn Vân Tập, xã Vân Hội cũ 25.000 17.500 12.300
+2|214.8|40 Khu đất giãn dân đấu giá QSDĐ tại khu đồng Cửa Đình, thôn Chấn Yên, xã Vân Hội 10.000 7.000 4.900
+2|226.5|41 Đường song song với đường sắt Hà Nội-Lào Cai (tuyến phía bắc), đoạn từ QL2C đến đường Hợp Thịnh - Đạo Tú. Địa phận: xã Vân Hội cũ 12.000 8.400 5.900 6 30 8 186
+2|236.5|Khu dân cư nông thôn xã Vân Hội, địa điểm: Khu đồng Giàng thôn Vân Tập, đồng Vườn Dạ Trên, đồng Cổng Kho, thôn Vân Nội, thôn Cổng Tiết thôn Vân Sau, xã Vân
+2|240.5|42 25.000 17.500 12.300
+2|244.1|Hội, huyện Tam Dương (các thửa đất tiếp giáp đường TL305)
+2|254.1|43 Khu dân cư nông thôn xã Vân Hội, huyện Tam Dương (khu Cổng Kho, khu Cửa Thản) (các thửa đất tiếp giáp đường TL305) 25.000 17.500 12.300
+2|265.7|44 Khu đấu giá QSDĐ tại khu vực đồng Cửa Thản, Cửa Minh xã Vân Hội (nay là xã Hội Thịnh) (Các thửa đất tiếp giáp đường TL305) 25.000 17.500 12.300
+2|277.3|45 Khu dân cư nông thôn khu đồng Giàng thôn Vân Tập, xã Vân Hội(các thửa đất tiêp giáp đường TL305) 25.000 17.500 12.300
+2|289.0|46 Khu dân cư nông thôn xã Vân Hội: khu đồng Cửa Thản thôn Vân Nội xã Vân Hội (các thửa đất không tiếp giáp đường TL305) 9.000 6.300 4.400
+2|300.6|47 Khu ĐGQSD đất và giao đất Khu Vân Sau (Khu 1+Khu 2) Các ô đất tiếp giáp TL305 25.000 12.000 17.500 8.400 12.300 5.900
+2|311.4|Quốc lộ 2 (Đoạn tiếp giáp địa phận TP.Vĩnh Yên đến hết địa phận
+2|315.0|48 Tiếp giáp địa phận phường Vĩnh Yên Hết địa phận xã Hợp Thịnh cũ 28.000 5.000 800 20.500 3.700 600 15.400 2.800 500 12 14 23 1
+2|319.0|xã Hợp Thịnh) (nay là xã Hội Thịnh)
+2|329.0|49 Đường QL2 tránh TP Vĩnh Yên, địa phận xã Hợp Thịnh (nay là xã Hội Thịnh) 17.000 3.000 800 12.500 2.200 600 9.400 1.700 500 27 136 25 265
+2|340.8|50 Quốc lộ 2C (Địa phận xã Hợp Thịnh (nay là xã Hội Thịnh) Từ tiếp giáp QL2 đến hết thôn Lạc Thịnh 18.000 3.000 800 11.300 1.900 600 8.500 1.400 500 29 86 21 42
+2|352.5|51 Đường huyện ĐH27 (Hợp Thịnh - Yên Bình) Từ QL2 (điểm đen) Đi qua bờ hồ Hợp Thịnh đến giáp ĐT 305 15.000 4.000 800 11.000 2.500 600 8.300 1.800 500 12 45
+2|363.9|52 Đường Hợp Thịnh - Đạo Tú (Thuộc địa phận xã Hợp Thịnh) (nay là xã Hội Thịnh) 15.000 12.000 800 11.000 8.800 600 8.300 6.600 500 19 351 8 1
+2|375.5|53 Đường song song với đường sắt Hà Nội-Lào Cai (đường 24m) 12.000 4.000 1.200 7.000 2.300 1.000 5.300 1.800 700 6 30 8 186
+2|387.2|54 Khu đất giãn dân, đấu giá, dịch vụ khu Đồng Giàn chiếu xã Hợp Thịnh 10.000 9.600 7.200
+2|398.8|55 Khu tái định cư thôn Lạc Thịnh ( đường 13,5m) 10.000 7.000 5.300
+2|410.3|Đường trục xã: Bờ hồ Hợp Thịnh qua trụ sở UBND xã Hợp Thịnh Bờ hồ Hợp Thịnh qua trụ sở UBND xã Hợp
+2|413.9|56 QL2A 12.000 4.000 1.200 6.600 5.000 16 634 10 733
+2|417.9|(cũ) đến QL2A Thịnh (cũ)
+2|428.6|57 Đường nối cụm KT- XH Hợp Thịnh đoạn từ QL2A đến đường tránh thành phố Vĩnh Yên 9.000 7.000 800 6.300 4.900 600 4.400 3.400 400 21 28 26 352
+2|440.2|58 Khu QH giãn dân Đồng Cửa 6.000 4.200 2.900
+2|451.9|59 Khu QH giãn dân Đầu Cổng 6.000 4.200 2.900
+2|463.5|60 Khu Giàn Chiếu QH năm 2003 6.000 4.200 2.900
+2|475.2|61 Đường nối từ đường ĐH27 từ nhà ông Thêm-Lâm đến nhà ông Đường - Sen (thôn Tân Thịnh) 6.000 4.200 2.900 10 714 5 332
+2|486.8|62 Khu đất đấu giá QSD đất và TĐC thôn Tân Thịnh 10.000 7.000 4.900
+2|498.4|63 Khu đất đấu giá xen ghép khu đồng Giàn Chiếu 15.000 10.500 7.400
+2|510.1|64 Khu đất đấu giá xen ghép khu đồng cửa 10.000 7.000 4.900
+2|521.7|Từ ô đất ĐG 01 đến ô đất ĐG 58 10.000 7.000 4.900
+2|527.5|65 Khu đất đấu giá Khu Cái Ngang, thôn Lạc Thịnh
+2|533.4|Các ô còn lại 8.000 5.600 3.900
+2|565.1|586 Bảng giá đất xã Hội Thịnh

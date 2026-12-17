@@ -1,0 +1,364 @@
+1|64.6|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|80.2|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|104.9|Số: 126/2025/QĐ-UBND Phú Thọ, ngày 15 tháng 12 năm 2025
+1|156.2|QUYẾT ĐỊNH
+1|172.3|Ban hành Quy chế thu thập, quản lý, khai thác, chia sẻ và sử dụng
+1|188.3|thông tin, dữ liệu tài nguyên và môi trường trên địa bàn tỉnh Phú Thọ
+1|226.3|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15 ngày 16
+1|242.5|tháng 6 năm 2025;
+1|264.6|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15
+1|280.6|ngày 19 tháng 02 năm 2025; Luật sửa đổi, bổ sung một số điều của Luật Ban
+1|296.7|hành văn bản quy phạm pháp luật số 87/2025/QH15 ngày 25 tháng 6 năm 2025;
+1|318.8|Căn cứ Nghị định số 78/2025/NĐ-CP ngày 01 tháng 4 năm 2025 của
+1|334.9|Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi
+1|351.0|hành Luật Ban hành văn bản quy phạm pháp luật;
+1|373.2|Căn cứ Nghị định số 187/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của
+1|389.2|Chính phủ về sửa đổi, bổ sung một số điều của Nghị định số 78/2025/NĐ-CP
+1|405.3|ngày 01 tháng 4 năm 2025 của Chính phủ quy định chi tiết một số điều và biện
+1|421.4|pháp để tổ chức, hướng dẫn thi hành Luật Ban hành văn bản quy phạm pháp
+1|437.5|luật và Nghị định số 79/2025/NĐ-CP ngày 01 tháng 4 năm 2025 của Chính phủ
+1|453.6|về kiểm tra, rà soát, hệ thống hóa và xử lý văn bản quy phạm pháp luật;
+1|475.8|Căn cứ Nghị định số 73/2017/NĐ-CP ngày 14 tháng 6 năm 2017 của
+1|491.9|Chính phủ về thu thập, quản lý, khai thác và sử dụng thông tin, dữ liệu tài
+1|507.9|nguyên và môi trường;
+1|530.0|Căn cứ Thông tư số 03/2022/TT-BTNMT ngày 28 tháng 02 năm 2022 của
+1|546.1|Bộ trưởng Bộ Tài nguyên và Môi trường ban hành Quy định kỹ thuật và định
+1|562.2|mức kinh tế, kỹ thuật về công tác thu nhận lưu trữ, bảo quản và cung cấp thông
+1|578.3|tin, dữ liệu tài nguyên và môi trường;
+1|600.5|Theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường tại Tờ trình số
+1|616.6|995/TTr-SNN&MT ngày 12 tháng 12 năm 2025;
+1|638.7|Ủy ban nhân dân ban hành Quyết định ban hành Quy chế thu thập, quản
+1|654.7|lý, khai thác, chia sẻ và sử dụng thông tin, dữ liệu tài nguyên và môi trường trên
+1|670.8|địa bàn tỉnh Phú Thọ.
+1|692.9|Điều 1. Ban hành kèm theo Quyết định này Quy chế thu thập, quản lý,
+1|709.1|khai thác, chia sẻ và sử dụng thông tin, dữ liệu tài nguyên và môi trường trên địa
+1|725.2|bàn tỉnh Phú Thọ.
+1|747.2|Điều 2. Điều khoản thi hành
+1|769.3|1. Quyết định này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026.
+2|65.3|2. Các Quyết định sau đây hết hiệu lực kể từ ngày Quyết định này có hiệu lực:
+2|87.4|a) Quyết định số 13/2020/QĐ-UBND ngày 29 tháng 6 năm 2020 của Ủy
+2|103.5|ban nhân dân tỉnh Phú Thọ ban hành Quy chế thu thập, quản lý, khai thác, chia sẻ
+2|119.6|và sử dụng thông tin, dữ liệu tài nguyên và môi trường trên địa bàn tỉnh Phú Thọ.
+2|141.8|b) Quyết định số 40/2021/QĐ-UBND ngày 20 tháng 7 năm 2021 của Ủy
+2|157.9|ban nhân dân tỉnh Vĩnh Phúc ban hành Quy chế thu thập, quản lý, khai thác,
+2|173.9|chia sẻ và sử dụng thông tin, dữ liệu tài nguyên và môi trường trên địa bàn tỉnh
+2|190.0|Vĩnh Phúc.
+2|212.1|c) Quyết định số 32/2022/QĐ-UBND ngày 15 tháng 9 năm 2022 của Ủy ban
+2|228.2|nhân dân tỉnh Hòa Bình ban hành Quy chế thu thập, quản lý, khai thác, chia sẻ và
+2|244.4|sử dụng thông tin, dữ liệu tài nguyên và môi trường trên địa bàn tỉnh Hòa Bình.
+2|266.5|Điều 3. Chánh Văn phòng Ủy ban nhân dân tỉnh; Thủ trưởng các sở, ban,
+2|282.6|ngành; Chủ tịch Ủy ban nhân dân các xã, phường và các tổ chức, cá nhân liên
+2|298.6|quan chịu trách nhiệm thi hành Quyết định này./.
+2|337.0|TM. ỦY BAN NHÂN DÂN
+2|352.0|KT. CHỦ TỊCH
+2|366.9|PHÓ CHỦ TỊCH
+2|399.2|Phan Trọng Tấn
+3|85.4|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+3|100.9|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+3|152.9|QUY CHẾ
+3|169.0|Thu thập, quản lý, khai thác, chia sẻ và sử dụng
+3|185.1|thông tin, dữ liệu tài nguyên và môi trường trên địa bàn tỉnh Phú Thọ
+3|200.9|(Ban hành kèm theo Quyết định số: 126/2025/QĐ-UBND)
+3|249.5|Chương I
+3|265.6|NHỮNG QUY ĐỊNH CHUNG
+3|309.8|Điều 1. Phạm vi điều chỉnh
+3|331.6|1. Quy chế này quy định việc thu thập, quản lý, khai thác và sử dụng
+3|347.7|thông tin, dữ liệu về đất đai, môi trường, địa chất và khoáng sản, tài nguyên
+3|363.8|nước, khí tượng thủy văn, biến đổi khí hậu, đo đạc và bản đồ, viễn thám (sau
+3|380.0|đây gọi là thông tin, dữ liệu tài nguyên và môi trường); cơ chế phối hợp, kết nối,
+3|396.1|chia sẻ thông tin, dữ liệu tài nguyên và môi trường; trách nhiệm và quyền hạn
+3|412.2|của cơ quan, tổ chức, cá nhân trong việc thu thập, quản lý, khai thác và sử dụng
+3|428.2|thông tin, dữ liệu tài nguyên và môi trường trên địa bàn tỉnh Phú Thọ.
+3|450.3|2. Các nội dung không quy định tại Quy chế này thì thực hiện theo Nghị
+3|466.4|định số 73/2017/NĐ-CP ngày 14 tháng 6 năm 2017 của Chính phủ về thu thập,
+3|482.6|quản lý, khai thác và sử dụng thông tin, dữ liệu tài nguyên và môi trường; Thông
+3|498.7|tư số 03/2022/TT-BTNMT ngày 28 tháng 02 năm 2022 của Bộ trưởng Bộ Tài
+3|514.8|nguyên và Môi trường ban hành Quy định kỹ thuật và Định mức kinh tế - kỹ
+3|530.9|thuật về công tác thu nhận, lưu trữ, bảo quản và cung cấp thông tin, dữ liệu tài
+3|546.9|nguyên và môi trường và các quy định của pháp luật có liên quan.
+3|569.3|Điều 2. Đối tượng áp dụng
+3|591.2|Quy chế này áp dụng đối với cơ quan quản lý nhà nước về tài nguyên và môi
+3|607.3|trường, các tổ chức, cá nhân có liên quan trong việc thu thập, quản lý, khai thác và
+3|623.4|sử dụng thông tin, dữ liệu tài nguyên và môi trường trên địa bàn tỉnh Phú Thọ.
+3|645.7|Điều 3. Thông tin, dữ liệu tài nguyên và môi trường
+3|667.6|Thông tin, dữ liệu tài nguyên và môi trường là các thông tin, dữ liệu, hồ
+3|683.7|sơ, tài liệu được quy định chi tiết tại Điều 4 Nghị định số 73/2017/NĐ-CP ngày
+3|699.7|14 tháng 6 năm 2017 của Chính phủ, gồm có:
+3|721.9|1. Thông tin, dữ liệu về đất đai.
+3|744.0|2. Thông tin, dữ liệu về tài nguyên nước.
+3|766.1|3. Thông tin, dữ liệu về địa chất và khoáng sản.
+4|65.3|4. Thông tin, dữ liệu về môi trường.
+4|87.4|5. Thông tin, dữ liệu về khí tượng thủy văn.
+4|109.5|6. Thông tin, dữ liệu về đo đạc và bản đồ.
+4|131.6|7. Thông tin, dữ liệu về biến đổi khí hậu.
+4|153.8|8. Thông tin, dữ liệu về viễn thám.
+4|175.9|9. Kết quả thanh tra, giải quyết tranh chấp, khiếu nại, tố cáo, giải quyết
+4|191.9|bồi thường thiệt hại về tài nguyên và môi trường đã được cơ quan nhà nước có
+4|208.0|thẩm quyền giải quyết.
+4|230.1|10. Văn bản quy phạm pháp luật, các tiêu chuẩn, quy chuẩn kỹ thuật,
+4|246.2|hướng dẫn kỹ thuật, định mức kinh tế - kỹ thuật về tài nguyên và môi trường.
+4|268.4|11. Hồ sơ, kết quả của các chiến lược, quy hoạch, chương trình, dự án, đề
+4|284.5|án, đề tài nghiên cứu khoa học công nghệ về tài nguyên và môi trường.
+4|306.6|12. Thông tin, dữ liệu tài nguyên và môi trường khác do quy định của
+4|322.6|pháp luật.
+4|345.0|Điều 4. Nguyên tắc thu thập, quản lý, khai thác, chia sẻ và sử dụng
+4|361.0|thông tin, dữ liệu tài nguyên và môi trường
+4|382.9|Thực hiện theo quy định tại Điều 5 Nghị định số 73/2017/NĐ-CP ngày 14
+4|399.1|tháng 6 năm 2017 của Chính phủ.
+4|453.6|Chương II
+4|469.7|THU THẬP THÔNG TIN, DỮ LIỆU TÀI NGUYÊN VÀ MÔI TRƯỜNG
+4|513.9|Điều 5. Lập kế hoạch thu thập thông tin, dữ liệu tài nguyên và môi trường
+4|535.8|Lập kế hoạch thu thập thông tin, dữ liệu tài nguyên và môi trường thực
+4|551.9|hiện theo quy định tại Điều 10 Thông tư số 03/2022/TT-BTNMT và các quy
+4|567.9|định của pháp luật có liên quan.
+4|590.3|Điều 6. Thu thập thông tin, dữ liệu tài nguyên và môi trường
+4|612.1|1. Hình thức thu thập thông tin, dữ liệu tài nguyên và môi trường thực
+4|628.2|hiện theo quy định tại khoản 1 Điều 11 Thông tư số 03/2022/TT-BTNMT và các
+4|644.4|quy định của pháp luật có liên quan.
+4|666.5|2. Giao nộp thông tin, dữ liệu tài nguyên và môi trường
+4|688.6|Cơ quan, tổ chức, cá nhân sử dụng nguồn vốn ngân sách nhà nước hoặc
+4|704.7|có nguồn gốc từ ngân sách nhà nước để thu thập, tạo lập thông tin, dữ liệu tài
+4|720.7|nguyên và môi trường trên địa bàn tỉnh Phú Thọ trong thời hạn một (01) năm kể
+4|736.8|từ ngày được cơ quan có thẩm quyền nghiệm thu, hoàn thành nhiệm vụ, dự án
+4|753.0|có trách nhiệm giao nộp cho Sở Nông nghiệp và Môi trường (qua Văn phòng
+4|769.1|Đăng ký đất đai) đối với cấp tỉnh và giao nộp cho Phòng Kinh tế hoặc Phòng
+5|65.3|Kinh tế, Hạ tầng và Đô thị đối với cấp xã: 01 (một) bộ dạng điện tử, 01 (một) bộ
+5|81.4|gốc in trên giấy và phải chịu trách nhiệm về tính chính xác của thông tin, dữ liệu
+5|97.5|do mình giao nộp.
+5|119.6|Thông tin, dữ liệu tài nguyên và môi trường khi giao nhận phải được lập
+5|135.8|thành biên bản và lưu vào hồ sơ theo quy định. Biên bản giao nộp thông tin, dữ
+5|151.9|liệu là một trong những cơ sở để xác định hoàn thành công trình, dự án hoặc
+5|167.9|nhiệm vụ được giao.
+5|190.0|3. Thu thập, cập nhật thông tin mô tả về thông tin, dữ liệu tài nguyên và
+5|206.1|môi trường
+5|228.2|Cơ quan, tổ chức, cá nhân đang lưu trữ, bảo quản thông tin, dữ liệu tài
+5|244.4|nguyên và môi trường trên địa bàn tỉnh có trách nhiệm cung cấp thông tin mô tả
+5|260.5|về thông tin, dữ liệu tài nguyên và môi trường cho Sở Nông nghiệp và Môi
+5|276.6|trường (qua Văn phòng Đăng ký đất đai) đối với cấp tỉnh và Phòng Kinh tế hoặc
+5|292.6|Phòng Kinh tế, Hạ tầng và Đô thị đối với cấp xã để xây dựng, cập nhật danh
+5|308.7|mục thông tin, dữ liệu tài nguyên và môi trường trên địa bàn tỉnh phục vụ công
+5|324.8|bố, tra cứu, cung cấp.
+5|347.1|Điều 7. Kiểm tra, đánh giá, xử lý thông tin, dữ liệu
+5|369.1|1. Kiểm tra, đánh giá, xử lý thông tin, dữ liệu phải tuân thủ các quy định,
+5|385.2|quy phạm, quy chuẩn kỹ thuật chuyên ngành đã được cơ quan nhà nước có thẩm
+5|401.2|quyền ban hành, phê duyệt.
+5|423.3|2. Sở Nông nghiệp và Môi trường có trách nhiệm kiểm tra, đánh giá, xử lý
+5|439.4|và chịu trách nhiệm về tính chính xác của thông tin, dữ liệu tài nguyên và môi
+5|455.5|trường tỉnh.
+5|477.7|3. Phòng Kinh tế hoặc Phòng Kinh tế, Hạ tầng và Đô thị các xã, phường
+5|493.8|có trách nhiệm kiểm tra, đánh giá, xử lý thông tin, dữ liệu tài nguyên và môi
+5|509.9|trường cấp xã và chịu trách nhiệm về tính chính xác của thông tin, dữ liệu tài
+5|525.9|nguyên và môi trường cấp xã.
+5|548.3|Điều 8. Lưu trữ và bảo quản thông tin, dữ liệu tài nguyên và môi trường
+5|570.1|1. Thông tin, dữ liệu tài nguyên và môi trường thu thập được phải kịp thời
+5|586.2|phân loại, đánh giá, xử lý để có hình thức, biện pháp bảo quản, lưu trữ, bảo đảm
+5|602.4|an toàn và kéo dài tuổi thọ cho thông tin, dữ liệu nhằm đáp ứng các yêu cầu khai
+5|618.5|thác và sử dụng.
+5|640.6|2. Công tác lưu trữ và bảo quản thông tin, dữ liệu tài nguyên và môi trường
+5|656.7|thực hiện theo đúng quy định tại Luật Lưu trữ, các quy định, quy trình kỹ thuật tại
+5|672.7|Thông tư số 03/2022/TT-BTNMT và các quy định của pháp luật có liên quan.
+5|694.8|3. Văn phòng Đăng ký đất đai thực hiện lưu trữ, bảo quản thông tin, dữ
+5|711.0|liệu tài nguyên và môi trường cấp tỉnh.
+5|733.1|4. Phòng Kinh tế hoặc Phòng Kinh tế, Hạ tầng và Đô thị các xã, phường
+5|749.2|thực hiện lưu trữ, bảo quản thông tin, dữ liệu tài nguyên và môi trường cấp xã.
+6|65.6|Điều 9. Xây dựng cơ sở dữ liệu tài nguyên và môi trường
+6|87.4|1. Cơ sở dữ liệu tài nguyên và môi trường tỉnh Phú Thọ là tập hợp thông
+6|103.5|tin, dữ liệu tài nguyên và môi trường đã được kiểm tra, đánh giá và tổ chức quản
+6|119.6|lý, lưu trữ một cách có hệ thống được xây dựng, cập nhật và duy trì phục vụ
+6|135.8|quản lý nhà nước và các hoạt động kinh tế, xã hội, quốc phòng, an ninh, nghiên
+6|151.9|cứu khoa học, giáo dục đào tạo và nâng cao dân trí do Sở Nông nghiệp và Môi
+6|167.9|trường xây dựng, quản lý và lưu trữ.
+6|190.0|2. Cơ sở dữ liệu tài nguyên và môi trường tỉnh Phú Thọ được xây dựng
+6|206.1|phải phù hợp với khung kiến trúc Chính phủ điện tử Việt Nam và kiến trúc
+6|222.2|chính quyền điện tử cấp tỉnh.
+6|244.4|3. Cơ sở dữ liệu tài nguyên và môi trường được xây dựng và kết nối, chia
+6|260.5|sẻ trên môi trường điện tử phục vụ quản lý, khai thác, cung cấp, sử dụng thông
+6|276.6|tin, dữ liệu thuận tiện, hiệu quả.
+6|298.6|4. Cơ sở dữ liệu phải đáp ứng khung cơ sở dữ liệu, các tiêu chuẩn, quy
+6|314.7|chuẩn kỹ thuật về công nghệ thông tin và chuyên ngành.
+6|336.8|5. Việc xây dựng, quản lý, vận hành, khai thác hệ thống thông tin, cơ sở
+6|352.9|dữ liệu chuyên ngành cụ thể thực hiện theo quy định của pháp luật đối với hệ
+6|369.1|thống thông tin, cơ sở dữ liệu chuyên ngành.
+6|391.4|Điều 10. Vận hành, cập nhật cơ sở dữ liệu tài nguyên và môi trường
+6|413.2|Sở Nông nghiệp và Môi trường có trách nhiệm:
+6|435.3|1. Xây dựng các quy trình nghiệp vụ, kiểm soát để vận hành, duy trì cơ sở
+6|451.4|dữ liệu tài nguyên và môi trường.
+6|473.5|2. Xây dựng kế hoạch, bố trí kinh phí bảo đảm thường xuyên, liên tục,
+6|489.7|định kỳ cập nhật nội dung cơ sở dữ liệu tài nguyên và môi trường.
+6|511.8|3. Xây dựng và thực hiện các giải pháp đồng bộ bảo đảm cơ sở dữ liệu có
+6|527.9|hiệu suất vận hành và sẵn sàng đáp ứng cao.
+6|549.9|4. Xây dựng và thực hiện các giải pháp về sao lưu, dự phòng bảo đảm tính
+6|566.0|nguyên vẹn, an toàn của cơ sở dữ liệu. Trong trường hợp thông tin, dữ liệu tài
+6|582.1|nguyên và môi trường hư hỏng, bị phá hủy do các hành vi trái phép phải có cơ
+6|598.2|chế bảo đảm phục hồi được thông tin, dữ liệu.
+6|620.7|Điều 11. Bảo đảm an toàn và bảo mật thông tin
+6|642.5|1. Cơ sở dữ liệu tài nguyên và môi trường phải được phân loại theo cấp độ
+6|658.6|an toàn hệ thống thông tin, đáp ứng yêu cầu theo tiêu chuẩn, quy chuẩn kỹ thuật
+6|674.7|theo quy định của pháp luật về an toàn thông tin mạng.
+6|696.7|2. Văn phòng Đăng ký đất đai; Phòng Kinh tế hoặc Phòng Kinh tế, hạ
+6|712.8|tầng và Đô thị các xã, phường làm nhiệm vụ bảo đảm an toàn cơ sở dữ liệu, thực
+6|729.0|hiện kiểm tra, đánh giá an toàn thông tin, quản lý rủi ro và các biện pháp phù
+6|745.1|hợp để bảo đảm an toàn thông tin.
+7|65.6|Chương III
+7|81.7|KHAI THÁC VÀ SỬ DỤNG THÔNG TIN, DỮ LIỆU TÀI NGUYÊN
+7|97.7|VÀ MÔI TRƯỜNG
+7|136.0|Điều 12. Công bố danh mục thông tin, dữ liệu tài nguyên và môi trường
+7|157.9|1. Danh mục thông tin, dữ liệu tài nguyên và môi trường được công bố trên
+7|173.9|Cổng thông tin điện tử tỉnh Phú Thọ, Trang thông tin điện tử của Sở Nông nghiệp
+7|190.0|và Môi trường. Việc công bố danh mục thông tin, dữ liệu tài nguyên và môi
+7|206.1|trường phải tuân thủ theo các quy định về bảo vệ bí mật nhà nước trong lĩnh vực
+7|222.2|tài nguyên và môi trường và theo quy định của pháp luật về tiếp cận thông tin.
+7|244.4|2. Văn phòng Đăng ký đất đai có trách nhiệm tham mưu cho Sở Nông
+7|260.5|nghiệp và Môi trường xây dựng danh mục thông tin, dữ liệu tài nguyên và môi
+7|276.6|trường trình Ủy ban nhân dân tỉnh công bố theo quy định.
+7|298.9|Điều 13. Khai thác và sử dụng thông tin, dữ liệu tài nguyên và môi trường
+7|320.7|Việc khai thác và sử dụng thông tin, dữ liệu tài nguyên và môi trường
+7|336.8|thực hiện theo các quy định tại Điều 16, Điều 17, Điều 18 và Điều 19 Nghị định
+7|352.9|số 73/2017/NĐ-CP.
+7|375.3|Điều 14. Thẩm quyền cung cấp và đối tượng được phép khai thác, sử
+7|391.4|dụng thông tin, dữ liệu tài nguyên và môi trường
+7|413.2|1. Thẩm quyền cung cấp thông tin, dữ liệu tài nguyên và môi trường thực
+7|429.3|hiện theo quy định của pháp luật hiện hành.
+7|451.4|2. Đối tượng được phép khai thác, sử dụng thông tin, dữ liệu tài nguyên
+7|467.5|và môi trường: Các tổ chức, cá nhân có quyền lợi và nghĩa vụ liên quan trực tiếp
+7|483.7|đến thông tin, dữ liệu tài nguyên và môi trường.
+7|538.2|Chương IV
+7|554.3|KẾT NỐI, CHIA SẺ THÔNG TIN, DỮ LIỆU TÀI NGUYÊN
+7|570.3|VÀ MÔI TRƯỜNG TRÊN MÔI TRƯỜNG ĐIỆN TỬ
+7|614.7|Điều 15. Nguyên tắc kết nối, chia sẻ thông tin, dữ liệu tài nguyên và
+7|630.7|môi trường giữa các Bộ, ngành và Ủy ban nhân dân cấp tỉnh
+7|652.6|Nguyên tắc kết nối, chia sẻ thông tin, dữ liệu tài nguyên và môi trường
+7|668.7|giữa các Bộ, ngành và Ủy ban nhân dân cấp tỉnh thực hiện theo các quy định tại
+7|684.7|Điều 21 Nghị định số 73/2017/NĐ-CP.
+7|707.1|Điều 16. Kết nối, tích hợp thông tin, số liệu quan trắc tài nguyên và
+7|723.3|môi trường trên môi trường điện tử
+7|745.1|1. Thông tin, dữ liệu quan trắc tài nguyên và môi trường bao gồm thông
+7|761.2|tin, dữ liệu thời gian thực và thông tin, dữ liệu có độ trễ về thời gian (phải qua
+8|65.3|các bước phân tích, xử lý). Thông tin, dữ liệu quan trắc tài nguyên và môi
+8|81.4|trường có ý nghĩa rất quan trọng đối với ứng phó, xử lý kịp thời trong công tác
+8|97.5|quản lý tài nguyên, bảo vệ môi trường và phòng chống thiên tai, thảm họa.
+8|119.6|2. Thông tin, dữ liệu quan trắc tài nguyên và môi trường, đặc biệt là thông
+8|135.8|tin dữ liệu thời gian thực từ nguồn ngân sách nhà nước hoặc bắt buộc quan trắc
+8|151.9|quy định của pháp luật phải được thu nhận, tích hợp và chia sẻ, cung cấp kịp
+8|167.9|thời cho các cơ quan, tổ chức có chức năng, phục vụ dân sinh, phát triển kinh tế,
+8|184.0|xã hội, an ninh, quốc phòng.
+8|206.1|3. Sở Nông nghiệp và Môi trường thu thập, quản lý, cung cấp thông tin,
+8|222.2|số liệu quan trắc tài nguyên và môi trường theo thẩm quyền quản lý; cung cấp,
+8|238.4|tích hợp thông tin, dữ liệu quan trắc tài nguyên và môi trường về cơ sở dữ liệu
+8|254.5|quốc gia do Bộ Nông nghiệp và Môi trường quản lý; sử dụng thông tin, dữ liệu
+8|270.6|trong cơ sở dữ liệu quốc gia về quan trắc tài nguyên và môi trường theo quy
+8|286.6|định của pháp luật.
+8|341.1|Chương V
+8|357.3|TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN TRONG VIỆC
+8|373.4|THU THẬP, QUẢN LÝ, KHAI THÁC VÀ SỬ DỤNG THÔNG TIN, DỮ
+8|389.5|LIỆU TÀI NGUYÊN VÀ MÔI TRƯỜNG
+8|427.6|Điều 17. Trách nhiệm của cơ quan, tổ chức, cá nhân trong việc thu
+8|443.7|thập, quản lý thông tin, dữ liệu tài nguyên và môi trường
+8|465.7|1. Sở Nông nghiệp và Môi trường
+8|487.8|a) Chủ trì, phối hợp với các Sở, Ban, ngành, Ủy ban nhân dân cấp xã lập,
+8|503.9|trình Ủy ban nhân dân tỉnh phê duyệt và tổ chức thực hiện kế hoạch điều tra, thu
+8|519.9|thập, cập nhật thông tin, dữ liệu tài nguyên và môi trường và thu thập, cập nhật
+8|536.0|thông tin mô tả về thông tin, dữ liệu tài nguyên và môi trường trên địa bàn tỉnh
+8|552.1|hằng năm.
+8|574.2|b) Chỉ đạo Văn phòng Đăng ký đất đai
+8|596.4|Phối hợp với các đơn vị có liên quan để tiến hành thu thập, cập nhật thông
+8|612.5|tin, dữ liệu tài nguyên và môi trường và thu thập, cập nhật thông tin mô tả về
+8|628.6|thông tin, dữ liệu tài nguyên và môi trường trên địa bàn tỉnh theo kế hoạch đã
+8|644.7|được Ủy ban nhân dân tỉnh phê duyệt hằng năm.
+8|666.7|Tổ chức, quản lý thông tin, dữ liệu trên môi trường điện tử; xây dựng vận
+8|682.8|hành cơ sở dữ liệu phục vụ lưu trữ, trao đổi, kết nối, chia sẻ thông tin, dữ liệu tài
+8|699.0|nguyên và môi trường giữa các cơ sở dữ liệu trên địa bàn tỉnh, các tỉnh, thành
+8|715.1|phố và các Bộ, ngành.
+8|737.2|Ứng dụng công nghệ thông tin, tổ chức tích hợp thông tin, dữ liệu và các
+8|753.2|ứng dụng nhằm phục vụ các cơ quan, tổ chức, cá nhân khai thác hiệu quả, gia
+8|769.3|tăng giá trị của thông tin, dữ liệu tài nguyên và môi trường.
+9|65.3|Lưu trữ, bảo quản, cung cấp thông tin, dữ liệu tài nguyên và môi trường.
+9|87.4|c) Lập và trình Ủy ban nhân dân tỉnh phê duyệt danh mục thông tin, dữ
+9|103.5|liệu tài nguyên và môi trường của tỉnh và công bố trên Cổng thông tin điện tử
+9|119.6|tỉnh Phú Thọ và Trang thông tin điện tử của Sở Nông nghiệp và Môi trường.
+9|141.8|d) Báo cáo công tác thu thập, cung cấp thông tin, dữ liệu tài nguyên và
+9|157.9|môi trường trên địa bàn tỉnh (theo Mẫu BM.30 Thông tư số 03/2022/TT-BTNMT
+9|173.9|và các quy định của pháp luật có liên quan) gửi Ủy ban nhân dân tỉnh và Bộ
+9|190.0|Nông nghiệp và Môi trường trước ngày 15 tháng 12 hằng năm.
+9|212.1|2. Sở Tài chính
+9|234.2|Hằng năm, trên cơ sở dự toán kinh phí của Sở Nông nghiệp và Môi trường,
+9|250.4|Sở Tài chính thẩm định, trình cơ quan có thẩm quyền xem xét, quyết định.
+9|272.5|3. Sở Khoa học và Công nghệ
+9|294.6|Hướng dẫn, hỗ trợ áp dụng các quy định, quy chuẩn, tiêu chuẩn kỹ thuật
+9|310.6|về kết nối, chia sẻ thông tin, dữ liệu giữa các hệ thống thông tin, dữ liệu bảo
+9|326.7|đảm thông suốt và an toàn thông tin theo quy định.
+9|348.8|4. Các Sở, Ban, ngành
+9|370.9|a) Căn cứ chức năng, nhiệm vụ được giao, các Sở, Ban, ngành có thông
+9|387.1|tin, dữ liệu tài nguyên và môi trường, thực hiện lập danh mục thông tin, dữ liệu
+9|403.2|tài nguyên và môi trường do cơ quan đang quản lý, gửi về Sở Nông nghiệp và
+9|419.2|Môi trường trước ngày 15 tháng 4 hằng năm để Sở Nông nghiệp và Môi trường
+9|435.3|tổng hợp, lập kế hoạch điều tra, thu thập, cập nhật thông tin, dữ liệu tài nguyên
+9|451.4|và môi trường và thu thập, cập nhật thông tin mô tả về thông tin, dữ liệu tài
+9|467.5|nguyên và môi trường trên địa bàn tỉnh hằng năm; giao nộp thông tin, dữ liệu tài
+9|483.7|nguyên và môi trường theo quy định tại khoản 2, Điều 8 Quy chế này; cung cấp
+9|499.8|thông tin mô tả về thông tin, dữ liệu tài nguyên và môi trường theo quy định tại
+9|515.9|khoản 3, Điều 8 Quy chế này.
+9|537.9|b) Phối hợp với Sở Nông nghiệp và Môi trường tổ chức thực hiện kế
+9|554.0|hoạch điều tra, thu thập, cập nhật thông tin, dữ liệu tài nguyên và môi trường và
+9|570.1|thu thập, cập nhật thông tin mô tả về thông tin, dữ liệu tài nguyên và môi trường
+9|586.2|trên địa bàn tỉnh sau khi được phê duyệt.
+9|608.4|c) Báo cáo công tác thu thập, cung cấp thông tin, dữ liệu tài nguyên và
+9|624.5|môi trường trên địa bàn tỉnh (theo Mẫu BM.30 Thông tư số 03/2022/TT-BTNMT
+9|640.6|và các quy định của pháp luật có liên quan) gửi Sở Nông nghiệp và Môi trường
+9|656.7|(qua Văn phòng Đăng ký đất đai) trước ngày 30 tháng 11 hằng năm.
+9|678.7|5. Ủy ban nhân dân các xã, phường
+9|700.8|a) Phối hợp với Sở Nông nghiệp và Môi trường trong việc lập và tổ chức
+9|717.0|thực hiện kế hoạch điều tra, thu thập, cập nhật thông tin, dữ liệu tài nguyên và
+9|733.1|môi trường và thu thập, cập nhật thông tin mô tả về thông tin, dữ liệu tài nguyên
+9|749.2|và môi trường trên địa bàn tỉnh hằng năm.
+10|65.3|b) Chỉ đạo Phòng Kinh tế hoặc Phòng Kinh tế, Hạ tầng và Đô thị
+10|87.4|Xây dựng, trình Ủy ban nhân dân xã, phường phê duyệt và tổ chức thực
+10|103.5|hiện kế hoạch điều tra, thu thập thông tin, dữ liệu tài nguyên và môi trường và
+10|119.6|thu thập, cập nhật thông tin mô tả về thông tin, dữ liệu tài nguyên và môi trường
+10|135.8|trên địa bàn xã, phường hằng năm.
+10|157.9|Cung cấp thông tin mô tả về thông tin, dữ liệu tài nguyên và môi trường;
+10|173.9|cung cấp thông tin, dữ liệu tài nguyên và môi trường cho Sở Nông nghiệp và
+10|190.0|Môi trường theo quy định.
+10|212.1|Thu thập, phân loại, đánh giá, xử lý, lưu trữ, bảo quản, cung cấp thông tin,
+10|228.2|dữ liệu tài nguyên và môi trường trên địa bàn xã, phường mình quản lý.
+10|250.4|Báo cáo công tác thu thập, cung cấp thông tin, dữ liệu tài nguyên và môi
+10|266.5|trường trên địa bàn xã, phường (theo Mẫu BM.30 Thông tư số 03/2022/TT-
+10|282.6|BTNMT và các quy định của pháp luật có liên quan) gửi Sở Nông nghiệp và Môi
+10|298.6|trường (qua Văn phòng Đăng ký đất đai) trước ngày 30 tháng 11 hằng năm.
+10|320.7|6. Tổ chức, cá nhân khác có liên quan
+10|342.8|Tổ chức, cá nhân giao nộp cho Sở Nông nghiệp và Môi trường thông tin,
+10|358.9|dữ liệu tài nguyên và môi trường đối với thông tin, dữ liệu được thu thập, tạo lập
+10|375.1|bằng nguồn vốn ngân sách nhà nước hoặc có nguồn gốc từ ngân sách nhà nước.
+10|397.2|Gửi thông báo tới Sở Nông nghiệp và Môi trường (qua Văn phòng Đăng
+10|413.2|ký đất đai) về danh mục thông tin, dữ liệu tài nguyên và môi trường do mình sở
+10|429.3|hữu và có nhu cầu cung cấp (theo Mẫu số 01 Nghị định số 73/2017/NĐ-CP).
+10|451.7|Điều 18. Trách nhiệm của tổ chức, cá nhân trong việc khai thác và sử
+10|467.7|dụng thông tin, dữ liệu tài nguyên và môi trường
+10|489.7|1. Tổ chức, cá nhân khai thác và sử dụng thông tin, dữ liệu tài nguyên và môi
+10|505.8|trường có trách nhiệm trả phí khai thác, sử dụng thông tin, dữ liệu theo quy định.
+10|527.9|2. Thực hiện các nghĩa vụ và quyền hạn theo quy định tại Điều 20 Nghị
+10|543.9|định số 73/2017/NĐ-CP.
+10|582.3|Chương VI
+10|598.4|ĐIỀU KHOẢN THI HÀNH
+10|642.7|Điều 19. Quy định chuyển tiếp
+10|664.6|Các thông tin, dữ liệu tài nguyên và môi trường đã được điều tra, xây
+10|680.7|dựng bằng ngân sách nhà nước hoặc có nguồn gốc từ ngân sách nhà nước trên
+10|696.7|địa bàn tỉnh Phú Thọ trước ngày Quy chế này có hiệu lực thi hành được xử lý
+10|712.8|theo quy định sau:
+10|735.0|1. Đối với những thông tin, dữ liệu đã được nghiệm thu, đánh giá thì các
+10|751.1|cơ quan, tổ chức đang quản lý thông tin, dữ liệu có trách nhiệm cung cấp toàn
+10|767.2|bộ thông tin, dữ liệu đó cho Sở Nông nghiệp và Môi trường. Thời hạn cung cấp
+11|65.3|thông tin, dữ liệu tài nguyên và môi trường hoàn thành chậm nhất là 06 tháng,
+11|81.4|kể từ ngày Quyết định này có hiệu lực thi hành.
+11|103.5|2. Đối với nhiệm vụ, dự án, đề án, đề tài, chương trình đang triển khai
+11|119.6|thực hiện thì tổ chức, cá nhân giao nộp cho cơ quan quản lý thông tin, dữ liệu về
+11|135.8|tài nguyên và môi trường theo quy định tại Điều 8 của Quy chế này.
+11|158.1|Điều 20. Tổ chức thực hiện
+11|179.9|1. Giám đốc Sở Nông nghiệp và Môi trường chịu trách nhiệm hướng dẫn,
+11|196.0|theo dõi, kiểm tra việc thực hiện Quy chế này.
+11|218.1|2. Giám đốc các Sở, Ban, ngành, Chủ tịch Ủy ban nhân dân các xã,
+11|234.2|phường trong phạm vi chức năng, nhiệm vụ, quyền hạn của mình chịu trách
+11|250.4|nhiệm tổ chức thực hiện Quy chế này.
+11|272.5|3. Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, các cơ quan,
+11|288.6|tổ chức, cá nhân phản ánh kịp thời về Sở Nông nghiệp và Môi trường để tổng
+11|304.6|hợp, nghiên cứu, trình Ủy ban nhân dân tỉnh sửa đổi, bổ sung cho phù hợp./.

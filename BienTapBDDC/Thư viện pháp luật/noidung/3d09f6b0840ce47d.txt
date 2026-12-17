@@ -1,0 +1,807 @@
+1|32.0|Phụ lục số 07
+1|47.9|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN PHƯỜNG THANH MIẾU
+1|64.5|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|79.3|ĐVT: 1.000 đồng/m²
+1|93.8|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|101.7|STT Tên đường, phố
+1|109.0|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+1|124.3|Giáp địa giới hành chính Cầu Việt Trì (quán cá
+1|130.1|1 Đường Quốc lộ 2 10.000 5.500 4.000 2.000 5.000 2.800 2.000 1.000 4.000 2.200 1.600 800
+1|136.4|xã Vĩnh Thành Hoa Nhâm)
+1|151.4|2 Cầu Việt Trì Đường Âu Cơ 18.000 9.800 7.200 3.600 9.000 5.000 3.600 1.800 7.200 4.000 2.900 1.400
+1|166.4|3 Đường Âu Cơ GO! Việt Trì 30.000 16.200 11.800 5.900 15.000 8.300 6.000 3.000 12.000 6.600 4.800 2.400
+1|184.3|4 GO! Việt Trì Đường Trần Nguyên Hãn 47.000 26.000 18.900 9.500 23.500 12.900 9.400 4.700 18.800 10.300 7.500 3.800
+1|204.3|Đường Hùng Vương
+1|208.0|5 Đường Trần Nguyên Hãn Phố Minh Lang 53.000 28.900 21.000 10.500 26.500 14.600 10.600 5.300 21.200 11.700 8.500 4.200
+1|229.8|6 Phố Minh Lang Phố Tiên Sơn 74.000 40.500 29.500 14.700 37.000 20.400 14.800 7.400 29.600 16.300 11.800 5.900
+1|245.8|Đường Trần Phú (Vòng
+1|252.0|7 Phố Tiên Sơn 84.000 46.200 33.600 16.800 42.000 23.100 16.800 8.400 33.600 18.500 13.400 6.700
+1|258.0|xuyến chợ Trung tâm)
+1|275.5|8 GO! Việt Trì Đường Trần Nguyên Hãn 37.000 20.300 14.700 7.400 18.500 10.200 7.400 3.700 14.800 8.100 5.900 3.000
+1|294.4|Đường Nguyễn Tất
+1|297.6|9 Đường Trần Nguyên Hãn Đường Hai Bà Trưng 42.000 23.200 16.800 8.400 21.000 11.600 8.400 4.200 16.800 9.200 6.700 3.400
+1|306.6|Thành
+1|316.9|Hết ranh giới phường
+1|323.0|10 Đường Hai Bà Trưng 42.000 23.200 16.800 8.400 21.000 11.600 8.400 4.200 16.800 9.200 6.700 3.400
+1|329.0|Thanh Miếu
+1|343.5|Cầu Văn Lang (ngã tư
+1|349.7|11 Cầu Việt Trì 17.000 9.600 6.900 3.500 8.500 4.700 3.400 1.700 6.800 3.700 2.700 1.400
+1|355.7|giáp Nhà máy Hóa chất)
+1|366.9|Đường Lạc Long Quân
+1|375.0|Cầu Văn Lang (ngã tư Hết ranh giới phường
+1|381.1|12 26.000 14.500 10.500 5.300 13.000 7.200 5.200 2.600 10.400 5.700 4.200 2.100
+1|387.1|giáp Nhà máy Hóa chất) Thanh Miếu
+1|409.1|Vòng xuyến chợ Trung
+1|415.1|13 Đường Trần Phú Vòng xuyến UBND tỉnh 53.000 28.900 21.000 10.500 26.500 14.600 10.600 5.300 21.200 11.700 8.500 4.200
+1|421.2|tâm
+1|438.0|Đường Nguyễn Tất Hết ranh giới phường
+1|444.1|14 Đường Vũ Thê Lang 30.000 16.200 11.800 5.900 15.000 8.300 6.000 3.000 12.000 6.600 4.800 2.400
+1|450.1|Thành Thanh Miếu
+1|466.1|15 Đường Hai Bà Trưng Đường Lạc Long Quân Đường Nguyễn Tất Thành 47.000 26.000 18.900 9.500 23.500 12.900 9.400 4.700 18.800 10.300 7.500 3.800
+1|485.3|16 Cổng Nhà máy Giấy Đường Nguyễn Tất Thành 23.000 12.700 9.300 4.600 11.500 6.300 4.600 2.300 9.200 5.100 3.700 1.800
+1|493.0|Đường Trần Nguyên
+1|503.4|Hãn Đường Nguyễn Tất Hết ranh giới phường
+1|509.5|17 26.000 14.500 10.500 5.300 13.000 7.200 5.200 2.600 10.400 5.700 4.200 2.100
+1|515.5|Thành Thanh Miếu
+1|531.6|18 Đường Hùng Vương Cầu Tiên Dung 47.000 26.000 18.900 9.500 23.500 12.900 9.400 4.700 18.800 10.300 7.500 3.800
+1|539.1|Đường Tiên Dung
+1|547.5|19 Cầu Tiên Dung Đường Trần Phú 68.000 37.600 27.400 13.700 34.000 18.700 13.600 6.800 27.200 15.000 10.900 5.400
+1|572.4|51 Bảng giá đất phường Thanh Miếu
+2|31.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|39.5|STT Tên đường, phố
+2|46.8|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+2|62.6|20 Cầu Việt Trì Hết ngân hàng Agribank 6.000 3.500 2.500 1.300 3.000 1.700 1.200 600 2.400 1.300 1.000 500
+2|78.4|Gíáp ngân hàng Ngã ba giao với phố Nàng
+2|84.5|21 5.000 2.900 2.100 1.100 2.500 1.400 1.000 500 2.000 1.100 800 400
+2|89.5|Đường Chử Đồng Tử Agribank Nội
+2|105.9|Ngã ba giao với phố
+2|111.9|22 Đê Bồ Sao 5.000 2.900 2.100 1.100 2.500 1.400 1.000 500 2.000 1.100 800 400
+2|118.0|Nàng Nội
+2|135.8|23 Đường Lạc Long Quân Phố Hoa Long 7.000 4.100 2.900 1.500 3.500 1.900 1.400 700 2.800 1.500 1.100 600
+2|154.0|24 Đường Âu Cơ Phố Hoa Long Đường Hùng Vương 3.000 1.700 1.300 600 1.500 800 600 300 1.200 700 500 200
+2|167.9|Hết ranh giới phường
+2|173.8|25 Đường Hùng Vương 5.000 2.900 2.100 1.100 2.500 1.400 1.000 500 2.000 1.100 800 400
+2|180.1|Thanh Miếu
+2|195.2|26 Đường Thạch Khanh Đường Lạc Long Quân Đường Nguyễn Văn Cừ 11.000 5.800 4.200 2.100 5.500 3.000 2.200 1.100 4.400 2.400 1.800 900
+2|213.6|27 Đường Nguyễn Văn Cừ Đường Lạc Long Quân Cầu Văn Lang 6.000 3.500 2.500 1.300 3.000 1.700 1.200 600 2.400 1.300 1.000 500
+2|228.9|Đường Nguyến Tất
+2|234.8|28 Đường Lê Hữu Chỉnh Phố Đồi Cam 18.000 9.800 7.200 3.600 9.000 5.000 3.600 1.800 7.200 4.000 2.900 1.400
+2|241.0|Thành
+2|253.4|Đường Nguyễn Tất
+2|259.4|29 Đường Thanh Hà Đường Trần Nguyên Hãn 12.000 6.400 4.600 2.300 6.000 3.300 2.400 1.200 4.800 2.600 1.900 1.000
+2|265.5|Thành
+2|280.5|30 Phố Nhị Hà Đường Chử Đồng Tử Đường Quốc lộ 2 4.000 2.300 1.700 800 2.000 1.100 800 400 1.600 900 600 300
+2|298.2|31 Phố Nàng Nội Đường Chử Đồng Tử Đường Quốc lộ 2 5.000 2.900 2.100 1.100 2.500 1.400 1.000 500 2.000 1.100 800 400
+2|315.8|32 Phố Trần Nhật Duật Đường Chử Đồng Tử Phố Nàng Nội 4.000 2.300 1.700 800 2.000 1.100 800 400 1.600 900 600 300
+2|331.5|Hết Nhà văn hóa khu
+2|337.7|33 Phố Chùa Bi Đường Chử Đồng Tử 4.000 2.300 1.700 800 2.000 1.100 800 400 1.600 900 600 300
+2|343.7|Phong Châu
+2|360.0|Đường Hùng Vương
+2|372.1|34 Phố Hoa Long (Cây xăng của Công ty Đường Lạc Long Quân 16.000 8.700 6.300 3.200 8.000 4.400 3.200 1.600 6.400 3.500 2.600 1.300
+2|384.2|Licogi)
+2|401.7|35 Phố Kiến Thiết Đường Hùng Vương Đường sắt 7.000 4.100 2.900 1.500 3.500 1.900 1.400 700 2.800 1.500 1.100 600
+2|417.5|Đường Hùng Vương (cây Đường Hùng Vương (Số
+2|423.6|36 Phố Đồi Cam 15.000 8.100 5.900 2.900 7.500 4.100 3.000 1.500 6.000 3.300 2.400 1.200
+2|429.6|xăng Thanh Miếu) nhà 530)
+2|446.1|37 Phố Chàng Đông Đường Vũ Thê Lang Hết đường 21.000 11.600 8.400 4.200 10.500 5.800 4.200 2.100 8.400 4.600 3.400 1.700
+2|467.3|38 Phố Nguyễn Văn Dốc Đường Trần Nguyên Hãn Phố Đồi Cam 13.000 6.900 5.100 2.500 6.500 3.600 2.600 1.300 5.200 2.900 2.100 1.000
+2|486.0|Cổng trường mầm non
+2|492.1|39 Đường Trần Nguyên Hãn 16.000 8.700 6.300 3.200 8.000 4.400 3.200 1.600 6.400 3.500 2.600 1.300
+2|498.1|Họa My
+2|506.0|Phố Lý Tự Trọng
+2|512.9|Cổng trường mầm non Cổng sau Trường THPT
+2|518.9|40 13.000 6.900 5.100 2.500 6.500 3.600 2.600 1.300 5.200 2.900 2.100 1.000
+2|525.0|Họa My Việt Trì
+2|539.3|Đường Nguyễn Tất
+2|545.3|41 Phố Tố Hữu Phố Hồ Xuân Hương 30.000 16.200 11.800 5.900 15.000 8.300 6.000 3.000 12.000 6.600 4.800 2.400
+2|551.4|Thành
+2|572.4|52 Bảng giá đất phường Thanh Miếu
+3|31.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|39.5|STT Tên đường, phố
+3|46.8|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+3|60.6|Phố Lương Khánh Đường Nguyễn Tất
+3|66.6|42 Hết đường 16.000 8.700 6.300 3.200 8.000 4.400 3.200 1.600 6.400 3.500 2.600 1.300
+3|72.8|Thiện Thành
+3|84.9|Đường Nguyễn Tất
+3|90.9|43 Phố Hồ Xuân Hương Đường Hai Bà Trưng 38.000 20.800 15.200 7.600 19.000 10.500 7.600 3.800 15.200 8.400 6.100 3.000
+3|97.0|Thành
+3|110.6|Cây xăng Thọ Sơn (cửa
+3|116.6|44 Phố Long Châu Sa Đường Hai Bà Trưng 21.000 11.600 8.400 4.200 10.500 5.800 4.200 2.100 8.400 4.600 3.400 1.700
+3|122.7|hàng xăng dầu số 24)
+3|138.4|45 Phố Minh Lang Đường Hùng Vương Đường Tiên Dung 42.000 23.200 16.800 8.400 21.000 11.600 8.400 4.200 16.800 9.200 6.700 3.400
+3|155.2|46 Phố Tân Xương Đường Hùng Vương Đường Lạc Long Quân 16.000 8.700 6.300 3.200 8.000 4.400 3.200 1.600 6.400 3.500 2.600 1.300
+3|172.0|47 Phố Kim Ngọc Đường Hùng Vương Đè Thàng 11.000 6.100 4.400 2.200 5.500 3.000 2.200 1.100 4.400 2.400 1.800 900
+3|188.8|48 Phố Tiền Phong Đường Hùng Vương Đê mới 8.000 4.600 3.400 1.700 4.000 2.200 1.600 800 3.200 1.800 1.300 600
+3|203.6|Đường Hùng Vương
+3|209.6|49 Phố Tiên Sơn Trung tâm GDTX tỉnh 21.000 11.600 8.400 4.200 10.500 5.800 4.200 2.100 8.400 4.600 3.400 1.700
+3|215.7|(Siêu thị Việt Lâm)
+3|230.6|50 Đường Hùng Vương Công ty CMC 16.000 8.700 6.300 3.200 8.000 4.400 3.200 1.600 6.400 3.500 2.600 1.300
+3|238.8|Phố Bảo Hoa
+3|247.9|51 Công ty CMC Đường Lạc Long Quân 6.000 3.500 2.500 1.300 3.000 1.700 1.200 600 2.400 1.300 1.000 500
+3|265.2|52 Phố Tiên Phú Đường Hùng Vương Phố Tiên Sơn 16.000 8.700 6.300 3.200 8.000 4.400 3.200 1.600 6.400 3.500 2.600 1.300
+3|281.0|Ngã ba khu TĐC Đồng
+3|287.0|53 Đường Hùng Vương 26.000 14.500 10.500 5.300 13.000 7.200 5.200 2.600 10.400 5.700 4.200 2.100
+3|293.1|Ngược
+3|300.0|Phố Hoa Vương
+3|307.7|Giáp ngã ba khu TĐC
+3|313.7|54 Đường Lạc Long Quân 16.000 8.700 6.300 3.200 8.000 4.400 3.200 1.600 6.400 3.500 2.600 1.300
+3|319.8|Đồng Ngược
+3|336.0|55 Phố Đoàn Kết Đường Hùng Vương Đường Lạc Long Quân 38.000 20.800 15.200 7.600 19.000 10.500 7.600 3.800 15.200 8.400 6.100 3.000
+3|352.2|Đường Hùng Vương qua
+3|358.2|56 Phố Thành Công Đường Trần Phú 42.000 23.200 16.800 8.400 21.000 11.600 8.400 4.200 16.800 9.200 6.700 3.400
+3|364.3|chợ Trung tâm Việt Trì
+3|384.9|Đoạn từ dốc Đường Âu
+3|397.1|Cơ qua nhà ông Hiền,
+3|403.2|57 Đường Âu Cơ Phố Chàng Đông 6.000 3.500 2.500 1.300 3.000 1.700 1.200 600 2.400 1.300 1.000 500
+3|409.2|nhà văn hoá khu 4 (mới)
+3|421.3|đến phố Chàng Đông
+3|441.5|Đoạn từ nhà ông Quế
+3|453.6|khu 4 (cũ) đến nhà ông Nhà ông Cảnh và khu quy
+3|459.7|58 Nhà ông Quế khu 4 (cũ) 3.000 1.700 1.300 600 1.500 800 600 300 1.200 700 500 200
+3|465.7|Cảnh và khu Quy hoạch hoạch Đồng Hồ Dưới
+3|477.9|Đồng Hồ Dưới
+3|491.6|Đoạn từ dốc đường Âu
+3|503.8|59 Cơ đến nhà ông Mạnh Dốc đường Âu Cơ Nhà ông Mạnh khu 4 (cũ) 3.000 1.700 1.300 600 1.500 800 600 300 1.200 700 500 200
+3|515.9|khu 4 (cũ)
+3|529.8|Đoạn từ nhà ông Thành
+3|536.0|Nhà ông Sang giáp đê bao
+3|542.0|60 đến nhà ông Sang giáp Nhà ông Thành 3.000 1.700 1.300 600 1.500 800 600 300 1.200 700 500 200
+3|548.1|khu 5 (cũ)
+3|554.1|đê bao khu 5 (cũ)
+3|572.4|53 Bảng giá đất phường Thanh Miếu
+4|31.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|39.5|STT Tên đường, phố
+4|46.8|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+4|62.8|Đoạn từ Nhà văn hóa
+4|68.9|61 Nhà văn hóa Nhà bà Lâm 3.000 1.700 1.300 600 1.500 800 600 300 1.200 700 500 200
+4|74.9|đến nhà bà Lâm
+4|90.1|Đoạn từ chùa Bảo Ngạn
+4|96.2|62 Chùa Bảo Ngạn Nhà ông Vững 3.000 1.700 1.300 600 1.500 800 600 300 1.200 700 500 200
+4|102.2|đến nhà ông Vững
+4|117.2|Đoạn dốc Đường Âu Cơ
+4|129.3|từ nhà ông Bái qua nhà Nhà ông Bái qua nhà văn
+4|135.4|63 Nhà ông Tiến 4.000 2.000 1.500 700 2.000 1.100 800 400 1.600 900 600 300
+4|141.4|văn hóa khu 3 (mới) đến hóa khu 3 (mới)
+4|153.5|nhà ông Tiến
+4|167.7|Đoạn từ đường Âu Cơ
+4|179.8|64 đến hết đất trường mầm Đường Âu Cơ Hết đất trường mầm non 7.000 4.100 2.900 1.500 3.500 1.900 1.400 700 2.800 1.500 1.100 600
+4|192.0|non
+4|205.2|Đoạn từ hết khu đồng
+4|217.3|65 Vệ Lầy đến giáp phường Hết khu đồng Vệ Lầy Giáp phường Việt Trì 3.000 1.700 1.300 600 1.500 800 600 300 1.200 700 500 200
+4|229.4|Việt Trì
+4|243.6|Đoạn từ Cây xăng GO!
+4|249.7|Cây xăng của Công ty
+4|255.7|66 đi Cảng Việt Trì và khu Cầu Việt Trì 11.000 5.800 4.200 2.100 5.500 3.000 2.200 1.100 4.400 2.400 1.800 900
+4|261.8|Licogi
+4|267.8|vực Ao Dài
+4|281.5|Đoạn từ ngã 5 qua khu
+4|293.6|đấu giá phía sau trạm Ngã 5 qua khu đấu giá
+4|299.7|67 Cảng Hải Linh 11.000 5.800 4.200 2.100 5.500 3.000 2.200 1.100 4.400 2.400 1.800 900
+4|305.7|kiểm dịch đến cảng Hải phía sau trạm kiểm dịch
+4|317.9|Linh
+4|332.1|68 Đầu cầu Việt Trì Nhà số 09 ông Khai 4.000 2.000 1.600
+4|347.4|69 Số nhà 2C bà Hoa Nhâm Nhà số 09 ông Khai 4.000 2.000 1.600
+4|362.0|Đường phố Chùa Bi:
+4|368.1|Hết Nhà Văn Hóa khu
+4|374.1|70 Đoạn từ đường Chử 4.000 2.000 1.600
+4|380.3|Phong Châu
+4|386.3|Đồng Tử
+4|400.8|Ngõ 41, đường Chử Đồng Tử: Đoạn từ đường Chử
+4|412.9|71 Đồng Tử vào hết khu tập thể Công ty cổ phần cơ khí 4.000 2.000 1.600
+4|425.1|Giao Thông Phú Thọ
+4|439.2|Khu phố Phong Châu
+4|442.9|72 Đường bờ kè khu Phong Châu 4.000 2.000 1.600
+4|460.9|Số nhà 13, ngõ 55 Chử Ngã tư giao cắt với đường
+4|467.1|73 4.000 2.000 1.600
+4|473.1|Đồng Tử 22,5 m
+4|489.2|Đường 22,5 m đi qua
+4|495.2|74 Hết đường 4.000 2.000 1.600
+4|501.4|NVH khu Phong Châu
+4|520.5|Đường 22,5 m: Đoạn từ
+4|532.6|75 tiếp giáp Nhà Văn Hóa Hết đường (thửa 508) 4.000 2.000 1.600
+4|544.7|khu Phong Châu
+4|572.4|54 Bảng giá đất phường Thanh Miếu
+5|31.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+5|39.5|STT Tên đường, phố
+5|46.8|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+5|62.1|Đường 19 m: Đoạn từ Ngã tư giao cắt với đường
+5|68.1|76 4.000 2.000 1.600
+5|74.2|đường Nàng Nội 22,5 m
+5|88.9|Khu phố Phong Châu Đường 10 m: Đoạn từ
+5|95.0|77 Đường 22,5 m (thửa 508) 4.000 2.000 1.600
+5|101.1|đường Nàng Nội
+5|115.9|78 Các ngõ hẻm còn lại 2.000 1.000 800
+5|131.5|79 Đường bờ kè khu Bạch Hạc 4.000 2.000 1.600
+5|147.4|Ngõ từ đường Chử Đồng
+5|159.5|80 Tử (đường Bạch Hạc cũ) Nhà bà Thu 4.000 2.000 1.600
+5|171.7|nhà ông Hảo
+5|187.0|Ngõ từ nhà ông Hải
+5|192.9|81 Khu phố Bạch Hạc Nhà ông Hùng 4.000 2.000 1.600
+5|199.2|Hạnh
+5|214.3|Ngõ 101, đường Chử
+5|226.4|82 Đồng Tử: Đoạn từ nhà Nhà ông Hùng Nội 4.000 2.000 1.600
+5|238.5|ông Sơn Tần
+5|253.9|83 Các ngõ hẻm còn lại 3.000 1.500 1.200
+5|269.2|84 Đường bờ kè khu Đoàn Kết 3.000 1.500 1.200
+5|290.6|Ngõ 276, đường Chử
+5|302.7|85 Đồng Tử: Đoạn từ đường Đường bờ kè 5.000 2.500 2.000
+5|314.9|Chử Đồng Tử
+5|339.7|Các tuyến đường nội bộ của khu quy hoạch đất ở để
+5|346.2|86 5.000 2.500 2.000
+5|351.8|giao đất và đấu giá tổ 13, khu Đoàn Kết
+5|371.7|Khu phố Đoàn Kết
+5|376.8|Ngõ 296, đường Chử
+5|388.9|87 Đồng Tử: Đoạn từ đường Vào khu lò vôi cũ 4.000 2.000 1.600
+5|401.0|Chử Đồng Tử
+5|425.5|Ngõ 108, đường Chử
+5|431.5|88 Kè 4.000 2.000 1.600
+5|437.7|Đồng Tử: Nhà bà Hiền
+5|457.0|89 Tuyến đường còn lại khu giãn dân Đoàn Kết 3.000 1.500 1.200
+5|473.4|90 Các ngõ hẻm còn lại 3.000 1.500 1.200
+5|490.7|91 Phố Nàng Nội Hết nhà ông Thuần 4.000 2.000 1.600
+5|508.0|92 Tiếp giáp nhà ông Thuần Đường Chử Đồng Tử 4.000 2.000 1.600
+5|520.1|Khu vực Mộ Thượng Đường Nàng Nội qua
+5|529.1|93 Phố Nhị Hà 4.000 2.000 1.600
+5|535.1|xóm mới Mộ Thượng
+5|549.9|94 Các ngõ hẻm còn lại 3.000 1.500 1.200
+5|572.4|55 Bảng giá đất phường Thanh Miếu
+6|31.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+6|39.5|STT Tên đường, phố
+6|46.8|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+6|62.1|95 Trục phố Nhị Hà (Phố Nhị Hà cũ) 4.000 2.000 1.600
+6|77.5|Nhà bà Kỳ Thủy đi qua
+6|83.6|96 Nhà ông Quang 4.000 2.000 1.600
+6|89.6|sân kho
+6|106.1|97 Ngã ba Đình Lang Đài Nhà ông Vũ 4.000 2.000 1.600
+6|123.9|Nhà ông Dương Hồng
+6|130.0|98 Phố Nhị Hà 4.000 2.000 1.600
+6|136.0|Vũ qua ao làng
+6|143.3|Khu vực Lang Đài
+6|152.3|Đường nhà ông Vũ qua
+6|158.5|99 Đường nối QL2 4.000 2.000 1.600
+6|164.5|nhà ông Thức
+6|180.9|100 Phố Nhị Hà Số nhà 18 ông Hách 5.000 2.500 2.000
+6|196.6|Hết thửa đất số 654 (Khu
+6|202.8|101 Phố Nhị Hà 8.000 4.000 3.200
+6|208.8|Miếu Cũ)
+6|224.2|102 Các ngõ hẻm còn lại 3.000 1.500 1.200
+6|240.2|103 Đường Chử Đồng Tử Hết nhà ông Thắng Nhớ 5.000 2.500 2.000
+6|254.2|104 Chùa Hòa Quang Nhà ông Thắng Loan 4.000 2.000 1.600
+6|260.7|Khu Mộ Hạ
+6|268.3|105 Nhà ông Lưu Nhà máy LILAMA3 4.000 2.000 1.600
+6|281.8|106 Các ngõ còn lại 3.000 1.500 1.200
+6|298.4|107 Khu vực đấu giá và tái định cư 16.000 8.000 6.400
+6|319.5|108 Các tuyến đường quanh Nhà bà Hòa Nhà ông Dụ 15.000 7.500 6.000
+6|333.2|Hồ Hỗ Khống
+6|341.7|Các ngõ hẻm thuộc vị trí thu hồi dự án Hồ Hỗ
+6|348.2|109 5.000 2.500 2.000
+6|353.9|Khống khu 4, 5
+6|375.9|Lối rẽ ra đường Hùng
+6|388.1|110 Đoạn đường A3H3 Vương (đường đi cổng 14.000 7.000 5.600
+6|400.2|sau chợ Gát)
+6|420.9|Băng 2 - khu Việt Hưng (dãy 44 ô được quy hoạch
+6|427.3|111 13.000 6.500 5.200
+6|433.0|sau UBND phường Bến Gót cũ)
+6|454.2|Lối rẽ đường Hùng
+6|460.2|112 Khu phố Việt Hưng Chợ Gát 12.000 6.000 4.800
+6|466.3|Vương
+6|486.0|Đoạn đường đi chợ Gát rẽ ra đường sắt (tổ 2 phố
+6|492.5|113 7.000 3.500 2.800
+6|498.1|Việt Hưng)
+6|516.7|114 Đường bao quanh Tổ 5 Việt Hưng 7.000 3.500 2.800
+6|533.2|115 Nhà bà Đào ra đường Trần Nguyên Hãn 7.000 3.500 2.800
+6|549.6|116 Các ngõ hẻm còn lại 5.000 2.500 2.000
+6|572.4|56 Bảng giá đất phường Thanh Miếu
+7|31.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+7|39.5|STT Tên đường, phố
+7|46.8|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+7|62.4|117 Đoạn từ A2A3 Quốc lộ 2 cũ (cổng chùa Hoà Bình) 13.000 6.500 5.200
+7|78.1|Đoạn tiếp giáp QL2 cũ đi Xí nghiệp đường sắt
+7|84.5|118 7.000 3.500 2.800
+7|90.2|(Cổng đình làng Việt Trì)
+7|105.8|119 Nút A2 đi xã Sông Lô và các ngõ bao quanh 7.000 3.500 2.800
+7|112.7|Khu phố Hoà Bình 1 + 2
+7|122.2|Lối rẽ từ cổng Công ty quản lý đường sắt vào khu tái
+7|134.3|120 định cư dự án đê Tả Thao (trước cổng nhà ông 11.000 5.500 4.400
+7|146.5|Khoa) thuộc khu Hòa Bình 2
+7|163.0|121 Các ngõ hẻm còn lại 5.000 2.500 2.000
+7|179.9|122 Tiếp giáp A2A3 Cổng Công ty than 7.000 3.500 2.800
+7|194.5|Cổng đỏ (Tổ 18 Kiến
+7|200.5|123 Cổng Công ty đường sắt 7.000 3.500 2.800
+7|204.2|Khu phố Kiến Thiết Thiết)
+7|218.6|124 Ngõ bao quanh phố 5.000 2.500 2.000
+7|231.0|125 Các ngõ hẻm còn lại 4.000 2.000 1.600
+7|244.9|Đường Nguyễn Văn Cừ
+7|257.0|126 (đoạn từ Công an phường Trại Thanh Hà 6.000 3.000 2.400
+7|269.1|Bến Gót cũ)
+7|284.4|Đường Nguyễn Văn Cừ
+7|290.4|Hết ranh giới phường Bến
+7|296.5|127 (đoạn từ giáp Trại Thanh 6.000 3.000 2.400
+7|302.5|Gót cũ
+7|308.6|Hà)
+7|322.2|128 Băng 2 khu Ga Việt Trì 6.000 3.000 2.400
+7|334.5|129 Băng 2 khu Cảng Việt Trì 6.000 3.000 2.400
+7|349.1|Đường Thạch Khanh
+7|361.2|130 (đoạn từ đường Lạc Long Đường Nguyễn Văn Cừ 11.000 5.500 4.400
+7|373.3|Quân)
+7|388.3|131 Bưu điện ga Việt Trì đi Bến Gót 6.000 3.000 2.400
+7|397.3|Khu phố Hồng Hà 1 + 2
+7|404.3|132 Xí nghiệp Vật tư đường sắt đi bờ đê sông Hồng 11.000 5.500 4.400
+7|421.9|133 Đoạn đường ký túc xá PăngRim 11.000 5.500 4.400
+7|437.9|Trạm thực phẩm cũ (tổ
+7|443.9|134 Đường sông Thao 12.000 6.000 4.800
+7|450.0|22)
+7|463.0|Đường rẽ từ đường Lạc
+7|475.1|135 Long Quân vào 16 hộ tổ Nhà bà Thiệu 10.000 5.000 4.000
+7|487.2|21
+7|501.2|136 Băng 3 khu ga Việt Trì 6.000 3.000 2.400
+7|517.1|137 Các hộ tổ 24 (khu vực đầu cầu Việt Trì) 6.000 3.000 2.400
+7|533.0|138 Ngõ bao quanh phố 6.000 3.000 2.400
+7|549.3|139 Ngõ hẻm còn lại 5.000 2.500 2.000
+7|572.4|57 Bảng giá đất phường Thanh Miếu
+8|31.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+8|39.5|STT Tên đường, phố
+8|46.8|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+8|61.7|Ngõ 883 đường Hùng
+8|73.8|140 Vương (cổng trên chợ Hộ bà Xuân tổ 4B 13.000 6.500 5.200
+8|86.0|Gát từ hộ ông Chiến)
+8|100.4|Ngõ từ đường Hùng Vương vào Trung tâm hội nghị
+8|106.9|141 8.000 4.000 3.200
+8|112.5|tỉnh
+8|118.1|Ngõ 883 đường Hùng
+8|126.7|Ngõ từ đường Hùng Vương vào Công ty TNHH Chí
+8|130.3|142 Vương 10.000 5.000 4.000
+8|138.8|Hòa
+8|150.7|Ngõ từ đường Hùng Vương vào Doanh nghiệp Kim
+8|157.1|143 10.000 5.000 4.000
+8|162.8|Sơn
+8|175.1|Ngách từ đường Hùng Vương vào đến hộ ông Thành
+8|181.7|144 10.000 5.000 4.000
+8|187.3|tổ 7
+8|201.0|Các ngõ của đường Hai Ngõ từ hộ ông Văn tổ
+8|207.0|145 Hộ bà Tỵ tổ 26B 6.000 3.000 2.400
+8|213.1|Bà Trưng 26B
+8|226.9|146 Hộ bà Ngọc Hộ ông Khanh tổ 10 11.000 5.500 4.400
+8|242.1|147 Hộ ông Khanh Hộ bà Hới tổ 12 11.000 5.500 4.400
+8|257.4|148 Nhà bà Hới Hộ nhà bà Quý tổ 11B 11.000 5.500 4.400
+8|272.6|149 Khu vực Công ty xây Hộ bà Hới Hộ bà Hằng tổ 11A 13.000 6.500 5.200
+8|285.8|150 dựng số 22 Ngõ bà Lợi tổ 10 Hộ bà Hòe tổ 10 11.000 5.500 4.400
+8|303.1|151 Hộ ông Lý Hộ bà Hải tổ 10 11.000 5.500 4.400
+8|317.9|152 Ngõ sau Bệnh viện Xây dựng Việt Trì 10.000 5.000 4.000
+8|333.6|153 Ngõ hộ ông Trung Hộ ông Tường tổ 10 6.000 3.000 2.400
+8|348.3|154 Khu vực báo Phú Thọ Ngõ thuộc băng 1, 2, 3 tổ 11A 8.000 4.000 3.200
+8|362.0|155 cũ Ngõ hộ bà Hồng Hộ ông Diên tổ 11A 6.000 3.000 2.400
+8|378.3|Khu vực rạp Long Châu
+8|384.5|156 Hộ ông Hưng Hộ ông Quỳnh tổ 12 11.000 5.500 4.400
+8|390.5|Sa
+8|404.9|157 Khu vực giáp Trạm xá Hộ ông Bình Hộ ông Cần tổ 15 7.000 3.500 2.800
+8|418.1|158 Nhà máy Mì chính cũ Các ngõ hẻm còn lại 3.000 1.500 1.200
+8|434.8|159 Bà Loan Hộ ông Bổng tổ 8B 13.000 6.500 5.200
+8|448.8|160 Bà Lâm Hộ bà Xoan tổ 4A 11.000 5.500 4.400
+8|460.7|161 Khu vực đồi chợ Ông Chiến Hộ ông Hợi tổ 4A 11.000 5.500 4.400
+8|476.2|Ngõ sau chợ Gát (từ hộ
+8|482.2|162 Hộ ông Phước tổ 4B 6.000 3.000 2.400
+8|488.3|ông Hải)
+8|501.2|163 Ông Long Hộ ông Cường tổ 9B 10.000 5.000 4.000
+8|513.6|164 Khu hồ hóa chất Ông Lâm Hộ ông Mậu tổ 9A 10.000 5.000 4.000
+8|527.2|165 Các ngõ ven hồ Hóa chất tổ 8B 3.000 1.500 1.200
+8|540.2|Khu đội xe Xí nghiệp 4
+8|546.2|166 Nhà bà Thêu Hộ ông Dũng tổ 9B 7.000 3.500 2.800
+8|552.3|cũ
+8|572.4|58 Bảng giá đất phường Thanh Miếu
+9|31.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+9|39.5|STT Tên đường, phố
+9|46.8|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+9|62.6|167 Ngõ hộ ông Quỳnh Đường sắt tổ 2 7.000 3.500 2.800
+9|77.9|168 Khu đồi vật tư Ngõ hộ bà Trường tổ 2 Hộ ông Tố tổ 3 6.000 3.000 2.400
+9|93.8|169 Các ngõ hẻm còn lại 4.000 2.000 1.600
+9|109.6|170 Hộ ông Bài Hộ ông Toại đến tổ 19 10.000 5.000 4.000
+9|124.0|171 Khu phố Đoàn Kết (Khu Các ngõ thuộc băng 2 tổ 16, 22 7.000 3.500 2.800
+9|137.6|172 vực 221) Các ngõ thuộc băng 3 tổ 16, 22 6.000 3.000 2.400
+9|153.8|173 Các ngõ hẻm còn lại 4.000 2.000 1.600
+9|169.1|174 Hộ bà Thủy Hộ ông Chiến tổ 27B 10.000 5.000 4.000
+9|176.1|Khu đồi lắp máy
+9|183.5|175 Các ngõ băng 1, băng 2 đồi lắp máy tổ 28 7.000 3.500 2.800
+9|198.4|176 Các ngõ băng 1, băng 2 tổ 30 7.000 3.500 2.800
+9|205.9|Khu đồi A
+9|213.3|177 Các ngõ băng 1, băng 2 tổ 33 6.000 3.000 2.400
+9|228.2|178 Các ngõ băng 1, băng 2 tổ 34 7.000 3.500 2.800
+9|242.1|179 Khu đồi Chùa Các ngõ hẻm còn lại 6.000 3.000 2.400
+9|257.0|180 Khu vực mới quy hoạch thuộc tổ 27B 7.000 3.500 2.800
+9|271.0|Cổng Trung tâm Giáo Cổng sau Trường Tiểu
+9|277.0|181 16.000 8.000 6.400
+9|283.2|dục thường xuyên tỉnh học Tiên Cát
+9|298.2|Cổng sau Trường Tiểu
+9|304.3|182 Đường Tiên Dung 13.000 6.500 5.200
+9|310.3|học Tiên Cát
+9|327.0|Cổng Trung tâm Giáo
+9|339.1|183 Khu phố Thành Công dục thường xuyên qua Đường Tiên Dung 17.000 8.500 6.800
+9|351.2|Đè Thàng
+9|366.7|Cổng Trung tâm Giáo Ngã 3 tổ 38, các hộ còn
+9|372.8|184 8.000 4.000 3.200
+9|378.8|dục thường xuyên lại tổ 39
+9|393.0|185 Các tuyến đường chính khu Thành Công 7.000 3.500 2.800
+9|408.8|186 Các ngõ hẻm còn lại 6.000 3.000 2.400
+9|424.5|Phố Tiên Sơn qua nhà Đường Tiên Dung (Ngõ
+9|430.5|187 8.000 4.000 3.200
+9|436.6|thờ họ Lưu 345)
+9|450.9|Ngã 3 nhà thờ họ Lưu
+9|455.4|188 Khu phố Tiên Sơn Đường Tiên Dung 8.000 4.000 3.200
+9|463.0|qua hội trường khu
+9|475.8|189 Các tuyến đường chính khu Tiên Sơn 7.000 3.500 2.800
+9|488.2|190 Các ngõ hẻm còn lại 6.000 3.000 2.400
+9|502.9|191 Khu tập thể Vật liệu chất đốt cũ 8.000 4.000 3.200
+9|519.6|Phố Đoàn Kết qua nhà Tiếp giáp khu tái định cư
+9|525.2|192 Khu phố Đoàn Kết 8.000 4.000 3.200
+9|531.8|thờ họ Giáo tổ 17
+9|547.5|193 Đường giáp siêu thị Vincom 26.000 13.000 10.400
+9|572.4|59 Bảng giá đất phường Thanh Miếu
+10|31.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+10|39.5|STT Tên đường, phố
+10|46.8|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+10|63.0|Ngã 3 đi dọc bờ tường
+10|69.0|194 Phố Đoàn Kết 8.000 4.000 3.200
+10|75.2|bột giặt VIMEX
+10|91.7|195 Khu tái định cư tổ 17 Đường Lạc Long Quân 8.000 4.000 3.200
+10|101.3|Khu phố Đoàn Kết
+10|107.7|196 Các tuyến đường chính khu Đoàn Kết 9.000 4.500 3.600
+10|124.1|197 Các ngõ hẻm còn lại trong đê 8.000 4.000 3.200
+10|140.6|198 Các ngõ hẻm còn lại ngoài đê 6.000 3.000 2.400
+10|155.9|199 Các hộ còn lại tổ 18A 8.000 4.000 3.200
+10|170.3|200 Các đường chính khu Minh Hà 1 7.000 3.500 2.800
+10|184.7|201 Các ngõ còn lại (thuộc băng 2) 6.000 3.000 2.400
+10|197.1|Khu phố Minh Hà 1
+10|201.0|Các ngõ còn lại (thuộc
+10|213.1|băng 2) Từ thửa đất số Thửa đất số 290 ông
+10|219.2|202 11.000 5.500 4.400
+10|225.2|184 ông Nguyễn Thành Nguyễn Văn Hiếu
+10|237.3|Trung
+10|254.0|203 Các đường khu Mai Sơn II 8.000 4.000 3.200
+10|269.8|Các đường khu Mai Sơn
+10|275.8|Thửa đất số 199-1 bà
+10|282.0|204 II từ thửa đất số 239 bà 11.000 5.500 4.400
+10|288.0|Xuyến
+10|294.1|Tú Anh
+10|308.7|Khu phố Mai Sơn II và Âu Cơ: Các ngõ hẻm còn lại
+10|320.9|Khu phố Mai Sơn II Từ thửa đất số 41 bà Nga đến thửa đất số 18 ông
+10|333.0|205 Lập; Từ thửa đất số 176 bà Chung đến thửa đất số 10.000 5.000 4.000
+10|345.1|141 ông Dũng; Từ thửa đất số 272 ông Tuý - thửa
+10|357.2|đất số 273 ông Khánh
+10|373.9|206 Các tuyến đường chính khu Mai Sơn II 11.000 5.500 4.400
+10|390.3|207 Các ngõ hẻm còn lại 6.000 3.000 2.400
+10|409.8|Nhà ông Tân song song
+10|415.8|208 Nhà bà Tình Lan 11.000 5.500 4.400
+10|421.9|với đường sắt
+10|442.9|209 Khu tái định cư Đồng Đầm 8.000 4.000 3.200
+10|462.4|Nhà ông Lợi song song
+10|468.5|210 Nhà ông Thiềm 6.000 3.000 2.400
+10|474.5|với đường sắt
+10|478.6|Khu phố Hồng Hà
+10|489.7|Nhà bà Lan Tình qua hội trường khu ra đường Lạc
+10|496.3|211 6.000 3.000 2.400
+10|501.8|Long Quân
+10|517.7|212 Các tuyến đường chính khu Hồng Hà 7.000 3.500 2.800
+10|534.2|213 Các ngõ hẻm còn lại trong đê 5.000 2.500 2.000
+10|550.6|214 Các ngõ hẻm còn lại ngoài đê 5.000 2.500 2.000
+10|572.4|60 Bảng giá đất phường Thanh Miếu
+11|31.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+11|39.5|STT Tên đường, phố
+11|46.8|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+11|63.0|Ngã 3 tổ 7 và tổ 10A +
+11|69.0|215 Phố Tân Xương 8.000 4.000 3.200
+11|75.2|10B
+11|91.9|216 Phố Tân Xương vào tổ 8B 8.000 4.000 3.200
+11|103.9|Khu phố Sông Thao
+11|109.5|217 Các tuyến đường chính khu Sông Thao 7.000 3.500 2.800
+11|127.1|218 Các ngõ hẻm còn lại trong đê 6.000 3.000 2.400
+11|144.8|219 Các ngõ hẻm còn lại ngoài đê 5.000 2.500 2.000
+11|161.2|220 Siêu thị Việt Lâm Ngã 3 tiếp giáp tổ 36 10.000 5.000 4.000
+11|175.1|221 Các tuyến đường chính khu Thi Đua 11.000 5.500 4.400
+11|182.3|Khu phố Thi Đua
+11|189.6|222 Khu đấu giá đất ở và chợ Tiên Cát 21.000 10.500 8.400
+11|204.0|223 Các ngõ hẻm còn lại 5.000 2.500 2.000
+11|218.8|224 Đường Hùng Vương Đè Moi 8.000 4.000 3.200
+11|233.2|Đường Hùng Vương qua
+11|239.2|225 Đè Thàng 11.000 5.500 4.400
+11|245.4|trường tiểu học Tiên Cát
+11|260.2|Các ngõ hẻm còn lại (Từ thửa đất số 161 ông Hải
+11|272.4|226 đến thửa đất số 59-1 bà Luyến; Từ thửa đất số 133 10.000 5.000 4.000
+11|281.7|Khu phố Tiền Phong ông Tạo đến thửa đất số 64 ông Tâm)
+11|301.9|Ngã ba giáp cổng trường Xuống khu đô thị nhà ở
+11|307.9|227 9.000 4.500 3.600
+11|314.0|THCS Tiên Cát Tiên Cát
+11|329.7|228 Các tuyến đường chính khu Tiền Phong 11.000 5.500 4.400
+11|345.0|229 Các ngõ còn lại 5.000 2.500 2.000
+11|359.4|Đường Tiên Dung (Ngõ
+11|365.5|230 Phố Minh Lang 8.000 4.000 3.200
+11|371.5|67)
+11|386.7|Các đường quy hoạch (UBKH - Thanh tra Nhà
+11|393.3|231 11.000 5.500 4.400
+11|398.9|nước)
+11|409.1|Khu phố Thọ Mai
+11|415.5|Nhà Thi Đấu (Khu quy
+11|421.6|232 Đường Tiên Dung 38.000 19.000 15.200
+11|427.6|hoạch Hóc Vực)
+11|441.7|233 Các tuyến đường chính khu Thọ Mai 11.000 5.500 4.400
+11|457.6|234 Các ngõ hẻm còn lại 5.000 2.500 2.000
+11|471.7|235 Khu vực trong đê thuộc tổ 3 và tổ 5 6.000 3.000 2.400
+11|484.1|236 Các tuyến đường chính khu Gát 7.000 3.500 2.800
+11|492.8|Khu phố Gát
+11|496.9|237 Các ngõ hẻm còn lại (tổ 1 + tổ 2) trong đê 6.000 3.000 2.400
+11|511.9|238 Các ngõ hẻm còn lại (tổ 1 + tổ 2) ngoài đê 6.000 3.000 2.400
+11|527.3|Cổng trường Chính trị
+11|533.4|239 Khu quy hoạch tổ 24B 11.000 5.500 4.400
+11|539.4|Khu phố Mai Sơn 1 Tỉnh
+11|553.1|240 Các tuyến đường chính khu Mai Sơn 1 11.000 5.500 4.400
+11|572.4|61 Bảng giá đất phường Thanh Miếu
+12|31.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+12|39.5|STT Tên đường, phố
+12|46.8|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+12|61.8|Ngã 3 đường rẽ vào nhà
+12|67.8|241 Đường Tiên Dung 30.000 15.000 12.000
+12|74.0|văn hóa khu
+12|83.9|Khu phố Mai Sơn 1
+12|89.0|242 Các đường còn lại khu quy hoạch tổ 24B 16.000 8.000 6.400
+12|105.7|243 Các ngõ hẻm còn lại 6.000 3.000 2.400
+12|122.7|Cổng Công ty CMC ven
+12|128.7|244 Đường Lạc Long Quân 6.000 3.000 2.400
+12|134.8|tường rào Cty CMC
+12|151.5|Tiếp giáp đường vào Hết sân văn hoá thể thao
+12|157.5|245 6.000 3.000 2.400
+12|163.6|cổng Cty CMC của khu (nhà ông Hội)
+12|180.7|246 Khu Tổ 13 7.000 3.500 2.800
+12|199.5|247 Khu phố Anh Dũng Tổ 14B Đường Lạc Long Quân 6.000 3.000 2.400
+12|217.4|248 Các đường còn lại của tổ 14B 6.000 3.000 2.400
+12|234.9|Tiếp giáp tổ 14 khu Anh
+12|241.0|249 Đường Hùng Vương 6.000 3.000 2.400
+12|247.0|Dũng
+12|263.7|250 Các tuyến đường chính khu Anh Dũng 7.000 3.500 2.800
+12|282.1|251 Các ngõ hẻm còn lại 6.000 3.000 2.400
+12|300.0|Phố Minh Lang theo
+12|312.1|252 tường rào UBND thành Đường Tiên Dung 7.000 3.500 2.800
+12|324.2|Khu phố Âu Cơ phố ra
+12|340.4|253 Các tuyến đường chính khu Âu Cơ 7.000 3.500 2.800
+12|355.1|254 Các ngõ hẻm còn lại 6.000 3.000 2.400
+12|370.1|255 Đường Tiên Dung Đường sắt 45.000 22.500 18.000
+12|386.3|256 Khu phố Tiên Phú Các đường chính khu Tiên Phú 7.000 3.500 2.800
+12|403.2|257 Các ngõ hẻm còn lại 6.000 3.000 2.400
+12|420.5|258 Đường Hùng Vương Hết nhà ông Dũng Phúc 8.000 4.000 3.200
+12|436.8|259 Khu phố Minh Hà 2 Các đường chính khu Minh Hà 2 7.000 3.500 2.800
+12|453.6|260 Các đường còn lại 6.000 3.000 2.400
+12|474.0|Đoạn từ dốc Đường Âu
+12|486.1|Cơ đến nhà văn hóa khu
+12|498.2|8 (cũ); Đất hai bên
+12|510.4|261 đường liên thôn thuộc 6.000 3.000 2.400
+12|522.5|khu 4 mới - đoạn từ Nhà
+12|534.6|văn hóa đến nhà ông
+12|546.8|Hữu Khu 8 (cũ)
+12|572.4|62 Bảng giá đất phường Thanh Miếu
+13|31.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+13|39.5|STT Tên đường, phố
+13|46.8|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+13|62.2|Hải quan Việt Trì dọc
+13|68.3|262 Chợ Trung tâm 16.000 8.000 6.400
+13|74.3|đường sắt
+13|90.4|Phố Tân Xương (từ đường
+13|96.5|Đường Hùng Vương qua
+13|102.5|Hùng Vương qua cổng
+13|108.7|263 cổng Công ty Bia Hồng 16.000 8.000 6.400
+13|114.7|Công ty Bia Hồng Hà ra
+13|120.8|Hà ra đường Sông Thao
+13|126.8|đường Sông Thao)
+13|142.0|Đường Hùng Vương đi qua đường sắt vào cổng Nhà
+13|148.5|264 14.000 7.000 5.600
+13|154.1|máy Xay cũ
+13|171.5|265 Đường Hùng Vương Công ty CMC 16.000 8.000 6.400
+13|189.7|Trạm gác ghi - Phố Anh
+13|194.5|Các tuyến đường lớn
+13|201.8|266 Dũng song song với Nhà ông Dũng Phúc 11.000 5.500 4.400
+13|213.9|đường sắt
+13|229.6|Ngã ba khu TĐC Đồng
+13|235.6|267 Đường Hùng Vương 26.000 13.000 10.400
+13|241.8|Ngược
+13|256.5|Giáp ngã ba khu TĐC
+13|262.5|268 Đường Lạc Long Quân 16.000 8.000 6.400
+13|268.6|Đồng Ngược
+13|284.6|269 Trường Chính trị Đường Tiên Dung 11.000 5.500 4.400
+13|301.4|270 Các tuyến đường còn lại khu TĐC Đồng Ngược 21.000 10.500 8.400
+13|316.5|Khu đấu giá băng 2 đường Hai Bà Trưng phường
+13|323.0|271 47.000 23.500 18.800
+13|328.7|Tiên Cát
+13|342.1|Đất dân cư cũ đồng Vệ
+13|348.2|272 5.000 2.500 2.000
+13|354.2|Lầy
+13|368.4|273 Hai Bên Kênh tiêu Đường Âu Cơ Hết đất trường mầm non 7.000 3.500 2.800
+13|380.5|Đông Nam trừ khu đấu
+13|391.1|274 giá Đồng Vệ Lầy) Hết khu đồng Vệ Lầy Giáp xã Trưng Vương 3.000 1.500 1.200
+13|407.5|Cây xăng Big C đi Cảng
+13|419.7|275 Việt Trì và khu vực Ao 11.000 5.500 4.400
+13|431.8|Dài
+13|444.7|Đất khu dân cư còn lại
+13|456.9|276 thuộc các tổ khu 1, 2, 3, 2.000 1.000 800
+13|469.0|4
+13|485.7|Nhà ông Cảnh và khu quy
+13|491.6|277 Nhà ông Quế khu 4 (cũ) 3.000 1.500 1.200
+13|497.8|hoạch Đồng Hồ Dưới
+13|510.5|Đất hai bên đường liên
+13|521.0|278 thôn Dốc đường Âu Cơ Nhà ông Mạnh khu 4 (cũ) 3.000 1.500 1.200
+13|540.3|Nhà ông Sang giáp đê bao
+13|546.3|279 Nhà ông Thành 3.000 1.500 1.200
+13|552.4|khu 5 (cũ)
+13|572.4|63 Bảng giá đất phường Thanh Miếu
+14|31.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+14|39.5|STT Tên đường, phố
+14|46.8|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+14|61.0|Khu 6 (nay thuộc khu 2
+14|67.0|280 Khu 4 3.000 1.500 1.200
+14|73.1|Đất hai bên đường liên mới)
+14|87.1|281 thôn Khu 1 Khu 3 mới 3.000 1.500 1.200
+14|102.3|282 Hộ bà Cần Chợ (đầu đê) 3.000 1.500 1.200
+14|117.8|Tiếp giáp đường Trần
+14|123.8|Đường Nguyễn Tất Thành
+14|129.9|283 Nguyên Hãn qua UBND 3.000 1.500 1.200
+14|135.9|(thuộc khu 6 + 9)
+14|142.0|phường Thanh Miếu
+14|157.1|Tiếp giáp đường Nguyễn
+14|163.3|Nhà ông Quy qua trạm y
+14|169.3|284 Tất Thành (phía khu dân 4.000 2.000 1.600
+14|175.4|tế
+14|181.4|cư)
+14|195.1|Tiếp giáp đường Lý Tự
+14|201.2|Đường Hùng Vương (từ
+14|207.2|285 Trọng (nhà Cường Hoa) 11.000 5.500 4.400
+14|213.3|nhà Công Khanh)
+14|219.3|thuộc khu 1
+14|239.1|Tiếp giáp công ty Toyota
+14|251.2|286 qua nhà ông Vân đi Đường Trần Nguyên Hãn 10.000 5.000 4.000
+14|263.4|đường Trần Nguyên Hãn
+14|280.9|Các tuyến đường khác Cây xăng khu 10 qua
+14|293.0|287 trong khu dân cư trường lái (cũ) nhà ông Nhà ông Hoan 10.000 5.000 4.000
+14|307.9|Vân
+14|323.0|Tiếp giáp đường Nguyễn
+14|335.1|288 Tất Thành qua nhà ông Ngã ba nhà Linh Liên 10.000 5.000 4.000
+14|347.3|Khanh
+14|365.5|Các đường vòng quanh phố thuộc băng 1, trục chính
+14|372.0|289 10.000 5.000 4.000
+14|377.6|của các khu dân cư
+14|398.4|Các ngõ hẻm còn lại khu dân cư 12, 13, 14 giáp xã
+14|404.9|290 5.000 2.500 2.000
+14|410.5|Sông Lô và xã Trưng Vương
+14|431.9|291 Các ngõ hẻm khu 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 5.000 2.500 2.000
+14|454.2|292 Đầu ngõ nhà bà Lan Đường Vũ Thê lang 5.000 2.500 2.000
+14|473.4|293 Đường bãi X1 13.000 6.500 5.200
+14|495.7|Đường vòng quanh ao
+14|507.8|294 xanh (trừ các vị trí thuộc 13.000 6.500 5.200
+14|520.0|dự án Đồng Trước)
+14|539.8|Các tuyến đường khu
+14|545.8|295 16.000 8.000 6.400
+14|551.9|Đồi Vũ
+14|572.4|64 Bảng giá đất phường Thanh Miếu
+15|31.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+15|39.5|STT Tên đường, phố
+15|46.8|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+15|62.2|Đoạn từ đường Trần
+15|74.3|Nguyên Hãn qua cổng Đường Trần Nguyên Hãn
+15|80.3|296 Nhà bà Nhung Ngọ 16.000 8.000 6.400
+15|86.5|chùa đến nhà bà Nhung qua cổng chùa
+15|98.6|Ngọ
+15|112.4|Đường vòng quanh khu
+15|118.4|297 16.000 8.000 6.400
+15|124.5|hồ sinh thái
+15|137.1|Các tuyến đường khu
+15|143.1|298 16.000 8.000 6.400
+15|149.2|Đồng Rau
+15|161.8|Các tuyến đường khu
+15|167.8|299 16.000 8.000 6.400
+15|173.9|Ao Làng
+15|186.3|Các tuyến đường thuộc
+15|198.4|300 khu Quy hoạch đấu giá 16.000 8.000 6.400
+15|210.6|khu 13
+15|228.3|Các tuyến đường khu
+15|234.3|301 15.000 7.500 6.000
+15|240.4|đấu giá Đồng Lồ
+15|262.6|Các tuyến đường 11,5 m
+15|274.8|thuộc quy hoạch chia lô
+15|286.9|302 đất ở Đồng Vũ, quy 15.000 7.500 6.000
+15|299.0|hoạch chia lô đất ở khu
+15|311.1|14
+15|334.2|Các tuyến đường khu
+15|339.8|Các tuyến đường 13,5 m khu đấu giá hạ tầng hai bên
+15|346.3|303 đấu giá hạ tầng hai bên 16.000 8.000 6.400
+15|351.9|đường Vũ Thê Lang
+15|358.4|đường Vũ Thê Lang
+15|385.2|Đường khu dân cư cũ
+15|390.8|Các tuyến đường 27 m khu đấu giá hạ tầng hai bên
+15|397.3|thuộc khu đấu giá hạ
+15|402.9|304 đường Vũ Thê Lang (từ tiếp giáp đường Vũ Thê 21.000 10.500 8.400
+15|409.5|tầng hai bên đường Vũ
+15|415.1|Lang đến đường Ngọc Hoa mới) (Phố Chàng Đông)
+15|421.6|Thê Lang
+15|446.3|Các tuyến đường khu
+15|452.3|305 16.000 8.000 6.400
+15|458.4|Quy hoạch Đè Lót
+15|478.7|Các tuyến đường quanh
+15|484.7|306 8.000 4.000 3.200
+15|490.8|Hồ Đồng Thống
+15|511.4|Khu Quy hoạch đấu giá
+15|517.4|307 16.000 8.000 6.400
+15|523.6|khu 13
+15|544.4|308 Khu đấu giá Đồng Lồ 15.000 7.500 6.000
+15|572.4|65 Bảng giá đất phường Thanh Miếu
+16|31.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+16|39.5|STT Tên đường, phố
+16|46.8|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+16|62.9|Khu quy hoạch chia lô
+16|75.0|đất ở Đồng Vũ, quy
+16|80.6|309 Đường 11,5 m 15.000 7.500 6.000
+16|87.2|hoạch chia lô đất ở khu
+16|99.3|14
+16|115.9|Khu đấu giá ven Ao
+16|121.9|310 8.000 4.000 3.200
+16|128.0|Thành đội
+16|144.4|Khu vực đồng Ghẽ
+16|156.5|311 thuộc phường Thọ Sơn 17.000 8.500 6.800
+16|168.7|và phường Thanh Miếu
+16|183.4|Khu vực đấu giá Ao
+16|189.6|312 17.000 8.500 6.800
+16|195.6|Thành Đội
+16|210.2|313 Khu vực đấu giá Long Tuyến đường rộng 18,5 m; 16,5 m 17.000 8.500 6.800
+16|224.7|314 Châu Sa Tuyến đường rộng 11,5 m 13.000 6.500 5.200
+16|242.8|Khu đấu giá băng 2
+16|249.0|315 47.000 23.500 18.800
+16|255.0|đường Hai Bà Trưng
+16|269.1|316 Đường 22,5 m 4.000 2.000 1.600
+16|278.2|Khu tái định cư cầu Việt
+16|284.4|317 Đường 19 m 4.000 2.000 1.600
+16|290.4|Trì mới
+16|299.6|318 Đường 10 m 4.000 2.000 1.600
+16|314.9|319 Đường 11,5 m 12.000 6.000 4.800
+16|330.1|320 Đường dưới 11,5 m 8.000 4.000 3.200
+16|345.3|321 Đường khu Đồi Măng Ô đấu giá số B1 (thửa 220, tờ BĐ 14) 18.000 9.000 7.200
+16|360.6|322 Ô đấu giá số B3 (thửa 222, tờ BĐ 22) 16.000 8.000 6.400
+16|375.8|323 Khu dân cư cũ 7.000 3.500 2.800
+16|391.3|324 Khu đấu giá Đồi Măng Đường 22,5 m 16.000 8.000 6.400
+16|408.5|325 Khu tái định cư giai Băng mặt đường (băng 1) 5.000 2.500 2.000
+16|423.7|đoạn 1 Bạch Hạc
+16|426.9|326 Các băng còn lại 3.000 1.500 1.200
+16|448.8|Khu đấu giá hạ tầng hai
+16|454.8|327 16.000 8.000 6.400
+16|460.9|bên đường Vũ Thê Lang
+16|479.9|Đường khu dân cư cũ
+16|492.0|thuộc khu đấu giá hạ
+16|498.0|328 8.000 4.000 3.200
+16|504.1|tầng hai bên đường Vũ
+16|516.2|Thê Lang
+16|534.3|Tuyến đường khu Quy
+16|540.3|329 16.000 8.000 6.400
+16|546.4|hoạch Đè Lót
+16|572.4|66 Bảng giá đất phường Thanh Miếu
+17|31.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+17|39.5|STT Tên đường, phố
+17|46.8|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+17|61.8|Khu đấu giá đồng Đè
+17|67.8|330 16.000 8.000 6.400
+17|74.0|Chảy
+17|88.0|Khu đấu giá Đồng Đè
+17|94.1|331 18.000 9.000 7.200
+17|100.1|Lót
+17|113.5|Khu TĐC Quy hoạch
+17|119.5|332 7.000 3.500 2.800
+17|125.6|Đồng Đầu Đình (khu 2)
+17|139.6|333 Khu Quy hoạch đồng Băng 1 16.000 8.000 6.400
+17|153.9|334 Song Băng 2 8.000 4.000 3.200
+17|171.1|Khu Quy hoạch Đồng
+17|177.1|335 8.000 4.000 3.200
+17|183.2|Đầm
+17|196.9|Vị trí tiếp giáp kênh tiêu Đông Nam và mặt đường
+17|203.5|336 Khu đấu giá đồng Vệ 13.000 6.500 5.200
+17|209.0|Ngọc Hoa (theo quy hoạch)
+17|216.4|Lầy
+17|224.4|337 Các vị trí còn lại 9.000 4.500 3.600
+17|240.4|Khu Quy hoạch đồng
+17|246.6|338 11.000 5.500 4.400
+17|252.6|Cửa Đình (khu 3)
+17|269.0|Các tuyến đường khác
+17|281.1|339 chưa có tên trong bảng 2.000 1.000 800
+17|293.2|giá
+17|572.4|67 Bảng giá đất phường Thanh Miếu

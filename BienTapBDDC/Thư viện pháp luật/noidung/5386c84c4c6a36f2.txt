@@ -1,0 +1,1224 @@
+1|31.7|Phụ lục số 111
+1|46.7|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ LƯƠNG SƠN
+1|60.9|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|74.3|ĐVT: 1.000 đồng/m²
+1|87.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|94.3|STT Tên đường, phố
+1|101.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|114.4|Km 37 + 650 (Nhà máy
+1|120.7|1 Đường Quốc lộ 6 Km 39 + 380 (Cầu Ké) 19.850 15.880 11.910 9.500 3.800 2.800 8.300 3.300 2.500
+1|127.6|thức ăn gia súc CP)
+1|140.5|2 Km 39 + 380 (Cầu Ké) Km 40+560 (cầu Đồng Bái) 25.200 16.800 11.160 12.200 10.800 6.800 10.700 9.600 6.000
+1|153.8|Km 41+680 (Đường La
+1|160.2|3 Km 40+560 (cầu Đồng Bái) 28.800 21.720 14.640 13.600 12.200 10.800 11.900 10.700 9.600
+1|167.0|Văn Cầu tiểu khu 6)
+1|180.1|Km 42+560 (đường đi cầu
+1|186.6|Km 41+680 (Đường La
+1|193.1|4 Đồng Chúi rẽ sang xã Tân 25.200 16.800 11.160 12.200 10.800 6.800 10.700 9.600 6.000
+1|199.8|Văn Cầu tiểu khu 6)
+1|206.5|Vinh cũ)
+1|219.1|Đường Trần Phú Km 42+560 (đường đi cầu
+1|226.1|Km 44+600 (hộ ông Trịnh
+1|232.3|5 (Quốc lộ 6) Đồng Chúi rẽ sang xã Tân 21.120 15.120 9.000 10.800 6.800 5.400 9.600 6.000 4.800
+1|239.3|Phương Hải xóm Dốc Phấn)
+1|246.0|Vinh cũ)
+1|259.1|Km 51+900 đỉnh Dốc Kẽm
+1|272.3|Hết địa phận Lâm Sơn (cũ)
+1|278.8|Km 44+600 (hộ ộng Trịnh
+1|285.3|6 (từ thửa 186, tờ bản đồ 144 - 17.600 12.320 10.270 10.100 5.400 4.500 8.900 4.700 3.900
+1|292.0|Phương Hải xóm Dốc Phấn)
+1|298.7|E đến thửa 87 tờ bản đồ
+1|311.9|118 - B)
+1|324.9|Hết làng giáo viên Trường
+1|338.1|Nhà Vòm (Kho thuốc sốt Đại học Lâm nghiệp (tiếp
+1|344.6|7 14.400 11.520 8.640 6.900 2.800 2.100 6.000 2.400 1.800
+1|351.3|rét) thôn Cố Thổ giáp với thị trấn Xuân Mai
+1|364.5|cũ)
+1|370.5|Đường Hồ Chí Minh
+1|377.6|Hết địa phận thôn Suối Sếu
+1|383.7|(QL 21) Giáp với trục Đường Hồ
+1|390.8|B giáp địa phận xã Thủy
+1|397.2|Chí Minh (quốc lộ 21A) từ
+1|403.7|8 Xuân Tiên (cũ), xã Nam 14.400 11.520 8.640 6.900 3.200 3.000 6.000 2.800 2.600
+1|410.5|thửa đất hộ ông Hiệp Thuần
+1|417.2|Phương Tiến (cũ), xã Tân
+1|423.7|(Thửa 18, tờ bản đồ số 37)
+1|430.4|Tiến (cũ)
+1|443.4|Các thửa đất tiếp giáp với Hết địa bàn thôn Đồng
+1|450.0|Đường kết nối thị
+1|456.6|Đường kết nối thị trấn Quýt, xã Hòa Sơn (cũ) tiếp
+1|463.0|9 trấn Lương Sơn - 5.760 4.920 2.930 2.800 2.100 2.000 2.400 1.800 1.700
+1|469.8|Lương Sơn - Xuân Mai qua giáp với tiểu khu Liên Sơn,
+1|476.4|Xuân Mai
+1|483.0|xã Hòa Sơn (cũ) thị trấn Lương Sơn (cũ)
+1|496.0|Hết địa phận xã Cao Sơn Hết địa phận xã Cao Sơn
+1|502.4|10 Đường liên kết vùng 5.760 4.100 2.440 2.800 1.500 600 2.400 1.300 1.000
+1|509.2|(cũ) giáp Phường Kỳ Sơn (cũ), giáp xã Nật Sơn
+1|528.8|Thị trấn Lương Sơn - Ngầm nhà máy xi măng
+1|535.3|11 Đường Tô Vĩnh Diện 10.560 6.360 4.320 5.400 2.800 2.500 4.800 2.400 2.200
+1|542.0|Thành Lập (ĐH.01) Vinaconex Lương Sơn
+1|571.6|468 Bảng giá đất xã Lương Sơn
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.4|STT Tên đường, phố
+2|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|57.3|Hết thửa đất số 163, tờ bản
+2|70.5|Ngầm nhà máy xi măng đồ: 145-C - III của hộ ông
+2|77.0|12 7.680 6.150 3.840 4.600 3.700 3.000 4.000 3.200 2.600
+2|83.8|Vinaconex Lương Sơn Cấn Bá Thanh tại xóm
+2|97.0|Nước Vải
+2|109.4|Thị trấn Lương Sơn - Hết thửa đất số 163, tờ bản
+2|122.6|Thành Lập (ĐH.01) đồ: 145-C - III của hộ ông
+2|129.6|13 Hết Nhà văn hóa xóm Rụt 6.150 4.620 3.080 3.700 3.000 2.500 3.200 2.600 2.200
+2|136.3|Cấn Bá Thanh tại xóm
+2|149.5|Nước Vải
+2|169.0|14 Hết Nhà văn hóa xóm Rụt Hết địa phận xã Tân Vinh cũ 5.000 3.850 2.310 3.000 2.500 2.100 2.600 2.200 1.800
+2|188.8|Hết mốc địa giới hành
+2|202.0|chính xã Tân Vinh và xã
+2|208.5|15 Ngầm Rổng Dài, xóm Vé 7.680 6.150 3.840 4.600 3.700 3.000 4.000 3.200 2.600
+2|215.2|Cao Sơn cũ tại thửa đất số
+2|227.8|Đường Tân Vinh - 39, tờ bản đồ: 168-đ-III
+2|241.0|Cao Răm - TSA Hết hộ ông Bùi Minh Việt,
+2|247.9|Hết mốc địa giới hành
+2|254.2|(ĐH.02) xóm Suối Bu (Hết địa phận
+2|261.1|chính xã Tân Vinh và xã
+2|267.6|16 xã Cao Sơn cũ thửa đất số 3.000 1.950 1.500 1.100 500 400 1.000 500 400
+2|274.3|Cao Sơn cũ tại thửa đất số
+2|281.1|860, tờ bản đồ 02 lâm
+2|287.5|39, tờ bản đồ: 168-đ-III
+2|294.3|nghiệp
+2|310.7|Ngã ba Cời từ hộ ông Trần Hết địa phận xã Tân Vinh
+2|317.3|Tân Vinh - Cao Răm
+2|323.8|17 Đình Côi thuộc thửa đất số cũ tại Dốc Láo, xóm Cời 7.680 6.150 3.840 4.600 3.700 3.000 4.000 3.200 2.600
+2|330.5|(ĐH.03)
+2|337.1|289, tờ bản đồ 146-d-III giáp với xã Hợp Hòa cũ
+2|358.1|Hết địa phận xã Hòa Sơn
+2|364.7|Cổng làng thôn Cố Thổ đi
+2|371.2|18 (cũ) đi đơn vị Z119 tới giáp 4.320 4.080 2.020 2.100 2.000 1.700 1.800 1.700 1.500
+2|377.9|theo trục Đường chính
+2|384.5|ranh Hà Nội
+2|408.6|Hòa Sơn - Nhuận Ngã ba nhà ông Mỹ Cành
+2|421.9|Trạch - Cư Yên (Thửa 217, tờ bản đồ số 36)
+2|435.1|(ĐH.04) đi qua nhà văn hoá Thôn
+2|441.7|Ký túc xá trường Cao đẳng
+2|448.2|19 Đồng Chanh B, đi ngã ba 6.600 4.560 2.910 3.200 3.000 1.600 2.800 2.600 1.400
+2|454.9|cộng đồng Hà Tây
+2|461.5|Nhà ông Hán (thửa: 111, tờ
+2|474.7|bản đồ 47) đến Hết địa
+2|487.9|phận xã Nhuận Trạch (cũ)
+2|514.0|Cổng xí nghiệp khai thác
+2|520.7|Đường Phạm Văn
+2|527.1|20 Đường Trần Phú (QL6A) công trình thủy lợi (có 28.800 21.720 14.640 13.600 12.200 10.800 11.900 10.700 9.600
+2|533.9|Đồng
+2|540.5|chiều rộng mặt Đường 27m)
+2|571.6|469 Bảng giá đất xã Lương Sơn
+3|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|37.4|STT Tên đường, phố
+3|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|57.3|Thửa đất số 273, tờ bản đồ
+3|70.5|Đường Trần Hưng Đường Trần Phú (Thửa đất 122 - đ (Đầu cầu Đông
+3|77.0|21 21.120 15.120 9.000 10.800 6.800 5.400 9.600 6.000 4.800
+3|83.8|Đạo số 509, tò bản đồ 146 - b-I Dương, có chiều rộng mặt
+3|97.0|Đường là 27m)
+3|110.0|Ngõ 41 (Hết thửa đất số
+3|116.4|22 Đường Trần Phú (QL6A) 13.200 7.920 5.280 6.800 5.400 2.800 6.000 4.800 2.400
+3|123.2|154 tờ BĐ số 145- a -3)
+3|129.2|Đường Tô Vĩnh Diện
+3|136.3|Ngõ 41 (Hết thửa đất số Km1+390 (thửa đất số 79,
+3|142.7|23 11.000 6.600 4.400 5.600 4.500 2.300 5.000 4.000 2.000
+3|149.5|154 tờ bản đồ số 145- a -3) tờ bản đồ 145a)
+3|162.5|24 Đường Đồng Khởi Đường Trần Phú (QL6A) Đường Âu Cơ TK11 13.200 7.920 5.280 6.800 5.400 2.800 6.000 4.800 2.400
+3|175.8|Trục Đường chính TK 11: Hết thửa đất hộ ông Vũ
+3|182.2|25 Đường Âu Cơ 13.200 7.920 5.280 6.800 5.400 2.800 6.000 4.800 2.400
+3|189.0|giáp Đường Lê Quý Đôn Tiến Dũng
+3|202.1|Đường Bùi Xuân
+3|208.5|26 Đường Trần Phú (QL6A) Đền thờ Liệt Sỹ TK12 13.200 7.920 5.280 6.800 5.400 2.800 6.000 4.800 2.400
+3|215.3|Tiếp
+3|228.3|27 Đường Lê Quý Đôn Đường Trần Phú (QL6A) Đường Âu Cơ TK11 13.200 7.920 5.280 6.800 5.400 2.800 6.000 4.800 2.400
+3|247.1|Đường Nguyễn Đức Cổng phụ sân vận động
+3|253.6|28 Đường Trần Phú (QL6A) 13.200 7.920 5.280 6.800 5.400 2.800 6.000 4.800 2.400
+3|260.3|Cảnh huyện cũ TK12
+3|279.0|Hết thửa đất số 215, tờ bản
+3|285.5|Đường Hoàng Quốc
+3|292.0|29 Đường Trần Phú (QL6A) đồ 146-a-IV (TK8) hộ nhà 13.200 7.920 5.280 6.800 5.400 2.800 6.000 4.800 2.400
+3|298.7|Việt
+3|305.4|bà Đặng Thị Nga
+3|325.5|Đường Tôn Thất Cổng Bệnh viện Đa khoa
+3|332.0|30 Đường Trần Phú (QL6A) 13.200 7.920 5.280 6.800 5.400 2.800 6.000 4.800 2.400
+3|338.7|Tùng huyện Lương Sơn (cũ)
+3|365.1|31 Đường Trần Phú (QL6A) Cổng Trung Đoàn 36 13.200 7.920 5.280 6.800 5.400 2.800 6.000 4.800 2.400
+3|389.1|Hết thửa đất số 154, tờ bản
+3|395.6|32 Cổng Trung Đoàn 36 10.560 6.360 4.320 5.400 2.800 2.500 4.800 2.400 2.200
+3|402.3|Đường Võ Nguyên đồ 122 - c
+3|417.9|Giáp
+3|429.1|Thửa đất số 413, tờ bản đồ
+3|435.7|Hết thửa đất số 154, tờ bản
+3|442.2|33 122a (hộ ông Nguyễn Văn 4.800 2.930 2.330 2.500 1.700 1.100 2.200 1.500 1.000
+3|448.9|đồ 122 - c
+3|455.5|Trọng, TK Xóm Mòng)
+3|479.8|Hết thửa đất số 6, tờ bản đồ
+3|486.3|34 Đường La Văn Cầu Đường Trần Phú (QL6A) 10.560 6.360 4.320 5.400 2.800 2.500 4.800 2.400 2.200
+3|493.0|146 - c - I
+3|510.0|Đường Cù Chính Ngã ba Hết sân bóng của
+3|516.4|35 Đường Trần Phú (QL6A) 10.560 6.360 4.320 5.400 2.800 2.500 4.800 2.400 2.200
+3|523.2|Lan TK Liên Sơn
+3|538.3|Đường Nguyễn Thị
+3|544.7|36 Đường Tô Vĩnh Diện Đường Trần Phú TK2 10.560 6.360 4.320 5.400 2.800 2.500 4.800 2.400 2.200
+3|551.5|Định
+3|571.6|470 Bảng giá đất xã Lương Sơn
+4|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|37.4|STT Tên đường, phố
+4|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|57.5|Hết thửa đất số 174, tờ bản
+4|70.4|37 Đường Trần Phú (QL6A) đồ 145 - b - IV (TK6) (Ngõ 10.560 6.360 4.320 5.400 2.800 2.500 4.800 2.400 2.200
+4|83.9|394)
+4|97.0|Hết thửa đất số 104, tờ bản
+4|109.9|38 Đường Trần Phú (QL6A) đồ 146 - a - III (TK6) (ngõ 10.560 6.360 4.320 5.400 2.800 2.500 4.800 2.400 2.200
+4|123.4|446)
+4|136.4|Hết thửa đất số 167, tờ bản
+4|142.8|39 Đường Trần Phú (QL6A) 10.560 6.360 4.320 5.400 2.800 2.500 4.800 2.400 2.200
+4|149.6|đồ 145bIV (TK6) (ngõ 344)
+4|169.2|Hết thửa đất số 202; tờ bản
+4|175.7|40 Đường Trần Phú (QL6A) 10.560 6.360 4.320 5.400 2.800 2.500 4.800 2.400 2.200
+4|182.4|đồ 145bIV (TK6) (ngõ 314)
+4|202.2|Hết thửa đất số 28, tờ bản
+4|208.6|41 Đường Trần Phú (QL6A) 10.560 6.360 4.320 5.400 2.800 2.500 4.800 2.400 2.200
+4|215.4|đồ 146aIV (TK8) (ngõ 676)
+4|228.5|Hết thửa đất 51, tờ bản đồ
+4|234.9|42 Đường Trần Phú (QL6A) 10.560 6.360 4.320 5.400 2.800 2.500 4.800 2.400 2.200
+4|241.7|145AIII (TK4) (ngõ 174)
+4|254.8|Hết thửa đất số 77, tờ bản
+4|261.1|43 Đường Trần Phú (QL6A) 10.560 6.360 4.320 5.400 2.800 2.500 4.800 2.400 2.200
+4|268.0|đồ 145aI (TK3) (ngõ 139)
+4|281.1|Công ty CP Việt Hương
+4|286.6|Các tuyến đường nối
+4|294.0|44 Đường Trần Phú (QL6A) (thửa đất số 330, tờ bản đồ 10.560 6.360 4.320 5.400 2.800 2.500 4.800 2.400 2.200
+4|299.8|Quốc lộ 6 (đường
+4|307.5|122e, TK14) (ngõ 877)
+4|313.0|Trần Phú)
+4|320.6|Đường Trần Phú (QL6A) Nhà Văn hóa tiểu khu Đồng
+4|326.9|45 4.800 2.930 2.330 2.500 1.700 1.100 2.200 1.500 1.000
+4|333.8|cầu Đồng Bái Bái (ngõ 667)
+4|346.7|Hết thửa đất số 136, tờ bản
+4|353.3|Thửa đất số 278, tờ bản đồ
+4|359.9|đồ 122 - e (hộ ông Đinh
+4|366.4|46 122 - e Đường Trần Phú 4.800 2.930 2.330 2.500 1.700 1.100 2.200 1.500 1.000
+4|373.1|Công Hiệp, TK Đồng Bái)
+4|379.7|(QL6A)
+4|386.3|(ngõ 747)
+4|399.3|Hết thửa đất số 132, tờ bản
+4|405.9|Thửa đất số 278, tờ bản đồ
+4|412.5|đồ 122 - e (hộ bà Hoàng
+4|419.0|47 122 - e (TK Đồng Bái) 4.800 2.930 2.330 2.500 1.700 1.100 2.200 1.500 1.000
+4|425.7|Thị Sáng, TK Đồng Bái)
+4|432.3|Đường Trần Phú (QL6A)
+4|438.9|(ngõ 745)
+4|458.1|Đường Trần Phú (QL6A)
+4|471.2|48 (cầu Bãi Sỏi giáp xã Nhuận Hết địa phận xã Hòa Sơn cũ 5.760 4.920 2.930 2.800 2.100 2.000 2.400 1.800 1.700
+4|484.5|Trạch cũ)
+4|503.7|Đất hộ ông Nguyễn Phụ
+4|510.3|Hết thửa đất hộ bà Đỗ Thị
+4|516.9|Hải, thôn Năm Lu, (thửa đất
+4|523.4|49 Lan Anh (thửa đất số 23, tờ 5.760 4.920 2.930 2.800 2.100 2.000 2.400 1.800 1.700
+4|530.1|240, tờ bản đồ 60) Đường
+4|536.7|bản đồ 61)
+4|543.3|Trần Phú (QL6A)
+4|571.6|471 Bảng giá đất xã Lương Sơn
+5|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+5|37.4|STT Tên đường, phố
+5|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+5|62.9|Hết thửa đất hộ ông Nguyễn
+5|69.5|Các tuyến đường nối Thửa đất bà Nguyễn Thị
+5|76.1|Quốc Doanh, thôn Năm Lu
+5|82.6|50 quốc lộ 6 (đường Hằng thôn Năm Lu (thửa 4.320 4.080 2.020 2.100 2.000 1.700 1.800 1.700 1.500
+5|89.3|(thửa đất số 203, tờ bản đồ
+5|95.9|Trần Phú) đất số 191, tờ bản đồ 60)
+5|102.5|60)
+5|126.6|Điểm cuối tường bao
+5|139.8|Đường Hồ Chí Minh thôn trường đại học Phòng cháy
+5|146.3|51 5.760 4.920 2.930 2.800 2.100 2.000 2.400 1.800 1.700
+5|153.0|Cố Thổ chữa cháy thôn Tân Sơn
+5|166.2|Đường rẽ vào Bùi Trám
+5|184.9|Mép tường bao trường đại
+5|191.4|Hết đất hộ bà Đinh Thị
+5|197.9|52 học Phòng cháy chữa cháy 4.320 4.080 2.020 2.100 2.000 1.700 1.800 1.700 1.500
+5|204.6|Bằng thôn Bùi Trám;
+5|211.3|Đường rẽ về thôn Bùi Trám
+5|230.9|Hết đất hộ ông Hà Văn
+5|237.5|Cây xăng Cố Thổ (Đường
+5|242.3|53 Các tuyến đường nối Hào, thôn Tân Sơn (thửa 5.760 4.920 2.930 2.800 2.100 2.000 2.400 1.800 1.700
+5|250.7|Hồ Chí Minh)
+5|255.5|đường Hồ Chí Minh đất số 494, tờ bản đồ 76 - Đ)
+5|268.7|(QL21)
+5|281.2|Hộ ông Dương Đình Phấn Cổng kho K12 đến địa phận
+5|287.7|54 4.320 4.080 2.020 2.100 2.000 1.700 1.800 1.700 1.500
+5|294.4|thôn Cố Thổ xã Đông Yên (cũ)
+5|311.8|Lối rẽ Đường Hồ Chí Minh
+5|325.0|đi qua cổng Công ty Tuấn Ngã ba Mỹ Cành(Thửa 217,
+5|331.5|55 6.600 4.560 2.910 3.200 3.000 1.600 2.800 2.600 1.400
+5|338.2|Minh (Thửa 357, tờ bản đồ tờ bản đồ số 36)
+5|351.4|số 41)
+5|364.5|Đường Hồ Chí Minh hướng
+5|371.0|Hết địa phận xã Nhuận
+5|377.4|56 đi xóm Gò Mè, xã Cư Yên 6.600 4.560 2.910 3.200 3.000 1.600 2.800 2.600 1.400
+5|384.2|Trạch (cũ).
+5|390.9|(cũ)
+5|404.0|Đường Trần Phú (QL 6A)
+5|410.5|Đi khu công nghiệp Nhuận
+5|417.0|57 tiểu khu 14, thị trấn Lương 21.120 15.120 9.000 10.800 6.800 5.400 9.600 6.000 4.800
+5|423.7|Trạch (cũ)
+5|430.4|Sơn (cũ)
+5|443.4|Quốc lộ 6 đi Khu Công
+5|456.6|nghiệp Nhuận Trạch đoạn Hộ ông Đinh Công Lương,
+5|463.0|58 6.600 4.560 2.910 3.200 3.000 1.600 2.800 2.600 1.400
+5|469.8|từ giáp địa giới hành chính thôn Đồng Sầm
+5|475.9|Đường liên xã
+5|483.0|Thị trấn Lương Sơn (cũ)
+5|502.5|Ngã ba Hết thửa đất hộ bà
+5|515.7|Nguyễn Thị Thử thôn Hạnh
+5|522.2|59 Đường quốc lộ 6A 5.760 4.920 2.930 2.800 2.100 2.000 2.400 1.800 1.700
+5|528.9|Phúc thửa đất số 11, tờ bản
+5|542.1|đồ số 123-c (tờ số 28)
+5|571.6|472 Bảng giá đất xã Lương Sơn
+6|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+6|37.4|STT Tên đường, phố
+6|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+6|63.9|Ngã ba Hết thửa đất hộ bà
+6|77.2|Nguyễn Thị Thử thôn Hạnh
+6|83.6|60 UBND xã Hòa Sơn (cũ) 4.320 4.080 2.020 2.100 2.000 1.700 1.800 1.700 1.500
+6|90.4|Phúc thửa đất số 11, tờ bản
+6|103.6|đồ số 123-c (tờ số 28)
+6|123.2|Cổng Lữ đoàn 134 đi ra
+6|136.4|hướng thị trấn Xuân Mai
+6|142.9|61 UBND xã Hòa Sơn (cũ) 4.320 4.080 2.020 2.100 2.000 1.700 1.800 1.700 1.500
+6|149.6|đến Hết địa phận xã Hòa
+6|162.8|Sơn
+6|175.9|Hết địa phận thôn Tân Hòa
+6|188.9|62 UBND xã Hòa Sơn (cũ) hướng đi khu Chiến Thắng, 4.320 4.080 2.020 2.100 2.000 1.700 1.800 1.700 1.500
+6|202.3|thị trấn Xuân Mai (cũ)
+6|215.4|Đường kết nối thị trấn
+6|228.0|63 Đường liên xã UBND xã Hòa Sơn (cũ) Lương Sơn - Xuân Mai 4.320 4.080 2.020 2.100 2.000 1.700 1.800 1.700 1.500
+6|241.8|đoạn qua xã Hòa Sơn (cũ)
+6|254.9|Hộ bà Hoàng Thị Nhâm
+6|267.9|64 đầu Đường kết nối thị trấn Nhà Văn hóa thôn Đồng Gội 4.080 3.460 1.730 2.000 1.700 1.300 1.700 1.500 1.200
+6|281.3|Lương Sơn - Xuân Mai
+6|294.4|Cầu Bãi Sỏi đi thôn Đồng
+6|300.8|65 Ngã ba thôn Đồng Sầm 6.600 4.560 2.910 3.200 3.000 1.600 2.800 2.600 1.400
+6|307.6|Bưng
+6|320.7|Cầu Nhu Nhẹm (Giáp thôn
+6|333.6|66 Ngã ba thôn Đồng Sầm Xuân Linh, xã Thuỷ Xuân 6.600 4.560 2.910 3.200 3.000 1.600 2.800 2.600 1.400
+6|347.1|Tiên cũ)
+6|360.2|Ngã 3 Mỹ Cành thôn Đồng
+6|366.5|67 Ngã 3 thôn Đồng Sầm 6.600 4.560 2.910 3.200 3.000 1.600 2.800 2.600 1.400
+6|373.4|Chanh B
+6|386.4|Cầu Bình Sơn nối Đường Giáp địa phận xã Cư Yên
+6|392.8|68 7.680 6.150 3.840 4.600 3.700 3.000 4.000 3.200 2.600
+6|399.6|huyện ĐH03 (cũ)
+6|412.8|Hộ ông Hoàng Văn Hỏi
+6|419.2|Đường làng nghề Trường Tiểu Học xã Tân
+6|425.7|69 xóm Cời tại thửa số 136, tờ 7.680 6.150 3.840 4.600 3.700 3.000 4.000 3.200 2.600
+6|432.4|gắn với du lịch Vinh
+6|439.2|bản đồ: 146-d-I
+6|452.1|Khu nghỉ dưỡng thuộc công
+6|465.3|Thửa đất số 49, tờ bản đồ ty cổ phần đầu tư Long
+6|471.8|70 6.150 4.620 3.080 3.700 3.000 2.500 3.200 2.600 2.200
+6|478.5|146-đ-I xóm Đồng Tiến Thành Group đến thửa 110,
+6|491.1|Đường làng nghề tờ bản đồ 146-đ
+6|504.3|gắn với du lịch Hết thửa đất số 77, tờ bản
+6|517.9|Trường Tiểu Học xã Tân đồ: 145-C của ông Hoàng
+6|524.4|71 6.150 4.620 3.080 3.700 3.000 2.500 3.200 2.600 2.200
+6|531.1|Vinh (cũ) Văn Khánh tại ngã ba xóm
+6|544.3|Nước Vải
+6|571.6|473 Bảng giá đất xã Lương Sơn
+7|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+7|37.4|STT Tên đường, phố
+7|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+7|57.5|Hết đất hộ bà Nguyễn Thị
+7|63.9|Cuối đất hộ ông Phạm Đình
+7|70.4|72 Cử, thôn Năm Lu (thửa đất 5.760 4.920 2.930 2.800 2.100 2.000 2.400 1.800 1.700
+7|77.2|Khải (Duyên) thôn Năm Lu
+7|83.9|số 30, tờ bản đồ 60)
+7|96.8|Hết thửa đất hộ bà Nguyễn
+7|103.4|Thửa đất bà Kim Thị Chiên
+7|110.0|Thị Canh, thôn Năm Lu,
+7|116.5|73 (thửa đất số 61, tờ bản đồ 4.320 4.080 2.020 2.100 2.000 1.700 1.800 1.700 1.500
+7|123.2|(thửa đất số 24, tờ bản đồ
+7|129.8|63)
+7|136.4|62)
+7|149.4|Hết thửa đất hộ ông Nguyễn
+7|156.0|Thửa đất hộ ông Dọc, thôn
+7|162.6|Duy Thức, thôn Năm Lu
+7|169.1|74 Năm Lu (thửa đất số 247, tờ 4.320 4.080 2.020 2.100 2.000 1.700 1.800 1.700 1.500
+7|175.8|(thửa đất số 212, tờ bản đồ
+7|182.4|bản đồ 60)
+7|189.0|60)
+7|208.6|Thửa đất bà Đinh Thị Yến Hết thửa đất bà Nguyễn Thị
+7|221.7|75 thôn Năm Lu, (thửa đất số Tuyết, thôn Năm Lu (thửa 4.320 4.080 2.020 2.100 2.000 1.700 1.800 1.700 1.500
+7|235.0|107, tờ bản đồ 60) đất số 1, tờ bản đồ 59)
+7|254.3|Đường liên thôn
+7|261.1|Hộ ông Hoàng Văn Minh,
+7|274.3|thôn Đồng Bưng (thửa 163,
+7|287.5|Thửa đất hộ Ông Bùi Văn tờ bản đồ số 10) đi qua hộ
+7|300.6|76 Nhất, thôn Cầu Sơn (Thửa ông Bùi Thành Biên (thửa 6.340 4.040 2.020 3.000 1.600 1.500 2.600 1.400 1.300
+7|314.0|357, tờ bản đồ số 15) 53, tờ bản đồ số 12) đến
+7|327.2|nghĩa địa (bãi Chung)
+7|340.4|(Thửa 4, tờ bản đồ số 12)
+7|359.9|Đất có một mặt thửa đất
+7|373.1|giáp với trục chính theo
+7|386.3|Đường quy hoạch tỷ lệ
+7|399.5|1/500 Dự án Cụm công
+7|406.0|77 7.680 6.150 3.840 4.600 3.700 3.000 4.000 3.200 2.600
+7|412.8|nghiệp xóm Rụt, xã Tân
+7|426.0|Vinh (cũ) (Đường song
+7|439.2|song với trục Đường nhánh
+7|452.4|xóm Nước Vải)
+7|465.4|Công ty Cổ phần Hồng
+7|471.9|Đường nhánh xóm Hộ bà Hoàng Thị Cúc
+7|478.4|78 Dương Lương Sơn (Thửa 6.150 4.620 3.080 3.700 3.000 2.500 3.200 2.600 2.200
+7|485.1|Nước Vải (Thửa 108 - tờ 145 - C)
+7|491.8|43 tờ 145 - Đ - II)
+7|504.8|Hộ ông Hoàng Văn Hỏi
+7|511.4|Hết thửa đất số 76, tờ bản
+7|518.0|Đường nhánh xóm xóm Cời thuộc thửa số 136,
+7|524.5|79 đồ: 146-C-II của ông 6.150 4.620 3.080 3.700 3.000 2.500 3.200 2.600 2.200
+7|531.2|Cời tờ bản đồ 146-d-I đi cầu
+7|537.8|Nguyễn Bá Đường xóm Cời
+7|544.4|treo cũ
+7|571.6|474 Bảng giá đất xã Lương Sơn
+8|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+8|37.4|STT Tên đường, phố
+8|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+8|57.3|Hết đất của bà Nguyễn Thị
+8|70.5|Hộ ông Nguyễn Văn Sơn đi Hoa (Hà Nội) thửa số 75, tờ
+8|77.0|80 6.150 4.620 3.080 3.700 3.000 2.500 3.200 2.600 2.200
+8|83.8|đập Ông Rô bản đồ 146-d-III xóm Đồng
+8|97.0|Chúi
+8|110.0|Hộ ông Phùng Văn Lợi
+8|116.5|Trạm y Tế xã Tân Vinh (cũ)
+8|123.0|81 (thửa 24 tờ 145 - d), xóm 6.150 4.620 3.080 3.700 3.000 2.500 3.200 2.600 2.200
+8|129.7|(Thửa 24 tờ 145 - B)
+8|136.4|Đồng Chúi
+8|149.5|Thửa đất số 21 tờ bản đồ:
+8|156.0|Thửa đất số 15 hộ ông
+8|162.5|82 145-d. hộ ông Đinh Mạnh 6.150 4.620 3.080 3.700 3.000 2.500 3.200 2.600 2.200
+8|169.2|Nguyễn Xuân Cường
+8|175.9|Linh xóm Đồng Chúi
+8|189.0|Hộ ông Dương Văn Thao Hết nhà ông Hoàng Văn
+8|194.4|Đường nhánh xóm
+8|202.0|83 thửa số 29, tờ bản đồ: 146-e- Toản xóm Cời thửa số 72, 5.000 3.850 2.310 3.000 2.500 2.100 2.600 2.200 1.800
+8|207.6|Đồng Chúi
+8|215.4|III tờ bản đồ số 146-đ
+8|228.5|Hết nhà ông Bùi Văn Việt
+8|234.9|84 Ngầm Cời 5.000 3.850 2.310 3.000 2.500 2.100 2.600 2.200 1.800
+8|241.7|xóm Cời
+8|254.8|Nhà văn hóa xóm Suối Khế Đến Hết nhà ông Phạm Kim
+8|267.7|85 (Thửa đất số: 59, tờ bản đồ: Sâm (Thửa đất số: 40, tờ 5.000 3.850 2.310 3.000 2.500 2.100 2.600 2.200 1.800
+8|281.2|168-đ-I) bản đồ: 168-đ-I)
+8|300.2|Doanh trại quân đội nhân
+8|306.8|Đến Hết Đường trong khu
+8|313.4|dân Việt Nam qua kho Lịu
+8|319.8|86 dân cư (Thửa đất số 32, tờ 5.000 3.850 2.310 3.000 2.500 2.100 2.600 2.200 1.800
+8|326.6|mìn (Thửa đất số 32, tờ bản
+8|333.2|bản đồ số 168-b-I)
+8|339.8|đồ số 168-b-I)
+8|364.5|Đường thôn xóm
+8|371.0|87 5.000 3.850 2.310 3.000 2.500 2.100 2.600 2.200 1.800
+8|377.7|Tân Lập cũ
+8|399.0|Hộ ông Trần Văn Lương Hết thửa đất số 37 tờ bản
+8|412.2|88 (Thửa đất số 106, tờ bản đồ đồ 168-B-I hộ ông Bùi Văn 5.000 3.840 2.310 3.000 2.500 2.100 2.600 2.200 1.800
+8|425.5|168-B-I) Chảnh xóm Vé
+8|441.2|Hết nhà ông Hoàng Văn
+8|447.7|Nhà ông Hoàng Thế Hanh
+8|454.2|89 Đích xóm Vé (Hết thửa 02 5.000 3.840 2.310 3.000 2.500 2.100 2.600 2.200 1.800
+8|460.9|(Thửa 59 tờ 168-A-4)
+8|467.6|tờ 168-a2)
+8|471.1|Đường thôn, xóm
+8|480.7|Hết nhà ông Hoàng Văn
+8|487.2|Hết hộ ông Hoàng Văn Lẳm
+8|493.6|90 Đích xóm Vé (Hết thửa 02 3.460 2.620 1.730 2.100 1.600 1.000 2.200 1.500 1.000
+8|500.4|xóm Vé
+8|507.1|tờ 168-a2)
+8|520.2|Hết hộ ông Nguyễn Văn
+8|526.7|Hộ ông Đinh Thanh Hải
+8|533.1|91 Sáu thửa số: 39, tờ bản đồ: 4.230 2.970 1.930 2.500 1.800 1.100 1.800 1.400 900
+8|539.9|thửa số 75, tờ bản đồ 168-e
+8|546.6|168-e, xóm Rụt
+8|571.6|475 Bảng giá đất xã Lương Sơn
+9|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+9|37.4|STT Tên đường, phố
+9|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+9|57.3|Là diện tích có một mặt
+9|70.5|thửa đất giáp với mặt
+9|83.8|Đường còn lại thuộc các
+9|97.0|xóm trên địa bàn xã, các
+9|110.0|92 Đường thôn, xóm đoạn Đường còn lại ngoài 2.620 1.740 1.390 1.600 1.000 800 1.400 900 700
+9|123.4|các đoạn Đường đã quy
+9|136.6|định tại khu vực 1, khu vực
+9|149.8|2, khu vực 3, khu vực 4 và
+9|163.0|khu vực 5
+9|176.0|Ngã ba nhà Bà Trang giáp
+9|182.4|93 Nhà văn hóa xóm Cột Bài 3.000 1.950 1.500 1.100 500 400 1.000 500 400
+9|189.3|Đường Trường Sơn A
+9|202.3|Thửa 197, Tờ bản đồ số
+9|208.7|94 Nhà văn hóa xóm Cột Bài 1.200 930 870 500 360 340 400 360 300
+9|215.5|190-b-II
+9|235.1|Hộ ông Đinh Văn Nhạy Nhà Ông Biên, Xóm Chanh
+9|247.8|95 Đường giáp đường Xóm Cột Bài (thửa đất số xã Trường Sơn (thửa số 08, 1.200 930 870 500 360 340 400 360 300
+9|261.0|Trường Sơn A 190, tờ bản đồ số 190-b-II) tờ bản đồ số 190-b-I)
+9|281.2|Đất có một mặt thửa đất
+9|294.4|giáp với trục Đường Trường
+9|307.4|96 Sơn A đi đến các xóm Cột 1.200 930 870 500 360 340 400 360 300
+9|320.8|Bài, Bằng Gà, Tháy Mỏ,
+9|334.0|suối Bu
+9|347.1|Đường giao thông
+9|353.4|97
+9|360.3|trong khu đấu giá
+9|373.2|Các trục đường
+9|386.4|nhánh khu nhà ở
+9|399.6|thương mại và chợ
+9|412.9|trung tâm huyện
+9|426.1|(Khu nhà ở
+9|439.3|Riveriew Lương
+9|452.5|Sơn; Khu nhà ở
+9|458.8|97.1 21.120 15.120 9.000 10.800 6.800 5.400 9.600 6.000 4.800
+9|465.7|HUS; Khu nhà ở
+9|478.9|Riverview Lương
+9|492.1|Sơn tại xóm Mỏ
+9|505.3|(Đợt 1, đợt 2); Các
+9|518.5|trục đường nhánh
+9|531.7|khu nhà ở xóm Mỏ
+9|544.9|và Tiểu khu 8)
+9|571.6|476 Bảng giá đất xã Lương Sơn
+10|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+10|37.4|STT Tên đường, phố
+10|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+10|57.3|Các đường nhánh
+10|70.5|trong khu thương
+10|77.0|- 21.120 12.680 8.450 10.800 8.700 4.400 9.600 7.600 3.800
+10|83.8|mại và nhà ở Đông
+10|97.0|Dương
+10|110.0|Các trục đường
+10|123.0|- nhánh khu đất đấu 13.200 7.920 5.280 6.800 5.400 2.800 6.000 4.800 2.400
+10|136.4|giá xóm Mỏ
+10|149.5|Các trục đường
+10|162.5|- nhánh khu đấu giá 10.560 6.360 4.320 5.400 2.800 2.500 4.800 2.400 2.200
+10|175.9|Tiểu khu 9
+10|195.5|Các trục đường
+10|208.7|trong khu vực Dự án
+10|221.9|Khu nhà ở Tân Hòa
+10|235.1|Garden tại thôn Tân
+10|241.6|97.2 4.320 4.080 2.020 2.100 2.000 1.700 1.800 1.700 1.500
+10|248.3|Sơn; Các trục đường
+10|261.5|trong khu vực Dự án
+10|274.7|Khu nhà ở Đồi Lau
+10|287.9|tại thôn Cố Thổ
+10|307.6|Khu nhà ở tại xã
+10|320.6|98 Hòa Sơn (Tân Hòa
+10|334.0|Garden)
+10|347.1|Nhóm các thửa đất
+10|360.0|98.1 tiếp giáp đường quy
+10|373.5|hoạch 23m
+10|386.6|Các thửa đất ở liền
+10|392.9|- 8.560 3.300 2.600
+10|399.8|kề
+10|412.9|Các thửa đất ở biệt
+10|419.2|- 7.960 3.000 2.400
+10|426.1|thự
+10|439.0|Nhóm thửa đất tiếp
+10|452.2|giáp đường đi Đại
+10|458.7|- 7.110 2.700 2.200
+10|465.4|học Phòng Cháy
+10|478.6|chữa cháy
+10|491.7|Nhóm các thửa đất
+10|504.7|98.2 tiếp giáp đường quy
+10|518.1|hoạch 13 m
+10|531.2|Các thửa đất liền kề
+10|537.6|- 5.890 2.300 1.800
+10|544.4|thường
+10|571.6|477 Bảng giá đất xã Lương Sơn
+11|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+11|37.4|STT Tên đường, phố
+11|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+11|57.5|Các thửa đất ở biệt
+11|63.8|- 5.290 2.000 1.600
+11|70.7|thự
+11|83.8|Khu đô thị nghỉ
+11|96.7|99 dưỡng sinh thái cao
+11|110.2|cấp Lâm Sơn
+11|123.1|Các thửa đất có một
+11|136.3|mặt tiếp giáp với
+11|149.5|trục đường quy
+11|162.7|hoạch (Tuyến 01),
+11|175.9|có chiều rộng mặt
+11|182.4|99.1 10.080 7.060 5.880 5.800 3.100 2.600 5.100 2.700 2.200
+11|189.1|đường là 16 m (đã
+11|202.3|trừ vỉa hè) của dự án
+11|215.5|Khu đô thị sinh thái
+11|228.7|nghỉ dưỡng cao cấp
+11|241.9|Lâm Sơn.
+11|261.5|Các thửa đất có một
+11|274.7|mặt tiếp giáp với
+11|287.9|trục đường quy
+11|301.1|hoạch (Tuyến 02),
+11|314.2|99.2 có chiều rộng mặt 5.380 4.460 3.540 3.100 2.600 1.300 2.700 2.300 1.100
+11|327.5|đường là 7 m (đã trừ
+11|340.7|vỉa hè) của dự án
+11|353.9|Khu đô thị sinh thái
+11|367.1|nghỉ dưỡng cao cấp
+11|386.7|Khu nghỉ ngơi, vui
+11|399.9|chơi giải trí Thung
+11|406.4|100
+11|413.1|lũng Nữ Hoàng, xã
+11|426.3|Lâm Sơn
+11|439.3|Khu đất có một mặt
+11|452.5|thửa đất tiếp giáp
+11|465.7|với trục đường bê
+11|478.9|tông trong xã có
+11|492.0|100.1 chiều rộng mặt 5.380 4.460 3.530 3.100 2.600 1.300 2.700 2.200 1.100
+11|505.3|đường 3,5 m trở lên
+11|518.5|tại khu tái định cư
+11|531.7|thung lũng Nữ
+11|544.9|Hoàng
+11|571.6|478 Bảng giá đất xã Lương Sơn
+12|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+12|37.4|STT Tên đường, phố
+12|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+12|63.9|Các thửa đất có mặt
+12|77.2|tiền tiếp giáp với
+12|90.4|trục đường chính
+12|103.6|thuộc các xóm Rổng
+12|110.0|100.2 5.380 4.460 3.530 3.100 2.600 1.300 2.700 2.200 1.100
+12|116.8|Tằm, xóm Dốc
+12|130.0|Phấn, xóm Lam
+12|143.2|Sơn, xóm Đoàn Kết,
+12|156.4|xóm Đồng Gạo
+12|182.5|Nhóm các thửa đất ở
+12|195.7|tiếp giáp đường Quy
+12|202.2|100.3 16.820 6.400 5.100
+12|208.9|hoạch mặt cắt 57 m
+12|222.1|(lòng đường 38 m)
+12|248.4|Nhóm các thửa đất ở
+12|261.6|tiếp giáp đường Quy
+12|268.1|100.4 9.050 3.500 2.800
+12|274.8|hoạch mặt cắt 15 m
+12|288.0|(lòng đường 7,5 m)
+12|307.8|Nhóm các thửa đất ở
+12|321.0|tiếp giáp đường Quy
+12|334.0|100.5 hoạch mặt cắt 12,5 8.380 3.200 2.600
+12|347.4|m (lòng đường 7,5
+12|360.6|m)
+12|380.2|Nhóm các thửa đất ở
+12|393.4|tiếp giáp đường Quy
+12|399.9|100.6 7.860 3.000 2.400
+12|406.6|hoạch mặt cắt 9,5 m
+12|419.8|(lòng đường 5,5 m)
+12|446.1|Nhóm các thửa đất ở
+12|459.3|tiếp giáp đường Quy
+12|465.8|100.7 7.750 3.000 2.400
+12|472.5|hoạch mặt cắt 8,5 m
+12|485.7|(lòng đường 5,5 m)
+12|505.4|Khu nhà ở cao cấp
+12|518.6|Dầu khí Hòa Bình
+12|525.1|101
+12|531.8|tại xã Nhuận Trạch
+12|545.0|(cũ)
+12|571.6|479 Bảng giá đất xã Lương Sơn
+13|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+13|37.4|STT Tên đường, phố
+13|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+13|57.5|Các trục đường
+13|70.7|trong dự án Khu nhà
+13|83.6|101.1 ở cao cấp Dầu khí 6.600 4.560 2.910 3.200 3.000 1.600 2.800 2.600 1.400
+13|97.1|Hòa Bình (tại thôn
+13|110.3|Suối Sếu B)
+13|123.4|Lô biệt thự giáp
+13|129.7|101.2 13.200 6.800 6.000
+13|136.6|đường 24 m
+13|149.6|Lô biệt thự giáp
+13|156.0|101.3 11.410 4.400 3.500
+13|162.8|đường 13,5 m
+13|175.9|Lô biệt thự giáp
+13|182.3|101.4 9.960 3.800 3.000
+13|189.1|đường 11,8 m
+13|202.2|Lô biệt thự giáp
+13|208.6|101.5 9.890 3.800 3.000
+13|215.4|đường 10,5 m
+13|228.5|Lô biệt thự giáp
+13|234.9|101.6 10.080 5.800 5.100
+13|241.7|đường 9 m
+13|254.8|Lô biệt thự giáp
+13|261.1|101.7 10.400 4.000 3.200
+13|268.0|đường 8,5 m
+13|281.1|Lô biệt thự giáp
+13|287.4|101.8 8.800 4.500 4.000
+13|294.3|đường 7 m
+13|307.4|Các trục đường trong dự án
+13|313.8|Khu sinh thái dịch
+13|320.6|Khu sinh thái dịch vụ Cửu
+13|327.0|vụ Cửu Long Hasky
+13|333.5|102 Long Hasky (thôn Đầm Rái, 6.600 4.560 2.910 3.200 3.000 1.600 2.800 2.600 1.400
+13|340.2|(thôn Đầm Rái, Cầu
+13|347.0|Cầu Sơn) xã Nhuận Trạch
+13|353.4|Sơn)
+13|360.2|(cũ)
+13|373.1|Khu nhà ở tại xóm
+13|386.3|Cầu Sơn và xóm
+13|392.8|103
+13|399.5|Đồng Bưng, xã
+13|412.8|Nhuận Trạch
+13|430.9|Các thửa đất có ít
+13|444.1|nhất một mặt tiền
+13|457.3|giáp với mặt cắt
+13|470.5|đường rộng 18 mét
+13|483.7|trở lên (bao gồm
+13|490.2|103.1 6.600 4.560 2.910 3.200 3.000 1.600 2.800 2.600 1.400
+13|496.9|đường, vỉa hè, rãnh
+13|510.1|thoát nước) tại dự án
+13|523.3|khu nhà ở Cầu Sơn,
+13|536.5|Đồng Bưng xã
+13|549.7|Nhuận Trạch (cũ)
+13|571.6|480 Bảng giá đất xã Lương Sơn
+14|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+14|37.4|STT Tên đường, phố
+14|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+14|60.8|Các vị trí còn lại của
+14|74.0|dự án thuộc Dự án
+14|87.1|103.2 khu nhà ở Cầu Sơn, 6.340 4.040 2.020 3.000 1.600 1.500 2.600 1.400 1.300
+14|100.4|Đồng Bưng xã
+14|113.6|Nhuận Trạch (cũ)
+14|130.2|Nhóm thửa đất liền
+14|143.4|kề tiếp giáp đường
+14|156.6|quy hoạch 18 m
+14|163.0|103.3 14.520 5.500 4.400
+14|169.8|ngoại dự án (lòng
+14|183.0|đường 9 m, vỉa hè
+14|196.2|6m+3m)
+14|209.2|Nhóm thửa đất liền
+14|222.4|kề tiếp giáp đường
+14|235.6|quy hoạch 20 m
+14|248.7|103.4 (lòng đường 5,5 18.210 7.000 5.600
+14|262.0|mx2, dải cây xanh ở
+14|275.2|giữa 2 m, vỉa hè
+14|288.4|4m+3m)
+14|307.5|Nhóm thửa đất liền
+14|320.7|kề tiếp giáp đường
+14|333.9|quy hoạch 22 m
+14|340.4|103.5 16.060 6.100 4.900
+14|347.1|ngoại dự án (lòng
+14|360.3|đường 13 m, vỉa hè
+14|373.5|4,5 m x 2)
+14|398.9|Nhóm thửa đất biệt
+14|412.2|thự tiếp giáp đường
+14|425.2|103.6 quy hoạch 13 m 13.430 5.100 4.100
+14|438.6|(lòng đường 7 m,
+14|451.8|vỉa hè 3 m x 2)
+14|471.1|Nhóm thửa đất biệt
+14|484.3|thự tiếp giáp đường
+14|497.5|quy hoạch 20 m
+14|510.6|103.7 (lòng đường 5,5 16.800 6.400 5.100
+14|523.9|mx2, dải cây xanh ở
+14|537.1|giữa 2 m, vỉa hè
+14|550.3|4m+3m)
+14|571.6|481 Bảng giá đất xã Lương Sơn
+15|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+15|37.4|STT Tên đường, phố
+15|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+15|57.3|Nhóm thửa đất biệt
+15|70.5|thự tiếp giáp đường
+15|83.8|quy hoạch 21 m
+15|96.8|103.8 (lòng đường 5,5 14.870 5.700 4.500
+15|110.2|mx2, dải cây xanh ở
+15|123.4|giữa 2 m, vỉa hè
+15|136.6|4mx2)
+15|149.5|104 Khu nhà ở Đồng Sẽ 6.000 2.800 2.200
+15|162.8|Khu nhà ở bên bờ
+15|169.2|105
+15|176.0|Sông Bùi
+15|189.1|Đường quy hoạch
+15|202.1|105.1 trong dự án nhà ở 2 7.680 6.150 3.840 4.600 3.700 3.000 4.000 3.200 2.600
+15|215.5|bên bờ sông Bùi
+15|228.5|Nhóm các thửa đất ở
+15|241.7|liền kề tiếp giáp
+15|248.2|105.2 16.510 6.300 5.100
+15|254.9|đường quy hoạch
+15|268.1|14,5 m
+15|281.1|Nhóm các thửa đất ở
+15|294.3|biệt thự tiếp giáp
+15|300.8|105.3 15.000 5.700 4.600
+15|307.5|đường quy hoạch
+15|320.7|14,5 m
+15|333.6|Nhóm các thửa đất ở
+15|346.8|SHOPHOUSE tiếp
+15|353.3|105.4 15.150 5.800 4.600
+15|360.0|giáp đường quy
+15|373.2|hoạch 14,5 m
+15|386.3|Nhóm các thửa đất ở
+15|399.5|SHOPHOUSE tiếp
+15|412.5|105.5 giáp đường quy 16.830 6.400 5.100
+15|426.0|hoạch 20 m (giáp
+15|439.2|Sông Bùi)
+15|452.1|Nhóm các thửa đất ở
+15|465.3|SHOPHOUSE tiếp
+15|471.8|105.6 17.000 6.500 5.200
+15|478.5|giáp đường quy
+15|491.7|hoạch 22 m
+15|504.7|Nhóm các thửa đất ở
+15|517.9|SHOPHOUSE tiếp
+15|524.4|105.7 18.070 6.900 5.500
+15|531.1|giáp đường quy
+15|544.3|hoạch 24 m
+15|571.6|482 Bảng giá đất xã Lương Sơn
+16|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+16|37.4|STT Tên đường, phố
+16|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+16|57.5|Khu nhà ở tại xóm
+16|70.4|106 Cời và xóm Đồng
+16|83.9|Tiến
+16|96.8|Đường quy hoạch
+16|110.0|trong dự án đấu giá
+16|116.5|106.1 7.680 6.150 3.840 4.600 3.700 3.000 4.000 3.200 2.600
+16|123.2|đất xóm Cời - xóm
+16|136.4|Đồng Tiến
+16|149.5|Nhóm các thửa liền
+16|155.9|106.2
+16|162.7|kề
+16|182.3|Nhóm các thửa đất ở
+16|195.5|liền kề tiếp giáp
+16|208.7|đường thị trấn đi Cư
+16|221.9|Yên, mặt cắt đường
+16|228.4|- 18.320 7.000 5.600
+16|235.1|QH rộng 30 m lòng
+16|248.3|đường 15 m, vỉa hè
+16|261.5|mỗi bên 6 m, dải
+16|274.7|phân cách cứng 3 m
+16|294.3|Nhóm các thửa đất ở
+16|307.5|liền kề tiếp giáp
+16|320.7|đường xóm Cời đi
+16|333.9|xóm Đồng Tiến, mặt
+16|340.4|- 13.590 5.200 4.200
+16|347.1|cắt đường QH rộng
+16|360.3|16 m lòng đường 7
+16|373.5|m, vỉa hè mỗi bên
+16|386.7|4,5 m
+16|399.8|Nhóm các thửa đất ở
+16|413.0|liền kề tiếp giáp
+16|426.2|đường QH, mặt cắt
+16|432.6|- 16.370 6.300 5.000
+16|439.4|đường 24 m lòng
+16|452.6|đường 12 m, vỉa hè
+16|465.8|mỗi bên…
+16|478.9|Nhóm các thửa đất ở
+16|492.1|liền kề tiếp giáp
+16|505.3|đường QH, mặt cắt
+16|511.6|- 13.050 5.000 4.000
+16|518.5|đường 15,5 m lòng
+16|531.7|đường 7,5 m, vỉa hè
+16|544.9|mỗi bên 4 m
+16|571.6|483 Bảng giá đất xã Lương Sơn
+17|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+17|37.4|STT Tên đường, phố
+17|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+17|61.5|Nhóm các thửa đất ở
+17|74.7|liền kề tiếp giáp
+17|88.0|đường QH, mặt cắt
+17|94.4|- 12.560 4.800 3.800
+17|101.2|đường 13,5 m lòng
+17|114.4|đường 7,5 m, vỉa hè
+17|127.6|mỗi bên 3 m
+17|147.6|Nhóm các thửa đất
+17|154.1|106.3
+17|160.8|biệt thự
+17|183.8|Nhóm các thửa đất ở
+17|197.1|biệt thự tiếp giáp
+17|210.3|đường QH, mặt cắt
+17|223.3|- đường 24 m lòng 18.660 7.100 5.700
+17|236.7|đường 12 m, vỉa hè
+17|249.9|mỗi bên 4 m, dải
+17|263.1|phân cách cứng 4 m
+17|290.2|Nhóm các thửa đất ở
+17|303.4|biệt thự tiếp giáp
+17|316.6|đường QH, mặt cắt
+17|323.1|- 12.350 4.700 3.800
+17|329.8|đường 15,5 m lòng
+17|343.0|đường 7,5 m, vỉa hè
+17|356.2|mỗi bên 4 m
+17|383.4|Nhóm các thửa đất ở
+17|396.6|biệt thự tiếp giáp
+17|409.9|đường QH, mặt cắt
+17|416.4|- 12.840 4.900 3.900
+17|423.1|đường 13,5 m lòng
+17|436.3|đường 7,5 m, vỉa hè
+17|449.5|mỗi bên 3 m
+17|469.9|Dự án khu tái định
+17|483.1|cư phục vụ dự án
+17|496.3|xây dựng kết cấu hạ
+17|509.4|107 tấng Khu công
+17|522.7|nghiệp và dự án trên
+17|535.9|địa bàn xã Nhuận
+17|549.1|Trạch (cũ)
+17|571.6|484 Bảng giá đất xã Lương Sơn
+18|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+18|37.4|STT Tên đường, phố
+18|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+18|63.8|Các Thửa đất có ít
+18|77.0|nhất một mặt tiền
+18|90.2|giáp với mặt cắt
+18|103.4|đường rộng 7,0 mét
+18|116.6|trở lên (không bao
+18|129.8|gồm vỉa hè, rãnh
+18|143.0|thoát nước) tại Dự
+18|149.5|107.1 6.340 4.040 2.020 3.000 1.600 1.500 2.600 1.400 1.300
+18|156.2|án khu tái định cư
+18|169.4|phục vụ dự án xây
+18|182.6|dựng kết cấu hạ tầng
+18|195.9|Khu công nghiệp và
+18|209.1|dự án trên địa bàn
+18|222.3|xã Nhuận Trạch (tại
+18|235.5|thôn Đồng Sầm).
+18|255.0|Các vị trí còn lại của
+18|268.2|Dự án khu tái định
+18|281.4|cư phục vụ dự án
+18|294.6|xây dựng kết cấu hạ
+18|307.7|107.2 tấng Khu công 3.360 1.600 1.400
+18|321.0|nghiệp và dự án trên
+18|334.2|địa bàn xã Nhuận
+18|347.4|Trạch (tại thôn
+18|360.6|Đồng Sầm)
+18|378.4|Đường giao thông
+18|384.9|108
+18|391.6|trong khu tái định cư
+18|409.4|Khu tái định cư cho
+18|422.6|dự án đường từ QL6
+18|429.1|108.1
+18|435.8|đến khu công nghiệp
+18|449.0|Nhuận Trạch
+18|467.1|Lô đất có mặt tiếp
+18|480.2|- giáp với đường 28.800 13.600 11.900
+18|493.5|Phạm Văn Đồng
+18|511.6|Lô đất có mặt tiếp
+18|524.9|giáp với ngõ 28,
+18|531.3|- 10.560 5.400 4.800
+18|538.1|đường Phạm Văn
+18|551.3|Đồng
+18|571.6|485 Bảng giá đất xã Lương Sơn
+19|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+19|37.4|STT Tên đường, phố
+19|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+19|66.3|Khu tái định cư cho
+19|79.6|các dự án trên địa
+19|92.6|108.2 bàn huyện tại TK7, 10.560 5.400 4.800
+19|106.0|thị trấn Lương Sơn
+19|119.2|(cũ) (nay là TK6)
+19|153.2|Khu tái định cư cho
+19|166.4|Trung tâm dạy nghề
+19|179.6|huyện Lương Sơn và
+19|186.1|108.3 7.960 3.000 2.400
+19|192.9|các dự án thu hồi đất
+19|206.1|trên địa bàn thị trấn
+19|219.3|Lương Sơn (cũ)
+19|251.5|Khu tái định cư
+19|264.7|Trường Sỹ quan đặc
+19|277.9|công tại thôn Tân
+19|291.0|108.4 Sơn và Làng giáo 4.080 3.460 1.730 2.000 1.700 1.300 1.700 1.500 1.200
+19|304.4|viên trường Đại học
+19|317.6|Lâm nghiệp Việt
+19|330.8|Nam
+19|357.6|Khu đất có một mặt thửa
+19|370.8|đất tiếp giáp với trục đường
+19|384.0|Khu Tái định cư sân bê tông trong xã có chiều
+19|390.5|108.5 5.380 4.460 3.540 3.100 2.600 1.300 2.700 2.300 1.100
+19|397.2|golf Phượng Hoàng rộng mặt đường 3,5 m trở
+19|410.5|lên tại các khu đất tái định
+19|423.7|cư sân golf Phượng Hoàng
+19|453.0|Đất có một mặt thửa
+19|466.2|đất giáp với trục
+19|479.4|chính theo đường
+19|492.4|108.6 quy hoạch Dự án 7.680 6.150 3.840 4.600 3.700 3.000 4.000 3.200 2.600
+19|505.8|Khu đô thị sinh thái
+19|519.0|Việt Xanh tại xã
+19|532.2|Tân Vinh (cũ)
+19|571.6|486 Bảng giá đất xã Lương Sơn
+20|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+20|37.4|STT Tên đường, phố
+20|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+20|63.9|Đất có một mặt thửa
+20|77.2|đất giáp với trục
+20|90.4|chính theo đường
+20|103.6|quy hoạch Dự án
+20|110.0|108.7 7.680 6.150 3.840 4.600 3.700 3.000 4.000 3.200 2.600
+20|116.8|Khu đô thị sinh thái
+20|130.0|nghỉ dưỡng cao cấp
+20|143.2|Đông Trường Sơn
+20|156.4|tại xã Tân Vinh (cũ)
+20|182.5|Cổng Trung tâm dã ngoại
+20|189.0|109 Cổng Lữ đoàn 134 4.320 4.080 2.020 2.100 2.000 1.700 1.800 1.700 1.500
+20|195.7|Học viện 103 thôn Bùi Trám
+20|215.5|Sau thửa đất hộ ông Đức Hết thửa đất hộ bà Ngô Thị
+20|228.5|110 (Trại Cầu) thửa đất số 25, Mận, thôn Cố Thổ (thửa đất 4.320 4.080 2.020 2.100 2.000 1.700 1.800 1.700 1.500
+20|241.9|tờ bản đồ 76-E số 162, tờ 76-E)
+20|255.0|Hết thửa đất hộ ông Đỗ
+20|268.0|111 Nhà văn hóa thôn Cố Thổ Danh Thi (thửa đất số 88, tờ 4.080 3.460 1.730 2.000 1.700 1.300 1.700 1.500 1.200
+20|281.4|bản đồ số 6)
+20|294.5|Thửa đất hộ ông Ngô Bá
+20|301.0|Hết nhà văn hóa thôn Đồng
+20|307.5|112 Thành (thửa đất số 23, tờ 4.080 3.460 1.730 2.000 1.700 1.300 1.700 1.500 1.200
+20|314.2|Quýt
+20|320.9|bản đồ số 22)
+20|339.3|Thửa đất hộ bà Nguyễn Thị Hết địa phận thôn Tân Hòa,
+20|349.8|113 Đường thôn xóm Chót (thửa đất số 72, tờ bản hướng đi đập tràn ra thị trấn 4.080 3.460 1.730 2.000 1.700 1.300 1.700 1.500 1.200
+20|363.0|còn lại trên địa bàn đồ số 23) Xuân Mai (cũ)
+20|376.2|toàn xã
+20|388.5|Hết thửa đất hộ Hà Viết
+20|401.7|Thiện (thửa đất số 173, tờ
+20|408.3|Cống Vai Chân thôn Hạnh
+20|414.9|bản đồ số 26) và (hướng đi
+20|421.4|114 Phúc hướng đi thôn Đồng 4.080 3.460 1.730 2.000 1.700 1.300 1.700 1.500 1.200
+20|428.1|Khu tái định cư I, tiểu khu
+20|434.7|Quýt
+20|441.3|Liên Sơn, thị trấn Lương
+20|454.5|Sơn cũ)
+20|472.2|Ngã ba nhà văn hóa thôn Nhà văn hóa thôn Đồng
+20|478.5|115 4.080 3.460 1.730 2.000 1.700 1.300 1.700 1.500 1.200
+20|485.4|Hạnh Phúc Quýt
+20|498.4|Đường kết nối thị trấn Hộ ông Nguyễn Văn Tuấn
+20|504.8|116 4.080 3.460 1.730 2.000 1.700 1.300 1.700 1.500 1.200
+20|511.6|Lương Sơn - Xuân Mai (Lư) thôn Đồng Gội
+20|524.7|Cuối thửa đất hộ ông Hà
+20|537.7|117 Viết Thiện (thửa đất số 173, Kho T342 (Ngọc Quýt) 3.480 2.790 1.400 1.700 1.300 700 1.500 1.200 600
+20|551.1|tờ bản đồ số 26)
+20|571.6|487 Bảng giá đất xã Lương Sơn
+21|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+21|37.4|STT Tên đường, phố
+21|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+21|62.9|Ngã ba thửa đất hộ ông
+21|76.1|Bành Thế Tư, thôn Đồng Tràng Củ đến đập tràn hồ
+21|82.6|118 3.480 2.790 1.400 1.700 1.300 700 1.500 1.200 600
+21|89.3|Gội (thửa đất số 31, tờ bản Đầu Cầu
+21|102.5|đồ số 22)
+21|124.6|Thửa đất hộ ông Hoàng
+21|131.2|Cầu Đá Mầm tiếp giáp thửa
+21|137.8|Công Thao, thôn Suối Nẩy
+21|144.2|119 đất hộ ông Nguyễn Văn 3.480 2.790 1.400 1.700 1.300 700 1.500 1.200 600
+21|151.0|(thửa đất số 47, tờ bản đồ
+21|157.6|Phương
+21|164.2|số 18)
+21|180.6|120 Đình Đồng Táu Đình Gò Bài 3.480 2.790 1.400 1.700 1.300 700 1.500 1.200 600
+21|193.9|Thửa đất hộ nhà Bền (thửa
+21|206.9|121 đất số 14, tờ bản đồ số 19- Cổng làng Suối Nẩy 3.480 2.790 1.400 1.700 1.300 700 1.500 1.200 600
+21|220.3|C)
+21|233.4|Thửa đất hộ ông Quách Thửa đất hộ ông Hoàng
+21|246.4|122 Văn Thầm (thửa đất số 13, Công Quỹ (thửa đất số 262, 3.480 2.790 1.400 1.700 1.300 700 1.500 1.200 600
+21|259.8|tờ bản đồ số 14) tờ bản đồ số 10)
+21|272.9|Cây Đa Đình làng thôn
+21|279.3|123 Nhà văn hóa thôn Đồng Gội 3.480 2.790 1.400 1.700 1.300 700 1.500 1.200 600
+21|286.1|Đồng Gội
+21|289.6|Đường thôn xóm
+21|299.2|Nhà văn hóa trung tâm xã
+21|302.8|còn lại trên địa bàn
+21|312.2|124 Lâm Sơn cũ thuộc xóm Dốc Hộ ông Hồ Hải 4.460 3.370 2.020 2.600 1.900 1.200 2.300 1.700 1.000
+21|316.0|toàn xã
+21|325.6|Phấn
+21|338.7|Nhà văn hóa xóm Rổng
+21|345.2|Thửa đất hộ ông Nguyễn
+21|351.6|125 Tằm (thửa 63, tờ bản đồ 4.460 3.370 2.020 2.600 1.900 1.200 2.300 1.700 1.000
+21|358.4|Văn Tín
+21|365.1|144-D-01)
+21|378.2|Nhà văn hóa xóm Rổng
+21|384.6|Hộ Hoàng Thị Thanh (thửa
+21|391.1|126 Tằm (thửa 63, tờ bản đồ 4.460 3.370 2.020 2.600 1.900 1.200 2.300 1.700 1.000
+21|397.8|04, tờ bản đồ 144-D-01)
+21|404.6|144-D-01)
+21|417.7|Nhà ông Nguyễn Công Đức
+21|424.2|Hộ bà Hoàng Thị Huế
+21|430.6|127 (Thửa 209, tờ bản đồ 120 - 2.190 1.500 970 1.300 900 600 1.100 800 500
+21|437.4|(Thửa 85, tờ bản đồ 120-Đ)
+21|444.1|Đ)
+21|457.2|Thửa đất hộ ông Phan Đăng Thửa đất hộ ông Hoàng
+21|470.1|128 Bình (Thửa 296, tờ bản đồ Đông Vinh (Thửa 296, tờ 2.190 1.500 970 1.300 900 600 1.100 800 500
+21|483.6|119-D) bản đồ 119-D)
+21|496.6|Thửa đất hộ ông Lê Văn Thửa đất hộ ông Nguyễn
+21|509.6|129 Hỏa (Thửa 58, tờ bản đồ 94- Văn Tuấn (Thửa 11, 09, 33 2.190 1.500 970 1.300 900 600 1.100 800 500
+21|523.1|E) tờ bản đồ 94-E)
+21|536.1|Cầu Bãi Sỏi đi thôn Đồng
+21|542.5|130 Ngã ba thôn Đồng Sầm 6.600 4.560 2.910 3.200 3.000 1.600 2.800 2.600 1.400
+21|549.3|Bưng
+21|571.6|488 Bảng giá đất xã Lương Sơn
+22|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+22|37.4|STT Tên đường, phố
+22|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+22|63.9|Thửa đất hộ ông Bùi Văn
+22|70.5|Gốc đa thôn Đồng Bưng
+22|77.0|131 Nhung (Thửa 101, tờ bản 6.340 4.040 2.020 3.000 1.600 1.500 2.600 1.400 1.300
+22|83.8|(Thửa 543a, tờ bản đồ số 9)
+22|90.4|đồ số 10) (thôn Đồng Bưng)
+22|110.0|Thôn Đồng Bưng đi thôn
+22|116.4|132 Địa phận xã Tân Vinh (cũ) 6.340 4.040 2.020 3.000 1.600 1.500 2.600 1.400 1.300
+22|123.2|Cầu Sơn đi thôn Đầm Rái
+22|136.2|Hết địa phận xã Tân Vinh
+22|149.4|Thửa đất số 33 hộ ông Võ tại thửa đất thuộc công Ty
+22|155.9|133 6.150 4.620 3.080 3.700 3.000 2.500 3.200 2.600 2.200
+22|162.6|Thành Thúy dược phẩm Hà Nội, Hòa
+22|175.8|Bình
+22|188.9|Thửa đất hộ ông Hoàng
+22|195.4|Xóm Gò Trạng, xã Cư Yên
+22|201.9|134 Quốc Lập (Thửa 14, tờ bản 6.340 4.040 2.020 3.000 1.600 1.500 2.600 1.400 1.300
+22|208.6|(Thửa 14, tờ bản đồ số 32)
+22|215.3|đồ số 26) xóm Đồng Sẽ
+22|228.4|Thửa đất hộ ông Nguyễn
+22|234.9|Hồ Đồng Chanh (Thửa số:
+22|241.3|135 Văn Luyện (Thửa số: 79, 6.340 4.040 2.020 3.000 1.600 1.500 2.600 1.400 1.300
+22|248.1|114, Tờ bản đồ số 47)
+22|254.8|Tờ bản đồ số 37)
+22|267.9|Khu công nghiệp Nhuận
+22|274.2|136 Đầu ngã 3 Vai Cả 6.340 4.040 2.020 3.000 1.600 1.500 2.600 1.400 1.300
+22|281.1|Trạch - thôn Đồng Chanh
+22|287.1|Đường thôn xóm
+22|294.1|Hồ Villa Đồng Chanh
+22|300.3|137 còn lại trên địa bàn Nghĩa địa xóm Giếng Êm 6.340 4.040 2.020 3.000 1.600 1.500 2.600 1.400 1.300
+22|307.4|(Thửa 441, tờ bản đồ số 40)
+22|313.5|toàn xã
+22|320.4|Nghĩa địa xóm Rụt tờ bản
+22|326.8|138 Nhà văn hóa xóm Rụt 4.230 2.970 1.930 2.500 1.800 1.100 1.800 1.400 900
+22|333.6|đồ: 192-b
+22|346.7|Hết thửa đất hộ ông Hoàng
+22|353.2|Thửa đất hộ bà Phúc thửa
+22|359.7|139 Văn Liên thửa số: 48, tờ 4.230 2.970 1.930 2.500 1.800 1.100 1.800 1.400 900
+22|366.4|số 25, tờ bản đồ 192-b
+22|373.1|bản đồ: 192-b
+22|386.2|Thửa số 01, tờ bản đồ: 146-
+22|392.7|Thửa đất số 73 hộ ông
+22|399.2|140 D-IV, hộ ông Nguyễn 6.150 4.620 3.080 3.700 3.000 2.500 3.200 2.600 2.200
+22|405.9|Nguyễn Văn Sỹ
+22|412.6|Trường Long (Xóm Cời)
+22|425.7|thửa đất số 143 tờ bản đồ:
+22|432.2|Thửa đất số 182 hộ ông Vũ
+22|438.7|141 146-D-III hộ ông Đào Đình 6.150 4.620 3.080 3.700 3.000 2.500 3.200 2.600 2.200
+22|445.4|Bá Thoại
+22|452.1|Lịch (Xóm Cời).
+22|465.2|Thửa đất số 65, tờ bản đồ:
+22|471.7|Thửa đất số 53 hộ ông
+22|478.2|142 145-E-II hộ bà Hoàng Thị 6.150 4.620 3.080 3.700 3.000 2.500 3.200 2.600 2.200
+22|484.9|Nguyễn Thái Hoàn
+22|491.6|Khuyên, xóm Đồng Tiến.
+22|504.6|Hết thửa đất hộ ông Hoàng
+22|511.2|Thửa đất hộ ông Lê Sỹ
+22|517.8|Văn Tiền số thửa: 65, tờ
+22|524.3|143 Vinh (thửa số 225, tờ bản 6.150 4.620 3.080 3.700 3.000 2.500 3.200 2.600 2.200
+22|531.0|bản đồ: 168-a ( Cầu mới
+22|537.6|đồ: 145-C xóm Nước Vải)
+22|544.2|xóm Vé)
+22|571.6|489 Bảng giá đất xã Lương Sơn
+23|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+23|37.4|STT Tên đường, phố
+23|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+23|57.5|Thửa đất hộ ông Hoàng Hết thửa đất hộ ông Trần
+23|70.4|144 Văn Cường thửa đất số 59, Văn Hiếu (Hà Nội) thửa số: 4.230 2.970 1.930 2.500 1.800 1.100 1.800 1.400 900
+23|83.9|tờ bản đồ: 169-a-I xóm Rụt 55, tờ bản đồ: 169-a-I
+23|97.0|Thửa đất hộ ông Lọng Thửa đất hộ ông Kiên (
+23|109.9|145 (Thửa 44, tờ bản đồ số 191- thửa số 31, tờ bản đồ số 850 470 340 390 220 160 310 170 130
+23|123.4|c-1), Bằng Gà 191-c-1) Bằng Gà
+23|128.9|Đường thôn xóm
+23|136.3|Thửa đất hộ ông Tản (thửa
+23|142.1|còn lại trên địa bàn Thửa đất hộ ông Huấn (thửa
+23|149.5|đất số 63, tờ bản đồ số 190-
+23|155.3|146 toàn xã đất số 31, tờ bản đồ số 190- 850 470 340 390 220 160 310 170 130
+23|162.7|e-2) Đường nhánh xóm
+23|169.3|e-2)
+23|175.9|Bằng Gà
+23|195.1|Thửa đất hộ ông Thảnh Thửa đất hộ ông Kỳ (thửa
+23|208.2|147 (thửa đất số 67; tờ bản đồ đất số 127; tờ bản đồ số 800 730 630 420 390 320 370 340 290
+23|221.5|số 239-b-1) 239- b-1), Suối Bu
+23|240.9|Các trục đường còn lại
+23|253.8|148 thuộc thị trấn Lương Sơn 5.280 3.170 2.400 2.800 1.700 1.200 2.400 1.500 1.100
+23|258.1|Đường thôn xóm
+23|267.3|(cũ)
+23|271.3|còn lại trên địa bàn
+23|284.5|thị trấn Lương Sơn Các trục đường còn lại
+23|297.7|149 (cũ) thuộc tiểu khu Mòng và tiểu 3.240 2.120 1.780 1.700 1.100 900 1.500 1.000 800
+23|311.4|khu Đồng Bái.
+23|329.3|Các trục đường còn lại của
+23|335.7|150 4.080 3.460 1.730 2.000 1.700 1.300 1.700 1.500 1.200
+23|342.5|thôn Năm Lu
+23|355.1|Đường thôn xóm
+23|362.1|Các trục đường còn lại của
+23|368.3|còn lại trên địa bàn
+23|375.3|thôn Tân Sơn; thôn Cố Thổ;
+23|381.5|151 xã Hòa Sơn (cũ) 3.480 2.790 1.400 1.700 1.300 700 1.500 1.200 600
+23|388.5|thôn Đồng Bài; thôn Tân
+23|401.7|Hòa và thôn Hạnh Phúc
+23|421.5|Đường thôn xóm Các vị trí, các trục đường
+23|434.5|152 còn lại trên địa bàn còn lại của các thôn trên địa 2.790 2.100 1.230 1.300 1.000 600 1.200 900 500
+23|447.9|xã Hòa Sơn (cũ) bàn toàn xã.
+23|460.9|Đất có một mặt thửa đất
+23|474.1|giáp với mặt đường bê tông
+23|487.3|còn lại thuộc các xóm trên
+23|493.9|Đường thôn xóm
+23|500.5|địa bàn xã, các đoạn đường
+23|507.0|153 còn lại trên địa bàn 3.600 2.710 1.820 2.100 1.600 1.100 1.800 1.400 900
+23|513.7|còn lại ngoài các đoạn
+23|520.3|xã Lâm Sơn (cũ)
+23|526.9|đường đã quy định tại các
+23|540.1|khu vực 1, khu vực 2, khu
+23|553.3|vực 3, khu vực 4
+23|571.6|490 Bảng giá đất xã Lương Sơn
+24|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+24|37.4|STT Tên đường, phố
+24|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+24|57.5|Đất có một mặt thửa đất
+24|70.7|giáp với mặt đường còn lại
+24|83.9|của tất cả các xóm trong
+24|90.2|154 2.320 1.560 1.230 1.800 1.300 900 1.600 1.200 800
+24|97.1|toàn xã đoạn chưa có đường
+24|110.3|bê tông, Khu dân cư thung
+24|121.3|Đường thôn xóm Dâu Ao Hà
+24|134.5|còn lại trên địa bàn
+24|141.6|Đất có một mặt thửa đất
+24|147.7|xã Lâm Sơn (cũ)
+24|154.8|giáp với trục đường liên
+24|168.0|xóm, đường bê tông các
+24|174.5|155 6.150 4.610 3.080 3.700 3.000 2.500 3.200 2.600 2.200
+24|181.2|xóm: xóm Cời; xóm Đồng
+24|194.4|Tiến; xóm Đồng Chúi; khu
+24|207.6|du lịch Sunset
+24|229.1|Các thửa đất có một mặt
+24|242.3|thửa đất giáp với đường
+24|255.5|đoạn còn lại của thôn: Cầu
+24|268.7|Sơn, Đồng Bưng, Đồng Sẽ,
+24|275.2|156 3.360 2.880 1.440 1.600 1.400 700 1.400 1.200 600
+24|281.9|Đồng Sầm, Đầm Rái, Đồng
+24|295.1|Đường thôn xóm Chanh A, Đồng Chanh B,
+24|308.3|còn lại trên địa bàn Suối Sếu A, Suối Sếu B (đã
+24|321.5|xã Nhuận Trạch (cũ) có đường Bê tông)
+24|341.3|Các thửa đất có một mặt
+24|354.5|giáp với mặt đường còn lại
+24|367.6|157 của thôn Giếng Êm và thôn 3.360 2.880 1.440 1.600 1.400 700 1.400 1.200 600
+24|380.9|Đồng Sy (đã có đường bê
+24|394.1|tông)
+24|410.7|Đất có một mặt thửa đất
+24|423.8|Đường thôn xóm giáp với mặt đường còn lại
+24|436.9|158 còn lại trên địa bàn của tất cả các thôn trong 2.600 1.950 1.150 1.200 900 600 1.100 800 500
+24|450.2|xã Nhuận Trạch (cũ) toàn xã (đoạn chưa có
+24|463.5|đường bê tông)
+24|483.1|Đất có một mặt thửa đất
+24|496.3|Đường thôn xóm giáp với trục đường Trường
+24|509.4|159 còn lại trên địa bàn Sơn A đi tiếp giáp với khu 1.200 930 870 500 360 340 400 360 300
+24|522.7|xã Cao Sơn (cũ) vực 1, của các xóm Cột Bài,
+24|535.9|Bằng Gà, Tháy Mỏ, suối Bu
+24|571.6|491 Bảng giá đất xã Lương Sơn
+25|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+25|37.4|STT Tên đường, phố
+25|44.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+25|57.3|Đất có một mặt thửa đất
+25|70.5|giáp với đường còn lại
+25|83.8|thuộc các xóm trên địa bàn
+25|90.4|Đường thôn xóm
+25|97.0|xã; Các đoạn đường còn lại
+25|103.4|160 còn lại trên địa bàn 800 730 630 420 390 320 370 340 290
+25|110.2|ngoài đoạn đường đã quy
+25|116.8|xã Cao Sơn (cũ)
+25|123.4|định tại khu vực 1, khu vực
+25|136.6|2, khu vực 3, khu vực 4,
+25|149.8|khu vực 5
+25|169.3|Khu Tái định cư
+25|182.4|161 đường tránh Xuân 4.320 2.100 1.800
+25|195.7|Mai (xã Hoà Sơn cũ)
+25|571.6|492 Bảng giá đất xã Lương Sơn

@@ -1,0 +1,46 @@
+1|38.7|Phụ lục số 152
+1|48.6|BẢNG GIÁ ĐẤT Ở, ĐẤT THƯƠNG MẠI DỊCH VỤ, ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ YÊN LÃNG
+1|58.2|(Kèm theo Nghị quyết số: 85 /NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|67.2|ĐVT: 1.000 đồng/m²
+1|75.0|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+1|79.2|STT Tên đường phố
+1|83.9|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số thửa Số tờ Số thửa Số tờ
+1|93.5|Từ giáp địa phận xã Lãng Công cũ Đến hết Hồ Cầu Đình thôn Đức Thịnh 1.900 1.100 600 760 440 450 570 330 300 83 190 60 253
+1|104.0|Từ hết Hồ Cầu Đình thôn Đức Thịnh Đến hết đất trụ sở UBND xã Quang Yên (cũ) 2.400 1.400 600 960 560 450 720 420 300 60 253 37 425
+1|114.6|Từ giáp trụ sở UBND xã Quang Yên (cũ) Đến giáp đất tỉnh Tuyên Quang 1.900 1.100 600 760 440 450 570 330 300 37 425 15 77
+1|125.0|ĐếnhếtđấtphòngkhámĐakhoakhuvựcLãng
+1|128.8|1 Đất khu dân cư hai bên đường Tỉnh Lộ 307B Từ giáp địa phận xã Tam Sơn Công 3.900 2.400 600 2.500 1.600 450 780 480 300
+1|142.9|Từ phòng khám Đa khoa khu vực Lãng Công Đến hết đất trạm y tế Lãng Công 4.700 2.950 600 3.100 1.800 450 940 560 300 31 583 31
+1|153.5|Từ trạm y tế Lãng Công Đến Cầu Sống (Qua khu chợ Lãng Công) 9.500 5.700 600 6.200 3.700 450 1.900 1.140 300 31 24
+1|163.6|Đếnhết địaphậnthônTrường Xuân(giáp địa
+1|167.3|Từ Cầu Sống 4.700 2.800 600 3.100 1.800 450 940 560 300 24 19
+1|171.1|phận xã Quang Yên cũ)
+1|180.6|2 Đất khu dân cư hai bên đường liên xã còn lại 1.000 750 600 500 450 450 360 360 300
+1|191.6|3 Thôn Xóm Mới Từ Cống Đồng Chão thôn Xóm Mới Đến hết nhà ông Lâm Dung thôn Xóm Mới 800 500 400 500 300 400 320 200 300 8 356 4 61
+1|202.2|Từ Cổng Làng Đồng Dong Đến hết đất Nhà Văn Hóa Đồng Dong 1.100 900 600 700 600 450 440 360 300 72 29 64 118
+1|207.0|4 Thôn Đồng Dong
+1|212.3|Đất hai bên đường Bảo Quân thôn Đồng Dong 1.300 900 600 800 600 450 520 360 300 41 21 81 13
+1|224.5|KhuđấtđấugiáQSDĐvàđấtđểgiảiquyếttồntại Mặt cắt đường > 13,5m 8.400 5.500 3.360
+1|231.4|5
+1|235.2|về đất ở tại xã Quang Yên, huyện Sông Lô cũ
+1|238.3|Mặt cắt đường ≤13,5 5.300 3.400 2.120
+1|250.5|Mặt cắt đường > 13,5m 8.400 5.500 3.360
+1|255.7|6 Khu đất đấu giá Dốc Dài, thôn Đồng Dạ
+1|261.0|Mặt cắt đường ≤ 13,5m 5.300 3.400 2.120
+1|271.6|Mặt cắt đường > 13,5m 8.400 5.500 3.360
+1|276.9|7 Khu đất đấu giá Mả Xa, thôn Yên Thiết
+1|282.1|Mặt cắt đường ≤ 13,5m 5.300 3.400 2.120
+1|292.7|8 Khu đất đấu giá Mả Trũng, thôn Đồng Nùng Mặt cắt đường ≤ 13,5m 5.300 3.400 2.120
+1|303.3|9 Đường tỉnh lộ 307B mới thuộc xã Lãng Công cũ 1.400 600 500 700 450 400 600 400 300
+1|316.0|Từ trường Tiểu học Lãng Công Đến giáp địa phận xã Hải Lựu 3.200 1.900 600 1.800 1.200 800 1.500 1.100 600 30 35
+1|329.1|ĐếngiápđịaphậnxãHảiLựu(giápđịaphậnxã
+1|332.8|Từ ngã ba giao đường đi xã Hải Lựu (Nhân Đạo cũ) 2.400 1.400 600 2.000 1.600 1.000 1.500 1.100 600 36 42
+1|336.6|10 Đất khu dân cư hai bên đường liên xã Nhân Đạo cũ)
+1|348.0|Từ ngã ba nhà ông Hạnh Sửu Đến giáp địa phận xã Hải Lựu 1.000 900 600 800 540 400 600 350 300 30 23
+1|361.4|Từ ngã ba nhà ông Thái Gấm đi xã Hải Lựu (cũ) Đến giáp địa phận xã Hải Lựu 1.000 900 600 800 540 400 600 350 300 19 23
+1|377.0|11 Khu tái định cư đường trung tâm đô thị Lãng Công Mặt cắt đường > 13,5m 3.000 2.100 1.500
+1|390.0|KhuđấtđấugiáĐồngÚngthônMinhTân(thửa
+1|393.3|12 Mặt cắt đường ≤ 13,5 m 5.300 3.700 2.600
+1|397.6|746)
+1|406.7|13 Khu đất tái định cư phục vụ dự án ĐTXD đường dây 500kv tại khu Đồng Trổ Tuần, thôn Tam Đa, xã Yên Lãng 2.700 1.900 1.300
+1|565.1|609 Bảng giá đất xã Yên Lãng

@@ -1,0 +1,164 @@
+1|31.7|Phụ lục số 93
+1|46.5|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ MƯỜNG THÀNG
+1|61.7|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|75.7|ĐVT: 1.000 đồng/m²
+1|93.2|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|99.7|STT Tên đường, phố
+1|108.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|127.9|Hết nhà ông Đào Xuân Đạm
+1|134.4|Giáp địa giới hành chính xã
+1|140.8|1 (thửa số 55 tờ bản đồ số 116 1.950 1.400 840 1.350 980 580 1.180 840 510
+1|147.3|Cao Phong
+1|153.8|ngã ba rẽ xóm Nam Thái)
+1|159.9|Đường Quốc lộ 6
+1|179.8|Hết nhà ông Đào Xuân Đạm Giáp địa giới hành chính xã
+1|186.3|2 1.400 840 450 980 580 310 840 510 280
+1|192.8|(ngã ba rẽ xóm Nam Thái) Tân Lạc
+1|218.9|Nhà ông Bùi Văn Thuỷ Hết đất nhà ông Bùi Dũng
+1|225.4|3 380 280 190 270 200 140 240 200 120
+1|231.8|(thửa 601, tờ 01) Khục (thửa 523, tờ số 114).
+1|251.4|Nhà ông Bùi Dũng Khục Ngã ba nhà ông Bùi Thanh
+1|257.9|4 380 280 190 270 200 140 240 200 120
+1|264.4|(thửa 523, tờ số 114) Lái (thửa số 70, tờ số 01)
+1|277.4|Ngã ba nhà ông Bùi Thanh Ngã Ba xóm Rớm Khánh
+1|283.9|5 490 370 290 380 280 230 300 230 180
+1|290.4|Lái (thửa số 70, tờ số 01) (thửa số 68, tờ số 232)
+1|303.5|Trường Tiểu Học và Trung Hết nhà ông Vũ Đức Đông
+1|310.0|6 800 550 390 560 380 280 440 300 230
+1|316.1|Đường Tỉnh lộ 444 học cơ Sở Dũng Phong (thửa số 412, tờ số 93)
+1|329.5|Nhà ông Vũ Đức Đông
+1|336.0|7 Gốc Đa xóm Dũng Tiến 490 410 330 380 330 260 300 260 210
+1|342.5|(thửa số 412, tờ số 93)
+1|355.6|Hết đất Bùi Văn Thuỷ (thửa
+1|362.1|8 Gốc Đa xóm Dũng Tiến 490 410 330 380 330 260 300 260 210
+1|368.5|số 601, tờ số 01)
+1|381.6|Hết đất nhà ông Lê Văn
+1|388.1|9 Ngã ba Bằng 1.400 840 450 980 580 310 840 510 280
+1|394.6|Tuấn (thửa số 52, tờ số 60)
+1|407.7|Nhà ông Lê Văn Tuấn (thửa Trường Tiểu Học và Trung
+1|414.2|10 750 500 350 380 280 230 300 230 180
+1|420.6|số 52, tờ 60) học cơ Sở Dũng Phong
+1|433.7|Gò Ma Lơi (thửa 796, tờ số Giáp địa giới hành chính xã
+1|440.2|11 300 230 150 220 160 130 170 140 110
+1|446.7|264) Tân Lạc
+1|459.8|Ngã ba Xóm Đảy (thửa số Giáp địa giới hành chính xã
+1|466.2|12 300 230 150 220 160 130 170 140 110
+1|472.7|180, tờ 197) Cao Phong
+1|485.8|Ngã ba nhà ông Bùi Văn
+1|491.8|Đường liên xã Giáp địa giới hành chính xã
+1|498.8|13 Thương (thửa số 107, tờ số 490 410 330 380 330 260 300 260 210
+1|505.2|Cao Phong
+1|511.7|93)
+1|524.8|Ngã ba thửa đất hộ ông
+1|531.3|Ngầm 834 giáp địa giới
+1|537.8|14 Kiêu giáp Quốc lộ 6 (thửa 850 500 400 600 380 280 550 330 280
+1|544.3|hành chính xã Cao Phong
+1|550.7|số 312, tờ số 59)
+1|571.7|398 Bảng giá đất xã Mường Thàng
+2|32.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|39.2|STT Tên đường, phố
+2|48.2|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|63.1|Ngã ba ông Nguyễn Văn
+2|69.5|Ngã ba nhà văn hoá xóm Nà
+2|76.0|15 Bẩy (Xóm Trẹo Ngoài 2, tờ 650 390 260 450 270 180 400 260 190
+2|82.5|Bái
+2|89.0|số 270, tờ số 119)
+2|106.3|Giáp Quốc Lộ 6A (Nhà ông Ngã ba ông Nguyễn Văn
+2|119.2|16 Nguyễn Văn Dũng thửa số Bẩy (Xóm Trẹo Ngoài 2, tờ 1.400 1.120 560 980 780 400 840 690 350
+2|132.2|04, tờ 68) số 270, tờ số 119)
+2|147.3|Ngã ba nhà văn hoá xóm Nà Trường trung học phổ
+2|153.8|17 650 390 260 480 290 200 420 270 200
+2|160.3|Bái Thông Thạch Yên
+2|174.3|Ngã ba nghĩa trang xóm
+2|187.3|Nam Hồng (Nhà ông Trần
+2|193.8|18 Nhà văn hoá Xóm Mạc 650 390 260 480 290 200 420 270 200
+2|200.3|Xuân Nguyên thửa số 346,
+2|213.2|tờ số 120)
+2|229.1|Qua NVH xóm ong đi theo
+2|235.6|Ngã ba nhà ông Thưởng
+2|242.0|đường nhựa đến ngã ba nhà
+2|248.5|19 xóm Mạc (thửa số 281, tờ số 350 270 200 240 200 140 210 170 120
+2|255.0|ông Triệu Văn Tuyên (tờ số
+2|261.5|126)
+2|268.0|20, tờ bản đồ số 141)
+2|283.0|Nhà ông Đặng đi ngã ba
+2|289.4|Ngã ba nhà ông Du (thửa số
+2|295.9|20 đường nội đồng xóm Ngái 300 220 180 210 160 110 180 140 120
+2|301.6|Đường trục chính 427, tờ số 197)
+2|308.9|(thửa số 318, tờ số 196)
+2|322.0|Đi NVH xóm Quà, đi xóm
+2|334.9|Ngã Chầm Quà (thửa 841, Rớm Khánh đến nhà ông
+2|341.4|21 300 220 180 210 160 110 180 140 120
+2|347.9|tờ 190) Bùi Ngọc Ích (thửa số 01, tờ
+2|360.9|số 225)
+2|373.9|Đi qua nhà ông Bùi Văn
+2|380.4|Ngã tư Đồng Mất (thửa số
+2|386.9|22 Dãn đến NVH xóm Bợ 300 220 180 210 160 110 180 140 120
+2|393.4|128, tờ số 263)
+2|399.9|(thửa 99, tờ 272)
+2|413.0|Ngã ba nhà ông Bùi Văn
+2|419.4|23 NVH xóm Thang 300 220 180 210 160 110 180 140 120
+2|425.9|Hợi (thửa 58, tờ 219)
+2|445.5|Đi trường tiểu học Yên
+2|452.0|Trường mầm non Yên
+2|458.4|24 Thượng đến Ngã tư Đồng 300 220 180 210 160 110 180 140 120
+2|464.9|Thượng
+2|471.4|Mất (thửa số 128, tờ số 263)
+2|491.1|Đi xóm Dũng Tiến đến ngã
+2|504.0|Ngã ba nhà ông Bùi Văn ba nhà ông Bùi Văn Hải
+2|517.0|25 Đông xóm Đồng Nhất (thửa xóm Dũng Tiến (tiếp giáp 490 370 290 400 300 240 320 240 190
+2|530.0|số 57, tờ số 101) đường tỉnh lộ 444) (thửa số
+2|542.9|5, tờ bản đồ số 107)
+2|571.7|399 Bảng giá đất xã Mường Thàng
+3|32.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|39.2|STT Tên đường, phố
+3|48.2|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|60.9|Đi Đác Thang đến NVH
+3|67.4|Nhà ông Bùi Xuân Nhạc
+3|73.9|26 xóm Thôi Bạ (thửa 94, tờ 300 220 180 210 160 110 180 140 120
+3|80.4|(thửa 27, tờ số 196)
+3|86.8|246)
+3|93.0|Đường trục chính
+3|99.9|Ngã ba nhà ông Bùi Văn Đi qua trường học mầm non
+3|112.9|27 Phận xóm Trẹo Ngoài 2 Nam Phong đến NVH xóm 650 390 260 480 290 200 420 270 200
+3|125.8|(thửa số 06, tờ số 119) Nà Bái
+3|138.9|Qua NVH xóm Trẹo Ngoài
+3|151.9|Ngã bà nhà Đinh Thị Lịnh 1 đến ngã ba nhà ông Bùi
+3|158.4|28 400 300 230 300 240 180 240 190 150
+3|164.8|(thửa số 132, tờ 122) Văn Tiên (thửa số 142, tờ số
+3|177.8|119)
+3|190.9|Đi qua NVH xóm Đồng
+3|197.4|Nhà ông Bùi Văn Son (xóm
+3|203.9|Mới đến ngã ba nhà ông Bùi
+3|210.4|29 Bãi Bệ 2, thửa số 118, tờ số 400 300 230 300 240 180 240 190 150
+3|216.8|Hải Đảo xóm Đồng Nhất
+3|223.3|94)
+3|229.8|(thửa số 30, tờ 101)
+3|242.5|30 Đường liên thôn, Nhà văn hóa xóm Thôi Bạ Nhà văn hoá xóm Um 260 200 130 200 150 140 160 140 120
+3|255.5|31 xóm Nhà văn hóa xóm Thang Đi Nà Bưng 260 200 130 200 150 140 160 140 120
+3|268.8|Nhà ông Bùi Văn Đoan đến
+3|275.3|32 Nhà văn hóa xóm Um 260 200 130 200 150 140 160 140 120
+3|281.8|cầu Nà Cơi xóm Pheo
+3|294.8|Bãi Bợi đến Nhà văn hóa
+3|301.3|33 Nhà văn hóa xóm Um 260 200 130 200 150 140 160 140 120
+3|307.8|xóm Pheo
+3|320.9|Trường tiểu học Yên
+3|327.4|34 Nhà văn hóa xóm Um 260 200 130 200 150 140 160 140 120
+3|333.9|Thượng
+3|346.9|Ngã ba Nà Hoà (thửa 467, Nhà ông Bùi Văn Toán xóm
+3|353.4|35 260 200 130 200 150 140 160 140 120
+3|359.9|bản đồ số 262) Đai (thửa 133, tờ 270)
+3|373.0|Các thửa đất khu vực xã
+3|379.5|37 250 190 150
+3|385.9|Thạch Yên cũ
+3|399.0|Các thửa đất khu vực xã Tây
+3|405.1|38 Các tuyến đường 450 330 290
+3|412.0|Phong cũ
+3|418.1|khác chưa có tên
+3|425.1|Các thửa đất khu vực xã
+3|431.1|39 trong bảng giá 320 300 240
+3|438.0|Nam Phong cũ
+3|451.1|Các thửa đất khu vực xã
+3|457.6|40 370 300 240
+3|464.1|Dũng Phong cũ
+3|571.7|400 Bảng giá đất xã Mường Thàng

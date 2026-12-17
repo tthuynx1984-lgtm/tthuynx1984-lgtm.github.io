@@ -1,0 +1,80 @@
+1|31.7|Phụ lục số 60
+1|46.6|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ MINH ĐÀI
+1|60.7|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|73.6|ĐVT: 1.000 đồng/m²
+1|93.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|99.6|STT Tên đường, phố
+1|106.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|119.2|Giáp địa giới hành chính
+1|125.7|1 Cầu Bình 1.200 700 500 500 300 200 400 200 100
+1|132.2|xã Võ Miếu
+1|145.3|2 Cầu Bình Nhà văn hoá Khu Bình 2.000 1.100 800 800 400 300 600 300 200
+1|157.8|3 Đường Quốc lộ 32 Nhà văn hoá Khu Bình Ngã ba khu Chiềng 3.000 1.700 1.200 1.200 700 500 900 500 400
+1|171.2|4 Ngã ba khu Chiềng Cầu Mịn 2.800 1.500 1.100 1.100 600 400 800 500 300
+1|184.2|Giáp địa giới hành chính
+1|190.7|5 Cầu Mịn 3.000 1.700 1.200 1.200 700 500 900 500 400
+1|197.2|xã Tân Sơn
+1|210.2|6 Giáp Quốc lộ 32 Ngã ba nhà ông Tám 4.000 2.200 1.600 1.600 900 600 1.200 700 500
+1|222.7|Đường tỉnh 316C Giáp địa giới hành chính
+1|229.7|7 Ngã ba nhà ông Tám 3.500 1.900 1.400 1.400 800 600 1.100 600 400
+1|236.2|xã Võ Miếu
+1|249.2|Ngã ba đường rẽ đi Đập
+1|255.7|8 Ngã ba nhà ông Tám 7.200 4.000 2.900 2.900 1.600 1.200 2.200 1.200 900
+1|262.2|Quyền, khu Minh Tâm
+1|275.3|Ngã ba đường rẽ đi đập
+1|281.3|9 Đường tỉnh 316E Cầu Treo khu Tân Trào 5.400 3.000 2.200 2.200 1.200 900 1.600 900 600
+1|288.2|Quyền (khu Minh Tâm)
+1|301.3|Giáp địa giới hành chính
+1|307.8|10 Cầu treo đi khu Tân Trào 2.000 1.100 800 800 400 300 600 300 200
+1|314.3|xã Xuân Đài
+1|327.4|Ngã ba khu Chiềng qua Giáp địa giới hành chính
+1|333.9|11 1.000 600 400 400 250 200 300 200 100
+1|340.3|sân vận động Chiềng xã Tân Sơn
+1|353.4|Giáp địa giới hành chính
+1|359.9|12 Cầu Minh Thuận 700 390 280 280 150 110 210 120 110
+1|366.4|xã Tân Sơn
+1|379.5|Ngã ba vườn ươm xóm
+1|385.9|13 Giáp đường tỉnh 316E 600 330 240 240 130 100 180 110 100
+1|392.4|Mịn 2
+1|405.5|Giáp QL32 qua chợ
+1|412.0|14 Ngã ba Chóc - Lực - Mịn 600 330 240 240 130 100 180 110 100
+1|418.5|Đường
+1|431.6|Giáp địa giới hành chính
+1|438.0|15 Đường liên xã Giáp đường TL316C 900 500 360 360 200 140 270 150 110
+1|444.5|xã Võ Miếu
+1|461.6|Giáp địa giới hành chính
+1|468.0|16 Ngã ba Láng 700 390 280 280 150 110 220 110 100
+1|474.5|xã Long Cốc
+1|495.9|Ngã ba Tân Thịnh qua Giáp địa giới hành chính
+1|502.4|17 1.200 700 500 500 300 200 400 200 100
+1|508.8|khu Hoàng Văn xã Võ Miếu
+1|526.1|18 Cây xăng Hải Anh Đầu cầu Minh Thuận 1.200 700 500 736 400 300 600 300 200
+1|539.1|Ngã tư đường rẽ khu bến
+1|545.6|19 Đầu cầu Minh Thuận 1.100 600 500 500 300 200 300 200 100
+1|552.1|Gạo
+1|571.7|286 Bảng giá đất xã Minh Đài
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.1|STT Tên đường, phố
+2|44.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|56.8|20 Cầu Mịn QL32 Ngã ba xóm Lực 600 330 240 240 130 100 180 120 100
+2|69.3|Đường trục chính Ngã ba Ngọc Chấu, khu
+2|76.3|21 Khu Luông 1.200 700 500 500 300 200 400 200 100
+2|82.8|Đồng Gạo
+2|102.3|Nhà ông Lớp khu Lối qua Ngã ba cổng làng nghề
+2|108.8|22 600 330 240 240 130 100 180 130 120
+2|115.3|đội 8, qua Hoàng Văn Hoàng Văn
+2|134.8|23 Đường tỉnh 316C Đi Yên Bình khu Lũng 500 280 200 200 150 120 150 120 110
+2|147.3|24 Đất trong các khu: Đồng Thanh, Đồng Gạo 500 280 200 200 150 120 150 120 110
+2|170.0|Đất trong các khu dân cư: Lũng, Đép, Bến Gạo,
+2|177.0|25 400 220 160 160 120 110 120 110 100
+2|180.4|Các tuyến đường khác Luông, Mành, Văn Tân, Hoàng Văn, Láng, Tân Thịnh
+2|206.2|Ngã ba gần cầu Treo khu
+2|219.1|26 Láng đi khu Lối qua đội Nhà ông Chung khu Láng 400 220 160 160 120 110 120 110 100
+2|232.1|17
+2|248.6|Đất trong khu dân cư Minh Tâm, Minh Thanh, Đồng
+2|255.6|27 800 440 320 320 180 130 240 130 100
+2|261.6|Tâm, Đồng Thịnh
+2|279.1|Các tuyến đường khác
+2|292.1|28 chưa có tên trong bảng 500 200 150
+2|305.1|giá
+2|571.7|287 Bảng giá đất xã Minh Đài

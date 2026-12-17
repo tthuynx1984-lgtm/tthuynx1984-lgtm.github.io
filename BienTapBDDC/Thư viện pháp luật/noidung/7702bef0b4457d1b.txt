@@ -1,0 +1,141 @@
+1|30.5|Phụ lục số 79
+1|44.1|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ TOÀN THẮNG
+1|60.6|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|75.6|ĐVT: 1.000 đồng/m²
+1|94.4|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|102.5|STT Tên đường, phố
+1|109.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|131.0|Nhà ông Kiên (thửa đất
+1|137.5|1 Giáp xã Tân Lạc 4.000 2.900 2.200 2.990 2.150 1.590 2.620 1.870 1.400
+1|144.2|số 165, tờ bản đồ số 04)
+1|164.2|Đường Quốc lộ 6 Nhà ông Mạnh Hà xóm
+1|171.7|Hết nhà ông Kiên (thửa
+1|178.3|Tân Thành (thửa số 24
+1|184.8|2 đất số 165, tờ bản đồ số 3.000 2.200 2.010 2.240 1.680 1.500 1.960 1.400 1.310
+1|191.5|tờ bản đồ số 4 tiếp giáp
+1|198.1|04)
+1|204.7|xã Phong Phú
+1|218.8|Giáp đất xã Quyết Hết đất nhà ông Thế
+1|225.3|3 500 420 390 380 290 240 280 240 220
+1|232.0|Thắng cũ xóm Đừng
+1|245.4|4 Ngã ba trụ sở công an Ngầm Tân Sơn 500 420 390 380 290 240 280 240 220
+1|259.1|Qua cổng trường học
+1|265.6|5 Ngã ba trụ sở công an 700 460 370 530 350 280 470 320 260
+1|272.3|(xã Gia Mô cũ)
+1|285.7|6 Ngầm Tân Sơn Ngầm Úi 700 460 370 530 350 280 470 320 260
+1|292.1|Đường Tỉnh lộ 436
+1|299.4|Ngã ba nhà ông Dửng
+1|305.9|7 Ngầm Úi 500 420 390 380 290 240 280 240 220
+1|312.6|xóm Úi
+1|326.3|Hết nhà ông Đưng xóm
+1|332.8|8 Giáp xã Mường Bi 1.320 810 750 990 610 570 870 540 500
+1|339.5|Bùi Nước
+1|353.2|Giáp nhà ông Đưng xóm Giáp địa giới hành
+1|359.7|9 800 660 580 610 500 430 540 430 390
+1|366.4|Bùi Nước chính xã Lỗ Sơn cũ
+1|380.4|Hết thửa 210 tờ 7 (xã
+1|393.6|Gia Mỗ cũ) và hết xóm
+1|400.1|10 Ngã ba đường 436 300 270 260 250 230 220 230 210 200
+1|406.8|Trang giáp xã Quyết
+1|420.1|Thắng
+1|434.1|Ngã ba trụ sở công an đi
+1|440.6|11 Giáp xã Lỗ Sơn cũ 300 270 260 250 230 220 230 210 200
+1|447.3|xóm Trám
+1|461.2|Xóm Trám và đến ngã 3
+1|467.1|Đường trục xã
+1|474.3|12 Ngã ba đường 436 đi trường Mầm non xã Gia 300 270 260 250 230 220 230 210 200
+1|487.6|Mô cũ
+1|501.3|13 Ngã ba xóm Úi Ngã ba xóm Đồi Bệ 300 270 260 250 230 220 230 210 200
+1|515.0|Ngã ba đường 436 xóm
+1|521.5|14 Bãi rác Lỗ Sơn cũ 300 270 260 250 230 220 230 210 200
+1|528.2|Tân Lập
+1|541.9|Ngã ba đường tỉnh 436
+1|548.4|15 Hết khu dân cư 300 270 260 250 230 220 230 210 200
+1|555.1|xóm Tân Lập
+1|571.6|358 Bảng giá đất xã Toàn Thắng
+2|30.8|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|38.9|STT Tên đường, phố
+2|45.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|60.9|Ngã ba nhà bà Dư rẽ
+2|67.5|Ngã ba tiếp giáp QL6
+2|74.1|vào đường tỉnh lộ 436
+2|80.6|16 (nhà ông Lý thửa đất số 1.400 850 790 1.050 650 600 920 560 530
+2|87.4|(thửa đất số 60, tờ bản
+2|94.0|120, tờ bản đồ số 5)
+2|100.6|đồ 8)
+2|115.0|Ngã ba nhà bà Dư rẽ
+2|121.6|Ngã ba QL6 (nhà ông
+2|128.2|vào đường tỉnh lộ 436
+2|134.6|17 Lý thửa đất số 120, tờ 1.400 850 790 1.050 650 600 920 560 530
+2|141.4|(thửa đất số 60, tờ bản
+2|148.0|bản đồ số 5)
+2|154.6|đồ 8)
+2|168.4|18 Ngã ba nhà bà Dư Ngã ba tỉnh lộ 436 800 660 580 610 500 430 540 430 390
+2|182.3|Đi vòng qua trạm y tế xã
+2|188.9|Ngã ba sân thể thao xóm
+2|194.9|19 Đường trục xã Do Nhân cũ đến ngã ba 400 300 240 300 230 180 280 200 160
+2|202.1|Mương Dạ
+2|208.7|đường trục xã
+2|222.4|20 Ngã ba nhà ông Hùng Ngã ba nhà ông Kỷ 400 300 240 300 230 180 280 200 160
+2|236.4|Đi qua ngã ba nhà ông
+2|249.6|Minh xóm Tân Thành,
+2|256.1|21 Ngã ba Quốc lộ 6 800 660 580 610 500 430 540 430 390
+2|262.8|vòng lên nghĩa trang
+2|276.0|Tân Thành
+2|290.1|Nhà ông Minh xóm Tân
+2|296.5|22 Hết ranh giới xã 800 660 580 610 500 430 540 430 390
+2|303.3|Thành (Tân Lộ cũ)
+2|317.0|Ngã ba nhà ông Sản Hết đất ông Sổn (thửa
+2|323.4|23 800 660 580 610 500 430 540 430 390
+2|330.2|(thửa 41, tờ bản đồ 13) 817 tờ bản đồ 18)
+2|343.6|24 Ngã ba trụ sở công an Giáp xã Lỗ Sơn cũ 250 230 220 210 200 190 190 180 170
+2|357.3|Ngã ba đường 436 (đi
+2|363.8|25 Ngã ba đường 436 đi 250 230 220 210 200 190 190 180 170
+2|370.5|vòng)
+2|384.2|Ngã ba đường đi xóm Ngã tư trường Mầm non
+2|390.6|26 250 230 220 210 200 190 190 180 170
+2|397.4|Nhót vòng Gia Mô
+2|411.1|Ngã ba đường 436 đi Đi vòng cung đến
+2|417.6|27 250 230 220 210 200 190 190 180 170
+2|424.3|xóm Quắn đường tỉnh 436
+2|438.0|Ngã ba nhà văn hóa
+2|442.8|28 Đường trục thôn Ngã ba xóm Đồi Bệ 250 230 220 210 200 190 190 180 170
+2|451.2|xóm Nghẹ
+2|471.3|29 Ngã ba xóm Chiềng Đồi Lò than Tân Sơn 250 230 220 210 200 190 190 180 170
+2|491.7|Ngã ba đường 436 (tờ Ngã ba đường Tỉnh lộ
+2|498.2|30 250 230 220 210 200 190 190 180 170
+2|504.9|37 thửa 42 Lỗ Sơn cũ) 436 xóm Tân Lập
+2|521.0|31 Giáp xã Mường Bi Ngã ba trục xã 400 300 240 300 230 180 280 200 160
+2|539.9|32 Xóm Kha xã Mường Bi Ngã ba Tỉnh lộ 436 300 270 260 250 230 220 230 210 200
+2|571.6|359 Bảng giá đất xã Toàn Thắng
+3|30.8|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|38.9|STT Tên đường, phố
+3|45.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|67.5|Ngã ba các điểm tờ thửa
+3|74.1|Ngã ba trường TH và
+3|80.6|33 số (tờ 12 thửa 200 và tờ 300 270 260 250 230 220 230 210 200
+3|87.4|THCS xã Tân Lộ cũ
+3|94.0|12 thửa 256 Tân Lộ cũ)
+3|114.8|Đi đường vòng khu cư
+3|121.4|Ngã ba Tỉnh lộ 436 (tờ
+3|127.9|34 dân xóm Trăng (tờ 20 400 300 240 300 230 180 280 200 160
+3|134.6|21 thửa 18 Do Nhân cũ)
+3|141.2|thửa 627 Do Nhân cũ)
+3|155.4|Ngã ba Tỉnh lộ 436 (tờ Ngã ba Tỉnh lộ 436 xóm
+3|168.0|35 Đường trục thôn 36 thửa 242 Tân Lộc Úi (tờ 9 thửa 250 Lỗ 300 270 260 250 230 220 230 210 200
+3|181.8|cũ) Sơn cũ)
+3|195.7|Ngã ba nhà ông Quyền Hết nhà ông Ức xóm
+3|202.2|36 700 460 370 530 350 280 470 320 260
+3|208.9|xóm Rên Đừng
+3|222.9|Hết đất nhà ông Tôn
+3|229.5|Hết nhà ông Ức xóm
+3|235.9|37 xóm Đừng giáp xã 500 420 390 380 290 240 280 240 220
+3|242.7|Đừng
+3|249.3|Quyết Thắng
+3|263.2|Ngã ba nhà ông Quyền
+3|269.7|38 Giáp xã Lỗ Sơn 300 270 260 250 230 220 230 210 200
+3|276.4|xóm Rên
+3|290.3|Các tuyến đường
+3|303.4|39 khác chưa có tên 300 250 230
+3|316.7|trong bảng giá
+3|571.6|360 Bảng giá đất xã Toàn Thắng

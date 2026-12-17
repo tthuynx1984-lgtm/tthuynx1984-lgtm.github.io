@@ -1,0 +1,173 @@
+1|58.6|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|73.6|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|105.5|Số: 17/2026/QĐ-UBND Phú Thọ, ngày 14 tháng 5 năm 2026
+1|146.6|QUYẾT ĐỊNH
+1|162.7|Quy định bồi thường theo thiệt hại thực tế đối với trường hợp nhà ở,
+1|178.7|công trình phục vụ đời sống gắn liền với đất bị tháo dỡ hoặc phá dỡ
+1|194.8|một phần mà phần còn lại vẫn bảo đảm tiêu chuẩn kỹ thuật khi
+1|211.0|Nhà nước thu hồi đất trên địa bàn tỉnh Phú Thọ
+1|256.9|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|277.9|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15 được
+1|295.9|sửa đổi, bổ sung bởi Luật số 87/2025/QH15;
+1|316.9|Căn cứ Luật Đất đai số 31/2024/QH15 được sửa đổi, bổ sung bởi Luật số
+1|334.9|43/2024/QH15;
+1|355.9|Căn cứ Nghị quyết số 254/2025/QH15 ngày 11 tháng 12 năm 2025 của
+1|373.9|Quốc hội quy định một số cơ chế, chính sách tháo gỡ khó khăn, vướng mắc
+1|391.9|trong tổ chức thi hành Luật Đất đai;
+1|412.9|Căn cứ Nghị định số 88/2024/NĐ-CP ngày 15 tháng 7 năm 2024 của
+1|430.9|Chính phủ quy định về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất;
+1|451.9|Căn cứ Nghị định số 226/2025/NĐ-CP ngày 15 tháng 8 năm 2025 của
+1|469.9|Chính phủ sửa đổi, bổ sung một số điều của các nghị định quy định chi tiết thi
+1|487.9|hành Luật Đất đai;
+1|508.9|Căn cứ Nghị định số 49/2026/NĐ-CP ngày 31 tháng 01 năm 2026 của
+1|526.9|Chính phủ quy định chi tiết và hướng dẫn một số điều của Nghị quyết số
+1|544.9|254/2025/QH15 của Quốc hội quy định một số cơ chế, chính sách tháo gỡ khó
+1|562.9|khăn, vướng mắc trong tổ chức thi hành Luật Đất đai;
+1|583.9|Theo đề nghị của Giám đốc Sở Xây dựng;
+1|604.9|Ủy ban nhân dân ban hành Quyết định Quy định bồi thường theo thiệt hại
+1|622.9|thực tế đối với trường hợp nhà ở, công trình phục vụ đời sống gắn liền với đất
+1|640.9|bị tháo dỡ hoặc phá dỡ một phần mà phần còn lại vẫn bảo đảm tiêu chuẩn kỹ
+1|658.9|thuật khi Nhà nước thu hồi đất trên địa bàn tỉnh Phú Thọ.
+1|679.9|Điều 1. Phạm vi điều chỉnh
+1|700.9|Quyết định này quy định việc bồi thường theo thiệt hại thực tế đối với
+1|718.9|trường hợp nhà ở, công trình phục vụ đời sống gắn liền với đất bị tháo dỡ hoặc
+1|737.0|phá dỡ một phần khi Nhà nước thu hồi đất mà phần còn lại vẫn bảo đảm tiêu
+2|60.0|chuẩn kỹ thuật theo quy định của pháp luật có liên quan trên địa bàn tỉnh Phú
+2|78.1|Thọ.
+2|99.1|Điều 2. Đối tượng áp dụng
+2|120.1|1. Cơ quan quản lý đất đai, cơ quan quản lý nhà nước về xây dựng, tổ
+2|138.1|chức làm nhiệm vụ bồi thường, hỗ trợ, tái định cư, Ủy ban nhân dân cấp xã và
+2|156.1|các cơ quan, tổ chức, cá nhân khác có liên quan đến việc bồi thường khi Nhà
+2|174.1|nước thu hồi đất trên địa bàn tỉnh Phú Thọ.
+2|195.1|2. Người có đất bị thu hồi đồng thời là chủ sở hữu nhà ở, công trình phục
+2|213.1|vụ đời sống gắn liền với đất; chủ sở hữu nhà ở, công trình phục vụ đời sống gắn
+2|231.1|liền với đất trong trường hợp không đồng thời là người có đất bị thu hồi.
+2|252.1|3. Các đối tượng khác có liên quan đến việc xác định thiệt hại thực tế và
+2|270.1|bồi thường theo quy định tại Quyết định này.
+2|291.1|Điều 3. Nguyên tắc bồi thường
+2|312.1|1. Việc bồi thường đối với nhà ở, công trình phục vụ đời sống gắn liền với
+2|330.1|đất khi Nhà nước thu hồi đất được thực hiện theo thiệt hại thực tế, bảo đảm
+2|348.1|công khai, minh bạch, khách quan và đúng quy định của pháp luật về đất đai,
+2|366.1|xây dựng.
+2|387.1|2. Trường hợp sau khi tháo dỡ hoặc phá dỡ một phần mà phần còn lại của
+2|405.1|nhà ở, công trình phục vụ đời sống vẫn bảo đảm tiêu chuẩn kỹ thuật theo quy
+2|423.1|định của pháp luật về xây dựng (không làm mất ổn định kết cấu chịu lực chính,
+2|441.1|bảo đảm an toàn sử dụng, đáp ứng yêu cầu kỹ thuật tối thiểu và duy trì công
+2|459.1|năng sử dụng chính) thì phần bị tháo dỡ hoặc phá dỡ một phần được bồi thường
+2|477.1|theo thiệt hại thực tế.
+2|498.1|3. Việc bồi thường theo thiệt hại thực tế quy định tại khoản 2 Điều này chỉ
+2|516.1|áp dụng đối với nhà ở, công trình phục vụ đời sống mà tại thời điểm kiểm tra,
+2|534.1|xác nhận hiện trạng để lập phương án bồi thường đang bảo đảm điều kiện an
+2|552.1|toàn, còn khả năng sử dụng. Trường hợp không thuộc điều kiện quy định tại
+2|570.1|khoản này thì việc bồi thường, hỗ trợ được thực hiện theo quy định của pháp
+2|588.1|luật về đất đai và pháp luật có liên quan.
+2|609.1|4. Việc xác định tình trạng kỹ thuật của nhà ở, công trình phục vụ đời
+2|627.1|sống trước và sau khi tháo dỡ hoặc phá dỡ một phần được thực hiện trên cơ sở
+2|645.1|kiểm tra hiện trạng, hồ sơ kỹ thuật.
+2|666.1|Tổ chức làm nhiệm vụ bồi thường, hỗ trợ, tái định cư tự đánh giá tình
+2|684.1|trạng kỹ thuật phần còn lại của công trình và chịu trách nhiệm về kết quả thực
+2|702.1|hiện. Trường hợp cần thiết, tổ chức làm nhiệm vụ bồi thường, hỗ trợ, tái định cư
+2|720.1|thuê tổ chức tư vấn có đủ điều kiện năng lực theo quy định của pháp luật về xây
+2|738.2|dựng để đánh giá; nếu cần có thể lấy ý kiến của cơ quan chuyên môn về xây
+3|60.0|dựng. Kết quả đánh giá phải được lập thành văn bản, lưu trong hồ sơ và là căn
+3|78.1|cứ để lập, thẩm định, phê duyệt phương án bồi thường.
+3|99.1|5. Thiệt hại thực tế được xác định theo từng loại thiệt hại, bao gồm:
+3|120.1|a) Giá trị phần nhà ở, công trình bị tháo dỡ, phá dỡ được xác định theo
+3|138.1|giá trị xây dựng mới;
+3|159.1|b) Chi phí đối với phần công việc cần thiết để xử lý nhằm bảo đảm an
+3|177.1|toàn kết cấu, ổn định công trình và duy trì công năng sử dụng của phần còn lại,
+3|195.1|được xác định theo khối lượng cần thiết trên cơ sở kết quả đánh giá kỹ thuật
+3|213.1|theo quy định tại Quyết định này.
+3|234.1|Điều 4. Bồi thường đối với nhà ở, công trình phục vụ đời sống gắn liền
+3|252.1|với đất phải phá dỡ một phần mà phần còn lại vẫn bảo đảm tiêu chuẩn kỹ
+3|270.1|thuật
+3|291.1|1. Phạm vi thiệt hại được bồi thường bao gồm phần nhà ở, công trình
+3|309.1|phục vụ đời sống bị tháo dỡ hoặc phá dỡ và phần công việc cần thiết phải xử lý
+3|327.1|để bảo đảm an toàn kết cấu, hoàn thiện phần còn lại và duy trì công năng sử
+3|345.1|dụng theo mục đích hợp pháp của công trình.
+3|366.1|Trường hợp ranh giới thu hồi nằm giữa các bộ phận kết cấu chịu lực mà
+3|384.1|theo kết quả đánh giá kỹ thuật cần tháo dỡ, xử lý đến bộ phận kết cấu chịu lực
+3|402.1|liền kề để bảo đảm an toàn, ổn định công trình thì phần diện tích, khối lượng
+3|420.1|phải xử lý thêm được tính vào thiệt hại thực tế để bồi thường.
+3|441.1|2. Mức bồi thường đối với phần nhà ở, công trình bị tháo dỡ, phá dỡ được
+3|459.1|xác định theo thiệt hại thực tế.
+3|480.1|Thiệt hại thực tế trong trường hợp này được xác định bằng 100% giá trị
+3|498.1|xây dựng mới của phần bị tháo dỡ, phá dỡ theo đơn giá bồi thường do Ủy ban
+3|516.1|nhân dân tỉnh ban hành tại thời điểm lập phương án bồi thường.
+3|537.1|Trường hợp loại nhà ở, công trình hoặc hạng mục bị thiệt hại không có
+3|555.1|trong đơn giá do Ủy ban nhân dân tỉnh ban hành thì đơn vị, tổ chức thực hiện
+3|573.1|nhiệm vụ bồi thường, hỗ trợ, tái định cư thuê tổ chức tư vấn có đủ điều kiện
+3|591.1|năng lực để xác định giá trị làm cơ sở lập phương án bồi thường.
+3|612.1|Chi phí thuê tư vấn được tính vào chi phí tổ chức thực hiện bồi thường, hỗ
+3|630.1|trợ, tái định cư của dự án theo quy định.
+3|651.1|3. Mức bồi thường đối với phần công việc cần thiết phải xử lý phần còn
+3|669.1|lại của nhà ở, công trình được xác định theo khối lượng thực tế cần thiết trên cơ
+3|687.1|sở kết quả đánh giá kỹ thuật, bảo đảm an toàn kết cấu, ổn định công trình và duy
+3|705.1|trì công năng sử dụng; không bao gồm các nội dung cải tạo, nâng cấp hoặc làm
+3|723.1|tăng tiêu chuẩn kỹ thuật so với hiện trạng trước khi thu hồi đất.
+4|60.0|Việc xác định khối lượng và nội dung công việc cần xử lý thực hiện theo
+4|78.1|hướng dẫn tại Phụ lục ban hành kèm theo Quyết định này.
+4|99.1|Điều 5. Tổ chức thực hiện
+4|120.1|1. Tổ chức làm nhiệm vụ bồi thường, hỗ trợ, tái định cư có trách nhiệm
+4|138.1|kiểm tra, lập hồ sơ hiện trạng, xác định phạm vi thiệt hại; tổ chức thực hiện việc
+4|156.1|xác định tình trạng kỹ thuật của nhà ở, công trình bị ảnh hưởng theo quy định
+4|174.1|tại khoản 4 Điều 3 của Quyết định này; lập phương án bồi thường theo quy
+4|192.1|định.
+4|213.1|2. Sở Xây dựng chủ trì hướng dẫn, theo dõi, tổng hợp, đôn đốc việc thực
+4|231.1|hiện Quyết định này; phối hợp với cơ quan, đơn vị có liên quan giải quyết khó
+4|249.1|khăn, vướng mắc phát sinh về chuyên môn xây dựng.
+4|270.1|3. Cơ quan quản lý đất đai và UBND xã, phường thực hiện việc thẩm
+4|288.1|định, phê duyệt phương án bồi thường theo thẩm quyền và quy định của pháp
+4|306.1|luật.
+4|327.1|4. Trong quá trình thực hiện, nếu phát sinh khó khăn, vướng mắc, các cơ
+4|345.1|quan, đơn vị, địa phương kịp thời phản ánh về Sở Xây dựng để tổng hợp, báo
+4|363.1|cáo UBND tỉnh xem xét, xử lý.
+4|384.1|Điều 6. Điều khoản thi hành
+4|405.1|1. Quyết định này có hiệu lực thi hành kể từ ngày 01 tháng 6 năm 2026.
+4|426.1|2. Đối với phương án bồi thường, hỗ trợ, tái định cư đã được cấp thẩm
+4|444.1|quyền phê duyệt trước khi Quyết định này có hiệu lực thi hành thì thực hiện
+4|462.1|theo phương án đã được phê duyệt. Trường hợp phương án đang trong quá trình
+4|480.1|lập hoặc thẩm định thì thực hiện theo Quyết định này.
+4|501.1|3. Trong trường hợp các văn bản quy phạm pháp luật được viện dẫn trong
+4|519.1|Quyết định này thay đổi, bổ sung hoặc thay thế thì áp dụng theo văn bản quy
+4|537.1|phạm pháp luật mới.
+4|558.1|4. Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc các Sở; Thủ trưởng
+4|576.1|các ban, ngành; Chủ tịch Ủy ban nhân dân các xã, phường; các tổ chức, hộ gia
+4|594.1|đình, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.
+4|639.3|TM. ỦY BAN NHÂN DÂN
+4|655.3|KT. CHỦ TỊCH
+4|671.4|PHÓ CHỦ TỊCH
+4|703.7|Vũ Việt Văn
+5|58.6|PHỤ LỤC
+5|80.8|HƯỚNG DẪN XÁC ĐỊNH KHỐI LƯỢNG CÔNG VIỆC CẦN THIẾT
+5|102.7|(Kèm theo Quyết định số 17/2026/QĐ-UBND ngày 14 tháng 5 năm 2026
+5|118.7|của UBND tỉnh Phú Thọ)
+5|141.1|1. Phạm vi áp dụng
+5|162.9|Phụ lục này hướng dẫn việc xác định khối lượng công việc cần thiết phải
+5|179.0|xử lý đối với phần còn lại của nhà ở, công trình phục vụ đời sống gắn liền với
+5|195.2|đất theo quy định tại khoản 3 Điều 4 của Quyết định này.
+5|217.5|2. Nguyên tắc xác định
+5|239.4|2.1. Khối lượng công việc cần xử lý được xác định theo nguyên tắc chỉ
+5|255.4|tính các hạng mục cần thiết tối thiểu để:
+5|277.5|- Bảo đảm an toàn chịu lực của công trình;
+5|299.6|- Bảo đảm ổn định kết cấu;
+5|321.8|- Duy trì công năng sử dụng chính theo mục đích hợp pháp.
+5|343.9|2.2. Không tính vào khối lượng bồi thường:
+5|366.0|- Các nội dung cải tạo, nâng cấp, mở rộng công trình;
+5|388.0|- Các hạng mục làm tăng tiêu chuẩn kỹ thuật so với hiện trạng ban đầu;
+5|410.1|- Các hạng mục không bị ảnh hưởng trực tiếp bởi việc thu hồi đất.
+5|432.5|3. Xác định khối lượng thực tế
+5|454.3|3.1. Khối lượng công việc cần xử lý được xác định trên cơ sở:
+5|476.5|- Hồ sơ hiện trạng công trình;
+5|498.6|- Kết quả kiểm tra thực địa;
+5|520.7|- Kết quả đánh giá của cơ quan chuyên môn về xây dựng hoặc tổ chức tư
+5|536.7|vấn (trong trường hợp cần thiết).
+5|558.8|3.2. Trường hợp ranh giới thu hồi ảnh hưởng đến bộ phận kết cấu chịu lực,
+5|574.9|việc xác định khối lượng xử lý phải căn cứ yêu cầu bảo đảm an toàn công trình;
+5|591.0|trường hợp cần thiết có thể phải tháo dỡ, xử lý đến bộ phận kết cấu chịu lực liền
+5|607.1|kề.
+5|629.5|4. Tổ chức thực hiện
+5|651.4|Trường hợp có ý kiến khác nhau về phạm vi thiệt hại hoặc khối lượng
+5|667.5|công việc cần xử lý thì đơn vị, tổ chức thực hiện nhiệm vụ bồi thường, hỗ trợ,
+5|683.5|tái định cư thuê tổ chức tư vấn độc lập để đánh giá làm cơ sở xem xét, quyết
+5|699.6|định.

@@ -1,0 +1,225 @@
+1|32.2|Phụ lục số 12
+1|48.0|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ PHÙNG NGUYÊN
+1|64.0|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|78.4|ĐVT: 1.000 đồng/m²
+1|98.3|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|106.3|STT Tên đường, phố
+1|114.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|134.9|Cầu Trắng, xã Lâm
+1|147.7|1 Thao (TT Lâm Thao Cầu Phong Châu 10.000 5.500 3.600 4.000 2.200 1.600 3.000 1.700 1.200
+1|160.6|cũ)
+1|185.0|Giáp QL2D - Cầu Giáp địa phận xã Bản
+1|191.3|2 Đường Quốc lộ 32C 8.000 4.400 2.880 3.200 1.800 1.300 2.400 1.300 1.000
+1|197.9|Phong Châu Nguyên
+1|222.6|Cầu Phong Châu - Đối
+1|229.1|Cầu Trắng (xã Lâm
+1|235.3|3 với các vị trí có đường 8.000 4.400 2.880 3.200 1.800 1.300 2.400 1.300 1.000
+1|241.9|Thao cũ)
+1|248.3|gom
+1|274.8|Hết địa phận xã Phùng
+1|281.1|Giáp địa phận xã Bản
+1|287.5|4 Đường Quốc lộ 2D Nguyên (tiếp Giáp địa 4.000 2.200 1.440 1.600 900 600 1.200 700 500
+1|294.0|Nguyên
+1|300.5|phận xã Lâm Thao)
+1|323.8|Giáp địa phận xã Bản Nghĩa địa Vân Hùng
+1|330.0|5 6.000 3.300 2.160 2.400 1.300 1.000 1.800 1.000 700
+1|336.6|Nguyên (Cao Xá cũ) (Tứ Xã cũ)
+1|356.2|Nghĩa địa Vân Hùng Tiếp giáp địa phận xã
+1|362.0|6 Đường tỉnh 324B 10.000 5.500 3.600 4.000 2.200 1.600 3.000 1.700 1.200
+1|369.0|(Tứ Xã cũ) Bản Nguyên
+1|388.6|Giáp ĐT 324 (Ao Cá Nghĩa địa Vân Hùng
+1|394.8|7 6.000 3.300 2.160 2.400 1.300 1.000 1.800 1.000 700
+1|401.4|Bác Hồ Sơn Vi) (Tứ Xã cũ)
+1|427.9|Giáp đường QL32C
+1|440.7|8 Đường huyện ĐH08B Giáp TL324B (Ngã 5, xã Phùng 10.000 5.500 3.600 4.000 2.200 1.600 3.000 1.700 1.200
+1|453.6|Nguyên)
+1|484.2|Giáp địa phận xã Lâm Ao Cá Bác Hồ (lối rẽ
+1|490.6|9 10.000 5.500 3.600 4.000 2.200 1.600 3.000 1.700 1.200
+1|497.1|Thao đi xã Tứ Xã cũ)
+1|512.1|Đường tỉnh 324
+1|526.4|Ao Cá Bác Hồ (lối rẽ Giáp địa phận xã Bản
+1|532.6|10 8.000 4.400 2.880 3.200 1.800 1.300 2.400 1.300 1.000
+1|539.2|đi xã Tứ Xã cũ) Nguyên (Cao Xá cũ)
+1|571.8|95 Bảng giá đất xã Phùng Nguyên
+2|32.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|40.0|STT Tên đường, phố
+2|48.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|63.2|Giáp TL 324 (lối rẽ đi
+2|69.6|Giáp địa phận xã Lâm
+2|75.9|11 nhà thờ khu 17 Sơn Vi 8.000 4.400 2.880 3.200 1.800 1.300 2.400 1.300 1.000
+2|82.5|Thao (khu Lâm Nghĩa)
+2|88.9|cũ)
+2|102.8|Giáp QL32C (cây
+2|109.3|Giáp chân đê sông
+2|115.5|12 xăng Công ty Thiên 4.000 2.200 1.440 1.600 900 600 1.200 700 500
+2|122.1|Hồng (Quốc lộ 2D)
+2|128.5|Thanh
+2|141.9|13 Trục Bờ Xoan TL 324B 10.000 5.500 3.600 4.000 2.200 1.600 3.000 1.700 1.200
+2|155.1|14 Miếu Trò Cổng chợ mới 8.000 4.400 2.880 3.200 1.800 1.300 2.400 1.300 1.000
+2|168.5|Giáp TL324B (Chợ Giáp trục Bờ Xoan
+2|174.9|15 8.000 4.400 2.880 3.200 1.800 1.300 2.400 1.300 1.000
+2|181.4|cũ) (Sông hồng thủ đô)
+2|194.9|Công ty khai thác công
+2|201.2|16 Ông Lại (khu Lò Vôi) 8.000 4.400 2.880 3.200 1.800 1.300 2.400 1.300 1.000
+2|207.7|trình thủy lợi
+2|221.4|Giáp đường liên xã
+2|227.9|Trường mầm non Sơn
+2|234.1|17 (Trường THCS Sơn 6.000 3.300 2.160 2.400 1.300 1.000 1.800 1.000 700
+2|240.7|Vi 1
+2|247.1|Vi)
+2|266.1|Ngã tư phường
+2|272.5|Ngã ba ông Luyện
+2|278.9|18 (TL324) qua nhà thờ 8.000 4.400 2.880 3.200 1.800 1.300 2.400 1.300 1.000
+2|285.3|(khu 18, Sơn Vi cũ)
+2|291.8|Họ Giáo
+2|307.9|Các tuyến đường khác
+2|314.0|ĐT 324 (Giáp nhà
+2|320.3|19 Ao Đình Nội 8.000 4.400 2.880 3.200 1.800 1.300 2.400 1.300 1.000
+2|326.9|ông Chương Mai)
+2|344.0|Nhà ông Học, xã Lâm
+2|356.9|Thao (Khu Lâm
+2|363.2|20 Huyện đội 10.000 5.500 3.600 4.000 2.200 1.600 3.000 1.700 1.200
+2|369.7|Nghĩa, thị trấn Lâm
+2|382.6|Thao cũ)
+2|406.4|Quỹ tín dụng Sơn Vi Giáp địa phận xã Lâm
+2|412.8|21 10.000 5.500 3.600 4.000 2.200 1.600 3.000 1.700 1.200
+2|419.3|(Đường tránh ĐT 324) Thao
+2|442.9|Các lô đất thuộc tuyến đường tiếp giáp Chợ
+2|449.7|22 13.000 7.200 4.680 5.200 2.900 2.100 3.900 2.100 1.600
+2|455.8|Sơn Vi
+2|473.1|Tiếp giáp đường Liên Tiếp giáp Cầu Bờ Lờ
+2|479.3|23 6.000 3.300 2.160 2.400 1.300 1.000 1.800 1.000 700
+2|485.9|xã (THCS Sơn Vi) (xã Thanh Đình cũ)
+2|502.1|Giáp TL 324 (nhà ông
+2|508.5|24 Chùa Vĩnh Ninh 8.000 4.400 2.880 3.200 1.800 1.300 2.400 1.300 1.000
+2|514.9|Tuấn Hòa)
+2|531.3|25 Đoạn bê tông xi măng rộng từ 3 m trở lên 5.000 2.800 1.800 2.000 1.100 800 1.500 800 600
+2|550.8|26 Đoạn bê tông xi măng rộng dưới 3 m 4.000 2.200 1.440 1.600 900 600 1.200 700 500
+2|571.8|96 Bảng giá đất xã Phùng Nguyên
+3|32.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|40.0|STT Tên đường, phố
+3|48.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|65.4|Đoạn tương đối thuận lợi giao thông (đường
+3|72.3|27 3.000 1.700 1.080 1.200 700 500 900 500 400
+3|78.3|đất từ 3 m trở lên)
+3|95.6|Các tuyến đường khác Trường tiểu học và
+3|108.4|THCS Phùng Nguyên Giáp địa phận xã Bản
+3|114.8|28 5.000 2.800 1.800 2.000 1.100 800 1.500 800 600
+3|121.3|theo dọc kênh Diên Nguyên
+3|134.1|Hồng
+3|154.1|* Khu dân cư, khu đấu giá
+3|173.7|Khu dân cư mới được đầu
+3|186.4|29 tư một phần kết cấu hạ 5.000 2.000 1.500
+3|199.4|tầng
+3|214.4|Khu dân cư thảm bê tông
+3|220.8|30 6.000 2.400 1.800
+3|227.3|nhựa (từ 3 m trở lên)
+3|243.3|Khu dân cư thảm bê tông
+3|249.7|31 5.000 2.000 1.500
+3|256.2|nhựa (dưới 3 m)
+3|273.9|32 Khu dân cư nông thôn Vu Vị trí 1: Các lô tiếp giáp QL32C 10.000 4.000 3.000
+3|290.1|Tử
+3|293.9|33 Vị trí 2: Các khu còn lại 8.000 3.200 2.400
+3|313.3|34 Đất khu dân cư nông thôn Vị trí 1: Giáp QL32C 10.000 4.000 3.000
+3|326.2|xã Phùng Nguyên (xã
+3|337.4|35 Kinh Kệ cũ) Vị trí 2: Các khu còn lại 8.000 3.200 2.400
+3|357.7|36 Vị trí 1: Các ô tiếp giáp bờ kênh Diên Hồng 5.000 2.500 2.000
+3|367.4|Khu dân cư khu Bãi Kim
+3|376.3|37 Vị trí 2: Các lô đất còn lại 4.000 2.000 1.600
+3|400.3|Tuyến đường thuộc khu
+3|406.7|38 3.500 1.800 1.400
+3|413.2|đấu giá Ao Vù (khu 6)
+3|438.1|39 Khu Đồng Sau Chùa 8.000 3.200 2.400
+3|459.3|Băng 1 (tiếp giáp với đường từ giáp đường
+3|466.0|40 9.000 3.600 2.700
+3|470.3|Khu dân cư Đầu Tường, ĐH08 đến giáp đường QL32C)
+3|483.1|nhà Dèo (Sơn Dương cũ)
+3|493.3|41 Các lô đất còn lại 7.000 2.800 2.100
+3|517.9|42 Khu dân cư khu Sau Đồng 10.000 4.000 3.000
+3|544.2|43 Khu dân cư khu Đại Đình 10.000 4.000 3.000
+3|571.8|97 Bảng giá đất xã Phùng Nguyên
+4|32.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|40.0|STT Tên đường, phố
+4|48.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|66.2|Khu dân cư khu Sau Ao
+4|72.5|44 8.000 3.200 2.400
+4|79.0|Ngoài
+4|101.2|45 Khu dân cư Cầu Dáy 8.000 3.200 2.400
+4|120.5|Khu dân cư Quán Rùa
+4|133.3|46 (Tiếp giáp Quán Rùa-Mô 8.000 3.200 2.400
+4|146.2|Dưới, Quán Rùa-Lò Vôi)
+4|160.1|Khu tái định cư đường
+4|172.9|47 QL32C tránh qua TP. 8.000 3.200 2.400
+4|185.8|Việt Trì
+4|201.9|Vị trí 1: Các lô đất thuộc đoạn từ giáp QL32C
+4|208.7|48 10.000 4.000 3.000
+4|214.8|đến tiếp giáp Chợ Tứ Xã
+4|234.2|Vị trí 2: Các lô đất thuộc đoạn Bờ Xoan đi
+4|241.1|49 8.000 3.200 2.400
+4|247.1|Cống Bờ Dân
+4|264.5|Vị trí 3: Các lô đất thuộc đoạn từ tiếp giáp
+4|277.3|50 Chợ Tứ Xã đi xã Vĩnh Lại cũ (trục Bờ Thống 8.000 3.200 2.400
+4|290.1|Nhất)
+4|295.1|Khu nông thôn mới xã Tứ
+4|304.2|51 Vị trí 4: Các lô đất tiếp giáp Chợ Tứ Xã 15.000 6.000 4.500
+4|307.9|Xã
+4|321.7|Vị trí 5: Các lô đất tiếp giáp trục đường xung
+4|328.6|52 15.000 6.000 4.500
+4|334.6|quanh Chợ Tứ Xã
+4|355.6|Vị trí 6: Các lô đất thuộc đoạn từ tiếp giáp
+4|368.4|53 Chợ Tứ Xã đến giáp trục Bờ Xoan đi Cống Bờ 10.000 4.000 3.000
+4|381.2|Dân
+4|400.8|54 Vị trí 7: Các lô đất còn lại 6.000 2.400 1.800
+4|417.7|Khu dân cư khu 6 (Tứ Xã
+4|424.1|55 5.000 2.000 1.500
+4|430.6|cũ)
+4|445.2|Vị trí 1: Các lô đất thuộc đoạn từ giáp QL32C
+4|452.1|56 10.000 4.000 3.000
+4|458.1|Khu nhà ở và chợ đầu đến tiếp giáp Chợ Tứ Xã
+4|472.3|mối tại khu Đồng Na
+4|480.7|57 Vị trí 2: Các lô còn lại 8.000 3.200 2.400
+4|505.2|Các lô giáp đường liên xã (Tứ Xã cũ đi xã
+4|511.9|58 12.000 4.800 3.600
+4|518.1|Tuyến đường thuộc khu Vĩnh Lại cũ)
+4|532.4|đấu giá Đồng Bưởi
+4|542.4|59 Các lô còn lại 8.000 3.200 2.400
+4|571.8|98 Bảng giá đất xã Phùng Nguyên
+5|32.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+5|40.0|STT Tên đường, phố
+5|48.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+5|67.5|Khu dân cư Quán Rùa
+5|73.7|60 8.000 3.200 2.400
+5|80.3|(băng II, băng III)
+5|98.2|Khu dân cư Quán Rùa -
+5|104.6|61 8.000 3.200 2.400
+5|111.1|Lò Vôi
+5|124.5|Khu dân cư Quán Rùa -
+5|130.9|62 8.000 3.200 2.400
+5|137.3|Mô Dưới
+5|150.3|Các lô tiếp giáp đoạn từ Cổng chào Sơn Vi
+5|157.0|63 10.000 5.000 4.000
+5|163.1|Khu dân cư Đồng Com đến Trường mầm non Sơn Vi 1)
+5|176.1|Trám
+5|182.7|64 Các lô còn lại 8.000 3.500 2.800
+5|202.9|Khu dân cư Cống Ghem -
+5|209.3|65 10.000 5.000 4.000
+5|215.7|Đầm Dài
+5|235.2|Vị trí 1: Các lô đất tiếp giáp đường giao thông
+5|242.0|66 8.000 3.200 2.400
+5|248.0|hiện có (từ nhà thờ khu 17 đi đồng Con Lợn)
+5|255.5|Khu dân cư Bờ Giam
+5|275.1|67 Vị trí 2: Các lô đất còn lại 6.000 2.500 2.000
+5|297.7|Các lô tiếp giáp đoạn từ Cổng chào Sơn Vi
+5|304.3|68 Khu dân cư Cống Ghem - 10.000 5.000 4.000
+5|310.6|đến Trường mầm non Sơn Vi 1)
+5|317.2|Bờ Mọn
+5|325.9|69 Các lô còn lại 8.000 4.000 3.200
+5|340.4|70 Khu dân cư Hóc Gầy 8.000 3.200 2.400
+5|358.4|71 Vị trí 1: Giáp QL32C 8.000 3.200 2.400
+5|362.6|Khu dân cư nông thôn
+5|375.5|Cao Xá; Tứ Xã
+5|379.7|72 Vị trí 2: Vị trí còn lại 6.000 2.400 1.800
+5|404.2|Các tuyến đường khác
+5|410.4|73 2.000 800 600
+5|417.0|chưa có tên trong bảng giá
+5|571.8|99 Bảng giá đất xã Phùng Nguyên

@@ -1,0 +1,260 @@
+1|31.7|Phụ lục số 49
+1|46.9|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ THANH THỦY
+1|60.7|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|73.4|ĐVT: 1.000 đồng/m²
+1|86.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|93.6|STT Tên đường, phố
+1|100.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|113.8|1 Giáp xã Đào Xá Hết Bến xe khách 10.500 5.800 4.200 5.300 2.900 2.100 4.200 2.300 1.700
+1|127.1|2 Hết Bến xe khách Giáp xã Thanh Sơn 13.300 7.300 5.300 6.700 3.700 2.700 5.300 2.900 2.100
+1|133.3|Đường tỉnh 316
+1|140.5|Đường bê tông xi măng
+1|147.1|3 Giáp xã Đào Xá 9.500 5.200 3.800 4.700 2.600 1.900 3.800 2.100 1.500
+1|153.9|rẽ đi Chùa Phương Lâm
+1|167.2|Nút giao đường nhánh
+1|180.4|4 Ngã ba (trạm thuế) (nối đường tỉnh 317 - 13.300 8.300 6.000 7.500 4.100 3.000 6.000 3.300 2.400
+1|193.9|317G)
+1|207.2|Nút giao đường nhánh
+1|213.3|Đường tỉnh 317
+1|220.4|5 (nối đường tỉnh 317 - Hết chợ Bảo Yên 9.800 5.400 3.900 4.900 2.700 2.000 3.900 2.200 1.600
+1|233.8|317G)
+1|247.1|Hết địa phận xã (giáp xã
+1|253.7|6 Hết chợ Bảo Yên 6.300 3.500 2.500 3.200 1.700 1.300 2.500 1.400 1.000
+1|260.5|Tu Vũ)
+1|280.4|Điểm nối vào đường liên
+1|293.7|7 Giáp xã Đào Xá huyện Thanh Thủy - 10.000 5.500 4.000 5.000 2.800 2.000 4.000 2.200 1.600
+1|307.0|Thanh Sơn (vòng xuyến)
+1|327.1|Điểm nối vào đường liên
+1|333.2|Đường tỉnh 317G
+1|340.4|huyện Thanh Thủy - Nút giao đường tỉnh
+1|347.0|8 13.000 7.200 5.200 6.500 3.600 2.600 5.200 2.900 2.100
+1|353.7|Thanh Sơn (gần vòng 317D
+1|367.0|xuyến)
+1|380.4|Nút giao đường tỉnh Hết địa phận xã (giáp xã
+1|387.0|9 13.000 7.200 5.200 6.500 3.600 2.600 5.200 2.900 2.100
+1|393.7|317D Tu Vũ)
+1|408.7|10 Cống tiêu nước Đoan Hạ Đầu Cầu Trắng 11.000 6.100 4.400 5.500 3.000 2.200 4.400 2.400 1.800
+1|416.6|Đường tỉnh 317C
+1|425.5|11 Đường tỉnh 317 Đường tỉnh 317G 3.500 1.900 1.400 1.800 1.000 700 1.400 800 600
+1|440.6|Ngã ba đường tỉnh 317
+1|447.2|12 Ngã ba đường 317G 17.000 9.400 6.800 8.500 4.700 3.400 6.800 3.700 2.700
+1|453.9|(nhà ông Sậm)
+1|467.1|13 Ngã ba đường 317G Ngã tư xóm Gò 17.000 9.400 6.800 8.500 4.700 3.400 6.800 3.700 2.700
+1|483.7|Ngã tư xóm Gò đến cầu Chân đập Suối Rồng
+1|490.3|14 3.900 2.100 1.500 1.900 1.100 800 1.500 800 600
+1|496.8|Đường tỉnh 317D Máng (Khu du lịch)
+1|520.2|15 Ngã tư xóm Gò Ngã tư chợ Bến Phù Lao 4.200 2.300 1.700 2.100 1.200 800 1.700 900 700
+1|547.0|16 Ngã tư chợ Bến Phù Lao Hết địa phận xã 4.200 2.300 1.700 2.100 1.200 800 1.700 900 700
+1|571.4|248 Bảng giá đất xã Thanh Thủy
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.4|STT Tên đường, phố
+2|44.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|57.7|Nút giao đường nhánh
+2|64.3|17 Ngã tư chợ bến Phù Lao 3.900 2.100 1.500 1.900 1.100 800 1.500 800 600
+2|71.0|ĐT 317G
+2|84.4|Ngã ba đường rẽ đi mỏ
+2|91.0|18 Cầu Máng khu 7 2.800 1.500 1.100 1.400 800 600 1.100 600 400
+2|97.7|Ngọt
+2|111.0|Ngã ba đường rẽ mỏ Hết địa phận xã (giáp xã
+2|117.6|19 800 400 300 400 250 200 300 200 100
+2|124.3|Ngọt Cự Đồng)
+2|137.2|Đường tỉnh 317D Ngã ba đường rẽ đi Cầu
+2|144.3|20 Ngã tư chợ Bến Phù Lao 2.800 1.500 1.100 1.400 800 600 1.100 600 400
+2|151.0|Máng
+2|164.3|Hết địa phận xã Sơn
+2|170.9|21 Ngã tư xóm Gò 2.800 1.500 1.100 1.400 800 600 1.100 600 400
+2|177.6|Thủy (cũ)
+2|197.6|Ngã tư Thuỷ Trạm đi Tất Hết địa phận Sơn Thuỷ
+2|204.2|22 3.900 2.100 1.500 1.900 1.100 800 1.500 800 600
+2|210.9|Thắng huyện Thanh Sơn cũ
+2|230.9|Đường tỉnh 316 (nhà ông
+2|237.5|23 Đường xanh 11.600 6.400 4.600 5.800 3.200 2.300 4.600 2.500 1.800
+2|244.3|Toàn Hồng)
+2|257.6|Đường tỉnh 316 (nhà ông
+2|264.2|24 Nhà ông Phúc khu 6 7.000 3.900 2.800 3.500 1.900 1.400 2.800 1.500 1.100
+2|270.9|Thanh Thường)
+2|290.8|Ngã tư (đất nhà ông Giáp ao Mỳ (phía đối
+2|297.4|25 9.800 5.400 3.900 4.900 2.700 2.000 3.900 2.200 1.600
+2|304.2|Thanh Hành) diện cổng nhà ông Long)
+2|328.5|Ngã tư xóm Táo (nhà
+2|335.1|26 Đường đôi đi Đảo Ngọc 7.700 4.200 3.100 3.900 2.100 1.500 3.100 1.700 1.200
+2|341.8|Kiên Hằng)
+2|359.6|Đường tỉnh 317 rẽ đi khu
+2|372.8|27 du lịch nước khoáng Đường tỉnh lộ 317G 11.600 6.400 4.600 5.800 3.200 2.300 4.600 2.500 1.800
+2|386.2|nóng
+2|390.1|Đường trục xã
+2|404.8|Đoạn từ đường các nhánh thuộc khu vực Đồng Sạn,
+2|411.9|28 5.600 3.100 2.200 2.800 1.500 1.100 2.200 1.200 900
+2|418.2|thị trấn Thanh Thủy
+2|437.7|Đường tỉnh 316 đi
+2|450.9|29 Trường THPT Thanh Hết sân vận động 9.000 5.000 3.600 4.500 2.500 1.800 3.600 2.000 1.400
+2|464.4|Thủy
+2|477.7|Đường vào cổng Đình La
+2|484.3|30 Đường tỉnh 316 10.900 6.000 4.300 5.400 3.000 2.200 4.300 2.400 1.700
+2|491.0|Phù
+2|504.3|Trường THCS Thanh
+2|510.9|31 Đường tỉnh 316 9.500 5.200 3.800 4.700 2.600 1.900 3.800 2.100 1.500
+2|517.7|Thủy
+2|534.0|Giáp đất nhà ông Nê khu Hết khu du lịch Thanh
+2|540.6|32 9.500 5.200 3.800 4.700 2.600 1.900 3.800 2.100 1.500
+2|547.3|1 Lâm
+2|571.4|249 Bảng giá đất xã Thanh Thủy
+3|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|37.4|STT Tên đường, phố
+3|44.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|57.7|Ngã tư (nhà ông Chính)
+3|70.9|33 Nhà ông Nê khu 1 đi khu du lịch Thanh 3.500 1.900 1.400 1.800 1.000 700 1.400 800 600
+3|84.4|Lâm
+3|97.7|Cửa đặng (giáp xã Thạch
+3|110.9|34 Đường rẽ đi Thanh Lâm Khoán, huyện Thanh Sơn 9.500 5.200 3.800 4.700 2.600 1.900 3.800 2.100 1.500
+3|124.3|cũ)
+3|137.5|35 Chợ Bảo Yên Hết quán Anh Thi khu 5 11.000 6.100 4.400 5.500 3.000 2.200 4.400 2.400 1.800
+3|151.0|Đất nhà ông Tài Thủ,
+3|157.6|36 Hết nhà văn hóa khu 5 6.000 3.300 2.400 3.000 1.600 1.200 2.400 1.300 1.000
+3|164.3|khu 4
+3|177.1|37 Nhà văn hóa khu 5 đi xã Sơn Thủy (điểm nối vào 5.600 3.100 2.200 2.800 1.500 1.100 2.200 1.200 900
+3|191.0|Đường tỉnh 317 (Điểm
+3|197.6|Ngã ba chợ chiều mới
+3|204.3|chợ chiều cũ xã Đoan
+3|210.9|38 (đường vào UBND xã 3.200 1.700 1.300 1.600 900 600 1.300 700 500
+3|217.0|Đường trục xã Hạ) qua Bưu điện xã
+3|224.2|Đoan Hạ cũ)
+3|230.9|Đoan Hạ
+3|244.3|Đường tỉnh 317 (đầu dốc Ngã ba nhà ông Thắng
+3|250.9|39 2.800 1.500 1.100 1.400 800 600 1.100 600 400
+3|257.6|nhà ông Hải Thảo) Thanh
+3|270.9|Tỉnh lộ 317 (giáp ông Tỉnh lộ 317C (giáp ông
+3|277.5|40 3.500 1.900 1.400 1.800 1.000 700 1.400 800 600
+3|284.2|Hoa Tạc) Long Dung)
+3|297.4|41 Giáp chùa Đông Quang Nhà bà Sắt khu 4 2.300 1.300 900 1.200 600 500 900 500 400
+3|310.9|Tỉnh lộ 317C (giáp ông
+3|317.5|42 Nhà văn hóa khu 2 3.500 1.900 1.400 1.800 1.000 700 1.400 800 600
+3|324.2|Hựu)
+3|337.5|Nhà bà Nguyễn Thị Biên
+3|344.1|43 Giáp xã Đồng Trung cũ 3.500 1.900 1.400 1.800 1.000 700 1.400 800 600
+3|350.8|khu 4
+3|364.2|Nút giao đường tỉnh
+3|370.8|44 Ngã tư Thủy Trạm 1.800 1.000 700 900 500 400 700 400 300
+3|377.5|317G
+3|391.5|Đường giao thông liên
+3|398.1|Đường liên huyện
+3|404.8|huyện Thanh Thủy - Tiếp giáp với đường liên
+3|411.5|45 Thanh Thủy - Thanh 13.500 7.400 5.400 6.800 3.700 2.700 5.400 3.000 2.200
+3|418.2|Thanh Sơn (đường mới xã Đào Xá - Hoàng Xá
+3|424.8|Sơn
+3|431.5|mở)
+3|448.9|Đường rẽ đi trường
+3|455.5|46 Ngã ba Đảng ủy 9.800 5.400 3.900 4.900 2.700 2.000 3.900 2.200 1.600
+3|462.2|THCS Thanh Thủy
+3|486.7|Hết nhà ông Mão Thuỷ
+3|493.4|Ngã ba gần nhà ông
+3|498.0|47 Đường xanh khu 5 (điểm nối vào 7.400 4.000 2.900 3.700 2.000 1.500 2.900 1.600 1.200
+3|506.7|Tuyết khu 5
+3|513.3|đường chiến lược)
+3|536.3|Nhà văn hóa khu 2, xã
+3|542.9|48 Nhà văn hóa khu 5 6.000 3.300 2.400 3.000 1.600 1.200 2.400 1.300 1.000
+3|549.6|Bảo Yên cũ
+3|571.4|250 Bảng giá đất xã Thanh Thủy
+4|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|37.4|STT Tên đường, phố
+4|44.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|59.4|Giáp đất nhà ông Sinh
+4|72.7|Thông xã Thạch Khoán,
+4|86.1|49 Sau nhà ông Tân Loan huyện Thanh Sơn (hết 7.700 4.200 3.100 3.900 2.100 1.500 3.100 1.700 1.200
+4|99.4|địa phận thị trấn Thanh
+4|107.7|Đường chiến lược
+4|112.7|Thủy cũ)
+4|129.9|50 Đường tỉnh 317G UBND xã Sơn Thủy cũ 3.500 1.900 1.400 1.800 1.000 700 1.400 800 600
+4|145.3|Điểm nối đường tỉnh
+4|151.9|51 Điểm nối đường tỉnh 317 20.000 11.000 8.000 10.000 5.500 4.000 8.000 4.400 3.200
+4|158.7|317G
+4|172.0|Hết đất nhà ông Năng xã
+4|185.3|Bảo Yên (đường rẽ vào
+4|198.5|52 Đường rẽ vào Sơn Thủy Trung tâm điều dưỡng 7.000 3.900 2.800 3.500 1.900 1.400 2.800 1.500 1.100
+4|212.0|người có công thành phố
+4|225.3|Hà Nội)
+4|237.9|Tuyến đường còn lại Giáp nhà ông Năng xã Giáp xã Đoan Hạ (hết địa
+4|247.4|53 5.300 2.900 2.100 2.600 1.400 1.100 2.100 1.200 800
+4|251.2|trên địa bàn xã Bảo Yên cũ phận xã Bảo Yên cũ)
+4|271.7|Dốc cổng trường THCS
+4|278.3|54 Giáp xã Bảo Yên cũ 3.900 2.100 1.500 1.900 1.100 800 1.500 800 600
+4|285.1|xã Đoan Hạ
+4|302.7|Hết đất nhà ông Cường
+4|309.3|55 Ông Nguyễn Tiến Thụ 3.900 2.100 1.500 1.900 1.100 800 1.500 800 600
+4|316.0|Thanh khu 1
+4|334.0|* Khu quy hoạch
+4|351.3|56 Đường ≥ 9 m 11.000 5.500 4.400
+4|369.3|57 Đất thuộc khu quy Đường từ 6 m đến < 9 m 9.000 4.500 3.600
+4|385.0|58 hoạch khu dân cư mới Đường từ 3 m đến < 6 m 5.300 2.600 2.100
+4|405.3|59 Các trục đường < 3 m 5.000 2.500 2.000
+4|425.4|Đất thuộc khu quy
+4|429.8|60 Các trục đường ≥ 5 m 3.200 1.600 1.300
+4|438.7|hoạch các dự án đấu
+4|452.0|giá các khu dân cư
+4|460.8|61 Các trục đường <5 m 2.300 1.200 900
+4|465.3|còn lại (đất Bãi)
+4|489.7|62 Đất thuộc khu quy Các trục đường ≥ 5 m 2.800 1.400 1.100
+4|503.1|hoạch khu dân cư mới
+4|516.5|63 (khu vực đất đồi) Các trục đường < 5 m 2.800 1.400 1.100
+4|538.9|Khu dân cư, khu
+4|545.5|*
+4|552.2|đấu giá
+4|571.4|251 Bảng giá đất xã Thanh Thủy
+5|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+5|37.4|STT Tên đường, phố
+5|44.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+5|57.1|Đất khu vực vùng Các trục đường bê tông xóm (đường rộng ≥ 5m)
+5|64.2|64 10.200 5.100 4.100
+5|70.4|nước khoáng nóng thuộc khu vực nước khoáng nóng
+5|86.3|(thị trấn Thanh Thủy Các trục đường bê tông xóm (đường rộng < 5m)
+5|93.4|65 7.400 3.700 2.900
+5|99.6|cũ) thuộc khu vực nước khoáng nóng
+5|121.2|Đất khu vực vùng
+5|124.3|66 Các trục đường rộng ≥ 5 m 12.000 6.000 4.800
+5|134.5|nước khoáng nóng
+5|147.9|67 (xã Bảo Yên cũ) Các trục đường rộng dưới 5 m 10.000 5.000 4.000
+5|170.1|68 Đường ≥ 9 m 8.000 5.000 4.000
+5|180.0|Khu đô thị Đồng Sạn
+5|190.1|69 Đường < 9 m 6.000 3.200 2.400
+5|208.5|70 Đất khu đô thị Ba Cô; Trục đường ≥ 9 m 10.000 5.000 4.000
+5|223.5|71 khu đô thị Cửa Hàng Trục đường < 9 m 8.000 4.000 3.200
+5|242.9|Đất khu nhà ở kết hợp
+5|251.6|72 Trục đường ≥ 9 m 10.000 5.000 4.000
+5|256.3|du lịch nghỉ dưỡng
+5|269.6|cao cấp tại thị trấn
+5|282.9|Thanh Thủy và xã
+5|287.7|73 Trục đường < 9 m 8.000 4.000 3.200
+5|296.2|Bảo Yên
+5|319.8|Khu dân cư khu 1
+5|333.1|74 (Trại Lợn Đoan Hạ 3.500 1.800 1.400
+5|346.4|cũ)
+5|366.6|Các nhánh đường bê
+5|379.9|tông thuộc khu Ao
+5|386.5|75 6.700 3.300 2.700
+5|393.2|San, khu sân vận
+5|406.5|động cũ
+5|422.1|Các tuyến đường
+5|435.5|nhựa thuộc khu Ao
+5|442.2|76 11.300 5.700 4.500
+5|448.8|San, khu sân vận
+5|462.1|động cũ
+5|487.2|Đường nhánh khu
+5|500.5|77 vực Đấu giá Trường 9.500 4.700 3.800
+5|513.8|THPT Thanh Thủy cũ
+5|538.3|Đất khu vực Chằm
+5|545.0|78 6.700 3.300 2.700
+5|551.6|Mỳ
+5|571.4|252 Bảng giá đất xã Thanh Thủy
+6|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+6|37.4|STT Tên đường, phố
+6|44.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+6|58.7|Các tuyến đường khác chưa có tên trong bảng giá
+6|72.0|79 thuộc khu vực nội thị (có đường bê tông, đường 4.500 2.300 1.800
+6|85.3|rộng ≥ 5 m)
+6|102.3|Các tuyến đường Các tuyến đường khác chưa có tên trong bảng giá
+6|115.6|80 khác chưa có tên thuộc khu vực nội thị (có đường bê tông, đường 3.000 1.500 1.200
+6|128.9|trong bảng giá rộng < 5 m)
+6|152.2|Các tuyến đường khác chưa có tên trong bảng giá
+6|159.4|81 2.500 1.300 1.000
+6|165.5|không có đường bê tông
+6|571.4|253 Bảng giá đất xã Thanh Thủy

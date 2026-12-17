@@ -1,0 +1,273 @@
+1|31.6|Phụ lục số 45
+1|45.6|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ TAM NÔNG
+1|60.3|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|73.6|ĐVT: 1.000 đồng/m²
+1|91.3|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|97.3|STT Tên đường, phố
+1|104.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|115.9|1 Đầu Cầu Trung Hà Cổng KCN Trung Hà 12.000 6.600 4.800 6.000 3.300 2.400 4.800 2.600 1.900
+1|128.0|2 Cổng KCN Trung Hà Nút giao ĐT 316G (Km 67) 7.500 4.100 3.000 3.800 2.100 1.500 3.000 1.700 1.200
+1|140.2|Nhà bà Khánh (giáp Dân
+1|146.1|3 Nút giao ĐT 316G (Km 67) 8.000 4.400 3.200 4.000 2.200 1.600 3.200 1.800 1.300
+1|152.3|Quyền cũ)
+1|164.5|Nhà bà Khánh giáp (Dân Hết đất công ty TNHH Bình
+1|170.3|4 9.600 5.300 3.800 4.800 2.600 1.900 3.800 2.100 1.500
+1|176.6|Quyền cũ) Minh
+1|188.7|Nút giao HL 78 (ông Tuấn
+1|194.6|5 Công ty TNHH Bình Minh 10.800 5.900 4.300 5.400 3.000 2.200 4.300 2.400 1.700
+1|200.8|Na)
+1|212.4|Đường QL 32 (Đường Lý Nút giao HL 78 (ông Tuấn Nút giao đường Hồ Thiên
+1|218.8|6 13.200 7.300 5.300 6.600 3.600 2.600 5.300 2.900 2.100
+1|224.5|Nam Đế) Na) Hương (TL 316B)
+1|237.2|Nút giao đường Hồ Thiên Hết đất Cty CP đầu tư và
+1|249.1|7 Hương (TL 316B-UBND TM Việt Vương (Phúc 13.200 7.300 5.300 6.600 3.600 2.600 5.300 2.900 2.100
+1|261.4|xã) Hưng cũ)
+1|273.4|Hết đất Cty CP đầu tư và
+1|279.4|Đầu đê Tam Thanh (nhà
+1|285.3|8 TM Việt Vương (Phúc 9.000 5.000 3.600 4.500 2.500 1.800 3.600 2.000 1.400
+1|291.6|hàng sông Hồng)
+1|297.7|Hưng cũ)
+1|309.7|Đầu đê Tam Thanh (nhà Hết địa phận xã (giáp xã
+1|315.6|9 12.000 6.600 4.800 6.000 3.300 2.400 4.800 2.600 1.900
+1|321.8|hàng sông Hồng) Vạn Xuân)
+1|333.9|Nhà văn hóa khu 2, đường
+1|339.8|10 Giáp Quốc lộ 32 8.400 4.600 3.400 4.200 2.300 1.700 3.400 1.800 1.300
+1|346.1|Hồ Chí Minh
+1|351.6|Đường Hồ Chí Minh
+1|358.2|Nhà văn hóa khu 2, đường Hết địa phận xã (giáp xã
+1|364.1|11 7.200 4.000 2.900 3.600 2.000 1.400 2.900 1.600 1.200
+1|370.3|Hồ Chí Minh Vạn Xuân)
+1|386.5|Nút giao đường Trần Hưng Nút giao với đường nối
+1|398.5|12 Đạo (Ao Cửa Đền - Hưng QL32-QL70 (Địa phận xã 6.000 3.300 2.400 3.000 1.700 1.200 2.400 1.300 1.000
+1|401.7|Đường nối 2 khu công
+1|410.8|Hóa) Dân Quyền cũ)
+1|413.9|nghiệp: Trung Hà - Tam
+1|426.0|Nông
+1|430.6|Hết địa phận xã Tam Nông
+1|436.6|13 Cây xăng Hương Nộn 6.000 3.300 2.400 3.000 1.700 1.200 2.400 1.300 1.000
+1|442.7|(giáp xã Vạn Xuân)
+1|458.5|Nút giao QL32 (Siêu thị Hết địa phận Xuân Lộc cũ
+1|464.4|14 Đường tỉnh 316 5.000 2.800 2.000 2.500 1.400 1.000 2.000 1.100 800
+1|470.7|Thành Đạt) giáp xã Đào Xá
+1|487.3|Nút giao QL32 (Km 67 - Nút giao 316G (cổng nhà bà
+1|493.3|15 8.000 4.400 3.200 4.000 2.200 1.600 3.200 1.800 1.300
+1|499.4|khu đô thị Eco) Đông)
+1|517.2|Đường tỉnh 316G
+1|522.2|16 Nút giao QL32 (Km 69) Trạm y tế xã Dân Quyền cũ 6.000 3.300 2.400 3.000 1.700 1.200 2.400 1.300 1.000
+1|540.5|Hết địa phận xã Tam Nông
+1|546.4|17 Trạm y tế xã Dân Quyền cũ 5.000 2.800 2.000 2.500 1.400 1.000 2.000 1.100 800
+1|552.6|(giáp xã Đào Xá)
+1|572.4|234 Bảng giá đất xã Tam Nông
+2|31.0|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.0|STT Tên đường, phố
+2|43.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|55.7|Đầu đường ĐT 315, giáp Đầu đường ĐT 315, giáp địa
+2|67.6|18 Đường tỉnh 315 địa phận xã Vạn Xuân (khu phận xã Vạn Xuân (khu 1) 9.000 5.000 3.600 4.500 2.500 1.800 3.600 2.000 1.400
+2|80.0|3) đường đi Thanh Sơn
+2|92.0|Đường rẽ đi xã Thọ Văn, xã
+2|97.9|19 Đường tỉnh 316M Cây xăng Hà Huy 1.300 700 500 720 400 300 540 300 200
+2|104.1|Dị Nậu
+2|122.2|Cổng UBND Hương Nộn
+2|128.1|20 Đường Hồ Chí Minh 3.800 2.100 1.500 1.900 1.100 800 1.500 800 600
+2|134.3|cũ đi trường mầm non khu 7
+2|139.9|Đường huyện 73B
+2|152.5|Đường Hồ Chi Minh đi nhà Hết địa phận xã (giáp xã
+2|158.3|21 3.600 2.000 1.400 1.800 1.000 700 1.400 800 600
+2|164.6|văn hoá khu 1 Vạn Xuân)
+2|176.6|22 Lý Nam Đế (QL32) Nghĩa trang Mả Tây 10.000 5.500 3.200 4.000 2.200 1.600 3.000 1.700 1.200
+2|188.8|Nút giao đường Xuân
+2|194.7|23 Nghĩa trang Mả Tây 4.000 2.200 1.600 2.000 1.100 800 1.600 900 600
+2|200.5|Đường huyện 78 Nương
+2|213.1|Nút giao đường Xuân Hết đất nhà văn hóa khu 1
+2|219.0|24 3.500 1.900 1.400 1.800 1.000 700 1.400 800 600
+2|225.2|Nương (Xã Dân Quyền cũ)
+2|243.3|Nút giao QL32 (đầu cầu
+2|249.2|25 Đò Lời 5.000 2.800 2.000 2.500 1.400 1.000 2.000 1.100 800
+2|255.4|Trung Hà 2 bên đường gom)
+2|267.6|Đường huyện 80B
+2|274.0|Nút giao QL32 (đầu cầu
+2|286.0|26 Trung Hà 2 bên đường Bến phà cũ khu 12 5.500 3.000 2.200 2.800 1.500 1.100 2.200 1.200 900
+2|298.3|gom)
+2|311.0|Hết địa phận xã Tam Nông
+2|316.9|27 Đường QL70 đi Hòa Bình Nút giao QL 32 10.000 5.500 3.200 4.000 2.200 1.600 3.000 1.700 1.200
+2|323.1|(giáp xã Đào Xá)
+2|335.3|Nút Giao đường Lý Nam Nút giao đường Trần Hưng
+2|341.1|28 7.800 4.300 3.100 3.900 2.100 1.600 3.100 1.700 1.200
+2|347.4|Đế (UBND xã Tam Nông) Đạo (đèn đỏ)
+2|362.9|Nút giao đường Trần Hưng Nút giao đường Xuân
+2|368.9|29 Đường Hồ Thiên Hương 6.000 3.300 2.400 3.000 1.700 1.200 2.400 1.300 1.000
+2|375.0|Đạo (đèn đỏ) Nương
+2|392.3|Nút giao đường Xuân Cầu Bờ Đìa (giáp địa phận
+2|398.1|30 4.800 2.600 1.900 2.400 1.300 1.000 1.900 1.100 800
+2|404.4|Nương xã Đào Xá)
+2|419.9|Đất một bên Hồ Thiên Nút giao đường Lý Nam Đế
+2|425.8|31 Nút giao đường Lý Nam Đế 7.200 4.000 2.900 3.600 2.000 1.400 2.900 1.600 1.200
+2|432.0|Hương (đất bà Anh)
+2|451.8|Nút giao với đường nối
+2|457.8|Nút giao Đường Trần Hưng
+2|463.8|32 Đường Xuân Nương QL32-QL70 đi Hòa Bình 6.000 3.300 2.400 3.000 1.700 1.200 2.400 1.300 1.000
+2|469.9|Đạo
+2|476.1|(Địa phận xã Dân Quyền cũ)
+2|494.2|Nút giao ĐL 78 - Trần Nút giao đường Hồ Thiên
+2|500.0|33 9.600 5.300 3.800 4.800 2.600 1.900 3.800 2.100 1.500
+2|506.3|Hưng Đạo (bà Thủy) Hương (đèn đỏ)
+2|518.4|Nút giao đường Hồ Thiên Tòa án khu vực 4 (UBND
+2|524.0|34 Đường Trần Hưng Đạo 9.600 5.300 3.800 4.800 2.600 1.900 3.800 2.100 1.500
+2|530.6|Hương (đèn đỏ) Hưng Hóa cũ)
+2|542.7|Tòa án khu vực 4 (UBND
+2|548.6|35 Cây xăng Hương Nộn 5.400 3.000 2.200 2.700 1.500 1.100 2.200 1.200 900
+2|554.8|Hưng Hóa cũ)
+2|572.4|235 Bảng giá đất xã Tam Nông
+3|31.0|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|37.0|STT Tên đường, phố
+3|43.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|55.7|Nút giao đường Nguyễn Nút giao Trần Hưng Đạo
+3|61.6|36 3.500 1.900 1.400 1.800 1.000 700 1.400 800 600
+3|67.4|Đường Nguyễn Quang Quang Bích - Lý Nam Đế (Tòa án khu vực 4)
+3|79.5|Bích Nút giao Trần Hưng Đạo Cầu Bạch Đằng (giáp xã
+3|85.9|37 3.200 1.800 1.300 1.600 900 600 1.300 700 500
+3|92.1|(Tòa án khu vực 4) Thọ Văn)
+3|108.9|38 Đường Áp phan Nút giao Trần Hưng Đạo Cầu Bạch Đằng 6.000 3.300 2.400 3.000 1.700 1.200 2.400 1.300 1.000
+3|130.7|39 Đường bê tông Cầu Bạch Đằng Cầu Bờ Đìa 3.600 2.000 1.400 1.800 1.000 700 1.400 800 600
+3|152.6|40 Phố Bắc Giáp Đường Lý Nam Đế Đường Trần Hưng Đạo 2.200 1.200 900 1.100 600 400 900 500 300
+3|174.4|41 Phố Trúc Hoa Đường Hồ Thiên Hương Đường Nguyễn Quang Bích 2.200 1.200 900 1.100 600 400 900 500 300
+3|196.3|42 Phố Trúc Phê Đường Hồ Thiên Hương Đường Nguyễn Quang Bích 2.200 1.200 900 1.100 600 400 900 500 300
+3|218.1|43 Phố Minh Hương Đường Lý Nam Đế Đê Tam Thanh 2.200 1.200 900 1.100 600 400 900 500 300
+3|240.0|44 Phố Tân Hưng Đường Lý Nam Đế Đường Trần Hưng Đạo 2.200 1.200 900 1.100 600 400 900 500 300
+3|261.8|45 Phố Tiến Thịnh Đường Trần Hưng Đạo Đường Xuân Nương 2.200 1.200 900 1.100 600 400 900 500 300
+3|283.6|46 Phố Bạch Đằng Đường Xuân Nương Đường Hồ Thiên Hương 2.200 1.200 900 1.100 600 400 900 500 300
+3|304.9|Đường Hồ Thiên Hương
+3|310.8|47 Phố Ngô Quyền Cầu Bạch Đằng 2.200 1.200 900 1.100 600 400 900 500 300
+3|317.0|(Nhà bà Tiền)
+3|337.3|Đường Hồ Thiên Hương Đường Hồ Thiên Hương
+3|343.2|48 Phố Hội Yên 2.200 1.200 900 1.100 600 400 900 500 300
+3|349.4|(Nhà bà Dần) (Nhà bà Tiền)
+3|369.7|Đường Nguyễn Quang Bích Đường Nguyễn Quang Bích
+3|375.6|49 Phố Tân Tiến 2.200 1.200 900 1.100 600 400 900 500 300
+3|381.8|(Trạm y tế xã) (Nhà ông Vĩnh khu 4)
+3|408.0|50 Phố Liên Hoa Đường Nguyễn Quang Bích Phố Bắc Giáp 2.200 1.200 900 1.100 600 400 900 500 300
+3|434.5|Điểm nối đường Nguyễn Phố Tân Tiến (Trạm bơm
+3|440.4|51 Phố Đồng Quan 2.200 1.200 900 1.100 600 400 900 500 300
+3|446.7|Quang Bích Đá Đen)
+3|466.9|Nút giao đường Lý Nam Đế Nút giao đường Trần Hưng
+3|472.8|52 5.300 2.900 2.100 2.500 1.400 1.000 1.900 1.000 700
+3|479.1|(Công ty Việt Vương) Đạo
+3|499.3|Điểm nối với đường Trần Điểm nối đường Xuân
+3|504.8|53 Đất ở các vị trí khác 5.300 2.900 2.100 2.500 1.400 1.000 2.000 1.100 800
+3|511.4|Hưng Đạo (TTTT xã) Nương
+3|525.8|Điểm nối đường Nguyễn
+3|531.8|Điểm nối đường Hồ Thiên
+3|537.6|54 Quang Bích (cầu Bạch 3.200 1.700 1.300 1.500 800 600 1.200 700 500
+3|543.9|Hương (cầu Bờ Đìa)
+3|550.0|Đằng)
+3|572.4|236 Bảng giá đất xã Tam Nông
+4|31.0|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|37.0|STT Tên đường, phố
+4|43.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|69.2|Đoạn đường giao thông trục chính nội xã Dân Quyền cũ,
+4|81.3|gồm các đoạn: Từ UBND xã Hồng Đã cũ đến hết đất ở
+4|93.4|ông Tiết Lan, Khu 15 Dân Quyền (thửa 41, tờ 46); Đoạn
+4|105.5|từ cầu Chui đến hết đất ông Mẩu, khu 14 Dân Quyền
+4|117.7|(thửa 249, tờ 49); Đoạn từ cổng làng Liên Hoa qua khu
+4|129.8|10 đến đầu chuôn Tư Văn, qua nhà văn hóa khu 11, đấu
+4|141.9|nối TL 316G đất ông Khương, thửa 102, tờ 36); Đoạn từ
+4|148.3|55 5.000 2.800 2.000 2.500 1.400 1.000 2.000 1.100 800
+4|154.0|điểm nối TL316G (đất bà Ngân khu 8, thửa 149, tờ 17)
+4|166.1|qua đền Chó, nhà văn hóa khu 7, qua đình Thắng Lợi đến
+4|178.3|điểm nối QL70 đi Hòa Bình; Đoạn từ điểm nối TL 316G
+4|190.4|(ông Thái khu 5, thửa 291, tờ 8) qua trường tiểu học đến
+4|202.5|đền Chó khu 6; Đoạn từ điểm nối QL32 (ông Tuyên thửa
+4|214.6|87, tờ 65) qua ngã tư đi nhà văn hóa khu 3, qua UBND xã
+4|219.7|Đất ở các vị trí khác
+4|226.8|Dậu Dương cũ đến điểm nối HL78
+4|259.5|Nối đường tỉnh 316G (khu Điểm nối đường tỉnh 316G
+4|271.5|56 vực cổng đình Thượng khu vực đất ông Thủy (khu 5.000 2.800 2.000 2.500 1.400 1.000 2.000 1.100 800
+4|283.8|Nông) 10)
+4|302.1|Thửa 237, tờ BĐ số 35 (xã
+4|314.0|57 Nút giao đường 316G Dân Quyền cũ) - đường 1.400 800 600 700 400 300 600 300 200
+4|326.4|tránh lũ
+4|344.6|Điểm nối QL32 qua cổng Cầu Gò khu 4, xã Dân
+4|350.5|58 1.200 700 500 600 350 250 500 300 200
+4|356.7|ông Thuần Quyền
+4|379.3|59 Đất một bên đường ven ao cá Bác Hồ khu 9 Dân Quyền 4.200 2.300 1.700 2.100 1.200 800 1.700 900 700
+4|406.7|Đường thôn xóm Áp phan
+4|418.8|nhựa rộng 3m trở lên
+4|424.7|60 4.500 2.500 1.800 1.800 1.000 700 1.400 800 600
+4|430.9|không qua các trục đường
+4|443.1|trên tại Dân Quyền (cũ)
+4|467.8|Đường thôn xóm bê tông
+4|479.9|xi măng rộng trên 3m tại
+4|485.9|61 2.500 1.400 1.000 1.000 600 400 800 400 300
+4|492.0|Hưng Hóa, Dân Quyền
+4|504.1|(cũ)
+4|525.0|Đường thôn xóm bê tông
+4|537.0|62 xi măng dưới 3m tại Hưng 1.500 900 600 600 350 250 450 250 200
+4|549.3|Hóa, Dân Quyền (cũ)
+4|572.4|237 Bảng giá đất xã Tam Nông
+5|31.0|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+5|37.0|STT Tên đường, phố
+5|43.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+5|59.8|Đường thôn xóm có
+5|71.8|63 đường bê tông, đường 5.000 2.750 2.000 2.000 1.100 800 1.500 830 600
+5|84.1|nhựa rộng 3,0 m trở lên
+5|100.3|Đất ở hai bên đường thôn
+5|112.4|xóm có đường bê tông,
+5|118.3|64 4.500 2.480 1.800 1.800 990 720 1.350 740 540
+5|124.5|đường nhựa nhỏ hơn 3,0
+5|136.6|m tại Hương Nộn (cũ)
+5|154.5|* Khu dân cư, khu đấu giá
+5|172.0|Khu dân cư nông thôn mới
+5|183.9|65 dọc ĐT.316G xã Dân 8.000 4.000 3.200
+5|196.3|Quyền
+5|207.8|66 Đường ≥20 m 7.200 3.600 2.900
+5|219.9|67 Khu nhà ở đô thị Đồng Và Đường từ 15 m đến <20 m 4.800 2.400 1.900
+5|232.0|68 Đường <15 m 4.200 2.100 1.700
+5|244.2|69 Mặt cắt ≥ 16,5 m 12.000 6.000 4.800
+5|250.2|Khu đô thị Quốc Huy
+5|256.3|70 Mặt cắt < 16,5 m 10.000 5.000 4.000
+5|268.4|71 Khu đấu giá Đá Cú (Hưng Mặt đường Huyện lộ 78 10.000 5.000 4.000
+5|280.5|72 Hóa cũ) Đường quy hoạch 8.000 4.000 3.200
+5|296.5|73 Khu đấu giá Con Loe Mặt đường Huyện lộ 78 10.000 5.000 4.000
+5|308.6|(Hưng Hóa cũ) đường quy
+5|319.7|74 hoạch Đường quy hoạch 8.000 4.000 3.200
+5|337.3|Đấu giá khu 3, khu 4 Dân
+5|343.2|75 9.600 4.800 3.800
+5|349.4|Quyền
+5|361.1|76 Mặt đường tỉnh 316G 10.000 5.000 4.000
+5|367.1|Đấu giá khu 8 Dân Quyền
+5|373.2|77 Các băng còn lại 7.000 3.500 2.800
+5|385.3|78 Đấu giá khu 14 Dân Băng 1 (đường tỉnh 316) 15.000 6.000 4.500
+5|397.4|79 Quyền Các băng còn lại 10.000 5.000 4.000
+5|410.1|Khu đấu giá quyền sử
+5|421.9|80 dụng đất tại khu 8, xã 8.000 4.000 3.200
+5|434.3|Hương Nộn
+5|445.8|81 Khu đấu giá Khu Đa cộc, Băng 1: Đường nối 2 khu công nghiệp 9.600 4.800 3.800
+5|457.9|82 Hương Nộn (giai đoạn 2) Các băng còn lại 7.200 3.600 2.900
+5|470.4|83 Khu đấu giá khu Hố Đá 4.800 2.400 1.900
+5|482.2|84 Trục đường 15 m; 14 m 7.000 3.500 2.800
+5|488.2|Khu dân cư nông thôn mới
+5|494.3|85 Trục đường 12 m 6.000 3.000 2.400
+5|500.3|Hương Nộn
+5|506.4|86 Trục đường 9 m 5.000 2.500 2.000
+5|518.5|87 Khu 5, Hương Nộn Băng 1 10.000 5.000 4.000
+5|530.7|88 (đường đi cầu phao) Các băng còn lại 8.000 4.000 3.200
+5|542.8|89 Khu Láng trên, Hương Băng 1 10.000 5.000 4.000
+5|554.9|90 Nộn Các băng còn lại 8.000 4.000 3.200
+5|572.4|238 Bảng giá đất xã Tam Nông
+6|31.0|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+6|37.0|STT Tên đường, phố
+6|43.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+6|58.5|91 Khu 6 (Nương Bể) Hưng Băng 1 10.000 5.000 4.000
+6|70.6|Hóa (đường Xuân Nương
+6|81.4|92 đi Dân Quyền) Các băng còn lại 8.000 4.000 3.200
+6|104.7|Khu tái định cư Đá cú (Tái
+6|116.8|định cư Đường giao thông
+6|128.9|nối từ QL.32 đi ĐT.316
+6|134.8|93 7.000 3.500 2.800
+6|141.1|kết nối khu công nghiệp
+6|153.2|Tam Nông với khu công
+6|165.3|nghiệp Trung Hà)
+6|189.4|Các tuyến đường khác
+6|195.3|94 3.600 1.800 1.400
+6|201.6|chưa có tên trong bảng giá
+6|572.4|239 Bảng giá đất xã Tam Nông

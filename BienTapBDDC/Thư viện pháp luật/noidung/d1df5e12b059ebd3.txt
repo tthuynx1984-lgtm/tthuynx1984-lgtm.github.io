@@ -1,0 +1,77 @@
+1|30.7|Phụ lục số 89
+1|43.4|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ MAI HẠ
+1|56.4|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|68.8|ĐVT: 1.000 đồng/m²
+1|86.8|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|93.0|STT Tên đường, phố
+1|99.9|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|114.1|Giáp địa giới hành chính xã
+1|120.5|1 Đường vào sân vận động 5.040 1.770 1.010 3.460 1.220 700 3.030 1.070 610
+1|126.7|Mai Châu (khu Mỏ Luông)
+1|143.3|Đường vào Mỏ đá xóm
+1|149.7|2 Đường vào sân vận động 1.770 1.010 750 1.220 700 520 1.070 610 450
+1|155.9|Chiềng Châu
+1|174.1|Đường vào Mỏ đá xóm
+1|180.5|3 Đường Quốc lộ 15A Hết nhà ông Vì Văn Tùng 1.010 750 650 700 520 450 610 450 400
+1|186.7|Chiềng Châu
+1|206.3|4 Giáp nhà ông Vì Văn Tùng Đỉnh dốc Kẹm Hem 1.120 700 560 780 490 390 690 430 340
+1|226.2|5 Đỉnh dốc Kẹm Hem Suối Co Mòn 3.840 1.120 700 2.640 780 490 2.310 690 430
+1|243.0|Suối Co Bông (giáp tỉnh
+1|249.3|6 Suối Co Mòn 700 560 480 490 390 340 430 340 290
+1|255.6|Thanh Hóa)
+1|268.0|Ngã ba đường rẽ vào xóm
+1|274.2|7 Đường Tỉnh lộ 439 Ngã ba xóm Nghẹ 1.200 960 830 840 670 570 730 580 510
+1|280.6|Củm
+1|295.1|8 Đường ĐH60 Ngã ba xóm Lầu Ngã ba nối đường tỉnh 439 1.200 960 830 840 670 570 730 580 510
+1|314.0|Nhà ông Mạc Văn Thảo Hết nhà ông Hà Văn Thân
+1|320.2|9 5.040 1.770 1.010 3.460 1.220 700 3.030 1.070 610
+1|326.6|xóm Chiềng Châu ngã ba Nà Từm
+1|347.3|Giáp nhà ông Hà Văn Thân
+1|353.7|10 Xóm Lác 3 5.040 1.770 1.010 3.460 1.220 700 3.030 1.070 610
+1|359.9|ngã ba Nà Từm
+1|369.4|Đường trục thôn
+1|380.7|11 Ngã ba xóm Thanh Mai Đầu cầu xóm Thanh Mai 3.840 1.120 700 2.640 780 490 2.310 690 430
+1|401.0|12 Đầu cầu xóm Thanh Mai Giáp xã Bao La 1.200 960 830 840 670 570 730 580 510
+1|417.5|Hết nhà ông Hoàng Chinh
+1|423.7|13 Đầu cầu Đồng Uống 5.000 3.600 3.000 3.430 2.490 2.060 3.000 2.200 1.810
+1|430.1|xóm Chiềng Hạ
+1|445.9|14 Quốc lộ 15 từ xóm Mỏ Hết xóm Chiềng Châu 890 650 470 520 450 340 450 400 290
+1|462.5|Đường quốc lộ 15 từ Bản
+1|468.8|15 Hết xóm Lầu 660 480 350 390 340 250 340 290 220
+1|473.0|Các ngõ chính Sai Khao
+1|490.0|Đường quốc lộ 15 từ xóm
+1|496.3|16 Hết xóm Khán 660 480 350 390 340 250 340 290 220
+1|502.6|Nghẹ
+1|516.9|Đường bê tông trong nội
+1|529.6|xóm Đồng Uống, xóm
+1|535.8|17 660 480 350 390 340 250 340 290 220
+1|542.2|Tiền Phong, xóm Chiềng
+1|554.8|Hạ.
+1|572.1|388 Bảng giá đất xã Mai Hạ
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.0|STT Tên đường, phố
+2|43.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|57.8|Đường bê tông xóm Khả,
+2|70.4|18 xóm Củm, xóm Lọng, 350 220 150 210 150 110 180 140 100
+2|83.1|xóm Khán
+2|97.5|Khu tái định thuỷ điện
+2|109.9|19 Hồi Xuân xóm Thanh 1.200 840 730
+2|122.7|Mai
+2|141.4|Các tuyến đường khác chưa
+2|154.0|có tên trong bảng giá thuộc
+2|160.2|20 5 60 410 360
+2|166.6|trục đường chính liên thôn
+2|179.2|(khu vực xã Vạn Mai cũ)
+2|204.3|Các tuyến đường khác chưa
+2|210.0|Các tuyến đường khác
+2|216.9|có tên trong bảng giá thuộc
+2|222.6|21 chưa có tên trong bảng 2 90 220 190
+2|229.5|trục đường chính liên thôn
+2|235.2|giá
+2|242.1|(khu vực xã Mai Hạ cũ)
+2|260.9|Các tuyến đường khác chưa
+2|273.5|có tên trong bảng giá thuộc
+2|286.0|22 trục đường chính liên thôn 7 50 550 480
+2|298.7|(khu vực xã Chiềng Châu
+2|311.3|cũ)
+2|572.1|389 Bảng giá đất xã Mai Hạ

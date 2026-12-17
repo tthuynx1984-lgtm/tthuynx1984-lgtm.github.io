@@ -1,0 +1,448 @@
+1|74.0|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|89.0|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|118.5|Số: 135/2025/QĐ-UBND Phú Thọ, ngày 22 tháng 12 năm 2025
+1|150.8|QUYẾT ĐỊNH
+1|166.9|Ban hành Quy định một số nội dung có liên quan đến hoạt động đo đạc
+1|182.9|và bản đồ trên địa bản tỉnh Phú Thọ
+1|227.1|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15 ngày 16
+1|247.1|tháng 6 năm 2025;
+1|270.1|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15
+1|290.1|ngày 19 tháng 02 năm 2025; Luật sửa đổi, bổ sung một số điều của Luật Ban
+1|310.2|hành văn bản quy phạm pháp luật số 87/2025/QH15 ngày 25 tháng 6 năm
+1|330.1|2025;
+1|353.1|Căn cứ Luật Đo đạc và Bản đồ số 27/2018/QH14 ngày 14 tháng 6 năm 2018;
+1|376.2|Căn cứ Luật Đất đai số 31/2024/QH15 ngày 18 tháng 01 năm 2024; Luật sửa
+1|396.1|đổi, bổ sung một số điều của Luật Đất đai, Luật Nhà ở, Luật Kinh doanh bất động
+1|416.1|sản và Luật Các tổ chức tín dụng số 43/2024/QH15 ngày 29 tháng 6 năm 2024;
+1|439.2|Căn cứ Nghị định số 27/2019/NĐ-CP ngày 13 tháng 3 năm 2019 của
+1|459.1|Chính phủ quy định chi tiết một số điều của Luật Đo đạc và Bản đồ; Nghị định
+1|479.1|số 136/2021/NĐ-CP ngày 31 tháng 12 năm 2021 của Chính phủ sửa đổi, bổ
+1|499.2|sung một số điều của Nghị định số 27/2019/NĐ-CP ngày 13 tháng 3 năm 2019
+1|519.1|của Chính phủ quy định chi tiết một số điều của Luật Đo đạc và Bản đồ;
+1|542.1|Căn cứ Nghị định số 101/2024/NĐ-CP ngày 29 tháng 7 năm 2024 của
+1|562.2|Chính phủ quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận
+1|582.1|quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất và hệ thống thông tin
+1|602.1|đất đai;
+1|625.2|Căn cứ Nghị định số 102/2024/NĐ-CP ngày 30 tháng 7 năm 2024 của
+1|645.1|Chính phủ quy định chi tiết thi hành một số điều của Luật Đất đai;
+1|668.2|Căn cứ Nghị định số 131/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của
+1|688.2|Chính phủ quy định phân định thẩm quyền của chính quyền địa phương 02 cấp
+1|708.1|trong lĩnh vực quản lý nhà nước của Bộ Nông nghiệp và Môi trường;
+1|731.2|Căn cứ Nghị định số 136/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của Chính
+1|751.2|phủ quy định phân quyền, phân cấp trong lĩnh vực nông nghiệp và môi trường;
+2|77.0|Căn cứ Nghị định số 151/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của
+2|97.0|Chính phủ quy định về phân định thẩm quyền của chính quyền địa phương 02
+2|116.9|cấp, phân quyền, phân cấp trong lĩnh vực đất đai;
+2|140.0|Căn cứ Nghị định số 226/2025/NĐ-CP ngày 15 tháng 8 năm 2025 của
+2|160.0|Chính phủ sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết thi
+2|179.9|hành Luật Đất đai;
+2|203.0|Căn cứ Thông tư số 68/2015/TT-BTNMT ngày 22 tháng 12 năm 2015 của
+2|223.0|Bộ trưởng Bộ Tài nguyên và Môi trường quy định kỹ thuật đo đạc trực tiếp địa
+2|242.9|hình phục vụ thành lập bản đồ địa hình và cơ sở dữ liệu nền địa lý tỷ lệ 1:500,
+2|263.0|1:1000, 1:2000, 1:5000;
+2|286.0|Căn cứ Thông tư số 24/2018/TT-BTNMT ngày 15 tháng 11 năm 2018 của
+2|306.0|Bộ trưởng Bộ Tài nguyên và Môi trường quy định về kiểm tra, thẩm định,
+2|326.0|nghiệm thu chất lượng sản phẩm đo đạc và bản đồ; Thông tư số 19/2024/TT-
+2|346.0|BTNMT ngày 31 tháng 10 năm 2024 của Bộ trưởng Bộ Tài nguyên và Môi
+2|366.0|trường sửa đổi bổ sung một số điều của Thông tư số 24/2018/TT-BTNMT ngày
+2|386.0|15 tháng 11 năm 2018 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định về
+2|406.0|kiểm tra, thẩm định, nghiệm thu chất lượng sản phẩm đo đạc và bản đồ;
+2|429.0|Căn cứ Thông tư số 26/2024/TT-BTNMT ngày 26 tháng 11 năm 2024 của
+2|449.0|Bộ trưởng Bộ Tài nguyên và Môi trường quy định kỹ thuật về đo đạc lập bản đồ
+2|469.1|địa chính;
+2|492.0|Căn cứ Thông tư số 19/2025/TT-BTNMT ngày 19 tháng 6 năm 2025 của
+2|512.0|Bộ trưởng Bộ Nông nghiệp và Môi trường hướng dẫn chức năng, nhiệm vụ,
+2|532.1|quyền hạn của cơ quan chuyên môn về Nông nghiệp và Môi trường thuộc Ủy
+2|552.0|ban nhân dân tỉnh, thành phố trực thuộc trung ương và Ủy ban nhân dân xã,
+2|572.0|phường, đặc khu thuộc tỉnh, thành phố trực thuộc trung ương;
+2|595.1|Căn cứ Thông tư số 23/2025/TT-BNNMT ngày 20 tháng 6 năm 2025 của
+2|615.0|Bộ trưởng Bộ Nông nghiệp và Môi trường quy định phân cấp, phân định thẩm
+2|635.1|quyền quản lý nhà nước trong lĩnh vực đất đai;
+2|658.1|Căn cứ Thông tư số 24/2025/TT-BNNMT ngày 20 tháng 6 năm 2025 của
+2|678.0|Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của các
+2|698.1|Thông tư trong lĩnh vực đo đạc, bản đồ và thông tin địa lý;
+2|721.1|Theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường tại Tờ trình
+2|741.0|số 1001/TTr-SNN&MT ngày 12 tháng 12 năm 2025;
+3|77.0|Ủy ban nhân dân ban hành Quyết định ban hành Quy định một số nội
+3|97.0|dung có liên quan đến hoạt động đo đạc và bản đồ trên địa bàn tỉnh Phú Thọ.
+3|119.9|Điều 1. Ban hành kèm theo Quyết định này Quy định một số nội dung có
+3|140.0|liên quan đến hoạt động đo đạc và bản đồ trên địa bàn tỉnh Phú Thọ.
+3|163.0|Điều 2. Hiệu lực thi hành
+3|185.9|1. Quyết định này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026.
+3|209.0|2. Các Quyết định sau đây hết hiệu lực kể từ ngày Quyết định này có hiệu
+3|229.0|lực thi hành:
+3|252.0|a) Quyết định số 23/2022/QĐ-UBND ngày 13 tháng 7 năm 2022 của Ủy
+3|272.0|ban nhân dân tỉnh Hòa Bình ban hành Quy định một số nội dung có liên quan
+3|292.0|đến hoạt động đo đạc và bản đồ trên địa bản tỉnh Hòa Bình; Quyết định số
+3|312.0|14/2025/QĐ-UBND ngày 19 tháng 02 năm 2025 của Ủy ban nhân dân tỉnh Hoà
+3|332.0|Bình sửa đổi, bổ sung một số điều của Quy định một số nội dung có liên quan
+3|352.0|đến hoạt động đo đạc và bản đồ trên địa bản tỉnh Hòa Bình ban hành kèm theo
+3|372.0|Quyết định số 23/2022/QĐ-UBND ngày 13 tháng 7 năm 2022 của Ủy ban nhân
+3|392.0|dân tỉnh Hòa Bình;
+3|415.0|b) Quyết định số 07/2024/QĐ-UBND ngày 16 tháng 02 năm 2024 của Ủy
+3|435.0|ban nhân dân tỉnh Vĩnh Phúc Quy định về quản lý hoạt động đo đạc và bản đồ
+3|455.0|chuyên ngành trên địa bàn tỉnh Vĩnh Phúc.
+3|478.1|Điều 3. Tổ chức thực hiện
+3|501.0|Chánh Văn phòng Ủy ban nhân dân tỉnh; Thủ trưởng các sở, ban, ngành;
+3|521.0|Chủ tịch Ủy ban nhân dân các xã, phường và các tổ chức, cá nhân liên quan
+3|541.1|chịu trách nhiệm thi hành Quyết định này./.
+3|580.1|TM. ỦY BAN NHÂN DÂN
+3|595.1|KT. CHỦ TỊCH
+3|610.1|PHÓ CHỦ TỊCH
+3|648.3|Phan Trọng Tấn
+4|74.0|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+4|89.0|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+4|132.7|QUY ĐỊNH
+4|148.7|Một số nội dung có liên quan đến hoạt động đo đạc và bản đồ
+4|164.8|trên địa bàn tỉnh Phú Thọ
+4|180.7|(Ban hành kèm theo Quyết định số 135/2025/QĐ-UBND)
+4|215.5|Chương I
+4|231.5|QUY ĐỊNH CHUNG
+4|269.7|Điều 1. Phạm vi điều chỉnh
+4|292.8|1. Quy định này quy định một số nội dung có liên quan đến hoạt động đo
+4|312.7|đạc và bản đồ trên địa bàn tỉnh Phú Thọ.
+4|335.7|2. Quy định này không áp dụng đối với hoạt động đo đạc và bản đồ phục
+4|355.8|vụ mục đích quốc phòng - an ninh của các đơn vị thuộc lực lượng vũ trang nhân
+4|375.7|dân, hoạt động đo đạc và bản đồ quốc phòng.
+4|398.7|3. Các quy định về quản lý hoạt động đo đạc và bản đồ không nêu trong
+4|418.8|Quyết định này thì thực hiện theo quy định của pháp luật hiện hành.
+4|441.7|Điều 2. Đối tượng áp dụng
+4|464.7|Quy định này áp dụng đối với cơ quan nhà nước, tổ chức, cá nhân hoạt
+4|484.8|động đo đạc và bản đồ; khai thác, sử dụng thông tin, dữ liệu, sản phẩm đo đạc
+4|504.7|và bản đồ trên địa bàn tỉnh Phú Thọ.
+4|527.7|Điều 3. Nguyên tắc trong hoạt động đo đạc và bản đồ
+4|550.8|1. Các sản phẩm đo đạc và bản đồ trước khi đưa vào sử dụng làm tài liệu,
+4|570.7|hồ sơ giải quyết các thủ tục hành chính, hồ sơ quản lý nhà nước phải được cơ
+4|590.7|quan nhà nước có thẩm quyền ký duyệt, nghiệm thu chất lượng sản phẩm đủ
+4|610.8|điều kiện đưa vào sử dụng.
+4|633.7|2. Thông tin, dữ liệu, sản phẩm đo đạc và bản đồ được thực hiện bằng ngân
+4|653.8|sách nhà nước phải được chủ đầu tư dự án, đề án kiểm tra, thẩm định, nghiệm
+4|673.8|thu giao nộp để lưu trữ, quản lý, khai thác sử dụng theo quy định của pháp luật.
+4|719.8|Chương II
+4|742.8|QUY ĐỊNH CHI TIẾT MỘT SỐ NỘI DUNG
+5|77.0|VỀ HOẠT ĐỘNG ĐO ĐẠC VÀ BẢN ĐỒ
+5|122.9|Điều 4. Lập thiết kế kỹ thuật - dự toán, phương án nhiệm vụ đo đạc và
+5|143.0|bản đồ
+5|166.0|1. Bản đồ địa chính
+5|188.9|a) Đo đạc lập mới bản đồ địa chính, đo đạc lập lại bản đồ địa chính, đo đạc
+5|209.0|bổ sung bản đồ địa chính, đo đạc chỉnh lý bản đồ địa chính; đo chỉnh lý bản đồ
+5|229.0|địa chính phục vụ bồi thường, giải phóng mặt bằng, thu hồi đất, giao đất, cho
+5|248.9|thuê đất, cấp giấy chứng nhận quyền sử dụng đất và mục đích quản lý đất đai
+5|269.0|khác có sử dụng ngân sách nhà nước, trừ trường hợp chỉnh lý bản đồ địa chính
+5|289.0|thực hiện thường xuyên theo kế hoạch thực hiện nhiệm vụ của Văn phòng đăng
+5|309.0|ký đất đai, Chi nhánh Văn phòng đăng ký đất đai thì phải lập thiết kế kỹ thuật -
+5|329.0|dự toán theo quy định tại điểm a khoản 3 Điều 4 Nghị định số 101/2024/NĐ-CP
+5|349.0|quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử
+5|369.0|dụng đất, quyền sở hữu tài sản gắn liền với đất và hệ thống thông tin đất đai;
+5|389.0|Điều 9 Thông tư số 26/2024/TT-BTNMT quy định kỹ thuật về đo đạc lập bản
+5|409.0|đồ địa chính. Thiết kế kỹ thuật - dự toán, gồm các nội dung chính sau:
+5|432.0|Sự cần thiết;
+5|455.0|Cơ sở pháp lý;
+5|478.1|Mục tiêu, yêu cầu, phạm vi nhiệm vụ;
+5|501.0|Đặc điểm tình hình tự nhiên, kinh tế, xã hội, hiện trạng sử dụng đất của địa
+5|521.0|phương nơi thực hiện đo đạc lập bản đồ địa chính;
+5|544.1|Tình hình đo đạc lập bản đồ địa chính của địa phương; hiện trạng và khả
+5|564.0|năng sử dụng tài liệu đo đạc và bản đồ, gồm bản đồ địa chính, trích đo bản đồ
+5|584.0|địa chính, bản đồ địa hình, tài liệu ảnh, các loại tài liệu, bản đồ khác và hồ sơ
+5|604.1|địa giới đơn vị hành chính;
+5|627.0|Hiện trạng nguồn nhân lực, trang thiết bị kỹ thuật, năng lực thực hiện đo
+5|647.1|đạc lập bản đồ địa chính của cơ quan có chức năng quản lý đất đai của địa
+5|667.1|phương và các đơn vị trực thuộc nếu có;
+5|690.0|Xác định khối lượng từng hạng mục công việc;
+5|713.1|Thiết kế và giải pháp kỹ thuật;
+5|736.1|Dự toán kinh phí;
+6|77.0|Đánh giá tính khả thi và rủi ro thực hiện;
+6|100.0|Đóng gói, giao nộp sản phẩm;
+6|122.9|Tổ chức thực hiện.
+6|146.0|b) Số hóa, chuyển hệ tọa độ bản đồ địa chính; trích đo bản đồ địa chính
+6|166.0|được thực hiện riêng đối với từng thửa đất hoặc nhiều thửa đất trong phạm vi
+6|185.9|một mảnh trích đo bản đồ địa chính theo tỷ lệ cần thành lập đối với nơi chưa có
+6|206.0|bản đồ địa chính, có sử dụng ngân sách nhà nước thì lập phương án nhiệm vụ.
+6|226.0|Nội dung chính của phương án nhiệm vụ bao gồm:
+6|248.9|Căn cứ lập phương án nhiệm vụ;
+6|272.0|Mục tiêu, yêu cầu, phạm vi nhiệm vụ;
+6|295.0|Xác định khối lượng từng hạng mục công việc;
+6|318.0|Giải pháp kỹ thuật thực hiện. Đối với trường hợp trích đo bản đồ địa chính
+6|338.0|thì trong phương án nhiệm vụ phải có giải pháp biên tập mảnh bản đồ địa chính
+6|358.0|có thửa đất trích đo và mảnh trích đo bản đồ địa chính;
+6|381.0|Kinh phí thực hiện;
+6|404.0|Ký xác nhận sản phẩm, đóng gói, giao nộp;
+6|427.0|Tổ chức thực hiện.
+6|450.0|c) Hoạt động trích đo địa chính, chỉnh lý bản đồ địa chính riêng đối với
+6|470.0|từng thửa đất theo nhu cầu của người sử dụng đất mà không sử dụng ngân sách
+6|490.1|nhà nước thì theo hợp đồng dịch vụ.
+6|513.0|2. Các nhiệm vụ đo đạc và bản đồ khác
+6|536.0|a) Các nhiệm vụ đo đạc và bản đồ khác do các Sở, Ban, ngành, Ủy ban
+6|556.1|nhân dân cấp xã và các cơ quan, đơn vị làm chủ đầu tư, có sử dụng ngân sách
+6|576.0|nhà nước thì lập thiết kế kỹ thuật - dự toán bao gồm các nội dung chính sau:
+6|599.0|Sự cần thiết phải đo đạc, lập bản đồ;
+6|622.1|Cơ sở pháp lý;
+6|645.0|Mục tiêu, yêu cầu, phạm vi nhiệm vụ, khối lượng công việc;
+6|668.1|Đặc điểm tình hình tự nhiên, kinh tế, xã hội nơi thực hiện dự án đo đạc lập
+6|688.1|bản đồ;
+6|711.0|Tình hình công tác đo đạc lập bản đồ trong phạm vi thực hiện dự án, công
+6|731.0|trình; hiện trạng và khả năng sử dụng tư liệu, tài liệu đo đạc và bản đồ, tư liệu
+6|751.1|ảnh và các loại tài liệu, bản đồ khác;
+7|77.0|Thực trạng nguồn nhân lực, trang thiết bị kỹ thuật, năng lực thực hiện dự
+7|97.0|án đo đạc và bản đồ của các đơn vị thuộc cơ quan quản lý địa phương;
+7|119.9|Thiết kế và giải pháp kỹ thuật;
+7|143.0|Tổ chức thực hiện;
+7|166.0|Dự toán kinh phí;
+7|188.9|Đánh giá tính khả thi và rủi ro thực hiện dự án, công trình.
+7|212.0|b) Các nhiệm vụ đo đạc và bản đồ khác thực hiện theo nhu cầu của tổ
+7|232.0|chức, cá nhân không sử dụng ngân sách nhà nước thì lập phương án nhiệm vụ
+7|252.0|đo đạc và bản đồ. Nội dung chính của phương án nhiệm vụ đo đạc và bản đồ
+7|272.0|bao gồm:
+7|295.0|Tóm tắt yêu cầu, phạm vi nhiệm vụ, khối lượng công việc;
+7|318.0|Tóm tắt giải pháp kỹ thuật và tổ chức thực hiện;
+7|341.0|Kinh phí thực hiện.
+7|364.0|Điều 5. Thẩm định, phê duyệt thiết kế kỹ thuật - dự toán, phương án
+7|384.0|nhiệm vụ đo đạc và bản đồ
+7|407.0|1. Thẩm định thiết kế kỹ thuật - dự toán, phương án nhiệm vụ đo đạc lập bản
+7|427.0|đồ địa chính, các nhiệm vụ đo đạc và bản đồ khác sử dụng ngân sách nhà nước
+7|450.0|a) Sở Nông nghiệp và Môi trường có trách nhiệm thẩm định nội dung thiết
+7|470.0|kế kỹ thuật trong thiết kế kỹ thuật - dự toán.
+7|493.1|b) Sở Tài chính hoặc Phòng Kinh tế hoặc Phòng Kinh tế, Hạ tầng và Đô thị
+7|513.0|thuộc Ủy ban nhân dân cấp xã thẩm định nội dung dự toán kinh phí trong thiết kế
+7|533.0|kỹ thuật - dự toán theo quy định của pháp luật về quản lý ngân sách nhà nước.
+7|556.1|2. Thẩm định phương án nhiệm vụ đo đạc và bản đồ không sử dụng ngân
+7|576.0|sách nhà nước
+7|599.0|Chủ đầu tư tự tổ chức thẩm định hoặc thuê đơn vị có đủ tư cách pháp nhân
+7|619.1|và năng lực để thẩm định phương án nhiệm vụ đo đạc và bản đồ. Kết quả thẩm
+7|639.0|định là cơ sở để phê duyệt phương án kỹ thuật và dự toán kinh phí.
+7|662.1|3. Phê duyệt thiết kế kỹ thuật - dự toán, phương án nhiệm vụ đo đạc và bản
+7|682.1|đồ
+7|705.0|a) Các dự án đo đạc và bản đồ sử dụng ngân sách nhà nước thì việc phê
+7|725.1|duyệt thiết kế kỹ thuật - dự toán, phương án nhiệm vụ đo đạc và bản đồ do cơ
+7|745.1|quan quyết định đầu tư phê duyệt hoặc chủ đầu tư phê duyệt theo ủy quyền của
+8|77.0|cơ quan quyết định đầu tư.
+8|100.0|b) Các dự án đo đạc và bản đồ không sử dụng ngân sách nhà nước thì việc
+8|119.9|phê duyệt phương án đo đạc và bản đồ thuộc thẩm quyền của chủ đầu tư.
+8|143.0|Điều 6. Kiểm tra, thẩm định, nghiệm thu chất lượng sản phẩm đo đạc
+8|163.0|và bản đồ
+8|185.9|1. Trách nhiệm của tổ chức, cá nhân về chất lượng sản phẩm đo đạc và bản
+8|206.0|đồ được thực hiện theo quy định tại khoản 4 Điều 34 Luật Đo đạc và bản đồ số
+8|226.0|27/2018/QH14.
+8|248.9|2. Kiểm tra, thẩm định, nghiệm thu chất lượng sản phẩm đo đạc và bản đồ
+8|269.0|được thực hiện theo quy định tại Thông tư số 24/2018/TT-BTNMT quy định về
+8|289.0|kiểm tra, thẩm định, nghiệm thu chất lượng sản phẩm đo đạc và bản đồ được
+8|309.0|sửa đổi bổ sung bởi Thông tư số 19/2024/TT-BTNMT và Điều 14 Thông tư số
+8|329.0|24/2025/TT-BTNMT sửa đổi, bổ sung một số điều của các thông tư trong lĩnh
+8|349.0|vực đo đạc, bản đồ và thông tin địa lý; đối với đo đạc, thành lập bản đồ địa
+8|369.0|chính và các bản đồ khác phục vụ cho công tác quản lý nhà nước về đất đai
+8|389.0|được thực hiện theo Quyết định số 52/2025/QĐ-UBND ngày 30/9/2025 của Ủy
+8|409.0|ban nhân dân tỉnh Phú Thọ ban hành quy định về công tác giám sát, kiểm tra,
+8|429.0|thẩm định và nghiệm thu công trình, sản phẩm trong lĩnh vực quản lý đất đai
+8|449.0|trên địa bàn tỉnh Phú Thọ.
+8|495.0|Điều 7. Xác nhận bản đồ
+8|518.0|1. Sở Nông nghiệp và Môi trường ký xác nhận các sản phẩm bản đồ sử
+8|538.1|dụng làm tài liệu, hồ sơ phục vụ giải quyết các thủ tục hành chính thuộc thẩm
+8|558.0|quyền Ủy ban nhân dân tỉnh quyết định, gồm:
+8|581.0|a) Bản đồ địa hình, bản đồ khảo sát hiện trạng các tỷ lệ nhằm phục vụ cho các
+8|601.1|mục đích: lập quy hoạch đô thị và nông thôn (quy hoạch chung, quy hoạch phân
+8|621.0|khu, quy hoạch chi tiết, quy hoạch không gian ngầm, quy hoạch chuyên ngành hạ
+8|641.1|tầng kỹ thuật); quy hoạch tổng mặt bằng, cung cấp thông tin quy hoạch, chấp thuận
+8|661.1|địa điểm, hướng tuyến công trình hạ tầng kỹ thuật (giao thông, điện, cấp nước,
+8|681.0|thoát nước, thông tin liên lạc); thăm dò khai thác khoáng sản; quy hoạch nông
+8|701.1|nghiệp, lâm nghiệp, giao thông, thủy lợi;
+8|724.1|b) Ký xác nhận bản đồ theo quy định tại điểm c khoản 4 Điều 9 Nghị định
+8|744.0|số 101/2024/NĐ-CP. Cụ thể:
+9|77.0|Bản đồ địa chính, bản đồ thực hiện thu hồi đất, chuyển mục đích sử dụng
+9|97.0|đất, giao đất, cho thuê đất thuộc thẩm quyền Ủy ban nhân dân tỉnh.
+9|119.9|c) Bản đồ chuyên đề.
+9|143.0|2. Văn phòng đăng ký đất đai và Chi nhánh Văn phòng đăng ký đất đai các
+9|163.0|khu vực kiểm tra, ký duyệt mảnh trích đo bản đồ địa chính theo thẩm quyền, trừ
+9|182.9|các trường hợp sau:
+9|206.0|a) Thuộc thẩm quyền kiểm tra, ký duyệt của Sở Nông nghiệp và Môi trường;
+9|229.0|b) Trường hợp trích đo bản đồ địa chính phục vụ đăng ký, cấp Giấy chứng
+9|248.9|nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất thuộc thẩm quyền
+9|269.0|của Ủy ban nhân dân cấp xã.
+9|292.0|3. Ủy ban nhân dân cấp xã ký xác nhận bản đồ địa chính, mảnh trích đo bản
+9|312.0|đồ địa chính theo quy định tại khoản 1 Điều 3 Nghị định 226/2025/NĐ-CP sửa
+9|332.0|đổi, bổ sung một số điều của các nghị định quy định chi tiết thi hành Luật Đất
+9|352.0|đai.
+9|375.0|4. Phòng Kinh tế hoặc phòng Kính tế, Hạ tầng và Đô thị thuộc Ủy ban
+9|395.0|nhân dân cấp xã ký xác nhận bản đồ sử dụng làm tài liệu, hồ sơ phục vụ giải
+9|415.0|quyết các thủ tục hành chính thuộc thẩm quyền Ủy ban nhân dân cấp xã theo
+9|435.0|quy định tại điểm b, khoản 2, Điều 17 Nghị định số 151/2025/NĐ-CP quy định
+9|455.0|về phân định thẩm quyền của chính quyền địa phương 02 cấp, phân quyền, phân
+9|475.1|cấp trong lĩnh vực đất đai. Cụ thể như sau:
+9|498.0|a) Bản đồ phục vụ đăng ký, cấp Giấy chứng nhận quyền sử dụng đất,
+9|518.0|quyền sở hữu tài sản gắn liền với đất;
+9|541.1|b) Bản đồ thực hiện thu hồi đất, giải phóng mặt bằng, nhận chuyển nhượng
+9|561.0|quyền sử dụng đất, chuyển mục đích sử dụng đất, giao đất, cho thuê đất.
+9|584.0|Điều 8. Giao nộp, cung cấp, khai thác, sử dụng thông tin tư liệu đo đạc
+9|604.1|và bản đồ
+9|627.0|1. Đối với các sản phẩm đo đạc và bản đồ chuyên ngành thực hiện bằng
+9|647.1|nguồn vốn ngân sách nhà nước, các cơ quan, đơn vị thực hiện giao nộp theo quy
+9|667.1|định của pháp luật chuyên ngành, đồng thời giao nộp 01 (một) bộ tài liệu, sản
+9|687.0|phẩm (in trên giấy và sản phẩm dạng file số lưu trữ trên thiết bị lưu trữ theo quy
+9|707.1|chuẩn của từng loại sản phẩm chuyên ngành) cho Sở Nông nghiệp và Môi trường
+9|727.1|đế tích hợp, kết nối vào hệ thống thông tin, dữ liệu đo đạc và bản đồ của tỉnh.
+9|750.0|2. Việc cung cấp, khai thác, sử dụng thông tin tư liệu đo đạc và bản đồ
+10|77.0|thực hiện theo quy định tại Luật Đo đạc và Bản đồ số 27/2018/QH14; Nghị định
+10|97.0|số 27/2019/NĐ-CP quy định chi tiết một số điều của Luật Đo đạc và Bản đồ;
+10|116.9|Quy chế thu thập, quản lý, khai thác, chia sẻ và sử dụng thông tin, dữ liệu tài
+10|137.0|nguyên và môi trường trên địa bàn tỉnh Phú Thọ đang có hiệu lực thi hành.
+10|160.0|3. Thông tin, dữ liệu đo đạc bản đồ không thuộc phạm vi bí mật Nhà nước
+10|179.9|được cung cấp cho cơ quan, tổ chức, cá nhân theo nhu cầu sử dụng.
+10|203.0|4. Việc cung cấp thông tin, dữ liệu đo đạc và bản đồ thuộc phạm vi bí mật
+10|223.0|Nhà nước độ mật, tối mật cho cơ quan, tổ chức, công dân được thực hiện theo
+10|242.9|quy định của pháp luật về bảo vệ bí mật Nhà nước và pháp luật có liên quan.
+10|266.0|5. Đối với sản phẩm bản đồ địa chính, tại các khu vực đã có bản đồ địa
+10|286.0|chính hoặc bản trích đo địa chính thì phải sử dụng bản đồ này để đăng ký đất
+10|306.0|đai, cấp giấy chứng nhận quyền sử dụng đất, lập hồ sơ địa chính, xây dựng cơ
+10|326.0|sở dữ liệu địa chính; lập quy hoạch, kế hoạch sử dụng đất; giao đất, cho thuê
+10|346.0|đất; thu hồi đất, bồi thường, hỗ trợ và tái định cư khi Nhà nước thu hồi đất; giải
+10|366.0|quyết khiếu nại, tố cáo, tranh chấp về đất đai. Trong trường hợp bản đồ địa
+10|386.0|chính, bản trích đo địa chính đã có mà có biến động thì thực hiện đo đạc chỉnh
+10|406.0|lý, đo bổ sung hoặc đo vẽ lại khu vực bị biến động theo quy định để sử dụng.
+10|452.0|Chương III
+10|475.1|TRÁCH NHIỆM CỦA CÁC CƠ QUAN QUẢN LÝ NHÀ NƯỚC
+10|498.0|VÀ TỔ CHỨC, CÁ NHÂN
+10|544.1|Điều 9. Trách nhiệm của các cơ quan quản lý Nhà nước
+10|567.0|1. Sở Nông nghiệp và Môi trường
+10|590.0|a) Tham mưu Ủy ban nhân dân tỉnh ban hành các văn bản, quy định, quản
+10|610.1|lý hoạt động đo đạc, bản đồ thuộc thẩm quyền của Ủy ban nhân dân tỉnh;
+10|633.0|b) Chủ trì rà soát, xây dựng, trình Ủy ban nhân dân tỉnh quyết định phê
+10|653.1|duyệt bộ đơn giá hoặc điều chỉnh, bổ sung bộ đơn giá đo đạc và bản đồ trên địa
+10|673.1|bàn tỉnh Phú Thọ đối với danh mục dịch vụ sự nghiệp công trong lĩnh vực đo
+10|693.0|đạc và bản đồ đã được Bộ chủ quản ban hành hoặc tham mưu trình Ủy ban nhân
+10|713.1|dân tỉnh ban hành định mức kinh tế - kỹ thuật đối với danh mục dịch vụ sự
+10|733.1|nghiệp công trong lĩnh vực đo đạc và bản đồ mà Bộ chủ quản không ban hành
+10|753.0|định mức kinh tế - kỹ thuật trước khi ban hành bộ đơn giá;
+11|77.0|c) Trình Ủy ban nhân dân tỉnh phê duyệt kế hoạch dài hạn, kế hoạch hằng năm,
+11|97.0|dự án về đo đạc, bản đồ của ngành và địa phương, đảm bảo không chồng chéo với kế
+11|116.9|hoạch, dự án của cơ quan quản lý nhà nước về đo đạc, bản đồ của các Bộ, ngành
+11|137.0|khác;
+11|160.0|d) Chủ trì phối hợp với các Sở, Ban, ngành, Ủy ban nhân dân cấp xã căn cứ
+11|179.9|mục tiêu, nhiệm vụ và trách nhiệm của Ủy ban nhân dân tỉnh được phân công
+11|200.0|trong chiến lược phát triển hạ tầng dữ liệu không gian địa lý quốc gia, tham mưu
+11|220.0|Ủy ban nhân dân tỉnh tổ chức xây dựng và triển khai thực hiện kế hoạch 05 năm,
+11|239.9|hằng năm phù hợp với kế hoạch tổng thể đã được phê duyệt; tham mưu Ủy ban
+11|260.0|nhân dân tỉnh xây dựng dữ liệu địa chính, dữ liệu bản đồ hiện trạng sử dụng đất,
+11|280.0|dữ liệu bản đồ chuyên ngành về khắc phục sự cố môi trường, ứng phó với biến
+11|300.0|đổi khí hậu;
+11|323.0|đ) Tổ chức, quản lý việc triển khai các hoạt động đo đạc, bản đồ theo quy
+11|343.0|hoạch, kế hoạch; quản lý hệ thống tư liệu đo đạc, bản đồ trên toàn tỉnh; quản lý
+11|363.0|việc bảo mật, lưu trữ, cung cấp khai thác sử dụng thông tin tư liệu đo đạc, bản đồ;
+11|386.0|e) Thẩm định thiết kế kỹ thuật - dự toán, phương án thi công các dự án đo
+11|406.0|đạc và bản đồ theo quy định tại Điều 5 của Quy định này;
+11|429.0|g) Xác nhận bản đồ theo quy định tại khoản 1 Điều 7 của Quy định này;
+11|452.0|h) Thẩm định hồ sơ và đề nghị Cục Đo đạc, Bản đồ và Thông tin địa lý Việt
+11|472.1|Nam cấp mới, cấp bổ sung, gia hạn hoặc thu hồi Giấy phép hoạt động đo đạc và
+11|492.0|bản đồ cho các tổ chức; sát hạch, cấp, gia hạn, cấp lại, cấp đổi, thu hồi chứng chỉ
+11|512.0|hành nghề đo đạc và bản đồ hạng II; kiểm tra việc chấp hành quy định của pháp
+11|532.1|luật về đo đạc và bản đồ của các tổ chức và cá nhân theo quy định;
+11|555.0|i) Quản lý và tổ chức thực hiện việc xây dựng, cập nhật, khai thác hệ thống
+11|575.0|cơ sở hạ tầng kỹ thuật đo đạc và bản đồ; cập nhật, lưu trữ, công bố và cung cấp
+11|595.1|thông tin, dữ liệu đo đạc và bản đồ thuộc phạm vi quản lý của tỉnh và các thông
+11|615.0|tin, dữ liệu đo đạc, bản đồ do Bộ chủ quản bàn giao;
+11|638.1|k) Phối hợp hỗ trợ về mặt kỹ thuật cho Sở Nội vụ và các cơ quan có liên quan
+11|658.1|trong việc lập, quản lý hồ sơ địa giới đơn vị hành chính và giải quyết tranh chấp,
+11|678.0|vướng mắc về địa giới đơn vị hành chính các cấp (nếu có);
+11|701.1|l) Chủ trì tổ chức thành lập, cập nhật bản đồ hành chính cấp tỉnh, cấp xã
+11|721.1|thuộc phạm vi quản lý của tỉnh khi có sự thay đổi liên quan đến đơn vị hành
+11|741.0|chính; gửi Bộ Nông nghiệp và Môi trường một bộ bản sao dữ liệu dạng số và
+12|77.0|một bộ bản đồ hành chính cấp tỉnh, cấp xã in trên giấy trong thời hạn 15 ngày
+12|97.0|kể từ ngày phát hành;
+12|119.9|m) Chủ trì, phối hợp với cơ quan, tổ chức trực tiếp bảo vệ công trình hạ
+12|140.0|tầng đo đạc; tuyên truyền, phổ biến quy định của pháp luật có liên quan đến bảo
+12|160.0|vệ công trình hạ tầng đo đạc; công bố công khai mốc giới, ranh giới hành lang
+12|179.9|bảo vệ công trình hạ tầng đo đạc; kịp thời xử lý những trường hợp lấn, chiếm,
+12|200.0|sử dụng trái phép hành lang bảo vệ công trình hạ tầng đo đạc; đề xuất việc di
+12|220.0|dời mốc đo đạc trên diện tích đất đã giao cho cơ quan, tổ chức thực hiện theo
+12|239.9|quy định tại khoản 4, khoản 5 Điều 17 Nghị định số 27/2019/NĐ-CP;
+12|263.0|n) Tổng hợp, đề xuất Ủy ban nhân dân tỉnh hằng năm báo cáo Bộ Nông
+12|283.0|nghiệp và Môi trường về hoạt động đo đạc, bản đồ thuộc phạm vi quản lý của
+12|303.0|địa phương theo quy định;
+12|326.0|o) Hướng dẫn hoạt động đo đạc và bản đồ trên địa bàn tỉnh Phú Thọ theo
+12|346.0|quy định của pháp luật.
+12|369.0|2. Các Sở, Ban, ngành có liên quan
+12|392.0|a) Quản lý, tổ chức triển khai thực hiện các hoạt động đo đạc và bản đồ
+12|412.0|chuyên ngành trong phạm vi nhiệm vụ, quyền hạn được giao quản lý;
+12|435.0|b) Chịu trách nhiệm lập và trình Ủy ban nhân dân tỉnh phê duyệt thiết kế
+12|455.0|kỹ thuật - dự toán, phương án thi công đo đạc và bản đồ chuyên ngành sử dụng
+12|475.1|ngân sách nhà nước theo thẩm quyền;
+12|498.0|c) Tham mưu, xây dựng, trình Ủy ban nhân dân tỉnh quyết định phê duyệt
+12|518.0|bộ đơn giá đo đạc và bản đồ trên địa bàn tỉnh Phú Thọ theo định mức kinh tế -
+12|538.1|kỹ thuật về đo đạc và bản đồ của Bộ, ngành chủ quản;
+12|561.0|d) Chủ trì xây dựng, vận hành, bảo trì, bảo vệ, di dời mốc đo đạc cơ sở
+12|581.0|chuyên ngành, trạm định vị vệ tinh chuyên ngành quản lý;
+12|604.1|đ) Phối hợp với Sở Nông nghiệp và Môi trường căn cứ mục tiêu, nhiệm vụ
+12|624.0|và trách nhiệm của Ủy ban nhân dân tỉnh được phân công trong chiến lược phát
+12|644.1|triển hạ tầng dữ liệu không gian địa lý quốc gia, tham mưu Ủy ban nhân dân
+12|664.1|tỉnh tổ chức xây dựng và triển khai thực hiện kế hoạch 05 năm, hằng năm phù
+12|684.0|hợp với kế hoạch tổng thể đã được phê duyệt; chủ trì, phối hợp với Sở Nông
+12|704.1|nghiệp và Môi trường tham mưu Ủy ban nhân dân tỉnh xây dựng dữ liệu bản đồ
+12|724.1|chuyên ngành theo nội dung của Bộ, ngành chủ quản;
+12|747.0|e) Báo cáo hoạt động đo đạc, bản đồ hằng năm gửi Sở Nông nghiệp và Môi
+13|77.0|trường tổng hợp.
+13|100.0|3. Ủy ban nhân dân cấp xã
+13|122.9|Thực hiện theo quy định tại điểm a khoản 3 Điều 58 Luật Đo đạc và Bản đồ số
+13|143.0|27/2018/QH14, khoản 2 Điều 16 Nghị định số 27/2019/NĐ-CP, khoản 7 Điều 9
+13|163.0|Nghị định số 101/2024/NĐ-CP, Điều 37 Nghị định số 131/2025/NĐ-CP quy định
+13|182.9|phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý
+13|203.0|nhà nước của Bộ Nông nghiệp và Môi trường, các văn bản quy phạm pháp luật khác
+13|223.0|có liên quan và thực hiện một số nội dung cụ thể sau:
+13|245.9|a) Xác nhận bản đồ theo quy định tại khoản 3 Điều 7 của Quy định này.
+13|269.0|b) Bảo vệ mốc đo đạc quốc gia, mốc đo đạc cơ sở chuyên ngành; ngăn chặn,
+13|289.0|xử lý theo thẩm quyền đối với các trường hợp vi phạm các quy định của pháp luật về
+13|309.0|hoạt động đo đạc, bản đồ và bảo vệ các công trình hạ tầng đo đạc tại địa phương;
+13|332.0|c) Phối hợp với các chủ đầu tư để tiếp nhận, quản lý hệ thống bản đồ, hồ sơ
+13|352.0|địa giới hành chính, mốc quy hoạch xây dựng, giao thông, dự án đo đạc và bản
+13|372.0|đồ theo quy định;
+13|395.0|d) Phối hợp với Sở Nông nghiệp và Môi trường xây dựng kế hoạch dài
+13|415.0|hạn, kế hoạch hằng năm, dự án về đo đạc và bản đồ của địa phương, đảm bảo
+13|435.0|phù hợp với kế hoạch, dự án của Ủy ban nhân dân tỉnh và triển khai thực hiện
+13|455.0|sau khi được Ủy ban nhân dân tỉnh phê duyệt;
+13|478.1|đ) Quyết định đầu tư các dự án đo đạc lập, đo đạc bổ sung, đo đạc lại, đo
+13|498.0|đạc chỉnh lý bản đồ địa chính, kê khai đăng ký, cấp Giấy chứng nhận quyền sử
+13|518.0|dụng đất, quyền sở hữu tài sản gắn liền với đất theo quy định phân cấp của pháp
+13|538.1|luật về ngân sách nhà nước, pháp luật về đầu tư và pháp luật khác có liên quan.
+13|561.0|e) Thực hiện kiểm tra, giám sát việc đo đạc lập bản đồ địa chính và quản
+13|581.0|lý, sử dụng, chỉnh lý biến động bản đồ địa chính tại địa phương;
+13|604.1|g) Chỉ đạo Phòng Kinh tế hoặc phòng Kính tế, Hạ tầng và Đô thị thuộc Ủy
+13|624.0|ban nhân dân cấp xã thực hiện trách nhiệm theo phân cấp trong việc đo đạc lập
+13|644.1|bản đồ địa chính; quản lý, sử dụng, chỉnh lý biến động, kiểm tra nghiệm thu sản
+13|664.1|phẩm bản đồ địa chính tại địa phương;
+13|687.0|h) Hằng năm báo cáo về hoạt động đo đạc và bản đồ; về việc đo đạc lập
+13|707.1|bản đồ địa chính và việc quản lý, sử dụng, chỉnh lý biến động, kiểm tra, nghiệm
+13|727.1|thu sản phẩm bản đồ địa chính tại địa phương; tình trạng công trình hạ tầng đo
+13|747.0|đạc gửi Sở Nông nghiệp và Môi trường theo quy định.
+14|77.0|Điều 10. Trách nhiệm của tổ chức, cá nhân có liên quan
+14|100.0|1. Tuân thủ các quy định tại Quy định này và pháp luật có liên quan khi
+14|119.9|tham gia hoạt động đo đạc và bản đồ.
+14|143.0|2. Chủ đầu tư và đơn vị thi công dự án đo đạc và bản đồ có trách nhiệm lập
+14|163.0|hồ sơ và bàn giao công trình hạ tầng đo đạc cho Ủy ban nhân dân cấp xã nơi đặt
+14|182.9|công trình theo quy định.
+14|206.0|3. Các tổ chức, cá nhân có liên quan có trách nhiệm giữ gìn, bảo vệ các
+14|226.0|công trình hạ tầng đo đạc theo quy định của pháp luật.
+14|248.9|4. Các tổ chức hoạt động đo đạc và bản đồ trên địa bàn tỉnh thực hiện gửi
+14|269.0|báo cáo về hoạt động đo đạc và bản đồ hằng năm về Sở Nông nghiệp và Môi
+14|289.0|trường theo quy định tại Điều 4 Nghị định số 27/2019/NĐ-CP, được sửa đổi bổ
+14|309.0|sung tại khoản 1 Điều 1 Nghị định số 136/2021/NĐ-CP.
+14|332.0|5. Không được cản trở hoặc gây khó khăn cho người có trách nhiệm thực
+14|352.0|hiện nhiệm vụ về đo đạc và bản đồ.
+14|375.0|6. Đề xuất và kiến nghị với cơ quan quản lý nhà nước về xuất bản, đình chỉ
+14|395.0|phát hành hoặc thu hồi các ấn phẩm bản đồ có sai sót về việc thể hiện chủ quyền
+14|415.0|quốc gia, địa giới hành chính, địa danh; sản phẩm bản đồ có sai sót nghiêm trọng về
+14|435.0|kỹ thuật; sản phẩm bản đồ có nội dung thuộc phạm vi nghiêm cấm theo quy định.
+14|481.1|Chương IV
+14|504.0|TỔ CHỨC THỰC HIỆN
+14|550.1|Điều 11. Quy định chuyển tiếp
+14|573.0|Đối với các dự án, công trình, nhiệm vụ đo đạc và bản đồ đã được duyệt,
+14|593.0|thực hiện trước ngày Quy định này có hiệu lực thi hành mà có hạng mục công
+14|613.1|việc đã thực hiện và sản phẩm đã được kiểm tra nghiệm thu cấp đơn vị thi công
+14|633.0|thì tiếp tục thực hiện nội dung công việc đó theo thiết kế kỹ thuật - dự toán,
+14|653.1|phương án nhiệm vụ đã được phê duyệt mà không phải điều chỉnh lại theo Quy
+14|673.1|định này.
+14|696.0|Điều 12. Điều khoản thi hành
+14|719.1|1. Trong trường hợp các văn bản quy phạm pháp luật viện dẫn tại Quy định
+14|739.1|này được sửa đổi, bổ sung hoặc thay thế bằng các văn bản pháp luật mới thì áp
+15|77.0|dụng thực hiện theo quy định tại văn bản quy phạm pháp luật mới.
+15|100.0|2. Quá trình thực hiện Quy định này nếu có khó khăn, vướng mắc hoặc
+15|119.9|phát sinh các vấn đề mới thì các cơ quan, đơn vị, cá nhân kịp thời phản ánh về
+15|140.0|Sở Nông nghiệp và Môi trường để được hướng dẫn theo thẩm quyền và tổng
+15|160.0|hợp, báo cáo các nội dung vượt thẩm quyền để Ủy ban nhân dân tỉnh xem xét,
+15|179.9|quyết định./.

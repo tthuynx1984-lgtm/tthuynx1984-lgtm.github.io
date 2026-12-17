@@ -1,0 +1,69 @@
+1|57.4|HỘI ĐỒNG NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|72.3|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|104.2|Số: 07/2026/NQ-HĐND Phú Thọ, ngày 08 tháng 5 năm 2026
+1|136.6|NGHỊ QUYẾT
+1|155.0|Quy định cụ thể mức phí và tỷ lệ để lại tiền phí bảo vệ môi trường
+1|171.2|đối với nước thải sinh hoạt trên địa bàn tỉnh Phú Thọ
+1|219.3|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|240.3|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15 được
+1|258.3|sửa đổi, bổ sung bởi Luật số 87/2025/QH15;
+1|279.3|Căn cứ Luật Bảo vệ môi trường số 72/2020/QH14 được sửa đổi, bổ sung
+1|297.3|bởi Luật số 146/2025/QH15;
+1|318.3|Căn cứ Luật Phí và lệ phí số 97/2015/QH13;
+1|339.3|Căn cứ Luật Ngân sách nhà nước số 89/2025/QH15;
+1|360.3|Căn cứ Nghị định số 362/2025/NĐ-CP ngày 31 tháng 12 năm 2025 của
+1|378.3|Chính phủ Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi
+1|396.3|hành Luật Phí và lệ phí;
+1|417.3|Căn cứ Nghị định số 346/2025/NĐ-CP ngày 29 tháng 12 năm 2025 của
+1|435.3|Chính phủ Quy định phí bảo vệ môi trường đối với nước thải;
+1|456.3|Căn cứ Nghị định số 78/2025/NĐ-CP ngày 01 tháng 4 năm 2025 của
+1|474.3|Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi
+1|492.3|hành Luật Ban hành văn bản quy phạm pháp luật được sửa đổi, bổ sung bởi
+1|510.3|Nghị định số 187/2025/NĐ-CP;
+1|531.3|Xét Tờ trình số 299/TTr-UBND ngày 29 tháng 4 năm 2026 của Ủy ban
+1|549.3|nhân dân tỉnh; Báo cáo thẩm tra của Ban Kinh tế-Ngân sách; ý kiến thảo luận
+1|567.3|của đại biểu Hội đồng nhân dân tỉnh tại kỳ họp;
+1|588.4|Hội đồng nhân dân tỉnh ban hành Nghị quyết quy định cụ thể mức phí
+1|606.4|và tỷ lệ để lại tiền phí bảo vệ môi trường đối với nước thải sinh hoạt trên địa
+1|624.4|bàn tỉnh Phú Thọ.
+1|645.4|Điều 1. Phạm vi điều chỉnh, đối tượng áp dụng
+1|666.4|1. Phạm vi điều chỉnh: Nghị quyết này quy định cụ thể mức phí, tỷ lệ để lại
+1|684.4|tiền phí bảo vệ môi trường đối với nước thải sinh hoạt trên địa bàn tỉnh Phú Thọ
+1|702.4|theo quy định tại khoản 1 Điều 6 và khoản 1 Điều 9 Nghị định số 346/2025/NĐ-
+1|720.4|CP ngày 29 tháng 12 năm 2025 của Chính phủ quy định phí bảo vệ môi trường
+1|738.4|đối với nước thải (sau đây viết tắt là Nghị định số 346/2025/NĐ-CP).
+2|38.8|2. Đối tượng áp dụng:
+2|59.8|a) Tổ chức cung cấp nước sạch theo quy định tại khoản 2 Điều 3 Nghị
+2|77.8|định số 346/2025/NĐ-CP.
+2|98.8|b) Người nộp phí bảo vệ môi trường đối với nước thải sinh hoạt theo quy
+2|116.8|định tại Điều 4 Nghị định số 346/2025/NĐ-CP.
+2|137.8|c) Cơ quan nhà nước, tổ chức, cá nhân khác có liên quan đến việc thu, nộp,
+2|155.8|quản lý và sử dụng phí bảo vệ môi trường đối với nước thải sinh hoạt trên địa bàn
+2|173.8|tỉnh Phú Thọ.
+2|194.8|Điều 2. Mức phí và tỷ lệ để lại phí bảo vệ môi trường đối với nước
+2|212.8|thải sinh hoạt
+2|233.8|1. Mức phí bảo vệ môi trường đối với nước thải sinh hoạt trên địa bàn
+2|251.8|tỉnh Phú Thọ là 10% trên giá bán của 01 m³ nước sạch chưa bao gồm thuế giá
+2|269.8|trị gia tăng.
+2|290.8|2. Tổ chức cung cấp nước sạch được để lại 10% trên tổng số tiền phí bảo
+2|308.8|vệ môi trường đối với nước thải sinh hoạt thu được để trang trải chi phí cho hoạt
+2|326.8|động thu phí. Việc thu, nộp, quản lý, hạch toán và sử dụng số tiền phí được để
+2|344.8|lại thực hiện theo quy định của Nghị định số 346/2025/NĐ-CP và quy định của
+2|362.8|pháp luật có liên quan.
+2|383.8|Điều 3. Hiệu lực thi hành
+2|404.9|1. Nghị quyết này có hiệu lực thi hành kể từ ngày 18 tháng 5 năm 2026.
+2|425.9|2. Bãi bỏ Điều 15 của Quy định ban hành kèm theo Nghị quyết số
+2|443.9|74/2025/NQ-HĐND ngày 10 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh
+2|461.9|quy định mức thu, chế độ miễn, giảm, thu, nộp, quản lý và sử dụng các khoản
+2|479.9|phí, lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh trên địa bàn
+2|497.9|tỉnh Phú Thọ.
+2|518.9|Điều 4. Tổ chức thực hiện
+2|539.9|1. Ủy ban nhân dân tỉnh Phú Thọ tổ chức triển khai thực hiện Nghị quyết
+2|557.9|đảm bảo đúng các quy định của pháp luật.
+2|578.9|2. Thường trực Hội đồng nhân dân, các Ban của Hội đồng nhân dân, các
+2|596.9|Tổ đại biểu Hội đồng nhân dân và đại biểu Hội đồng nhân dân tỉnh giám sát việc
+2|614.9|thực hiện Nghị quyết.
+2|635.9|Nghị quyết này đã được Hội đồng nhân dân tỉnh Phú Thọ khóa XX, Kỳ họp
+2|653.9|thứ Hai (kỳ họp chuyên đề) thông qua ngày 08 tháng 5 năm 2026./.
+2|687.5|CHỦ TỊCH
+2|719.7|Bùi Đức Hinh

@@ -1,0 +1,69 @@
+1|30.7|Phụ lục số 91
+1|43.5|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ TÂN MAI
+1|56.8|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|69.3|ĐVT: 1.000 đồng/m²
+1|87.4|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|93.8|STT Tên đường, phố
+1|100.6|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|113.1|Giáp địa giới hành chính
+1|119.4|1 Ngầm tràn Gò Lào 700 440 350 490 310 250 420 280 230
+1|125.8|xã Mai Châu
+1|138.5|Ngã ba đi xã Tân Thành
+1|144.4|2 Đường Tỉnh lộ 450 Thủy điện So Lo 1 400 330 260 280 230 180 260 210 160
+1|151.2|cũ
+1|170.3|3 Thủy điện So Lo 1 Hết địa giới hành chính xã 380 310 250 280 220 170 240 200 150
+1|189.4|Giáp địa giới hành chính Ngã ba đi xã Tân Thành
+1|195.8|4 700 440 350 490 310 250 420 280 230
+1|202.1|xã Mường Bi cũ
+1|214.9|Ngã ba đi xã Tân Thành Giáp suối Đâm (xóm Tân
+1|220.7|5 Đường Tỉnh lộ 432 500 410 330 350 280 230 310 260 200
+1|227.6|cũ Thủy)
+1|240.3|Suối Đâm (xóm Tân Hết UBND xã Tân Thành
+1|246.7|6 700 440 350 490 310 250 420 280 230
+1|253.0|Thủy) cũ
+1|265.7|Ngã ba đường tỉnh 450 Giáp địa giới xã Mường
+1|272.1|7 Đường liên xã 700 440 350 490 310 250 420 280 230
+1|278.5|xóm Mó Rút Hoa
+1|291.2|Ngã 3 Diềm 2 (Nhà văn
+1|297.5|8 UBND xã Tân Thành cũ 350 270 190 250 190 140 230 170 130
+1|303.9|hóa xóm Diềm)
+1|316.6|Hết xóm Chiêng giáp tỉnh
+1|322.9|9 Ngã 3 Diềm 2 xóm Cải 300 200 140 210 140 110 190 140 100
+1|329.4|Sơn La
+1|342.1|Ngã ba giáp đường Cao
+1|348.3|10 Ngã 3 Diềm 2 xóm Cải 300 200 140 210 140 110 190 140 100
+1|354.8|Tốc
+1|367.4|11 Ngã ba Tân Thủy Hết xóm Nà Bó 400 330 260 280 230 180 260 210 160
+1|380.1|12 Đường tỉnh 432 Bến đá đỏ 600 460 320 420 330 230 380 280 200
+1|392.8|13 Ngã ba xóm Tôm Đi xóm Ban 400 330 260 280 230 180 260 210 160
+1|397.4|Đường liên thôn xóm
+1|410.6|Ngã ba trường mầm non Hết nhà ông Lò Văn Tịnh
+1|417.0|14 400 330 260 280 230 180 260 210 160
+1|423.4|Phúc Sạn xóm Phúc
+1|441.0|Giáp địa phận xã Vân Hồ
+1|447.2|15 Ngã ba xóm Nọt 400 330 260 280 230 180 260 210 160
+1|453.7|tỉnh Sơn La
+1|466.4|Ngã ba tỉnh lộ 450 vào Hết nhà ông Xa Ngọc
+1|472.8|16 500 410 330 350 280 230 310 260 200
+1|479.2|xóm Khan Hò Nam xóm Khan Thượng
+1|491.8|17 Đường tỉnh 450 Hết xóm So Lo 350 270 190 250 190 140 230 170 130
+1|504.5|18 Đường tỉnh 432 Cảng Bãi Sang 400 330 260 280 230 180 260 210 160
+1|523.5|* Khu tái định cư, dân cư
+1|541.9|Khu tái định cư xóm Mó
+1|548.2|19 600 420 380
+1|554.7|Rút
+1|571.9|393 Bảng giá đất xã Tân Mai
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.1|STT Tên đường, phố
+2|43.9|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|56.4|Khu tái định cư xóm
+2|69.0|20 Phúc và khu tái định cư 400 280 260
+2|81.9|xóm Suối Nhúng
+2|94.6|Khu tái định cư xóm So
+2|100.8|21 350 250 230
+2|107.3|Lo
+2|126.3|22 Khu tái định cư xóm Ban 350 250 230
+2|145.5|Các tuyến đường khác
+2|158.1|23 chưa có tên trong bảng 200 150 100
+2|170.9|giá
+2|571.9|394 Bảng giá đất xã Tân Mai

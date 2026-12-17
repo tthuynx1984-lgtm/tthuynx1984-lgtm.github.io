@@ -1,0 +1,206 @@
+1|31.7|Phụ lục số 108
+1|46.3|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ LẠC THỦY
+1|60.2|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|73.1|ĐVT: 1.000 đồng/m²
+1|86.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|91.4|STT Tên đường, phố
+1|98.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|109.9|Hết địa giới hành chính thị
+1|122.7|1 trấn Chi Nê cũ (tiếp giáp Cầu Chéo thôn Chéo Vòng 4.210 3.030 1.860 2.700 2.000 1.200 2.400 1.700 1.100
+1|135.5|với xã Phú Nghĩa)
+1|148.4|2 Cầu Chéo thôn Chéo Vòng Ngõ nhà ông Bùi Đức Thụ 5.560 4.040 2.700 3.600 2.600 1.800 3.100 2.300 1.500
+1|161.2|Hết đất nhà ông Bùi Đức Ngõ vào trạm bơm nước
+1|167.6|3 7.240 5.890 2.860 4.800 3.800 1.900 4.100 3.300 1.600
+1|174.1|Thụ sạch thị trấn Chi Nê cũ
+1|191.3|Ngõ vào trạm bơm nước Ngõ vào nhà ông Nên khu
+1|197.7|4 12.450 9.590 5.560 8.100 6.300 3.600 7.100 5.400 3.100
+1|204.1|sạch thị trấn Chi Nê cũ dân cư số 2
+1|226.8|Ngõ vào UBND thị trấn
+1|233.1|Ngõ vào nhà ông Nên khu
+1|239.6|5 Chi Nê cũ (ngõ đường số 9 16.830 10.940 8.250 10.900 7.100 5.300 9.500 6.200 4.700
+1|246.0|dân cư số 2
+1|252.5|Khu 9)
+1|274.9|Đường Quốc lộ 21A Ngõ vào UBND thị trấn Ngõ vào Trung tâm Giáo
+1|287.7|6 Chi Nê cũ (ngõ đường số 9 dục nghề nghiệp - Giáo dục 12.450 9.590 5.560 8.100 6.300 3.600 7.100 5.400 3.100
+1|300.6|Khu 9) thường xuyên
+1|317.6|Ngõ vào Trung tâm Giáo
+1|324.0|Đường vào Trường Đảng
+1|330.5|7 dục nghề nghiệp - Giáo dục 11.110 8.250 4.210 7.200 5.300 2.700 6.300 4.700 2.400
+1|336.8|cũ
+1|343.3|thường xuyên
+1|356.2|Hết địa giới hành chính thị
+1|362.5|Đường vào Trường Đảng
+1|369.0|8 trấn Chi Nê cũ (tiếp giáp 7.240 5.890 2.860 4.800 3.800 1.900 4.100 3.300 1.600
+1|375.4|cũ
+1|381.8|với xã Đồng Tâm)
+1|394.7|Hết địa giới hành chính thị
+1|407.5|9 trấn Chi Nê cũ (tiếp giáp Đầu cầu Đồng Lẫm 5.000 3.600 2.200 3.700 2.700 1.600 3.300 2.400 1.400
+1|420.4|với xã Đồng Tâm)
+1|433.2|Hết địa giới hành chính xã
+1|439.6|10 Cầu Đồng Lẫm 2.430 1.750 1.070 1.800 1.300 800 1.600 1.100 700
+1|446.1|Đồng Tâm
+1|458.9|11 Ngã ba Chi Nê Ngã ba cầu cứng Chi Nê 16.830 10.940 8.250 10.900 7.100 5.300 9.500 6.200 4.700
+1|464.8|Đường Tỉnh lộ 438
+1|471.7|12 Ngã ba Cầu cứng Chi Nê Mố cầu cứng Chi Nê 12.450 9.590 5.560 8.100 6.300 3.600 7.100 5.400 3.100
+1|484.6|Giáp địa giới hành chính xã
+1|490.9|13 Đầu Cầu Chi Nê 4.000 2.550 1.830 3.000 1.900 1.400 2.600 1.700 1.200
+1|497.4|Yên Bồng cũ
+1|510.3|Hết địa giới hành chính xã
+1|516.1|Đường Tỉnh lộ 438A
+1|523.1|Giáp địa giới hành chính xã Yên Bồng (giáp xã Gia
+1|529.5|14 4.500 3.870 3.240 3.400 2.900 2.400 2.900 2.500 2.100
+1|536.0|Khoan Dụ Lâm (xã Xích Thổ cũ), tỉnh
+1|548.8|Ninh Bình)
+1|571.8|451 Bảng giá đất xã Lạc Thuỷ
+2|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|35.9|STT Tên đường, phố
+2|42.9|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|54.4|Giáp địa giới hành chính xã
+2|67.2|15 Đường Tỉnh lộ 438B Ngã ba Bến Trải Thống Nhất (xã Liên Hòa 4.000 2.550 1.830 3.000 1.900 1.400 2.600 1.700 1.200
+2|80.1|cũ)
+2|92.9|16 Giáp đường QL21A Ngã ba thôn Đại Đồng 5.000 3.600 2.200 3.700 2.700 1.600 3.300 2.400 1.400
+2|105.3|Đường liên xã Hết địa giới hành chính xã
+2|112.1|17 Ngã ba thôn Đại Đồng 3.600 2.600 1.590 2.700 1.900 1.200 2.400 1.700 1.000
+2|118.6|Lạc Thủy
+2|131.5|Trung tâm Giáo dục nghề
+2|144.3|nghiệp - Giáo dục thường
+2|157.1|xuyên đến phần diện tích
+2|163.6|18 Giáp đường QL21A 11.110 8.250 4.210 7.200 5.300 2.700 6.300 4.700 2.400
+2|170.0|đất cống qua đường, đường
+2|182.8|số 7 (hộ bà Nguyễn Thị
+2|195.7|Hằng)
+2|208.7|Hết phần đất nhà ông
+2|221.5|19 Ngã ba Cầu cứng Nguyễn Quang Tính 11.110 8.250 4.210 7.200 5.300 2.700 6.300 4.700 2.400
+2|234.3|(đường xuống Đại Tiến)
+2|247.2|Nhà ông Nguyễn Văn Đang Ngã 4 Trường Mầm non thị
+2|253.5|20 11.110 8.250 4.210 7.200 5.300 2.700 6.300 4.700 2.400
+2|260.0|(Khu 3) trấn Chi Nê cũ
+2|279.2|Ngã 4 Trường Mầm non thị
+2|285.7|21 Giáp đường từ QL21A 11.110 8.250 4.210 7.200 5.300 2.700 6.300 4.700 2.400
+2|292.1|trấn Chi Nê cũ (đường số 6)
+2|311.4|Quốc lộ 21A (đã trừ các
+2|317.8|Hết diện tích thửa đất của
+2|324.2|22 thửa đất thuộc đường phố 7.240 5.890 2.860 4.800 3.800 1.900 4.100 3.300 1.600
+2|330.6|ông Lê Đình Tuấn khu 10
+2|337.1|loại 3)
+2|343.0|Các tuyến đường khác
+2|349.9|Ngã 3 hộ ông Phạm Ngọc
+2|356.3|23 Ngã 4 phòng Giáo Dục 5.560 4.040 2.700 3.600 2.600 1.800 3.100 2.300 1.500
+2|362.8|Minh
+2|375.6|Cống qua đường, đường số
+2|388.4|24 Nhà văn hóa Khu 1 7 (hộ ông Nguyễn Ngọc 4.210 3.030 1.860 2.700 2.000 1.200 2.400 1.700 1.100
+2|401.3|Lượng)
+2|414.1|Cầu xi măng (cổng trường Hộ ông Vũ Văn Bằng thuộc
+2|420.5|25 1.300 1.030 850 850 680 510 770 600 450
+2|427.0|Cơ điện Tây Bắc) khu 13
+2|439.8|Các tuyến đường thuộc
+2|446.2|26 1.300 1.030 850 850 680 510 770 600 450
+2|452.7|UBND xã Lạc Long cũ
+2|465.5|Tiếp giáp QL21A (Cầu Ngã 3 nhà văn hóa thôn
+2|471.9|27 1.300 1.030 850 850 680 510 770 600 450
+2|478.3|Chéo) Đồi Hoa
+2|491.2|Cống Sòng Bi thôn Ngai
+2|497.5|28 Cầu ông Hiếu 1.300 1.030 850 850 680 510 770 600 450
+2|504.0|Long
+2|516.9|Đường rẽ vào Nghĩa trang
+2|523.2|29 Ngã ba Chợ Đồng Tâm 5.000 3.600 2.200 3.700 2.700 1.600 3.300 2.400 1.400
+2|529.7|Lò Gạch
+2|542.6|Cổng trường Cao đẳng
+2|548.9|30 Ngã ba Chợ Đồng Tâm 2.430 1.750 1.070 1.800 1.300 800 1.600 1.100 700
+2|555.4|Nghề cơ điện Tây Bắc
+2|571.8|452 Bảng giá đất xã Lạc Thuỷ
+3|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|35.9|STT Tên đường, phố
+3|42.9|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|54.4|Đường rẽ vào Nhà Văn hóa
+3|60.8|31 Ngã ba Cầu Sung 2.430 1.750 1.070 1.800 1.300 800 1.600 1.100 700
+3|67.2|thôn Đồng Nhất
+3|80.1|Hết địa giới hành chính xã
+3|86.5|32 Cầu Đồng Lẫm 950 810 490 710 610 370 620 530 330
+3|92.9|Đồng Tâm
+3|105.8|Ngã ba Lò gạch (tiếp giáp
+3|112.1|33 Chân đập Đồi Bô 950 810 490 710 610 370 620 530 330
+3|118.6|khu vực 1)
+3|131.5|Nhà văn hóa thôn Đồng Hết thôn Đại Đồng (đường
+3|137.8|34 950 810 490 710 610 370 620 530 330
+3|144.3|Nhất đi Vân Long, Ninh Bình)
+3|157.1|Trường Tiểu học và THCS
+3|163.5|35 Giáp đường QL21A 950 810 490 710 610 370 620 530 330
+3|170.0|A Đồng Tâm
+3|189.2|Nhà ông Nguyễn Văn Ngọc Ngã ba thôn Tân Tiến nhà
+3|195.7|36 950 810 490 710 610 370 620 530 330
+3|202.1|(khu 13, thị trấn Chi Nê cũ) ông Đinh Văn Hoạch
+3|221.4|Ngã ba nhà ông Nguyễn Nhà ông Trịnh Văn Thọ
+3|227.7|37 950 810 490 710 610 370 620 530 330
+3|234.2|Văn Đậu thôn Tân Tiến
+3|247.1|Nhà ông Trần Minh Thông
+3|253.4|38 Giáp đường QL21A 950 810 490 710 610 370 620 530 330
+3|259.9|(thôn Đồng Nội)
+3|272.7|Đường vào nhà ông Trần Nhà ông Phạm Văn Tuyến
+3|279.1|39 950 810 490 710 610 370 620 530 330
+3|285.6|Văn Khương thôn Đồng Phú;
+3|298.4|Đường vào nhà ông Dương Nhà ông Lưu Việt Đức thôn
+3|301.7|Các tuyến đường khác
+3|304.8|40 950 810 490 710 610 370 620 530 330
+3|311.3|Thế Giới Đồng Phú
+3|324.1|41 Nhà ông Nguyễn Văn Hoạt Nhà ông Đinh Văn Bảy 950 810 490 710 610 370 620 530 330
+3|337.0|Nhà ông Mai Huy Dậu thôn
+3|343.3|42 Giáp đường QL21A 680 490 410 500 370 310 450 330 270
+3|349.8|Đồng Nhất
+3|362.6|Nhà ông Nguyễn Quốc
+3|369.0|43 Giáp đường QL21A 680 490 410 500 370 310 450 330 270
+3|375.5|Toản thôn Đồng Nhất
+3|388.3|Nhà bà Nguyễn Thị Nga
+3|394.7|44 Giáp đường QL21A 680 490 410 500 370 310 450 330 270
+3|401.2|thôn Đồng Bong
+3|414.0|Nhà ông Trịnh Minh Chính
+3|420.4|45 Giáp đường QL21A 680 490 410 500 370 310 450 330 270
+3|426.9|thôn Đồng Bong
+3|439.7|Địa giới hành chính tỉnh
+3|446.1|46 Dốc Đá Giáng đi Ngọc Lâm 680 490 410 500 370 310 450 330 270
+3|452.5|Ninh Bình
+3|465.4|Giáp địa giới hành chính xã
+3|478.2|Thống nhất (xã Liên Hòa
+3|484.6|47 Đi ngã ba thôn Rộc Trụ 1 690 520 440 520 390 330 460 350 290
+3|491.1|cũ) qua hộ ông Đinh Duy
+3|503.9|Nuôi
+3|517.9|48 Đường tỉnh 438A Ngã ba đường đi Sốc Bi 690 520 440 520 390 330 460 350 290
+3|533.3|49 Đường tỉnh 438B Xóm Rộc Si 690 520 440 520 390 330 460 350 290
+3|548.7|50 Đường tỉnh 438B Hồ Bai Bồn 690 520 440 520 390 330 460 350 290
+3|571.8|453 Bảng giá đất xã Lạc Thuỷ
+4|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|35.9|STT Tên đường, phố
+4|42.9|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|54.4|Đầu Đồi (đối diện cột phát
+4|67.2|51 Đường tỉnh 438B sóng Vinaphone vào hộ ông 690 520 440 520 390 330 460 350 290
+4|80.1|Phan Minh Công)
+4|92.9|Rộc Trụ (đường sân vận
+4|105.8|52 Đường tỉnh 438B động Rộc Trụ 1 vào Hòn 690 520 440 520 390 330 460 350 290
+4|118.6|Đá Vuông)
+4|131.5|Cầu Guộng đi thôn Đồi Thôn Đông Yên, thôn Sốc
+4|144.3|Chùa (giáp hộ ông Nguyễn Bai, thôn Mạnh Tiến 2
+4|150.7|53 770 580 480 580 440 350 500 390 320
+4|157.1|Văn Trường thôn Đồi (giáp hộ ông Nguyễn Văn
+4|170.0|Chùa) Chi)
+4|182.8|Hộ ông Trần Văn Chất thôn
+4|189.2|54 Giáp Tỉnh lộ 438B 770 580 480 580 440 350 500 390 320
+4|195.2|Các tuyến đường khác Đông Yên
+4|208.5|Giáp đường 438B (Trụ sở Thôn Hồng Phong (tiếp
+4|214.9|55 770 580 480 580 440 350 500 390 320
+4|221.4|UBND xã Yên Bồng cũ) giáp đường Xuân Thiện
+4|234.2|Thôn Quyết Tiến đến hộ
+4|247.1|56 Cầu Đòi ông Nguyễn Văn Huỳnh 770 580 480 580 440 350 500 390 320
+4|259.9|thôn Sốc Bai
+4|272.7|Hộ ông Dương Văn Hồng
+4|279.1|57 Hộ ông Nguyễn Văn Thụ 770 580 480 580 440 350 500 390 320
+4|285.6|thôn Hồng Phong 3
+4|298.4|Hộ ông Nguyễn Văn
+4|304.8|58 Giáp đập Cầu Đô 770 580 480 580 440 350 500 390 320
+4|311.3|Trường
+4|324.1|Hộ ông Lê Xuân Thành
+4|330.5|59 Hộ ông Phạm Văn Minh 770 580 480 580 440 350 500 390 320
+4|337.0|thôn Mạnh Tiến 1
+4|349.8|Các tuyến đường khác
+4|362.6|60 chưa có tên trong bảng 460 350 310
+4|375.5|giá
+4|571.8|454 Bảng giá đất xã Lạc Thuỷ

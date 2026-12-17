@@ -1,0 +1,39 @@
+1|30.6|Phụ lục số 85
+1|43.2|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ TÂN PHEO
+1|56.0|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|68.2|ĐVT: 1.000 đồng/m²
+1|85.8|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|91.9|STT Tên đường, phố
+1|98.6|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|113.4|Giáp địa giới hành chính Hết ủy ban nhân dân xã
+1|119.4|1 260 240 220 220 200 170 180 160 140
+1|125.7|xã Cao Sơn Tân Pheo
+1|142.4|Ủy ban nhân dân xã Tân Ngã ba Cửa Bao đi xóm
+1|147.0|2 Đường Tỉnh lộ 433 260 240 220 220 200 170 180 160 140
+1|154.8|Pheo Nhạp
+1|170.4|Giáp địa giới hành chính
+1|176.4|3 Ngã ba Cửa Bao 260 240 220 220 200 170 180 160 140
+1|182.7|xã Đức Nhàn
+1|198.3|Giáp địa giới hành chính
+1|204.4|4 Đập thủy điện Hoàng Sơn 430 350 310 350 320 290 280 250 200
+1|210.6|xã Đức Nhàn
+1|226.9|Giáp địa giới hành chính
+1|232.1|5 Đường liên xã Ngã ba xóm Bương 400 320 290 320 280 260 270 220 190
+1|239.3|xã Xuân Đài
+1|255.0|Giáp địa giới hành chính
+1|261.1|6 Ngã ba Xóm Mới 350 320 300 250 240 220 220 140 110
+1|267.4|xã Đức Nhàn
+1|284.8|7 Ngã ba xóm Bằng Hết xóm Bao 350 320 300 250 240 220 220 140 110
+1|304.5|8 Đường trục chính Trường mầm non Giáp Đắt Ngã ba đi Thu Lu 400 320 290 320 280 260 270 220 190
+1|325.0|9 Ngã ba Cửa Bao Hết xóm Nhạp 350 320 300 250 240 220 220 140 110
+1|346.7|* Khu tái định cư
+1|370.6|10 Khu TĐC Suối Tào 400 320 270
+1|393.8|Đường 11,5 m 500 380 300
+1|398.0|Khu TĐC Lũng Phiệng
+1|404.0|11
+1|410.3|Xóm Mới
+1|415.4|Đường 7,5 m 450 350 290
+1|438.5|Các tuyến đường khác
+1|444.5|12 200 150 100
+1|450.9|chưa có tên trong bảng giá
+1|572.2|376 Bảng giá đất xã Tân Pheo

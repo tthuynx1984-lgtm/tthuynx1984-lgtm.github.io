@@ -1,0 +1,215 @@
+1|32.1|Phụ lục số 21
+1|47.0|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ BÌNH PHÚ
+1|62.5|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|76.3|ĐVT: 1.000 đồng/m²
+1|94.5|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|100.8|STT Tên đường, phố
+1|107.6|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|120.2|Giáp địa giới hành chính Ngã ba đường Cảng Tiên
+1|132.8|1 xã Dân Chủ (xã Hạ Giáp Du (đường chuyên dùng 2.800 1.500 1.120 1.120 620 450 840 460 340
+1|145.6|cũ) nhà máy)
+1|158.3|Ngã ba đường Cảng
+1|164.7|Lối rẽ khu 9 xã An Đạo cũ
+1|170.9|2 (đường chuyên dùng nhà 2.400 1.320 960 960 530 380 720 400 290
+1|176.9|Đường Chiến thắng sông (nhà ông Sơn Thông)
+1|183.8|máy)
+1|189.7|Lô (ĐT 323)
+1|202.9|Lối rẽ khu 9 xã An Đạo cũ Ngã ba trạm bơm tiêu
+1|209.1|3 1.800 990 720 720 400 290 540 300 210
+1|215.6|(qua nhà ông Sơn Thông) Bình Bộ
+1|234.7|Ngã ba trạm bơm tiêu Giáp địa giới phường Vân
+1|240.9|4 6.000 3.300 2.400 2.400 1.320 960 1.800 990 720
+1|247.4|Bình Bộ Phú (xã Hùng Lô cũ)
+1|260.1|Giáp địa giới hành chính Cửa hàng tạp hoá Công
+1|266.3|5 5.700 3.130 2.280 2.280 1.250 910 1.710 940 680
+1|272.8|xã Phù Ninh Thiết (xã An Đạo cũ)
+1|285.5|Cổng nhà ông Ngôn
+1|291.9|Cửa hàng tạp hoá Công
+1|298.1|6 Nghiệp (Khu 1, xã Bình 3.200 1.760 1.280 1.280 700 510 960 530 380
+1|304.6|Thiết (xã An Đạo cũ)
+1|311.0|Phú cũ)
+1|323.7|Cổng nhà ông Ngôn Ngã ba cổng chào Nhà văn
+1|327.3|Đường tỉnh 323C
+1|336.3|7 Nghiệp (Khu 1, xã Bình hóa khu Gai Hạ (xã Bình 10.000 5.500 4.000 4.000 2.200 1.600 3.000 1.650 1.200
+1|349.2|Phú cũ) Phú cũ)
+1|366.0|Ngã ba cổng chào Nhà văn Giáp bến Phà Then
+1|378.6|8 hóa khu Gai Hạ (xã Bình (đường chiến thắng sông 3.600 1.980 1.440 1.440 790 580 1.080 600 430
+1|391.4|Phú cũ) Lô ĐT 323)
+1|408.2|Giáp địa giới hành chính Giáp đường chiến thắng
+1|420.8|9 xã Phù Ninh (xã Phú sông Lô (ĐT 323 xã Tiên 3.600 1.980 1.440 1.440 790 580 1.080 590 430
+1|433.7|Nham cũ) Du cũ)
+1|449.8|Đường tỉnh 323G Ngã 3 đường chiến thắng
+1|456.6|Giáp địa giới hành chính
+1|463.0|sông Lô đi Quốc lộ 2 (giáp
+1|469.3|10 xã Dân Chủ (xã Gia Thanh 2.800 1.540 1.120 1.400 770 560 1.120 620 450
+1|475.7|tường rào UBND xã Tiên
+1|482.0|cũ)
+1|488.4|Du cũ)
+1|509.4|Ngã ba tiếp giáp đường
+1|515.8|Giáp địa giới hành chính
+1|522.1|chiến thắng sông Lô (ĐT
+1|528.4|11 Đường tỉnh 323H xã Phù Ninh (xã Phú 2.800 1.540 1.120 1.120 620 450 840 460 340
+1|534.9|323) Khu 7, khu 8 (xã
+1|541.2|Nham cũ)
+1|547.6|Tiên Du cũ)
+1|571.9|142 Bảng giá đất xã Bình Phú
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.1|STT Tên đường, phố
+2|43.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|56.4|Giáp địa giới hành chính
+2|62.8|Đường chuyên dùng nhà Ngã ba đường Cảng (xã
+2|69.0|12 xã Phù Ninh (TT Phong 2.800 1.540 1.120 1.120 620 450 840 460 340
+2|75.5|máy Giấy Tiên Du cũ)
+2|81.9|Châu cũ)
+2|94.6|Giáp địa giới hành chính
+2|101.0|Cổng làng Thị khu 8 (xã
+2|107.2|13 xã Phù Ninh (xã Phú 3.500 1.930 1.400 1.400 770 560 1.050 580 420
+2|113.7|Tiên Du cũ)
+2|120.0|Nham cũ)
+2|132.3|Đường Âu Cơ Ngã tư đường Cảng (xã Đường tỉnh 323C (Cổng
+2|139.0|14 3.500 1.930 1.400 1.400 770 560 1.050 580 420
+2|145.5|Tiên Du cũ) chào xã An Đạo cũ)
+2|158.2|Đường tỉnh 323C (Cổng Ngã ba trạm bơm tiêu
+2|164.4|15 3.600 1.980 1.440 1.440 790 580 1.080 600 430
+2|170.9|chào xã An Đạo cũ) Bình Bộ
+2|183.6|Hết địa phận nhà ông Đái
+2|190.0|Giáp ĐT 323C (Nhà ông
+2|196.3|16 Văn Trưởng khu 1 (xã An 2.000 1.100 800 800 440 320 600 330 240
+2|202.7|Lương Thủy)
+2|209.1|Đạo cũ)
+2|227.0|Giáp ranh địa phận nhà
+2|233.3|Cổng chùa Hoàng Long
+2|239.6|17 ông Đái Văn Trưởng khu 1.400 770 560 560 310 220 420 230 170
+2|246.1|(xã An Đạo cũ)
+2|252.4|1 (xã An Đạo cũ)
+2|272.7|Giáp ĐT 323C (giáp đất
+2|279.1|18 Điểm đầu bãi rác thải 1.400 770 560 560 310 220 420 230 170
+2|285.4|nấm ông Nghiêm)
+2|303.9|Cổng chợ Dốc (xã An Đạo Giáp đường Chiến thắng
+2|310.2|19 2.500 1.400 1.000 1.000 550 400 750 410 300
+2|316.6|cũ) sông Lô (xã An Đạo cũ)
+2|335.0|Đường tỉnh 323C qua nhà Nhà ông Đào Tài (xã An
+2|341.4|20 1.500 830 600 600 330 240 450 250 180
+2|347.7|văn hoá khu 4 Đạo cũ)
+2|365.2|Đường liên xã, trục xã
+2|369.3|Đường tỉnh 323C Nhà ông Nhà văn hoá khu 10 (xã
+2|375.6|21 1.500 830 600 600 330 240 450 250 180
+2|382.0|Thắng (xã An Đạo cũ) An Đạo cũ)
+2|404.7|Đường tỉnh 323C (nhà Nhà Sơn Thông (xã An
+2|411.1|22 1.500 830 600 600 330 240 450 250 180
+2|417.5|Công Thiết) Đạo cũ)
+2|437.2|Nhà Văn hoá khu 10 qua Đường chiến thắng Sông
+2|449.8|23 nhà văn hoá khu 8 (xã An Lô (ĐT 323 giáp bến đò 1.500 830 600 600 330 240 450 250 180
+2|462.6|Đạo cũ) xã An Đạo cũ)
+2|484.9|Nhà ông Nga Lược (giáp Cổng nghĩa trang Gò Giữa
+2|491.2|24 1.800 990 720 720 400 300 540 300 220
+2|497.6|ĐT 323C xã Tử Đà cũ) (Châu Húc xã Tử Đà cũ)
+2|519.5|Qua UBND xã Bình Bộ cũ
+2|525.9|Cổng nghĩa trang Gò Giữa
+2|532.2|25 đến đường Chiến Thắng 1.600 880 640 640 350 260 480 260 190
+2|538.6|(Châu Húc xã Tử Đà cũ)
+2|544.9|Sông Lô (ĐT 323)
+2|571.9|143 Bảng giá đất xã Bình Phú
+3|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|37.1|STT Tên đường, phố
+3|43.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|62.8|Cổng nghĩa trang Gò Giữa Qua UBND xã Tử Đà cũ
+3|69.0|26 1.600 880 640 640 350 260 480 260 190
+3|75.5|(Châu Húc xã Tử Đà cũ) đến giáp đường tỉnh 323C
+3|94.6|Trạm y tế xã Bình Phú
+3|100.8|27 Lò Mát (khu Răm) 1.600 880 640 640 350 260 480 260 190
+3|107.3|(cũ)
+3|120.0|Ngã ba chùa Nguyệt Nhà Thơ Thìn (xã Bình
+3|126.3|28 1.600 880 640 640 350 260 480 260 190
+3|132.8|Quang Phú cũ)
+3|145.5|Qua Cầu Trảu đến giáp
+3|158.1|29 UBND xã Bình Phú đường Chiến Thắng Sông 1.600 880 640 640 350 260 480 260 190
+3|170.9|Lô (ĐT 323)
+3|176.7|Đường liên xã, trục xã
+3|183.6|Nhà ông Sơn Thông khu 9
+3|196.3|xã An Đạo Cũ (Đường Nhà bà Bộ (khu 5, xã Bình
+3|202.6|30 1.600 880 640 640 350 260 480 260 190
+3|209.0|Chiến thắng sông Lô, ĐT Phú)
+3|221.8|323)
+3|234.4|Giáp đường Chiến Thắng Giáp địa giới hành chính
+3|247.0|31 Sông Lô (ĐT 323) qua phường Vân Phú (xã Kim 1.500 830 600 600 330 240 450 250 180
+3|259.9|UBND xã Vinh Phú cũ Đức cũ)
+3|272.6|Nhà ông Bạn Toàn (khu Giáp địa giới hành chính
+3|285.2|32 Tranh Trong, xã Bình Phú phường Vân Phú (xã Kim 1.500 830 600 600 330 240 450 250 180
+3|298.0|cũ) Đức cũ)
+3|310.8|Cổng nhà San Loan (xã Nhà ông Ngô Minh
+3|317.0|33 1.500 830 600 600 330 240 450 250 180
+3|323.5|An Đạo cũ) Đường (xã An Đạo cũ)
+3|336.2|Đường Chiến Thắng Sông
+3|342.4|Cống Tranh cũ (giáp khu
+3|348.9|Lô (ĐT 323) qua cổng nhà
+3|355.2|34 Lũng Hàng, xã Bình Phú 1.500 830 600 600 330 240 450 250 180
+3|361.6|ông Chừng xã Vĩnh Phú
+3|367.9|cũ)
+3|374.4|cũ
+3|387.0|Đường Chiến Thắng Sông Cổng Trường THCS xã
+3|393.2|35 1.500 830 600 600 330 240 450 250 180
+3|399.0|Đường trục thôn Lô (ĐT 323) Vĩnh Phú (cũ)
+3|412.4|Ngã ba nhà Nguyên Dũng Nhà bà Kỳ (khu 2, xã Bình
+3|418.7|36 1.500 830 600 600 330 240 450 250 180
+3|425.2|(khu 3, xã Bình Phú cũ) Phú cũ)
+3|441.5|Nhà ông Sơn Bích (khu 1, Nhà ông Bộ Quyết (khu 2,
+3|447.8|37 1.500 830 600 600 330 240 450 250 180
+3|454.2|xã Bình Phú cũ) xã Bình Phú cũ)
+3|473.0|Sân vận động xã Bình Bộ
+3|479.4|38 Giáp đường tỉnh 323C 1.500 830 600 600 330 240 450 250 180
+3|485.8|(cũ)
+3|500.5|39 Đất ở đường liên thôn, liên xã còn lại 1.200 660 480 480 260 190 360 200 140
+3|513.7|Đi Cảng An Đạo (cửa
+3|520.0|40 Giáp ĐT 323C 1.500 830 600 600 330 240 450 250 180
+3|526.0|Các tuyến đường khác hàng Nam Hải)
+3|539.2|Đường 323C qua nhà máy Đường chiến thắng Sông
+3|545.4|41 1.500 830 600 600 330 240 450 250 180
+3|551.9|thép Lô (xã An Đạo cũ)
+3|571.9|144 Bảng giá đất xã Bình Phú
+4|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|37.1|STT Tên đường, phố
+4|43.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|56.4|Đường 323C (xã An Đạo Trạm y tế xã (xã An Đạo
+4|62.7|42 1.500 830 600 600 330 240 450 250 180
+4|69.1|cũ) cũ)
+4|84.2|Các tuyến đường khác Nhà ông Ngô Quang Trung đấu nối đường Chiến
+4|96.9|43 Thắng Sông Lô và đường sản xuất nông nghiệp công 1.200 660 480 480 260 190 360 200 140
+4|109.6|nghệ cao (xã An Đạo cũ)
+4|125.6|* Khu dân cư, khu đấu giá
+4|137.9|Tuyến đường thuộc khu tái
+4|150.5|44 định cư khu 8 (xã Tiên Du 3.000 1.300 1.000
+4|163.4|cũ)
+4|176.1|Tuyến đường thuộc khu
+4|188.7|45 đấu giá đất Núi Định, Núi 4.700 2.400 1.900
+4|201.5|Bà Phòng, Cây Khế
+4|214.3|Tuyến đường thuộc khu
+4|220.5|46 6.000 2.400 1.800
+4|227.0|đấu giá Đồng Lường
+4|239.7|Tuyến đường thuộc khu
+4|245.9|47 1.200 500 400
+4|252.4|đấu giá Khu Đồng Phiêng
+4|265.1|Tuyến đường thuộc khu tái
+4|277.7|48 định cư Đồng Ré, khu 1.300 600 440
+4|290.6|Lũng Hàng
+4|303.3|Tuyến đường thuộc khu tái
+4|316.0|định cư Tay Kèo Trong,
+4|322.3|49 1.300 600 440
+4|328.8|Tay Kèo Ngoài, khu Xóm
+4|341.5|Cầu
+4|354.1|Khu dân cư nông thôn mới
+4|366.7|50 (xã An Đạo cũ, huyện Phù 6.600 2.600 2.000
+4|379.5|Ninh)
+4|392.2|Tuyến đường thuộc khu
+4|398.5|51 6.000 2.400 1.800
+4|405.0|đấu giá đất Núi Ông Kha
+4|417.7|Tuyến đường thuộc khu
+4|424.0|52 7.000 2.800 2.100
+4|430.4|đấu giá đất Mả Vàng
+4|443.2|Tuyến đường thuộc khu
+4|449.4|53 8.000 3.200 2.400
+4|455.9|đấu giá đất Núi Bờ Đình
+4|468.6|Các tuyến đường khác
+4|474.8|54 700 300 200
+4|481.3|chưa có tên trong bảng giá
+4|571.9|145 Bảng giá đất xã Bình Phú

@@ -1,0 +1,69 @@
+1|38.3|Phụ lục số 138
+1|46.8|BẢNG GIÁ ĐẤT Ở, ĐẤT THƯƠNG MẠI DỊCH VỤ, ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ TIÊN LỮ
+1|55.2|(Kèm theo Nghị quyết số: 85 /NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|63.7|ĐVT: 1.000 đồng/m²
+1|71.4|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+1|75.0|STT Tên đường phố
+1|79.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số thửa Số tờ Số thửa Số tờ
+1|89.1|Giáp xã Lập Thạch Ngã ba Xuân Lôi 4 .400 2 .200 5 50 3 .100 1 .600 5 00 2 .300 1 .200 4 00 Tờ bản đồ 12 2 Tờ bản đồ 34 381
+1|100.2|Tờ bản đồ 49
+1|103.6|1 Đường tỉnh lộ 305 Ngã ba Xuân Lôi Cầu Chỗ 3 .300 1 .700 5 50 2 .400 1 .200 5 00 1 .800 9 00 4 00 Tờ bản đồ 34 380 và 420 203
+1|107.3|(Xuân Lôi)
+1|115.6|Tờ bản đồ 13 (Tiên
+1|118.8|Cầu Chỗ Hết địa phận xã Tiên Lữ 2 .200 1 .100 5 50 1 .600 8 00 5 00 1 .200 6 00 4 00 625 Tờ bản đồ 69 256; 1258
+1|122.7|Lữ)
+1|132.6|2 Đường tỉnh lộ 305C Ngã ba xã Xuân Lôi Đến hết địa phận xã Tiên Lữ 2 .200 1 .100 5 50 1 .700 9 00 5 00 1 .300 7 00 4 00 Tờ 33; 34 476; 424 Tờ bản đồ 46 543
+1|145.6|3 Đường nối từ TL 305 đến cầu Bì La (đường 24m) Đường tỉnh lộ 305 Hết địa phận xã Tiên Lữ 3 .850 2 .000 5 50 2 .300 1 .200 5 00 1 .900 1 .000 4 00 Tờ bản đồ 37 19; 24 Tờ 34; 26 648; 546
+1|158.6|4 Đoạn đường vào TT dạy nghề đi Long Cương Đường tỉnh lộ 305 Hết địa phận xã Tiên Lữ 7 .150 3 .600 5 50 5 .400 2 .700 5 00 4 .000 2 .000 4 00 Tờ bản đồ 12 63; 58 Tờ bản đồ 11 21; 10
+1|171.5|5 Tỉnh lộ 306 đi xã Đồng Thịnh, huyện Sông Lô cũ Đường tỉnh lộ 305 Hết địa phận xã Tiên Lữ 2 .750 1 .400 5 50 1 .700 1 .400 Tờ bản đồ 34 2 Tờ 23;17 3;191
+1|184.2|6 Đường tỉnh lộ 306 Thuộc xã Tiên Lữ 2 .200 1 .100 5 50 1 .600 8 00 5 00 1 .200 6 00 4 00 Tờ bản đồ 19 751; 90 Tờ bản đồ 27 4; 7
+1|197.1|7 Từ ngã ba đê Triệu Đề đến hết địa phận xã Văn Quán (đường đi trước cổng trường cấp 3 Trần Nguyên Hãn) địa phận xã Tiên Lữ 3 .300 1 .700 5 50 2 .400 1 .200 5 00 1 .800 9 00 4 00 Tờ bản đồ 46 382 Tờ 46 153
+1|209.8|8 Đường từ nút giao Văn Quán đi huyện Sông Lô cũ, đoạn từ Tỉnh lộ 305C đi hết địa phận xã Văn Quán 2 .200 1 .100 5 50 1 .300 7 00 5 00 1 .100 6 00 4 00 Tờ bản đồ 26 1147 Tờ bản đồ 24 482; 586
+1|222.8|9 Tuyến từ đường TL 305C đến đường đi huyện Sông Lô (đường đi trước cổng trường Mầm non, Tiểu học Văn Quán) 1 .320 8 00 7 00 Tờ bản đồ 32 224 Tờ bản đồ 32 19
+1|235.7|10 Đất khu dân cư hai bên đường liên xã, đường huyện lộ còn lại thuộc xã Xuân Lôi cũ 1 .100 8 00 5 50 8 00 6 00 5 00 6 00 5 00 4 00
+1|248.7|11 Đất khu dân cư hai bên đường liên xã, đường huyện lộ còn lại thuộc xã Tiên Lữ cũ 1 .100 8 00 5 50 8 00 6 00 5 00 6 00 5 00 4 00 Tờ bản đồ 19; 15 692;719; 905; 903 Tờ 35; số 5 134; 756; 1; 4
+1|261.7|12 Đất khu dân cư hai bên đường liên xã, đường huyện lộ còn lại thuộc xã Đồng Ích cũ 1 .100 8 00 5 50 8 00 6 00 5 00 6 00 5 00 4 00
+1|274.6|13 Đất khu dân cư hai bên đường liên xã, đường huyện lộ còn lại thuôc xã Văn Quán cũ 1 .100 8 00 5 50 8 00 6 00 5 00 6 00 5 00 4 00 Tờ 11; 45; 49 2; 318; 21 Tờ 46 153; 306
+1|287.6|Tiếp giáp đường 305 đi 305c 7 .700 4 .600 3 .900
+1|294.1|14 Khu đất dịch vụ, đấu giá, giãn dân Khu vực Cửa Đình
+1|300.5|đường nội khu 5 .500 3 .300 2 .800
+1|313.5|15 Khu Tái định cư Đồng Phang 1 .760 1 .300 1 .000 Tờ bản đồ 31
+1|326.5|16 Khu Tái Định Cư Đồi Bãi Hội 1 .320 8 00 7 00 Tờ bản đồ 29
+1|339.4|Mặt đường TL 305 7 .700 4 .600 3 .900
+1|345.9|17 Khu đất Đấu Giá Đồng Bồ Hòn - Trũng Quán
+1|352.4|Mặt Đường Tránh 305 Xuân Lôi đi Tiên Lữ 5 .500 3 .300 2 .800
+1|365.4|18 Đất khu dân cư Đường vành đai 2 vùng phía Tây đô thị Vĩnh Phúc, giai đoạn 01 (đoạn từ ĐT.305 đi ĐT.306) 1 .760 9 00 5 50 1 .100 9 00
+1|378.3|Khu đấu giá Đồng Cầu Trâm tiếp giáp TL 305C 1 6.500 9 .900 8 .300 Tờ bản đồ 26
+1|384.8|19 Khu đất đấu giá, đất dịch vụ Đồng Cầu Trâm
+1|391.3|Tiếp giáp đường nội khu đấu giá Đồng Cầu Trâm 5 .000 3 .000 2 .500 Tờ bản đồ 26
+1|404.2|20 Khu TĐC Ngõa Thượng (TĐC đường Sông Lô) 8 .000 4 .800 4 .000
+1|417.2|Tiếp giáp TL 305C 2 .750 1 .700 1 .400 Tờ bản đồ 26
+1|423.7|21 Khu đất dịch vụ, đấu giá Gò Gai
+1|430.2|Tiếp giáp đường nội khu đấu giá 1 .650 1 .000 8 00 Tờ bản đồ 26
+1|443.2|Tiếp giáp đường 24m 1 6.500 9 .900 8 .300 Tờ 18; 19
+1|449.6|22 Khu đất dịch vụ, đấu giá QSDĐ khu vực Đồng Phang
+1|456.1|Tiếp giáp đường nội khu đấu giá Đồng Phang 8 .800 5 .300 4 .400 Tờ 18; 19
+1|469.1|Khu đất dịch vụ, đấu giá QSDĐ, giãn dân tại khu Tiếp giáp đường 305 1 3.200 7 .900 6 .600 Tờ 67
+1|475.6|23
+1|479.2|Đồng Bãi thôn Đại Lữ Tiếp giáp đường nội khu đấu giá 7 .700 4 .600 3 .900 Tờ bản đồ 67
+1|495.0|24 Đất dịch vụ và đấu giá quyền sử dụng đất tại khu vực vườn Dồ thôn Xuân Đán 2 .000 1 .200 1 .000 Tờ bản đồ 43
+1|508.0|25 Khu tái định cư đường cao tốc Nội Bài - Lào Cai, đoạn qua địa phận huyện Lập Thạch (Khu tái định cư thôn Hoàng Chung) 2 .000 1 .200 1 .000 Tờ bản đồ 57
+1|520.9|26 Khu đất đấu giá khu vực Trường cấp 1 A (cũ) 6 .600 4 .000 3 .300 Tờ bản đồ 59
+1|533.9|27 Đất ở Tái định cư khu vực Đồng Ngã Ba, thôn Đại Lữ 6 .600 4 .000 3 .300
+1|546.9|28 Đất ở Tái định cư khu vực Đồng Phang (tiếp giáp đường 24m) 1 6.500 9 .900 8 .300 Tờ 18; 19
+1|565.4|583 Bảng giá đất xã Tiên Lữ
+2|37.3|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+2|40.9|STT Tên đường phố
+2|45.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số thửa Số tờ Số thửa Số tờ
+2|54.7|Tiếp giáp đường 24m 1 1.000 6 .600 5 .500 Tờ bản đồ 17
+2|61.2|29 Đất ở tái định cư thôn Hạ Ích
+2|67.7|Tiếp giáp đường nội khu 6 .600 4 .000 3 .300
+2|79.8|Khu đất ở tái định cư phục vụ GPMB dự án Đường giao thông huyện Lập Thạch. Tuyến từ đường 24m Bì La - Lập Thạch (xã Đồng Ích) đến
+2|83.7|30 KCN Lập Thạch II 2 .000 1 .200 1 .000 Tờ bản đồ 15
+2|98.2|Tờ bản đồ 57 Tờ bản đồ 68
+2|101.6|31 Đường tỉnh lộ 305 mới Cầu chui Cao tốc Nội Bài - Lào Cai Hết địa phận xã Tiên Lữ 2 .200 1 .100 5 50 1 .600 8 00 5 00 1 .200 6 00 4 00 121 349
+2|105.3|(Đồng Ích) (Đồng Ích)
+2|116.4|Vị trí tiếp giáp đường 305C 1 5.000 1 0.500 7 .400 Tờ bản đồ 26
+2|122.9|32 Khu TĐC Cầu Dõng
+2|129.4|Vị trí còn lại 8 .000 5 .600 3 .900 Tờ bản đồ 26
+2|565.4|584 Bảng giá đất xã Tiên Lữ

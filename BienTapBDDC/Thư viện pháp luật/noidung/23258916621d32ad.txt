@@ -1,0 +1,400 @@
+1|55.8|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|70.7|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|93.7|Số: /2025/QĐ-UBND Phú Thọ, ngày tháng 9 năm 2025
+1|134.3|QUYẾT ĐỊNH
+1|150.4|Quy định vị trí, chức năng, nhiệm vụ, quyền hạn
+1|166.5|và cơ cấu tổ chức của Chi cục Thủy lợi và Tài nguyên nước
+1|182.6|trực thuộc Sở Nông nghiệp và Môi trường tỉnh Phú Thọ
+1|224.3|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|246.4|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15 được
+1|262.5|sửa đổi, bổ sung bởi Luật số 87/2025/QH15;
+1|284.6|Căn cứ Luật Thuỷ lợi ngày 19 tháng 6 năm 2017; Luật Đê điều ngày 29
+1|300.7|tháng 11 năm 2006; Luật Phòng, chống thiên tai ngày 19 tháng 6 năm 2013;
+1|316.8|Luật Khí tượng thuỷ văn ngày 23 tháng 11 năm 2015; Luật Sửa đổi bổ sung một
+1|332.9|số điều của Luật Phòng, chống thiên tai và Luật Đê điều ngày 17 tháng 6 năm
+1|349.0|2020; Luật Tài nguyên nước ngày 27 tháng 11 năm 2023;
+1|371.1|Căn cứ Nghị định số 150/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của
+1|387.2|Chính phủ quy định tổ chức các cơ quan chuyên môn thuộc Ủy ban nhân dân
+1|403.3|tỉnh, thành phố trực thuộc trung ương và Ủy ban nhân dân xã, phường, đặc khu
+1|419.4|thuộc tỉnh, thành phố trực thuộc trung ương;
+1|441.5|Căn cứ Thông tư số 19/2025/TT-BNNMT ngày 19 tháng 6 năm 2025 của Bộ
+1|457.6|trưởng Bộ Nông nghiệp và Môi trường hướng dẫn chức năng, nhiệm vụ, quyền
+1|473.7|hạn của cơ quan chuyên môn về Nông nghiệp và Môi trường thuộc Ủy ban nhân
+1|489.8|dân tỉnh, thành phố trực thuộc trung ương và Ủy ban nhân dân xã, phường, đặc
+1|505.9|khu thuộc tỉnh, thành phố trực thuộc trung ương;
+1|528.0|Theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường;
+1|550.1|Ủy ban nhân dân ban hành Quyết định quy định vị trí, chức năng, nhiệm vụ,
+1|566.2|quyền hạn và cơ cấu tổ chức của Chi cục Thuỷ lợi và Tài nguyên nước trực thuộc
+1|582.3|Sở Nông nghiệp và Môi trường tỉnh Phú Thọ.
+1|604.4|Điều 1. Vị trí và chức năng
+1|626.5|1. Chi cục Thuỷ lợi và Tài nguyên nước là tổ chức hành chính trực thuộc Sở
+1|642.6|Nông nghiệp và Môi trường, giúp Giám đốc Sở tham mưu cho Ủy ban nhân dân
+1|658.7|tỉnh thực hiện chức năng quản lý nhà nước chuyên ngành và tổ chức thực thi
+1|674.8|pháp luật về thủy lợi, đê điều và phòng, chống thiên tai, tài nguyên nước, khí
+1|690.9|tượng thủy văn theo quy định của pháp luật.
+1|713.0|2. Chi cục Thủy lợi và Tài nguyên nước có tư cách pháp nhân, có con dấu và
+1|729.1|có tài khoản riêng; chịu sự chỉ đạo, quản lý của Sở Nông nghiệp và Môi trường
+1|745.2|theo quy định của pháp luật; đồng thời chịu sự hướng dẫn về chuyên môn, nghiệp
+1|761.3|vụ của cơ quan chuyên môn trực thuộc Bộ Nông nghiệp và Môi trường.
+2|65.0|3. Trụ sở làm việc: Số 326, đường Nguyễn Tất Thành, phường Việt Trì, tỉnh
+2|81.1|Phú Thọ.
+2|103.2|Điều 2. Nhiệm vụ và quyền hạn
+2|125.3|1. Tham mưu, giúp Giám đốc Sở Nông nghiệp và Môi trường trình Ủy ban
+2|141.4|nhân dân tỉnh:
+2|163.5|a) Dự thảo nghị quyết của Hội đồng nhân dân tỉnh, quyết định của Ủy ban
+2|179.6|nhân dân tỉnh liên quan đến lĩnh vực thuộc phạm vi quản lý của Chi cục và các
+2|195.7|văn bản khác theo phân công của Ủy ban nhân dân tỉnh;
+2|217.8|b) Dự thảo kế hoạch phát triển lĩnh vực; chương trình, biện pháp tổ chức
+2|233.9|thực hiện các nhiệm vụ về lĩnh vực trên địa bàn tỉnh trong phạm vi quản lý của
+2|250.0|Chi cục;
+2|272.1|c) Dự thảo quyết định thực hiện xã hội hóa các hoạt động cung ứng dịch vụ
+2|288.2|sự nghiệp công theo lĩnh vực thuộc thẩm quyền của Ủy ban nhân dân tỉnh.
+2|310.3|2. Tham mưu, giúp Giám đốc Sở Nông nghiệp và Môi trường trình Chủ tịch
+2|326.4|Ủy ban nhân dân tỉnh dự thảo các văn bản thuộc thẩm quyền ban hành của Chủ
+2|342.5|tịch Ủy ban nhân dân tỉnh theo phân công.
+2|364.6|3. Tham mưu, giúp Giám đốc Sở Nông nghiệp và Môi trường trình cấp có
+2|380.7|thẩm quyền ban hành các văn bản quy phạm pháp luật, chiến lược, quy hoạch,
+2|396.8|kế hoạch, chương trình, đề án, dự án, tiêu chuẩn, quy chuẩn kỹ thuật, quy trình,
+2|412.9|quy phạm, định mức kinh tế - kỹ thuật về chuyên ngành, lĩnh vực thuộc phạm vi
+2|429.0|quản lý.
+2|451.1|4. Tổ chức thực hiện các văn bản quy phạm pháp luật, chiến lược, quy
+2|467.2|hoạch, kế hoạch, chương trình, đề án, dự án, tiêu chuẩn, quy chuẩn kỹ thuật, quy
+2|483.3|trình, quy phạm, định mức kinh tế - kỹ thuật về công tác thủy lợi, đê điều và
+2|499.4|phòng, chống thiên tai, tài nguyên nước, khí tượng thủy văn đã được phê duyệt;
+2|515.5|thông tin tuyên truyền, phổ biến pháp luật về chuyên ngành, lĩnh vực thuộc phạm
+2|531.6|vi quản lý.
+2|553.7|5. Trình Giám đốc Sở Nông nghiệp và Môi trường ban hành hoặc trình ban
+2|569.8|hành theo thẩm quyền các văn bản cá biệt về chuyên ngành, lĩnh vực thuộc phạm
+2|585.9|vi quản lý.
+2|608.0|6. Tổ chức thực hiện công tác điều tra, thống kê và quản lý cơ sở dữ liệu về
+2|624.1|lĩnh vực thủy lợi, đê điều và phòng, chống thiên tai, tài nguyên nước, khí tượng
+2|640.2|thủy văn trên địa bàn tỉnh theo quy định của pháp luật.
+2|662.3|7. Về thủy lợi:
+2|684.4|a) Tham mưu, giúp Giám đốc Sở Nông nghiệp và Môi trường trình Ủy ban
+2|700.5|nhân dân tỉnh ban hành theo thẩm quyền hoặc trình cấp có thẩm quyền ban hành
+2|716.6|và tổ chức thực hiện: quyết định phê duyệt, công bố kết quả điều tra cơ bản thủy
+2|732.7|lợi, quy trình vận hành công trình thủy lợi thuộc phạm vi quản lý trên địa bàn
+2|748.8|tỉnh; quyết định giao tổ chức quản lý hoặc phân cấp quản lý công trình thủy lợi
+2|764.9|(bao gồm công trình thủy lợi mà việc khai thác và bảo vệ liên quan đến 02 tỉnh
+3|65.0|trở lên theo Danh mục phân giao quản lý công trình thủy lợi do Bộ trưởng Bộ
+3|81.1|Nông nghiệp và Môi trường ban hành), công trình cấp nước sạch nông thôn trên
+3|97.2|địa bàn tỉnh theo quy định của pháp luật; quy định cụ thể phạm vi vùng phụ cận,
+3|113.3|phương án cắm mốc chỉ giới phạm vi bảo vệ công trình thủy lợi; phê duyệt
+3|129.4|phương án ứng phó thiên tai trong quá trình thi công, phương án ứng phó với tình
+3|145.5|huống khẩn cấp đối với đập, hồ chứa nước; phương án huy động lực lượng, vật
+3|161.6|tư, phương tiện bảo vệ công trình thủy lợi khi xảy ra sự cố hoặc có nguy cơ xảy
+3|177.7|ra sự cố; quy mô thủy lợi nội đồng; kinh phí đầu tư xây dựng, quản lý, khai thác
+3|193.8|và bảo vệ công trình thủy lợi, công trình cấp nước sạch nông thôn do địa phương
+3|209.9|quản lý;
+3|232.0|b) Tham mưu, giúp Giám đốc Sở Nông nghiệp và Môi trường trình Chủ tịch
+3|248.1|Ủy ban nhân dân tỉnh phê duyệt hoặc phân cấp phê duyệt phương án bảo vệ đập,
+3|264.2|hồ chứa nước (bao gồm đập, hồ chứa nước do Bộ Nông nghiệp và Môi trường
+3|280.3|quản lý), công trình thủy lợi khác theo thẩm quyền trên địa bàn tỉnh; cấp, cấp lại,
+3|296.4|gia hạn, điều chỉnh, đình chỉ, thu hồi giấy phép cho các hoạt động trong lĩnh vực
+3|312.5|thủy lợi thuộc thẩm quyền của Chủ tịch Ủy ban nhân dân tỉnh theo quy định;
+3|334.6|c) Chủ trì, phối hợp với cơ quan, đơn vị liên quan tại địa phương tham mưu,
+3|350.7|trình Ủy ban nhân dân tỉnh định giá cụ thể sản phẩm, dịch vụ công ích thủy lợi;
+3|366.8|sản phẩm, dịch vụ thủy lợi khác theo quy định;
+3|388.9|d) Chủ trì xây dựng phương án phát triển mạng lưới thủy lợi, cấp nước sạch
+3|405.0|nông thôn theo quy định của pháp luật; các nội dung liên quan đến thủy lợi, cấp
+3|421.1|nước sạch nông thôn trong quy hoạch tỉnh, quy hoạch thủy lợi và quy hoạch
+3|437.2|ngành quốc gia theo quy định;
+3|459.3|đ) Hướng dẫn, kiểm tra việc thực hiện các quy định của pháp luật và của Ủy
+3|475.4|ban nhân dân tỉnh về phân cấp quản lý các hồ chứa nước, công trình thủy lợi,
+3|491.5|công trình cấp nước sạch nông thôn trên địa bàn tỉnh; hướng dẫn, kiểm tra việc
+3|507.6|xây dựng, khai thác, sử dụng và bảo vệ các hồ chứa nước, công trình thủy lợi,
+3|523.7|công trình cấp nước sạch nông thôn trên địa bàn tỉnh thuộc nhiệm vụ của Ủy ban
+3|539.8|nhân dân tỉnh; tổ chức thực hiện Chiến lược quốc gia về cấp nước sạch và vệ sinh
+3|555.9|nông thôn trên địa bàn tỉnh theo phân cấp của Ủy ban nhân dân tỉnh;
+3|578.0|e) Tiếp nhận và quản lý hồ sơ, giấy phép các hoạt động trong phạm vi bảo
+3|594.1|vệ công trình thủy lợi thuộc thẩm quyền quản lý của Ủy ban nhân dân tỉnh trên
+3|610.2|địa bàn; tổ chức thực hiện việc quản lý tài sản kết cấu hạ tầng thủy lợi, cấp nước
+3|626.3|sạch nông thôn; thống kê, xây dựng và quản lý cơ sở dữ liệu về thủy lợi theo quy
+3|642.4|định của pháp luật và phân công của Ủy ban nhân dân tỉnh;
+3|664.5|g) Hướng dẫn, kiểm tra việc thực hiện các quy định quản lý nhà nước về
+3|680.6|quản lý, khai thác và bảo vệ, bảo đảm an toàn công trình thủy lợi, công trình cấp
+3|696.7|nước sạch nông thôn;
+3|718.8|h) Hướng dẫn, kiểm tra công tác tưới, tiêu, thoát nước phục vụ sản xuất
+3|734.9|nông nghiệp trên địa bàn tỉnh theo quy định;
+3|757.0|i) Theo dõi, giám sát, quan trắc diễn biến bồi lắng, xói lở công trình thủy lợi;
+3|773.1|hướng dẫn, quản lý việc tổ chức thực hiện khai thác, sử dụng tổng hợp, tiết kiệm,
+4|65.0|an toàn, có hiệu quả nguồn nước từ các công trình thủy lợi; hướng dẫn, kiểm tra
+4|81.1|việc quản lý vận hành, điều tiết nguồn nước của các hệ thống công trình thủy lợi;
+4|97.2|bảo đảm cung cấp nước sạch phục vụ sinh hoạt trong thực hiện phòng, chống,
+4|113.3|khắc phục hậu quả hạn hán, thiếu nước, xâm nhập mặn, sa mạc hóa, ngập lụt, úng
+4|129.4|trên địa bàn tỉnh; tổ chức quan trắc, dự báo, cảnh báo về hạn hán, xâm nhập mặn,
+4|145.5|ngập lụt, úng, số lượng, chất lượng nước trong hệ thống công trình thủy lợi trên
+4|161.6|địa bàn tỉnh;
+4|183.7|k) Chủ trì xây dựng, trình Ủy ban nhân dân tỉnh về cơ chế, chính sách,
+4|199.8|hướng dẫn thực hiện phát triển thủy lợi nhỏ, thủy lợi nội đồng, tưới tiên tiến,
+4|215.9|tiết kiệm nước; cấp nước sạch nông thôn trên địa bàn tỉnh theo quy định của
+4|232.0|pháp luật.
+4|254.1|8. Về đê điều và phòng, chống thiên tai:
+4|276.2|a) Tham mưu, giúp Giám đốc Sở Nông nghiệp và Môi trường trình Ủy ban
+4|292.3|nhân dân tỉnh ban hành theo thẩm quyền hoặc trình cấp có thẩm quyền ban hành
+4|308.4|và tổ chức thực hiện: kế hoạch phòng, chống thiên tai; quy hoạch, kế hoạch đầu
+4|324.5|tư xây dựng công trình phòng, chống thiên tai của địa phương theo phân công;
+4|340.6|tiêu chuẩn, định mức sử dụng vật tư, phương tiện, trang thiết bị chuyên dùng
+4|356.7|phòng, chống thiên tai; tiêu chí bảo đảm yêu cầu phòng, chống thiên tai đối với
+4|372.8|công trình, nhà ở thuộc quyền sở hữu của hộ gia đình, cá nhân trên địa bàn tỉnh;
+4|388.9|quyết định về tổ chức xây dựng, quản lý, khai thác, sử dụng cơ sở dữ liệu, hệ
+4|405.0|thống quan trắc, theo dõi, giám sát chuyên dùng phòng, chống thiên tai; quyết
+4|421.1|định phê duyệt, công bố kết quả điều tra cơ bản về phòng, chống thiên tai trên địa
+4|437.2|bàn tỉnh; quyết định về lực lượng chuyên trách quản lý đê điều, lực lượng quản lý
+4|453.3|đê nhân dân; chế độ, chính sách đối với lực lượng quản lý đê nhân dân, lực lượng
+4|469.4|tuần tra, canh gác đê; cấp phép đối với các hoạt động liên quan đến đê điều; sử
+4|485.5|dụng bãi sông, bãi nổi liên quan đến thoát lũ và đê điều; chấp thuận việc xây
+4|501.6|dựng, cải tạo công trình giao thông có liên quan đến đê điều; quyết định phê
+4|517.7|duyệt các phương án hộ đê;
+4|539.8|b) Tham mưu thực hiện lồng ghép nội dung phòng, chống thiên tai vào quy
+4|555.9|hoạch, kế hoạch phát triển kinh tế - xã hội của địa phương; quản lý thực hiện
+4|572.0|quy hoạch theo pháp luật về quy hoạch đô thị và nông thôn đối với khu đô thị,
+4|588.1|điểm dân cư nông thôn, công trình hạ tầng kỹ thuật và quy hoạch sản xuất thích
+4|604.2|ứng với đặc điểm thiên tai trên địa bàn, bảo đảm phát triển bền vững; tổ chức
+4|620.3|thường trực, chỉ huy công tác ứng phó thiên tai; kiểm tra, tổng hợp, thống kê,
+4|636.4|đánh giá, báo cáo, công bố số liệu thiệt hại do thiên tai gây ra; thực hiện biện
+4|652.5|pháp bảo vệ sản xuất khi xảy ra thiên tai để giảm nhẹ thiệt hại, nhanh chóng
+4|668.6|phục hồi sản xuất;
+4|690.7|c) Tham mưu, giúp Giám đốc Sở Nông nghiệp và Môi trường trình Chủ tịch
+4|706.8|Ủy ban nhân dân tỉnh phê duyệt phương án ứng phó thiên tai; quyết định công bố
+4|722.9|tình huống khẩn cấp về thiên tai trên địa bàn theo phân công; quyết định phân lũ,
+4|739.0|làm chậm lũ để hộ đê theo thẩm quyền;
+4|761.1|d) Hướng dẫn, kiểm tra việc thực hiện quy hoạch phòng, chống lũ của tuyến
+5|65.0|sông có đê, quy hoạch đê điều và phương án phòng, chống lũ của các tuyến sông
+5|81.1|có đê, phương án phát triển hệ thống đê điều trong quy hoạch tỉnh, đầu tư xây
+5|97.2|dựng, tu bổ, nâng cấp và kiên cố hóa, duy tu, bảo dưỡng đê điều, quản lý và bảo
+5|113.3|đảm an toàn đê điều theo quy định của pháp luật và phân công của Ủy ban nhân
+5|129.4|dân tỉnh;
+5|151.5|đ) Hướng dẫn, tổ chức thực hiện việc đánh giá hiện trạng đê điều, xác định
+5|167.6|trọng điểm xung yếu đê điều; kiểm tra xây dựng, triển khai phương án hộ đê,
+5|183.7|công tác hộ đê, bảo đảm an toàn đê điều; tổng hợp, quản lý thông tin, dữ liệu về
+5|199.8|đê điều trong phạm vi của tỉnh;
+5|221.9|e) Hướng dẫn, kiểm tra việc đầu tư xây dựng, duy tu, bảo dưỡng, vận hành
+5|238.0|và bảo vệ công trình phòng, chống thiên tai trên địa bàn tỉnh theo quy định của
+5|254.1|pháp luật và phân công của Ủy ban nhân dân tỉnh;
+5|276.2|g) Tuyên truyền, phổ biến nội dung bảo đảm yêu cầu phòng, chống thiên tai
+5|292.3|đối với việc quản lý, vận hành, sử dụng khu khai thác khoáng sản và khu khai
+5|308.4|thác tài nguyên thiên nhiên khác; khu đô thị; điểm du lịch, khu du lịch; khu công
+5|324.5|nghiệp; khu di tích lịch sử; điểm dân cư nông thôn và công trình;
+5|346.6|h) Thực hiện các nhiệm vụ theo quy định của pháp luật về cắm mốc chỉ giới
+5|362.7|phạm vi bảo vệ công trình đê điều; xây dựng kế hoạch, biện pháp thực hiện việc
+5|378.8|di dời công trình, nhà ở liên quan tới phạm vi bảo vệ công trình đê điều và bãi
+5|394.9|sông theo quy định.
+5|417.0|9. Về tài nguyên nước
+5|439.1|a) Tham mưu, giúp Giám đốc Sở Nông nghiệp và Môi trường trình Uỷ ban
+5|455.2|nhân dân tỉnh trong việc xác định và công bố vùng bảo hộ vệ sinh khu vực lấy
+5|471.3|nước sinh hoạt đối với công trình có phạm vi vùng bảo hộ vệ sinh khu vực lấy
+5|487.4|nước sinh hoạt; lập, công bố, điều chỉnh danh mục hồ, ao không được san lấp;
+5|509.5|b) Tham mưu, giúp Giám đốc Sở Nông nghiệp và Môi trường trình Uỷ ban
+5|525.6|nhân dân tỉnh phê duyệt, điều chỉnh danh mục nguồn nước mặt nội tỉnh; danh
+5|541.7|mục nguồn nước phải lập hành lang bảo vệ trên địa bàn; danh mục vùng cấm,
+5|557.8|vùng hạn chế khai thác nước dưới đất; danh mục đập, hồ chứa phải xây dựng quy
+5|573.9|chế phối hợp vận hành; phương án bổ sung nhân tạo nước dưới đất; phân vùng
+5|590.0|chức năng đối với các nguồn nước mặt nội tỉnh; công bố dòng chảy tối thiểu trên
+5|606.1|sông, suối nội tỉnh và dòng chảy tối thiểu ở hạ lưu đập, hồ chứa theo thẩm quyền;
+5|628.2|c) Tham mưu, giúp Giám đốc Sở Nông nghiệp và Môi trường trình Uỷ ban
+5|644.3|nhân dân tỉnh phê duyệt và tổ chức thực hiện phương án khai thác, sử dụng, bảo
+5|660.4|vệ tài nguyên nước, phòng, chống, khắc phục tác hại do nước gây ra trong quy
+5|676.5|hoạch tỉnh; kế hoạch khai thác, sử dụng tài nguyên nước; phương án cắm mốc
+5|692.6|giới hành lang bảo vệ nguồn nước; kế hoạch bảo vệ nước dưới đất; quy chế phối
+5|708.7|hợp vận hành giữa các đập, hồ chứa trên sông, suối;
+5|730.8|d) Tiếp nhận, thẩm định, giúp Giám đốc Sở Nông nghiệp và Môi trường
+5|746.9|trình Chủ tịch Uỷ ban nhân dân tỉnh cấp, gia hạn, điều chỉnh, cấp lại, chấp thuận
+5|763.0|trả lại, tạm dừng, đình chỉ, thu hồi giấy phép khai thác tài nguyên nước, giấy
+6|65.0|phép thăm dò nước dưới đất, giấy phép hành nghề khoan nước dưới đất; phê
+6|81.1|duyệt, điều chỉnh, truy thu tiền cấp quyền khai thác tài nguyên nước; chấp thuận
+6|97.2|về phương án chuyển nước lưu vực sông;
+6|119.3|đ) Tổ chức thực hiện phương án điều hòa, phân phối tài nguyên nước; giám
+6|135.4|sát các hoạt động khai thác, sử dụng, bảo vệ tài nguyên nước, phòng, chống và
+6|151.5|khắc phục tác hại do nước gây ra; tổ chức ứng phó, khắc phục sự cố ô nhiễm
+6|167.6|nguồn nước; theo dõi, phát hiện và tham gia giải quyết sự cố ô nhiễm nguồn nước
+6|183.7|liên quốc gia theo thẩm quyền; tổ chức thực hiện các biện pháp bảo vệ, phòng,
+6|199.8|chống sạt, lở lòng, bờ, bãi sông; tổ chức điều tra, đánh giá quan trắc, giám sát
+6|215.9|diễn biến dòng chảy, bồi lắng, xói lở lòng, bờ, bãi sông; thực hiện điều tra cơ bản
+6|232.0|tài nguyên nước theo phân cấp; kiểm kê, thống kê, lưu trữ số liệu tài nguyên nước
+6|248.1|trên địa bàn; xác định các nguồn nước bị suy thoái, cạn kiệt, ô nhiễm;
+6|270.2|e) Xác định và cập nhật mốc chỉ giới hành lang bảo vệ nguồn nước trên bản
+6|286.3|đồ địa chính hoặc bản đồ hiện trạng sử dụng đất và đưa vào kế hoạch sử dụng
+6|302.4|đất; tiếp nhận, thẩm định phương án cắm mốc giới hành lang bảo vệ nguồn nước
+6|318.5|của hồ chứa thủy điện; hướng dẫn, theo dõi, kiểm tra việc trám lấp giếng không
+6|334.6|sử dụng theo quy định của pháp luật;
+6|356.7|g) Tổ chức quản lý và thực hiện việc quan trắc tài nguyên nước đối với
+6|372.8|mạng quan trắc tài nguyên nước của địa phương và hệ thống giám sát hoạt động
+6|388.9|khai thác, sử dụng tài nguyên nước, hệ thống thông tin, cơ sở dữ liệu tài nguyên
+6|405.0|nước của địa phương (nếu có); cung cấp, chia sẻ, cập nhật các thông tin, dữ liệu
+6|421.1|về tài nguyên nước và dữ liệu khác có liên quan trong phạm vi quản lý vào Hệ
+6|437.2|thống thông tin, cơ sở dữ liệu tài nguyên nước quốc gia;
+6|459.3|h) Tổ chức đăng ký khai thác nước mặt; đăng ký sử dụng mặt nước, đào hồ,
+6|475.4|ao, sông, suối, kênh, mương, rạch; hướng dẫn việc kê khai, đăng ký khai thác, sử
+6|491.5|dụng tài nguyên nước; cấp, gia hạn, điều chỉnh, cấp lại, chấp thuận trả lại, đình
+6|507.6|chỉ hiệu lực, thu hồi giấy phép hành nghề khoan nước dưới đất theo thẩm quyền;
+6|529.7|i) Tổ chức lấy ý kiến đại diện cộng đồng dân cư, tổ chức, cá nhân liên quan
+6|545.8|về tác động của công trình khai thác nước theo quy định của pháp luật;
+6|567.9|k) Tổ chức xác định ranh giới vùng bảo hộ vệ sinh khu vực lấy nước sinh
+6|584.0|hoạt trên thực địa theo quy định;
+6|606.1|l) Thẩm định, nghiệm thu kết quả hoạt động điều tra cơ bản tài nguyên nước
+6|622.2|đối với các dự án do Ủy ban nhân dân tỉnh tổ chức thực hiện theo quy định.
+6|644.3|10. Về khí tượng thủy văn
+6|666.4|a) Tham mưu, giúp Giám đốc Sở Nông nghiệp và Môi trường trình Ủy ban
+6|682.5|nhân dân tỉnh cấp, gia hạn, sửa đổi, bổ sung, đình chỉ, chấm dứt hiệu lực, thu hồi,
+6|698.6|cấp lại giấy phép hoạt động dự báo, cảnh báo khí tượng thủy văn đối với các tổ
+6|714.7|chức, cá nhân thuộc thẩm quyền cấp phép của Ủy ban nhân dân tỉnh;
+6|736.8|b) Tham mưu, giúp Giám đốc Sở Nông nghiệp và Môi trường trình Ủy ban
+6|752.9|nhân dân tỉnh ban hành quy định mực nước tương ứng với các cấp báo động lũ tại
+6|769.0|các vị trí thuộc địa bàn quản lý;
+7|65.0|c) Giúp Giám đốc Sở Nông nghiệp và Môi trường tham mưu cho Chủ tịch
+7|81.1|Ủy ban nhân dân tỉnh tổ chức theo dõi, giám sát việc tác động vào thời tiết trong
+7|97.2|địa giới hành chính của tỉnh; chủ trì, phối hợp với cơ quan quân sự, công an cùng
+7|113.3|cấp, Sở Khoa học và Công nghệ và các cơ quan có liên quan tổ chức thẩm định
+7|129.4|kế hoạch tác động vào thời tiết trong địa giới hành chính của tỉnh đối với các
+7|145.5|trường hợp được tác động vào thời tiết theo quy định;
+7|167.6|d) Giúp Giám đốc Sở Nông nghiệp và Môi trường tham mưu cho Chủ tịch
+7|183.7|Ủy ban nhân dân tỉnh tổ chức thẩm định, giám sát việc trao đổi thông tin, dữ liệu
+7|199.8|khí tượng thủy văn, giám sát biến đổi khí hậu với tổ chức quốc tế, tổ chức, cá
+7|215.9|nhân nước ngoài không thuộc điều ước quốc tế mà nước Cộng hòa xã hội chủ
+7|232.0|nghĩa Việt Nam là thành viên đối với thông tin, dữ liệu khí tượng thủy văn, giám
+7|248.1|sát biến đổi khí hậu trong địa giới hành chính của tỉnh;
+7|270.2|đ) Chủ trì thẩm định các dự án đầu tư xây dựng, cải tạo, nâng cấp công trình
+7|286.3|khí tượng thủy văn chuyên dùng;
+7|308.4|e) Thẩm định tiêu chuẩn kỹ thuật của công trình, thiết bị đo của công trình
+7|324.5|khí tượng thủy văn chuyên dùng, thiết bị quan trắc, định vị sét do địa phương xây
+7|340.6|dựng bằng nguồn vốn ngân sách nhà nước theo quy định của pháp luật;
+7|362.7|g) Tổ chức bảo vệ công trình khí tượng thủy văn thuộc phạm vi quản lý;
+7|378.8|phối hợp với các cơ quan, đơn vị ở trung ương và địa phương trong việc bảo vệ,
+7|394.9|giải quyết các vi phạm hành lang kỹ thuật công trình khí tượng thủy văn của
+7|411.0|trung ương trên địa bàn;
+7|433.1|h) Chủ trì, phối hợp với các đơn vị có liên quan lập kế hoạch phát triển
+7|449.2|mạng lưới trạm quan trắc khí tượng thủy văn chuyên dùng phục vụ nhu cầu khai
+7|465.3|thác, sử dụng thông tin, dữ liệu khí tượng thủy văn trong phát triển kinh tế - xã
+7|481.4|hội và phòng, chống thiên tai ở địa phương; tổ chức thực hiện kế hoạch, theo dõi
+7|497.5|việc thành lập, di chuyển, giải thể trạm khí tượng thủy văn chuyên dùng;
+7|519.6|i) Tổ chức kiểm tra việc thực hiện tiếp nhận và truyền, phát tin dự báo, cảnh
+7|535.7|báo khí tượng thủy văn trên địa bàn, phạm vi quản lý;
+7|557.8|k) Đôn đốc, kiểm tra việc thực hiện các quy định về quan trắc khí tượng
+7|573.9|thủy văn và cung cấp thông tin khí tượng thủy văn liên quan đến vận hành của
+7|590.0|chủ công trình phải quan trắc khí tượng thủy văn theo quy định của pháp luật;
+7|612.1|l) Theo dõi, đánh giá việc khai thác, sử dụng tin dự báo, cảnh báo thiên tai
+7|628.2|khí tượng thủy văn phục vụ phát triển kinh tế - xã hội, phòng, chống thiên tai trên
+7|644.3|địa bàn; thẩm định, thẩm tra, đánh giá việc khai thác, sử dụng thông tin, dữ liệu
+7|660.4|khí tượng thủy văn trong các công trình, chương trình, quy hoạch, kế hoạch, dự
+7|676.5|án phát triển kinh tế - xã hội;
+7|698.6|m) Chủ trì, phối hợp với các cơ quan, đơn vị liên quan tổ chức kiểm tra, đôn
+7|714.7|đốc theo thẩm quyền các hoạt động quan trắc, dự báo, cảnh báo và thực hiện các
+7|730.8|biện pháp phát triển hoạt động khí tượng thủy văn trên địa bàn.
+7|752.9|11. Thực hiện ứng dụng công nghệ thông tin và chuyển đổi số về chuyên
+7|769.0|ngành, lĩnh vực thuộc phạm vi quản lý.
+8|65.0|12. Thực hiện nhiệm vụ quản lý đầu tư xây dựng và quản lý chất lượng công
+8|81.1|trình chuyên ngành theo quy định của pháp luật; hướng dẫn, kiểm tra, giám sát,
+8|97.2|đánh giá tổng thể đầu tư việc thực hiện đầu tư xây dựng các dự án và xây dựng
+8|113.3|mô hình thủy lợi, cấp nước sạch nông thôn, đê điều, phòng, chống thiên tai trên
+8|129.4|địa bàn tỉnh; chịu trách nhiệm thực hiện các chương trình, dự án được giao.
+8|151.5|13. Tham mưu, thực hiện nhiệm vụ cơ quan thường trực về công tác phòng,
+8|167.6|chống thiên tai; nước sạch và vệ sinh môi trường nông thôn và nhiệm vụ thường
+8|183.7|trực công tác khác theo phân công của Ủy ban nhân dân tỉnh và quy định của
+8|199.8|pháp luật.
+8|221.9|14. Tham mưu, tổ chức thực hiện và chịu trách nhiệm về giám định, đăng
+8|238.0|kiểm, đăng ký, cấp, cấp lại, gia hạn, thu hồi giấy phép, giấy chứng nhận, xác
+8|254.1|nhận, quyết định công nhận, chứng chỉ hành nghề thuộc phạm vi quản lý của Chi
+8|270.2|cục theo quy định của pháp luật, phân công, ủy quyền của Ủy ban nhân dân tỉnh
+8|286.3|và hướng dẫn của Bộ Nông nghiệp và Môi trường; chủ trì tham mưu, trình Ủy
+8|302.4|ban nhân dân hoặc Chủ tịch Ủy ban nhân dân thực hiện việc phân cấp thẩm
+8|318.5|quyền, ủy quyền của Bộ trưởng Bộ Nông nghiệp và Môi trường với Ủy ban nhân
+8|334.6|dân, Chủ tịch Ủy ban nhân dân thuộc phạm vi lĩnh vực quản lý.
+8|356.7|15. Quản lý các doanh nghiệp, tổ chức kinh tế tập thể, kinh tế tư nhân, các
+8|372.8|hội và các tổ chức phi chính phủ hoạt động thuộc phạm vi lĩnh vực quản lý theo
+8|388.9|quy định của pháp luật.
+8|411.0|16. Quản lý hoạt động của các đơn vị sự nghiệp trong và ngoài công lập
+8|427.1|thuộc phạm vi lĩnh vực quản lý theo quy định pháp luật.
+8|449.2|17. Tổ chức thực hiện các hoạt động hợp tác quốc tế về thủy lợi, đê điều và
+8|465.3|phòng, chống thiên tai, tài nguyên nước và khí tượng thủy văn theo quy định.
+8|487.4|18. Hướng dẫn chuyên môn, nghiệp vụ về lĩnh vực quản lý đối với cơ quan
+8|503.5|chuyên môn thuộc Ủy ban nhân dân cấp xã.
+8|525.6|19. Tổ chức nghiên cứu, ứng dụng tiến bộ khoa học, kỹ thuật và công nghệ,
+8|541.7|đổi mới sáng tạo về chuyên ngành, lĩnh vực thuộc phạm vi quản lý trên địa bàn
+8|557.8|tỉnh; trình Ủy ban nhân dân tỉnh đề xuất, đặt hàng nhiệm vụ khoa học và công
+8|573.9|nghệ lĩnh vực thuộc phạm vi quản lý theo quy định của pháp luật.
+8|596.0|20. Thực hiện công tác kiểm tra, tiếp công dân, giải quyết khiếu nại, tố cáo;
+8|612.1|phòng, chống tham nhũng, tiêu cực; thực hành tiết kiệm, chống lãng phí và xử lý
+8|628.2|vi phạm pháp luật thuộc phạm vi quản lý của Chi cục theo quy định của pháp luật
+8|644.3|hoặc phân cấp, ủy quyền của Sở. Thực hiện chương trình cải cách hành chính
+8|660.4|trong các lĩnh vực thuộc phạm vi quản lý của Chi cục theo quy định. Thực hiện
+8|676.5|công tác thông tin, báo cáo định kỳ hoặc đột xuất về tình hình thực hiện nhiệm vụ
+8|692.6|quản lý nhà nước được giao theo quy định của Sở Nông nghiệp và Môi trường,
+8|708.7|cơ quan chuyên môn trực thuộc Bộ Nông nghiệp và Môi trường.
+8|730.8|21. Quản lý tổ chức bộ máy, biên chế công chức, ngạch công chức và xếp
+8|746.9|ngạch công chức, vị trí việc làm, cơ cấu viên chức theo chức danh nghề nghiệp
+8|763.0|và số lượng người làm việc trong các đơn vị sự nghiệp công lập; thực hiện chế độ
+9|65.0|tiền lương và chính sách, chế độ đãi ngộ, đào tạo, bồi dưỡng, khen thưởng, kỷ
+9|81.1|luật đối với công chức, viên chức và người lao động thuộc phạm vi quản lý theo
+9|97.2|quy định của pháp luật.
+9|119.3|22. Quản lý và chịu trách nhiệm về tài chính, tài sản được giao theo quy
+9|135.4|định của pháp luật và phân công, phân cấp của Ủy ban nhân dân tỉnh.
+9|157.5|23. Thực hiện các nhiệm vụ khác theo quy định của pháp luật và Giám đốc
+9|173.6|Sở Nông nghiệp và Môi trường giao.
+9|195.7|Điều 3. Cơ cấu tổ chức
+9|217.8|1. Lãnh đạo Chi cục:
+9|239.9|a) Lãnh đạo Chi cục có Chi cục trưởng và các Phó Chi cục trưởng.
+9|262.0|b) Chi cục trưởng là người đứng đầu Chi cục, chịu trách nhiệm trước Giám
+9|278.1|đốc Sở Nông nghiệp và Môi trường và trước pháp luật về toàn bộ hoạt động của
+9|294.2|Chi cục;
+9|316.3|c) Phó Chi cục trưởng là người được Chi cục trưởng phân công chỉ đạo
+9|332.4|thực hiện một hoặc một số lĩnh vực công tác, chịu trách nhiệm trước Chi cục
+9|348.5|trưởng và trước pháp luật về nhiệm vụ được phân công. Khi Chi cục trưởng
+9|364.6|vắng mặt, Phó Chi cục trưởng được Chi cục trưởng ủy quyền điều hành hoạt
+9|380.7|động của Chi cục;
+9|402.8|d) Việc đánh giá, quy hoạch, đào tạo, bồi dưỡng, bổ nhiệm, bổ nhiệm lại,
+9|418.9|miễn nhiệm, cho từ chức, thôi giữ chức vụ, điều động, luân chuyển, biệt phái,
+9|435.0|khen thưởng, kỷ luật, nghỉ hưu, thực hiện chính sách đối với Chi cục trưởng, Phó
+9|451.1|Chi cục trưởng thực hiện theo quy định về phân cấp quản lý cán bộ, công chức,
+9|467.2|viên chức của Ủy ban nhân dân tỉnh và các quy định hiện hành.
+9|489.3|2. Phòng chuyên môn, nghiệp vụ trực thuộc:
+9|511.4|a) Phòng Hành chính - Tổng hợp;
+9|533.5|b) Phòng Quản lý công trình thủy lợi và nước sạch nông thôn;
+9|555.6|c) Phòng Quản lý Tài nguyên nước;
+9|577.7|d) Phòng Quản lý đê điều, phòng, chống thiên tai và Khí tượng thủy văn.
+9|599.8|3. Các đơn vị trực thuộc:
+9|621.9|a) Hạt quản lý đê Việt Trì;
+9|644.0|b) Hạt quản lý đê Lâm Thao, Phú Thọ;
+9|666.1|c) Hạt quản lý đê Tam Thanh;
+9|688.2|d) Hạt quản lý đê Hòa Bình;
+9|710.3|đ) Hạt quản lý đê Vĩnh Phúc.
+9|732.4|Điều 4. Biên chế
+9|754.5|1. Biên chế của Chi cục Thủy lợi và Tài nguyên nước được xác định trên cơ
+9|770.6|sở vị trí việc làm được cơ quan có thẩm quyền phê duyệt và nằm trong tổng số
+10|65.0|biên chế công chức, biên chế sự nghiệp trong các cơ quan hành chính, đơn vị sự
+10|81.1|nghiệp công lập của Sở Nông nghiệp và Môi trường được Uỷ ban nhân dân tỉnh
+10|97.2|giao hằng năm.
+10|119.3|2. Căn cứ chức năng nhiệm vụ, cơ cấu tổ chức và danh mục vị trí việc làm,
+10|135.4|cơ cấu ngạch công chức, hạng chức danh nghề nghiệp viên chức được cấp có
+10|151.5|thẩm quyền phê duyệt; hằng năm Chi cục rà soát, báo cáo số lượng công chức, số
+10|167.6|lượng người làm việc trình Sở Nông nghiệp và Môi trường xây dựng kế hoạch
+10|183.7|biên chế, số lượng người làm việc, đảm bảo thực hiện tốt nhiệm vụ được giao.
+10|205.8|Điều 5. Hiệu lực và trách nhiệm thi hành
+10|227.9|1. Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành. Quyết định
+10|244.0|số 25/2025/QĐ-UBND ngày 01 tháng 4 năm 2025 của Ủy ban nhân dân tỉnh Phú
+10|260.1|Thọ về việc quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Chi
+10|276.2|cục Thuỷ lợi và Khí tượng thủy văn thuộc Sở Nông nghiệp và Môi trường tỉnh
+10|292.3|Phú Thọ; Quyết định số 639/QĐ-UBND ngày 01 tháng 4 năm 2025 của Ủy ban
+10|308.4|nhân dân tỉnh Hòa Bình về Quy định vị trí, chức năng, nhiệm vụ, quyền hạn và
+10|324.5|cơ cấu tổ chức của Chi cục Quản lý Tài nguyên nước và Thủy lợi trực thuộc Sở
+10|340.6|Nông nghiệp và Môi trường tỉnh Hòa Bình hết hiệu lực kể từ ngày Quyết định
+10|356.7|này có hiệu lực.
+10|378.8|2. Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc các Sở: Nội vụ, Nông
+10|394.9|nghiệp và Môi trường; Chi cục trưởng Chi cục Thủy lợi và Tài nguyên nước;
+10|411.0|Thủ trưởng các cơ quan, đơn vị có liên quan chịu trách nhiệm thi hành Quyết
+10|427.1|định này./.
+10|465.3|Nơi nhận: TM. ỦY BAN NHÂN DÂN
+10|479.0|- Văn phòng Chính phủ; CHỦ TỊCH
+10|491.6|- Bộ Nông nghiệp và Môi trường;
+10|504.3|- Website Chính phủ;
+10|516.9|- Cục Kiểm tra văn bản và Xử lý vi phạm
+10|529.6|hành chính (Bộ Tư pháp);
+10|542.2|- Vụ pháp chế (Bộ Nội vụ);
+10|554.9|- TTTU, TTHĐND tỉnh;
+10|567.5|- CT, các PCT UBND tỉnh;
+10|579.3|- Các sở, ban, ngành; Trần Duy Đông
+10|592.8|- CVP, các PCVP UBND tỉnh;
+10|605.5|- UBND các xã, phường;
+10|618.1|- Trung tâm Thông tin - Công báo;
+10|630.8|- CV NCTH;
+10|643.4|- Lưu: VT, VX3.

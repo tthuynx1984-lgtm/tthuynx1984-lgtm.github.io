@@ -1,0 +1,122 @@
+1|32.0|Phụ lục số 20
+1|47.4|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ TRẠM THẢN
+1|63.2|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|77.5|ĐVT: 1.000 đồng/m²
+1|96.8|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|104.2|STT Tên đường, phố
+1|112.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|125.7|Đường rẽ đi xóm Nhà Cổng chùa Quang
+1|132.2|1 7.000 3.900 2.800 3.040 1.700 1.200 2.300 1.270 920
+1|138.7|Đường Quốc lộ 2 Trường Long
+1|154.2|2 Đất hai bên đường Quốc lộ 2, đoạn còn lại 4.000 2.200 1.600 2.000 1.100 800 1.500 830 600
+1|170.6|Đường Quốc lộ 2 cũ Giáp Quốc lộ 2 (nhà
+1|183.6|3 Đường nắn Quốc lộ 2 (Nhà ông Thống Thuý, ông Tuyên Hạnh, khu 2.500 1.400 1.000 1.000 550 400 750 410 300
+1|196.6|khu 11) 11)
+1|209.6|Giáp địa giới hành Giáp địa giới hành
+1|222.6|4 Đường tỉnh 323D chính xã Dân Chủ (xã chính xã Dân Chủ (xã 2.500 1.400 1.000 1.000 550 400 750 410 300
+1|235.6|Bảo Thanh cũ) Trị Quận cũ)
+1|248.6|Đường nắn đường tỉnh Nhà ông Nguyễn Tiểu Cổng nhà ông Trần
+1|255.1|5 2.300 1.300 920 920 510 370 700 390 280
+1|261.6|323D Thiên Văn Thưởng
+1|274.7|Giáp địa giới hành Giáp địa giới hành
+1|287.6|6 Đường tỉnh 323G chính xã Dân Chủ (xã chính Phú Mỹ (xã Liên 2.000 1.100 800 800 440 320 600 330 240
+1|300.6|Bảo Thanh cũ) Hoa cũ)
+1|313.7|7 Ngã 3 Trạm Thản Cổng trường mầm non 2.500 1.400 1.000 1.000 550 400 750 410 300
+1|326.7|Giáp địa giới hành
+1|332.7|Đường tỉnh 323E
+1|339.6|8 Cổng trường mầm non chính xã Phú Mỹ (xã 2.500 1.400 1.000 1.000 550 400 750 410 300
+1|352.6|Liên Hoa cũ)
+1|367.5|9 Đường Âu Cơ Toàn tuyến 2.500 1.400 1.000 1.000 550 400 750 410 300
+1|383.3|10 Ngã 3 Viên Minh Ngã 3 rẽ đi xã Phú Mỹ 2.500 1.400 1.000 1.000 550 400 750 410 300
+1|396.3|Cổng trường cấp 1, 2
+1|402.7|11 Ngã 3 rẽ đi xã Phú Mỹ 3.000 1.650 1.200 1.200 660 480 900 500 360
+1|409.2|xã Trung Giáp
+1|422.3|Nhà ông Hoàng Văn Giáp địa giới hành
+1|435.3|12 Lưu khu 3 xã Trung chính Phường Phong 2.100 1.200 840 840 460 340 630 340 250
+1|448.2|Giáp cũ Châu (xã Phú Hộ cũ)
+1|461.3|Giáp Tỉnh lộ 323E
+1|467.8|Đường liên xã Giáp Huyện lộ P1 (khu
+1|474.3|13 (khu 8 xã Trạm Thản 1.500 830 600 600 330 240 450 250 180
+1|480.8|3 xã Tiên Phú cũ)
+1|487.2|cũ)
+1|500.1|Giáp địa giới hành
+1|512.9|14 Ngã ba gốc đa khu 1 chính xã Phù Ninh (xã 1.700 940 680 680 370 270 510 280 200
+1|526.0|Phú Lộc cũ)
+1|540.1|Ngã 3 lối rẽ đi xã Lệ Giáp địa giới hành
+1|546.5|15 2.300 1.300 920 920 510 370 700 390 280
+1|553.0|Mỹ chính xã Phú Mỹ
+1|571.7|139 Bảng giá đất xã Trạm Thản
+2|31.5|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|38.9|STT Tên đường, phố
+2|46.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|60.4|Nhà ông Hoàng Văn
+2|66.9|Cổng trường cấp 1, 2
+2|73.4|16 Lưu khu 3 xã Trung 2.500 1.400 1.000 1.000 550 400 750 410 300
+2|79.9|xã Trung Giáp
+2|86.4|Giáp cũ
+2|105.8|17 Giáp Quốc lộ 2 Nhà ông Sáu Lệ 1.700 940 680 680 370 270 510 280 200
+2|129.8|18 Nhà ông Sáu Lệ Nhà ông Lương khu 1 1.200 660 480 480 260 190 360 200 140
+2|137.5|Đường trục xã
+2|148.3|Tiếp giáp đường tỉnh Khu xử lý rác thải khu
+2|154.8|19 2.500 1.400 1.000 1.000 550 400 750 410 300
+2|161.2|323E 5
+2|174.7|Trường THCS Tiên
+2|181.2|20 Quán ông Tài Phượng 900 500 360 360 200 140 280 150 100
+2|187.7|Phú
+2|201.4|Giáp Trường THCS, đi
+2|207.8|21 Giáp huyện lộ P3 900 500 360 360 200 140 280 150 100
+2|214.3|kho K98
+2|231.1|Cổng làng nghề Chùa
+2|237.6|22 Cầu Khải Xuân 900 500 360 360 200 140 280 150 100
+2|244.1|Tà
+2|261.5|Giáp QL2, đi Trường
+2|268.0|23 Giáp huyện lộ P3 900 500 360 360 200 140 280 150 100
+2|274.4|mầm non
+2|289.2|Nhà ông Thống Tĩnh
+2|295.7|24 Giáp Quốc lộ 2 1.200 660 480 480 260 190 360 200 140
+2|302.2|(khu 12)
+2|315.4|Nhà ông bà Thành
+2|320.3|Đường khác Nhà văn hóa khu 6 xã
+2|328.3|25 Hiền khu 6 xã Trung 1.500 830 600 600 330 240 450 250 180
+2|334.8|Trung Giáp cũ
+2|341.3|Giáp cũ
+2|354.4|Nhà ông Hoàng Văn
+2|360.9|Nhà ông Thành Độ khu
+2|367.3|26 Lưu khu 3 xã Trung 1.200 660 480 480 260 190 360 200 140
+2|373.8|3 xã Trung Giáp cũ
+2|380.3|Giáp cũ
+2|396.6|Nhà ông Hà Triệu Nhà văn hóa khu 6 xã
+2|403.1|27 2.500 1.400 1.000 1.000 550 400 750 410 300
+2|409.6|Tuyến, khu 6 Trung Giáp cũ
+2|426.0|Đất hai bên đường liên thôn,
+2|432.5|28 1.000 550 400 400 220 160 300 160 120
+2|439.0|liên xã
+2|452.3|* Khu đấu giá, tái định cư
+2|465.0|29 Khu đấu giá Đồng Đình 4.000 1.900 1.500
+2|477.5|30 Băng 1: Giáp đường liên xã 3.700 1.500 1.110
+2|491.9|Băng 2: Từ đường liên xã vào nhà ông Dũng
+2|498.4|31 Đấu giá khu Cầu Đen 3.500 1.800 1.400
+2|504.9|(khu 1 xã Trung Giáp cũ)
+2|519.4|32 Băng 3: Các tuyến còn lại khu đấu giá 3.300 1.500 1.200
+2|535.5|Tuyến đường thuộc khu tái
+2|542.0|33 1.100 450 360
+2|548.5|định cư Đồng Tung, khu 5
+2|571.7|140 Bảng giá đất xã Trạm Thản
+3|31.5|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|38.9|STT Tên đường, phố
+3|46.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|60.5|Đất ở tại khu vực giao đất
+3|73.5|tái định cư, bồi thường bằng
+3|86.5|34 đất thuộc dự án tái định cư 1.100 450 360
+3|99.4|cao tốc Tuyên Quang - Phú
+3|112.4|Thọ
+3|132.1|Tuyến đường thuộc khu đấu
+3|138.6|35 2.500 1.000 750
+3|145.0|giá tái định cư số 3 QL2
+3|164.6|Tuyến đường thuộc khu đấu
+3|177.6|36 giá điểm dân cư nông thôn 1.300 520 390
+3|190.6|tại khu 10
+3|203.6|Các tuyến đường khác chưa
+3|210.1|37 800 320 240
+3|216.6|có tên trong bảng giá
+3|571.7|141 Bảng giá đất xã Trạm Thản

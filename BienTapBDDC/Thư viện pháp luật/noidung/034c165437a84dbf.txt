@@ -1,0 +1,86 @@
+1|38.4|Phụ lục số 128
+1|47.5|BẢNG GIÁ ĐẤT Ở, ĐẤT THƯƠNG MẠI DỊCH VỤ, ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ HẢI LỰU
+1|56.5|(Kèm theo Nghị quyết số: 85 /NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|65.6|ĐVT: 1.000 đồng/m²
+1|75.2|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+1|80.3|STT Tên đường, phố
+1|85.9|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số tờ Số thửa Số tờ Số thửa
+1|96.4|Địa phận xã Hải Lựu (giáp tỉnh Tuyên Quang) Cống Cầu Dừa 3.000 1.400 500 2.000 1.000 400 1.000 400 300
+1|109.3|Cống cầu Dừa Cổng trường Mầm non Hải Lựu (nhà ông Hà Nga) 6.000 3.500 500 2.000 1.000 400 1.200 600 300
+1|121.7|1 Đất khu dân cư hai bên đường đê tả Sông Lô Cổng trường Mầm non Hải Lựu (nhà ông Hà Nga) Cống Cây Bo thôn Thượng 3.500 1.900 500 1.100 900 400 800 500 300
+1|137.4|Cống cây Bo thôn Thượng Cống Đồng Gội Thôn Hòa Bình 4.100 2.300 500 1.400 1.000 400 1.000 600 300
+1|148.0|Cống Đồng Gội thôn Hòa Bình Hết địa phận xã Hải Lựu (giáp xã Tam Sơn) 3.300 1.900 500 1.100 900 400 800 500 300
+1|158.5|Đồng Lốc xã Nhân Đạo (cũ) Đường TL 307B xã Đồng Quế (cũ) 1.200 850 500 600 500 400 500 400 300
+1|168.7|Chân đê tả Sông Lô (từ hộ ông Khang Thắng) xã
+1|172.6|Đường TL 307 B xã Đồng Quế (cũ) 1.200 850 500 600 500 400 500 400 300
+1|176.3|Phương Khoan (cũ)
+1|184.2|2 Đât khu dân cư hai bên đường liên xã Từ địa phận xã Lãng Công (cũ) đi qua Trụ sở UBND
+1|190.0|Gò Khu Cao xã Nhân Đạo (cũ) 2.500 1.400 500 800 500 400 500 400 300
+1|193.7|xã Nhân Dạo (cũ)
+1|207.4|Chân đê tả Sông Lô xã Hải Lựu (nhà ông Hà Nga) Địa phận xã Lãng Công (cũ) 3.300 1.900 500 1.100 900 400 800 500 300
+1|220.9|Đường đê tả Sông Lô (nhà ông Tuấn Dung xã Đôn
+1|224.8|Nghĩa trang liệt sỹ Nhân Đạo (cũ) 2.000 1.100 500 800 500 400 500 400 300
+1|228.5|Nhân cũ)
+1|238.3|Đường đê tả Sông Lô (nhà ông Sơn Liên, xã Đôn
+1|242.2|Gò Khu Cao xã Nhân Đạo (cũ) 2.000 1.100 500 800 500 400 500 400 300
+1|245.9|Nhân cũ)
+1|255.7|Từ Chân Đê tả Sông Lô (từ hộ nhà ông Thuận Lô), xã
+1|259.6|Gò Khu Cao xã Nhân Đạo (cũ) 2.000 1.100 500 800 500 400 500 400 300
+1|263.3|3 Đất khu dân cư hai bên đường Phương Khoan (cũ)
+1|273.1|Qua cầu Khu Lê đi để tả Sông Lô (hộ nhà ông
+1|277.0|Nhà ông bà Hải Chất, thôn Lê Lợi 1.200 850 500 600 500 400 500 400 300
+1|280.7|Thủy, xã Phương Khoan cũ)
+1|290.5|Đường đê tả Sông Lô đi ngã ba xóm Đảo thôn Hòa
+1|294.1|Hết đất nhà ông Thiệp thôn Hạ 1.800 1.100 500 800 500 400 500 400 300 30 212 39 190
+1|298.1|Bình
+1|308.3|Chân đê tả Sông Lô xã Hải Lựu (nhà ông Hồng) Cổng nhà ông Đường Thơm 3.300 1.900 500 1.100 900 400 800 500 300
+1|318.4|4 Đất hai bên đường liên xã còn lại 1.000 825 500 600 500 400 500 400 300
+1|329.0|5 Khu vực đất đấu giá Cây Thông - Đồng Ván Ô đất A - 01 đến A - 15 8.800 4.400 2.600
+1|339.5|Mặt cắt đường > 13,5 m 8.800 4.400 2.600
+1|344.8|6 Khu vực đất đấu giá Ven Gò Làng Giữa
+1|350.1|Mặt cắt đường ≤ 13,5m 5.500 2.800 1.700
+1|360.6|Khu đất đấu giá QSD đất Lò Ngói thôn Hoà Bình, xã Hải Mặt cắt đường > 13,5 m 6.100 2.400 1.800
+1|365.9|7
+1|369.8|Lựu Mặt cắt đường ≤ 13, 5m 3.300 1.300 1.000
+1|381.8|Khu đấu giá QSD đất tại khu Đồng Cái, thôn Tân Lập, xã Mặt cắt đường > 13,5 m 7.700 3.100 2.300
+1|387.0|8
+1|390.9|Hải Lựu Mặt cắt đường ≤ 13, 5m 5.000 2.000 1.500
+1|402.6|Khu đấu giá QSD đất tại khu Đồng Ao, khu đồng Cây
+1|406.0|9 Mặt cắt đường ≤ 13, 5m 2.800 1.100 800
+1|410.2|Dừa, thôn Trung, xã Hải Lựu
+1|419.6|Khu đấu giá QSD đất tại khu Đồng Cái, thôn Tân Lập, xã Mặt cắt đường > 13,5 m 2.800 1.100 800
+1|424.9|10
+1|428.7|Hải Lựu Mặt cắt đường ≤ 13, 5m 1.000 825 500 700 600 400 500 400 300
+1|440.7|Mặt cắt đường > 13,5 m 6.100 2.400 1.800
+1|446.0|11 Khu đất đấu giá QSD đất Bác Sọc, thôn Hoà Bình
+1|451.3|Mặt cắt đường ≤ 13, 5m 2.500 1.000 800
+1|461.8|12 Đất khu dân cư hai bên đường Tỉnh Lộ 307B Địa phận xã Phương Khoan (cũ) 2.800 1.100 500 1.100 800 400 800 500 300 19 263 19 7
+1|472.4|Đấu giá QSDĐ khu vực Ruộng Mang, thôn Tiến Bộ, xã Mặt cắt đường >13,5 m 7.700 3.100 2.300
+1|477.7|13
+1|481.5|Phương Khoan Mặt cắt đường ≤ 13,5m 4.400 1.800 1.300
+1|493.5|Đấu giá QSDĐ khu vực Thang Lác, Nương Ớt thôn Ngạc Mặt cắt đường >13,5 m 8.800 3.500 2.600
+1|498.8|14
+1|502.6|Thị, xã Phương Khoan Mặt cắt đường ≤ 13,5m 6.600 2.600 2.000
+1|514.6|Khu đất dịch vụ, đất giãn dân, đất đấu giá QSDĐ xã Mặt cắt đường >13,5 m 4.400 1.800 1.300
+1|519.9|15
+1|523.8|Phương Khoan (cũ) Mặt cắt đường ≤ 13,5m 2.800 1.100 800
+1|535.8|Mặt cắt đường > 13,5m 8.800 6.200 4.300
+1|541.1|16 Đất đấu giá QSDĐ khu vực Cu Nanh xã Nhân Đạo (cũ)
+1|546.3|Mặt cắt đường ≤13,5m 5.500 3.900 2.700
+1|565.1|566 Bảng giá đất xã Hải Lựu
+2|38.7|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+2|43.8|STT Tên đường, phố
+2|49.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số tờ Số thửa Số tờ Số thửa
+2|59.4|Đất đấu giá QSD khu vực Ao Giếng xây thôn Đồng Tâm, Mặt cắt đường > 13,5m 8.800 6.200 4.300
+2|64.7|17
+2|68.5|Ao Làng thôn Liên Kết Mặt cắt đường ≤ 13,5m 5.500 3.900 2.700
+2|80.5|Mặt cắt đường > 13,5m 6.600 4.600 3.200
+2|85.8|18 Đất đấu giá QSD khu vực Chẫm Chắt thôn Minh Tân
+2|91.1|Mặt cắt đường ≤ 13,5m 4.400 3.100 2.200
+2|101.6|Mặt cắt đường > 13,5m 6.600 4.600 3.200
+2|106.9|19 Đất đấu giá QSD khu vực Hồ Ao Chằm Thôn Tiền Phong
+2|112.2|Mặt cắt đường ≤ 13,5m 4.400 3.100 2.200
+2|122.8|Mặt cắt đường > 13,5m 7.700 5.400 3.800
+2|128.0|20 Đất đấu giá QSD khu vực Gò Chùa, Gò Miếu
+2|133.3|Mặt cắt đường ≤ 13,5m 4.400 3.100 2.200
+2|565.1|567 Bảng giá đất xã Hải Lựu

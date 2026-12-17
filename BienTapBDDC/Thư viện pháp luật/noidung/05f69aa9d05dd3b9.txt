@@ -1,0 +1,321 @@
+1|74.0|UỶ BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|89.0|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|118.5|Số: 18/2026/QĐ-UBND Phú Thọ, ngày 14 tháng 5 năm 2026
+1|160.7|QUYẾT ĐỊNH
+1|176.8|Ban hành Quy chế phối hợp trong quản lý nhà nước về đăng ký biện
+1|192.9|pháp bảo đảm bằng quyền sử dụng đất, tài sản gắn liền với đất
+1|209.0|trên địa bàn tỉnh Phú Thọ
+1|256.0|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|277.0|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15
+1|295.0|được sửa đổi, bổ sung bởi Luật số 87/2025/QH15;
+1|316.0|Căn cứ Luật Đất đai số 31/2024/QH15 được sửa đổi, bổ sung bởi Luật
+1|334.0|số 43/2024/QH15;
+1|355.0|Căn cứ Nghị định số 99/2022/NĐ-CP ngày 30 tháng 11 năm 2022 của
+1|373.0|Chính phủ về đăng ký biện pháp bảo đảm;
+1|394.0|Căn cứ Nghị định số 78/2025/NĐ-CP ngày 01 tháng 04 năm 2025 của
+1|412.0|Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi
+1|430.0|hành Luật Ban hành văn bản quy phạm pháp luật được sửa đổi, bổ sung bởi
+1|448.0|Nghị định số 187/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ;
+1|469.1|Căn cứ Nghị định số 18/2026/NĐ-CP ngày 14 tháng 01 năm 2026 sửa
+1|487.1|đổi, bổ sung một số nghị định để cắt giảm, đơn giản hóa thủ tục hành chính,
+1|505.1|điều kiện kinh doanh thuộc phạm vi quản lý của Bộ Tư pháp;
+1|526.1|Theo đề nghị của Giám đốc Sở Tư pháp tại Tờ trình số 75/TTr-STP ngày
+1|544.1|08 tháng 5 năm 2026;
+1|565.1|Ủy ban nhân dân ban hành Quyết định ban hành Quy chế phối hợp trong
+1|583.1|quản lý nhà nước về đăng ký biện pháp bảo đảm bằng quyền sử dụng đất, tài
+1|601.1|sản gắn liền với đất trên địa bàn tỉnh Phú Thọ.
+1|622.1|Điều 1. Ban hành kèm theo Quyết định này Quy chế phối hợp trong quản
+1|640.1|lý nhà nước về đăng ký biện pháp bảo đảm bằng quyền sử dụng đất, tài sản gắn
+1|658.1|liền với đất trên địa bàn tỉnh Phú Thọ.
+1|679.1|Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày 28 tháng 5
+1|697.1|năm 2026.
+1|718.1|Điều 3. Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc các Sở,
+1|736.1|ngành: Tư pháp, Nông nghiệp và Môi trường, Tài chính, Khoa học và Công
+1|754.1|nghệ; Ngân hàng Nhà nước khu vực 4; Trưởng Thi hành án dân sự tỉnh Phú
+2|75.4|Thọ; Giám đốc Văn phòng Đăng ký đất đai, Giám đốc các Chi nhánh Văn
+2|93.4|phòng Đăng ký đất đai; Chủ tịch Ủy ban nhân dân các xã, phường và các tổ
+2|111.4|chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.
+2|177.8|TM. ỦY BAN NHÂN DÂN
+2|195.8|KT. CHỦ TỊCH
+2|213.8|PHÓ CHỦ TỊCH
+2|255.4|Nguyễn Khắc Hiếu
+3|76.2|UỶ BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+3|93.4|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+3|129.4|QUY CHẾ
+3|147.4|Phối hợp trong quản lý nhà nước về đăng ký biện pháp bảo đảm bằng
+3|165.4|quyền sử dụng đất, tài sản gắn liền với đất trên địa bàn tỉnh Phú Thọ
+3|183.4|(Ban hành kèm theo Quyết định số: 18//2026/QĐ-UBND)
+3|219.4|Chương I
+3|237.4|QUY ĐỊNH CHUNG
+3|258.4|Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng
+3|279.4|1. Phạm vi điều chỉnh
+3|300.4|Quy chế này quy định mục đích, nguyên tắc, nội dung, trách nhiệm và mối
+3|318.4|quan hệ phối hợp giữa các cơ quan, đơn vị, tổ chức trong công tác quản lý nhà
+3|336.4|nước về đăng ký biện pháp bảo đảm bằng quyền sử dụng đất, tài sản gắn liền
+3|354.4|với đất (sau đây gọi chung là đăng ký biện pháp bảo đảm) trên địa bàn tỉnh Phú
+3|372.4|Thọ.
+3|393.4|2. Đối tượng áp dụng
+3|414.4|a) Các Sở: Tư pháp, Nông nghiệp và Môi trường, Tài chính, Khoa học và
+3|432.4|Công nghệ.
+3|453.4|b) Các Ngành: Thi hành án dân sự tỉnh; Ngân hàng Nhà nước khu vực 4 và
+3|471.5|các tổ chức tín dụng trên địa bàn tỉnh.
+3|492.5|c) Ủy ban nhân dân các xã, phường.
+3|513.5|d) Cơ quan thực hiện đăng ký, cung cấp thông tin về đăng ký biện pháp
+3|531.5|bảo đảm bằng quyền sử dụng đất, tài sản gắn liền với đất.
+3|552.5|đ) Tổ chức hành nghề công chứng.
+3|573.5|e) Văn phòng thừa phát lại.
+3|594.5|g) Tổ chức, cá nhân khác có liên quan trong hoạt động quản lý nhà nước về
+3|612.5|đăng ký biện pháp bảo đảm trên địa bàn tỉnh.
+3|633.5|Điều 2. Mục đích phối hợp
+3|654.5|1. Bảo đảm tính chủ động, liên tục, thống nhất trong công tác phối hợp
+3|672.5|nhằm thực hiện có hiệu quả quản lý nhà nước đối với hoạt động đăng ký biện
+3|690.5|pháp bảo đảm bằng quyền sử dụng đất, tài sản gắn liền với đất của các cơ quan,
+3|708.5|đơn vị theo chức năng, nhiệm vụ.
+3|729.5|2. Xác định cụ thể các nội dung phối hợp và trách nhiệm của các sở,
+3|747.5|ngành, đơn vị liên quan nhằm phát huy tinh thần trách nhiệm và sử dụng hiệu
+4|75.4|quả nguồn lực trong công tác quản lý nhà nước về đăng ký biện pháp bảo đảm
+4|93.4|bằng quyền sử dụng đất, tài sản gắn liền với đất.
+4|114.4|3. Kịp thời phối hợp giải quyết các khó khăn, vướng mắc phát sinh trong
+4|132.4|việc tổ chức thực hiện hoạt động đăng ký biện pháp bảo đảm.
+4|153.4|Điều 3. Nguyên tắc phối hợp
+4|174.4|1. Tuân thủ quy định của pháp luật về đăng ký biện pháp bảo đảm và các
+4|192.4|quy định pháp luật có liên quan.
+4|213.4|2. Việc phối hợp quản lý nhà nước thực hiện trên cơ sở chức năng, nhiệm
+4|231.4|vụ và quyền hạn của các sở, ngành và các cơ quan, đơn vị liên quan; xác định
+4|249.4|vai trò, trách nhiệm, quyền hạn của cơ quan chủ trì và cơ quan phối hợp.
+4|270.4|3. Bảo đảm tính khách quan, hiệu quả trong quá trình phối hợp; kịp thời
+4|288.4|giải quyết vướng mắc phát sinh trong quản lý nhà nước về đăng ký biện pháp
+4|306.4|bảo đảm bằng quyền sử dụng đất, tài sản gắn liền với đất tại địa phương; bảo
+4|324.4|đảm quyền, lợi ích hợp pháp của tổ chức, cá nhân.
+4|345.4|Điều 4. Nội dung phối hợp
+4|366.4|1. Xây dựng Chương trình, Kế hoạch, văn bản triển khai, sơ kết, tổng kết
+4|384.4|định kỳ hoặc đột xuất nhằm thực hiện công tác quản lý nhà nước về đăng ký
+4|402.4|biện pháp bảo đảm theo chức năng, nhiệm vụ của từng cơ quan, đơn vị.
+4|423.4|2. Tuyên truyền, phổ biến pháp luật về đăng ký biện pháp bảo đảm; tổ
+4|441.4|chức bồi dưỡng nghiệp vụ, chuyên môn cho người thực hiện công tác đăng ký
+4|459.5|biện pháp bảo đảm.
+4|480.5|3. Chỉ đạo, hướng dẫn và tổ chức thực hiện hoạt động đăng ký biện pháp
+4|498.5|bảo đảm trên địa bàn tỉnh theo đúng quy định của pháp luật; thực hiện việc cung
+4|516.5|cấp, trao đổi, công bố thông tin về đăng ký biện pháp bảo đảm theo quy định.
+4|537.5|4. Tổ chức thực hiện rà soát các quy định pháp luật về đăng ký biện pháp
+4|555.5|bảo đảm bằng quyền sử dụng đất, tài sản gắn liền với đất.
+4|576.5|5. Bảo đảm nguồn nhân lực, kinh phí, cơ sở vật chất phục vụ cho hoạt
+4|594.5|động đăng ký biện pháp bảo đảm.
+4|615.5|6. Kiểm tra, theo dõi thi hành pháp luật; giải quyết khiếu nại, tố cáo và xử
+4|633.5|lý vi phạm pháp luật liên quan đến hoạt động đăng ký biện pháp bảo đảm.
+4|654.5|7. Thống kê, báo cáo định kỳ, đột xuất, sơ kết, tổng kết tình hình tổ chức
+4|672.5|và hoạt động đăng ký biện pháp bảo đảm trên địa bàn tỉnh.
+4|693.5|8. Tổ chức triển khai xây dựng cơ sở dữ liệu đất đai để tạo cơ sở cho việc
+4|711.5|thực hiện đăng ký trực tuyến biện pháp bảo đảm; cung cấp, chia sẻ thông tin
+4|729.5|liên quan đến hoạt động đăng ký biện pháp bảo đảm.
+4|750.5|Điều 5. Hình thức phối hợp
+5|75.4|1. Trao đổi ý kiến, cung cấp thông tin bằng văn bản theo yêu cầu của cơ
+5|93.4|quan chủ trì, cơ quan phối hợp, tổ chức, cá nhân có liên quan.
+5|114.4|2. Tổ chức và tham gia hội thảo, tọa đàm, điều tra, khảo sát.
+5|135.4|3. Tham gia các đoàn kiểm tra, kiểm tra liên ngành.
+5|156.4|4. Tổ chức hội nghị chuyên đề, sơ kết, tổng kết, họp liên ngành.
+5|177.4|5. Các hình thức phối hợp khác theo quy định pháp luật.
+5|219.4|Chương II
+5|240.4|QUY ĐỊNH CỤ THỂ
+5|282.4|Điều 6. Xây dựng Chương trình, Kế hoạch, văn bản chỉ đạo, triển
+5|300.4|khai, tổ chức thực hiện quản lý nhà nước về đăng ký biện pháp bảo đảm
+5|321.4|Căn cứ yêu cầu quản lý nhà nước và tình hình thực tế, Sở Tư pháp chủ trì,
+5|339.4|phối hợp với Sở Nông nghiệp và Môi trường, các cơ quan, đơn vị liên quan xây
+5|357.4|dựng Chương trình, kế hoạch, văn bản chỉ đạo, triển khai, hướng dẫn thực
+5|375.4|hiện các quy định của pháp luật về công tác đăng ký biện pháp bảo đảm, tạo
+5|393.4|điều kiện cho hoạt động đăng ký biện pháp bảo đảm được thuận lợi, kịp thời;
+5|411.4|phòng ngừa, ngăn chặn và xử lý các vi phạm phát sinh trong quá trình tổ
+5|429.4|chức thực hiện công tác quản lý nhà nước về đăng ký biện pháp bảo đảm trên
+5|447.4|địa bàn tỉnh phù hợp với Chương trình, Kế hoạch của Bộ Tư pháp.
+5|468.5|Điều 7. Công tác tuyên truyền, phổ biến pháp luật; tổ chức tập huấn,
+5|486.5|bồi dưỡng nghiệp vụ, chuyên môn cho người làm công tác đăng ký biện
+5|504.5|pháp bảo đảm
+5|525.5|1. Sở Tư pháp chủ trì, phối hợp với Sở Nông nghiệp và Môi trường, Ngân
+5|543.5|hàng Nhà nước Khu vực 4, các cơ quan, tổ chức có liên quan thực hiện công tác
+5|561.5|tuyên truyền, phổ biến pháp luật về đăng ký biện pháp bảo đảm.
+5|582.5|2. Sở Nông nghiệp và Môi trường chủ trì, phối hợp với Sở Tư pháp, Sở
+5|600.5|Nội vụ tổ chức tập huấn, bồi dưỡng nghiệp vụ, kỹ năng giải quyết hồ sơ nghiệp
+5|618.5|vụ cho người làm công tác đăng ký biện pháp bảo đảm trên địa bàn tỉnh.
+5|639.5|3. Ủy ban nhân dân các xã, phường có trách nhiệm chỉ đạo, tổ chức tuyên
+5|657.5|truyền, phổ biến pháp luật và tổ chức thực hiện đúng quy định của pháp luật về
+5|675.5|chứng thực hợp đồng, giao dịch liên quan đến quyền sử dụng đất, tài sản gắn
+5|693.5|liền với đất, đáp ứng yêu cầu quản lý nhà nước ở địa phương.
+5|714.5|Điều 8. Chỉ đạo, hướng dẫn và tổ chức thực hiện việc đăng ký biện
+5|732.5|pháp bảo đảm; thực hiện việc cung cấp, trao đổi, công bố thông tin về đăng
+5|750.5|ký biện pháp bảo đảm
+6|75.4|1. Trách nhiệm Sở Tư pháp
+6|96.4|a) Chỉ đạo, hướng dẫn tổ chức hành nghề công chứng, Văn phòng Thừa
+6|114.4|phát lại, UBND các xã, phường thực hiện đúng quy định của pháp luật trong
+6|132.4|hoạt động công chứng, chứng thực hợp đồng, giao dịch liên quan đến thế chấp
+6|150.4|quyền sử dụng đất, tài sản gắn liền với đất. Phối hợp cung cấp, tra cứu thông tin
+6|168.4|về đăng ký thế chấp, nguồn gốc tài sản gắn liền với đất, tình trạng giao dịch của
+6|186.4|tài sản và thông tin về biện pháp ngăn chặn áp dụng đối với tài sản liên quan
+6|204.4|theo quy định của pháp luật.
+6|225.4|b) Phối hợp với Sở Nông nghiệp và Môi trường, cơ quan Thi hành án dân
+6|243.4|sự và các cơ quan liên quan trong việc cung cấp thông tin về tài sản bảo đảm
+6|261.4|cho các tổ chức, cá nhân, hộ gia đình ký kết, thực hiện hợp đồng giao dịch an
+6|279.4|toàn, đúng quy định pháp luật.
+6|300.4|2. Sở Nông nghiệp và Môi trường chỉ đạo Văn phòng đăng ký đất đai thực
+6|318.4|hiện đăng ký biện pháp bảo đảm bằng quyền sử dụng đất, tài sản gắn liền với
+6|336.4|đất thuộc thẩm quyền đảm bảo đúng quy định; cung cấp thông tin về biện pháp
+6|354.4|bảo đảm đã được đăng ký và trong phạm vi yêu cầu của tổ chức, cá nhân theo
+6|372.4|quy định tại Chương III Nghị định số 99/2022/NĐ-CP ngày 30/11/2022 và
+6|390.4|Chương III Nghị định số 18/2026/NĐ-CP ngày 14/01/2026 của Chính phủ.
+6|408.4|Thực hiện công bố thông tin về đăng ký biện pháp bảo đảm dự án xây dựng nhà
+6|426.4|ở, dự án đầu tư xây dựng công trình trên Trang thông tin điện tử chuyên ngành;
+6|444.4|cập nhật và công bố thông tin về tài sản thế chấp (biện pháp bảo đảm) đối với
+6|462.5|dự án xây dựng nhà ở, dự án đầu tư xây dựng công trình trên trang thông tin
+6|480.5|điện tử chuyên ngành sau khi thực hiện đăng ký.
+6|501.5|3. Thi hành án dân sự tỉnh chỉ đạo các Phòng chuyên môn, Phòng Thi hành
+6|519.5|án dân sự khu vực thực hiện nghiêm việc gửi thông báo về việc kê biên tài sản
+6|537.5|thi hành án, giải tỏa kê biên tài sản thi hành án tới Văn phòng, Chi nhánh Văn
+6|555.5|phòng đăng ký đất đai nơi có đất, tài sản gắn liền với đất bị kê biên ngay trong
+6|573.5|ngày ký ban hành.
+6|594.5|4. Ngân hàng Nhà nước Khu vực 4 chỉ đạo, hướng dẫn các tổ chức tín
+6|612.5|dụng trên địa bàn tỉnh thực hiện đúng các quy định pháp luật về đăng ký biện
+6|630.5|pháp bảo đảm; làm đầu mối tiếp nhận thông tin liên quan đến việc thực hiện các
+6|648.5|quy định của pháp luật về đăng ký biện pháp bảo đảm bằng quyền sử dụng đất,
+6|666.5|tài sản gắn liền với đất của các tổ chức tín dụng trên địa bàn tỉnh.
+6|687.5|5. Ủy ban nhân dân các xã, phường tổ chức thực hiện hoạt động chứng
+6|705.5|thực hợp đồng thế chấp quyền sử dụng đất, tài sản gắn liền với đất đảm bảo
+6|723.5|đúng quy định của pháp luật.
+7|75.4|Điều 9. Rà soát các quy định pháp luật về đăng ký biện pháp bảo đảm
+7|93.4|bằng quyền sử dụng đất, tài sản gắn liền với đất
+7|114.4|Sở Tư pháp chủ trì, phối hợp với Sở Nông nghiệp và Môi trường, các cơ
+7|132.4|quan liên quan thực hiện rà soát các quy định pháp luật về đăng ký biện pháp
+7|150.4|bảo đảm do Trung ương, Hội đồng nhân dân, Ủy ban nhân dân tỉnh ban hành,
+7|168.4|kịp thời phát hiện các nội dung không phù hợp để kiến nghị cấp có thẩm quyền
+7|186.4|sửa đổi, bổ sung, thay thế, bãi bỏ hoặc ban hành mới cho phù hợp.
+7|207.4|Điều 10. Bảo đảm nhân lực, kinh phí phục vụ cho hoạt động quản lý
+7|225.4|nhà nước về đăng ký biện pháp bảo đảm
+7|246.4|1. Các cơ quan, đơn vị, tổ chức có trách nhiệm bảo đảm nguồn nhân lực
+7|264.4|thực hiện hoạt động đăng ký biện pháp bảo đảm theo chức năng, nhiệm vụ.
+7|285.4|2. Sở Tư pháp, Sở Nông nghiệp và Môi trường và các đơn vị có liên quan có
+7|303.4|trách nhiệm chủ trì, lập dự toán kinh phí thực hiện nhiệm vụ quản lý nhà nước về
+7|321.4|đăng ký biện pháp bảo đảm gửi Sở Tài chính thẩm định theo quy định.
+7|342.4|3. Sở Tài chính có trách nhiệm hướng dẫn các cơ quan, đơn vị lập dự toán
+7|360.4|kinh phí thực hiện nhiệm vụ quản lý nhà nước về đăng ký biện pháp bảo đảm
+7|378.4|trên địa bàn tỉnh; tham mưu cấp có thẩm quyền xem xét, quyết định theo quy định.
+7|399.4|Điều 11. Kiểm tra, theo dõi thi hành pháp luật; giải quyết khiếu nại, tố
+7|417.4|cáo và xử lý vi phạm liên quan đến hoạt động đăng ký biện pháp bảo đảm
+7|438.4|1. Sở Tư pháp
+7|459.5|a) Chủ trì, phối hợp với Sở Nông nghiệp và Môi trường kiểm tra (định kỳ
+7|477.5|hàng năm hoặc đột xuất) tại Văn phòng đăng ký đất đai và các Chi nhánh Văn
+7|495.5|phòng đăng ký đất đai về thực hiện hoạt động đăng ký, cung cấp thông tin về
+7|513.5|biện pháp bảo đảm; làm đầu mối giúp Ủy ban nhân dân tỉnh phối hợp làm việc
+7|531.5|với các Đoàn kiểm tra của Bộ Tư pháp đối với hoạt động đăng ký biện pháp bảo
+7|549.5|đảm trên địa bàn tỉnh.
+7|570.5|b) Theo dõi thi hành pháp luật, kiểm tra, phối hợp với Sở Nông nghiệp và
+7|588.5|Môi trường thực hiện các quy định của pháp luật về đăng ký biện pháp bảo đảm
+7|606.5|trên địa bàn tỉnh theo thẩm quyền.
+7|627.5|2. Sở Nông nghiệp và Môi trường
+7|648.5|a) Chủ trì, phối hợp với Sở Tư pháp giải quyết khiếu nại, tố cáo, xử lý vi
+7|666.5|phạm theo thẩm quyền công tác đăng ký biện pháp bảo đảm tại Văn phòng đăng
+7|684.5|ký đất đai và các Chi nhánh Văn phòng đăng ký đất đai.
+7|705.5|b) Phối hợp với Sở Tư pháp thực hiện công tác kiểm tra liên ngành đối với
+7|723.5|hoạt động đăng ký biện pháp bảo đảm trên địa bàn tỉnh (cử đại diện tham gia
+7|741.5|Đoàn kiểm tra liên ngành).
+8|75.4|3. Trách nhiệm của các cơ quan có liên quan
+8|96.4|a) Ủy ban nhân dân các xã, phường, các cơ quan, tổ chức, đơn vị có liên
+8|114.4|quan thực hiện việc giải quyết khiếu nại, tố cáo theo thẩm quyền; phối hợp chặt
+8|132.4|chẽ và cung cấp thông tin kịp thời, đầy đủ trong quá trình giải quyết khiếu nại,
+8|150.4|tố cáo khi có yêu cầu.
+8|171.4|b) Sở Tài chính, Ngân hàng Nhà nước Khu vực 4 có trách nhiệm phối hợp
+8|189.4|với Sở Tư pháp, Sở Nông nghiệp và Môi trường kiểm tra công tác đăng ký biện
+8|207.4|pháp bảo đảm trên địa bàn.
+8|228.4|Điều 12. Tổ chức triển khai xây dựng cơ sở dữ liệu đất đai để tạo cơ sở
+8|246.4|cho việc thực hiện đăng ký trực tuyến biện pháp bảo đảm; cung cấp, chia
+8|264.4|sẻ thông tin liên quan đến hoạt động đăng ký biện pháp bảo đảm
+8|285.4|1. Sở Nông nghiệp và Môi trường
+8|306.4|a) Chủ trì, phối hợp với các cơ quan, tổ chức liên quan triển khai thực hiện
+8|324.4|việc xây dựng, hoàn thiện cơ sở dữ liệu đất đai trên địa bàn tỉnh; đảm bảo hạ
+8|342.4|tầng kỹ thuật và dữ liệu phục vụ hiệu quả cho việc đăng ký trực tuyến biện pháp
+8|360.4|bảo đảm bằng quyền sử dụng đất, tài sản gắn liền với đất.
+8|381.4|b) Chủ trì, phối hợp với Sở Tư pháp, Sở Khoa học và Công nghệ, Sở Tài
+8|399.4|chính và các đơn vị liên quan thiết lập cơ chế vận hành, khai thác và quản lý tập
+8|417.4|trung cơ sở dữ liệu đất đai sau khi hoàn thành việc xây dựng; đảm bảo tính kết
+8|435.4|nối, liên thông dữ liệu giữa các cơ quan quản lý nhà nước để nâng cao hiệu lực,
+8|453.4|hiệu quả thực thi pháp luật.
+8|474.5|2. Sở Nông nghiệp và Môi trường chỉ đạo Văn phòng đăng ký đất đai và
+8|492.5|các Chi nhánh Văn phòng đăng ký đất đai:
+8|513.5|a) Cập nhật, tích hợp thông tin về đăng ký biện pháp bảo đảm bằng quyền
+8|531.5|sử dụng đất, tài sản gắn liền với đất đáp ứng yêu cầu triển khai xây dựng Cơ sở
+8|549.5|điện tử về đất đai trên địa bàn tỉnh và tích hợp vào Hệ thống dữ liệu quốc gia về
+8|567.5|biện pháp bảo đảm theo quy định (đảm bảo yêu cầu vận hành giao dịch điện tử
+8|585.5|về đất đai, trong đó có đăng ký biện pháp bảo đảm bằng quyền sử dụng đất, tài
+8|603.5|sản gắn liền với đất).
+8|624.5|b) Cung cấp thông tin liên quan đến bên bảo đảm, bên nhận bảo đảm, tài
+8|642.5|sản bảo đảm, thời điểm đăng ký hoặc thông tin khác được lưu tại Sổ Đăng ký
+8|660.5|hoặc Cơ sở dữ liệu kịp thời, đầy đủ, chính xác cho người yêu cầu đăng ký và cơ
+8|678.5|quan, tổ chức, cá nhân có thẩm quyền theo quy định tại điểm a khoản 2 Điều 53
+8|696.5|Nghị định số 99/2022/NĐ-CP về đăng ký biện pháp bảo đảm.
+9|75.4|Điều 13. Chế độ báo cáo
+9|96.4|1. Sở Tư pháp chủ trì, phối hợp với Sở Nông nghiệp và Môi trường và các
+9|114.4|cơ quan, đơn vị liên quan thống kê, tổng hợp kết quả, tình hình tổ chức, hoạt
+9|132.4|động đăng ký biện pháp bảo đảm; báo cáo Bộ Tư pháp và Ủy ban nhân dân tỉnh
+9|150.4|theo định kỳ, chuyên đề hoặc đột xuất theo quy định.
+9|171.4|2. Sở Nông nghiệp và Môi trường chủ trì, phối hợp thực hiện rà soát, tổng
+9|189.4|hợp số liệu đăng ký biện pháp bảo đảm tại Văn phòng đăng ký đất đai, Chi
+9|207.4|nhánh Văn phòng đăng ký đất đai trên địa bàn tỉnh, báo cáo Ủy ban nhân dân
+9|225.4|tỉnh (qua Sở Tư pháp) theo định kỳ hoặc chuyên đề theo quy định, yêu cầu của
+9|243.4|cơ quan có thẩm quyền.
+9|264.4|3. Việc báo cáo, thống kê được thực hiện theo quy định của Bộ Tư pháp.
+9|285.4|Điều 14. Chế độ họp và sơ kết, tổng kết
+9|306.4|1. Sở Tư pháp chủ trì, phối hợp với Sở Nông nghiệp và Môi trường, Ngân
+9|324.4|hàng Nhà nước Việt Nam Khu vực 4, các cơ quan, tổ chức có liên quan tổ chức
+9|342.4|họp với sự tham gia của đại diện các tổ chức hành nghề công chứng, cơ quan thi
+9|360.4|hành án dân sự, các Văn phòng đăng ký quyền sử dụng đất, các tổ chức tín dụng
+9|378.4|và đơn vị, tổ chức liên quan để thống nhất hoặc đề xuất giải pháp tháo gỡ những
+9|396.4|khó khăn, vướng mắc phát sinh trong quá trình tổ chức thực hiện trên địa bàn
+9|414.4|tỉnh.
+9|435.4|2. Sở Tư pháp chủ trì, phối hợp với Sở Nông nghiệp và Môi trường và các
+9|453.4|cơ quan, đơn vị liên quan thực hiện các quy định của pháp luật về công tác đăng
+9|471.5|ký biện pháp bảo đảm trên địa bàn tỉnh theo chương trình, kế hoạch của Bộ Tư
+9|489.5|pháp và phù hợp với tình hình thực tế tại địa phương; tham mưu Ủy ban nhân
+9|507.5|dân tỉnh sơ kết, tổng kết hoạt động đăng ký biện pháp bảo đảm để kịp thời phát
+9|525.5|hiện, đề xuất hướng xử lý những khó khăn, vướng mắc trong thực tiễn.
+9|567.5|Chương III
+9|588.5|TỔ CHỨC THỰC HIỆN
+9|609.5|Điều 15. Trách nhiệm của cơ quan chủ trì, cơ quan phối hợp
+9|630.5|1. Cơ quan chủ trì có trách nhiệm
+9|651.5|a) Chủ động tổ chức triển khai thực hiện các nhiệm vụ được phân công.
+9|669.5|Lựa chọn phương thức phối hợp phù hợp và đề nghị các cơ quan, tổ chức liên
+9|687.5|quan phối hợp thực hiện.
+9|708.5|b) Theo dõi, đôn đốc các sở, ngành, cơ quan, tổ chức liên quan có trách
+9|726.5|nhiệm phối hợp thực hiện các nhiệm vụ có liên quan đến nội dung do mình chủ
+10|75.4|trì. Giải quyết theo thẩm quyền hoặc kiến nghị giải quyết những khó khăn,
+10|93.4|vướng mắc trong quá trình thực hiện các nội dung chủ trì.
+10|114.4|c) Báo cáo kết quả thực hiện nhiệm vụ, đề xuất, kiến nghị Ủy ban nhân dân
+10|132.4|tỉnh và các Bộ, ngành liên quan các giải pháp cần thiết nhằm nâng cao hiệu quả
+10|150.4|công tác quản lý nhà nước về đăng ký biện pháp bảo đảm trên địa bàn tỉnh.
+10|171.4|d) Đảm bảo các điều kiện về cơ sở vật chất, kinh phí và quyết toán kinh
+10|189.4|phí phục vụ cho nội dung phối hợp do mình chủ trì.
+10|210.4|2. Cơ quan phối hợp có trách nhiệm
+10|231.4|a) Xác định rõ trách nhiệm phối hợp trong quá trình thực hiện nhiệm vụ
+10|249.4|được phân công.
+10|270.4|b) Nghiêm túc thực hiện chế độ thông tin, báo cáo theo quy định và báo
+10|288.4|cáo chuyên đề theo yêu cầu của cơ quan chủ trì.
+10|309.4|c) Cử cán bộ có chuyên môn, kinh nghiệm tham gia Đoàn kiểm tra liên
+10|327.4|ngành và thực hiện nhiệm vụ của Đoàn kiểm tra theo yêu cầu của cơ quan chủ trì.
+10|348.4|d) Tham gia xử lý, giải quyết khiếu nại, tố cáo đối với các nội dung có liên
+10|366.4|quan đến trách nhiệm của đơn vị mình.
+10|387.4|Điều 16. Trách nhiệm thực hiện
+10|408.4|1. Sở Tư pháp có trách nhiệm chủ trì, làm đầu mối, phối hợp với các cơ
+10|426.4|quan có liên quan hướng dẫn, theo dõi, kiểm tra việc thực hiện Quy chế này.
+10|447.4|2. Sở Nông nghiệp và Môi trường có trách nhiệm phối hợp với Sở Tư pháp
+10|465.5|triển khai thực hiện Quy chế này; chủ động tham gia, chỉ đạo cơ quan, đơn vị
+10|483.5|trực thuộc thực hiện các nội dung theo Quy chế này đảm bảo tiến độ, chất
+10|501.5|lượng.
+10|522.5|3. Các sở, ngành và các đơn vị, tổ chức có liên quan căn cứ chức năng,
+10|540.5|nhiệm vụ quyền hạn của mình có trách nhiệm phối hợp trong triển khai thực
+10|558.5|hiện các nội dung quy định tại Quy chế này.
+10|579.5|Điều 17. Điều khoản thi hành
+10|600.5|1. Những nội dung không quy định trong Quy chế này thì thực hiện theo
+10|618.5|các quy định của pháp luật hiện hành về đăng ký biện pháp bảo đảm.
+10|639.5|2. Trường hợp các văn bản quy phạm pháp luật dẫn chiếu trong Quy chế
+10|657.5|này được thay thế hoặc sửa đổi, bổ sung thì thực hiện theo văn bản quy phạm
+10|675.5|pháp luật được thay thế hoặc sửa đổi, bổ sung.
+10|696.5|3. Trong quá trình triển khai thực hiện Quy chế này, nếu có vướng mắc
+10|714.5|phát sinh, các cơ quan, tổ chức, đơn vị có liên quan kịp thời phản ánh bằng văn
+10|732.5|bản gửi về Sở Tư pháp để tổng hợp, báo cáo Ủy ban nhân dân tỉnh xem xét sửa
+10|750.5|đổi, bổ sung cho phù hợp./.

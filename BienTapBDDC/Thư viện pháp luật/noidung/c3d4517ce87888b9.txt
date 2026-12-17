@@ -1,0 +1,99 @@
+1|30.6|Phụ lục số 102
+1|43.5|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ NGỌC SƠN
+1|56.4|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|69.0|ĐVT: 1.000 đồng/m²
+1|81.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|88.4|STT Tên đường, phố
+1|95.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|114.0|Hết địa phận xã Ngọc Sơn
+1|120.4|1 Ngã ba Chợ Ngọc Sơn 1.500 640 380 1.100 480 280 970 420 250
+1|126.8|(tiếp giáp xã Quyết Thắng)
+1|145.8|2 Ngã ba đi Bưng Ngựa Sân thể thao xã (xóm Xê) 1.500 640 380 1.100 480 280 970 420 250
+1|158.6|3 Sân thể thao xã (xóm Xê) Ngã tư Khộp Đèn 1.200 870 670 890 650 490 800 650 490
+1|177.6|Hết ranh giới xã Ngọc Sơn
+1|184.0|4 Ngã tư Khộp Đèn 900 640 570 690 490 420 670 490 420
+1|190.4|(tiếp giáp xã Đại Đồng)
+1|209.5|Trạm bảo vệ rừng (xóm
+1|215.8|5 Ngã ba đi Bưng Ngựa 1.000 800 600 740 620 460 680 620 460
+1|222.2|Khú)
+1|241.3|Trạm bảo vệ rừng (xóm Hết ranh giới xã Ngọc Sơn
+1|247.6|6 900 640 570 690 490 420 670 490 420
+1|254.0|Khú) (tiếp giáp xã Vân Sơn)
+1|279.3|Đường liên xã Ngã ba Xóm Hầu (nhà ông
+1|285.7|Cống Làng Đồng, xóm
+1|292.0|7 Bùi Văn Hùng) thửa đất số 1.200 870 670 890 650 490 800 650 490
+1|298.4|Kháy Mòn
+1|304.8|26, tờ bản đồ số 153
+1|323.8|Cống Làng Đồng, xóm Nhà ông Bùi Văn Long
+1|330.2|8 500 370 280 380 270 210 340 270 210
+1|336.6|Kháy Mòn xóm Kháy Mòn
+1|349.3|Hết địa phận xã Ngọc Sơn
+1|355.6|Nhà ông Bùi Văn Long
+1|362.0|9 (tiếp giáp xã Cổ Lũng, tỉnh 300 220 190 230 160 140 200 160 140
+1|368.4|xóm Kháy Mòn
+1|374.7|Thanh Hoá)
+1|390.7|Ngã ba Mu Khướng (nhà
+1|397.0|10 Ngầm xóm Sát 1.000 800 600 740 620 460 680 620 460
+1|403.4|ông Bùi Văn Ôn)
+1|424.7|Hết địa phận xã Ngọc Sơn
+1|437.4|11 Ngầm xóm Sát (tiếp giáp xã Thạch Quảng, 350 200 140 180 150 130 170 160 140
+1|450.1|tỉnh Thanh Hoá)
+1|468.2|Ngã ba Trường Dân tộc
+1|474.6|Trường Mầm non Ngọc
+1|481.0|12 nội trú, THCS - THPT 1.200 870 670 890 650 490 800 650 490
+1|487.3|Sơn
+1|493.7|Ngọc Sơn
+1|509.2|Đường liên thôn xóm Ngã ba Xóm Cha (cạnh Hết đất nhà ông Bùi Văn
+1|516.0|13 400 280 160 250 200 150 220 180 160
+1|522.4|nhà ông Bùi Văn Năm) Nhanh Xóm Khú
+1|538.3|Ngã ba Xóm Khú (đối diện Ngã tư xóm Chiềng (nhà
+1|544.7|14 350 200 140 180 150 130 170 160 140
+1|551.1|trường mầm non cũ) ông Bùi Văn Thạch)
+1|571.9|429 Bảng giá đất xã Ngọc Sơn
+2|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.1|STT Tên đường, phố
+2|43.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|56.4|Ngã tư xóm Chiềng (nhà
+2|62.8|15 Ngã tư Khộp Đèn 400 280 160 250 200 150 220 180 160
+2|69.1|ông Bùi Văn Thạch)
+2|81.9|Ngã ba xóm Cha (nhà ông
+2|88.2|16 Ngã ba Bưng Ngựa 800 500 260 590 370 200 580 370 210
+2|94.6|Bùi Văn Khơn)
+2|107.3|17 Ngã tư xóm Rộc, xóm Bói Ngầm Cang 800 500 260 590 370 200 580 370 210
+2|120.0|Ngã ba xóm Rộc (nhà ông
+2|126.4|18 Ngầm Cang 400 280 160 250 200 150 220 180 160
+2|132.8|Bùi Văn Vị)
+2|145.5|Ngã ba tiếp giáp đường đi
+2|151.8|Ngã ba xóm Bói (nhà ông
+2|158.2|19 Lạc Sơn (đất ông Bùi Văn 800 500 260 590 370 200 580 370 210
+2|164.6|Bùi Văn Phanh)
+2|170.9|Chanh)
+2|183.6|Ngã tư xóm Rộc, xóm Bói
+2|196.4|20 đi qua sân thể thao xóm Ngã ba nhà ông Bảy 800 500 260 590 370 200 580 370 210
+2|209.1|Bói
+2|221.8|Ngã tư xóm Hầu (nhà ông
+2|227.7|Đường liên thôn xóm
+2|234.5|21 Han) đi qua xóm Đầm Ngã tư Khộp Đèn 600 400 300 450 300 200 400 300 200
+2|247.3|Băng
+2|260.0|22 Ngã ba nhà ông Âu Bãi Mon 500 370 280 380 270 210 340 270 210
+2|272.7|Ngã ba xóm Đầm Băng
+2|279.1|Nhà ông Nô xóm Đầm
+2|285.4|23 (nhà ông Tư) đi qua Đình 500 370 280 380 270 210 340 270 210
+2|291.8|Băng
+2|298.1|Băng
+2|310.9|Ngã ba xóm Khộp Đèn Nhà ông Liện xóm Khộp
+2|317.2|24 600 400 300 450 300 200 400 300 200
+2|323.6|(nhà ông Nhiên) Đèn
+2|336.3|Ngã ba xóm Xê (nhà ông Ngã ba nhà văn hoá xóm
+2|342.7|25 600 400 300 450 300 200 400 300 200
+2|349.0|Bùi Văn Khuyến) Khộp Đèn
+2|361.8|Ngã ba xóm Xê (đối diện Nhà ông Bùi Văn Dê xóm
+2|368.1|26 600 400 300 450 300 200 400 300 200
+2|374.5|sân thể thao) Đầm Băng
+2|387.2|Ngã ba xóm Hầu (nhà bà
+2|393.6|27 Ngã tư xóm Rộc, xóm Bói 600 400 300 450 300 200 400 300 200
+2|399.9|Bùi Thị Dên)
+2|412.7|Các tuyến đường khác
+2|425.4|28 chưa có tên trong bảng 300 230 200
+2|438.1|giá
+2|571.9|430 Bảng giá đất xã Ngọc Sơn

@@ -1,0 +1,349 @@
+1|30.4|Phụ lục số 94
+1|43.2|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ KIM BÔI
+1|55.9|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|68.4|ĐVT: 1.000 đồng/m²
+1|80.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|87.0|STT Tên đường, phố
+1|93.6|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|105.9|Đội công trình đoạn bảo
+1|118.2|1 dưỡng 2 - giáp xã Mường Nhà ông Bùi Xuân Thẩm 5.480 3.600 1.750 3.000 1.690 850 2.630 1.480 750
+1|130.7|Động
+1|143.1|Đường vào khu du lịch
+1|155.4|2 Nhà ông Bùi Xuân Thẩm Suối Khoáng (công ty 13.680 5.650 3.940 9.370 3.870 2.720 8.200 3 .700 2.770
+1|167.9|Trường Giang)
+1|173.6|Đường Tỉnh lộ 12B
+1|180.3|Đường vào khu du lịch Hộ ông Bùi Trường Minh
+1|192.6|3 Suối Khoáng (công ty (giáp nhà văn hoá khu 20.520 14.370 8.210 14.060 9.840 5.640 12.300 8 .610 4.930
+1|205.1|Trường Giang) Bo)
+1|223.8|Hộ ông Bùi Trường Minh
+1|229.8|4 Cầu Lạng 13.680 5.650 3.940 9.370 3.870 2.720 8.200 3 .700 2.770
+1|236.2|(giáp nhà văn hoá khu Bo)
+1|254.7|5 Đường tỉnh lộ 12B Ngầm Kim Bình 11.970 5.310 2.910 8.200 3.630 2.000 7.180 3 .190 1.750
+1|267.0|6 Ngã 3 xóm Đồi 2 UBND xã Kim Bôi (cũ) 3.990 2.080 1.080 1.320 660 360 1.150 5 80 330
+1|272.9|Đường C (đường Tỉnh lộ)
+1|279.5|Hết hộ Quách Văn Sửu
+1|285.6|7 UBND xã Kim Bôi (cũ) 1.890 1.070 550 910 530 270 800 4 60 240
+1|291.9|(giáp xã Dũng Tiến)
+1|307.6|Nhà ông Bùi Văn Dư ,
+1|313.7|8 Giáp tuyến C 1.600 1.150 960 1.100 830 550 830 620 420
+1|320.0|xóm Cóc Lẫm
+1|328.8|Đường Tỉnh lộ 499
+1|338.8|Nhà ông Bùi Văn Dư , Ngầm Dứng Ổi (giáp xã
+1|344.9|9 1.600 1.150 960 1.100 830 550 830 620 420
+1|351.2|xóm Cóc Lẫm Dũng Tiến)
+1|370.0|Nghĩa trang xóm Sống,
+1|376.0|10 Đường liên vùng Giáp xã Mường Động 3.600 1.750 1.250 1.060 580 430 920 510 370
+1|382.4|xóm Mớ Đồi
+1|401.2|Đường huyện 40 - Đường Đường tỉnh lộ 12B ngã 3 Xóm Gò Đầm giáp Hợp
+1|407.2|11 3.200 1.600 960 1.860 930 560 1.630 8 20 500
+1|413.6|Vĩnh Đồng - Hợp Tiến Vĩnh Đồng Tiến (cũ)
+1|435.4|Trụ sở Đảng Ủy xã Kim Hết nhà bà Bùi Thị Bông
+1|441.4|12 3.990 2.080 1.080 1.320 660 360 1.150 5 80 330
+1|447.8|Bôi mới (Thửa 98; tờ bản đồ số 4)
+1|467.3|Đường huyện 42: Thị trấn Hết nhà bà Bùi Thị Bông Nhà ông Nguyễn Văn
+1|476.2|13 570 410 350 360 260 220 330 2 30 200
+1|479.7|Bo - Thác Mặt Trời (Thửa 98; tờ bản đồ số 4) Thách tờ 16 thửa 22
+1|502.6|Nhà ông Nguyễn Văn Đi thác mặt trời nhà ông
+1|508.6|14 520 360 290 330 230 190 300 2 10 170
+1|515.0|Thách tờ 16 thửa 22 Biển
+1|531.2|15 Đường tỉnh lộ 12B Ngầm Bãi 3.010 2.150 1.810 2.080 1.560 1.040 1.560 1.180 780
+1|543.1|Đường huyện 43 Ngã 3 Bôi Câu - Bà Bùi
+1|549.8|16 Ngầm Bãi 900 650 540 630 470 320 470 360 240
+1|555.9|Thị Mây
+1|572.2|401 Bảng giá đất xã Kim Bôi
+2|30.4|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|36.7|STT Tên đường, phố
+2|43.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|62.0|Đường vào khu du lịch
+2|74.4|suối khoáng khu Mớ Đá
+2|80.5|Đường huyện 42 B: Suối
+2|86.6|17 (từ ngã ba giao đường tỉnh Khách sạn công đoàn cũ 20.520 14.370 8.210 14.060 9.840 5.640 12.300 8 .610 4.930
+2|92.9|Khoáng - Xuân Thủy
+2|99.1|lộ 12B công ty Trường
+2|111.5|Giang cổng làng Mớ Đá)
+2|132.8|Nhà nghỉ suối Khoáng - Tiếp giáp xóm Cốc, xã
+2|138.8|18 7.870 3.770 2.570 5.390 2.580 1.760 4.720 2 .260 1.540
+2|145.2|Đường huyện 42 B: Suối đường đi Nước Chải Vĩnh Đồng (cũ)
+2|159.7|Khoáng - Xuân Thủy
+2|162.8|Tiếp giáp xóm Cốc, xã
+2|168.8|19 Cuối xã đi Hợp Tiến (cũ) 3.200 1.600 960 1.860 930 560 1.630 8 20 500
+2|175.2|Vĩnh Đồng (cũ)
+2|195.0|Tuyến T ngã ba giao nhau
+2|201.0|20 Đường T1 (ATK) Giáp xã Nật Sơn 7.870 3.770 2.570 5.390 2.580 1.760 4.720 2 .260 1.540
+2|207.4|đường tỉnh lộ 12B
+2|228.5|Tuyến T đường Vĩnh
+2|234.7|Qua xóm Quê Rù và xóm
+2|240.7|21 Đường T2 (ATK) Đồng đi Xuân Thủy giáp 3.200 1.600 960 1.860 930 560 1.630 8 20 500
+2|247.1|Cốc (giáp ĐH 42B)
+2|253.2|đường tỉnh lộ 12B
+2|269.7|Đường vào Trung tâm Y Bệnh viện đa khoa huyện
+2|275.8|22 7.870 3.770 2.570 5.390 2.580 1.760 4.720 2 .260 1.540
+2|282.0|tế huyện giáp tỉnh lộ 12B Kim Bôi (cũ)
+2|294.5|Đường tỉnh lộ 12B giao
+2|300.6|23 Ngầm Bo 7.870 3.770 2.570 5.390 2.580 1.760 4.720 2 .260 1.540
+2|306.4|Đường liên xã ngã ba
+2|319.4|Đường vào trung tâm
+2|325.6|Trung tâm chính trị
+2|331.6|24 Chính trị huyện giáp tỉnh 7.870 3.770 2.570 5.390 2.580 1.760 4.720 2 .260 1.540
+2|338.0|huyện Kim Bôi (cũ)
+2|344.1|lộ 12B
+2|356.7|Đoạn điểm đầu là hộ ông
+2|369.0|Bùi Minh Lượng khu Lục
+2|381.4|Đồi đi đường liên xã Kim
+2|387.5|25 3.080 2.060 1.240 2.110 1.420 860 1.860 1 .240 750
+2|393.8|Tiến cũ (nay là xã Kim
+2|406.1|Bôi) đến điểm cuối là hộ
+2|418.5|bà Quách Thị Thi
+2|431.2|Đoạn tái định cư khu Mớ
+2|443.6|Khoắc điểm đầu là hộ ông
+2|455.8|26 Bùi Tiến Cõi đến hết hai 3.080 2.060 1.240 2.110 1.420 860 1.860 1 .240 750
+2|468.3|bên đường điểm cuối là hộ
+2|480.7|ông Bùi Văn Dũng
+2|493.3|Đường cụm bê tông từ hộ
+2|505.6|bà Bùi Thị Miến, hộ ông
+2|518.0|Quách Thanh Nghị khu
+2|524.1|27 3.080 2.060 1.240 2.110 1.420 860 1.860 1 .240 750
+2|530.4|Lạng đến điểm cuối hộ
+2|542.7|ông Bùi Văn Thiết khu
+2|555.1|Bãi
+2|572.2|402 Bảng giá đất xã Kim Bôi
+3|30.4|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|36.7|STT Tên đường, phố
+3|43.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|55.6|Tuyến T từ ao cá hộ ông
+3|67.9|28 Vương, khu Nội Sung đến 3.080 2.060 1.240 2.110 1.420 860 1.860 1 .240 750
+3|80.4|tiếp giáp xã Xuân Thủy
+3|93.0|Đường bê tông khu Hoa
+3|105.3|Lư, khu Đồng Tiến, khu
+3|117.6|29 Đoàn Kết, khu Thái Bình, 3.080 2.060 1.240 2.110 1.420 860 1.860 1 .240 750
+3|130.1|Khu Thành Công, khu
+3|142.4|Thống Nhất
+3|154.9|Đường bê tông cụm dân
+3|161.0|30 3.080 2.060 1.240 2.110 1.420 860 1.860 1 .240 750
+3|167.3|cư nhà nghỉ khu Mớ Đá
+3|179.9|Đội công trình đoạn bảo
+3|192.3|dưỡng 2 - giáp xã Mường
+3|204.5|31 Động và toàn bộ trục Nhà ông Bùi Xuân Thẩm 5.480 3.600 1.750 3.000 1.690 850 2.630 1 .480 750
+3|217.0|đường bê tông khu vực
+3|222.7|Đường liên thôn
+3|229.3|xóm Sống
+3|241.8|Khu đất tiếp giáp đường
+3|248.1|Nhà ông Bùi Văn Lư-Lục
+3|254.1|32 từ ngã 3 cửa chùa nhánh 520 360 290 330 230 190 300 2 10 170
+3|260.4|Đồi
+3|266.5|đi xóm Đồi 2
+3|279.0|* Các khu tái định cư
+3|291.0|Các lô đất LK1, LK3 có
+3|297.3|33 9.000 4.130 3.300
+3|303.4|mặt tiền hướng TL12B
+3|315.9|Các thửa góc thuộc lô đất
+3|328.2|34 LK1, LK3 có mặt tiền 10.350 4.750 3.800
+3|340.6|hướng mặt đường 12B
+3|346.4|Tái định cư Vĩnh Đồng
+3|353.1|Lô góc giáp đường từ
+3|359.3|35 3.500 1.610 1.290
+3|365.4|TL12B vào khu dân cư
+3|377.9|Lô còn lại thuộc lô LK2,
+3|384.2|36 1.700 780 630
+3|390.3|LK4, LK5, LK6, LK8
+3|402.8|37 Lô LK9 1.200 550 440
+3|415.1|38 Lô đất TĐC12, TĐC13 3.000 1.380 1.100
+3|427.5|Các thửa góc thuộc lô đất
+3|433.7|39 3.450 1.590 1.270
+3|439.9|TĐC12, TĐC14
+3|452.3|Lô đất TĐC11 mặt tiền
+3|458.6|40 2.000 920 740
+3|464.7|hướng lô cây xanh CX04
+3|476.7|Tái định cư xã Kim Bôi Các thửa góc thuộc lô đất
+3|489.5|41 TĐC11 mặt tiền hướng lô 2.300 1.060 850
+3|501.9|cây xanh CX05
+3|514.4|Các lô đất còn lại (gồm ô
+3|526.8|42 đất thuộc lô TĐC11 mặt 1.500 690 550
+3|539.1|tiền hướng đông Nam)
+3|551.7|* Khu đấu giá
+3|572.2|403 Bảng giá đất xã Kim Bôi
+4|30.4|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|36.7|STT Tên đường, phố
+4|43.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|55.6|Các Khu đất LK1, LK2,
+4|61.9|43 18.000 8.250 6.600
+4|68.0|LK3
+4|80.5|Các thửa góc thuộc Khu
+4|86.7|44 20.700 9.490 7.590
+4|92.9|đất LK1, LK2, LK4
+4|114.0|Các Khu đất LK4, LK5,
+4|126.3|45 LK6, LK8, LK9, LK10, 10.000 4.590 3.670
+4|138.7|LK11
+4|168.5|Các thửa góc thuộc Khu
+4|180.8|46 đất LK4, LK5, LK6, LK8, 11.500 5.280 4.220
+4|192.9|Khu nhà ở Khu Sào: Đoạn LK9, LK10, LK12
+4|205.2|từ cửa hàng xăng dầu đến
+4|217.6|Khu dân cư mở rộng thị
+4|223.0|Các khu đất LK14, LK15,
+4|229.9|trấn Bo do Trung tâm Phát
+4|235.3|47 LK17, LK20, LK21, 8.000 3.670 2.940
+4|242.3|triển quỹ đất tỉnh làm chủ
+4|247.7|LK22, LK23
+4|254.7|đầu tư
+4|268.8|Các thửa góc thuộc Khu
+4|281.2|Đất LK14, LK15, LK17,
+4|287.4|48 9.200 4.220 3.380
+4|293.5|LK20, LK21, LK22,
+4|305.9|LK24
+4|318.4|Các Khu đất LK7, LK12,
+4|330.8|49 LK13, LK18, LK19, 7.000 3.210 2.570
+4|343.1|LK24, LK25, LK26
+4|355.6|Các thửa góc thuộc Khu
+4|368.0|đất LK7, LK12, LK13,
+4|374.2|50 8.050 3.700 2.960
+4|380.3|LK18, LK19, LK24,
+4|392.7|LK25, LK27
+4|405.2|Các lô đất có mặt tiền
+4|411.4|51 18.000 8.250 6.600
+4|417.5|hướng đường 12B
+4|430.0|Các thửa góc thuộc lô đất
+4|442.4|52 có mặt tiền hướng đường 20.700 9.490 7.590
+4|454.4|Khu nhà ở Khu Sào: Đoạn 12B
+4|466.7|từ đường vào Trung tâm Y Các lô đất có mặt tiền
+4|479.1|tế đến đường vào Trường đường kết nối từ đường
+4|491.5|Mầm non Hạ Bì 12B vào phía trong khu
+4|504.4|53 dân cư (thửa 732, 733, 13.000 5.960 4.770
+4|516.8|734, 735, 736, 784, 785,
+4|529.2|786, 787, 788; 444, 445,
+4|541.5|446, 447, 448, 449, 450)
+4|572.2|404 Bảng giá đất xã Kim Bôi
+5|30.4|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+5|36.7|STT Tên đường, phố
+5|43.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+5|68.1|Các lô đất tiếp giáp đường
+5|80.5|54 chạy xung quanh khu cây 8.000 3.670 2.940
+5|92.9|xanh trung tâm khu dân cư
+5|130.2|Các thửa góc thuộc lô đất
+5|142.5|tiếp giáp đường chạy xung
+5|148.8|55 9.200 4.220 3.380
+5|154.9|quanh khu cây xanh trung
+5|160.8|Khu nhà ở Khu Sào: Đoạn
+5|167.3|tâm khu dân cư
+5|173.1|từ đường vào Trung tâm Y
+5|185.5|tế đến đường vào Trường
+5|197.1|Mầm non Hạ Bì Các lô đất còn lại tiếp giáp
+5|209.4|56 đường phía Bắc và phía 7.000 3.210 2.570
+5|221.8|Tây khu dân cư
+5|253.0|Các thửa góc thuộc lô đất
+5|265.3|còn lại tiếp giáp đường
+5|271.6|57 8.050 3.700 2.960
+5|277.7|phía Bắc và phía Tây khu
+5|290.1|dân cư
+5|322.7|Khu đất mặt tiền đường
+5|328.8|58 18.000 8.250 6.600
+5|335.1|12B
+5|362.6|Các Thửa góc thuộc Khu
+5|368.7|59 20.700 9.490 7.590
+5|374.9|đất mặt tiền đường 12B
+5|405.0|Các thửa đất ở biệt thự lô
+5|411.2|60 12.000 5.500 4.400
+5|417.4|thường (746)
+5|422.9|Khu dân cư mở rộng thị
+5|435.3|trấn Bo (Trung tâm Phát
+5|445.4|triển quỹ đất tỉnh) Các thửa giáp đường đi xã
+5|457.7|61 Kim Tiến (thửa 765 đến 9.000 4.130 3.300
+5|470.1|771)
+5|496.4|Thửa đất từ 710 đến 718,
+5|502.5|62 8.500 3.900 3.120
+5|508.7|từ 721 đến 725
+5|541.6|63 Các thủa từ 757 đến 764 8.000 3.670 2.940
+5|572.2|405 Bảng giá đất xã Kim Bôi
+6|30.4|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+6|36.7|STT Tên đường, phố
+6|43.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+6|68.1|Các thửa đất thuộc lô 1
+6|74.4|64 18.000 8.250 6.600
+6|80.5|(mặt tiền đường 12B)
+6|105.5|Các Thửa góc thuộc thửa
+6|117.3|65 Khu nhà ở Khu Sào: Đoạn đất thuộc lô 1 (mặt tiền 20.700 9.490 7.590
+6|129.7|từ bến xe khách đến đường 12B)
+6|142.1|đường đi xã Xuân Thuỷ; Các thửa đất thuộc lô 1
+6|154.4|diện tích 5,2 ha (mặt tiền đường đi xã
+6|167.5|Xuân Thuỷ); các ô biệt
+6|173.7|66 12.000 5.500 4.400
+6|179.9|thự mặt tiền hướng khu
+6|192.3|cây xanh trung tâm khu
+6|204.6|dân cư
+6|217.2|67 Các lô đất biệt thự còn lại 10.000 4.590 3.670
+6|229.6|Vị trí các thửa đất số 747;
+6|241.9|748; 792; 793; 794; 750;
+6|248.2|68 12.000 5.500 4.400
+6|254.3|751; 752; 796; 797; 798,
+6|266.7|tờ bản đồ số 38
+6|279.1|Vị trí các thửa đất số 742;
+6|291.5|743; 744; 788; 789; 790;
+6|297.7|69 10.000 4.590 3.670
+6|303.9|754; 755; 756; 799; 800;
+6|316.2|801, tờ bản đồ số 38
+6|328.8|Vị trí thửa 726; 727; 728;
+6|341.2|729; 730; 731; 732; 733;
+6|353.6|734; 735; 736; 737; 738;
+6|365.9|739; 740; 772; 773; 774;
+6|371.8|70 Khu nhà ở khu Sào: Khu 8.000 3.670 2.940
+6|378.3|775; 776; 777; 778; 779;
+6|384.2|dân cư mở rộng thị trấn
+6|390.6|780; 781; 782; 783; 784;
+6|396.5|Bo các vị trí mới
+6|403.0|785; 786; 787 tờ bản đồ số
+6|415.4|38
+6|428.1|Vị trí các thửa 803; 804;
+6|440.5|805; 806; 808; 809; 810;
+6|452.8|71 811; 812; 813; 814; 815; 8.000 3.670 2.940
+6|465.2|817; 818; 819; 820 tờ bản
+6|477.5|đồ 38
+6|490.1|Vị trí các thửa 823; 824;
+6|502.5|825; 826; 828; 829; 830;
+6|514.9|72 831; 832; 833; 834; 835; 8.000 3.670 2.940
+6|527.2|836; 838; 839; 840; 841;
+6|539.6|842 tờ bản đồ 38
+6|572.2|406 Bảng giá đất xã Kim Bôi
+7|30.4|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+7|36.7|STT Tên đường, phố
+7|43.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+7|55.6|Vị trí các thửa lô góc, lô
+7|68.0|biệt thự gồm: 741; 745;
+7|74.2|73 13.000 5.960 4.770
+7|80.4|749; 753; 791; 795, tờ bản
+7|86.1|Khu nhà ở khu Sào: Khu
+7|92.7|đồ 38
+7|98.5|dân cư mở rộng thị trấn
+7|105.2|Vị trí các thửa lô góc:
+7|110.9|Bo các vị trí mới
+7|117.6|802; 807; 816; 821; 822;
+7|123.8|74 9.200 4.220 3.380
+7|129.9|827; 837; 843 tờ bản đồ
+7|142.3|38
+7|154.8|75 Khu nhà ở Thành Công 3.500 1.610 1.290
+7|167.1|Thửa đất số 01, tờ bản đồ
+7|179.5|số 13 (Trụ sở Đội thuế số
+7|185.7|76 22.000 10.090 8.070
+7|191.9|02 tại khu Thành Công,
+7|204.3|thị trấn Bo)
+7|216.7|Các tuyến đường ngõ còn
+7|229.0|77 lại thuộc địa giới hành 1.030 540 360 710 380 260 630 3 70 230
+7|241.5|chính thị trấn Bo (cũ)
+7|253.9|Trục đường liên xã, đường
+7|266.2|78 bê tông nông thôn còn lại 510 410 370 310 250 220 270 2 20 200
+7|278.7|trên địa bàn xã
+7|297.5|Đoạn từ Khu đất tiếp giáp
+7|309.9|đường nhựa từ ngã 3 cửa
+7|322.1|79 chùa đến Hết cổng làng 510 410 370 310 250 220 270 2 20 200
+7|334.2|Các tuyến đường thôn xóm Cháo (hết thửa 91 tờ
+7|346.6|xóm còn lại (xã Vĩnh 18 BDDC Kim Tiền (cũ))
+7|359.0|Đồng cũ; xã Kim Bôi cũ)
+7|365.8|Đường giao thông liên
+7|378.2|xóm của các xóm: Dứng
+7|390.5|Ổi, Bộ Mu, Yên, Cóc
+7|402.8|80 Lẫm, Suối Con, Bôi Câu, 510 410 370 310 250 220 270 2 20 200
+7|415.3|Vố, Đồi 2, Đồi 1, Gò Cha,
+7|427.6|Cháo, Gò Mu, Gò Khánh,
+7|440.0|Vó Khang
+7|458.8|Các tuyến đường khác
+7|464.9|81 510 310 270
+7|471.2|chưa có tên trong bảng giá
+7|572.2|407 Bảng giá đất xã Kim Bôi

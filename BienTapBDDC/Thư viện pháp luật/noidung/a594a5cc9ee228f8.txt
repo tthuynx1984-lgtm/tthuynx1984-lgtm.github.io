@@ -1,0 +1,111 @@
+1|58.6|UỶ BAN NHÂN DÂN CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|73.7|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|91.7|––––––– ––––––––––––––––––––––
+1|107.8|Số: /2025/QĐ-UBND Phú Thọ, ngày tháng 10 năm 2025
+1|150.2|QUYẾT ĐỊNH
+1|165.3|Quy định mức nộp tiền đất chuyên trồng lúa khi chuyển sang mục đích đất
+1|181.4|phi nông nghiệp để Nhà nước bổ sung diện tích đất chuyên trồng lúa bị mất
+1|197.5|hoặc tăng hiệu quả sử dụng đất trồng lúa trên địa bàn tỉnh Phú Thọ
+1|213.6|––––––––––
+1|249.8|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|269.9|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15 được sửa
+1|286.0|đổi bổ sung bởi Luật số 87/2025/QH15;
+1|306.1|Căn cứ Luật Đất đai số 31/2024/QH15;
+1|326.2|Căn cứ Luật Trồng trọt số 31/2018/QH14;
+1|346.3|Căn cứ Luật Ngân sách Nhà nước số 83/2015/QH13 được sửa đổi, bổ sung
+1|362.4|bởi Luật số 56/2024/QH15;
+1|382.5|Căn cứ Nghị định số 151/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của Chính
+1|398.6|phủ quy định về phân định thẩm quyền của chính quyền địa phương 2 cấp, phân
+1|414.7|quyền, phân cấp trong lĩnh vực đất đai; Nghị định số 226/2025/NĐ-CP ngày 15
+1|430.8|tháng 8 năm 2025 của Chính phủ Sửa đổi, bổ sung một số điều của các nghị định
+1|446.9|quy định chi tiết thi hành Luật Đất đai; Nghị định số 102/2024/NĐ-CP ngày 30
+1|463.0|tháng 7 năm 2024 của Chính phủ quy định chi tiết thi hành một số điều của Luật
+1|479.1|Đất đai; Nghị định số 112/2024/NĐ-CP ngày 11 tháng 9 năm 2024 của Chính
+1|495.2|phủ quy định chi tiết về đất trồng lúa;
+1|515.3|Theo đề nghị của Giám đốc Sở Tài chính tại Tờ trình số 189/TTr-STC ngày
+1|531.4|25 tháng 9 năm 2025;
+1|551.5|Ủy ban nhân dân ban hành Quyết định Quy định mức nộp tiền đất chuyên
+1|567.6|trồng lúa khi chuyển sang mục đích đất phi nông nghiệp để Nhà nước bổ sung
+1|583.7|diện tích đất chuyên trồng lúa bị mất hoặc tăng hiệu quả sử dụng đất trồng lúa
+1|599.8|trên địa bàn tỉnh Phú Thọ.
+1|619.9|Điều 1. Phạm vi điều chỉnh, đối tượng áp dụng
+1|640.0|1. Phạm vi điều chỉnh
+1|660.1|Quyết định này quy định mức nộp tiền khi chuyển mục đích sử dụng đất
+1|676.2|chuyên trồng lúa sang đất phi nông nghiệp để Nhà nước bổ sung diện tích đất
+1|692.3|chuyên trồng lúa bị mất hoặc tăng hiệu quả sử dụng đất trồng lúa trên địa bàn tỉnh
+1|708.4|Phú Thọ (trừ các công trình, dự án sử dụng vốn đầu tư công hoặc vốn nhà nước
+1|724.5|ngoài đầu tư công theo quy định của pháp luật về đầu tư công, pháp luật về xây
+1|740.6|dựng) theo quy định tại điểm 6, mục I, phần III, Phụ lục I ban hành kèm theo Nghị
+1|756.7|định số 151/2025/NĐ-CP.
+2|61.0|2. Đối tượng áp dụng
+2|81.1|a) Người sử dụng đất được Nhà nước cho phép chuyển mục đích đất chuyên
+2|97.2|trồng lúa sang mục đích đất phi nông nghiệp.
+2|117.3|b) Các cơ quan, tổ chức, cá nhân có liên quan.
+2|137.4|Điều 2. Mức nộp tiền
+2|157.5|Mức nộp tiền được xác định bằng 60% số tiền được xác định theo diện tích
+2|173.6|đất chuyên trồng lúa phải chuyển sang mục đích phi nông nghiệp x (nhân) với giá
+2|189.7|đất trồng lúa tính theo Bảng giá đất do Ủy ban nhân dân tỉnh Phú Thọ ban hành
+2|205.8|tại thời điểm quyết định cho phép chuyển mục đích sử dụng đất.
+2|225.9|Điều 3. Trách nhiệm của các Sở, ban, ngành, Ủy ban nhân dân cấp xã
+2|242.0|và cơ quan, tổ chức, hộ gia đình, cá nhân
+2|262.1|1. Sở Nông nghiệp và Môi trường
+2|282.2|Chủ trì, phối hợp với các cơ quan, đơn vị có liên quan thẩm định bản kê khai,
+2|298.3|rà soát, kiểm tra hồ sơ; kiểm tra thực địa; tổ chức kiểm tra phương án sử dụng
+2|314.4|tầng đất mặt đối với trường hợp chuyển mục đích sử dụng đất chuyên trồng lúa,
+2|330.5|chuyển thông tin địa chính sang cơ quan thuế cùng cấp để xác định số tiền phải
+2|346.6|nộp để Nhà nước bổ sung diện tích đất chuyên trồng lúa bị mất hoặc tăng hiệu quả
+2|362.7|sử dụng đất trồng lúa (đối với các dự án do Ủy ban nhân dân cấp tỉnh ban hành
+2|378.8|quyết định chuyển mục đích sử dụng đất).
+2|398.9|2. Kho bạc Nhà nước khu vực VIII
+2|419.0|a) Thực hiện thu khoản tiền (bao gồm cả tiền chậm nộp) của các cơ quan, tổ
+2|435.1|chức, hộ gia đình, cá nhân được Nhà nước cho phép chuyển mục đích sử dụng đất
+2|451.2|chuyên trồng lúa sang đất phi nông nghiệp và quản lý các khoản thu ngân sách
+2|467.3|Nhà nước qua Kho bạc. Hạch toán đầy đủ, kịp thời vào ngân sách Nhà nước và
+2|483.4|điều tiết 100% cho ngân sách cấp tỉnh.
+2|503.5|b) Hướng dẫn cơ quan, tổ chức, hộ gia đình, cá nhân được Nhà nước cho
+2|519.6|phép chuyển mục đích sử dụng đất chuyên trồng lúa sang đất phi nông nghiệp
+2|535.7|phải nộp theo quy định.
+2|555.8|3. Cơ quan thuế
+2|575.9|a) Xác định và thông báo số tiền phải nộp, số tiền chậm nộp (nếu có) khi
+2|592.0|chuyển mục đích đất chuyên trồng lúa sang mục đích đất phi nông nghiệp theo
+2|608.1|phiếu chuyển thông tin của cơ quan chuyên môn về nông nghiệp và môi trường
+2|624.2|cùng cấp.
+2|644.3|b) Phối hợp với Kho bạc Nhà nước khu vực VIII để theo dõi, quản lý số tiền
+2|660.4|thu được theo quy định; trường hợp chưa nộp đủ thì thực hiện đôn đốc và báo cáo
+2|676.5|tham mưu cho Ủy ban nhân dân cùng cấp có biện pháp giải quyết kịp thời đối với
+2|692.6|các thông báo số tiền phải nộp đã ban hành tại điểm a khoản 3 Điều này.
+2|712.7|4. Ủy ban nhân dân cấp xã
+2|732.8|Chỉ đạo cơ quan chuyên môn về nông nghiệp và môi trường thẩm định bản
+2|748.9|kê khai, rà soát, kiểm tra hồ sơ; kiểm tra thực địa; tổ chức kiểm tra phương án sử
+2|765.0|dụng tầng đất mặt đối với trường hợp chuyển mục đích sử dụng đất chuyên trồng
+3|61.0|lúa, chuyển thông tin địa chính thửa đất sang cơ quan thuế cùng cấp xác định số
+3|77.1|tiền phải nộp khi chuyển đất chuyên trồng lúa sang sử dụng vào mục đích phi
+3|93.2|nông nghiệp.
+3|113.3|5. Tổ chức, hộ gia đình, cá nhân được Nhà nước cho phép chuyển mục đích
+3|129.4|sử dụng đất chuyên trồng lúa sang đất phi nông nghiệp: Nộp đầy đủ, đúng thời
+3|145.5|hạn số tiền bảo vệ, phát triển đất trồng lúa vào Kho bạc Nhà nước theo thông báo
+3|161.6|của cơ quan thuế.
+3|181.7|Điều 4. Trách nhiệm tổ chức thực hiện
+3|201.8|Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc các Sở, Thủ trưởng các
+3|217.9|ban, ngành; Chủ tịch Uỷ ban nhân dân cấp xã và các tổ chức, cá nhân có liên quan
+3|234.0|chịu trách nhiệm thi hành Quyết định này.
+3|254.1|Điều 5. Hiệu lực thi hành
+3|274.2|Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành và bãi bỏ: Quyết
+3|290.3|định số 13/2025/QĐ-UBND ngày 13/02/2025 của UBND tỉnh Hòa Bình; Quyết
+3|306.4|định số 16/2025/QĐ-UBND ngày 25/3/2025 của UBND tỉnh Phú Thọ; Quyết định
+3|322.5|số 67/2024/QĐ-UBND ngày 31/12/2024 của UBND tỉnh Vĩnh Phúc./.
+3|375.7|Nơi nhận: TM. ỦY BAN NHÂN DÂN
+3|389.4|- Văn phòng Chính phủ; KT. CHỦ TỊCH
+3|402.0|- Vụ Pháp chế - Bộ Tài chính;
+3|405.7|PHÓ CHỦ TỊCH
+3|414.6|- Cục KTVB và QLXL VPHC - Bộ Tư pháp;
+3|427.3|- TT Tỉnh ủy, TT HĐND tỉnh;
+3|439.9|- CT, các PCT UBND tỉnh;
+3|452.6|- UBMTTQ Việt Nam tỉnh PT;
+3|465.2|- Các Sở, ban, ngành;
+3|477.9|- UBND các xã, phường;
+3|490.5|- CVP, các PCVP;
+3|503.2|- Cổng TT- ĐT Chính phủ;
+3|514.2|- Trung tâm TT - CB tỉnh PT; Phan Trọng Tấn
+3|528.5|- CV NCTH;
+3|541.1|- Lưu: VT, KT6.

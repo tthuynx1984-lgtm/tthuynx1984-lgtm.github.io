@@ -1,0 +1,298 @@
+1|31.7|Phụ lục số 109
+1|46.9|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ AN BÌNH
+1|61.2|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|74.6|ĐVT: 1.000 đồng/m²
+1|88.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|94.8|STT Tên đường, phố
+1|101.9|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|115.1|Tiếp giáp địa giới hành Tiếp giáp địa giới hành
+1|128.3|1 Đường Hồ Chí Minh chính thôn Sỏi, xã Phú chính xã Lạc Hưng, 2.500 2.150 1.800 2.000 1.730 1.450 1.750 1530 1.280
+1|141.7|Thành (cũ) huyện Yên Thủy (cũ)
+1|155.1|Ngã ba nhà văn hóa cũ
+1|161.7|Tiếp giáp địa giới hành
+1|168.3|2 thôn Vỏ (lối đi thôn 1.600 1.380 1.160 1.280 1.110 930 1.120 980 820
+1|175.0|chính xã Khoan Dụ (cũ)
+1|181.7|Đừng)
+1|195.1|Ngã ba nhà văn hóa cũ
+1|201.7|3 Nhà ông Bùi Đình Tứ 2.000 1.720 1.440 1.600 1.380 1.160 1.400 1220 1.020
+1|208.4|thôn Vỏ
+1|221.7|Ngã 3 nhà bà Nguyễn
+1|234.9|4 Nhà ông Bùi Đình Tứ Thị Tươi - thôn Liên 1.400 1.210 1.010 1.120 970 820 980 860 720
+1|248.3|Phú 3
+1|261.7|Tiếp giáp địa giới hành
+1|268.3|Nhà bà Đinh Thị Lựu
+1|274.9|5 chính xã An Bình cũ 2.000 1.720 1.440 1.600 1.380 1.160 1.400 1220 1.020
+1|281.6|thôn Liên Phú 3
+1|288.3|(cầu Sòng Quần)
+1|294.4|Đường Tỉnh lộ 438B
+1|308.2|Tiếp giáp địa giới hành
+1|321.6|6 chính xã Thống Nhất cũ Ngã tư Đại Đồng 2.000 1.720 1.440 1.600 1.380 1.160 1.400 1220 1.020
+1|334.9|(đầu cầu Sòng Quần)
+1|354.9|Đi qua dốc sung thôn
+1|368.1|7 Ngã tư Đại Đồng Chợ Đập đến khe suối 2.500 2.150 1.800 2.000 1.730 1.450 1.750 1530 1.280
+1|381.6|Ninh Ngoại
+1|394.9|Tiếp giáp địa giới hành
+1|408.2|Khe suối giáp địa giới chính xã Thạch Bình cũ
+1|414.8|8 2.000 1.720 1.440 1.600 1.380 1.160 1.400 1220 1.020
+1|421.5|thôn Ninh Ngoại (nay là xã Phú Sơn, tỉnh
+1|434.9|Ninh Bình)
+1|454.3|Giáp địa giới hành
+1|461.0|Núi Một thôn An Sơn 2
+1|467.6|9 chính xã Gia Lâm, tỉnh 1.500 1.150 900 1.200 930 730 1.050 830 650
+1|474.3|đi thôn Đồng Vạn
+1|480.9|Ninh Bình
+1|496.4|Đường liên xã
+1|509.7|Đầu cầu chợ Đập đi qua Địa giới hành chính xã
+1|523.1|10 nhà ông Nguyễn Văn Gia Lâm, tỉnh Ninh 1.500 1.150 900 1.200 930 730 1.050 830 650
+1|536.4|Mạc thôn Đồng Bầu Bình
+1|571.4|455 Bảng giá đất xã An Bình
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.4|STT Tên đường, phố
+2|44.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|57.7|Nhà ông Nguyễn Văn
+2|71.0|Toản đi qua ngã tư thôn
+2|77.7|Nhà ông Dương Văn
+2|84.3|11 Tiên Lữ và qua ngã ba 1.500 1.150 900 1.200 930 730 1.050 830 650
+2|91.0|Cát thôn Đồng Rặt
+2|97.7|Dốc Kẽm thôn Đồng
+2|111.0|Rặt
+2|124.3|Ngã 3 Đường nhà bà
+2|130.9|Nhà ông Bùi Văn
+2|137.5|12 Vũ Thị Khuê, thôn 1.200 920 720 960 740 580 840 660 520
+2|144.3|Cường, thôn Đồng Rặt
+2|151.0|Đồng Rặt
+2|164.2|13 Nhà trẻ cũ thôn Mán Đầu cầu Gạo Bạc 1.500 1.290 1.080 1.200 1.040 870 1.050 920 770
+2|180.5|14 Cầu Gạo Bạc Suối Giàng, thôn Măng 1.250 960 750 1.000 780 610 880 690 550
+2|197.0|Giáp địa giới hành
+2|210.2|15 Suối Giàng, thôn Măng chính xã Mỵ Hòa, 1.100 850 660 880 680 540 770 610 480
+2|223.6|huyện Kim Bôi (cũ)
+2|239.9|Đầu cầu Treo đi thôn Ngã ba suối Niếng, thôn
+2|246.5|16 1.000 800 600 700 550 400 500 400 300
+2|253.3|Thơi Thơi
+2|269.6|Ngã ba suối Niếng, thôn
+2|276.2|Hết địa phận xã An
+2|282.8|17 Thơi đi qua đình Niếng, 700 540 420 560 440 340 490 390 310
+2|289.5|Bình, giáp xã Bảo Hiệu
+2|296.2|thôn Niếng
+2|303.1|Đường liên xã
+2|309.6|Đầu câu Treo đi thôn Hết địa phận xã An
+2|316.2|18 1.000 800 600 700 550 400 500 400 300
+2|322.9|Cui Bình, giáp xã Bảo Hiệu
+2|342.8|Tiếp giáp đường 438B
+2|349.5|19 Cầu sông Bôi 2.200 1.210 880 880 490 360 660 370 270
+2|356.1|(nhà ông Lê Văn Hưng)
+2|376.2|Đầu cầu Tây giáp địa
+2|382.8|Tiếp giáp đường Hồ
+2|389.4|20 giới hành chính xã An 1.200 920 720 960 740 580 840 660 520
+2|396.1|Chí Minh, thôn Chín
+2|402.8|Nghĩa
+2|416.1|Tiếp giáp 438B thôn Vỏ Hết thửa đất ở nhà Bùi
+2|422.7|21 850 660 510 680 530 420 600 470 370
+2|429.5|lối đi thôn Đừng Khánh Hiền thôn Vỏ
+2|442.8|Hết thửa đất ở nhà Bùi Tiếp giáp xã Bảo Hiệu
+2|449.4|22 700 540 420 560 440 340 490 390 310
+2|456.1|Khánh Hiền thôn Vỏ cũ
+2|469.4|Tiếp giáp đường tỉnh Ngã ba nhà ông Bùi
+2|482.6|23 438B (nhà văn hóa thôn Quốc Việt (Lai) thôn 700 540 420 560 440 340 490 390 310
+2|496.1|Liên Phú) Đừng
+2|509.4|Tiếp giáp đường tỉnh Ngã ba dốc nhà máy đi
+2|516.0|24 900 690 540 720 560 440 630 500 390
+2|522.7|438B đi cầu An Lạc hội trường thôn Cú Đẻ
+2|536.0|Ngã tư nhà ông Trần
+2|542.6|25 Cầu Tây 1.500 1.150 900 1.200 930 730 1.050 830 650
+2|549.4|Văn Hiển
+2|571.4|456 Bảng giá đất xã An Bình
+3|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|37.4|STT Tên đường, phố
+3|44.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|57.7|Ngã ba giáp đường tỉnh Giáp địa giới hành
+3|64.3|26 800 600 500 650 400 300 600 350 200
+3|71.0|438B chính xã Khoan Dụ cũ
+3|84.4|Giáp địa giới xã An
+3|91.0|27 Nhà ông Thế 1.500 1.150 900 1.200 930 730 1.050 830 650
+3|97.7|Nghĩa, thôn Bến Nghĩa
+3|111.0|Hết địa giới hành chính
+3|117.6|Ngã ba đầu cầu sông
+3|124.3|xã An Bình, thôn Liên
+3|130.9|28 Bôi đường đi thôn Liên 1.500 1.150 900 1.200 930 730 1.050 830 650
+3|137.7|Hồng đường đi thôn
+3|144.3|Sơn, xã Lạc Thủy
+3|151.0|Liên Sơn, xã Lạc Thủy
+3|164.3|Nhà ông Tưởng giáp Nhà ông Bùi Thiện
+3|170.9|30 1.000 800 600 700 550 400 500 400 300
+3|177.6|đường 438B Dũng
+3|191.0|Trường tiểu học Minh
+3|197.6|31 Ngã ba Rộc In 800 600 500 650 400 300 600 350 200
+3|204.3|Thành
+3|223.3|Dốc nhà máy đi qua
+3|229.9|32 Giáp xã Bảo Hiệu cũ 700 390 280 400 250 200 350 200 160
+3|236.6|thôn Hợp Thành
+3|255.5|Ngã ba hộ ông Đinh
+3|262.1|Hộ ông Lâm Văn Luân,
+3|268.9|33 Văn Huy đi qua khu Ao 800 600 500 650 400 300 600 350 200
+3|275.5|thôn Liên Phú
+3|282.2|Lươn
+3|295.5|Nhà ông Đinh Văn Đường cầu Tây đi thôn
+3|301.8|34 Đường liên xã 1.200 920 720 960 740 580 840 660 520
+3|308.8|Trường đi cầu Đa Lồm Chín
+3|327.9|Ngã ba đi qua nhà ông
+3|341.1|35 Đinh Kim Thành đi Ngã tư Đại Đồng 1.300 1.000 780 1.040 810 630 910 720 570
+3|354.6|thôn Đức Bình
+3|380.2|Đường ngã ba nhà ông
+3|393.6|36 Bùi Văn Lập, thôn Đinh Đỉnh dốc Sườn Bò 1.200 920 720 960 740 580 840 660 520
+3|406.9|Nội đi thôn Cây Rường
+3|426.9|Ngã ba hộ ông Hoàng Ngã tư nhà ông Bùi
+3|440.1|37 Văn Đăng đi thôn Ninh Huy Cường, thôn chợ 1.200 920 720 960 740 580 840 660 520
+3|453.6|Ngoại ra khu Ao Sen Đập
+3|466.9|Ngã ba Sòng Cạn, thôn
+3|473.5|Ngã ba nhà ông Bùi
+3|480.2|Thắng Lợi đi qua nhà
+3|486.8|38 Thiện Dũng, thôn Cây 1.000 800 600 700 550 400 500 400 300
+3|493.5|văn hóa thôn Cây
+3|500.1|Rường
+3|506.9|Rường
+3|520.2|Ngã ba nhà ông Nguyễn
+3|526.8|Ngã ba dốc Kẽm nhà
+3|533.4|39 Văn Thư, thôn Đồng 1.500 1.150 900 1.200 930 730 1.050 830 650
+3|540.1|ông Bùi Văn Thọ
+3|546.8|Vạn
+3|571.4|457 Bảng giá đất xã An Bình
+4|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|37.4|STT Tên đường, phố
+4|44.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|57.7|Tiếp giáp với đường từ
+4|71.0|cầu treo thôn Thơi đi xã
+4|77.7|40 Đầu cầu treo thôn Cui 1.000 800 600 700 550 400 500 400 300
+4|84.4|Bảo Hiệu trên địa bàn
+4|97.7|thôn Cui
+4|111.0|Hết đất nhà Bùi Văn
+4|117.6|Ngã ba sân vận động xã
+4|124.3|42 Dũng (Châm) thôn 400 220 160 250 220 180 220 180 160
+4|130.9|Đồng Môn cũ
+4|137.7|Đừng
+4|151.0|Ngã ba nhà ông Bùi
+4|157.6|Ngã 3 nhà ông Bùi Văn
+4|164.3|43 Duy Phong (Xắp) thôn 400 220 160 250 220 180 220 180 160
+4|170.9|Xếp (Khuy) thôn Đừng
+4|177.6|Đừng
+4|191.0|Ngã ba nhà ông Bùi
+4|197.6|Ngã ba nhà ông Bùi
+4|204.3|44 Văn Khoa (Dinh) thôn 400 220 160 250 220 180 220 180 160
+4|210.9|Văn Đức thôn Cú Đẻ
+4|217.6|Cú Đẻ
+4|230.9|Ngã ba nhà ông Bùi
+4|237.5|Nhà ông Bùi Văn Bội
+4|244.3|45 Văn Tài (Huê) thôn Cú 400 220 160 250 220 180 220 180 160
+4|250.9|thôn Cú Đẻ
+4|257.6|Đẻ
+4|270.9|Hết đất nhà ông Bùi
+4|277.5|Ngã ba sân thể thao
+4|284.2|46 Văn Thủy (Hà) thôn 550 310 220 280 250 180 250 200 180
+4|290.8|Thôn Vôn
+4|297.5|Vôn
+4|305.7|Đường liên xã
+4|316.0|Hết đất nhà ông Đặng
+4|322.6|Ngã ba nhà bà Nguyễn
+4|329.4|47 Đắc Dũng (Lâm) thôn 650 360 260 400 230 200 300 250 200
+4|336.0|Thị Đào thôn An Phú
+4|342.7|An Phú
+4|367.9|Ngã ba nhà ông Quách Hết đất nhà ông Bùi
+4|381.2|48 Văn Huy (Don) thôn Văn Nhàn (Dần) thôn 500 310 220 280 250 180 250 170 160
+4|394.5|Tân Thành Minh Thành
+4|427.1|Ngã ba nhà ông Nguyễn Hết đất nhà ông Trần
+4|440.4|49 Văn Phòng (Hồng) thôn Đình Trịnh (Huệ) thôn 500 310 220 280 250 180 250 170 160
+4|453.7|Tân Thành) Tân Thành
+4|483.8|Ngã ba nhà ông Hiền đi Nhà ông Phạm Đức
+4|497.1|50 qua cầu bến Chiềng Thiện (Xuyến) thôn 400 220 160 250 220 180 220 180 160
+4|510.5|Thôn Hợp Thành Hợp Thành
+4|528.1|Ngã ba nhà bà Nguyễn
+4|534.7|Nhà ông Bùi Văn Đoan
+4|541.3|51 Thị Tươi thôn Liên Phú 850 660 510 680 530 420 600 470 370
+4|548.0|(Hiếu) thôn Liên Phú 3
+4|571.4|458 Bảng giá đất xã An Bình
+5|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+5|37.4|STT Tên đường, phố
+5|44.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+5|57.7|Ngã ba nhà bà Bùi Thị Nhà ông Bùi Văn Tỉnh
+5|64.3|52 900 690 540 720 560 440 630 500 390
+5|71.0|Cúc thôn Liên Phú 3 (Quy) thôn Liên Phú 3
+5|84.4|Ngã ba nhà ông Ngô
+5|91.0|Ngã ba nhà Vũ Văn Tập
+5|97.7|53 Đức Mạnh thôn Thắng 1.000 800 600 700 550 400 500 400 300
+5|104.3|(Thảo) thôn An Phú
+5|111.0|Lợi
+5|124.3|Ngã ba nhà ông Bùi Nhà ông Phạm Văn
+5|137.7|54 Thiện Dũng thôn Cây Tâm (Hiếu) thôn Liên 600 450 300 400 300 200 250 200 160
+5|151.0|Rường Phú 3
+5|164.3|Nhà văn hóa cú Rộc Nhà ông Nguyễn Văn
+5|170.9|55 600 450 300 400 300 200 250 200 160
+5|177.6|Rong thôn Cây Rường Phúc thôn Cây Rường
+5|191.0|Ngã ba gần nhà ông
+5|197.6|Nhà ông Nguyễn Văn
+5|204.3|56 Trần Văn Ba thôn Cây 600 450 300 400 300 200 250 200 160
+5|210.9|Quân thôn Cây Rường
+5|217.6|Rường
+5|230.9|Ngã ba nhà ông Nguyễn Hết đất nhà Nguyễn
+5|244.3|57 Văn Năm thôn Cây Văn Thắng thôn Cây 600 450 300 400 300 200 250 200 160
+5|257.6|Rường Rường
+5|270.9|Ngã ba Nhà Bùi Văn Trường mầm non A cũ
+5|277.5|58 1.300 1.000 780 1.040 810 630 910 720 570
+5|284.2|Tính thôn Đại Đồng thôn Đại Đồng
+5|297.5|Ngã ba nhà ông Bùi Ngã tư nhà bà Nguyễn
+5|305.2|Đường trục thôn
+5|310.8|59 Đăng Khoan thôn Chợ Thị Xuân thôn Ninh 1.300 1.000 780 1.040 810 630 910 720 570
+5|324.2|Đập Ngoại
+5|337.5|Ngã ba nhà ông Bùi Ngã ba giáp nhà Đinh
+5|350.8|60 Hồng Ngân thôn Ninh Văn Thuận thôn Đại 1.000 800 600 700 550 400 500 400 300
+5|364.2|Ngoại Đồng
+5|381.6|Ngã ba nhà Nguyễn Nhà Nguyễn Văn Biên
+5|394.9|61 Mạnh Cường thôn Chợ (giáp sông Đập) thôn 1.200 920 720 960 740 580 840 660 520
+5|408.2|Đập Đại Đồng
+5|429.8|Ngã ba gần nhà văn hóa Nhà Bùi Thái Học thôn
+5|436.4|62 800 600 500 650 400 300 600 350 200
+5|443.1|thôn Ninh Nội Ninh Nội
+5|467.1|Ngã ba nhà bà Đinh Thị Hết nhà Trịnh Quốc
+5|473.9|63 800 600 500 650 400 300 600 350 200
+5|480.5|Ngọ thôn Đồng Bầu Lập thôn Đồng Bầu
+5|500.5|Nhà ông Quách Văn
+5|507.1|Ngã tư gần nhà văn hóa
+5|513.8|64 Tôn; nhà ông Đinh 800 600 500 650 400 300 600 350 200
+5|520.4|thôn Phú Tường
+5|527.2|Công Hậu
+5|540.5|Ngã tư gần nhà văn hóa Nhà bà Quách Thị
+5|547.1|65 900 690 540 720 560 440 630 500 390
+5|553.8|thôn Phú Tường Luyện thôn Tiên Lữ
+5|571.4|459 Bảng giá đất xã An Bình
+6|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+6|37.4|STT Tên đường, phố
+6|44.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+6|57.7|Ngã ba gần nhà thờ họ Hết nhà ông Bùi Văn
+6|64.3|66 850 660 510 680 530 420 600 470 370
+6|71.0|Bùi thôn Đồng Vạn Phú thôn Đồng Vạn
+6|84.4|Nhà ông Quách Văn
+6|91.0|Ngã ba nhà bà Bùi Thị
+6|97.6|67 Khánh; Nhà ông 850 660 510 680 530 420 600 470 370
+6|104.3|Thao thôn Đồng Rặt
+6|111.0|Nguyễn Văn Hùng
+6|123.9|Đường trục thôn Ngã ba trường mầm non Nhà ông Bùi Văn Bốn
+6|130.9|68 800 600 500 650 400 300 600 350 200
+6|137.7|A thôn Đồng Rặt thôn Đồng Rặt
+6|157.6|Ngã ba nhà ông Quách Ngã ba tiếp giáp đường
+6|170.9|69 Tất Lân thôn Đồng cầu Tây đi Hưng Thi cũ 800 600 500 650 400 300 600 350 200
+6|184.2|Huống (nhà bảo vệ Dự án 661)
+6|204.3|Lô đất:Thửa 63 tờ bản
+6|217.6|70 đồ số 13 (Trạm phát lại 3.000 1.200 900
+6|230.9|xã An Bình)
+6|244.3|Lô đất:Thửa 74 tờ bản
+6|257.6|71 đồ số 46 (Nhà Văn hoá 1.000 700 500
+6|263.7|Khu đấu giá, tái định cư
+6|270.9|An Sơn 1, xã An Bình)
+6|284.2|Khu dân cư mới thôn
+6|297.5|Ninh Nội, xã An Bình
+6|304.2|72 2.500 2.000 1.750
+6|310.9|(Khu đấu giá - tờ bản đồ
+6|324.2|số 64)
+6|337.5|Các tuyến đường khác
+6|350.8|73 chưa có tên trong bảng 360 290 260
+6|364.2|giá
+6|571.4|460 Bảng giá đất xã An Bình

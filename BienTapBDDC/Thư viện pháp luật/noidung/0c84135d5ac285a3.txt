@@ -1,0 +1,121 @@
+1|37.8|Phụ lục số 133
+1|45.4|BẢNG GIÁ ĐẤT Ở, ĐẤT THƯƠNG MẠI DỊCH VỤ, ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ VĨNH TƯỜNG
+1|52.8|(Kèm theo Nghị quyết số: 85 /NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|60.4|ĐVT: 1.000 đồng/m²
+1|68.1|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+1|72.1|STT Tên đường, phố
+1|76.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số tờ Số thửa Số tờ Số thửa
+1|86.4|Giáp ranh Trung tâm văn hoá huyện (cũ) Đỗ Hy Chiểu 15.000 5.800 4.100 11.400 2.700 2.000 8.600 2.100 1.500 14 442 21 504;303
+1|97.4|Từ Đỗ Hy Chiểu đến Quỹ tín dụng nhân dân TT Tứ Trưng (cũ) 20.000 5.800 4.100 11.700 2.100 1.800 8.800 1.600 1.400 21;22 471;968 22 507;556
+1|107.8|1 Nguyễn Văn Nhượng Quỹ tín dụng nhân dân TT Tứ Trưng ngõ 15 đường Nguyễn Văn Nhượng 25.000 5.800 4.100 13.200 1.900 1.800 9.900 1.400 1.400 22 537;557 22 664
+1|119.2|Từ ngõ 15 Đường Nguyễn Văn Nhượng đến Đường Nguyễn Tiến Sách 15.000 5.800 4.100 7.900 2.200 2.100 5.900 1.700 1.600 29 2;21 29 89;106
+1|130.1|Đường Nguyễn Tiến Sách Hết địa phận TT Tứ Trưng (cũ) 12.000 5.800 4.100 6.300 2.200 2.100 4.800 1.700 1.600 29 2;21 29 89;106
+1|140.6|2 Đỗ Hy Chiểu Thuộc địa phận xã Vĩnh Tường 8.200 2.900 2.200 3.600 2.000 1.900 2.700 1.500 1.500 21 504;471 21 367
+1|153.5|3 Nguyễn Tiến Sách Thuộc địa phận xã Vĩnh Tường 12.000 2.900 2.200 7.000 2.000 1.900 5.300 1.500 1.500 29 89;90 29 151
+1|167.0|4 Nguyễn Đình Toản Đường Hai Bà Trưng Chùa Phủ Cung- đường tỉnh 6.800 2.500 2.200 3.600 2.100 1.900 2.700 1.600 1.500 14 403;423 13 437
+1|177.9|5 Kim Thời Đăng Phố Nguyễn Đình Toản Đường Đỗ Hy Chiểu 6.800 2.500 2.200 3.000 2.100 1.900 2.200 1.600 1.500 13 247 21 362;537
+1|190.5|6 Đỗ Duy Viên Thuộc địa phận xã Vĩnh Tường 16.000 7.000 5.300 14 352;366 15 827;860
+1|204.2|Nguyễn Văn Nhượng Đặng Minh Trân 17.000 2.500 2.200 7.500 2.100 1.900 5.600 1.600 1.500 14 373 22 87
+1|214.6|7 Nguyễn Đình Cẩn Đặng Minh Trân Nguyễn Tiến Sách 7.000 2.500 2.200 3.100 2.100 1.900 2.300 1.600 1.500 22 109 23 245;257
+1|226.0|Nguyễn Tiến Sách Ngõ 23 đường Nguyễn Đình Cẩn 6.800 2.500 2.200 3.000 2.100 1.900 2.200 1.600 1.500 23 272;425 30 458;563
+1|236.9|8 Đặng Minh Trân Đường tỉnh 304 Nhà Văn Hóa đa năng 6.800 2.500 2.200 3.000 2.100 1.900 2.200 1.600 1.500 21;22 303;312 22 87;109
+1|247.9|9 Vũ Văn Lý Đường tỉnh 304 Nghĩa trang TT Tứ Trưng 18.000 7.900 5.900 6 76 1 363
+1|258.8|10 Đường Nguyễn Bá Dung 18.000 12.700 9.500 6 304 64 53;65
+1|269.7|11 Khu đất đấu giá QSD đất khu Sau Chùa, Lò Vàng 16.000 13.300 9.300
+1|280.6|Từ giáp địa phận xã Thượng Trưng Nguyễn Danh Triêm 20.000 10.000 7.000 15.300 6.200 4.300 11.400 4.600 3.200 6 2 50 1
+1|291.1|12 Lê Xoay Nguyễn Danh Triêm Đội Cấn (đi qua Nguyễn Tông Lỗi) 35.000 15.000 7.000 23.100 8.700 4.100 17.300 6.500 3.000 50 6 71 43;64
+1|302.5|Đội Cấn QL2C 35.000 15.000 28.700 9.900 21.600 7.500 71 77;96 77 1
+1|313.4|địa phận xã Vũ Di (cũ) Tôn Thất Tùng 30.000 15.000 7.000 17.100 8.600 4.000 12.800 6.400 3.000 30 1;3 54 12
+1|323.8|13 Đội Cấn (Quốc lộ 2C) Tôn Thất Tùng Lê Xoay 35.000 19.600 14.700 54 18;25 71 45
+1|335.2|Lê Xoay đến hết địa phận xã Vĩnh Tường 20.000 10.000 7.000 10.100 5.000 3.500 7.500 3.800 2.600 71 61;87 73 4
+1|346.2|14 Chu Văn An Đường tỉnh 304 gần kho bạc Hồ Vực Xanh 20.000 12.000 9.000 25 178 39 49
+1|357.1|15 Hồ Xuân Hương Đường tỉnh 304 gần khu vui chơi công viên Đường tỉnh 304 Trung tâm văn hóa huyện 20.000 10.000 7.000 12.000 6.000 5.100 9.000 4.500 4.200 39 41 50 6
+1|368.0|16 Nguyễn Danh Triêm Đường tỉnh 304 gần sân vận động Vĩnh Tường Trạm bơm Đồng Gạch 20.000 10.000 7.000 11.700 5.900 5.600 8.800 5.200 4.600 50 6 49 147
+1|378.9|17 Lãng Phương Hầu Nhà văn hóa Nhật Tân Trường mầm non Thị trấn Vĩnh Tường 17.000 10.000 7.000 10.000 5.900 5.600 7.500 5.200 4.600 49 85 61 74
+1|389.8|18 Nguyễn Tông Lỗi Ngã tư nhà văn hóa 19-5 Cầu Nhật Tân 17.000 10.000 7.000 10.000 5.900 5.600 7.500 5.200 4.600 61 183 70 142;135
+1|400.3|19 Đào Tấn Thuộc địa phận xã Vĩnh Tường 17.000 10.000 10.000 5.900 7.500 5.200 61 51 61 139
+1|411.2|20 Nguyễn Văn Chất Thuộc địa phận xã Vĩnh Tường 15.000 10.000 7.700 5.900 5.800 5.200 39 102;112 28 11
+1|422.6|21 Khuất Thị Vĩnh Phố Hồ Xuân Hương Phố Vũ Thị Lý 20.000 12.600 9.400 52 59 72 73
+1|433.6|22 Hoàng Minh Giám Phố Nguyễn Minh Khuê Phố Lê Văn Lương 20.000 8.800 6.600 53 205 54 44
+1|444.5|23 Tôn Thất Tùng Phố Nguyễn Minh Khuê Nghĩa địa thị trấn Tứ Trưng 15.000 10.000 6.600 6.300 5.000 4.700 41 102 64 19
+1|455.4|24 Nguyễn Minh Khuê Tổ dân phố Đội Cấn Đồng Làn Đá 15.000 10.000 7.000 6.600 6.300 5.600 5.000 4.700 4.600 53 47 41 136
+1|466.3|25 Nguyễn Văn Tú Tổ dân phố Đội Cấn Đồng Làn Đá 15.000 6.600 5.000 53 38 53 11
+1|476.8|26 Phan Bội Châu Thuộc địa phận xã Vĩnh Tường 20.000 15.000 8.800 6.600 6.600 5.000 53 124 41 130
+1|488.2|27 Lã Thời Trung Trường THCS Vĩnh Tường Khu dân cư sau phố Đội Cấn 15.000 6.600 5.000 53 124 41 130
+1|499.1|28 Kim Đồng Huyện đội Vĩnh Tường Khu dân cư sau phố Đội Cấn 15.000 6.600 5.000 62 49 62 114
+1|510.0|29 Nguyễn Đình Phương Phố Kim Đồng Phố Hoàng Văn Thụ 15.000 6.600 5.000 62 151 63 5
+1|520.9|30 Nguyễn Du Chợ thị trấn Vĩnh Tường Bệnh viện Đa Khoa Vĩnh Tường 20.000 8.800 6.600 71 14 54 77
+1|531.9|31 Nguyễn Bá Dung Đường tỉnh 304, đội quản lý thị trường Bệnh viện Đa Khoa Vĩnh Tường 18.000 7.900 5.900 72 49 54 68
+1|542.3|32 Lê Văn Lương 15.000 6.600 5.000 71 35 54 80
+1|565.4|573 Bảng giá đất xã Vĩnh Tường
+2|37.8|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+2|41.9|STT Tên đường, phố
+2|46.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số tờ Số thửa Số tờ Số thửa
+2|55.7|33 Hoàng Văn Thụ 15.000 10.000 7.000 6.600 6.300 5.600 5.000 4.700 4.600 39 90 64 34
+2|66.6|34 Đường Nguyễn Văn Nhượng thuộc địa phận TT Vĩnh Tường cũ 20.000 14.000 9.800 71 77 78 21
+2|77.5|35 Đường Nguyễn Thái Học thuộc địa phận TT Vĩnh Tường cũ 20.000 10.000 7.000 14.000 7.000 4.900 9.800 4.900 3.400 5 5 4 1
+2|88.5|Khu đất đấu giá QSD đất đồng Quán Bính, xã Tam Phúc Mặt giáp đường QL2 20.000 14.000 9.800
+2|93.9|36
+2|97.5|(khi chưa sáp nhập) Các ô còn lại đường < 9,5m 12.000 8.400 5.900
+2|110.3|37 Khu tái định cư cầu Vĩnh Thịnh 15.000 10.500 7.400
+2|121.2|38 Khu đất đấu giá QSD đất Cổng Thâu 15.000 10.500 7.400
+2|132.5|Đến tim đường rẽ vào UBND xã Tam Phúc (khi
+2|136.0|Từ giáp địa giới thị trấn Vĩnh Tường 15.000 4.400 2.000 6.600 1.900 1.600 5.000 1.500 1.200
+2|139.6|Đất thổ cư hai bên đường quốc lộ 2C: Thuộc địa phận xã chưa sáp nhập)
+2|144.4|39
+2|148.0|Tam Phúc (khi chưa sáp nhập) Từ tim đường rẽ vào UBND xã Tam Phúc (khi chưa sáp
+2|153.8|Đến hết địa phận xã Tam Phúc (khi chưa sáp nhập) 15.000 4.400 2.000 5.100 1.500 1.100 3.900 1.100 800
+2|157.4|nhập)
+2|167.7|40 Khu tái định cư QL2C xã Tam Phúc (cũ) 15.000 11.000 8.300
+2|178.6|41 Đường từ cầu Xuân Lai (xã Vũ Di) đi cầu Vĩnh Thịnh mới: Thuộc địa phận xã Tam Phúc (khi chưa sát nhập) 5.300 1.900 1.400 3.700 1.300 1.000 2.600 900 700
+2|189.5|42 Đường Tứ Trưng - Tam Phúc (khi chưa sáp nhập) - Tuân Chính - Thượng Trưng: Thuộc địa phận xã Tam Phúc (khi chưa sáp nhập) 4.000 1.500 1.400 2.300 1.300 1.100 1.800 900 800
+2|200.5|43 Khu đấu giá QSD đất Đồng nếp thôn Xuân Lai 15.000 10.500 7.400
+2|211.4|Giáp đường 36m trục trung tâm 30.000 21.000 14.700
+2|218.7|Khu đất đấu giá QSD đất tại huyện Vĩnh Tường và Khu đất
+2|222.3|44 đấu giá Bù Đê 2 (địa phận xã Vũ Di) Giáp đường QL2 cũ 30.000 21.000 14.700
+2|233.2|Các ô còn lại 20.000 14.000 9.800
+2|244.1|45 Khu đấu giá QSD đất Đồng Bờ Thông thôn Yên Trình; đồng Bãi thôn Yên Nhiên 10.000 7.000 4.900
+2|255.1|46 Khu đất đấu giá, đất dịch vụ, giãn dân Bù Đê, Bù Đê 1 10.000 7.000 4.900
+2|266.0|Giáp đường 36m trục trung tâm 30.000 21.000 14.700
+2|273.3|Khu đất đấu giá QSD đất huyện Vĩnh Tường (địa phận Vũ
+2|276.9|47 Di) Giáp đường QL2 cũ 30.000 21.000 14.700
+2|287.8|Các ô còn lại 20.000 14.000 9.800
+2|298.7|48 Đất hai bên đường quốc lộ 2C: Thuộc địa phận xã Vũ Di cũ 18.000 6.000 2.000 5.100 1.700 1.600 3.800 1.300 1.200
+2|309.7|49 Đường từ cầu Xuân Lai (xã Vũ Di) đi cầu Vĩnh Thịnh mới: Thuộc địa phận xã Vũ Di 5.300 1.900 1.400 3.700 1.300 1.000 2.600 900 700
+2|320.6|50 Vị trí ô đất A21 khu cửa chợ, Ngọc Động 15.000 10.500 7.400
+2|331.5|51 Vị trí ô đất số 946, tờ 28 thôn Tứ Kỳ 10.000 7.000 4.900
+2|342.4|52 Khu đất đấu giá QSD đất đồng Cây Quân, thôn Hà Trì 20.000 14.000 9.800
+2|353.4|53 Khu đất đấu giá QSD đất, giãn dân thôn Tứ Kỳ 7.000 4.900 3.400
+2|364.3|54 Khu đất đấu giá QSD đất, giãn dân thôn Ngọc Động 10.000 7.000 4.900
+2|375.2|55 Khu đất đấu giá QSD đất khu Bên Đồng, xã Vân Xuân (khi chưa sáp nhập) 30.000 21.000 14.700
+2|386.1|56 Khu đất dịch vụ, đất giãn dân, đất đấu giá xứ đồng Quán Am, xã Vân Xuân (khi chưa sáp nhập) 28.000 19.600 13.700
+2|399.4|57 Khu đất đấu giá QSD đất khu Bên Đồng, xã Vân Xuân (cũ) 30.000 21.000 14.700
+2|412.8|58 Đoạn từ nhà Thành Phê đi Yên Đồng (cũ) 30.000 12.000 3.000 21.000 14.700
+2|423.7|59 Đất cư hai bên đường quốc lộ 2C: Thuộc địa phận xã Bình Dương (cũ) (trừ khu dân cư Hóc Cá) 15.000 4.400 1.400 7.300 2.200 1.100 5.500 1.600 800
+2|434.6|Mặt đường Quốc lộ 2C mới 25.000 8.800 6.600
+2|445.6|60 Khu nhà ở xã Bình Dương (cũ) Mặt đường Quốc lộ 2C cũ 21.000 6.200 4.600
+2|456.5|Đường 13,5 m 18.000 10.600 7.900
+2|469.7|Giáp xã Vĩnh Sơn (khi chưa sáp nhập) Trường THCS Bình Dương 20.600 7.200 1.400 6.000 2.100 1.100 4.500 1.600 800
+2|473.0|Đường Thổ Tang - Vĩnh Sơn (khi chưa sáp nhập) - Bình
+2|480.1|61 Dương (khi chưa sáp nhập) - Vân Xuân (khi chưa sáp nhập): Trường THCS Bình Dương Hết địa phận thôn Yên Thịnh 22.000 7.200 1.500 6.500 2.100 1.200 4.800 1.600 900 14 680 13 22
+2|487.2|Thuộc địa phận xã Bình Dương (khi chưa sáp nhập)
+2|493.0|04 thửa đất giáp cầu Vân Xuân 35.000 10.300 7.700
+2|504.7|62 Đường Thổ Tang - Vĩnh Sơn - Bình Dương - Vân Xuân: Thuộc địa phận xã Vân Xuân (cũ) 35.000 17.000 3.000 7.700 3.700 2.400 5.800 2.800 1.800
+2|516.5|Đường QL 2C (cũ) 20.000 12.200 9.200 36 162 43 23
+2|521.9|63 Khu dân cư Hóc Cá (địa phận xã Bình Dương cũ)
+2|527.4|Đường 13.5m + Khu vực còn lại 12.000 6.600 5.000 36 162 43 23
+2|538.3|Các khu dân cư quy hoạch còn lại (trừ các vị trí đã có trong Đất hai bên đường >= 9,5m 8.000 2.900 2.200
+2|543.7|64
+2|547.3|Bảng giá) Đất hai bên đường < 9,5m 6.000 2.200 1.700 8 450 10 384
+2|565.4|574 Bảng giá đất xã Vĩnh Tường
+3|37.8|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+3|41.9|STT Tên đường, phố
+3|46.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số tờ Số thửa Số tờ Số thửa
+3|55.7|65 Cuối làng Nhật Tân (từ Nguyễn Danh Triệm) Hướng đi cầu Nhật Tân 10.000 7.000 4.900 9 233 15 281
+3|66.6|66 Đường đôi đoạn từ Nguyễn Văn Chất đến Nguyễn Minh Khuê 15.000 10.500 7.400
+3|79.9|67 Đường QL2C (giáp chùa Phù Lập) đi qua trạm bơm đến đường Tứ Trưng - Tam Phúc (khi chưa sáp nhập) - Tuân Chính - Thượng Trưng: Thuộc địa phận xã Tam Phúc (cũ) 4.000 2.800 2.000 18 424 11 147;214
+3|93.0|68 Đường trục xã Từ đường liên huyện (cũ) đến hết Chùa Thiên Phúc 8.000 4.000 3.000 5.600 2.800 2.100 3.900 2.000 1.500 18 434 11 184
+3|104.0|69 Đường trục xã từ đường liên huyện (cũ) đến hết nhà ông Huê 7.200 3.500 1.400 5.000 2.500 1.000 3.500 1.800 700
+3|114.9|70 Khu đất đấu giá QSĐ đất xứ đồng Đầu Kho, thôn Nhật Tân 20.000 14.000 9.800
+3|125.8|71 Khu đất đấu giá QSĐ đất xứ đồng Đồng Sau, thôn Yên Cát 20.000 14.000 9.800 8 554 13;13 839;408
+3|565.4|575 Bảng giá đất xã Vĩnh Tường

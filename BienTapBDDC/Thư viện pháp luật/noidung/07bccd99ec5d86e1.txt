@@ -1,0 +1,96 @@
+1|31.9|Phụ lục số 19
+1|47.1|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ PHÚ MỸ
+1|62.6|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|77.1|ĐVT: 1.000 đồng/m²
+1|98.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch Giá đất cơ sở sản xuất PNN
+1|105.0|STT Tên đường, phố
+1|112.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|125.6|Giáp địa giới hành chính
+1|132.1|1 Nghĩa trang liệt sỹ Lệ Mỹ 4.300 2.400 1.700 1.700 1.000 700 1.300 700 500
+1|138.6|xã Dân Chủ
+1|145.0|Đường Chiến thắng sông
+1|152.0|2 Nghĩa trang liệt sỹ Lệ Mỹ Cống Bưởi 5.800 3.200 2.300 2.300 1.300 900 1.700 1.000 700
+1|158.0|Lô (ĐT 323)
+1|165.6|Giáp địa giới hành chính
+1|172.0|3 Cống Bưởi 2.500 1.400 1.000 1.000 600 400 800 400 300
+1|178.5|xã Chân Mộng
+1|192.2|Giáp địa giới hành chính
+1|198.7|4 Đường tỉnh 323D Ngã ba Lò Vôi 4.300 2.400 1.700 1.700 1.000 700 1.300 700 500
+1|205.2|xã Dân Chủ
+1|218.9|Giáp địa giới hành chính
+1|225.4|5 Cầu Liên Hoa 4.300 2.400 1.700 1.700 1.000 700 1.300 700 500
+1|231.8|xã Trạm Thản
+1|245.3|6 Giáp cầu Liên Hoa Ngã 4 đường Âu Cơ 5.800 3.200 2.300 2.300 1.300 900 1.700 1.000 700
+1|264.8|Đường tỉnh 323E Trường mầm non cũ xã Lệ
+1|272.0|7 Ngã 4 đường Âu Cơ 4.300 2.400 1.700 1.700 1.000 700 1.300 700 500
+1|278.5|Mỹ (Nhà văn hoá khu 2)
+1|298.9|Trường mầm non cũ xã Lệ Ngã ba Gốc gạo (đường
+1|305.4|8 5.800 3.200 2.300 2.300 1.300 900 1.700 1.000 700
+1|311.9|Mỹ tỉnh lộ 323)
+1|325.6|Cổng UBND xã Phú Mỹ
+1|332.1|9 Giáp xã Chân Mộng 2.000 1.000 800 800 500 300 600 500 300
+1|338.5|(Liên Hoa cũ)
+1|352.2|Cổng UBND xã Phú Mỹ Đường tỉnh 323E (đoạn
+1|358.7|10 4.300 2.400 1.700 1.700 1.000 700 1.300 700 500
+1|365.2|(Liên Hoa cũ) khu 5 rẽ chợ Cầu)
+1|374.8|Đường tỉnh 323G
+1|382.1|Đường tỉnh 323E (đoạn
+1|388.6|11 Cầu Yên 4.300 2.400 1.700 1.700 1.000 700 1.300 700 500
+1|395.1|khu 5 rẽ chợ Cầu)
+1|412.0|Giáp địa giới hành chính
+1|418.5|12 Cầu Yên 2.000 1.000 800 800 500 300 600 500 300
+1|425.0|xã Trạm Thản
+1|441.6|Giáp địa giới hành chính Giáp địa giới hành chính
+1|448.1|13 Đường Âu Cơ 4.000 2.200 1.500 1.500 1.000 700 1.300 700 500
+1|454.6|xã Chân Mộng xã Trạm Thản
+1|476.8|Đường trục xã (Huyện lộ
+1|483.3|14 Giáp xã Trạm Thản Giáp đường tỉnh 323 2.500 1.400 1.000 1.000 600 400 800 400 300
+1|489.8|P1)
+1|508.8|Ngã Ba nhà Thờ Làng Đường Chiến thắng sông
+1|515.3|15 1.800 1.000 700 700 400 280 540 300 220
+1|521.8|Lang đi Khu 7 Lô
+1|530.6|Đường trục xã
+1|537.9|Đường rẽ đi xã Tiên Phú, Hết địa phận xã Phú Mỹ
+1|544.4|16 1.400 770 560 560 310 220 420 230 170
+1|550.9|khu 8 (giáp xã Tiên Phú)
+1|571.7|137 Bảng giá đất xã Phú Mỹ
+2|30.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch Giá đất cơ sở sản xuất PNN
+2|37.7|STT Tên đường, phố
+2|44.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|58.4|Hộ nhà ông Hoàn, giáp
+2|64.9|17 Hộ nhà ông Luân khu 8 1.400 770 560 560 310 220 420 230 170
+2|71.3|đường 323G
+2|84.8|18 Ngã 3 Dậm Dài Giáp TL 323E 2.500 1.400 1.000 1.000 550 400 750 410 300
+2|98.4|Ngã 4 đường Âu Cơ đi
+2|104.8|19 Nhà ông Hạnh khu 4 1.300 720 520 520 290 210 390 220 150
+2|111.0|Đường trục xã Khu 1, Khu 2
+2|125.0|Ngã 4 đường Âu Cơ đi Hết địa phận xã (giáp xã
+2|131.5|20 1.300 720 520 520 290 210 390 220 150
+2|138.0|Khu 1, Khu 2 Phú Mỹ cũ)
+2|151.6|Giáp đường 323 đi qua
+2|158.1|21 Ngã tư cây găng 1.300 720 520 520 290 210 390 220 150
+2|164.6|trường THCS xã Phú Mỹ
+2|178.3|Đường liên thôn, liên xã
+2|184.8|22 1.100 610 440 440 240 180 330 180 130
+2|191.3|còn lại
+2|204.8|Khu tái định cư, khu
+2|211.2|*
+2|217.8|đấu giá
+2|231.8|Tuyến đường thuộc khu tái định cư khu 3 (xã Liên
+2|238.8|23 1.100 500 400
+2|244.8|Hoa cũ)
+2|264.2|Tuyến đường thuộc khu tái định cư khu 4, 5 (Bờ Đầm,
+2|271.2|24 3.200 1.400 1.000
+2|277.2|xã Liên Hoa cũ)
+2|280.7|Tuyến đường thuộc khu
+2|293.6|tái định cư, khu đấu giá
+2|299.4|Tuyến đường thuộc khu đấu giá Bờ Chùa, khu 5 (Lệ
+2|306.4|25 1.800 800 600
+2|312.4|Mỹ cũ)
+2|330.7|Tuyến đường thuộc khu tái định cư khu 3 (mới bổ
+2|337.7|26 1.100 500 400
+2|343.7|sung, xã Liên Hoa cũ)
+2|358.6|Các tuyến đường khác
+2|371.5|27 chưa có tên trong bảng 800 320 240
+2|384.5|giá
+2|571.7|138 Bảng giá đất xã Phú Mỹ

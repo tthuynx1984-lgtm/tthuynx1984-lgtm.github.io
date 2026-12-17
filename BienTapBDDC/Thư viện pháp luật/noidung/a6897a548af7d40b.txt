@@ -1,0 +1,90 @@
+1|31.7|Phụ lục số 86
+1|46.6|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ TIỀN PHONG
+1|61.7|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|76.1|ĐVT: 1.000 đồng/m²
+1|94.0|Đoạn đường Giá đất ở Giá đất thương mại, dịch Giá đất cơ sở sản xuất PNN
+1|100.3|STT Tên đường, phố
+1|107.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|119.6|Cuối đất nhà ông Đinh
+1|126.1|1 Giáp xã Đà Bắc 1.700 1.400 1.200 560 470 380 470 380 280
+1|132.6|Công Thái xóm Vầy Ang
+1|145.6|Cuối đất nhà ông Đinh Đất nhà ông Bàn Xuân
+1|152.1|2 1.700 1.400 1.200 560 470 380 470 380 280
+1|158.6|Công Thái xóm Vầy Ang Thu Xóm Dướng
+1|171.7|Đất nhà ông Bàn Xuân Hết đất nhà ông Bàn Văn
+1|178.2|3 1.700 1.400 1.200 560 470 380 470 380 280
+1|184.6|Thu Xóm Dướng Liêu Xóm Dướng
+1|197.8|Hết đất nhà ông Bàn Văn Đất nhà ông Bàn Văn
+1|204.2|4 1.700 1.400 1.200 560 470 380 470 380 280
+1|210.7|Liêu Xóm Dướng Hoàn Xóm Thín
+1|223.8|Đất nhà ông Bàn Văn Đất nhà ông Đặng Văn Hải
+1|230.3|5 1.700 1.400 1.200 560 470 380 470 380 280
+1|236.8|Hoàn Xóm Thín Xóm Thín
+1|249.8|Hết đất nhà ông Đặng Văn Đất nhà ông Đặng Văn
+1|256.3|6 1.700 1.400 1.200 560 470 380 470 380 280
+1|262.8|Hải Xóm Thín Quang xóm Mó Nẻ
+1|275.9|Đất nhà ông Đặng Văn Ngã ba đường xóm Mó Nè
+1|281.9|7 Đường ĐH 33 1.700 1.400 1.200 560 470 380 470 380 280
+1|288.8|Quang xóm Mó Nẻ đi xóm Săng Bờ
+1|301.9|Ngã ba đường xóm Mó Nè Đất nhà ông Xa Văn Thức
+1|308.4|8 1.700 1.400 1.200 560 470 380 470 380 280
+1|314.9|đi xóm Săng Bờ (Xóm Nà Mát)
+1|328.0|Đất nhà ông Xa Văn Thức Hết đất nhà ông Bùi Văn
+1|334.5|9 2.000 1.700 1.400 660 560 470 560 480 400
+1|340.9|(Xóm Nà Mát) tính (Khu Đá Bia)
+1|354.0|Hết đất nhà ông Bùi Văn
+1|360.5|10 Hết Khu Ngáu 1.700 1.400 1.200 560 470 380 470 380 280
+1|367.0|tính (Khu Đá Bia)
+1|380.1|Ngã ba đường rẽ vào xóm
+1|386.5|11 Ngã ba Cắng 2.000 1.700 1.400 660 560 470 560 480 400
+1|393.0|Đức Phong
+1|406.1|Nhà ông Quách Công Chí
+1|412.6|12 Ngã ba Cắng 1.700 1.400 1.200 560 470 380 470 380 280
+1|419.1|(Xóm Túp)
+1|432.2|Nhà ông Quách Công Chí Hết đất Nhà ông Xa Văn
+1|438.6|13 2.000 1.700 1.400 660 560 470 560 480 400
+1|445.1|(Xóm Túp) Quý (Xóm Đoàn Kết)
+1|461.6|Hết cụm dân cư Trà (xóm
+1|468.0|14 Đường nối từ ĐH 33 1.700 1.400 1.200 560 470 380 470 380 280
+1|474.5|Vầy Ang)
+1|494.3|Hết cụm dân cư Bưa Bạ
+1|500.3|15 Đường trục xã Đường nối từ ĐH 33 1.700 1.400 1.200 560 470 380 470 380 280
+1|507.3|(xóm Vầy Ang)
+1|527.1|Hết trung tâm UBND xã
+1|533.6|16 Đường nối từ ĐH 33 1.700 1.400 1.200 560 470 380 470 380 280
+1|540.1|Tiền Phong (Xóm Dướng)
+1|571.7|377 Bảng giá đất xã Tiền Phong
+2|30.5|Đoạn đường Giá đất ở Giá đất thương mại, dịch Giá đất cơ sở sản xuất PNN
+2|36.8|STT Tên đường, phố
+2|43.6|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|58.9|Hết xóm Tham (giáp bờ
+2|65.3|17 Ngã ba Xóm Thín 1.700 1.400 1.200 560 470 380 470 380 280
+2|71.8|sông)
+2|87.6|Hết đất nhà ông Đinh Văn
+2|94.0|18 Đường nối từ ĐH 33 2.000 1.700 1.400 660 560 470 560 480 400
+2|100.5|Hoàn xóm Phiếu
+2|120.1|19 Đường nối từ ĐH 33 Nghĩa địa xóm Đức Phong 2.000 1.700 1.400 660 560 470 560 480 400
+2|123.4|Đường trục xã
+2|139.6|20 Đường nối từ ĐH 33 Ngã ba Cắng 2.000 1.700 1.400 660 560 470 560 480 400
+2|152.6|Nhà ông Đinh Công Thi Hết địa giới xã Tiền Phong
+2|159.1|21 2.000 1.700 1.400 660 560 470 560 480 400
+2|165.6|(xóm Túp) cũ
+2|178.6|Hết địa giới xã Tiền Phong Hết khu Trạch xóm Sang
+2|185.1|22 1.700 1.400 1.200 560 470 380 470 380 280
+2|191.6|cũ Bờ
+2|204.7|Đường nối từ ĐH 33,
+2|217.7|Qua địa phận xóm Thín
+2|224.2|23 1.700 1.400 1.200 560 470 380 470 380 280
+2|230.6|đến hết địa phận xóm
+2|243.6|Lau Bai (giáp bờ sông)
+2|256.7|Đoạn đường bê tông Nội
+2|263.2|24 1.700 1.400 1.200 560 470 380 470 380 280
+2|269.6|xóm Cò Xa
+2|282.7|25 Tái định cư Lau Bai 1.700 560 470
+2|295.7|Khu tái định cư xóm
+2|302.2|26 1.700 560 470
+2|308.7|Túp
+2|321.7|Các tuyến đường khác
+2|334.7|27 chưa có tên trong bảng 250 190 140
+2|347.7|giá
+2|571.7|378 Bảng giá đất xã Tiền Phong

@@ -1,0 +1,518 @@
+1|74.0|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|89.0|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|119.6|Số: 121/2025/QĐ-UBND Phú Thọ, ngày 09 tháng 12 năm 2025
+1|155.8|QUYẾT ĐỊNH
+1|172.0|Quy định tiêu chuẩn, định mức sử dụng vật tư, trang thiết bị chuyên dùng
+1|188.1|phòng, chống thiên tai của các cơ quan, tổ chức trên địa bàn tỉnh Phú Thọ
+1|241.3|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15
+1|264.2|Căn cứ Luật ban hành văn bản quy phạm pháp luật số 64/2025/QH15
+1|284.2|được sửa đổi, bổ sung bởi Luật số 87/2025/QH15;
+1|307.3|Căn cứ Luật Phòng chống thiên tai số 33/2013/QH13 được sửa đổi, bổ
+1|327.2|sung bởi Luật số 60/2020/QH14;
+1|350.2|Căn cứ Luật Quản lý, sử dụng tài sản công số 15/2017/QH14;
+1|373.3|Căn cứ Nghị định số 186/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của
+1|393.2|Chính phủ quy định chi tiết một số điều của Luật Quản lý, sử dụng tài sản công;
+1|416.2|Căn cứ Quyết định số 15/2025/QĐ-TTg ngày 14 tháng 6 năm 2025 của
+1|436.3|Thủ tướng Chính phủ quy định tiêu chuẩn, định mức sử dụng máy móc, thiết bị;
+1|459.2|Căn cứ Quyết định số 20/2021/QĐ-TTg ngày 03 tháng 6 năm 2021 của
+1|479.3|Thủ tướng Chính phủ ban hành Danh mục và quy định việc quản lý, sử dụng vật
+1|499.3|tư, phương tiện, trang thiết bị chuyên dùng phòng, chống thiên tai;
+1|522.2|Căn cứ kết quả Phiên họp UBND tỉnh chuyên đề (lần 8) về xây dựng văn
+1|542.3|bản quy phạm pháp luật;
+1|565.3|Theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường tại Tờ trình
+1|585.2|số 962/TTr-SNNMT ngày 04 tháng 12 năm 2025 (được Sở Tư pháp thẩm định
+1|605.3|tại Báo cáo số 2062/BC-STP ngày 18 tháng 11 năm 2025);
+1|628.3|Uỷ ban nhân dân tỉnh ban hành Quyết định quy định tiêu chuẩn, định
+1|648.3|mức sử dụng vật tư, trang thiết bị chuyên dùng phòng, chống thiên tai của các
+1|668.3|cơ quan, tổ chức trên địa bàn tỉnh Phú Thọ.
+1|691.3|Điều 1. Phạm vi điều chỉnh
+1|714.3|Quyết định này quy định tiêu chuẩn, định mức sử dụng vật tư, trang thiết
+1|734.3|bị chuyên dùng phòng, chống thiên tai của các cơ quan, tổ chức thuộc phạm vi
+1|754.3|quản lý trên địa bàn tỉnh Phú Thọ, theo điểm a khoản 1 Điều 6 Quyết định số
+2|77.0|20/2021/QĐ-TTg ngày 03 tháng 6 năm 2021 của Thủ tướng Chính phủ ban
+2|97.0|hành Danh mục và quy định việc quản lý, sử dụng vật tư, phương tiện, trang
+2|116.9|thiết bị chuyên dùng phòng, chống thiên tai.
+2|140.0|Điều 2. Đối tượng áp dụng
+2|163.0|Quyết định này áp dụng đối với cơ quan, tổ chức, đơn vị, cá nhân có liên
+2|182.9|quan đến việc quản lý, sử dụng vật tư, trang thiết bị chuyên dùng phòng, chống
+2|203.0|thiên tai trên địa bàn tỉnh Phú Thọ.
+2|226.0|Điều 3. Tiêu chuẩn, định mức sử dụng vật tư, trang thiết bị chuyên
+2|245.9|dùng phòng, chống thiên tai
+2|269.0|1. Tiêu chuẩn, định mức sử dụng vật tư, trang thiết bị chuyên dùng
+2|289.0|phòng, chống thiên tai tại các cơ quan, tổ chức, đơn vị được quy định cụ thể tại
+2|309.0|Phụ lục kèm theo Quyết định này.
+2|332.0|2. Trường hợp tình hình thực tế cấp bách khi có tình huống thiên tai xảy ra
+2|352.0|mà tiêu chuẩn, định mức sử dụng vật tư, phương tiện, trang thiết bị chuyên dùng
+2|372.0|phòng, chống thiên tai quy định tại Khoản 1 Điều này không đảm bảo để thực hiện
+2|392.0|nhiệm vụ phòng, chống thiên tai thì cơ quan, tổ chức, đơn vị kịp thời báo cáo Ban
+2|412.0|Chỉ huy Phòng thủ dân sự tỉnh trình Chủ tịch Ủy ban nhân dân tỉnh xem xét, quyết
+2|432.0|định.
+2|455.0|Điều 4. Nguồn hình thành vật tư, trang thiết bị chuyên dùng phòng,
+2|475.1|chống thiên tai
+2|498.0|Nguồn hình thành vật tư, trang thiết bị chuyên dùng phòng, chống thiên
+2|518.0|tai từ ngân sách nhà nước và các nguồn hợp pháp khác theo quy định của pháp
+2|538.1|luật.
+2|561.0|Điều 5. Trách nhiệm của các cơ quan, tổ chức
+2|584.0|1. Các cơ quan, tổ chức và Uỷ ban nhân dân các phường, xã:
+2|607.1|a) Tổ chức xây dựng kế hoạch mua sắm tài sản là vật tư, trang thiết bị
+2|627.0|chuyên dùng phòng, chống thiên tai theo tiêu chuẩn, định mức được ban hành
+2|647.1|tại Quyết định này theo quy định của pháp luật.
+2|670.1|b) Ban hành quy chế quản lý, sử dụng các vật tư, trang thiết bị chuyên
+2|690.0|dùng phòng, chống thiên tai theo quy định của pháp luật.
+2|713.1|c) Tổ chức bảo quản, sửa chữa và thường xuyên kiểm tra, theo dõi hiện
+2|733.1|trạng vật tư, trang thiết bị chuyên dùng phòng, chống thiên tai được giao.
+3|77.0|d) Hàng năm, trước ngày 31 tháng 12, tổng hợp báo cáo hiện trạng vật tư,
+3|97.0|trang thiết bị chuyên dùng phòng, chống thiên tai gửi báo cáo về Sở Nông
+3|116.9|nghiệp và Môi trường (Cơ quan giúp việc, thực hiện nhiệm vụ tham mưu cho
+3|137.0|Ban Chỉ huy phòng thủ dân sự tỉnh về công tác phòng, chống thiên tai) qua Chi
+3|157.0|cục Thủy lợi và Tài nguyên nước để tổng hợp.
+3|179.9|đ) Đề xuất cơ quan được phân công nhiệm vụ về công tác phòng, chống
+3|200.0|thiên tai điều chỉnh, bổ sung tiêu chuẩn, định mức, danh mục vật tư, trang thiết
+3|220.0|bị chuyên dùng phòng, chống thiên tai cho phù hợp với tình hình thực tế của cơ
+3|239.9|quan, đơn vị.
+3|263.0|2. Trách nhiệm của Sở Nông nghiệp và Môi trường:
+3|286.0|a) Kiểm tra, giám sát việc thực hiện quy định về tiêu chuẩn, định mức, quản
+3|306.0|lý, sử dụng vật tư, trang thiết bị chuyên dùng được quy định tại Quyết định này.
+3|329.0|b) Tổng hợp hiện trạng vật tư, trang thiết bị chuyên dùng phòng, chống
+3|349.0|thiên tai của các cơ quan, tổ chức, đơn vị để phục vụ công tác chỉ đạo điều hành
+3|369.0|phòng, chống thiên tai, báo cáo Ban Chỉ huy Phòng thủ dân sự tỉnh và Ban Chỉ
+3|389.0|đạo phòng thủ dân sự quốc gia theo quy định.
+3|412.0|c) Tổng hợp đề xuất của các cơ quan, đơn vị, Uỷ ban nhân dân các
+3|432.0|phường, xã trình Ủy ban nhân dân tỉnh xem xét, điều chỉnh tiêu chuẩn, định
+3|452.0|mức vật tư, trang thiết bị chuyên dùng phòng, chống thiên tai.
+3|475.1|d) Tham mưu Ban Chỉ huy Phòng thủ dân sự tỉnh trình Chủ tịch Ủy ban
+3|495.0|nhân dân tỉnh chỉ đạo, điều hành huy động các vật tư, trang thiết bị chuyên dùng
+3|515.0|phòng, chống thiên tai phù hợp với các tình huống thiên tai.
+3|538.1|đ) Tổng hợp đề xuất của các cơ quan, đơn vị, Uỷ ban nhân dân các
+3|558.0|phường, xã tham mưu Ủy ban nhân dân tỉnh báo cáo Bộ Nông nghiệp và Môi
+3|578.0|trường báo cáo Thủ tướng Chính phủ quyết định điều chỉnh, bổ sung danh mục
+3|598.1|vật tư, trang thiết bị chuyên dùng phòng, chống thiên tai.
+3|621.0|3. Trách nhiệm của Sở Tài chính
+3|644.1|Căn cứ tiêu chuẩn, định mức vật tư, trang thiết bị chuyên dùng phòng,
+3|664.1|chống thiên tai được ban hành kèm theo Quyết định này và khả năng cân đối
+3|684.0|ngân sách địa phương và các nguồn vốn hợp pháp khác, tham mưu Ủy ban nhân
+3|704.1|dân tỉnh bố trí dự toán ngân sách để trang bị vật tư, trang thiết bị chuyên dùng
+3|724.1|phòng, chống thiên tai cho các cơ quan, tổ chức trên địa bàn tỉnh. Hướng dẫn
+4|77.0|các cơ quan, tổ chức, đơn vị hạch toán, quyết toán kinh phí mua sắm trang bị
+4|97.0|vật tư, trang thiết bị chuyên dùng phòng, chống thiên tai.
+4|119.9|Điều 6. Hiệu lực thi hành
+4|143.0|1. Quyết định này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2026.
+4|166.0|2. Quyết định này bãi bỏ Quyết định số 45/2023/QĐ-UBND ngày
+4|185.9|30/11/2023 của Uỷ ban nhân dân tỉnh Vĩnh Phúc (cũ) Ban hành tiêu chuẩn, định
+4|206.0|mức sử dụng vật tư, trang thiết bị chuyên dùng phòng, chống thiên tai cho các
+4|226.0|cơ quan, tổ chức trên địa bàn tỉnh Vĩnh Phúc.
+4|248.9|3. Chánh Văn phòng Ủy ban nhân dân tỉnh; Thủ trưởng các Sở, ban,
+4|269.0|ngành của tỉnh; Chủ tịch Ủy ban nhân dân các phường, xã và các cơ quan, tổ
+4|289.0|chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.
+4|332.0|TM. ỦY BAN NHÂN DÂN
+4|347.0|KT. CHỦ TỊCH
+4|361.9|PHÓ CHỦ TỊCH
+4|391.8|Đinh Công Sứ
+5|74.0|PHỤ LỤC
+5|90.1|TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG VẬT TƯ,
+5|106.1|TRANG THIẾT BỊ CHUYÊN DÙNG PHÒNG, CHỐNG THIÊN TAI
+5|128.0|(Kèm theo Quyết định số 121/2025/QĐ-UBND)
+5|144.9|Tên vật tư, trang thiết Đơn
+5|152.3|Áp dụng cho cơ quan, đơn Số
+5|159.8|STT bị chuyên dùng phòng, vị Ghi chú
+5|167.3|vị lượng
+5|174.8|chống thiên tai tính
+5|190.3|A TRANG THIẾT BỊ
+5|205.3|I GIÁM SÁT, PHÂN TÍCH TÌNH HUỐNG THIÊN TAI
+5|220.7|Văn phòng Ban chỉ huy
+5|228.2|Bộ 1
+5|235.7|Phòng thủ dân sự tỉnh
+5|251.1|Chi cục Thủy lợi và Tài
+5|266.1|nguyên nước (cơ quan tham
+5|281.1|mưu giúp việc cho Sở Nông
+5|288.6|Thiết bị di động theo dõi
+5|296.0|nghiệp và Môi trường thực Bộ 1
+5|303.4|1 diễn biến, phân tích
+5|311.0|hiện nhiệm vụ của Ban chỉ
+5|318.4|thiên tai
+5|325.9|huy phòng thủ dân sự về công
+5|340.9|tác Phòng, chống thiên tai)
+5|356.4|Mỗi
+5|363.8|Ban chỉ huy phòng thủ dân sự
+5|371.2|Bộ 148 phường,
+5|378.7|các phường, xã
+5|386.2|xã 01 bộ
+5|401.7|Theo
+5|409.2|Ban chỉ huy phòng thủ dân sự
+5|416.6|Thiết bị cảnh báo sớm lũ tình
+5|424.0|2 các phường, xã có nguy cơ lũ Bộ
+5|431.6|quét, sạt lở đất hình
+5|439.1|quét, sạt lở đất cao
+5|446.5|thực tế
+5|463.9|Văn phòng Ban chỉ huy
+5|471.3|Bộ 1
+5|475.8|Thiết bị đo địa hình khu Phòng thủ dân sự tỉnh
+5|490.8|3 vực bị thiên tai tự động
+5|500.4|Chi cục Thủy lợi và Tài
+5|505.7|tạo mô hình 3D Bộ 1
+5|515.3|nguyên nước
+5|534.9|Văn phòng Ban chỉ huy
+5|542.5|Bộ 2
+5|549.9|Phòng thủ dân sự tỉnh
+5|565.4|Chi cục Thủy lợi và Tài
+5|572.9|Bộ 2
+5|577.7|Thiết bị đo độ sâu khu nguyên nước
+5|585.1|4
+5|592.7|vực xảy ra lũ, ngập lụt
+5|600.6|Mỗi
+5|608.0|Ban chỉ huy phòng thủ dân sự
+5|615.6|Bộ 148 phường,
+5|623.1|các phường, xã
+5|630.5|xã 01 bộ
+5|650.8|Văn phòng Ban chỉ huy
+5|658.3|Bộ 1
+5|665.8|Phòng thủ dân sự tỉnh
+5|681.3|Chi cục Thủy lợi và Tài
+5|688.7|Thiết bị xác định khoảng Bộ 1
+5|696.1|5 nguyên nước
+5|703.6|cách
+5|711.6|Mỗi
+5|719.1|Ban chỉ huy phòng thủ dân sự
+5|726.5|Bộ 148 phường,
+5|734.1|các phường, xã
+5|741.5|xã 01 bộ
+6|74.1|Văn phòng Ban chỉ huy
+6|81.5|Thiết bị thí nghiệm, mô Bộ 1
+6|89.1|Phòng thủ dân sự tỉnh
+6|96.8|6 phỏng các tình huống
+6|104.5|Chi cục Thủy lợi và Tài
+6|111.8|thiên tai Bộ 1
+6|119.5|nguyên nước
+6|134.9|Trạm đo mưa, mực
+6|149.8|nước, lưu lượng, gió,
+6|157.4|7
+6|164.8|nhiệt độ (cố định và di
+6|179.8|động)
+6|195.2|Mỗi
+6|202.7|Ban chỉ huy phòng thủ dân sự
+6|210.2|7.1 Trạm đo mưa Trạm 148 phường,
+6|217.6|các phường, xã
+6|225.1|xã 01 trạm
+6|240.5|Mỗi
+6|248.0|Trạm đo mực nước, lưu Ban chỉ huy phòng thủ dân sự
+6|255.6|7.2 Trạm 148 phường,
+6|263.0|lượng các phường, xã
+6|270.4|xã 01 trạm
+6|285.9|Mỗi
+6|293.4|Ban chỉ huy phòng thủ dân sự
+6|300.9|7.3 Trạm đo gió, nhiệt độ Trạm 148 phường,
+6|308.4|các phường, xã
+6|315.8|xã 01 trạm
+6|331.3|Mỗi
+6|338.7|Trạm cảnh báo dông, Ban chỉ huy phòng thủ dân sự
+6|346.2|8 Trạm 148 phường,
+6|353.7|lốc, sét các phường, xã
+6|361.2|xã 01 trạm
+6|377.0|II PHỤC VỤ CHỈ ĐẠO ĐIỀU HÀNH TẠI CƠ QUAN, ĐƠN VỊ
+6|392.1|Văn phòng Ban chỉ huy
+6|399.6|Bộ 1
+6|407.0|Thiết bị truyền hình trực Phòng thủ dân sự tỉnh
+6|422.5|tuyến, truyền hình, âm Chi cục Thủy lợi và Tài
+6|429.9|Bộ 1
+6|437.4|1 thanh phục vụ chỉ đạo, nguyên nước
+6|452.4|chỉ huy phòng, chống Mỗi
+6|460.3|Ban chỉ huy phòng thủ dân sự
+6|467.4|thiên tai Bộ 148 phường,
+6|475.3|các phường, xã
+6|482.7|xã 01 bộ
+6|498.2|Văn phòng Ban chỉ huy
+6|505.7|Bộ 1
+6|513.2|Phòng thủ dân sự tỉnh
+6|521.1|Thiết bị nguồn, lưu điện
+6|528.6|Chi cục Thủy lợi và Tài
+6|536.1|đảm bảo nguồn điện Bộ 1
+6|543.6|2 nguyên nước
+6|551.0|phục vụ chỉ đạo, chỉ huy
+6|559.1|Mỗi
+6|566.0|phòng, chống thiên tai Ban chỉ huy phòng thủ dân sự
+6|573.9|Bộ 148 phường,
+6|581.5|các phường, xã
+6|588.9|xã 01 bộ
+6|604.4|Văn phòng Ban chỉ huy
+6|611.9|Cái 1
+6|619.3|Phòng thủ dân sự tỉnh
+6|627.4|Máy phát điện công suất
+6|634.8|Chi cục Thủy lợi và Tài
+6|642.3|lớn duy trì nguồn điện Cái 1
+6|649.7|3 nguyên nước
+6|657.3|phục vụ chỉ đạo, chỉ huy
+6|665.2|Mỗi
+6|672.1|phòng, chống thiên tai Ban chỉ huy phòng thủ dân sự
+6|680.2|Cái 148 phường,
+6|687.6|các phường, xã
+6|695.1|xã 01 bộ
+6|710.5|Văn phòng Ban chỉ huy
+6|718.0|Máy chủ phục vụ lưu trữ Cái 1
+6|725.5|Phòng thủ dân sự tỉnh
+6|733.2|4 thông tin phòng, chống
+6|740.9|Chi cục Thủy lợi và Tài
+6|748.2|thiên tai Cái 1
+6|755.9|nguyên nước
+7|74.1|Văn phòng Ban chỉ huy
+7|81.5|Cái 1
+7|89.1|Phòng thủ dân sự tỉnh
+7|97.0|Máy tính để bàn cấu
+7|104.5|Chi cục Thủy lợi và Tài
+7|112.0|hình cao để cài đặt các Cái 1
+7|119.5|5 nguyên nước
+7|126.9|phần mềm chuyên dùng
+7|134.9|Mỗi
+7|141.9|phòng, chống thiên tai Ban chỉ huy phòng thủ dân sự
+7|149.8|Cái 148 phường,
+7|157.4|các phường, xã
+7|164.8|xã 01 bộ
+7|188.9|Văn phòng Ban chỉ huy
+7|196.4|Cái 1
+7|203.8|Phòng thủ dân sự tỉnh
+7|219.9|Máy tính xách tay cấu
+7|234.9|hình cao để cài đặt các Chi cục Thủy lợi và Tài
+7|242.3|6 Cái 1
+7|249.8|phần mềm chuyên dùng nguyên nước
+7|264.8|phòng, chống thiên tai
+7|274.6|Mỗi
+7|282.1|Ban chỉ huy phòng thủ dân sự
+7|289.5|Cái 148 phường,
+7|297.0|các phường, xã
+7|304.5|xã 01 bộ
+7|329.8|Văn phòng Ban chỉ huy
+7|337.4|Chiếc 1
+7|344.8|Phòng thủ dân sự tỉnh
+7|360.3|Điện thoại vệ tinh phục
+7|370.3|Chi cục Thủy lợi và Tài
+7|375.2|vụ liên lạc khẩn cấp Chiếc 1
+7|382.6|7 nguyên nước
+7|390.2|trong tình huống thiên
+7|400.6|Mỗi
+7|405.1|tai
+7|415.5|Ban chỉ huy phòng thủ dân sự phường,
+7|423.1|Chiếc 148
+7|430.5|các phường, xã xã 01
+7|445.5|chiếc
+7|460.9|Văn phòng Ban chỉ huy
+7|468.5|Màn hình theo dõi thông Chiếc 1
+7|475.9|Phòng thủ dân sự tỉnh
+7|483.6|8 tin phòng, chống thiên
+7|491.4|Chi cục Thủy lợi và Tài
+7|498.6|tai Chiếc 1
+7|506.3|nguyên nước
+7|524.0|Văn phòng Ban chỉ huy
+7|538.9|Phòng thủ dân sự tỉnh
+7|559.2|Chi cục Thủy lợi và Tài
+7|564.6|Phần mềm, cơ sở dữ liệu
+7|572.1|nguyên nước Phần
+7|579.6|9 chuyên dùng phục vụ 1
+7|587.0|mềm
+7|592.1|phòng, chống thiên tai Ban chỉ huy phòng thủ dân sự
+7|607.1|các phường, xã
+7|622.6|Ban chỉ huy phòng thủ dân sự
+7|637.5|các Sở, ban, ngành trong tỉnh
+7|652.9|III PHỤC VỤ CHỈ ĐẠO VÀ ĐẢM BẢO AN TOÀN TẠI HIỆN TRƯỜNG
+7|668.4|Văn phòng Ban chỉ huy
+7|675.9|Máy bay không người Chiếc 1
+7|683.3|Phòng thủ dân sự tỉnh
+7|691.1|lái đáp ứng yêu cầu thu
+7|698.8|Mỗi
+7|706.0|1 thập hình ảnh, tìm kiếm
+7|713.7|Ban chỉ huy phòng thủ dân sự phường,
+7|721.0|thông tin tiếp cận nơi đã, Chiếc 148
+7|728.7|các phường, xã xã 01
+7|735.9|đang xảy ra thiên tai
+7|743.7|chiếc
+8|74.1|Chi cục Thủy lợi và Tài
+8|81.5|Chiếc 1
+8|89.1|nguyên nước
+8|104.5|Máy cưa đa năng đáp Văn phòng Ban chỉ huy
+8|112.0|Chiếc Theo
+8|119.5|ứng yêu cầu xử lý cây Phòng thủ dân sự tỉnh
+8|126.9|tình
+8|134.5|2 đổ và các chướng ngại
+8|141.9|Ban chỉ huy phòng thủ dân sự hình
+8|149.3|vật trên đường tiếp cận Chiếc
+8|156.8|các phường, xã thực tế
+8|164.3|khu vực xảy ra thiên tai
+8|179.8|Văn phòng Ban chỉ huy
+8|187.3|Máy hồi âm đáp ứng yêu Chiếc 1
+8|194.7|Phòng thủ dân sự tỉnh
+8|202.4|3 cầu kiểm tra công trình
+8|210.2|Chi cục Thủy lợi và Tài
+8|217.4|phòng, chống thiên tai Chiếc 1
+8|225.1|nguyên nước
+8|240.5|Máy định vị vệ tinh, la Văn phòng Ban chỉ huy
+8|248.0|Chiếc 1
+8|255.6|bàn để định vị, định Phòng thủ dân sự tỉnh
+8|270.4|4 hướng các khu vực thiên
+8|278.2|Chi cục Thủy lợi và Tài
+8|285.4|tai, công trình phòng, Chiếc 1
+8|293.1|nguyên nước
+8|300.3|chống thiên tai
+8|321.7|Văn phòng Ban chỉ huy
+8|329.1|Bộ 3
+8|333.9|Thiết bị chuyên dùng Phòng thủ dân sự tỉnh
+8|348.9|5 phục vụ xử lý khẩn cấp
+8|362.5|sự cố đê điều, hồ đập Chi cục Thủy lợi và Tài
+8|369.9|Bộ 1
+8|377.4|nguyên nước
+8|397.4|Văn phòng Ban chỉ huy
+8|404.8|Bộ 1
+8|412.4|Phòng thủ dân sự tỉnh
+8|420.3|Thiết bị quan sát hiện
+8|427.8|Chi cục Thủy lợi và Tài
+8|435.3|trường trong điều kiện Bộ 1
+8|442.8|6 nguyên nước
+8|450.2|đêm và thiên tai, bão, lũ
+8|458.3|Mỗi
+8|465.2|đã, đang xảy ra Ban chỉ huy phòng thủ dân sự
+8|473.1|Bộ 148 phường,
+8|480.7|các phường, xã
+8|488.1|xã 01 Bộ
+8|503.6|Thiết bị lọc nước đáp Văn phòng Ban chỉ huy
+8|511.1|Bộ 3
+8|518.5|ứng yêu cầu nước sạch Phòng thủ dân sự tỉnh
+8|533.5|cho lực lượng phòng,
+8|548.4|7 chống thiên tai và người Mỗi
+8|556.2|Ban chỉ huy phòng thủ dân sự
+8|563.4|dân trong điều kiện thiên Bộ 148 phường,
+8|571.1|các phường, xã
+8|578.4|tai, bão, lũ, hạn hán đã, xã 01 Bộ
+8|593.3|đang xảy ra
+8|608.7|Thiết bị chuyên dùng Văn phòng Ban chỉ huy Theo
+8|616.2|Bộ
+8|623.7|phóng thang dây, dây Phòng thủ dân sự tỉnh tình
+8|631.5|8
+8|638.9|mồi, phao cứu sinh khi Ban chỉ huy phòng thủ dân sự hình
+8|646.6|Bộ
+8|653.9|thiên tai đã, đang xảy ra các phường, xã thực tế
+8|669.5|Thiết bị y tế chuyên Ban chỉ huy phòng thủ dân sự Theo
+8|677.1|Bộ
+8|684.5|dùng cứu chữa người bị các phường, xã tình
+8|691.9|9
+8|699.5|thương khi thiên tai đã, hình
+8|707.2|Sở Y tế Bộ
+8|714.4|đang xảy ra thực tế
+8|729.9|Áo phao cứu sinh Văn phòng Ban chỉ huy Theo
+8|737.3|10 Chiếc
+8|744.9|chuyên dùng các loại Phòng thủ dân sự tỉnh tình
+9|74.1|đáp ứng yêu cầu an toàn hình
+9|81.5|Ban chỉ huy phòng thủ dân sự
+9|89.1|khi thiên tai đã, đang Chiếc thực tế
+9|96.5|các phường, xã
+9|104.0|xảy ra
+9|119.5|Bộ đàm chuyên dùng Văn phòng Ban chỉ huy Theo
+9|126.9|Chiếc
+9|134.5|chống nước đáp ứng yêu Phòng thủ dân sự tỉnh tình
+9|142.1|11
+9|149.6|cầu chỉ đạo, chỉ huy tình Ban chỉ huy phòng thủ dân sự hình
+9|157.4|Chiếc
+9|164.6|huống mưa lớn, ngập lụt các phường, xã thực tế
+9|180.3|Văn phòng Ban chỉ huy
+9|187.7|Chiếc 1
+9|195.2|Phòng thủ dân sự tỉnh
+9|203.2|Điện thoại vệ tinh
+9|210.7|Chi cục Thủy lợi và Tài
+9|218.1|chuyên dùng đáp ứng Chiếc 1
+9|225.7|nguyên nước
+9|233.1|12 yêu cầu chỉ đạo, chỉ huy
+9|241.0|Mỗi
+9|248.0|tại hiện trường trong tình
+9|256.0|Ban chỉ huy phòng thủ dân sự phường,
+9|263.0|huống thiên tai Chiếc 148
+9|270.9|các phường, xã xã 01
+9|285.9|Chiếc
+9|301.4|Súng bắn đạn tín hiệu Văn phòng Ban chỉ huy
+9|308.8|Bộ Theo
+9|316.3|chuyên dùng cảnh báo Phòng thủ dân sự tỉnh
+9|323.8|tình
+9|331.3|13 thiên tai đáp ứng yêu cầu
+9|338.7|Ban chỉ huy phòng thủ dân sự hình
+9|346.2|hoạt động an toàn khi Bộ
+9|353.7|các phường, xã thực tế
+9|361.2|thiên tai đã, đang xảy ra
+9|384.2|Văn phòng Ban chỉ huy
+9|391.6|Chiếc 1
+9|399.1|Phòng thủ dân sự tỉnh
+9|422.1|Mỗi
+9|426.7|Ống nhòm chuyên dùng
+9|437.1|Ban chỉ huy phòng thủ dân sự phường,
+9|441.7|14 các loại quan sát trong Chiếc 148
+9|452.0|các phường, xã xã 01
+9|456.6|điều kiện thiên tai
+9|467.0|Chiếc
+9|487.1|Chi cục Thủy lợi và Tài
+9|494.6|Chiếc 1
+9|502.1|nguyên nước
+9|529.5|Văn phòng Ban chỉ huy
+9|537.0|Chiếc 1
+9|544.4|Phòng thủ dân sự tỉnh
+9|556.9|Máy ảnh, máy quay
+9|567.2|Mỗi
+9|571.9|phim chuyên dùng các
+9|582.2|Ban chỉ huy phòng thủ dân sự phường,
+9|586.8|15 loại đáp ứng yêu cầu Chiếc 148
+9|597.2|các phường, xã xã 01
+9|601.8|hoạt động an toàn khi
+9|612.1|Chiếc
+9|616.7|thiên tai đã, đang xảy ra
+9|632.1|Chi cục Thủy lợi và Tài
+9|639.5|Chiếc 1
+9|647.1|nguyên nước
+9|666.9|Máy tính xách tay đảm Văn phòng Ban chỉ huy
+9|674.4|Chiếc 2
+9|681.9|bảo hoạt động tại hiện Phòng thủ dân sự tỉnh
+9|692.1|16
+9|699.5|trường trong điều kiện Chi cục Thủy lợi và Tài
+9|707.2|Chiếc 2
+9|714.4|thiên tai nguyên nước
+9|732.6|Bộ phát wifi di động Văn phòng Ban chỉ huy Theo
+9|740.1|17 Bộ
+9|747.5|chuyên dùng phục vụ Phòng thủ dân sự tỉnh tình
+10|74.1|cán bộ công tác hiện Ban chỉ huy phòng thủ dân sự hình
+10|81.5|Bộ
+10|89.1|trường đáp ứng yêu cầu các phường, xã thực tế
+10|104.0|an toàn khi thiên tai Chi cục Thủy lợi và Tài
+10|112.0|Bộ
+10|119.0|đang xảy ra nguyên nước
+10|135.3|B VẬT TƯ
+10|150.4|Bộ dụng cụ chuyên dùng Văn phòng Ban chỉ huy
+10|157.9|Bộ
+10|165.3|phục vụ cán bộ công tác Phòng thủ dân sự tỉnh
+10|180.3|hiện trường đáp ứng yêu Ban chỉ huy phòng thủ dân sự
+10|195.2|cầu hoạt động an toàn các Sở, ban, ngành trong tỉnh, Theo
+10|203.2|Bộ
+10|210.2|khi thiên tai đã, đang Chi cục Thủy lợi và Tài tình
+10|217.6|1
+10|225.1|xảy ra (Ba lô chống nguyên nước hình
+10|240.1|nước, túi ngủ, quần áo thực tế
+10|255.1|chuyên dùng, mũ, giày, Ban chỉ huy phòng thủ dân sự
+10|263.0|Bộ
+10|270.0|dép, đèn pin, túi cấp cứu các phường, xã
+10|285.0|lưu động,...)
+10|300.3|Thang dây chuyên dùng Văn phòng Ban chỉ huy
+10|307.9|Theo
+10|315.3|phục vụ di chuyển lên vị Phòng thủ dân sự tỉnh
+10|322.8|tình
+10|330.3|2 trí cao tại hiện trường Chiếc
+10|337.8|Ban chỉ huy phòng thủ dân sự hình
+10|345.2|đáp ứng yêu cầu an toàn
+10|352.6|các phường, xã thực tế
+10|360.2|khi thiên tai đang xảy ra
+10|375.6|Túi trữ nước ngọt Văn phòng Ban chỉ huy Theo
+10|383.1|Chiếc
+10|390.6|chuyên dùng phục vụ Phòng thủ dân sự tỉnh tình
+10|398.2|3
+10|405.8|cán bộ công tác tại hiện Ban chỉ huy phòng thủ dân sự hình
+10|413.5|Chiếc
+10|420.7|trường các phường, xã thực tế
+10|436.4|Vật tư chuyên dùng Kho Vật tư Chi cục Thủy lợi
+10|451.4|4 phục vụ xử lý khẩn cấp và Tài nguyên nước (cơ quan
+10|466.3|sự cố đê điều, hồ đập tham mưu giúp việc cho Sở
+10|481.3|4.1 Đá hộc Nông nghiệp và Môi trường m3
+10|496.2|4.2 Bao tải PP thực hiện nhiệm vụ của BCH chiếc Theo
+10|511.2|4.3 Bạt chống sóng Phòng thủ dân sự về công tác m2 tình
+10|526.2|Phòng, chống thiên tai); BCH hình
+10|541.1|4.4 Rọ thép Phòng thủ dân sự các phường, cái thực tế
+10|556.1|xã

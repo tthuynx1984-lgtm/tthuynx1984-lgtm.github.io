@@ -1,0 +1,244 @@
+1|31.6|Phụ lục số 77
+1|46.3|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ MƯỜNG BI
+1|61.2|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|74.9|ĐVT: 1.000 đồng/m²
+1|92.3|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|98.5|STT Tên đường, phố
+1|105.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|117.8|Ngã ba giáp bưu điện xã
+1|130.6|Giáp địa giới hành chính xã Mường Bi (tờ bản đồ số 37,
+1|137.0|1 3.300 1.320 810 2.470 990 610 2.160 870 540
+1|143.5|Toàn Thắng thửa đất số 55 xã Phong Phú
+1|156.3|cũ)
+1|169.1|Ngã ba giáp bưu điện xã
+1|182.0|Mường Bi (tờ bản đồ số 37, Hết đất nhà ông Dương Văn
+1|188.4|2 6.600 3.300 1.320 4.930 2.470 990 4.320 2.160 870
+1|194.9|thửa đất số 55 xã Phong Phú Hào
+1|207.7|cũ)
+1|220.5|Giáp đất nhà ông Dương Văn Giáp địa giới hành chính xã
+1|226.9|3 3.300 1.320 810 2.470 990 610 2.160 870 540
+1|233.4|Hào Phú Cường cũ
+1|243.7|Đường Quốc lộ 6
+1|250.5|Giáp địa giới hành chính xã Nhà ông Trìu, thửa 484 tờ
+1|257.0|4 1.210 720 260 910 550 200 800 480 180
+1|263.4|Phong Phú cũ bản đồ 83 xã Phú Cường cũ
+1|287.0|Hết đất nhà Ông Bằng đường
+1|293.5|Nhà ông Trìu, thửa 484 tờ
+1|299.9|5 rẽ vào xóm Vó (thửa 716, tờ 3.300 1.320 810 2.470 990 610 2.160 870 540
+1|306.4|bản đồ 83 xã Phú Cường cũ
+1|312.7|bản đồ 74 xã Phú Cường cũ)
+1|332.0|Giáp đất nhà Ông Bằng
+1|344.9|đường rẽ vào xóm Vó (thửa Hết địa giới hành chính xã
+1|351.2|6 1.210 720 260 910 550 200 800 480 180
+1|357.7|716, tờ bản đồ 74 xã Phú Mường Bi (xã Phú Cường cũ)
+1|370.6|Cường cũ)
+1|383.4|Đường rẽ vào núi cột cờ (hết
+1|389.8|Ngã ba giao với đường Quốc
+1|396.2|7 thửa đất số 514, tờ bản đồ số 3.300 1.320 810 2.470 990 610 2.160 870 540
+1|402.6|Lộ 6
+1|409.1|47 xã Phong Phú cũ)
+1|415.0|Đường Tỉnh lộ 436
+1|428.3|Hết địa giới hành chính xã
+1|434.8|8 Đường rẽ vào núi Cột Cờ 3.300 1.320 810 2.470 990 610 2.160 870 540
+1|441.1|Mường Bi (xã Phong Phú cũ)
+1|460.5|Ngã ba xóm Tân Phong (tiếp Cầu năm xóm Sơn Phú (hết
+1|473.3|giáp thửa đất số 34, tờ bản đồ thửa đất số 39 tờ bản đồ số
+1|479.7|9 3.300 1.320 810 2.470 990 610 2.160 870 540
+1|486.1|số 21 xã Địch Giáo cũ của xã 26 xã Địch Giáo cũ của xã
+1|499.0|Phong Phú cũ) Phong Phú cũ)
+1|507.4|Đường Tỉnh lộ 440
+1|514.2|Cầu năm xóm Sơn Phú (hết
+1|527.1|thửa đất số 39 tờ bản đồ số Hết địa giới hành chính xã
+1|533.6|10 3.300 1.320 810 2.470 990 610 2.160 870 540
+1|539.9|26 xã Địch Giáo cũ của xã Mường Bi (xã Phong Phú cũ)
+1|552.8|Phong Phú cũ)
+1|571.8|349 Bảng giá đất xã Mường Bi
+2|30.5|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|36.6|STT Tên đường, phố
+2|43.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|60.9|Đường liên xã Phong
+2|65.1|11 Ngã ba giao với Quốc lộ 6 Hết địa giới xã Phong Phú cũ 3.300 1.320 810 2.470 990 610 2.160 870 540
+2|73.7|Phú (nay là xã Mường
+2|86.6|Bi) - Trung Hòa (nay
+2|89.7|Hết địa giới hành chính xã
+2|96.2|12 Tiếp giáp xã Phong Phú cũ 500 330 260 380 260 200 340 230 180
+2|99.4|là xã Mường Hoa)
+2|102.5|Mường Bi, (xã Mỹ Hòa cũ)
+2|124.6|Ngã ba giáp với đường Phong
+2|131.0|Giáp địa giới hành chính xã
+2|137.5|Phú (nay là xã Mường Bi) -
+2|143.8|13 Tuyến đường ĐH50 Tân Lạc (thị trấn Mãn Đức 260 220 200 200 170 150 180 150 140
+2|150.3|Trung Hòa (nay là xã Mường
+2|156.7|cũ)
+2|163.1|Hoa) đất nhà ông Lợi
+2|183.3|Ngã ba cây xăng QT Việt với
+2|189.2|14 Đường Phong Phú Hết đất xã Phong Phú cũ 330 310 300 260 250 240 230 210 200
+2|196.2|Quốc Lộ 6
+2|202.1|(nay là xã Mường Bi) -
+2|209.9|Hết đất nhà ông Hạnh xóm
+2|214.9|Phú Vinh (nay là xã Tiếp giáp địa giới hành chính
+2|222.7|15 Chù Bụa (thửa đất số 9, tờ 260 220 200 200 170 150 180 150 140
+2|227.7|Mường Hoa) xã Phong Phú cũ
+2|235.5|bản đồ số 5 xã Mỹ Hòa cũ)
+2|248.4|Giáp đất nhà Ông Bằng
+2|261.2|đường rẽ vào xóm Vó thửa Hết địa giới hành chính xã
+2|267.6|16 Đường Tỉnh lộ 450 720 600 540 550 450 420 480 400 360
+2|274.1|716, tờ bản đồ 74 xã Phú Mường Bi (xã Phú Cường cũ)
+2|286.9|Cường cũ
+2|300.6|Ngã ba giao với đường Quốc Hết thửa đất số 211 tờ bản đồ
+2|307.0|17 720 600 540 550 450 420 480 400 360
+2|313.4|Đường Liên xã Phú lộ 6 số 83 xã Phú Cường cũ
+2|328.9|Cường - Phú Vinh Gíáp tờ 83, thửa 211 xã Phú Hết địa giới hành chính xã
+2|336.6|18 260 220 200 200 170 150 180 150 140
+2|343.1|Cường cũ Mường Bi (xã Phú Cường cũ)
+2|369.6|Nhà ông Võ Hoàn Long (thửa Hết đất nhà văn hóa xóm
+2|376.1|19 260 220 200 200 170 150 180 150 140
+2|382.4|đất số 307, tờ bản đồ số 83) Khời
+2|410.8|Ngã ba nối với đường QL 6
+2|423.6|20 (thửa đất số 21 tờ bản đồ số Xóm Kem xã Phong Phú cũ 260 220 200 200 170 150 180 150 140
+2|436.5|113 xã Phú Cường cũ)
+2|456.4|Đường liên xóm
+2|461.2|Ngã ba nối với đường QL 6
+2|474.0|đi xóm Trao (thửa đất số 7 tờ Hết thửa 89, tờ bản đồ số 103
+2|480.5|21 260 220 200 200 170 150 180 150 140
+2|486.9|bản đồ số 107 xã Phú Cường xã Phú Cường cũ
+2|499.7|cũ)
+2|524.6|Ngã ba giao với Quốc Lộ 6
+2|530.9|Hết thửa 327 tờ bản đồ số 83
+2|537.4|22 (thửa đất số 6, tờ bản đồ số 260 220 200 200 170 150 180 150 140
+2|543.8|xã Phú Cường cũ
+2|550.2|82 nhà bà Ẻn)
+2|571.8|350 Bảng giá đất xã Mường Bi
+3|30.5|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|36.6|STT Tên đường, phố
+3|43.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|60.2|Ngã ba với đường QL6 (nhà
+3|73.0|ông Dương Văn Tư, thửa 57,
+3|79.4|23 Nhà Văn hóa xóm Lũy Ải 810 650 400 610 470 360 440 410 300
+3|85.9|tờ bản đồ số 31 xã Phong Phú
+3|98.7|cũ)
+3|122.1|Ngã ba chợ lồ nối với đường Nhà ông Đinh Công Bảy xóm
+3|134.9|24 TL436 (thửa đất số 12 tờ bản Tân Bình (thửa 206 tờ bản đồ 810 650 400 610 470 360 440 410 300
+3|147.8|đồ số 42 xã Phong Phú cũ) số 12)
+3|172.7|Ngã ba Quốc Lộ 6 cạnh cây
+3|179.1|25 Miếu thờ xóm Lũy Ải 810 650 400 610 470 360 440 410 300
+3|185.6|xăng Mai Hương
+3|204.1|Hết đất bà Bùi Thị Bận (thửa
+3|210.5|Ngã ba cây xăng Duy Thúy
+3|216.9|26 đất số 15, tờ bản đồ số 33 xã 810 650 400 610 470 360 440 410 300
+3|223.3|với Quốc lộ 6
+3|229.8|Phong Phú cũ)
+3|244.9|Hết đất nhà ông Bùi Văn
+3|251.4|Ngã ba trường THPT Mường
+3|257.7|27 Bịnh xóm Lũy Ải (thửa đất 810 650 400 610 470 360 440 410 300
+3|264.2|Bi với Quốc lộ 6
+3|270.6|số 35, tờ bản đồ số 52)
+3|285.8|Ngã ba Quốc lộ 6 nhà bà
+3|292.2|28 Mặt Hồ Trọng 330 310 300 260 250 240 230 210 200
+3|298.7|Hưởng xóm Trọng Phú
+3|303.7|Đường liên xóm
+3|311.5|Ngã ba Quốc lộ 6 nhà ông
+3|324.4|Bùi Đăng Mai xóm An Phú
+3|330.7|29 Nhà Văn hóa xóm An Phú 810 650 400 610 470 360 440 410 300
+3|337.2|(thửa 559, tờ 36 xã Phong
+3|350.0|Phú cũ)
+3|364.6|Ngã ba Quốc lộ 6 nhà bà Bùi Nhà bà Bùi Thị Khoa xóm
+3|377.4|30 Thị Huệ xóm An Phú (thửa An Phú (thửa 235, tờ 36 xã 810 650 400 610 470 360 440 410 300
+3|390.2|44, tờ 36 xã Phong Phú cũ) Phong Phú)
+3|407.9|Nhà ông Hoan xóm Tân Phú
+3|420.7|31 (tờ 32, thửa 289 xã Phong Nhà Văn hóa xóm An Phú 810 650 400 610 470 360 440 410 300
+3|433.6|Phú cũ)
+3|449.5|Tiếp giáp ngã ba xóm Sơn
+3|456.0|Ngã ba đường tỉnh lộ 436
+3|462.4|Phú đến nhà ông Bùi Văn
+3|468.9|xóm Kha Lạ (thửa 377, tờ 32
+3|475.2|32 Chức xóm Sơn Phú (thửa 330 310 300 260 250 240 230 210 200
+3|481.7|xã Địch Giáo cũ của xã
+3|488.1|1017, tờ 25 xã Địch Giáo cũ
+3|494.5|Phong Phú cũ)
+3|500.9|của xã Phong Phú cũ)
+3|513.9|Ngã ba đường tỉnh lộ 436 nhà
+3|520.2|Tiếp giáp xóm Hông Thọng
+3|526.7|bà Bùi Thị Chụn xóm Mường
+3|533.1|33 xã Toàn Thắng (xã Nhân Mỹ 810 650 400 610 470 360 440 410 300
+3|539.6|Lồ (thửa 77, tờ 42 xã Phong
+3|545.9|cũ)
+3|552.4|phú cũ)
+3|571.8|351 Bảng giá đất xã Mường Bi
+4|30.5|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|36.6|STT Tên đường, phố
+4|43.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|61.0|Ngã ba đường Quốc lộ 6 nhà
+4|73.8|Nguyễn Gia Huệ xóm Tân Tiếp giáp xã Toàn Thắng (xã
+4|80.3|34 810 650 400 610 470 360 440 410 300
+4|86.7|Phú (tờ 37, thửa 10 xã Phong Nhân Mỹ cũ)
+4|99.5|Phú cũ)
+4|122.1|Ngã ba đường tỉnh lộ 440
+4|128.6|Tiếp giáp nhà ông Bùi Văn
+4|134.9|cạnh Trụ sở Đảng ủy xã
+4|141.4|Canh xóm Mường Khung
+4|146.1|35 Đường liên xóm Mường Bi (thửa 642, tờ 21 xã 330 310 300 260 250 240 230 210 200
+4|154.3|(thửa 57, tờ 14 xã Địch Giáo
+4|160.6|Địch Giáo cũ của xã Phong
+4|167.1|cũ của xã Phong Phú cũ)
+4|173.5|Phú cũ
+4|194.9|Hết nhà ông Bùi Văn Bươn
+4|207.7|Ngã ba đường 440 (Ngầm 10 xóm Mường Khạng (thửa
+4|214.1|36 260 220 200 200 170 150 180 150 140
+4|220.5|xã Phong Phú) 408, tờ 12 xã Địch Giáo cũ
+4|233.4|của xã Phong Phú cũ)
+4|250.1|Hết đất nhà ông Dương Văn
+4|256.4|Giáp địa giới hành chính xã
+4|262.9|37 Hào tính từ ngã ba chỉ giới 810 650 400 610 470 360 440 410 300
+4|269.3|Toàn Thắng
+4|275.7|giao thông sâu vào 300 m
+4|288.6|Giáp địa giới hành chính xã
+4|297.5|Các đường xóm đã rải
+4|301.4|Giáp đất nhà ông Dương Văn Phú Cường cũ tính từ ngã ba
+4|307.8|38 nhựa, bê tông rộng 330 310 300 260 250 240 230 210 200
+4|314.3|Hào chỉ giới giao thông sâu vào
+4|323.2|trên 2 m đấu nối với
+4|327.1|300 m
+4|336.0|đường Quốc lộ 6
+4|342.8|Hết địa giới hành chính xã
+4|355.7|Giáp địa giới hành chính xã Mường Bi (xã Phú Cường cũ)
+4|362.2|39 260 220 200 200 170 150 180 150 140
+4|368.5|Phong Phú cũ tính từ ngã ba chỉ giới giao
+4|381.4|thông sâu vào 300 m
+4|408.5|Đường rẽ vào núi Cột Cờ (hết
+4|421.3|thửa đất số 514, tờ bản đồ số
+4|434.2|40 Ngã ba giao với đường QL6 47 xã Phong Phú cũ)tính từ 810 650 400 610 470 360 440 410 300
+4|447.0|ngã ba chỉ giới giao thông sâu
+4|452.4|Các đường xóm đã rải
+4|459.9|vào 300 m
+4|465.3|nhựa, bê tông rộng
+4|478.1|trên 2 m đấu nối với
+4|490.9|đường Tỉnh lộ 436
+4|496.2|Hết địa giới hành chính xã
+4|509.1|Mường Bi (xã Phong Phú cũ)
+4|515.5|41 Đường rẽ vào núi Cột Cờ 330 310 300 260 250 240 230 210 200
+4|521.9|tính từ ngã ba chỉ giới giao
+4|534.8|thông sâu vào 300 m
+4|571.8|352 Bảng giá đất xã Mường Bi
+5|30.5|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+5|36.6|STT Tên đường, phố
+5|43.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+5|56.0|Cầu năm xóm Sơn Phú (hết
+5|68.8|Ngã ba xóm Tân Phong (tiếp thửa đất số 39 tờ bản đồ số
+5|81.7|giáp thửa đất số 34, tờ bản đồ 26 xã Địch Giáo cũ của xã
+5|88.1|42 330 310 300 260 250 240 230 210 200
+5|94.0|Các đường xóm đã rải số 21 xã Địch Giáo cũ của xã Phong Phú cũ) tính từ ngã ba
+5|106.9|nhựa, bê tông rộng Phong Phú cũ) chỉ giới giao thông sâu vào
+5|119.7|trên 2 m đấu nối với 300 m
+5|132.5|đường Tỉnh lộ 440 Hết địa giới xã Mường Bi (xã
+5|146.0|Phong Phú cũ) tính từ ngã ba
+5|152.3|43 Cầu năm xóm Sơn Phú 260 220 200 200 170 150 180 150 140
+5|158.8|chỉ giới giao thông sâu vào
+5|171.7|300 m
+5|184.5|Khu Tái định cư
+5|190.9|44 3.300 2.470 2.160
+5|197.4|đường TL436
+5|210.2|Các tuyến đường khác
+5|223.1|45 chưa có tên trong 220 180 140
+5|235.9|bảng giá
+5|571.8|353 Bảng giá đất xã Mường Bi

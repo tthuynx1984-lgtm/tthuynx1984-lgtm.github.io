@@ -1,0 +1,770 @@
+1|31.6|Phụ lục số 113
+1|45.8|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ LIÊN SƠN
+1|58.8|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|70.9|ĐVT: 1.000 đồng/m²
+1|83.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|89.2|STT Tên đường, phố
+1|95.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|107.7|1 Cầu Vai Cời Hết địa phận xã Liên Sơn 6.500 5.100 3.100 3.200 2.500 1.500 2.800 2.100 1.300
+1|113.4|Đường Hồ Chí Minh (Quốc
+1|120.6|Cây xăng hộ ông Phùng Hết địa phận Công ty Giấy
+1|126.0|2 Lộ 21A) 6.500 5.100 3.100 3.200 2.500 1.500 2.800 2.100 1.300
+1|133.2|Xuân Sản Ba Nhất
+1|145.7|Giáp xã Lương Sơn (xã Tân Hết khu dân cư xóm Nước
+1|151.9|3 7.200 5.200 3.100 3.500 2.500 1.500 3.100 2.200 1.300
+1|158.3|Vinh cũ) Lạnh
+1|170.8|Giáp với địa phận xã Xuân
+1|177.0|Tiếp giáp khu dân cư xóm
+1|183.3|4 Mai (xã Nam Phương Tiến 6.000 3.300 2.500 2.900 1.600 1.200 2.600 1.400 1.100
+1|189.6|Nước Lạnh
+1|196.0|cũ)
+1|209.2|Xóm Đồn Vận giáp ranh địa
+1|215.4|5 Ngã tư xóm Đá Bạc 3.450 2.960 1.770 2.100 1.600 1.100 1.800 1.400 1.000
+1|221.8|phận xã Xuân Mai
+1|235.4|6 Ngã tư xóm Đá Bạc Ngã ba xóm Ao Kềnh 3.400 2.920 1.740 2.100 1.600 1.100 1.800 1.400 1.000
+1|242.2|Đường liên xã
+1|248.3|Ngã ba đi nhà máy xi măng
+1|254.6|7 Ngã ba xóm Ao Kềnh 3.360 2.880 1.720 2.100 1.600 1.100 1.800 1.400 1.000
+1|260.9|Xuân Mai
+1|276.0|Chi nhánh Ngân hàng Nam
+1|282.3|Ngã ba đi nhà máy xi măng
+1|288.6|8 Lương Sơn (chợ Quán 4.320 3.400 2.240 2.100 1.700 1.100 1.900 1.400 1.000
+1|294.9|Xuân Mai
+1|301.3|Trắng)
+1|321.8|Ngã ba Cồ Lỡi (xóm Đất
+1|328.0|9 Nhà văn hóa xóm 23/9 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+1|334.4|Đỏ)
+1|352.1|Ngã ba với đường đi Chi
+1|364.7|nhánh Ngân hàng Nam
+1|371.0|10 Nhà văn hóa xóm 23/9 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+1|377.3|Lương Sơn (chợ Quán
+1|389.9|Trắng)
+1|401.6|Lối rẽ vào nhà văn hóa xóm
+1|407.8|11 Ngã ba xóm Ghên 2.900 2.500 1.500 1.400 1.200 700 1.200 1.100 700
+1|414.2|Sơn Thủy
+1|426.0|Lối rẽ vào nhà văn hóa xóm Hết khu dân cư xóm Suối
+1|432.2|12 1.720 1.500 900 840 750 470 750 650 380
+1|438.6|Sơn Thủy Bến
+1|450.6|Các tuyến đường khác Giáp xã Lương Sơn (xã Tân
+1|457.3|13 Ngã ba đi xóm Liên Hoa 2.500 2.200 1.300 1.200 1.100 700 1.100 900 600
+1|463.7|Vinh cũ)
+1|477.1|14 Ngã ba đi xóm Liên Hoa UBND xã Cao Sơn cũ 2.500 1.650 1.300 980 650 490 850 560 470
+1|490.6|Hộ ông Bùi Minh Việt, xóm
+1|496.9|Giáp xã Lương Sơn (xã Tân
+1|503.1|15 Suối Bu (hết địa phận xã 2.500 1.650 1.300 980 650 490 850 560 470
+1|509.5|Vinh cũ)
+1|515.8|Cao Sơn cũ)
+1|532.8|Ngã ba nhà văn hóa xã Yên Hết khu dân cư xóm Hợp
+1|539.0|16 2.720 2.300 1.600 1.400 1.100 800 1.200 1.000 700
+1|545.4|Sơn Phong
+1|572.1|507 Bảng giá đất xã Liên Sơn
+2|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|36.1|STT Tên đường, phố
+2|42.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|54.8|Giáp đường xã Lương Sơn -
+2|61.2|17 Giáp xóm Liên Hòa 6.000 3.280 2.480 4.200 3.500 2.700 3.900 3.100 2.300
+2|67.4|UBND xã
+2|81.4|18 Cổng UBND xã Cư Yên Hết địa phận xã Cư Yên 6.000 3.280 2.480 4.200 3.500 2.700 3.900 3.100 2.300
+2|94.8|Xóm Giếng Êm, xã Nhuận
+2|101.1|Nhà ông Nguyễn Bá Linh
+2|107.3|19 Trạch cũ (thửa 05, tờ bản 6.000 3.280 2.480 4.200 3.500 2.700 3.900 3.100 2.300
+2|113.7|(thửa 91, tờ bản đồ 147-E)
+2|120.0|đồ 147-E)
+2|132.5|Ngã ba nhà ông Nguyễn
+2|138.7|Hết thửa 75, tờ bản đồ 172-
+2|145.0|20 Đình Sơn (thửa 73, tờ bản 6.000 3.280 2.480 4.200 3.500 2.700 3.900 3.100 2.300
+2|151.3|A
+2|157.7|đồ 172-A) xóm Phú Ngọc
+2|170.2|Hộ ông Bùi Đăng My tại Thửa đất 232 hộ ông Bạch
+2|176.4|21 6.000 3.280 2.480 4.200 3.500 2.700 3.900 3.100 2.300
+2|182.8|thửa đất số 221 Văn Lục
+2|195.3|Trạm điện hộ ông Nguyễn
+2|207.9|Quốc Chính xóm Gò Mè
+2|214.1|Hết địa phận xã Liên Sơn
+2|220.4|22 (xã Liên Sơn trước đây), 6.000 3.280 2.480 4.200 3.500 2.700 3.900 3.100 2.300
+2|226.7|(Yên Cư cũ)
+2|233.1|(tại thửa đất số 26, thuộc tờ
+2|245.7|bản đồ 173-C)
+2|262.5|Cổng nhà ông Hoàng Minh
+2|268.8|Hết khu Liên Hà của xóm
+2|275.1|Hùng, xóm Gò Mè (tại thửa
+2|281.4|23 Gò Mè (xã Liên Sơn trước 6.000 3.280 2.480 4.200 3.500 2.700 3.900 3.100 2.300
+2|287.7|số 16, thuộc tờ bản đồ 173-
+2|294.0|đây)
+2|300.3|Các tuyến đường khác C)
+2|319.9|Các thửa đất có một mặt
+2|332.5|tiếp giáp với đường trong
+2|345.1|khu dịch vụ nhà vườn của
+2|351.3|24 6.000 3.280 2.480 4.200 3.500 2.700 3.900 3.100 2.300
+2|357.7|công ty TAT và khu dịch vụ
+2|370.3|hộ gia đình ông Đỗ Như
+2|382.9|Cường xóm Rậm
+2|398.0|Các tuyến đường nằm trong
+2|410.5|25 khu nhà ở Top Hill xóm 2.720 2.300 1.600 1.400 1.100 800 1.200 1.000 700
+2|423.2|Hợp Phong
+2|435.7|Các tuyến đường nằm trong
+2|448.2|26 khu nhà ở Top Hill 2 xóm 2.720 2.300 1.600 1.400 1.100 800 1.200 1.000 700
+2|460.9|Phú Ngọc
+2|473.4|Các tuyến đường nằm trong
+2|479.6|27 2.720 2.300 1.600 1.400 1.100 800 1.200 1.000 700
+2|486.0|khu du lịch Đồi Hầu
+2|498.4|Ngã tư nhà ông Nguyễn
+2|504.7|Nhà ông Chiến (Thửa 17, tờ
+2|510.9|28 Xuân Long (Thửa 86, tờ 2.720 2.300 1.600 1.400 1.100 800 1.200 1.000 700
+2|517.3|bản đồ 171-B) xóm Rậm
+2|523.7|bản đồ 171-C) xóm Gò Mỡ
+2|536.2|Nhà bà Đẻm (Thửa 104, tờ Hết thửa 316, tờ bản đồ 147-
+2|542.4|29 2.720 2.300 1.600 1.400 1.100 800 1.200 1.000 700
+2|548.8|bản đồ 147-E) E
+2|572.1|508 Bảng giá đất xã Liên Sơn
+3|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|36.1|STT Tên đường, phố
+3|42.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|58.0|Nhà ông Nguyễn Văn Tâm
+3|64.2|Hết thửa (Thửa 25, tờ bản
+3|70.6|30 xóm Ao Chúa (Thửa 120, tờ 2.720 2.300 1.600 1.400 1.100 800 1.200 1.000 700
+3|76.8|đồ 171-C)
+3|83.2|bản đồ 171-C)
+3|99.3|Giáp xóm Thanh Cù của xã
+3|105.5|Giáp đường xã Lương Sơn
+3|111.7|31 Lương Sơn (xã Nhuận 2.300 2.050 1.450 1.100 1.000 700 1.000 900 700
+3|118.1|đi xã Xuân Mai
+3|124.5|Trạch cũ)
+3|140.3|Hộ ông Nguyễn Văn Ngậy Hết địa phận xóm Liên
+3|152.9|32 (tại thửa đất số 31, tờ bản Khuê (xã Liên Sơn trước 2.300 2.050 1.450 1.100 1.000 700 1.000 900 700
+3|165.5|đồ số 173-c) đây)
+3|181.6|Hết thửa đất của nhà bà
+3|187.8|Hộ ông Nguyễn Quang
+3|194.2|Phạm Thị Thu Hường (tại
+3|200.4|33 Điện (tại thửa đất số 62, tờ 2.300 2.050 1.450 1.100 1.000 700 1.000 900 700
+3|206.8|thửa đất số 28, tờ bản đồ số
+3|213.0|bản đồ số 172-d)
+3|219.4|172-d)
+3|238.2|Hết thửa đất của hộ bà
+3|250.8|34 Nhà văn hóa Nguyễn Thị Nụ (tại thửa đất 2.300 2.050 1.450 1.100 1.000 700 1.000 900 700
+3|263.4|số 40, tờ bản đồ số 172-d)
+3|283.4|Hết thửa đất hộ nhà ông
+3|289.6|Hộ nhà ông Nguyễn Bá
+3|296.0|Các tuyến đường khác Nguyễn Văn Tỵ (tại thửa
+3|302.2|35 Thương (tại thửa đất số 82, 2.300 2.050 1.450 1.100 1.000 700 1.000 900 700
+3|308.6|đất số 20, tờ bản đồ số 173-
+3|314.8|tờ bản đồ số 172-d)
+3|321.2|c)
+3|336.9|Hết thửa đất của hộ ông
+3|343.3|Hộ ông Nguyễn Văn
+3|349.5|Nguyễn Văn Hùng (tại thửa
+3|355.9|36 Nguyên (tại thửa đất số 39, 2.300 2.050 1.450 1.100 1.000 700 1.000 900 700
+3|362.1|đất số 37, tờ bản đồ số 172-
+3|368.5|tờ bản đồ số 172-c)
+3|374.7|c)
+3|389.7|Ngã tư xóm Nước Lạnh (xã
+3|395.9|37 Cổng Công ty Phương Nam 2.300 2.050 1.450 1.100 1.000 700 1.000 900 700
+3|402.3|Liên Sơn trước đây)
+3|414.8|Hết thửa đất của hộ bà Cao
+3|427.3|Hộ ông Nguyễn Văn Trây Bích Lân (tại thửa đất số
+3|439.9|38 (tại thửa đất số 24, tờ bản 02a, tờ bản đồ số 172-c), 2.300 2.050 1.450 1.100 1.000 700 1.000 900 700
+3|452.5|đồ số 172-c) xóm Nước Lạnh (xã Liên
+3|465.2|Sơn trước đây)
+3|477.7|Nhà ông Hoàng Văn Long
+3|483.9|Cổng Trang trại Vịt Cổ
+3|490.2|39 (Thửa 126, tờ bản đồ 147- 2.300 2.050 1.450 1.100 1.000 700 1.000 900 700
+3|496.5|Xanh
+3|502.9|Đ) xóm Giếng Xạ
+3|515.4|Nhà ông Nguyễn Văn Đông Hết (Thửa 01, tờ bản đồ
+3|527.9|40 (Thửa 134, tờ bản đồ 147- 171-A) của ông Lưu Công 2.300 2.050 1.450 1.100 1.000 700 1.000 900 700
+3|540.6|E) xóm Giếng Xạ Hoan
+3|572.1|509 Bảng giá đất xã Liên Sơn
+4|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|36.1|STT Tên đường, phố
+4|42.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|54.4|Nhà ông Hoàng Đức Long Nhà ông Hoàng Quang Bản,
+4|66.8|41 (Thửa 10, tờ bản đồ 171-B) xóm Rậm (Thửa 143, tờ bản 2.300 2.050 1.450 1.100 1.000 700 1.000 900 700
+4|79.6|xóm Rậm đồ 171-B)
+4|92.1|Nhà ông Hoàng Văn Thịnh Hết đất nhà ông Hoàng Văn
+4|104.5|42 (Thửa 148, tờ bản đồ 171- Mạnh (Thửa 142, tờ bản đồ 2.300 2.050 1.450 1.100 1.000 700 1.000 900 700
+4|117.3|B) xóm Rậm 171-B) xóm Rậm
+4|129.7|Nhà ông Hoàng Văn Phi Hết đất nhà ông Nguyễn
+4|142.2|43 (Thửa 330, tờ bản đồ 171- Mạnh Hùng (Thửa 187, tờ 2.300 2.050 1.450 1.100 1.000 700 1.000 900 700
+4|154.9|B) xóm Gò Đẻ bản đồ 171-B) xóm Gò Đẻ
+4|167.4|Nhà bà Nguyễn Văn Phong Nhà ông Hồng xóm Gừa
+4|179.9|44 (Thửa 75, tờ bản đồ 171-B) (Thửa 249, tờ bản đồ 171- 2.300 2.050 1.450 1.100 1.000 700 1.000 900 700
+4|192.6|xóm Gừa B)
+4|205.1|Ngã ba nhà ông Nguyễn
+4|217.6|45 Long Điền (Thửa 35, tờ bản Đập Chú Le 2.300 2.050 1.450 1.100 1.000 700 1.000 900 700
+4|230.3|đồ 172-A) xóm Gừa
+4|242.8|Ngã ba nhà ông Trịnh Hữu Ngã ba nhà ông Đặng Văn
+4|255.3|46 Tiện (Thửa 35, tờ bản đồ Hùng (Thửa 31, tờ bản đồ 2.300 2.050 1.450 1.100 1.000 700 1.000 900 700
+4|268.0|172-A) xóm Phú Ngọc 172-A) xóm Phú Ngọc
+4|280.5|Ngã ba nhà ông Lê Văn Hết đất nhà ông Nguyễn
+4|293.0|47 Công (Thửa 18, tờ bản đồ Văn Át (Thửa 150, tờ bản 2.040 1.800 1.400 1.000 900 700 2.600 800 600
+4|297.3|Các tuyến đường khác
+4|305.7|171-B) xóm Rậm đồ 171-B), xóm Rậm
+4|318.2|Nhà bà Bùi Thị Tết (Thửa Nhà ông Bùi Văn Quyết
+4|330.7|48 158, tờ bản đồ 147-D) xóm (Thửa 173, tờ bản đồ 147- 2.040 1.800 1.400 1.000 900 700 2.600 800 600
+4|343.4|Giếng Xạ D) xóm Giếng Xạ
+4|362.0|Nhà ông Bùi Thành Đội Ngã ba nhà ông Nguyễn
+4|374.6|49 (Thửa 45, tờ bản đồ 171-E) Văn Nhợ (Thửa 98, tờ bản 2.040 1.800 1.400 1.000 900 700 2.600 800 600
+4|387.2|xóm Hang Đá đồ 171- E) xóm Hang Đồi 2
+4|406.0|Hết đất nhà bà Nguyễn Thị
+4|418.5|50 Ngầm xóm Hang Đồi 1 Vinh (Thửa 07, tờ bản đồ 2.040 1.800 1.400 1.000 900 700 2.600 800 600
+4|431.3|195-B), xóm Hang Đồi 2
+4|447.7|Nhà văn hóa xóm Hang Đồi
+4|453.9|Ngã ba nhà ông Nguyễn
+4|460.3|1 qua ngã ba nhà ông
+4|466.5|51 Văn Bảy (Thửa 116, tờ bản 2.040 1.800 1.400 1.000 900 700 2.600 800 600
+4|472.9|Nguyễn Văn Dịp (Thửa
+4|479.1|đồ 171-C) xóm Suối Rè
+4|485.5|126, tờ bản đồ 171-E)
+4|509.0|Nhà ông Nguyễn Văn Quân
+4|521.6|52 (Thửa 109, tờ bản đồ 171- Nhà văn hóa xóm Ao Chúa 2.040 1.800 1.400 1.000 900 700 2.600 800 600
+4|534.2|Đ) xóm Ao Chúa
+4|572.1|510 Bảng giá đất xã Liên Sơn
+5|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+5|36.1|STT Tên đường, phố
+5|42.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+5|60.5|Ngã ba nhà ông Nguyễn Nhà ông Nguyễn Văn Việng
+5|73.1|53 Văn Hợp (Thửa 113, tờ bản (Thửa 90, tờ bản đồ 171-D) 2.040 1.800 1.400 1.000 900 700 2.600 800 600
+5|85.7|đồ 171- D) xóm Ao Chúa xóm Ao Chúa
+5|110.8|Hết đất bà Nguyễn Thị Lập
+5|117.0|Ngã ba nhà bà Trần Thị Hà
+5|123.4|(Thửa 43, tờ bản đồ 171-C)
+5|129.6|54 (Thửa 18, tờ bản đồ 171-C) 2.040 1.800 1.400 1.000 900 700 2.600 800 600
+5|136.0|xóm Tốt Yên (ngã ba rẽ vào
+5|142.2|xóm Tốt Yên
+5|148.6|khu Rậm Mý, xóm Tốt Yên)
+5|174.4|55 Nhà văn hóa xóm Ao Đa Xóm Tốt Yên 2.040 1.800 1.400 1.000 900 700 2.600 800 600
+5|194.1|Hết đất nhà ông Nguyễn
+5|206.6|56 Nhà văn hóa xóm Ao Đa Văn Bằng (Thửa 55, tờ bản 2.040 1.800 1.400 1.000 900 700 2.600 800 600
+5|219.3|đồ 171-C) xóm Ao Đa
+5|231.8|Hết thửa đất hộ ông Nguyễn
+5|238.0|Hộ ông Nguyễn Văn
+5|244.2|57 Văn Khanh xóm hợp Phong 2.040 1.800 1.400 1.000 900 700 2.600 800 600
+5|250.6|Nguyên xóm Suối Yên
+5|257.0|(khu Đồi Voi)
+5|269.4|Hộ ông Nguyễn Văn Chính Hết thửa đất của nhà ông
+5|281.9|58 (tại thửa đất số 35, tờ bản Bạch Công Đức (tại thửa 2.040 1.800 1.400 1.000 900 700 2.600 800 600
+5|294.6|đồ 172-E) đất số 25, tờ bản đồ 172-E)
+5|298.1|Các tuyến đường khác
+5|307.1|Nhà ông Nguyễn Mạnh Hết thửa đất nhà ông
+5|319.6|59 Thường (tại thửa đất số 12, Nguyễn Hồng Hải (tại thửa 2.040 1.800 1.400 1.000 900 700 2.600 800 600
+5|332.3|tờ bản đồ 196-B) đất số 28, tờ bản đồ 196-B)
+5|344.3|Nhà ông Nguyễn Văn Hiếu Hết thửa đất hộ ông Nguyễn
+5|356.9|60 (tại thửa đất số 08b, tờ bản Văn Vùng (tại thửa đất số 2.040 1.800 1.400 1.000 900 700 2.600 800 600
+5|369.5|đồ 172-e) 01, tờ bản đồ 172-e)
+5|381.7|Trại ấp thuộc Công ty giống
+5|387.9|61 Ngã tư xóm Đá Bạc 4.320 3.400 2.250 2.100 1.700 1.100 1.900 1.400 1.000
+5|394.3|gia cầm Lương Mỹ
+5|414.6|Nhà ông Phạm Văn Tặng Nhà ông Bùi Văn Tân (thửa
+5|427.2|62 (thửa số 443, tờ bản đồ số đất số 295, tờ bản đồ số 247- 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+5|439.8|247-Đ-II) C-III)
+5|465.7|Nhà ông Đinh Xuân Thành Cổng Nhà văn hóa xóm
+5|478.3|63 (thửa đất số 254, tờ bản đồ (thửa đất số 77, tờ bản đồ số 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+5|490.9|271-A-II) 271-A-II)
+5|513.3|Nhà ông Thuận, (thửa đất Nhà bà Nguyễn Thị Lạc
+5|526.0|64 số 28, tờ bản đồ số 271-D- (thửa đất số 61, tờ bản đồ số 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+5|538.6|III) 271-Đ-II)
+5|572.1|511 Bảng giá đất xã Liên Sơn
+6|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+6|36.1|STT Tên đường, phố
+6|42.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+6|54.4|Nhà ông Nguyễn Đình Vui
+6|60.6|Nhà bà Bùi Thị Hải (thửa số
+6|66.8|65 (thửa số 79, tờ bản đồ số 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+6|73.2|38, tờ bản đồ số 247-Đ-IV)
+6|79.6|247-Đ-IV)
+6|92.1|Nhà ông Bùi Văn Khoa Nhà ông Bùi Văn Điển
+6|104.5|66 (thửa số 138, tờ bản đồ số (thửa số 121, tờ bản đồ số 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+6|117.3|247-C-III) 247-C-III)
+6|129.7|Cửa hàng điện tử Đình Hiền
+6|136.0|67 Ngã tư Sân gôn Văn Sơn 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+6|142.3|thôn Ao Kềnh
+6|154.8|Hết thôn Đồng Sương đến
+6|161.1|68 Bệnh viện Nam Lương Sơn 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+6|167.4|đường 32/A
+6|179.3|Thửa 97, tờ bản đồ số 244-
+6|185.5|Ngã ba Nghĩa địa xóm
+6|191.8|69 B 03 hộ ông Bùi Văn Hênh 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+6|198.2|Ghên
+6|204.5|xóm Sơn Thủy
+6|216.4|Hết diện tích Xưởng sản
+6|222.6|Ngã ba Cồ Lỡi (xóm Đất
+6|228.9|70 xuất men rượu thuộc xóm 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+6|235.2|Đỏ)
+6|241.6|23/9
+6|259.1|Thửa đất số 20 tờ bản đồ Thửa đất số 67 tờ bản đồ
+6|271.7|71 198-A của hộ Ông Hoàng 198-b của hộ ông Lục Nghê 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+6|284.3|Văn Tứ xóm Đất Đỏ xóm 23/9
+6|299.0|Các tuyến đường khác
+6|306.8|Nhà Văn Hóa thôn Đồng Ngã ba đập Trằm Sắn (thửa
+6|319.4|72 Sương (thửa đất số 4, tờ bản đất số 66 tờ bản đồ số 16) 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+6|332.0|đồ số 18) thôn 3/2A
+6|353.3|Hộ ông Nguyễn Ngọc Ty Ngã ba hộ ông Hoàng Hoa
+6|365.9|73 (thửa đất số 22 tờ bản đồ số Đàm (thửa đất số 31 tờ bản 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+6|378.5|18) thôn Đồng Sương đồ số 17)
+6|395.2|Ngã ba nhà bà Bạch Thị
+6|401.5|Ngầm thôn Sòng (thửa đất
+6|407.7|74 Nghi (thửa đất số 70 tờ bản 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+6|414.1|số 56 tờ bản đồ số 36)
+6|420.5|đồ số 44) thôn Ao Kềnh
+6|432.6|Hộ ông Bạch Hồng Chinh
+6|438.8|Cổng công ty 36/97 (thửa
+6|445.1|75 (thửa đất số 51 tờ bản đồ số 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+6|451.4|đất số 4 tờ bản đồ số 29)
+6|457.8|36) thôn Sòng
+6|469.5|Hết địa phận xã Thành Lập
+6|482.1|khu trại ấp Công ty Cổ phần
+6|488.4|76 Cổng công ty 36/97 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+6|494.7|giống gia cầm Lương Mỹ
+6|507.3|(thửa đất số 15 tờ bản đồ số
+6|519.4|Hộ ông Nguyễn Đình
+6|525.7|Nhà văn hóa (thửa đất số
+6|532.0|77 Thoại, thửa đất số 216, tờ 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+6|538.3|76, tờ bản đồ số 44)
+6|544.7|bản đồ số 45
+6|572.1|512 Bảng giá đất xã Liên Sơn
+7|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+7|36.1|STT Tên đường, phố
+7|42.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+7|54.4|Ngã ba nhà ông Nguyễn Hộ ông Bùi Văn Việt (thửa
+7|66.8|78 Văn Diễn (thửa đất số 108 đất số 76 tờ bản đồ số 48) 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+7|79.6|tờ bản đồ số 44) thôn Ao Kềnh
+7|92.1|Hộ ông Bạch Mai Hán (thửa Nhà văn hóa thôn Đồng
+7|104.5|79 đất số 210 tờ bản đồ số 17) Sương (thửa đất số 4 tờ bản 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+7|117.3|thôn Đồng Sương đồ số 18)
+7|135.9|Nhà ông Nguyễn Văn Đoàn Hộ ông Hoàng Nguyện
+7|148.5|80 (thửa đất số 309 tờ bản đồ (thửa đất số 97 tờ bản đồ số 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+7|161.1|số 11) thôn Đồng Sương 11) thôn Đồng Sương
+7|179.8|Hộ ông Nguyễn Văn Long
+7|186.0|Hộ ông Đặng Trung Ích
+7|192.4|(thửa đất số 624 tờ bản đồ
+7|198.6|81 (thửa đất số 303 tờ bản đồ 3.400 2.900 1.750 1.700 1.400 800 1.400 1.200 700
+7|205.0|số 46) khu Ba Mô, xóm
+7|211.2|số 46) thôn Quán Trắng
+7|217.6|Quán Trắng
+7|229.7|Hộ ông Nguyễn Văn Miên Hộ ông Bùi Văn Thể (thửa
+7|242.2|82 (thửa số 257, tờ bản đồ số số 58, tờ bản đồ số 270-D- 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+7|254.9|271-A-III) II)
+7|267.0|Hộ ông Bùi Văn Dọ (thửa
+7|273.3|Hộ ông Bùi Văn Lợi (thửa
+7|279.5|83 số 215, tờ bản đồ số 270-D- 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+7|285.9|số 44, tờ bản đồ số 270-E-I)
+7|292.2|II)
+7|298.4|Các tuyến đường khác
+7|304.7|Hộ ông Bùi Quốc Phòng
+7|317.2|84 Cầu Suối Đán (thửa số 218, tờ bản đồ số 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+7|329.9|246-E-III)
+7|342.4|Nhà ông Bùi Đức Lập (thửa Hộ ông Bùi Văn Vọng (thửa
+7|354.9|85 số 270, tờ bản đồ số 246-E- số 173, tờ bản đồ số 246-E- 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+7|367.6|III) III)
+7|380.0|Đường xóm Mái đồi, Mái
+7|392.6|giữa xóm Lộc Môn trong,
+7|398.8|86 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+7|405.2|xóm Tân Sơn, xóm Mái
+7|417.8|dưới
+7|434.3|Hết thửa đất của hộ ông
+7|446.9|Nguyễn Viết Sơn xóm Liên
+7|453.1|87 Ngã ba Đồi É 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+7|459.5|Hợp (tại thửa đất số 22, tờ
+7|472.1|bản đồ 197-B)
+7|497.1|Hết thửa đất hộ bà Nguyễn
+7|509.7|Thị Ngoan xóm Đá Bạc (tại
+7|516.0|88 Ngã tư xóm Đá Bạc 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+7|522.4|thửa số 21, tờ bản đồ 198-
+7|535.0|Đ)
+7|572.1|513 Bảng giá đất xã Liên Sơn
+8|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+8|36.1|STT Tên đường, phố
+8|42.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+8|59.3|Hộ nhà ông Nguyễn Văn Hết thửa đất của hộ ông
+8|71.9|89 Tằng tại thửa đất số 82, tờ Đinh Tiến Tầm (tại thửa đất 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+8|84.5|bản đồ số 198-c số 49, tờ bản đồ số 198-c)
+8|102.0|Hết thửa đất của hộ ông Bùi
+8|114.6|Văn Hiền (tại thửa đất số
+8|120.9|90 Công ty Cơ điện Hà Nội 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+8|127.2|11, tờ bản đồ số 198-c),
+8|139.8|xóm Đá Bạc
+8|152.2|Hộ ông Hồ Văn Thuận (tại
+8|158.4|Trường Mầm Non ngã ba
+8|164.7|91 thửa đất số 39, tờ bản đồ số 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+8|171.0|Đồi É
+8|177.4|198-a)
+8|189.2|Nhà ông Nguyễn Văn Hân Hết thửa đất nhà ông Hoàng
+8|201.6|92 (tại thửa đất số 07, tờ bản Văn Chưng (tại thửa đất số 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+8|214.4|đồ số 198-a) 66, tờ bản đồ số 174-Đ)
+8|226.1|Hết thửa đất của hộ bà Bạch
+8|238.7|Thị Phạn (tại thửa đất số
+8|245.0|93 Ngã tư xóm Đá Bạc 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+8|251.3|165a, tờ bản đồ số 197-d)
+8|263.9|giáp xóm Liên Hợp
+8|276.3|Hết thửa đất của hộ nhà ông
+8|288.9|Nguyễn Văn Dương (tại
+8|295.1|94 Ngã tư xóm Đá Bạc 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+8|298.9|Các tuyến đường khác thửa đất số 23, tờ bản đồ số
+8|314.1|197-e)
+8|326.0|Hết thửa đất của hộ nhà ông
+8|338.5|95 Trạm Y Tế Bùi Văn Quyên (tại thửa đất 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+8|351.2|số 57, tờ bản đồ số 173-e)
+8|363.1|Ngã ba nhà ông Nguyễn Hộ nhà ông Nguyễn Viết
+8|375.5|96 Văn Hùng (tại thửa đất số Sơn (tại thửa đất số 22, tờ 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+8|388.3|75, tờ bản đồ 197-D PL01) bản đồ 197-B)
+8|406.4|Hộ nhà ông Hồ Mã Siêu (tại Hết thửa đất của hộ nhà bà
+8|419.0|97 thửa đất số 100, tờ bản đồ Vũ Thị Luyến (tại thửa đất 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+8|431.6|198-a) số 63, tờ bản đồ 198-A)
+8|458.5|Hộ nhà ông Lê Kỳ Nam (tại Hết thửa đất của hộ nhà ông
+8|471.1|98 thửa đất số 15, tờ bản đồ Nguyễn Văn Phú (tại thửa 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+8|483.7|198-B) đất số 57, tờ bản đồ 174-Đ)
+8|512.0|Nhà Nguyễn Văn Toản Nhà ông Bùi Văn Hậu (thửa
+8|524.6|99 (thửa đất số 08, tờ bản đồ số đất số 02, tờ bản đồ số 34) 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+8|537.2|34) xóm Sòng thôn Sòng
+8|572.1|514 Bảng giá đất xã Liên Sơn
+9|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+9|36.1|STT Tên đường, phố
+9|42.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+9|54.4|Trại lợn hộ ông Hoàng Cổng Công ty tấm lợp Đông
+9|66.8|100 Nguyện (thửa đất số 97, tờ Anh 6 (thửa đất số 01, tờ 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+9|79.6|bản đồ số 11 bản đồ số 2)
+9|92.1|Nhà ông Ông Văn Hùng Nhà ông Lên Văn Thành
+9|104.5|101 (thửa đất số 18 tờ bản đồ số (thửa đất số 5, tờ bản đồ số 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+9|117.3|22) xóm 3/2 A 27) thôn 3/2 A
+9|129.7|Nhà văn hóa thôn Đồng Hộ ông Bùi Đức Sinh (thửa
+9|142.2|102 Sương (thửa đất số 4 tờ bản đất số 7, tờ bản đồ số 18) 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+9|154.9|đồ số 18) thôn Đồng Sương
+9|173.8|Hộ ông Nguyễn Thanh Tịnh Nghĩa địa thôn Đồng Sương
+9|186.4|103 (thửa đất số 8, tờ bản đồ số (thửa đất số 3, tờ bản đồ số 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+9|199.0|17) thôn Đồng Sương 11)
+9|218.1|Nhà ông Ông Văn Dũng Nhà ông Lê Văn Ý (thửa
+9|230.6|104 (thửa đất số 2, tờ bản đồ số đất số 3, tờ bản đồ số 14) 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+9|243.3|22) thôn 3/2 A thôn 3/2 B
+9|255.6|Nhà ông Bùi Văn Hợp (thửa
+9|261.9|Trường mầm non Ao Kềnh
+9|268.2|đất số 1, tờ bản đồ số 40)
+9|274.5|105 (thửa đất số 54 tờ bản đồ số 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+9|280.8|khu Đồi Vàng, thôn Ao
+9|287.1|45)
+9|293.4|Kềnh
+9|300.7|Các tuyến đường khác
+9|311.5|Nhà ông Bùi Văn Minh
+9|317.8|Nhà ông Nguyễn Văn Đính
+9|324.1|(thửa đất số 24, tờ bản đồ số
+9|330.4|106 (thửa đất số 67, tờ bản đồ số 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+9|336.7|41) khu Đập Dưới thôn Ao
+9|343.0|45) thôn Ao Kềnh
+9|349.3|Kềnh
+9|372.7|Ngõ trạm biến thế thôn 3/2 Hộ ông Nguyễn Anh Dũng
+9|385.3|107 B (thửa đất số 98, tờ bản đồ (thửa đất số 12, tờ bản đồ số 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+9|397.9|số 9) 10) thôn 3/2B
+9|420.9|Ngõ từ nhà ông Đặng Ngọc Nhà ông Nguyễn Văn Hảo
+9|433.5|108 Ánh (thửa đất số 64 tờ bản (thửa đất số 29, tờ bản đồ số 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+9|446.1|đồ số 9) 9) thôn 3/2B
+9|469.2|Ngõ nhà ông Nguyễn Văn Nhà ông Nguyễn Thanh
+9|481.8|109 Chính (thửa đất số 70 tờ bản Nghi (thửa đất số 78, tờ bản 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+9|494.4|đồ số 9) thôn 3/2 B đồ số 9) thôn 3/2 B
+9|517.4|Ngõ nhà bà Nguyễn Thị Nhà bà Nguyễn Thị Đúi
+9|530.0|110 Xuân Hương (thửa đất số (thửa đất số 44, tờ bản đồ số 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+9|542.6|46, tờ bản đồ số 9) 9) thôn 3/2 B
+9|572.1|515 Bảng giá đất xã Liên Sơn
+10|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+10|36.1|STT Tên đường, phố
+10|42.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+10|54.2|Ngõ nhà bà Nguyễn Thị
+10|60.5|Nhà ông Lê Đức Hùng
+10|66.8|Bảy Phương (thửa đất số
+10|73.1|111 (thửa đất số 30, tờ bản đồ số 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+10|79.5|41, tờ bản đồ số 9) thôn 3/2
+10|85.7|9) thôn 3/2 B
+10|92.1|B
+10|104.5|Ngõ nhà bà Nguyễn Thị Nhà ông Trần Đình Đấu
+10|117.0|112 Hồng (thửa đất số 36, tờ (thửa đất số 2 tờ bản đồ số 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+10|129.7|bản đồ số 9) thôn 3/2 B 9)
+10|141.1|Ngõ nhà ông Nguyễn Tuất Nhà ông Trịnh Ngọc Hà
+10|153.7|113 Thắng (thửa đất số 7 tờ bản (thửa đất số 31, tờ bản đồ số 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+10|166.3|đồ số 8) thôn 3/2 B 8) thôn 3/2 B
+10|177.9|Ngõ nhà bà Nguyễn Thị Nhà ông Lê Khắc Khoa
+10|190.4|114 Huấn (thửa đất số 67, tờ bản (thửa đất số 82, tờ bản đồ số 2.900 2.000 1.300 1.400 1.000 700 1.200 800 600
+10|203.1|đồ số 9) thôn 3/2 B 9) thôn 3/2 B
+10|215.6|Hộ ông Bùi Đức Kiệm xóm Hộ ông Bạch Công Bảy
+10|221.8|115 1.920 1.450 1.000 940 750 480 840 650 470
+10|228.2|Ghên xóm Ghên
+10|240.6|Hộ ông Nguyễn Quang Trấn đập Hồ Ngành, thuộc
+10|246.9|116 1.920 1.450 1.000 940 750 480 840 650 470
+10|253.2|Phong xóm Ngành
+10|265.7|Hộ ông Nguyễn Văn Công Hộ ông Nguyễn Văn Thị
+10|272.0|117 1.920 1.450 1.000 940 750 480 840 650 470
+10|278.3|xóm Ngăm xóm Ngăm
+10|290.8|Hộ ông Bùi Ngọc Loan xóm Hộ ông Nguyễn Ngọc Vĩnh
+10|297.0|118 Các tuyến đường khác 1.920 1.450 1.000 940 750 480 840 650 470
+10|303.4|Ngăm xóm Ngăm
+10|315.9|Hộ ông Bùi Thanh Thà xóm Hộ ông Bạch Công Lữ xóm
+10|322.1|119 1.920 1.450 1.000 940 750 480 840 650 470
+10|328.5|Ghên Ghên
+10|341.0|Ngã ba nhà ông Vũ Viết Hết thửa đất nhà ông Vũ
+10|353.5|120 Quý (tại thửa đất số 55, tờ Viết Hiển (tại thửa đất số 1.920 1.450 1.000 940 750 480 840 650 470
+10|366.2|bản đồ 197-a) 49, tờ bản đồ 197-a)
+10|378.7|Nhà ông Nguyễn Văn Đoàn Hết nhà ông Mai Văn Hải
+10|391.1|121 (tại thửa đất số 123, tờ bản (tại thửa đất số 18, tờ bản 1.920 1.450 1.000 940 750 480 840 650 470
+10|403.9|đồ 198-đ) đồ 222-a-pl 01)
+10|416.4|Hộ ông Phạm Văn Lộc (tại Hết nhà ông Bùi Văn Từ
+10|428.9|122 thửa đất số 74, tờ bản đồ (tại thửa đất số 147, tờ bản 1.920 1.450 1.000 940 750 480 840 650 470
+10|441.6|197-d-pl 02) đồ 197-d)
+10|456.8|Hết hộ ông Bùi Thành Năm
+10|469.4|123 Ngã ba xóm Liên Hợp (tại thửa đất số 29, tờ bản 1.920 1.450 1.000 940 750 480 840 650 470
+10|482.0|đồ 197-B)
+10|500.7|Hết thửa đất của hộ ông
+10|513.3|Nguyễn Văn Nhã (tại thửa
+10|519.6|124 Đường trục chính 1.920 1.450 1.000 940 750 480 840 650 470
+10|526.0|đất số 74, tờ bản đồ 198-B)
+10|538.6|xóm 23/9
+10|572.1|516 Bảng giá đất xã Liên Sơn
+11|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+11|36.1|STT Tên đường, phố
+11|42.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+11|54.4|Nhà ông Kháng Bưởi (tại Hết thửa đất của hộ ông
+11|66.8|125 thửa đất số 184, tờ bản đồ Kiêm Trang (tại thửa đất số 1.920 1.450 1.000 940 750 480 840 650 470
+11|79.6|198-c) 62, tờ bản đồ 198-B)
+11|91.2|Hết thửa đất của hộ ông
+11|103.7|126 Đường trục chính Hoàng Trọng Cư (tại thửa 1.920 1.450 1.000 940 750 480 840 650 470
+11|116.4|đất số 80, tờ bản đồ 198-a)
+11|127.9|Nhà ông Lâm Cương (tại Hết thửa đất của hộ nhà ông
+11|140.4|127 thửa đất số 38, tờ bản đồ Vũ Văn Hòa (tại thửa đất số 1.920 1.450 1.000 940 750 480 840 650 470
+11|153.1|174 - đ) 21, tờ bản đồ 174 - đ)
+11|165.5|Nhà ông Nguyễn Ngọc Tin Nhà ông Ông Văn Hùng
+11|178.0|128 (thửa đất số 48 tờ bản đồ số (thửa đất số 18 tờ bản đồ số 1.920 1.450 1.000 940 750 480 840 650 470
+11|190.7|17) thôn Đồng Sương 22) thôn 3/2 A
+11|206.9|Nhà ông Nguyễn Văn Kiệm Nhà ông Bùi Văn Hạnh
+11|219.5|129 (thửa đất số 8 tờ bản đồ số (thửa đất số 84 tờ bản đồ số 1.920 1.450 1.000 940 750 480 840 650 470
+11|232.1|22) thôn 3/2 A 16) thôn Đồng Sương
+11|250.7|Hộ ông Hoàng Trung Kiên Hộ ông Hoàng Văn Hưng
+11|263.3|130 (thửa đất số 32 tờ bản đồ số (thửa đất số 17 tờ bản đồ số 1.920 1.450 1.000 940 750 480 840 650 470
+11|275.9|17) thôn Đồng Sương 17) thôn Đồng Sương
+11|293.0|Nhà ông Mai Thanh Vương Nhà ông Phạm Văn Bình
+11|300.1|Các tuyến đường khác
+11|305.6|131 (thửa đất số 30 tờ bản đồ số (thửa đất số 46 tờ bản đồ số 1.920 1.450 1.000 940 750 480 840 650 470
+11|318.2|27) thôn 3/2 A 22) thôn 3/2 A
+11|333.2|Nhà ông Nguyễn Chủ Nhà ông Nguyễn Văn Ngân
+11|345.7|132 Nhiệm (thửa đất số 73 tờ (thửa đất số 26 tờ bản đồ số 1.920 1.450 1.000 940 750 480 840 650 470
+11|358.4|bản đồ số 32) thôn Sòng 33) thôn Sòng
+11|370.9|Nhà văn hóa thôn Sòng Nhà ông Nguyễn Văn Tặng
+11|383.3|133 (thửa đất số 116 tờ bản đồ (thửa đất số 432A tờ bản đồ 1.920 1.450 1.000 940 750 480 840 650 470
+11|396.1|số 34) số 35) thôn Sòng
+11|408.5|Ngã ba nhà ông Nguyễn Nhà ông Nguyễn Văn Điền
+11|421.1|134 Văn Hùng (thửa đất số 27 tờ (thửa đất số 28 tờ bản đồ số 1.920 1.450 1.000 940 750 480 840 650 470
+11|433.8|bản đồ số 36) 37) thôn Sòng
+11|446.3|Nhà ông Bùi Văn Quyên Nhà ông Vũ Xuân Thiều
+11|458.7|135 (thửa đất số 32 tờ bản đồ số (thửa đất số 59 tờ bản đồ số 1.920 1.450 1.000 940 750 480 840 650 470
+11|471.5|30) thôn Sòng 27) thôn Sòng
+11|483.9|Ngã ba nhà ông Bạch Văn Vườn rau Hữu Cơ thôn
+11|496.4|136 Chính (thửa đất số 148 tờ Sòng (thửa đất số 159 tờ 1.920 1.450 1.000 940 750 480 840 650 470
+11|509.1|bản đồ số 34) bản đồ số 35)
+11|521.6|Nhà ông Nguyễn Văn Tiên
+11|534.1|137 (thửa đất số 196 tờ bản đồ Suối đi Ngô Sẻ thôn Sòng 1.920 1.450 1.000 940 750 480 840 650 470
+11|546.8|số 34)
+11|572.1|517 Bảng giá đất xã Liên Sơn
+12|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+12|36.1|STT Tên đường, phố
+12|42.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+12|54.4|Nhà ông Nguyễn Văn Dũng Nhà ông Nguyễn Văn Binh
+12|66.8|138 (thửa đất số 4A tờ bản đồ số (thửa đất số 10 tờ bản đồ số 1.920 1.450 1.000 940 750 480 840 650 470
+12|79.6|30) 30) thôn Sòng
+12|95.7|Nhà bà Nguyễn Thị Thủy Nghĩa địa thôn 3/2A-B
+12|108.3|139 (thửa đất số 43 tờ bản đồ số (thửa đất số 42 tờ bản đồ số 1.920 1.450 1.000 940 750 480 840 650 470
+12|120.9|15) thôn 3/2 A 14)
+12|143.4|Nhà bà Tạ Thị Lâm (thửa Nhà ông Tạ Thanh Sơn
+12|156.0|140 đất số 119 tờ bản đồ số 26) (thửa đất số 107 tờ bản đồ 1.920 1.450 1.000 940 750 480 840 650 470
+12|168.6|thôn 3/2 A số 26) 3/2 A
+12|190.8|Ngõ hộ ông Nguyễn Hồng Hộ ông Nguyễn Văn Triệu
+12|203.4|141 Chí (thửa đất số 35 tờ bản (thửa đất số 17 tờ bản đồ số 1.920 1.450 1.000 940 750 480 840 650 470
+12|216.0|đồ số 34) thôn Sòng 33) thôn Sòng
+12|231.9|Hộ ông nguyễn Hồng Chỉ Hộ ông Bùi Văn Giới (thửa
+12|244.4|142 (thửa đất số 100 tờ bản đồ đất số 27A tờ bản đồ số 31) 1.920 1.450 1.000 940 750 480 840 650 470
+12|257.1|số 30) thôn Sòng thôn Sòng
+12|269.6|Hộ ông Nguyễn Văn Lụa
+12|275.8|Ngầm Sòng (thửa đất số 76
+12|282.0|143 (thửa đất số 175 tờ bản đồ 1.920 1.450 1.000 940 750 480 840 650 470
+12|288.4|tờ bản đồ số 36)
+12|294.8|số 36) thôn Sòng
+12|299.6|Các tuyến đường khác
+12|307.3|Khu Đồi láo, khu nhà ông
+12|313.5|144 Đinh Xuân Khang xóm Lạt. 1.440 1.000 800 750 480 370 650 470 370
+12|319.9|Bùi Văn Quân xóm Chũm
+12|332.7|Hộ Bà Nguyễn Thị Riềm
+12|338.9|145 Hộ ông Nguyễn Văn Thỏa 1.440 1.000 800 750 480 370 650 470 370
+12|345.3|xóm Ngành
+12|358.3|Hộ ông Nguyễn Đức Hán Hộ ông Nguyễn Đình Riệm
+12|364.5|146 1.440 1.000 800 750 480 370 650 470 370
+12|370.9|xóm Ngành xóm Ngành
+12|383.0|Nhà ông Nguyễn Thanh Hết thửa đất của hộ ông
+12|395.5|147 Vương (tại thửa đất số 94, Nguyễn Đức Lý (tại thửa 1.440 1.000 800 750 480 370 650 470 370
+12|408.2|tờ bản đồ 173 e) đất số 87, tờ bản đồ 173 e)
+12|420.3|Hộ bà Mai Thị Vân (tại Hết thửa đất của hộ ông
+12|432.8|148 thửa đất số 61, tờ bản đồ Đào Văn Giòn (tại thửa đất 1.440 1.000 800 750 480 370 650 470 370
+12|445.5|198 c) số 20, tờ bản đồ 198 c)
+12|457.9|Hết thửa đất nhà ông Tư
+12|464.1|Nhà ông Thực Hạ xóm Đồn
+12|470.5|Nông xóm Đồn Vận (tại
+12|476.7|149 Vận (tại thửa đất số 62, tờ 1.440 1.000 800 750 480 370 650 470 370
+12|483.1|thửa đất số 73, tờ bản đồ
+12|489.3|bản đồ 173 e)
+12|495.7|197.B- pl 01)
+12|514.3|Hết thửa đất của hộ nhà ông
+12|526.9|150 Đường trục chính Nguyễn Đình Văn (tại thửa 1.440 1.000 800 750 480 370 650 470 370
+12|539.5|đất số 11, tờ bản đồ 197-e)
+12|572.1|518 Bảng giá đất xã Liên Sơn
+13|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+13|36.1|STT Tên đường, phố
+13|42.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+13|60.5|Hết thửa đất của hộ ông Bùi
+13|73.1|151 Đường trục chính Quang Tuấn (tại thửa đất số 1.440 1.000 800 750 480 370 650 470 370
+13|85.7|01, tờ bản đồ 222 a- pl 01)
+13|104.5|Nhà ông Đinh Công Tôn
+13|110.8|152 UBND xã Cao Sơn cũ 2.500 2.200 1.300 1.200 1.100 700 1.100 900 600
+13|117.1|(xóm Đồng Lau)
+13|130.3|Ngã ba cổng trụ sở Ủy ban Giao nhau với đường
+13|136.6|153 2.500 1.650 1.300 980 650 490 850 560 470
+13|142.9|nhân dân xã Cao Sơn cũ Trường Sơn A
+13|156.3|Xóm Liên Hòa (xóm Suối
+13|162.5|154 Ngã ba Liên Hòa Đầm Đa 1.000 780 730 430 310 290 430 310 250
+13|168.9|Cốc trước đây).
+13|187.5|Điểm bưu điện văn hóa xã Hộ ông Nguyễn Văn Thạnh
+13|200.1|155 (thửa đất số 33, tờ bản đồ số (xóm Trại Hòa, thửa đất số 1.000 780 730 430 310 290 430 310 250
+13|212.7|170-C) 260, tờ bản đồ số 170-đ-04)
+13|239.9|Ngã ba trường trung học
+13|246.2|Hộ ông Nguyễn Danh Kỳ,
+13|252.5|(Hộ ông Hoàng Văn Năm,
+13|258.8|156 xóm Liên Hòa (thửa đất số 1.000 780 730 430 310 290 430 310 250
+13|265.1|xóm Đầm Đa, thửa đất số
+13|271.4|03, tờ bản đồ số 171-C)
+13|277.7|49, tờ bản đồ số 170-b)
+13|298.7|Các tuyến đường khác Hộ ông Hoàng Văn Thâm Cổng trang trại ông Thái
+13|311.2|157 (xóm Liên Hòa, thửa đất số Ngô Đức (thửa đất số 110, 1.000 780 730 430 310 290 430 310 250
+13|323.9|63, tờ bản đồ số 170-d) tờ bản đồ số 170-e)
+13|336.3|Cổng trang trại bà Nguyễn
+13|342.5|Hộ bà Hoàng Thị Hải (xóm
+13|348.9|Thị Phin (xóm Đầm Đa,
+13|355.1|158 Đầm Đa, thửa đất số 44, tờ 1.000 780 730 430 310 290 430 310 250
+13|361.5|thửa đất số 683, tờ bản đồ
+13|367.7|bản đồ số 170-C)
+13|374.1|số 01)
+13|386.6|Hộ ông Đinh Công Tôn Hộ ông Nguyễn Văn Chiến
+13|399.1|159 xóm Đồng Lau (thửa đất số xóm Vai Đào (thửa đất số 1.000 780 730 430 310 290 430 310 250
+13|411.8|11, tờ bản đồ 216-B-II) 79, tờ bản đồ 216-E-II)
+13|424.3|Các xóm Cột Bài, Bằng Gà,
+13|430.5|160 Đường Trường Sơn A 1.000 780 730 430 310 290 430 310 250
+13|436.9|Tháy Mỏ, suối Bu
+13|454.5|Ngã ba xóm Suối Cỏ (cổng
+13|467.1|hộ ông Hoàng Văn Hưng, Hộ bà Hoàng Thị Cùn (thửa
+13|473.4|161 780 730 530 310 290 220 310 250 220
+13|479.7|xóm Suối Cỏ, thửa đất số số 129, tờ bản đồ số 169-e)
+13|492.3|30, tờ bản đồ số 169-e)
+13|516.2|Hộ ông Nguyễn Văn Thạnh Hộ ông Bùi Văn Kim (xóm
+13|528.8|162 (xóm Trại Hòa, thửa đất số Suối Cỏ, thửa đất số 104, tờ 780 730 530 310 290 220 310 250 220
+13|541.4|260, tờ bản đồ số 170-đ-04) bản đồ số 169-e)
+13|572.1|519 Bảng giá đất xã Liên Sơn
+14|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+14|36.1|STT Tên đường, phố
+14|42.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+14|54.2|Ngã ba đoạn hộ ông Hoàng
+14|60.5|Hộ ông Bùi Văn Phú (xóm
+14|66.8|Văn Phú (xóm Trại Hòa,
+14|73.1|163 Trại Hòa, thửa đất số 120, 780 730 530 310 290 220 310 250 220
+14|79.5|thửa đất số 95, tờ bản đồ số
+14|85.7|tờ bản đồ số 170-C)
+14|92.1|170-C)
+14|104.4|Hộ ông Bùi Văn Thiêm
+14|110.7|Hộ ông Đinh Văn Luận
+14|117.0|xóm Thành Sơn (thửa đất số
+14|123.3|164 xóm Hui (thửa đất số: 142, 780 730 530 310 290 220 310 250 220
+14|129.6|209, tờ bản đồ 192-C-III,
+14|135.9|tờ bản đồ 169-Đ-IV)
+14|142.2|xóm Trại Mới cũ)
+14|160.9|Ngã ba xóm Trại Hòa (cổng
+14|173.5|hộ ông Hoàng Văn Chung, Thửa đất Hà Nội (thửa số
+14|179.8|165 730 530 350 370 260 240 280 230 200
+14|186.1|xóm Trại Hòa, thửa đất số 21, tờ bản đồ số 170-e)
+14|198.8|20, tờ bản đồ số 170-C)
+14|218.0|Xóm Liên Hòa (xóm Suối
+14|224.2|166 Đường trục chính 730 530 350 370 260 240 280 230 200
+14|230.6|Cốc trước đây)
+14|243.4|Ngã ba hộ ông Hoàng Văn
+14|248.8|Các tuyến đường khác Ngã ba hộ ông Hoàng Văn
+14|256.0|Giang, xóm Liên Hòa (thửa
+14|262.2|167 Thìn (thửa số 53, tờ bản đồ 730 530 350 370 260 240 280 230 200
+14|268.6|đất số 59, tờ bản đồ số 170-
+14|274.8|số 170-e)
+14|281.2|d)
+14|293.6|Ngã ba xóm Đầm Đa (Hộ
+14|299.8|Thửa đất hộ ông Đinh Thế
+14|306.2|ông Nam Hải, xóm Đầm
+14|312.4|168 Thi (thửa số 41, tờ bản đồ 730 530 350 370 260 240 280 230 200
+14|318.8|Đa, thửa đất số 33, tờ bản
+14|325.0|số 170-d)
+14|331.4|đồ số 170-b)
+14|350.0|Ngã ba cổng hộ ông
+14|356.3|Cổng hộ ông Hoàng Văn
+14|362.6|Nguyễn Văn Thạnh, xóm
+14|368.9|Chung (cổng trường tiểu
+14|375.2|169 Trại Hòa, đoạn rẽ lên 730 530 350 370 260 240 280 230 200
+14|381.5|học xã Hợp Hòa, thửa đất
+14|387.8|trường bắn, (thửa đất số
+14|394.1|số 95, tờ bản đồ số 170-C)
+14|400.4|260, tờ bản đồ số 170-đ-04)
+14|419.3|Hộ ông Nguyễn Văn Chiến Hộ ông Quách Đình Khánh
+14|431.7|170 xóm Vai Đào (thửa đất số: xóm Vai Đào (Thửa đất số 730 530 350 370 260 240 280 230 200
+14|444.5|79, tờ bản đồ 216-E-II) 01, tờ bản đồ 217-C-II)
+14|456.8|Có mặt giáp đường giao
+14|469.4|thông chính của Khu đô thị
+14|475.7|171 6.000 3.280 2.480 4.200 3.500 2.700 3.900 3.100 2.300
+14|482.0|sinh thái và dịch vụ Cửu
+14|494.6|Long
+14|500.2|Các khu đô thị, tái định cư
+14|507.0|Có mặt giáp đường giao
+14|519.6|thông còn lại của Khu đô thị
+14|525.8|172 6.000 3.280 2.480 4.200 3.500 2.700 3.900 3.100 2.300
+14|532.2|sinh thái và dịch vụ Cửu
+14|544.8|Long
+14|572.1|520 Bảng giá đất xã Liên Sơn
+15|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+15|36.1|STT Tên đường, phố
+15|42.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+15|55.7|Có mặt giáp đường giao
+15|68.3|173 thông chính của khu nhà ở 6.000 3.280 2.480 4.200 3.500 2.700 3.900 3.100 2.300
+15|80.9|Giếng Xạ 1, 2
+15|94.9|Có mặt giáp đường giao
+15|107.4|174 thông còn lại của khu nhà ở 6.000 3.280 2.480 4.200 3.500 2.700 3.900 3.100 2.300
+15|120.1|Giếng Xạ 1, 2
+15|132.6|Có mặt giáp đường Hồ Chí
+15|145.2|Minh (Quốc lộ 21A) khu tái
+15|157.7|175 định cư nhà máy xi măng 6.000 3.280 2.480 4.200 3.500 2.700 3.900 3.100 2.300
+15|170.4|Trung Sơn tại xóm Bến
+15|183.0|Cuối
+15|195.4|Có mặt giáp đường chính
+15|208.0|khu tái định cư nhà máy xi
+15|214.2|176 6.000 3.280 2.480 4.200 3.500 2.700 3.900 3.100 2.300
+15|220.6|măng Trung Sơn tại xóm
+15|233.2|Bến Cuối
+15|245.6|Có mặt giáp đường còn lại
+15|258.2|khu tái định cư nhà máy xi
+15|264.4|177 6.000 3.280 2.480 4.200 3.500 2.700 3.900 3.100 2.300
+15|268.6|Các khu đô thị, tái định cư măng Trung Sơn tại xóm
+15|283.4|Bến Cuối
+15|295.7|Có mặt giáp trục đường khu
+15|308.3|tái định cư nhà máy xi măng
+15|314.6|178 6.000 3.280 2.480 4.200 3.500 2.700 3.900 3.100 2.300
+15|320.9|Trung Sơn tại Xóm Lộc
+15|333.5|Môn
+15|352.1|Có mặt giáp trục đường khu
+15|364.7|179 tái định cư nhà máy xi măng 6.000 3.280 2.480 4.200 3.500 2.700 3.900 3.100 2.300
+15|377.3|Trung Sơn tại xóm Mái
+15|396.1|Có mặt giáp đường chính
+15|408.7|khu tái định cư các hộ liền
+15|414.9|180 6.000 3.280 2.480 4.200 3.500 2.700 3.900 3.100 2.300
+15|421.3|kề nhà máy xi măng Trung
+15|433.9|Sơn tại xóm Ao Kềnh
+15|446.3|Có mặt giáp đường còn lại
+15|458.9|khu tái định cư các hộ liền
+15|465.1|181 6.000 3.280 2.480 4.200 3.500 2.700 3.900 3.100 2.300
+15|471.5|kề nhà máy xi măng Trung
+15|484.1|Sơn tại xóm Ao Kềnh
+15|496.5|Các tuyến đường khác
+15|502.9|182 530 210 190
+15|509.1|chưa có tên trong bảng giá
+15|572.1|521 Bảng giá đất xã Liên Sơn

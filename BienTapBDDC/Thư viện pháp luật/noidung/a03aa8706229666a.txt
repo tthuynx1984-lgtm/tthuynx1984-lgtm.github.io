@@ -1,0 +1,2475 @@
+1|58.6|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|73.6|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|106.4|Số: 61/2026/QĐ-UBND Phú Thọ, ngày 09 tháng 10 năm 2026
+1|152.0|QUYẾT ĐỊNH
+1|168.1|Ban hành Định mức kinh tế - kỹ thuật thu gom, vận chuyển, xử lý chất thải
+1|184.1|rắn sinh hoạt và vệ sinh công cộng trên địa bàn tỉnh Phú Thọ
+1|215.0|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|238.6|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15 được
+1|256.4|sửa đổi, bổ sung bởi Luật số 87/2025/QH15;
+1|280.0|Căn cứ Luật Bảo vệ môi trường số 72/2020/QH14; Luật sửa đổi, bổ sung một
+1|297.8|số điều của 15 Luật trong lĩnh vực nông nghiệp và môi trường số 146/2025/QH15;
+1|321.4|Căn cứ Nghị định số 32/2019/NĐ-CP ngày 10 tháng 4 năm 2019 của Chính
+1|339.2|phủ quy định giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ
+1|357.0|công sử dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên;
+1|380.6|Căn cứ Nghị định số 349/2026/NĐ-CP ngày 09 tháng 9 năm 2026 của
+1|398.4|Chính phủ sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết một
+1|416.0|số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu;
+1|439.8|Căn cứ Nghị định số 08/2022/NĐ-CP ngày 10 tháng 01 năm 2022 của
+1|457.4|Chính phủ quy định chi tiết một số điều của Luật Bảo vệ môi trường được sửa
+1|475.2|đổi, bổ sung bởi Nghị định số 05/2025/NĐ-CP ngày 06 tháng 01 năm 2025 và
+1|492.9|Nghị định số 48/2026/NĐ-CP ngày 29 tháng 01 năm 2026;
+1|516.6|Căn cứ Thông tư số 16/2021/TT-BTNMT ngày 27 tháng 9 năm 2021 của
+1|534.3|Bộ trưởng Bộ Tài nguyên và Môi trường quy định xây dựng định mức kinh tế - kỹ
+1|552.0|thuật thuộc phạm vi quản lý nhà nước của Bộ Tài nguyên và Môi trường;
+1|575.7|Căn cứ Thông tư số 35/2024/TT-BTNMT ngày 19 tháng 12 năm 2024 của
+1|593.4|Bộ trưởng Bộ Tài nguyên và Môi trường ban hành quy trình kỹ thuật thu gom,
+1|611.1|vận chuyển, xử lý chất thải rắn sinh hoạt;
+1|634.9|Căn cứ Thông tư số 36/2024/TT-BTNMT ngày 20 tháng 12 năm 2024 của
+1|652.5|Bộ trưởng Bộ Tài nguyên và Môi trường ban hành định mức kinh tế - kỹ thuật thu
+1|670.3|gom, vận chuyển, xử lý chất thải rắn sinh hoạt;
+1|694.0|Căn cứ Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025 của
+1|711.7|Bộ trưởng Bộ Nông nghiệp và Môi trường quy định phân cấp, phân định thẩm
+1|729.4|quyền quản lý nhà nước trong lĩnh vực môi trường và biến đổi khí hậu;
+1|753.1|Theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường tại Tờ trình số
+1|770.9|1333/TTr-SNN&MT ngày 02 tháng 10 năm 2026;
+2|58.4|Ủy ban nhân dân ban hành Quyết định ban hành Định mức kinh tế - kỹ
+2|76.1|thuật thu gom, vận chuyển, xử lý chất thải rắn sinh hoạt và vệ sinh công cộng trên
+2|93.9|địa bàn tỉnh Phú Thọ.
+2|117.5|Điều 1. Ban hành kèm theo Quyết định này Định mức kinh tế - kỹ thuật thu
+2|135.3|gom, vận chuyển, xử lý chất thải rắn sinh hoạt và vệ sinh công cộng trên địa bàn
+2|152.9|tỉnh Phú Thọ (Chi tiết tại Phụ lục kèm theo).
+2|176.9|Điều 2. Tổ chức thực hiện
+2|200.3|1. Các cơ quan, tổ chức, đơn vị, cá nhân có liên quan sử dụng định mức
+2|218.1|ban hành kèm theo Quyết định này làm căn cứ xác định hao phí trực tiếp khi lập
+2|235.9|dự toán, phương án giá, tổ chức đặt hàng, đấu thầu, nghiệm thu và thanh toán dịch
+2|253.5|vụ theo đúng thẩm quyền, trình tự, thủ tục quy định của pháp luật; không được tự
+2|271.3|điều chỉnh trị số định mức hoặc tự quyết định giá, đơn giá trái thẩm quyền. Trong
+2|288.9|quá trình thực hiện, trường hợp phát sinh khó khăn, vướng mắc, các cơ quan, tổ
+2|306.7|chức, đơn vị, cá nhân kịp thời báo cáo Sở Nông nghiệp và Môi trường để được
+2|324.3|hướng dẫn theo thẩm quyền.
+2|348.1|2. Đối với công việc thu gom, vận chuyển, xử lý chất thải rắn sinh hoạt
+2|365.8|chưa được quy định tại Phụ lục ban hành kèm theo Quyết định này thì áp dụng
+2|383.5|định mức tương ứng tại Thông tư số 36/2024/TT-BTNMT khi đáp ứng đầy đủ
+2|401.2|phạm vi, đối tượng chất thải, thành phần công việc, quy trình kỹ thuật, phương
+2|418.9|tiện, thiết bị, công suất, cự ly và điều kiện áp dụng của định mức đó; không áp
+2|436.6|dụng đồng thời hai định mức cho cùng một khối lượng, cùng một công đoạn.
+2|460.3|3. Sở Nông nghiệp và Môi trường chủ trì theo dõi, kiểm tra việc áp dụng
+2|478.1|định mức; thực hiện nhiệm vụ thẩm định phương án giá và trình Ủy ban nhân dân
+2|495.8|tỉnh quyết định giá theo quy định của pháp luật về giá và phân công của Ủy ban
+2|513.5|nhân dân tỉnh; tổng hợp khó khăn, vướng mắc, báo cáo Ủy ban nhân dân tỉnh xem
+2|531.2|xét sửa đổi, bổ sung định mức khi cần thiết.
+2|555.1|Điều 3. Quy định chuyển tiếp
+2|578.6|1. Đối với sản phẩm, dịch vụ thu gom, vận chuyển, xử lý chất thải rắn sinh
+2|596.3|hoạt và vệ sinh công cộng đã có quyết định đặt hàng, ký hợp đồng đặt hàng trước
+2|614.0|ngày 09 tháng 9 năm 2026 thì tiếp tục thực hiện theo quy định tại điểm a khoản 1
+2|631.8|Điều 27 Nghị định số 349/2026/NĐ-CP ngày 09 tháng 9 năm 2026 của Chính
+2|649.4|phủ.
+2|673.2|2. Đối với việc đặt hàng dịch vụ thu gom, vận chuyển, xử lý chất thải rắn
+2|690.9|sinh hoạt và vệ sinh công cộng sử dụng ngân sách nhà nước từ nguồn chi thường
+2|708.6|xuyên đã được giao dự toán ngân sách nhà nước năm 2026 nhưng chưa có quyết
+2|726.3|định đặt hàng, chưa ký hợp đồng đặt hàng thì cơ quan đặt hàng quyết định việc
+3|58.4|áp dụng theo quy định tại điểm b khoản 1 Điều 27 Nghị định số 349/2026/NĐ-CP
+3|76.1|của Chính phủ.
+3|99.9|3. Đối với định mức kinh tế - kỹ thuật, định mức chi phí (nếu có) đã được
+3|117.5|cơ quan có thẩm quyền ban hành trước ngày 09 tháng 9 năm 2026, việc chuyển
+3|135.3|tiếp thực hiện theo điểm c khoản 1 Điều 27 Nghị định số 349/2026/NĐ-CP và quy
+3|152.9|định pháp luật có liên quan.
+3|176.7|4. Đối với dự toán, phương án đặt hàng hoặc dự toán gói thầu chưa được
+3|194.3|phê duyệt tại thời điểm Quyết định này có hiệu lực và không thuộc trường hợp
+3|212.1|chuyển tiếp quy định tại Điều 27 Nghị định số 349/2026/NĐ-CP, áp dụng định
+3|229.9|mức kinh tế - kỹ thuật ban hành kèm theo Quyết định này để lập, điều chỉnh dự
+3|247.5|toán. Việc xác định giá, đơn giá và các nội dung có liên quan thực hiện theo quy
+3|265.3|định của pháp luật.
+3|289.2|Điều 4. Hiệu lực thi hành
+3|312.7|1. Quyết định này có hiệu lực thi hành kể từ ngày 09 tháng 10 năm 2026.
+3|336.3|2. Trường hợp văn bản quy phạm pháp luật được viện dẫn tại Quyết định
+3|354.1|này được sửa đổi, bổ sung hoặc thay thế thì thực hiện theo văn bản sửa đổi, bổ
+3|371.8|sung hoặc thay thế đó.
+3|395.7|Điều 5. Trách nhiệm thi hành
+3|419.2|Chánh Văn phòng Ủy ban nhân dân tỉnh; Thủ trưởng các sở, ban, ngành,
+3|436.9|đoàn thể tỉnh; Chủ tịch Ủy ban nhân dân các xã, phường; Thủ trưởng các cơ quan,
+3|454.6|đơn vị, tổ chức và các cá nhân có liên quan chịu trách nhiệm thi hành Quyết
+3|472.3|định này./.
+3|520.1|TM. ỦY BAN NHÂN DÂN
+3|536.1|KT. CHỦ TỊCH
+3|552.2|PHÓ CHỦ TỊCH
+3|584.4|Phan Trọng Tấn
+4|58.6|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+4|73.6|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+4|122.7|PHỤ LỤC
+4|138.8|Định mức kinh tế - kỹ thuật thu gom, vận chuyển, xử lý chất thải rắn
+4|154.9|sinh hoạt và vệ sinh công cộng trên địa bàn tỉnh Phú Thọ
+4|170.6|(Kèm theo Quyết định số 61/2026/QĐ-UBND ngày 09 tháng 10 năm 2026
+4|187.5|của Ủy ban nhân dân tỉnh Phú Thọ)
+4|233.6|PHẦN I. QUY ĐỊNH CHUNG
+4|264.4|1. Phạm vi và đối tượng áp dụng:
+4|285.7|a) Phạm vi điều chỉnh: Định mức này quy định định mức kinh tế - kỹ thuật
+4|301.8|thu gom, vận chuyển, xử lý chất thải rắn sinh hoạt chưa phân loại tại nguồn và vệ
+4|317.7|sinh công cộng trên địa bàn tỉnh Phú Thọ, gồm:
+4|339.0|- Các định mức kinh tế - kỹ thuật thu gom, vận chuyển chất thải rắn sinh
+4|355.0|hoạt: Xúc rác sinh hoạt tại điểm tập kết lên phương tiện vận chuyển bằng thủ
+4|371.1|công; Xúc rác sinh hoạt tại điểm tập kết lên phương tiện vận chuyển bằng cơ giới;
+4|387.2|Công tác thu gom chất thải rắn sinh hoạt tại các ngõ, ngách, đường xóm bằng thủ
+4|403.4|công; Thu gom rác sinh hoạt từ các xe thô sơ (xe đẩy tay) tại các điểm tập kết lên
+4|419.5|xe cuốn ép trọng tải ≤ 5 tấn, vận chuyển đến địa điểm đổ rác với cự ly 15 km < L
+4|435.6|≤ 20 km; Thu gom rác sinh hoạt từ các xe thô sơ (xe đẩy tay) tại các điểm tập kết
+4|451.6|lên xe cuốn ép trọng tải > 5 tấn đến ≤ 10 tấn, vận chuyển đến địa điểm đổ rác với
+4|467.7|cự ly 15 km < L ≤ 20 km; Thu gom rác sinh hoạt từ các xe thô sơ (xe đẩy tay) tại
+4|483.8|các điểm tập kết lên xe cuốn ép trọng tải > 10 tấn, vận chuyển đến địa điểm đổ
+4|500.0|rác với cự ly 15 km < L ≤ 20 km; Thu gom rác sinh hoạt từ thùng rác nhựa tại các
+4|516.1|điểm tập kết lên xe cuốn ép trọng tải > 5 tấn đến ≤ 10 tấn, vận chuyển đến địa
+4|532.2|điểm đổ rác với cự ly 15 km < L ≤ 20 km; Thu gom rác sinh hoạt đến điểm tập
+4|548.3|kết bằng xe gắn máy điện; Vận chuyển rác sinh hoạt từ điểm tập kết đến cơ sở
+4|564.3|tiếp nhận bằng xe cuốn ép trọng tải ≤ 5 tấn với cự ly vận chuyển 15 km < L ≤ 20
+4|580.4|km; Vận chuyển rác sinh hoạt từ điểm tập kết đến cơ sở tiếp nhận bằng xe cuốn
+4|596.5|ép trọng tải > 5 tấn đến ≤ 10 tấn với cự ly vận chuyển 15 km < L ≤ 20 km; Vận
+4|612.7|chuyển rác sinh hoạt từ điểm tập kết đến cơ sở tiếp nhận bằng xe cuốn ép trọng
+4|628.7|tải > 10 tấn với cự ly vận chuyển 15 km < L ≤ 20 km.
+4|649.9|- Các định mức kinh tế - kỹ thuật xử lý chất thải rắn sinh hoạt: Vận hành
+4|666.0|cơ sở xử lý chất thải rắn sinh hoạt bằng công nghệ hỗn hợp, công suất từ 200 đến
+4|682.0|250 tấn/ngày đêm.
+4|703.2|- Các định mức kinh tế - kỹ thuật vệ sinh công cộng: Xúc dọn chất thải rắn
+4|719.3|xây dựng lên phương tiện vận chuyển bằng thủ công; Xúc dọn chất thải cồng kềnh
+4|735.4|lên phương tiện vận chuyển bằng thủ công; Xúc dọn chất thải rắn xây dựng tại
+4|751.4|các điểm tập kết tập trung lên phương tiện vận chuyển bằng cơ giới; Xúc dọn chất
+4|767.5|thải cồng kềnh tại các điểm tập kết tập trung lên phương tiện vận chuyển bằng cơ
+5|58.4|giới; Vận chuyển chất thải rắn xây dựng bằng ô tô tự đổ < 5 tấn đến nơi xử lý;
+5|74.6|Vận chuyển đất xô trên mặt đường, rãnh tam giác bằng ô tô tự đổ < 5 tấn đến nơi
+5|90.7|xử lý; Duy trì vệ sinh đường phố ban ngày bằng thủ công; Duy trì vệ sinh ngõ,
+5|106.7|ngách, hẻm, ngõ xóm bằng thủ công; Quét, gom rác đường phố bằng thủ công;
+5|122.8|Quét, gom rác hè phố bằng thủ công; Quét, gom rác quảng trường bằng thủ công;
+5|138.9|Quét, gom rác trong công viên bằng thủ công; Quét đường phố bằng cơ giới; Duy
+5|155.0|trì dải phân cách bằng thủ công; Tua vỉa hè, thu dọn phế thải ở gốc cây, cột điện,
+5|171.2|miệng cống hàm ếch; Tưới nước, rửa đường bằng ô tô tưới nước < 10 m³; Vận
+5|187.3|hành hệ thống bơm nước cấp nước rửa đường; Vệ sinh xe đẩy tay thu gom chất
+5|203.3|thải rắn sinh hoạt; Duy trì nhà vệ sinh công cộng (nhà vệ sinh xây cố định); Vệ
+5|219.4|sinh, hót đất xô trên mặt đường, rãnh tam giác lên phương tiện vận chuyển bằng
+5|235.4|thủ công.
+5|256.6|b) Đối tượng áp dụng là cơ quan nhà nước; đơn vị được giao nhiệm vụ, đặt
+5|272.7|hàng hoặc tổ chức lựa chọn đơn vị cung ứng; tổ chức, cá nhân cung ứng dịch vụ;
+5|288.8|cơ quan, tổ chức, cá nhân có liên quan đến việc lập, thẩm định dự toán, phương
+5|304.8|án giá, nghiệm thu và thanh toán dịch vụ.
+5|326.1|2. Kết cấu và nội dung định mức
+5|347.1|a) Mỗi định mức gồm mã hiệu, tên công việc, nội dung công việc, đơn vị
+5|363.2|tính và trị số hao phí cần thiết về lao động, máy, thiết bị, công cụ, dụng cụ, vật
+5|379.3|liệu, nhiên liệu và năng lượng để hoàn thành một đơn vị sản phẩm dịch vụ trong
+5|395.4|điều kiện kỹ thuật xác định.
+5|416.5|b) Một ngày công lao động, một ca máy và một ca thiết bị trong Phụ lục
+5|432.6|này được tính bằng 08 giờ làm việc.
+5|453.7|c) Định mức là căn cứ xác định lượng hao phí trực tiếp; tiền lương, các chế
+5|469.9|độ, chính sách và các khoản chi phí hợp pháp khác được xác định ở bước lập đơn
+5|486.0|giá, giá dịch vụ, dự toán hoặc phương án giá theo quy định, không cộng trùng vào
+5|501.9|trị số hao phí của định mức.
+5|523.3|3. Nguyên tắc áp dụng
+5|544.3|a) Lựa chọn đúng mã hiệu, nội dung công việc, đơn vị tính, phương tiện,
+5|560.4|thiết bị, cự ly, công suất và điều kiện áp dụng; không áp dụng đồng thời hai định
+5|576.3|mức cho cùng một khối lượng công việc.
+5|597.6|b) Không tự nội suy, ngoại suy hoặc quy đổi cơ học trị số định mức khi
+5|613.7|điều kiện thực tế khác điều kiện quy định trong mã công việc. Trường hợp cần
+5|629.7|xây dựng mới hoặc điều chỉnh định mức, thực hiện theo Thông tư số 16/2021/TT-
+5|645.8|BTNMT ngày 27 tháng 9 năm 2021 của Bộ trưởng Bộ Tài nguyên và Môi trường
+5|661.9|quy định xây dựng định mức kinh tế - kỹ thuật thuộc phạm vi quản lý nhà nước
+5|677.9|của Bộ Tài nguyên và Môi trường và pháp luật có liên quan.
+5|699.1|c) Đối với công việc chưa được quy định trị số tại Phụ lục này, việc áp dụng
+5|715.2|định mức tại Thông tư số 36/2024/TT-BTNMT ngày 20 tháng 12 năm 2024 của
+5|731.4|Bộ trưởng Bộ Tài nguyên và Môi trường ban hành định mức kinh tế - kỹ thuật thu
+5|747.5|gom, vận chuyển, xử lý chất thải rắn sinh hoạt chỉ thực hiện khi công việc, quy
+5|763.6|trình kỹ thuật, đơn vị tính, phương tiện, thiết bị, cự ly, công suất và điều kiện áp
+6|58.4|dụng phù hợp đầy đủ với định mức được dẫn chiếu theo Phụ lục được ban hành
+6|74.4|kèm theo Quyết định này.
+6|95.6|d) Các mã định mức tại Phần A, Phần C thuộc nhóm thu gom, vận chuyển,
+6|111.8|xử lý chất thải rắn sinh hoạt được xây dựng để áp dụng đối với chất thải rắn sinh
+6|127.9|hoạt chưa phân loại tại nguồn trong phạm vi nhiệm vụ được phê duyệt của tỉnh
+6|143.9|Phú Thọ. Trong tên các công việc thuộc nhóm này, cụm từ “chất thải rắn sinh
+6|160.0|hoạt” hoặc “rác sinh hoạt” được hiểu là “chất thải rắn sinh hoạt chưa phân loại tại
+6|176.1|nguồn”. Quy ước này không làm thay đổi phạm vi của các công việc vệ sinh công
+6|192.2|cộng, chất thải rắn xây dựng, chất thải cồng kềnh, đất xô và các đối tượng chất
+6|208.3|thải khác đã được xác định riêng theo tên mã hiệu.
+6|229.4|đ) Việc áp dụng các mã định mức nêu trên phải phù hợp với lộ trình thực
+6|245.6|hiện phân loại chất thải rắn sinh hoạt tại nguồn do Ủy ban nhân dân tỉnh quyết
+6|261.7|định theo khoản 7 Điều 79 Luật Bảo vệ môi trường (được sửa đổi, bổ sung). Đối
+6|277.8|với địa bàn, thời điểm hoặc loại chất thải đã thực hiện phân loại tại nguồn, việc
+6|293.8|lựa chọn định mức thực hiện theo từng loại chất thải sau phân loại, phương tiện,
+6|309.9|địa bàn thu gom, phương tiện vận chuyển và công suất cơ sở tiếp nhận theo quy
+6|326.0|trình kỹ thuật và quy định pháp luật hiện hành, phù hợp Mục 6.2 Phần I Định mức
+6|342.0|ban hành kèm theo Thông tư số 36/2024/TT-BTNMT.
+6|363.2|e) Nhóm công việc vệ sinh công cộng được xác định theo đúng tên mã hiệu,
+6|379.3|đối tượng phục vụ, thành phần công việc, đơn vị sản phẩm và điều kiện áp dụng
+6|395.5|của từng định mức. Khi lựa chọn mã phải bảo đảm không tính trùng khối lượng,
+6|411.6|không tính trùng hao phí giữa công tác vệ sinh công cộng với công tác thu gom,
+6|427.6|vận chuyển chất thải rắn sinh hoạt hoặc giữa các mã định mức với nhau; cùng một
+6|443.6|khối lượng, cùng một công đoạn chỉ áp dụng một mã định mức phù hợp.
+6|464.9|g) Đối với chuỗi công việc thu gom thủ công trong ngõ, ngách, đường xóm
+6|480.9|→ giao nhận tại đầu ngõ/điểm thuận lợi → xe cuốn ép tiếp nhận và vận chuyển,
+6|497.0|có thể lựa chọn nối tiếp TG.01 với TG.02, TG.03 hoặc TG.04 tương ứng với tải
+6|513.1|trọng phương tiện và điều kiện thực tế khi các mã phản ánh các công đoạn/sản
+6|529.3|phẩm riêng biệt, không tính lặp cùng một thao tác hoặc cùng một khối lượng.
+6|545.4|Điểm giao nhận chỉ sử dụng để tổ chức thu gom khi đã được xác định trong
+6|561.5|phương án, tuyến hoặc kế hoạch thu gom được cơ quan có thẩm quyền giao, phê
+6|577.5|duyệt hoặc chấp thuận và đáp ứng yêu cầu về bảo vệ môi trường, an toàn giao
+6|593.5|thông; không hợp thức hóa điểm tập kết tự phát.
+6|614.7|h) Cự ly thu gom, vận chuyển dùng để lựa chọn khoảng áp dụng và hệ số
+6|630.8|điều chỉnh phải căn cứ tuyến thực tế và hồ sơ tổ chức thực hiện được giao, phê
+6|646.9|duyệt hoặc chấp thuận. Trường hợp một chuyến xe tiếp nhận tại nhiều điểm, việc
+6|663.0|xác định cự ly bình quân phải phản ánh hành trình và khối lượng thực tế, có thể
+6|679.2|kiểm chứng bằng nhật trình, dữ liệu GPS, phiếu cân, số chuyến và hồ sơ nghiệm
+6|695.3|thu; không ngoại suy cơ học hệ số ngoài phạm vi dữ liệu đã được khảo sát, tính
+6|711.3|toán.
+6|733.4|i) Đối với công việc thu gom, vận chuyển, xử lý chất thải rắn sinh hoạt
+6|749.5|không quy định riêng tại Phần A và Phần C nhưng đã có định mức tương ứng do
+6|765.6|cơ quan có thẩm quyền ban hành, việc áp dụng phải đáp ứng đầy đủ phạm vi, đối
+7|58.4|tượng chất thải, thành phần công việc, quy trình kỹ thuật, phương tiện, công suất
+7|74.6|và điều kiện áp dụng của định mức đó. Trường hợp chưa có định mức phù hợp
+7|90.7|hoặc công nghệ, phương tiện, điều kiện thực tế khác về bản chất, đơn vị thực hiện
+7|106.7|tổng hợp hồ sơ để cơ quan chuyên môn rà soát, tổ chức khảo sát, xây dựng mới
+7|122.8|hoặc bổ sung định mức theo quy định tại Thông tư số 16/2021/TT-BTNMT;
+7|138.9|không tự xác lập hoặc vận dụng cơ học định mức của công việc không tương đồng.
+7|161.7|4. Chữ viết tắt
+7|188.5|Chữ viết tắt Nội dung viết tắt
+7|208.7|Lao động dịch vụ công ích đô thị nhóm II bậc IV (hoặc tương
+7|224.8|đương) (Dòng 2 mục 2.3 phần I Phụ lục hệ số lương, phụ cấp
+7|240.9|lương, mức lương của các loại lao động để xác định chi phí tiền
+7|248.9|NC II.IV
+7|257.0|lương, chi phí nhân công trong giá, đơn giá sản phẩm, dịch vụ
+7|273.1|công sử dụng kinh phí ngân sách nhà nước do doanh nghiệp thực
+7|289.2|hiện của Thông tư số 17/2019/TT-BLĐTBXH)
+7|306.3|Lao động dịch vụ công ích đô thị nhóm III bậc IV (hoặc tương
+7|322.4|đương) (Dòng 3 mục 2.3 phần I Phụ lục hệ số lương, phụ cấp
+7|338.5|lương, mức lương của các loại lao động để xác định chi phí tiền
+7|346.5|NC III.IV
+7|354.6|lương, chi phí nhân công trong giá, đơn giá sản phẩm, dịch vụ
+7|370.8|công sử dụng kinh phí ngân sách nhà nước do doanh nghiệp thực
+7|386.8|hiện của Thông tư số 17/2019/TT-BLĐTBXH)
+7|403.9|LX II Lái xe bậc II (hoặc tương đương)
+7|421.0|LX III Lái xe bậc III (hoặc tương đương)
+7|438.1|TC Trung chuyển
+7|455.2|TG Thu gom
+7|472.3|THSD Thời hạn sử dụng
+7|489.5|VC Vận chuyển
+7|506.5|VS Vệ sinh
+7|523.7|XL Xử lý
+7|541.4|5. Giải thích từ ngữ: Nội dung giải thích từ ngữ được thực hiện theo quy
+7|557.5|định tại mục 5 Phần I Thông tư số 36/2024/TT-BTNMT ngày 20 tháng 12 năm
+7|573.7|2024 của Bộ trưởng Bộ Tài nguyên và Môi trường.
+7|595.8|6. Quy định về sử dụng định mức: Nội dung quy định về sử dụng định
+7|611.9|mức được thực hiện theo quy định tại mục 6 Phần I Thông tư số 36/2024/TT-
+7|627.9|BTNMT ngày 20 tháng 12 năm 2024 của Bộ trưởng Bộ Tài nguyên và Môi
+7|644.0|trường.
+7|697.8|PHẦN II. ĐỊNH MỨC KINH TẾ - KỸ THUẬT
+7|741.1|A. CÔNG TÁC THU GOM, VẬN CHUYỂN CHẤT THẢI RẮN SINH
+7|757.2|HOẠT
+8|58.6|I. XRTC.01 Công tác xúc rác sinh hoạt tại điểm tập kết lên phương
+8|74.8|tiện vận chuyển bằng thủ công
+8|97.0|1. Định mức lao động
+8|118.7|1.1. Nội dung công việc
+8|140.8|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+8|162.9|- Di chuyển công cụ thu chứa đến nơi làm việc.
+8|185.0|- Cảnh giới, bảo đảm an toàn giao thông trong khi tác nghiệp.
+8|207.2|- Cào rác từ bể chứa rác hoặc đống rác, xúc lên công cụ thu chứa di chuyển
+8|223.3|ra điểm tập kết rác lên phương tiện vận chuyển, quét dọn xung quanh bể rác và
+8|239.3|đống rác.
+8|261.4|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+8|283.5|1.2. Định biên, định mức
+8|305.6|Bảng số 1
+8|328.5|Định mức (công
+8|336.6|TT Hạng mục công việc Định biên
+8|344.6|nhóm/tấn)
+8|360.9|Xúc rác sinh hoạt tại điểm
+8|377.0|1 tập kết lên phương tiện 02 NC II.IV 0,339
+8|393.1|vận chuyển bằng thủ công
+8|416.1|2. Định mức dụng cụ lao động
+8|437.8|Bảng số 2
+8|460.5|Đơn vị THSD Mức tiêu hao
+8|471.7|TT Danh mục dụng cụ
+8|479.9|tính (tháng) (ca/tấn)
+8|502.4|1 Chổi có cán cái 06 0,678
+8|525.3|2 Xẻng có cán cái 12 0,678
+8|548.1|3 Quần áo bảo hộ lao động bộ 06 0,678
+8|570.9|4 Mũ bảo hộ lao động cái 06 0,678
+8|593.7|5 Găng tay bảo hộ lao động đôi 01 0,678
+8|616.5|6 Khẩu trang than hoạt tính cái 01 0,678
+8|639.3|7 Giầy bảo hộ lao động đôi 06 0,339
+8|662.2|8 Ủng cao su đôi 12 0,339
+8|685.1|9 Quần áo mưa bộ 12 0,339
+8|707.9|10 Áo phản quang cái 12 0,678
+8|730.7|11 Thiết bị báo hiệu cái 6 0,678
+9|80.8|II. XRCG.02 Công tác xúc rác sinh hoạt tại điểm tập kết lên phương
+9|96.9|tiện vận chuyển bằng cơ giới
+9|119.1|1. Định mức lao động
+9|140.8|1.1. Nội dung công việc
+9|162.9|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+9|185.0|- Cảnh giới, bảo đảm an toàn giao thông trong khi tác nghiệp.
+9|207.2|- Di chuyển phương tiện đến địa điểm xúc rác.
+9|229.3|- Điều khiển máy đào vun gọn lượng rác vào điểm tập trung.
+9|251.3|- Xúc rác lên xe vận chuyển cho đến lúc đầy xe.
+9|273.4|- Tiếp tục xúc rác cho các xe vận chuyển tiếp theo cho đến hết ca làm việc.
+9|295.5|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+9|317.6|1.2. Định biên, định mức
+9|339.8|Bảng số 3
+9|362.6|Định mức (công
+9|370.6|TT Hạng mục công việc Định biên
+9|378.7|nhóm/tấn)
+9|395.0|Xúc rác sinh hoạt tại điểm
+9|411.1|1 tập kết lên phương tiện 02 NC II.IV 0,014
+9|427.3|vận chuyển bằng cơ giới
+9|450.2|2. Định mức sử dụng máy móc, thiết bị
+9|471.9|Bảng số 4
+9|494.6|TT Danh mục thiết bị Đơn vị tính Mức tiêu hao (ca/tấn)
+9|517.3|1 Máy đào 0,2 m³ cái 0,014
+9|546.6|3. Định mức dụng cụ lao động
+9|568.3|Bảng số 5
+9|591.0|Đơn vị THSD Mức tiêu hao
+9|602.1|TT Danh mục dụng cụ
+9|610.3|tính (tháng) (ca/tấn)
+9|632.9|1 Quần áo bảo hộ lao động bộ 06 0,029
+9|655.8|2 Mũ bảo hộ lao động cái 06 0,029
+9|678.6|3 Găng tay bảo hộ lao động đôi 01 0,029
+9|701.4|4 Khẩu trang than hoạt tính cái 01 0,029
+9|724.2|5 Giầy bảo hộ lao động đôi 06 0,014
+9|747.0|6 Ủng cao su đôi 12 0,014
+10|59.1|Đơn vị THSD Mức tiêu hao
+10|70.2|TT Danh mục dụng cụ
+10|78.4|tính (tháng) (ca/tấn)
+10|101.0|7 Quần áo mưa bộ 12 0,014
+10|123.8|8 Áo phản quang cái 12 0,029
+10|146.6|9 Thiết bị báo hiệu cái 06 0,029
+10|191.9|4. Định mức tiêu hao nhiên liệu
+10|213.8|Bảng số 6
+10|236.6|TT Danh mục nhiên liệu Mức tiêu hao (lít/tấn)
+10|252.9|1 Dầu diesel vận hành máy đào 0,2 m³ 0,436
+10|275.8|III. TG.01 Công tác thu gom chất thải rắn sinh hoạt tại các ngõ, ngách,
+10|291.9|đường xóm bằng thủ công
+10|314.1|1. Định mức lao động
+10|335.8|1.1. Nội dung công việc
+10|357.9|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+10|380.0|- Cảnh giới, bảo đảm an toàn giao thông trong khi tác nghiệp.
+10|402.1|- Di chuyển công cụ thu rác dọc các ngõ, ngách, đường xóm, nhặt hết các
+10|418.3|loại chất thải rắn sinh hoạt trong phạm vi được phân công trong ca làm việc.
+10|440.4|- Di chuyển công cụ thu gom rác đến điểm tập kết rác và chuyển sang xe
+10|456.4|chuyên dùng.
+10|478.5|- Dọn sạch rác tại các điểm tập kết rác sau khi chuyển rác sang xe chuyên
+10|494.6|dùng.
+10|516.7|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+10|538.9|1.2. Định biên, định mức
+10|561.0|Bảng số 7
+10|583.8|TT Hạng mục công việc Định biên Định mức (công đơn/km)
+10|600.1|Thu gom rác sinh hoạt tại
+10|616.3|1 các ngõ, ngách, đường 01 NC II.IV 0,487
+10|632.4|xóm bằng thủ công
+10|655.3|2. Định mức dụng cụ lao động
+10|677.1|Bảng số 8
+10|699.7|Đơn vị THSD Mức tiêu hao
+10|710.9|TT Danh mục dụng cụ
+10|719.1|tính (tháng) (ca/km)
+10|741.7|1 Chổi có cán cái 06 0,487
+11|59.1|Đơn vị THSD Mức tiêu hao
+11|70.2|TT Danh mục dụng cụ
+11|78.4|tính (tháng) (ca/km)
+11|101.0|2 Xẻng có cán cái 12 0,487
+11|123.8|3 Thiết bị báo hiệu cái 06 0,487
+11|146.6|4 Quần áo bảo hộ lao động bộ 06 0,487
+11|169.4|5 Mũ bảo hộ lao động cái 06 0,487
+11|192.2|6 Găng tay bảo hộ lao động đôi 01 0,487
+11|215.1|7 Khẩu trang than hoạt tính cái 01 0,487
+11|237.9|8 Giầy bảo hộ lao động đôi 06 0,243
+11|260.7|9 Ủng cao su đôi 12 0,243
+11|283.5|10 Quần áo mưa bộ 12 0,243
+11|306.3|11 Áo phản quang cái 12 0,487
+11|329.1|12 Xe đẩy tay cái 24 0,487
+11|374.6|3. Điều kiện áp dụng
+11|396.3|- Khung thời gian tổ chức thực hiện công việc từ 18h00 hôm trước đến
+11|412.4|6h00 sáng hôm sau; đây không phải thời gian làm việc liên tục 12 giờ của một
+11|428.5|người lao động. Việc bố trí ca/kíp, thời giờ làm việc bình thường, làm việc ban
+11|444.6|đêm, làm thêm giờ và thời giờ nghỉ ngơi phải tuân thủ Bộ luật Lao động số
+11|460.6|45/2019/QH14, Nghị định số 145/2020/NĐ-CP và các quy định pháp luật có liên
+11|476.9|quan.
+11|492.9|- Định mức tại các Bảng trên được áp dụng tại khu vực đô thị loại II, III,
+11|509.0|IV, V.
+11|525.1|- Định mức tại khu vực nông thôn, miền núi, vùng cao có địa hình dốc được
+11|541.2|điều chỉnh theo hệ số: KKV = 1,2.
+11|563.5|IV. TG.02 Công tác thu gom rác sinh hoạt từ các xe thô sơ (xe đẩy tay)
+11|579.7|tại các điểm tập kết lên xe cuốn ép trọng tải ≤ 5 tấn, vận chuyển đến địa điểm
+11|595.8|đổ rác với cự ly 15 km < L ≤ 20 km
+11|618.0|1. Định mức lao động
+11|639.7|1.1. Nội dung công việc
+11|661.8|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+11|683.9|- Di chuyển phương tiện đến điểm tập kết rác.
+11|706.0|- Cảnh giới, bảo đảm an toàn giao thông trong khi tác nghiệp.
+11|728.2|- Nạp rác từ công cụ thu chứa rác vào máng hứng, ép vào xe.
+11|750.2|- Vận hành hệ thống chuyên dùng ép rác.
+12|58.4|- Thu gom, quét dọn rác rơi vãi và xúc lên xe.
+12|80.6|- Điều khiển xe đến địa điểm tập kết rác kế tiếp, tác nghiệp đến lúc rác đầy
+12|96.7|xe.
+12|118.7|- Điều khiển xe về địa điểm đổ rác, đổ rác theo đúng quy định. Di chuyển
+12|134.8|xe về bãi tập kết.
+12|156.9|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+12|179.0|1.2. Định biên, định mức
+12|201.2|Bảng số 9
+12|224.0|Định mức (công
+12|232.0|TT Hạng mục công việc Định biên
+12|240.1|nhóm/tấn)
+12|256.4|Thu gom rác sinh hoạt từ
+12|272.6|các xe thô sơ (xe đẩy tay)
+12|288.7|tại các điểm tập kết lên xe
+12|296.7|02 NC II.IV
+12|304.8|1 cuốn ép trọng tải ≤ 5 tấn, 0,082
+12|312.8|01 LX II
+12|320.8|vận chuyển đến địa điểm
+12|336.9|đổ rác với cự ly 15 km <
+12|353.0|L ≤ 20 km
+12|376.0|2. Định mức sử dụng máy móc, thiết bị
+12|397.8|Bảng số 10
+12|420.6|TT Danh mục thiết bị Đơn vị tính Mức tiêu hao (ca/tấn)
+12|436.9|1 Xe cuốn ép trọng tải ≤ 5 tấn cái 0,082
+12|459.9|3. Định mức dụng cụ lao động
+12|481.7|Bảng số 11
+12|504.3|Đơn vị THSD Mức tiêu hao
+12|515.5|TT Danh mục dụng cụ
+12|523.7|tính (tháng) (ca/tấn)
+12|546.2|1 Chổi có cán cái 06 0,163
+12|569.1|2 Xẻng có cán cái 12 0,163
+12|591.9|3 Quần áo bảo hộ lao động bộ 06 0,245
+12|614.7|4 Mũ bảo hộ lao động cái 06 0,245
+12|637.5|5 Găng tay bảo hộ lao động đôi 01 0,245
+12|660.4|6 Khẩu trang than hoạt tính cái 01 0,245
+12|683.2|7 Giầy bảo hộ lao động đôi 06 0,122
+12|706.0|8 Ủng cao su đôi 12 0,122
+12|728.9|9 Quần áo mưa bộ 12 0,122
+12|751.7|10 Áo phản quang cái 12 0,245
+13|58.8|11 Thiết bị báo hiệu cái 06 0,082
+13|104.2|4. Định mức tiêu hao nhiên liệu
+13|125.9|Bảng số 12
+13|148.7|TT Danh mục nhiên liệu Mức tiêu hao (lít/tấn)
+13|165.2|Dầu diesel vận hành xe cuốn ép trọng
+13|173.2|1 3,339
+13|181.3|tải ≤ 5 tấn
+13|204.2|5. Điều kiện áp dụng
+13|219.9|- Định mức tại các Bảng trên được áp dụng tại khu vực đô thị loại II, III,
+13|236.1|IV, V.
+13|252.2|- Định mức tại khu vực nông thôn, miền núi, vùng cao có địa hình dốc được
+13|268.3|điều chỉnh theo hệ số: KKV = 1,2.
+13|284.4|- Định mức tại các Bảng trên áp dụng cho cự ly vận chuyển bình quân (15
+13|300.4|km < L ≤ 20 km). Trường hợp cự ly vận chuyển bình quân thay đổi, định mức
+13|316.5|được điều chỉnh theo các hệ số (KĐC) tại bảng dưới đây:
+13|332.6|Bảng số 13
+13|355.5|TT Cự ly (km) Hệ số (KĐC)
+13|371.8|1 0 < L ≤ 15 0,95
+13|388.4|2 15 < L ≤ 20 1,00
+13|405.1|3 20 < L ≤ 25 1,11
+13|421.6|4 25 < L ≤ 30 1,22
+13|438.2|5 30 < L ≤ 35 1,30
+13|454.9|6 35 < L ≤ 40 1,38
+13|471.5|7 40 < L ≤ 45 1,45
+13|488.0|8 45 < L ≤ 50 1,51
+13|504.7|9 50 < L ≤ 55 1,57
+13|521.3|10 55 < L ≤ 60 1,62
+13|537.8|11 60 < L ≤ 65 1,66
+13|554.5|12 65 < L ≤ 70 1,70
+13|571.1|13 70 < L ≤ 75 1,73
+13|587.6|14 75 < L ≤ 80 1,76
+13|604.3|15 80 < L ≤ 85 1,79
+13|620.9|16 85 < L ≤ 90 1,81
+13|643.7|V. TG.03 Công tác thu gom rác sinh hoạt từ các xe thô sơ (xe đẩy tay)
+13|659.8|tại các điểm tập kết lên xe cuốn ép trọng tải > 5 tấn đến ≤ 10 tấn, vận chuyển
+13|676.0|đến địa điểm đổ rác với cự ly 15 km < L ≤ 20 km
+13|698.2|1. Định mức lao động
+13|719.9|1.1. Nội dung công việc
+13|742.0|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+13|764.0|- Di chuyển phương tiện đến điểm tập kết rác.
+14|58.4|- Cảnh giới, bảo đảm an toàn giao thông trong khi tác nghiệp.
+14|80.6|- Nạp rác từ công cụ thu chứa rác vào máng hứng, ép vào xe.
+14|102.7|- Vận hành hệ thống chuyên dùng ép rác.
+14|124.7|- Thu gom, quét dọn rác rơi vãi và xúc lên xe.
+14|146.8|- Điều khiển xe đến địa điểm tập kết rác kế tiếp, tác nghiệp đến lúc rác đầy
+14|162.9|xe.
+14|185.0|- Điều khiển xe về địa điểm đổ rác, đổ rác theo đúng quy định. Di chuyển
+14|201.2|xe về bãi tập kết.
+14|223.3|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+14|245.3|1.2. Định biên, định mức
+14|267.4|Bảng số 14
+14|290.2|Định mức (công
+14|298.3|TT Hạng mục công việc Định biên
+14|306.4|nhóm/tấn)
+14|322.8|Thu gom rác sinh hoạt từ
+14|338.8|các xe thô sơ (xe đẩy tay)
+14|354.9|tại các điểm tập kết lên xe
+14|363.0|02 NC II.IV
+14|371.0|1 cuốn ép trọng tải > 5 tấn 0,064
+14|379.0|01 LX II
+14|387.1|đến ≤ 10 tấn, vận chuyển
+14|403.3|đến địa điểm đổ rác với cự
+14|419.4|ly 15 km < L ≤ 20 km
+14|442.3|2. Định mức sử dụng máy móc, thiết bị
+14|464.0|Bảng số 15
+14|486.9|TT Danh mục thiết bị Đơn vị tính Mức tiêu hao (ca/tấn)
+14|503.3|Xe cuốn ép trọng tải > 5 tấn
+14|511.3|1 cái 0,064
+14|519.3|đến ≤ 10 tấn
+14|542.3|3. Định mức dụng cụ lao động
+14|564.1|Bảng số 16
+14|586.9|Đơn vị THSD Mức tiêu hao
+14|594.9|TT Danh mục dụng cụ
+14|603.0|tính (tháng) (ca/tấn)
+14|622.3|1 Chổi có cán cái 06 0,128
+14|645.0|2 Xẻng có cán cái 12 0,128
+14|667.6|3 Quần áo bảo hộ lao động bộ 06 0,192
+14|690.1|4 Mũ bảo hộ lao động cái 06 0,192
+14|712.8|5 Găng tay bảo hộ lao động đôi 01 0,192
+14|735.4|6 Khẩu trang than hoạt tính cái 01 0,192
+14|757.9|7 Giầy bảo hộ lao động đôi 06 0,096
+15|62.0|8 Ủng cao su đôi 12 0,096
+15|84.5|9 Quần áo mưa bộ 12 0,096
+15|107.1|10 Áo phản quang cái 12 0,192
+15|129.8|11 Thiết bị báo hiệu cái 06 0,064
+15|155.7|4. Định mức tiêu hao nhiên liệu
+15|177.4|Bảng số 17
+15|200.2|TT Danh mục nhiên liệu Mức tiêu hao (lít/tấn)
+15|216.7|Dầu diesel vận hành xe cuốn ép trọng
+15|224.7|1 3,062
+15|232.7|tải > 5 tấn đến ≤ 10 tấn
+15|255.7|5. Điều kiện áp dụng
+15|277.4|- Định mức tại các Bảng trên được áp dụng tại khu vực đô thị loại II, III,
+15|293.6|IV, V.
+15|315.7|- Định mức tại khu vực nông thôn, miền núi, vùng cao có địa hình dốc được
+15|331.8|điều chỉnh theo hệ số: KKV = 1,2.
+15|353.8|- Định mức tại các Bảng trên áp dụng cho cự ly vận chuyển bình quân (15
+15|369.9|km < L ≤ 20 km). Trường hợp cự ly vận chuyển bình quân thay đổi, định mức
+15|386.0|được điều chỉnh theo các hệ số (KĐC) tại bảng dưới đây:
+15|408.1|Bảng số 18
+15|431.0|TT Cự ly (km) Hệ số (KĐC)
+15|447.3|1 0 < L ≤ 15 0,95
+15|463.9|2 15 < L ≤ 20 1,00
+15|480.6|3 20 < L ≤ 25 1,11
+15|497.1|4 25 < L ≤ 30 1,22
+15|513.7|5 30 < L ≤ 35 1,30
+15|530.4|6 35 < L ≤ 40 1,38
+15|546.9|7 40 < L ≤ 45 1,45
+15|563.5|8 45 < L ≤ 50 1,51
+15|580.2|9 50 < L ≤ 55 1,57
+15|596.7|10 55 < L ≤ 60 1,62
+15|613.3|11 60 < L ≤ 65 1,66
+15|630.0|12 65 < L ≤ 70 1,70
+15|646.5|13 70 < L ≤ 75 1,73
+15|663.1|14 75 < L ≤ 80 1,76
+15|679.8|15 80 < L ≤ 85 1,79
+15|696.4|16 85 < L ≤ 90 1,81
+15|719.2|VI. TG.04 Công tác thu gom rác sinh hoạt từ các xe thô sơ (xe đẩy tay)
+15|735.2|tại các điểm tập kết lên xe cuốn ép trọng tải > 10 tấn, vận chuyển đến địa
+15|751.4|điểm đổ rác với cự ly 15 km < L ≤ 20 km
+16|58.7|1. Định mức lao động
+16|80.6|1.1. Nội dung công việc
+16|102.7|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+16|124.7|- Di chuyển phương tiện đến điểm tập kết rác.
+16|146.8|- Cảnh giới, bảo đảm an toàn giao thông trong khi tác nghiệp.
+16|168.9|- Nạp rác từ công cụ thu chứa rác vào máng hứng, ép vào xe.
+16|191.0|- Vận hành hệ thống chuyên dùng ép rác.
+16|213.2|- Thu gom, quét dọn rác rơi vãi và xúc lên xe.
+16|235.3|- Điều khiển xe đến địa điểm tập kết rác kế tiếp, tác nghiệp đến lúc rác đầy
+16|251.3|xe.
+16|273.4|- Điều khiển xe về địa điểm đổ rác, đổ rác theo đúng quy định. Di chuyển
+16|289.5|xe về bãi tập kết.
+16|311.6|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+16|333.8|1.2. Định biên, định mức
+16|355.9|Bảng số 19
+16|378.7|Định mức (công
+16|386.7|TT Hạng mục công việc Định biên
+16|394.8|nhóm/tấn)
+16|411.1|Thu gom rác sinh hoạt từ
+16|427.3|các xe thô sơ (xe đẩy tay)
+16|443.4|tại các điểm tập kết lên xe
+16|451.4|02 NC II.IV
+16|459.4|1 cuốn ép trọng tải > 10 tấn, 0,045
+16|467.5|01 LX II
+16|475.5|vận chuyển đến địa điểm
+16|491.6|đổ rác với cự ly 15 km <
+16|507.7|L ≤ 20 km
+16|530.7|2. Định mức sử dụng máy móc, thiết bị
+16|552.5|Bảng số 20
+16|575.3|TT Danh mục thiết bị Đơn vị tính Mức tiêu hao (ca/tấn)
+16|591.7|1 Xe cuốn ép trọng tải > 10 tấn cái 0,045
+16|614.6|3. Định mức dụng cụ lao động
+16|636.3|Bảng số 21
+16|659.2|Đơn vị THSD Mức tiêu hao
+16|667.2|TT Danh mục dụng cụ
+16|675.3|tính (tháng) (ca/tấn)
+16|694.7|1 Chổi có cán cái 06 0,091
+16|717.3|2 Xẻng có cán cái 12 0,091
+16|739.8|3 Quần áo bảo hộ lao động bộ 06 0,136
+16|762.5|4 Mũ bảo hộ lao động cái 06 0,136
+17|62.0|5 Găng tay bảo hộ lao động đôi 01 0,136
+17|84.5|6 Khẩu trang than hoạt tính cái 01 0,136
+17|107.1|7 Giầy bảo hộ lao động đôi 06 0,068
+17|129.8|8 Ủng cao su đôi 12 0,068
+17|152.3|9 Quần áo mưa bộ 12 0,068
+17|174.9|10 Áo phản quang cái 12 0,136
+17|197.6|11 Thiết bị báo hiệu cái 06 0,045
+17|223.5|4. Định mức tiêu hao nhiên liệu
+17|245.2|Bảng số 22
+17|268.0|TT Danh mục nhiên liệu Mức tiêu hao (lít/tấn)
+17|284.5|Dầu diesel vận hành xe cuốn ép trọng
+17|292.5|1 3,036
+17|300.6|tải > 10 tấn
+17|323.5|5. Điều kiện áp dụng
+17|345.2|- Định mức tại các Bảng trên được áp dụng tại khu vực đô thị loại II, III,
+17|361.4|IV, V.
+17|383.5|- Định mức tại khu vực nông thôn, miền núi, vùng cao có địa hình dốc được
+17|399.6|điều chỉnh theo hệ số: KKV = 1,2.
+17|421.6|- Định mức tại các Bảng trên áp dụng cho cự ly vận chuyển bình quân (15
+17|437.7|km < L ≤ 20 km). Trường hợp cự ly vận chuyển bình quân thay đổi, định mức
+17|453.8|được điều chỉnh theo các hệ số (KĐC) tại bảng dưới đây:
+17|475.9|Bảng số 23
+17|498.8|TT Cự ly (km) Hệ số (KĐC)
+17|515.1|1 0 < L ≤ 15 0,95
+17|531.7|2 15 < L ≤ 20 1,00
+17|548.4|3 20 < L ≤ 25 1,11
+17|564.9|4 25 < L ≤ 30 1,22
+17|581.5|5 30 < L ≤ 35 1,30
+17|598.2|6 35 < L ≤ 40 1,38
+17|614.7|7 40 < L ≤ 45 1,45
+17|631.3|8 45 < L ≤ 50 1,51
+17|648.0|9 50 < L ≤ 55 1,57
+17|664.6|10 55 < L ≤ 60 1,62
+17|681.1|11 60 < L ≤ 65 1,66
+17|697.8|12 65 < L ≤ 70 1,70
+17|714.4|13 70 < L ≤ 75 1,73
+17|730.9|14 75 < L ≤ 80 1,76
+17|747.6|15 80 < L ≤ 85 1,79
+17|764.2|16 85 < L ≤ 90 1,81
+18|80.8|VII. TG.05 Công tác thu gom rác sinh hoạt từ thùng rác nhựa tại các
+18|96.9|điểm tập kết lên xe cuốn ép trọng tải > 5 tấn đến ≤ 10 tấn, vận chuyển đến
+18|113.0|địa điểm đổ rác với cự ly 15 km < L ≤ 20 km
+18|135.2|1. Định mức lao động
+18|156.9|1.1. Nội dung công việc
+18|179.0|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+18|201.2|- Di chuyển phương tiện đến điểm tập kết rác.
+18|223.3|- Cảnh giới, bảo đảm an toàn giao thông trong khi tác nghiệp.
+18|245.3|- Kéo thùng từ điểm tập kết thùng, nạp rác từ thùng vào máng hứng, ép vào
+18|261.4|xe.
+18|283.5|- Vận hành hệ thống chuyên dùng ép rác.
+18|305.6|- Thu gom, quét dọn rác rơi vãi và xúc lên xe.
+18|327.8|- Điều khiển xe đến địa điểm tập kết rác kế tiếp, tác nghiệp đến lúc rác đầy
+18|343.9|xe.
+18|366.0|- Điều khiển xe về địa điểm đổ rác, đổ rác theo đúng quy định. Di chuyển
+18|382.0|xe về bãi tập kết.
+18|404.1|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+18|426.2|1.2. Định biên, định mức
+18|448.3|Bảng số 24
+18|471.2|Định mức (công
+18|479.3|TT Hạng mục công việc Định biên
+18|487.3|nhóm/tấn)
+18|503.6|Thu gom rác sinh hoạt từ thùng rác
+18|519.7|nhựa tại các điểm tập kết lên xe cuốn
+18|527.7|02 NC II.IV
+18|535.9|1 ép trọng tải > 5 tấn đến ≤ 10 tấn, vận 0,098
+18|543.9|01 LX II
+18|552.0|chuyển đến địa điểm đổ rác với cự
+18|568.1|ly 15 km < L ≤ 20 km
+18|591.0|2. Định mức sử dụng máy móc, thiết bị
+18|612.7|Bảng số 25
+18|635.6|TT Danh mục thiết bị Đơn vị tính Mức tiêu hao (ca/tấn)
+18|651.9|Xe cuốn ép trọng tải > 5 tấn
+18|660.0|1 cái 0,098
+18|668.1|đến ≤ 10 tấn
+18|691.0|3. Định mức dụng cụ lao động
+18|712.8|Bảng số 26
+18|735.6|Đơn vị THSD Mức tiêu hao
+18|743.6|TT Danh mục dụng cụ
+18|751.7|tính (tháng) (ca/tấn)
+19|62.0|1 Chổi có cán cái 06 0,196
+19|84.5|2 Xẻng có cán cái 12 0,196
+19|107.1|3 Thùng rác nhựa cái 12 0,098
+19|129.8|4 Quần áo bảo hộ lao động bộ 06 0,294
+19|152.3|5 Mũ bảo hộ lao động cái 06 0,294
+19|174.9|6 Găng tay bảo hộ lao động đôi 01 0,294
+19|197.6|7 Khẩu trang than hoạt tính cái 01 0,294
+19|220.1|8 Giầy bảo hộ lao động đôi 06 0,147
+19|242.7|9 Ủng cao su đôi 12 0,147
+19|265.4|10 Quần áo mưa bộ 12 0,147
+19|288.0|11 Áo phản quang cái 12 0,294
+19|310.5|12 Thiết bị báo hiệu cái 06 0,098
+19|336.6|4. Định mức tiêu hao nhiên liệu
+19|358.3|Bảng số 27
+19|381.1|TT Danh mục nhiên liệu Mức tiêu hao (lít/tấn)
+19|397.4|Dầu diesel vận hành xe cuốn ép trọng 5,524
+19|405.4|1
+19|413.5|tải > 5 tấn đến ≤ 10 tấn
+19|436.5|5. Điều kiện áp dụng
+19|458.2|Định mức tại các Bảng trên được áp dụng tại khu vực đô thị loại III, IV, V
+19|474.3|và cự ly thu gom cơ giới bình quân (15 km < L ≤ 20 km). Trường hợp cự ly thu
+19|490.4|gom cơ giới bình quân thay đổi, định mức được điều chỉnh theo các hệ số (KĐC)
+19|506.5|tại bảng dưới đây:
+19|528.7|Bảng số 28
+19|551.5|TT Cự ly (km) Hệ số (KĐC)
+19|567.8|1 0 < L ≤ 15 0,95
+19|584.5|2 15 < L ≤ 20 1,00
+19|601.1|3 20 < L ≤ 25 1,11
+19|617.6|4 25 < L ≤ 30 1,22
+19|634.3|5 30 < L ≤ 35 1,30
+19|650.9|6 35 < L ≤ 40 1,38
+19|667.5|7 40 < L ≤ 45 1,45
+19|684.0|8 45 < L ≤ 50 1,51
+19|700.7|9 50 < L ≤ 55 1,57
+19|717.3|10 55 < L ≤ 60 1,62
+19|733.8|11 60 < L ≤ 65 1,66
+19|750.5|12 65 < L ≤ 70 1,70
+19|767.0|13 70 < L ≤ 75 1,73
+20|59.2|TT Cự ly (km) Hệ số (KĐC)
+20|75.5|14 75 < L ≤ 80 1,76
+20|92.1|15 80 < L ≤ 85 1,79
+20|108.8|16 85 < L ≤ 90 1,81
+20|153.7|VIII. TG.06 Công tác thu gom rác sinh hoạt đến điểm tập kết bằng xe
+20|169.7|gắn máy điện
+20|191.9|1. Định mức lao động
+20|213.8|1.1. Nội dung công việc
+20|235.9|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+20|257.9|- Điều khiển xe gắn máy điện dọc các ngõ, ngách, đường xóm, nhặt hết các
+20|274.0|loại chất thải rắn sinh hoạt bỏ vào thùng rác trong phạm vi được phân công trong
+20|290.1|ca làm việc.
+20|312.2|- Điều khiển xe gắn máy điện (sau khi gom đầy rác) đến điểm tập kết theo
+20|328.4|quy định.
+20|350.5|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+20|372.6|1.2. Định biên, định mức
+20|394.6|Bảng số 29
+20|417.4|TT Hạng mục công việc Định biên Định mức (công đơn/km)
+20|433.9|Thu gom rác sinh hoạt
+20|450.0|1 đến điểm tập kết bằng xe 01 NC II.IV 0,134
+20|466.1|gắn máy điện
+20|489.0|2. Định mức sử dụng máy móc, thiết bị
+20|510.7|Bảng số 30
+20|533.6|TT Danh mục thiết bị Đơn vị tính Mức tiêu hao (ca/km)
+20|549.9|1 Xe gắn máy điện 1,5 kW cái 0,134
+20|572.9|3. Định mức dụng cụ lao động
+20|594.7|Bảng số 31
+20|617.5|Đơn vị THSD Mức tiêu hao
+20|625.5|TT Danh mục dụng cụ
+20|633.6|tính (tháng) (ca/km)
+20|649.9|1 Quần áo bảo hộ lao động bộ 06 0,134
+20|666.6|2 Mũ bảo hộ lao động cái 06 0,134
+20|683.2|3 Găng tay bảo hộ lao động đôi 01 0,134
+20|699.7|4 Khẩu trang than hoạt tính cái 01 0,134
+20|716.4|5 Giầy bảo hộ lao động đôi 06 0,067
+20|733.0|6 Ủng cao su đôi 12 0,067
+20|749.5|7 Quần áo mưa bộ 12 0,067
+20|766.2|8 Áo phản quang cái 12 0,134
+21|58.7|4. Định mức tiêu hao năng lượng
+21|80.6|Bảng số 32
+21|103.4|TT Danh mục năng lượng Mức tiêu hao (kWh/km)
+21|119.7|Điện năng vận hành xe gắn máy điện
+21|127.7|1 0,573
+21|135.8|1,5 kW
+21|158.8|5. Điều kiện áp dụng
+21|180.5|- Định mức tại các Bảng trên được áp dụng tại khu vực đô thị loại II, III,
+21|196.6|IV, V.
+21|218.7|- Định mức tại khu vực nông thôn, miền núi, vùng cao có địa hình dốc được
+21|234.8|điều chỉnh theo hệ số: KKV = 1,2.
+21|257.2|IX. VC.01 Công tác vận chuyển rác sinh hoạt từ điểm tập kết đến cơ
+21|273.3|sở tiếp nhận bằng xe cuốn ép trọng tải ≤ 5 tấn với cự ly vận chuyển 15 km <
+21|289.4|L ≤ 20 km
+21|311.6|1. Định mức lao động
+21|333.3|1.1. Nội dung công việc
+21|355.4|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+21|377.5|- Di chuyển phương tiện đến địa điểm tiếp nhận rác sinh hoạt.
+21|399.7|- Khi rác sinh hoạt được xúc đầy lên xe, điều khiển xe đến cơ sở tiếp nhận.
+21|421.8|- Vận hành đổ rác sinh hoạt theo đúng quy định tại cơ sở tiếp nhận.
+21|443.8|- Di chuyển xe về bãi tập kết.
+21|465.9|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+21|488.0|1.2. Định biên, định mức
+21|510.1|Bảng số 33
+21|533.0|TT Hạng mục công việc Định biên Định mức (công đơn/tấn)
+21|549.3|Vận chuyển rác sinh hoạt từ
+21|565.4|điểm tập kết đến cơ sở tiếp
+21|581.5|1 nhận bằng xe cuốn ép trọng 01 LX II 0,095
+21|597.7|tải ≤ 5 tấn với cự ly vận
+21|613.8|chuyển 15 km < L ≤ 20 km
+21|636.7|2. Định mức sử dụng máy móc, thiết bị
+21|658.5|Bảng số 34
+21|681.3|TT Danh mục thiết bị Đơn vị tính Mức tiêu hao (ca/tấn)
+21|697.7|1 Xe cuốn ép trọng tải ≤ 5 tấn cái 0,095
+21|720.6|3. Định mức dụng cụ lao động
+21|742.3|Bảng số 35
+22|59.2|Đơn vị THSD Mức tiêu hao
+22|67.2|TT Danh mục dụng cụ
+22|75.3|tính (tháng) (ca/tấn)
+22|91.6|1 Quần áo bảo hộ lao động bộ 06 0,095
+22|108.2|2 Mũ bảo hộ lao động cái 06 0,095
+22|124.9|3 Găng tay bảo hộ lao động đôi 01 0,095
+22|141.4|4 Khẩu trang than hoạt tính cái 01 0,095
+22|158.0|5 Giầy bảo hộ lao động đôi 06 0,0475
+22|174.7|6 Ủng cao su đôi 12 0,0475
+22|191.2|7 Quần áo mưa bộ 12 0,0475
+22|207.8|8 Áo phản quang cái 12 0,095
+22|230.8|4. Định mức tiêu hao nhiên liệu
+22|252.5|Bảng số 36
+22|275.4|TT Danh mục nhiên liệu Mức tiêu hao (lít/tấn)
+22|291.8|Dầu diesel vận hành xe cuốn ép trọng
+22|299.8|1 3,895
+22|307.9|tải ≤ 5 tấn
+22|330.8|5. Điều kiện áp dụng
+22|352.5|- Định mức tại các Bảng trên được áp dụng tại khu vực đô thị loại II, III,
+22|368.6|IV, V.
+22|390.7|- Định mức tại khu vực nông thôn, miền núi, vùng cao có địa hình dốc được
+22|406.9|điều chỉnh theo hệ số: KKV = 1,2.
+22|429.0|- Định mức tại các Bảng trên áp dụng cho cự ly vận chuyển bình quân (15
+22|445.0|km < L ≤ 20 km). Trường hợp cự ly vận chuyển bình quân thay đổi, định mức
+22|461.1|được điều chỉnh theo các hệ số (KĐC) tại bảng dưới đây:
+22|483.2|Bảng số 37
+22|506.1|TT Cự ly (km) Hệ số (KĐC)
+22|522.5|1 0 < L ≤ 15 0,95
+22|539.0|2 15 < L ≤ 20 1,00
+22|555.7|3 20 < L ≤ 25 1,11
+22|572.3|4 25 < L ≤ 30 1,22
+22|588.8|5 30 < L ≤ 35 1,30
+22|605.4|6 35 < L ≤ 40 1,38
+22|622.1|7 40 < L ≤ 45 1,45
+22|638.6|8 45 < L ≤ 50 1,51
+22|655.2|9 50 < L ≤ 55 1,57
+22|671.9|10 55 < L ≤ 60 1,62
+22|688.5|11 60 < L ≤ 65 1,66
+22|705.0|12 65 < L ≤ 70 1,70
+22|721.7|13 70 < L ≤ 75 1,73
+22|738.2|14 75 < L ≤ 80 1,76
+22|754.8|15 80 < L ≤ 85 1,79
+23|59.2|TT Cự ly (km) Hệ số (KĐC)
+23|75.5|16 85 < L ≤ 90 1,81
+23|120.4|X. VC.02 Công tác vận chuyển rác sinh hoạt từ điểm tập kết đến cơ sở
+23|136.6|tiếp nhận bằng xe cuốn ép trọng tải > 5 tấn đến ≤ 10 tấn với cự ly vận chuyển
+23|152.7|15 km < L ≤ 20 km
+23|174.9|1. Định mức lao động
+23|196.6|1.1. Nội dung công việc
+23|218.7|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+23|240.8|- Di chuyển phương tiện đến địa điểm tiếp nhận rác sinh hoạt.
+23|263.0|- Khi rác sinh hoạt được xúc đầy lên xe, điều khiển xe đến cơ sở tiếp nhận.
+23|285.1|- Vận hành đổ rác sinh hoạt theo đúng quy định tại cơ sở tiếp nhận.
+23|307.2|- Di chuyển xe về bãi tập kết.
+23|329.2|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+23|351.3|1.2. Định biên, định mức
+23|373.4|Bảng số 38
+23|396.3|TT Hạng mục công việc Định biên Định mức (công đơn/tấn)
+23|412.6|Vận chuyển rác sinh hoạt
+23|428.7|từ điểm tập kết đến cơ sở
+23|444.8|tiếp nhận bằng xe cuốn ép
+23|452.8|1 01 LX II 0,0643
+23|460.9|trọng tải > 5 tấn đến ≤ 10
+23|477.1|tấn với cự ly vận chuyển
+23|493.2|15 km < L ≤ 20 km
+23|516.1|2. Định mức sử dụng máy móc, thiết bị
+23|537.8|Bảng số 39
+23|560.7|TT Danh mục thiết bị Đơn vị tính Mức tiêu hao (ca/tấn)
+23|577.1|Xe cuốn ép trọng tải > 5 tấn
+23|585.1|1 cái 0,0643
+23|593.1|đến ≤ 10 tấn
+23|616.1|3. Định mức dụng cụ lao động
+23|637.9|Bảng số 40
+23|660.7|Đơn vị THSD Mức tiêu hao
+23|668.8|TT Danh mục dụng cụ
+23|676.8|tính (tháng) (ca/tấn)
+23|693.1|1 Quần áo bảo hộ lao động bộ 06 0,0643
+23|709.8|2 Mũ bảo hộ lao động cái 06 0,0643
+23|726.4|3 Găng tay bảo hộ lao động đôi 01 0,0643
+23|742.9|4 Khẩu trang than hoạt tính cái 01 0,0643
+23|759.6|5 Giầy bảo hộ lao động đôi 06 0,0322
+24|59.2|Đơn vị THSD Mức tiêu hao
+24|67.2|TT Danh mục dụng cụ
+24|75.3|tính (tháng) (ca/tấn)
+24|91.6|6 Ủng cao su đôi 12 0,0322
+24|108.2|7 Quần áo mưa bộ 12 0,0322
+24|124.9|8 Áo phản quang cái 12 0,0643
+24|147.8|4. Định mức tiêu hao nhiên liệu
+24|169.5|Bảng số 41
+24|192.4|TT Danh mục nhiên liệu Mức tiêu hao (lít/tấn)
+24|208.7|Dầu diesel vận hành xe cuốn ép trọng
+24|216.8|1 3,279
+24|224.8|tải > 5 tấn đến ≤ 10 tấn
+24|247.7|5. Điều kiện áp dụng
+24|269.6|- Định mức tại các Bảng trên được áp dụng tại khu vực đô thị loại II, III,
+24|285.7|IV, V.
+24|307.8|- Định mức tại khu vực nông thôn, miền núi, vùng cao có địa hình dốc được
+24|323.8|điều chỉnh theo hệ số: KKV = 1,2.
+24|345.9|- Định mức tại các Bảng trên áp dụng cho cự ly vận chuyển bình quân (15
+24|362.0|km < L ≤ 20 km). Trường hợp cự ly vận chuyển bình quân thay đổi, định mức
+24|378.1|được điều chỉnh theo các hệ số (KĐC) tại bảng dưới đây:
+24|400.3|Bảng số 42
+24|423.1|TT Cự ly (km) Hệ số (KĐC)
+24|439.4|1 0 < L ≤ 15 0,95
+24|456.1|2 15 < L ≤ 20 1,00
+24|472.7|3 20 < L ≤ 25 1,11
+24|489.2|4 25 < L ≤ 30 1,22
+24|505.9|5 30 < L ≤ 35 1,30
+24|522.5|6 35 < L ≤ 40 1,38
+24|539.0|7 40 < L ≤ 45 1,45
+24|555.7|8 45 < L ≤ 50 1,51
+24|572.3|9 50 < L ≤ 55 1,57
+24|588.8|10 55 < L ≤ 60 1,62
+24|605.4|11 60 < L ≤ 65 1,66
+24|622.1|12 65 < L ≤ 70 1,70
+24|638.6|13 70 < L ≤ 75 1,73
+24|655.2|14 75 < L ≤ 80 1,76
+24|671.9|15 80 < L ≤ 85 1,79
+24|688.5|16 85 < L ≤ 90 1,81
+24|711.3|XI. VC.03 Công tác vận chuyển rác sinh hoạt từ điểm tập kết đến cơ
+24|727.5|sở tiếp nhận bằng xe cuốn ép trọng tải > 10 tấn với cự ly vận chuyển 15 km
+24|743.5|< L ≤ 20 km
+24|765.7|1. Định mức lao động
+25|58.4|1.1. Nội dung công việc
+25|80.6|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+25|102.7|- Di chuyển phương tiện đến địa điểm tiếp nhận rác sinh hoạt.
+25|124.7|- Khi rác sinh hoạt được xúc đầy lên xe, điều khiển xe đến cơ sở tiếp nhận.
+25|146.8|- Vận hành đổ rác sinh hoạt theo đúng quy định tại cơ sở tiếp nhận.
+25|168.9|- Di chuyển xe về bãi tập kết.
+25|191.0|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+25|213.2|1.2. Định biên, định mức
+25|235.3|Bảng số 43
+25|258.1|TT Hạng mục công việc Định biên Định mức (công đơn/tấn)
+25|274.4|Vận chuyển rác sinh hoạt
+25|290.6|từ điểm tập kết đến cơ sở
+25|306.7|tiếp nhận bằng xe cuốn ép
+25|314.7|1 01 LX II 0,0305
+25|322.8|trọng tải > 10 tấn với cự
+25|338.8|ly vận chuyển 15 km < L
+25|354.9|≤ 20 km
+25|377.8|2. Định mức sử dụng máy móc, thiết bị
+25|399.7|Bảng số 44
+25|422.5|TT Danh mục thiết bị Đơn vị tính Mức tiêu hao (ca/tấn)
+25|438.8|1 Xe cuốn ép trọng tải > 10 tấn cái 0,0305
+25|461.8|3. Định mức dụng cụ lao động
+25|483.6|Bảng số 45
+25|506.4|Đơn vị THSD Mức tiêu hao
+25|514.4|TT Danh mục dụng cụ
+25|522.5|tính (tháng) (ca/tấn)
+25|538.9|1 Quần áo bảo hộ lao động bộ 06 0,0305
+25|555.5|2 Mũ bảo hộ lao động cái 06 0,0305
+25|572.0|3 Găng tay bảo hộ lao động đôi 01 0,0305
+25|588.7|4 Khẩu trang than hoạt tính cái 01 0,0305
+25|605.3|5 Giầy bảo hộ lao động đôi 06 0,0152
+25|621.8|6 Ủng cao su đôi 12 0,0152
+25|638.4|7 Quần áo mưa bộ 12 0,0152
+25|655.1|8 Áo phản quang cái 12 0,0305
+25|678.0|4. Định mức tiêu hao nhiên liệu
+25|699.7|Bảng số 46
+25|722.7|TT Danh mục nhiên liệu Mức tiêu hao (lít/tấn)
+25|739.0|Dầu diesel vận hành xe cuốn ép trọng
+25|747.0|1 2,288
+25|755.0|tải > 10 tấn
+26|58.7|5. Điều kiện áp dụng
+26|80.6|- Định mức tại các Bảng trên được áp dụng tại khu vực đô thị loại II, III,
+26|96.7|IV, V.
+26|118.7|- Định mức tại khu vực nông thôn, miền núi, vùng cao có địa hình dốc được
+26|134.8|điều chỉnh theo hệ số: KKV = 1,2.
+26|156.9|- Định mức tại các Bảng trên áp dụng cho cự ly vận chuyển bình quân (15
+26|173.0|km < L ≤ 20 km). Trường hợp cự ly vận chuyển bình quân thay đổi, định mức
+26|189.2|được điều chỉnh theo các hệ số (KĐC) tại bảng dưới đây:
+26|211.3|Bảng số 47
+26|234.1|TT Cự ly (km) Hệ số (KĐC)
+26|250.4|1 0 < L ≤ 15 0,95
+26|267.1|2 15 < L ≤ 20 1,00
+26|283.6|3 20 < L ≤ 25 1,11
+26|300.2|4 25 < L ≤ 30 1,22
+26|316.9|5 30 < L ≤ 35 1,30
+26|333.4|6 35 < L ≤ 40 1,38
+26|350.0|7 40 < L ≤ 45 1,45
+26|366.7|8 45 < L ≤ 50 1,51
+26|383.2|9 50 < L ≤ 55 1,57
+26|399.8|10 55 < L ≤ 60 1,62
+26|416.5|11 60 < L ≤ 65 1,66
+26|433.0|12 65 < L ≤ 70 1,70
+26|449.6|13 70 < L ≤ 75 1,73
+26|466.3|14 75 < L ≤ 80 1,76
+26|482.9|15 80 < L ≤ 85 1,79
+26|499.4|16 85 < L ≤ 90 1,81
+26|544.4|B. CÔNG TÁC VỆ SINH CÔNG CỘNG
+26|566.5|I. XCTRXDTC.01 Công tác xúc dọn chất thải rắn xây dựng lên
+26|582.6|phương tiện vận chuyển bằng thủ công
+26|604.8|1. Định mức lao động
+26|626.5|1.1. Nội dung công việc
+26|648.6|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+26|670.8|- Cảnh giới, bảo đảm an toàn giao thông trong khi tác nghiệp.
+26|692.9|- Cào, cuốc làm tơi chất thải rắn xây dựng và tiến hành xúc chất thải rắn
+26|709.0|xây dựng lên phương tiện vận chuyển, san gạt chất thải rắn xây dựng đều trên
+26|725.1|thùng xe, phủ bạt kín trước khi xe chạy.
+26|747.1|- Vệ sinh sạch sẽ tại vị trí đã được thu dọn chất thải.
+26|769.2|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+27|58.4|1.2. Định biên, định mức
+27|80.6|Bảng số 48
+27|103.4|Định mức (công
+27|111.4|TT Hạng mục công việc Định biên
+27|119.5|nhóm/tấn)
+27|135.8|Xúc dọn chất thải rắn xây
+27|152.0|1 dựng lên phương tiện vận 02 NC II.IV 0,218
+27|168.1|chuyển bằng thủ công
+27|191.0|2. Định mức dụng cụ lao động
+27|212.7|Bảng số 49
+27|235.6|Đơn vị THSD Mức tiêu hao
+27|243.7|TT Danh mục dụng cụ
+27|251.7|tính (tháng) (ca/tấn)
+27|271.0|1 Chổi có cán cái 06 0,436
+27|293.6|2 Xẻng có cán cái 12 0,436
+27|316.3|3 Quần áo bảo hộ lao động bộ 06 0,436
+27|338.8|4 Mũ bảo hộ lao động cái 06 0,436
+27|361.4|5 Găng tay bảo hộ lao động đôi 01 0,436
+27|384.1|6 Khẩu trang than hoạt tính cái 01 0,436
+27|406.6|7 Giầy bảo hộ lao động đôi 06 0,218
+27|429.2|8 Ủng cao su đôi 12 0,218
+27|451.9|9 Quần áo mưa bộ 12 0,218
+27|474.5|10 Áo phản quang cái 12 0,436
+27|497.0|11 Thiết bị báo hiệu cái 6 0,436
+27|522.7|Ghi chú về phạm vi áp dụng: Thực hiện theo nguyên tắc chung đối với các
+27|538.8|mã “chất thải rắn xây dựng” tại phần “Phạm vi, đối tượng và nguyên tắc áp dụng”.
+27|554.9|Mã định mức này chỉ áp dụng đối với khối lượng thuộc nhiệm vụ vệ sinh công
+27|570.9|cộng được cấp có thẩm quyền giao tại khu vực công cộng, điểm tập kết, điểm tiếp
+27|587.0|nhận hoặc địa điểm xử lý được xác định theo quy định; không áp dụng đối với
+27|603.1|chất thải rắn xây dựng phát sinh trực tiếp tại công trình thuộc trách nhiệm của chủ
+27|619.3|nguồn thải, chủ đầu tư, nhà thầu; không hợp thức hóa điểm tập kết, điểm đổ thải
+27|635.4|trái quy định.
+27|657.7|II. XCTCKTC.02 Công tác xúc dọn chất thải cồng kềnh lên phương
+27|673.8|tiện vận chuyển bằng thủ công
+27|696.0|1. Định mức lao động
+27|717.7|1.1. Nội dung công việc
+27|739.8|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+27|762.0|- Cảnh giới, đảm bảo an toàn giao thông trong khi tác nghiệp.
+28|58.4|- Tiến hành xúc chất thải cồng kềnh lên phương tiện vận chuyển, san gạt
+28|74.6|chất thải cồng kềnh đều trên thùng xe, phủ bạt kín trước khi xe chạy.
+28|96.7|- Vệ sinh sạch sẽ tại vị trí đã được thu dọn chất thải cồng kềnh.
+28|118.7|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+28|140.8|1.2. Định biên, định mức
+28|162.9|Bảng số 50
+28|185.8|Định mức (công
+28|193.9|TT Hạng mục công việc Định biên
+28|201.9|nhóm/tấn)
+28|218.2|Xúc dọn chất thải cồng
+28|234.3|1 kềnh lên phương tiện vận 02 NC II.IV 0,305
+28|250.4|chuyển bằng thủ công
+28|273.4|2. Định mức dụng cụ lao động
+28|295.2|Bảng số 51
+28|318.0|Đơn vị THSD Mức tiêu hao
+28|326.0|TT Danh mục dụng cụ
+28|334.0|tính (tháng) (ca/tấn)
+28|353.5|1 Chổi có cán cái 06 0,610
+28|376.0|2 Xẻng có cán cái 12 0,610
+28|398.6|3 Quần áo bảo hộ lao động bộ 06 0,610
+28|421.3|4 Mũ bảo hộ lao động cái 06 0,610
+28|443.8|5 Găng tay bảo hộ lao động đôi 01 0,610
+28|466.4|6 Khẩu trang than hoạt tính cái 01 0,610
+28|489.1|7 Giầy bảo hộ lao động đôi 06 0,305
+28|511.7|8 Ủng cao su đôi 12 0,305
+28|534.2|9 Quần áo mưa bộ 12 0,305
+28|556.9|10 Áo phản quang cái 12 0,610
+28|579.5|11 Thiết bị báo hiệu cái 06 0,610
+28|605.3|III. XCTRXDCG.01 Công tác xúc dọn chất thải rắn xây dựng tại các
+28|621.3|điểm tập kết tập trung lên phương tiện vận chuyển bằng cơ giới
+28|643.7|1. Định mức lao động
+28|665.4|1.1. Nội dung công việc
+28|687.5|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+28|709.6|- Di chuyển phương tiện đến địa điểm xúc dọn chất thải rắn xây dựng.
+28|731.6|- Cảnh giới, đảm bảo an toàn giao thông trong khi tác nghiệp.
+28|753.7|- Điều khiển máy đào vun gọn chất thải rắn xây dựng.
+29|58.4|- Xúc chất thải rắn xây dựng lên phương tiện vận chuyển cho đến lúc đầy
+29|74.6|xe, phủ bạt kín trước khi xe chạy.
+29|96.7|- Tiếp tục xúc chất thải rắn xây dựng cho các phương tiện vận chuyển tiếp
+29|112.7|theo cho đến hết ca làm việc.
+29|134.8|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+29|156.9|1.2. Định biên, định mức
+29|179.0|Bảng số 52
+29|201.9|Định mức (công
+29|209.9|TT Hạng mục công việc Định biên
+29|218.0|nhóm/tấn)
+29|234.3|Xúc dọn chất thải rắn xây
+29|250.4|dựng tại các điểm tập kết
+29|258.4|1 02 NC II.IV 0,0098
+29|266.6|tập trung lên phương tiện
+29|282.7|vận chuyển bằng cơ giới
+29|305.6|2. Định mức sử dụng máy móc, thiết bị
+29|327.3|Bảng số 53
+29|350.1|TT Danh mục thiết bị Đơn vị tính Mức tiêu hao (ca/tấn)
+29|366.6|1 Máy đào 0,2 m³ cái 0,0098
+29|389.5|3. Định mức dụng cụ lao động
+29|411.2|Bảng số 54
+29|434.1|Đơn vị THSD Mức tiêu hao
+29|442.2|TT Danh mục dụng cụ
+29|450.2|tính (tháng) (ca/tấn)
+29|469.5|1 Quần áo bảo hộ lao động bộ 06 0,0196
+29|492.1|2 Mũ bảo hộ lao động cái 06 0,0196
+29|514.8|3 Găng tay bảo hộ lao động đôi 01 0,0196
+29|537.3|4 Khẩu trang than hoạt tính cái 01 0,0196
+29|559.9|5 Giầy bảo hộ lao động đôi 06 0,0098
+29|582.6|6 Ủng cao su đôi 12 0,0098
+29|605.1|7 Quần áo mưa bộ 12 0,0098
+29|627.7|8 Áo phản quang cái 12 0,0196
+29|650.4|9 Thiết bị báo hiệu cái 06 0,0196
+29|676.2|4. Định mức tiêu hao nhiên liệu
+29|698.3|Bảng số 55
+29|720.9|TT Danh mục nhiên liệu Mức tiêu hao (lít/tấn)
+29|737.3|1 Dầu diesel vận hành máy đào 0,2 m³ 0,304
+29|759.8|Ghi chú về phạm vi áp dụng: Thực hiện theo nguyên tắc chung đối với các
+30|58.4|mã “chất thải rắn xây dựng” tại phần “Phạm vi, đối tượng và nguyên tắc áp dụng”.
+30|74.6|Mã định mức này chỉ áp dụng đối với khối lượng thuộc nhiệm vụ vệ sinh công
+30|90.7|cộng được cấp có thẩm quyền giao tại khu vực công cộng, điểm tập kết, điểm tiếp
+30|106.7|nhận hoặc địa điểm xử lý được xác định theo quy định; không áp dụng đối với
+30|122.8|chất thải rắn xây dựng phát sinh trực tiếp tại công trình thuộc trách nhiệm của chủ
+30|138.9|nguồn thải, chủ đầu tư, nhà thầu; không hợp thức hóa điểm tập kết, điểm đổ thải
+30|155.0|trái quy định.
+30|177.4|IV. XCTCKCG.02 Công tác xúc dọn chất thải cồng kềnh tại các điểm
+30|193.5|tập kết tập trung lên phương tiện vận chuyển bằng cơ giới
+30|215.7|1. Định mức lao động
+30|237.4|1.1. Nội dung công việc
+30|259.5|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+30|281.6|- Di chuyển phương tiện đến địa điểm xúc dọn chất thải cồng kềnh.
+30|303.8|- Cảnh giới, đảm bảo an toàn giao thông trong khi tác nghiệp.
+30|325.9|- Điều khiển máy đào vun gọn chất thải cồng kềnh.
+30|348.0|- Xúc chất thải cồng kềnh lên phương tiện vận chuyển cho đến lúc đầy xe,
+30|364.0|phủ bạt kín trước khi xe chạy.
+30|386.1|- Tiếp tục xúc chất thải cồng kềnh cho các phương tiện vận chuyển tiếp
+30|402.2|theo cho đến hết ca làm việc.
+30|424.3|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+30|446.5|1.2. Định biên, định mức
+30|468.6|Bảng số 56
+30|491.4|Định mức (công
+30|499.4|TT Hạng mục công việc Định biên
+30|507.5|nhóm/tấn)
+30|523.9|Xúc dọn chất thải cồng
+30|540.0|kềnh tại các điểm tập kết
+30|548.0|1 02 NC II.IV 0,0112
+30|556.1|tập trung lên phương tiện
+30|572.1|vận chuyển bằng cơ giới
+30|595.1|2. Định mức sử dụng máy móc, thiết bị
+30|616.9|Bảng số 57
+30|639.7|TT Danh mục thiết bị Đơn vị tính Mức tiêu hao (ca/tấn)
+30|656.1|1 Máy đào 0,2 m³ cái 0,0112
+30|679.0|3. Định mức dụng cụ lao động
+30|700.8|Bảng số 58
+30|723.6|Đơn vị THSD Mức tiêu hao
+30|731.6|TT Danh mục dụng cụ
+30|739.7|tính (tháng) (ca/tấn)
+30|759.0|1 Quần áo bảo hộ lao động bộ 06 0,0224
+31|59.2|Đơn vị THSD Mức tiêu hao
+31|67.2|TT Danh mục dụng cụ
+31|75.3|tính (tháng) (ca/tấn)
+31|94.6|2 Mũ bảo hộ lao động cái 06 0,0224
+31|117.2|3 Găng tay bảo hộ lao động đôi 01 0,0224
+31|139.9|4 Khẩu trang than hoạt tính cái 01 0,0224
+31|162.4|5 Giầy bảo hộ lao động đôi 06 0,0112
+31|185.0|6 Ủng cao su đôi 12 0,0112
+31|207.7|7 Quần áo mưa bộ 12 0,0112
+31|230.2|8 Áo phản quang cái 12 0,0224
+31|252.8|9 Thiết bị báo hiệu cái 06 0,0224
+31|278.8|4. Định mức tiêu hao nhiên liệu
+31|300.6|Bảng số 59
+31|323.4|TT Danh mục nhiên liệu Mức tiêu hao (lít/tấn)
+31|339.8|1 Dầu diesel vận hành máy đào 0,2 m³ 0,347
+31|362.6|V. VCCTRXD.01 Công tác vận chuyển chất thải rắn xây dựng bằng ô
+31|378.7|tô tự đổ trọng tải < 5 tấn đến nơi xử lý
+31|400.9|1. Định mức lao động
+31|422.6|1.1. Nội dung công việc
+31|444.7|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+31|466.9|- Di chuyển phương tiện đến địa điểm tiếp nhận chất thải rắn xây dựng.
+31|489.0|- Khi chất thải rắn xây dựng được xúc đầy lên xe và được phủ bạt kín, điều
+31|505.1|khiển xe đến nơi xử lý.
+31|527.1|- Vận hành đổ chất thải rắn xây dựng theo đúng quy định tại nơi xử lý.
+31|549.2|- Di chuyển xe về bãi tập kết.
+31|571.3|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+31|593.5|1.2. Định biên, định mức
+31|615.6|Bảng số 60
+31|638.4|TT Hạng mục công việc Định biên Định mức (công đơn/tấn)
+31|654.7|Vận chuyển chất thải rắn
+31|670.9|1 xây dựng bằng ô tô tự đổ 01 LX II 0,108
+31|687.0|< 5 tấn đến nơi xử lý
+31|709.9|2. Định mức sử dụng máy móc, thiết bị
+31|731.6|Bảng số 61
+32|59.2|TT Danh mục thiết bị Đơn vị tính Mức tiêu hao (ca/tấn)
+32|75.5|1 Xe ô tô tự đổ trọng tải < 5 tấn cái 0,108
+32|98.5|3. Định mức dụng cụ lao động
+32|120.2|Bảng số 62
+32|143.1|Đơn vị THSD Mức tiêu hao
+32|151.1|TT Danh mục dụng cụ
+32|159.2|tính (tháng) (ca/tấn)
+32|175.5|1 Quần áo bảo hộ lao động bộ 06 0,108
+32|192.2|2 Mũ bảo hộ lao động cái 06 0,108
+32|208.7|3 Găng tay bảo hộ lao động đôi 01 0,108
+32|225.3|4 Khẩu trang than hoạt tính cái 01 0,108
+32|242.0|5 Giầy bảo hộ lao động đôi 06 0,054
+32|258.5|6 Ủng cao su đôi 12 0,054
+32|275.1|7 Quần áo mưa bộ 12 0,054
+32|291.8|8 Áo phản quang cái 12 0,108
+32|314.7|4. Định mức tiêu hao nhiên liệu
+32|336.4|Bảng số 63
+32|359.2|TT Danh mục nhiên liệu Mức tiêu hao (lít/tấn)
+32|375.7|Dầu diesel vận hành xe ô tô tự đổ trọng
+32|383.7|1 4,428
+32|391.8|tải < 5 tấn
+32|414.7|5. Điều kiện áp dụng
+32|436.4|- Định mức tại các Bảng trên được áp dụng tại khu vực đô thị loại II, III,
+32|452.5|IV, V.
+32|474.7|- Định mức tại khu vực nông thôn, miền núi, vùng cao có địa hình dốc được
+32|490.8|điều chỉnh theo hệ số: KKV = 1,2.
+32|512.9|- Định mức tại các Bảng trên áp dụng cho cự ly vận chuyển bình quân (15
+32|528.9|km < L ≤ 20 km). Trường hợp cự ly vận chuyển bình quân thay đổi, định mức
+32|545.0|được điều chỉnh theo các hệ số (KĐC) tại bảng dưới đây:
+32|567.1|Bảng số 64
+32|590.0|TT Cự ly (km) Hệ số (KĐC)
+32|606.3|1 0 < L ≤ 15 0,95
+32|622.9|2 15 < L ≤ 20 1,00
+32|639.6|3 20 < L ≤ 25 1,11
+32|656.2|4 25 < L ≤ 30 1,22
+32|672.7|5 30 < L ≤ 35 1,30
+32|689.4|6 35 < L ≤ 40 1,38
+32|706.0|7 40 < L ≤ 45 1,45
+32|722.5|8 45 < L ≤ 50 1,51
+32|739.2|9 50 < L ≤ 55 1,57
+32|755.8|10 55 < L ≤ 60 1,62
+33|59.2|TT Cự ly (km) Hệ số (KĐC)
+33|75.5|11 60 < L ≤ 65 1,66
+33|92.1|12 65 < L ≤ 70 1,70
+33|108.8|13 70 < L ≤ 75 1,73
+33|125.3|14 75 < L ≤ 80 1,76
+33|141.9|15 80 < L ≤ 85 1,79
+33|158.6|16 85 < L ≤ 90 1,81
+33|181.1|Ghi chú về phạm vi áp dụng: Thực hiện theo nguyên tắc chung đối với các
+33|197.2|mã “chất thải rắn xây dựng” tại phần “Phạm vi, đối tượng và nguyên tắc áp dụng”.
+33|213.3|Mã định mức này chỉ áp dụng đối với khối lượng thuộc nhiệm vụ vệ sinh công
+33|229.4|cộng được cấp có thẩm quyền giao tại khu vực công cộng, điểm tập kết, điểm tiếp
+33|245.6|nhận hoặc địa điểm xử lý được xác định theo quy định; không áp dụng đối với
+33|261.7|chất thải rắn xây dựng phát sinh trực tiếp tại công trình thuộc trách nhiệm của chủ
+33|277.8|nguồn thải, chủ đầu tư, nhà thầu; không hợp thức hóa điểm tập kết, điểm đổ thải
+33|293.8|trái quy định.
+33|316.2|VI. VCDX.01 Công tác vận chuyển đất xô trên mặt đường, rãnh tam
+33|332.2|giác bằng ô tô tự đổ trọng tải < 5 tấn đến nơi xử lý
+33|354.4|1. Định mức lao động
+33|376.3|1.1. Nội dung công việc
+33|398.4|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+33|420.4|- Di chuyển phương tiện đến địa điểm tiếp nhận đất xô trên mặt đường,
+33|436.5|rãnh tam giác.
+33|458.6|- Khi đất được xúc đầy lên xe và được phủ bạt kín, điều khiển xe đến bãi
+33|474.7|tập kết.
+33|496.9|- Vận hành đổ đất theo đúng quy định tại bãi tập kết.
+33|519.0|- Di chuyển xe về bãi tập kết phương tiện.
+33|541.1|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+33|563.1|1.2. Định biên, định mức
+33|585.2|Bảng số 65
+33|608.1|TT Hạng mục công việc Định biên Định mức (công đơn/tấn)
+33|624.5|Vận chuyển đất xô trên
+33|640.5|mặt đường, rãnh tam giác
+33|648.6|1 01 LX II 0,101
+33|656.7|bằng ô tô tự đổ trọng tải <
+33|672.7|5 tấn đến nơi xử lý
+33|695.8|2. Định mức sử dụng máy móc, thiết bị
+33|717.5|Bảng số 66
+33|740.3|TT Danh mục thiết bị Đơn vị tính Mức tiêu hao (ca/tấn)
+33|756.6|1 Xe ô tô tự đổ trọng tải < 5 tấn cái 0,101
+34|58.7|3. Định mức dụng cụ lao động
+34|80.6|Bảng số 67
+34|103.4|Đơn vị THSD Mức tiêu hao
+34|111.4|TT Danh mục dụng cụ
+34|119.5|tính (tháng) (ca/tấn)
+34|135.8|1 Quần áo bảo hộ lao động bộ 06 0,101
+34|152.5|2 Mũ bảo hộ lao động cái 06 0,101
+34|169.0|3 Găng tay bảo hộ lao động đôi 01 0,101
+34|185.6|4 Khẩu trang than hoạt tính cái 01 0,101
+34|202.3|5 Giầy bảo hộ lao động đôi 06 0,050
+34|218.8|6 Ủng cao su đôi 12 0,050
+34|235.4|7 Quần áo mưa bộ 12 0,050
+34|252.1|8 Áo phản quang cái 12 0,101
+34|275.0|4. Định mức tiêu hao nhiên liệu
+34|296.7|Bảng số 68
+34|319.6|TT Danh mục nhiên liệu Mức tiêu hao (lít/tấn)
+34|336.0|Dầu diesel vận hành xe ô tô tự đổ trọng
+34|344.0|1 4,141
+34|352.0|tải < 5 tấn
+34|375.0|5. Điều kiện áp dụng
+34|396.7|- Định mức tại các Bảng trên được áp dụng tại khu vực đô thị loại II, III,
+34|412.9|IV, V.
+34|435.0|- Định mức tại khu vực nông thôn, miền núi, vùng cao có địa hình dốc được
+34|451.0|điều chỉnh theo hệ số: KKV = 1,2.
+34|473.1|- Định mức tại các Bảng trên áp dụng cho cự ly vận chuyển bình quân (15
+34|489.2|km < L ≤ 20 km). Trường hợp cự ly vận chuyển bình quân thay đổi, định mức
+34|505.3|được điều chỉnh theo các hệ số (KĐC) tại bảng dưới đây:
+34|527.5|Bảng số 69
+34|550.3|TT Cự ly (km) Hệ số (KĐC)
+34|566.6|1 0 < L ≤ 15 0,95
+34|583.3|2 15 < L ≤ 20 1,00
+34|599.9|3 20 < L ≤ 25 1,11
+34|616.4|4 25 < L ≤ 30 1,22
+34|633.0|5 30 < L ≤ 35 1,30
+34|649.7|6 35 < L ≤ 40 1,38
+34|666.3|7 40 < L ≤ 45 1,45
+34|682.8|8 45 < L ≤ 50 1,51
+34|699.5|9 50 < L ≤ 55 1,57
+34|716.1|10 55 < L ≤ 60 1,62
+34|732.6|11 60 < L ≤ 65 1,66
+34|749.3|12 65 < L ≤ 70 1,70
+34|765.8|13 70 < L ≤ 75 1,73
+35|59.2|TT Cự ly (km) Hệ số (KĐC)
+35|75.5|14 75 < L ≤ 80 1,76
+35|92.1|15 80 < L ≤ 85 1,79
+35|108.8|16 85 < L ≤ 90 1,81
+35|131.6|VII. DTVS.01 Công tác duy trì vệ sinh đường phố ban ngày bằng thủ
+35|147.7|công
+35|169.9|1. Định mức lao động
+35|191.6|1.1. Nội dung công việc
+35|213.8|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+35|235.9|- Cảnh giới, bảo đảm an toàn giao thông trong khi tác nghiệp.
+35|257.9|- Di chuyển công cụ thu rác dọc tuyến đường, nhặt hết các loại rác trên hè
+35|274.0|phố, xúc hết rác trên đường phố trong phạm vi đường được phân công trong ca
+35|290.1|làm việc.
+35|312.2|- Di chuyển công cụ thu gom rác đến điểm tập kết rác và chuyển sang xe
+35|328.4|chuyên dùng.
+35|350.5|- Dọn sạch rác tại các điểm tập kết rác sau khi chuyển rác sang xe chuyên
+35|366.6|dùng.
+35|388.6|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+35|410.7|1.2. Định biên, định mức
+35|432.8|Bảng số 70
+35|455.7|TT Hạng mục công việc Định biên Định mức (công đơn/km)
+35|472.1|Duy trì vệ sinh đường phố
+35|480.1|1 01 NC II.IV 0,985
+35|488.1|ban ngày bằng thủ công
+35|511.1|2. Định mức dụng cụ lao động
+35|532.9|Bảng số 71
+35|555.7|Đơn vị THSD Mức tiêu hao
+35|563.7|TT Danh mục dụng cụ
+35|571.8|tính (tháng) (ca/km)
+35|591.1|1 Chổi có cán cái 06 0,985
+35|613.8|2 Xẻng có cán cái 12 0,985
+35|636.3|3 Thiết bị báo hiệu cái 06 0,985
+35|658.9|4 Quần áo bảo hộ lao động bộ 06 0,985
+35|681.6|5 Mũ bảo hộ lao động cái 06 0,985
+35|704.2|6 Găng tay bảo hộ lao động đôi 01 0,985
+35|726.7|7 Khẩu trang than hoạt tính cái 01 0,985
+35|749.4|8 Giầy bảo hộ lao động đôi 06 0,492
+36|62.0|9 Ủng cao su đôi 12 0,492
+36|84.5|10 Quần áo mưa bộ 12 0,492
+36|107.1|11 Áo phản quang cái 12 0,985
+36|129.8|12 Xe đẩy tay cái 24 0,985
+36|155.7|3. Điều kiện áp dụng
+36|177.4|- Định mức tại các Bảng trên áp dụng cho các tuyến phố có yêu cầu duy trì
+36|193.5|vệ sinh đường phố ban ngày bằng thủ công với quy định thực hiện 2 bên lề.
+36|215.6|- Định mức tại các Bảng trên không áp dụng đối với các tuyến phố có yêu
+36|231.8|cầu duy trì vệ sinh riêng (các tuyến phố cổ, tuyến phố văn minh thương mại, các
+36|247.9|tuyến phố thực hiện "điểm" về đảm bảo vệ sinh môi trường).
+36|269.9|- Định mức tại các Bảng trên được xác định tại đô thị loại II, tại các khu
+36|286.0|vực khác được điều chỉnh theo hệ số (KKV) tại bảng dưới đây:
+36|308.1|Bảng số 72
+36|331.0|TT Khu vực Hệ số (KKV)
+36|347.4|1 Đô thị loại III, IV, V 0,94
+36|370.2|VIII. DTVS.02 Công tác duy trì vệ sinh ngõ, ngách, hẻm, ngõ xóm bằng
+36|386.2|thủ công
+36|408.4|1. Định mức lao động
+36|430.3|1.1. Nội dung công việc
+36|452.4|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+36|474.5|- Di chuyển công cụ thu chứa dọc ngõ, gõ kẻng và thu rác nhà dân.
+36|496.5|- Cảnh giới, bảo đảm an toàn giao thông trong khi tác nghiệp.
+36|518.6|- Thu nhặt các túi rác hai bên ngõ, đứng đợi người dân bỏ túi rác lên xe
+36|534.7|gom. Dùng chổi, xẻng xúc dọn các mô rác dọc ngõ xóm (nếu có) lên công cụ thu
+36|550.9|chứa và di chuyển về vị trí tập kết quy định.
+36|573.0|- Đối với những ngõ rộng, có vỉa hè, rãnh thoát nước, dùng chổi, xẻng tua
+36|589.1|vỉa, rãnh và xúc lên công cụ thu chứa; dùng chổi quét, gom rác trên hè, trên ngõ.
+36|611.1|- Di chuyển công cụ thu gom rác đến điểm tập kết rác và chuyển sang xe
+36|627.2|chuyên dùng.
+36|649.3|- Dọn sạch rác tại các điểm tập kết rác sau khi chuyển rác sang xe chuyên
+36|665.4|dùng.
+36|687.6|- Tuyên truyền, vận động nhân dân giữ gìn vệ sinh.
+36|709.7|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+36|731.8|1.2. Định biên, định mức
+36|753.8|Bảng số 73
+37|59.2|TT Hạng mục công việc Định biên Định mức (công đơn/km)
+37|75.5|Duy trì vệ sinh ngõ,
+37|91.6|1 ngách, hẻm, ngõ xóm 01 NC II.IV 1,071
+37|107.7|bằng thủ công
+37|130.7|2. Định mức dụng cụ lao động
+37|152.5|Bảng số 74
+37|175.3|Đơn vị THSD Mức tiêu hao
+37|183.3|TT Danh mục dụng cụ
+37|191.3|tính (tháng) (ca/km)
+37|210.8|1 Chổi có cán cái 06 1,071
+37|233.3|2 Xẻng có cán cái 12 1,071
+37|255.9|3 Thiết bị báo hiệu cái 06 1,071
+37|278.6|4 Quần áo bảo hộ lao động bộ 06 1,071
+37|301.2|5 Mũ bảo hộ lao động cái 06 1,071
+37|323.7|6 Găng tay bảo hộ lao động đôi 01 1,071
+37|346.4|7 Khẩu trang than hoạt tính cái 01 1,071
+37|369.0|8 Giầy bảo hộ lao động đôi 06 0,535
+37|391.5|9 Ủng cao su đôi 12 0,535
+37|414.1|10 Quần áo mưa bộ 12 0,535
+37|436.8|11 Áo phản quang cái 12 1,071
+37|459.3|12 Xe đẩy tay cái 24 1,071
+37|485.3|3. Điều kiện áp dụng
+37|507.1|- Định mức tại các Bảng trên áp dụng cho công tác duy trì vệ sinh ngõ,
+37|523.2|ngách, hẻm, ngõ xóm có chiều rộng ≥ 1,5m.
+37|545.3|- Định mức tại các Bảng trên được xác định tại đô thị loại II, tại các khu
+37|561.3|vực khác được điều chỉnh theo hệ số (KKV) tại dưới đây.
+37|583.4|Bảng số 75
+37|606.3|TT Khu vực Hệ số (KKV)
+37|625.7|1 Đô thị loại III, IV, V 0,94
+37|648.2|2 Khu dân cư nông thôn tập trung 0,82
+37|670.9|3 Miền núi, vùng cao có địa hình dốc 1,41
+37|696.7|IX. QG.01 Công tác quét, gom rác đường phố bằng thủ công
+37|718.9|1. Định mức lao động
+37|740.6|1.1. Nội dung công việc
+37|762.7|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+38|58.4|- Di chuyển công cụ thu chứa đến nơi làm việc.
+38|80.6|- Cảnh giới, bảo đảm an toàn giao thông trong khi tác nghiệp.
+38|102.7|- Quét rác trên đường phố, gom thành từng đống nhỏ. Quét nước ứ đọng
+38|118.7|trên đường (nếu có). Thu gom rác đống trên đường phố. Hót xúc rác, cát bụi vào
+38|134.8|công cụ thu chứa.
+38|156.9|- Di chuyển công cụ thu gom rác đến điểm tập kết rác và chuyển sang xe
+38|173.0|chuyên dùng.
+38|195.2|- Dọn sạch rác tại các điểm tập kết rác sau khi chuyển rác sang xe chuyên
+38|211.3|dùng.
+38|233.3|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+38|255.4|1.2. Định biên, định mức
+38|277.5|Bảng số 76
+38|300.4|Định mức (công
+38|308.5|TT Hạng mục công việc Định biên
+38|316.5|đơn/10.000 m²)
+38|332.8|Quét, gom rác đường phố
+38|340.9|1 01 NC II.IV 2,108
+38|348.9|bằng thủ công
+38|371.8|2. Định mức dụng cụ lao động
+38|393.7|Bảng số 77
+38|416.2|Đơn vị THSD Mức tiêu hao
+38|424.5|TT Danh mục dụng cụ
+38|432.3|tính (tháng) (ca/10.000 m²)
+38|451.9|1 Chổi có cán cái 06 2,108
+38|474.6|2 Xẻng có cán cái 12 2,108
+38|497.1|3 Thiết bị báo hiệu cái 06 2,108
+38|519.7|4 Quần áo bảo hộ lao động bộ 06 2,108
+38|542.4|5 Mũ bảo hộ lao động cái 06 2,108
+38|564.9|6 Găng tay bảo hộ lao động đôi 01 2,108
+38|587.5|7 Khẩu trang than hoạt tính cái 01 2,108
+38|610.2|8 Giầy bảo hộ lao động đôi 06 1,055
+38|632.7|9 Ủng cao su đôi 12 1,055
+38|655.3|10 Quần áo mưa bộ 12 1,055
+38|678.0|11 Áo phản quang cái 12 2,108
+38|700.6|12 Xe đẩy tay cái 24 2,108
+39|58.7|3. Điều kiện áp dụng
+39|80.6|- Khung thời gian tổ chức thực hiện công việc từ 18h00 hôm trước đến
+39|96.7|6h00 sáng hôm sau; đây không phải thời gian làm việc liên tục 12 giờ của một
+39|112.7|người lao động. Việc bố trí ca/kíp, thời giờ làm việc bình thường, làm việc ban
+39|128.8|đêm, làm thêm giờ và thời giờ nghỉ ngơi phải tuân thủ Bộ luật Lao động số
+39|144.9|45/2019/QH14, Nghị định số 145/2020/NĐ-CP và các quy định pháp luật có liên
+39|161.0|quan.
+39|183.2|- Định mức tại các Bảng trên áp dụng cho công tác quét, gom rác đường
+39|199.3|phố bằng thủ công với quy trình nghiệm thu khối lượng diện tích quét, gom rác
+39|215.3|2m lòng đường mỗi bên đường kể từ mép ngoài của rãnh thoát nước.
+39|237.4|- Định mức tại các Bảng trên được xác định tại đô thị loại II, tại các khu
+39|253.5|vực khác được điều chỉnh theo hệ số (KKV) tại bảng dưới đây:
+39|275.6|Bảng số 78
+39|298.5|TT Khu vực Hệ số (KKV)
+39|314.8|1 Đô thị loại III, IV, V 0,94
+39|337.6|X. QG.02 Công tác quét, gom rác hè phố bằng thủ công
+39|359.8|1. Định mức lao động
+39|381.7|1.1. Nội dung công việc
+39|403.8|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+39|425.8|- Di chuyển công cụ thu chứa đến nơi làm việc.
+39|447.9|- Cảnh giới, bảo đảm an toàn giao thông trong khi tác nghiệp.
+39|470.0|- Quét rác trên hè phố, gom thành từng đống nhỏ. Thu gom rác đống trên
+39|486.1|hè phố. Hót xúc rác, cát bụi vào công cụ thu chứa.
+39|508.3|- Di chuyển công cụ thu gom rác đến điểm tập kết rác và chuyển sang xe
+39|524.4|chuyên dùng.
+39|546.5|- Dọn sạch rác tại các điểm tập kết rác sau khi chuyển rác sang xe chuyên
+39|562.5|dùng.
+39|584.6|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+39|606.7|1.2. Định biên, định mức
+39|628.9|Bảng số 79
+39|651.7|Định mức (công
+39|659.8|TT Hạng mục công việc Định biên
+39|667.8|đơn/10.000 m²)
+39|684.1|Quét, gom rác hè phố
+39|692.2|1 01 NC II.IV 1,510
+39|700.2|bằng thủ công
+39|723.3|2. Định mức dụng cụ lao động
+39|745.0|Bảng số 80
+39|767.8|TT Danh mục dụng cụ Đơn vị THSD Mức tiêu hao
+40|59.2|tính (tháng) (ca/10.000 m²)
+40|78.5|1 Chổi có cán cái 06 1,510
+40|101.1|2 Xẻng có cán cái 12 1,510
+40|123.8|3 Thiết bị báo hiệu cái 06 1,510
+40|146.3|4 Quần áo bảo hộ lao động bộ 06 1,510
+40|168.9|5 Mũ bảo hộ lao động cái 06 1,510
+40|191.6|6 Găng tay bảo hộ lao động đôi 01 1,510
+40|214.1|7 Khẩu trang than hoạt tính cái 01 1,510
+40|236.7|8 Giầy bảo hộ lao động đôi 06 0,756
+40|259.4|9 Ủng cao su đôi 12 0,756
+40|282.0|10 Quần áo mưa bộ 12 0,756
+40|304.5|11 Áo phản quang cái 12 1,510
+40|327.2|12 Xe đẩy tay cái 24 1,510
+40|353.1|3. Điều kiện áp dụng
+40|374.8|- Khung thời gian tổ chức thực hiện công việc từ 18h00 hôm trước đến
+40|390.9|6h00 sáng hôm sau; đây không phải thời gian làm việc liên tục 12 giờ của một
+40|407.0|người lao động. Việc bố trí ca/kíp, thời giờ làm việc bình thường, làm việc ban
+40|423.1|đêm, làm thêm giờ và thời giờ nghỉ ngơi phải tuân thủ Bộ luật Lao động số
+40|439.3|45/2019/QH14, Nghị định số 145/2020/NĐ-CP và các quy định pháp luật có liên
+40|455.4|quan.
+40|477.5|- Định mức tại các Bảng trên áp dụng cho công tác quét, gom rác đường
+40|493.5|phố bằng thủ công với quy trình nghiệm thu khối lượng diện tích quét, gom rác
+40|509.6|trên vỉa hè (bề rộng vỉa hè trung bình 4m).
+40|531.7|- Định mức tại các Bảng trên được xác định tại đô thị loại II, tại các khu
+40|547.9|vực khác được điều chỉnh theo hệ số (KKV) tại bảng dưới đây:
+40|570.0|Bảng số 81
+40|592.8|TT Khu vực Hệ số (KKV)
+40|609.1|1 Đô thị loại III, IV, V 0,94
+40|632.0|XI. QG.03 Công tác quét, gom rác quảng trường bằng thủ công
+40|654.3|1. Định mức lao động
+40|676.0|1.1. Nội dung công việc
+40|698.1|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+40|720.1|- Di chuyển công cụ thu chứa đến nơi làm việc.
+40|742.2|- Cảnh giới, bảo đảm an toàn giao thông trong khi tác nghiệp.
+40|764.4|- Quét rác, cát bụi trên quảng trường, gom thành từng đống nhỏ. Hót xúc
+41|58.4|rác, cát bụi vào công cụ thu chứa.
+41|80.6|- Di chuyển công cụ thu gom rác đến điểm tập kết rác và chuyển sang xe
+41|96.7|chuyên dùng.
+41|118.7|- Dọn sạch rác tại các điểm tập kết rác sau khi chuyển rác sang xe chuyên
+41|134.8|dùng.
+41|156.9|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+41|179.0|1.2. Định biên, định mức
+41|201.2|Bảng số 82
+41|224.0|Định mức (công
+41|232.0|TT Hạng mục công việc Định biên
+41|240.1|đơn/10.000 m²)
+41|256.4|Quét, gom rác quảng
+41|264.4|1 01 NC II.IV 1,456
+41|272.6|trường bằng thủ công
+41|295.5|2. Định mức dụng cụ lao động
+41|317.2|Bảng số 83
+41|340.0|Đơn vị THSD Mức tiêu hao
+41|348.1|TT Danh mục dụng cụ
+41|356.1|tính (tháng) (ca/10.000 m²)
+41|375.6|1 Chổi có cán cái 06 1,456
+41|398.1|2 Xẻng có cán cái 12 1,456
+41|420.7|3 Thiết bị báo hiệu cái 06 1,456
+41|443.4|4 Quần áo bảo hộ lao động bộ 06 1,456
+41|465.9|5 Mũ bảo hộ lao động cái 06 1,456
+41|488.5|6 Găng tay bảo hộ lao động đôi 01 1,456
+41|511.2|7 Khẩu trang than hoạt tính cái 01 1,456
+41|533.7|8 Giầy bảo hộ lao động đôi 06 0,727
+41|556.3|9 Ủng cao su đôi 12 0,727
+41|579.0|10 Quần áo mưa bộ 12 0,727
+41|601.5|11 Áo phản quang cái 12 1,456
+41|624.1|12 Xe đẩy tay cái 24 1,456
+41|650.1|3. Điều kiện áp dụng
+41|671.9|- Khung thời gian tổ chức thực hiện công việc từ 18h00 hôm trước đến
+41|688.0|6h00 sáng hôm sau; đây không phải thời gian làm việc liên tục 12 giờ của một
+41|704.1|người lao động. Việc bố trí ca/kíp, thời giờ làm việc bình thường, làm việc ban
+41|720.1|đêm, làm thêm giờ và thời giờ nghỉ ngơi phải tuân thủ Bộ luật Lao động số
+41|736.2|45/2019/QH14, Nghị định số 145/2020/NĐ-CP và các quy định pháp luật có liên
+41|752.4|quan.
+42|58.4|- Định mức tại các Bảng trên được xác định tại đô thị loại II, tại các khu
+42|74.6|vực khác được điều chỉnh theo hệ số (KKV) tại bảng dưới đây:
+42|96.7|Bảng số 84
+42|119.5|TT Khu vực Hệ số (KKV)
+42|135.8|1 Đô thị loại III, IV, V 0,94
+42|158.7|XII. QG.04 Công tác quét, gom rác trong công viên bằng thủ công
+42|180.9|1. Định mức lao động
+42|202.6|1.1. Nội dung công việc
+42|224.7|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+42|246.8|- Di chuyển công cụ thu chứa đến nơi làm việc.
+42|269.0|- Cảnh giới, bảo đảm an toàn giao thông trong khi tác nghiệp.
+42|291.1|- Quét rác, cát bụi trong công viên (không bao gồm khu vực thảm cỏ), gom
+42|307.2|thành từng đống nhỏ. Hót xúc rác, cát bụi vào công cụ thu chứa.
+42|329.2|- Di chuyển công cụ thu gom rác đến điểm tập kết rác và chuyển sang xe
+42|345.3|chuyên dùng.
+42|367.4|- Dọn sạch rác tại các điểm tập kết rác sau khi chuyển rác sang xe chuyên
+42|383.5|dùng.
+42|405.7|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+42|427.8|1.2. Định biên, định mức
+42|449.8|Bảng số 85
+42|472.7|Định mức (công
+42|480.7|TT Hạng mục công việc Định biên
+42|488.7|đơn/10.000 m²)
+42|505.2|Quét, gom rác trong công
+42|513.2|1 01 NC II.IV 1,497
+42|521.3|viên bằng thủ công
+42|544.2|2. Định mức dụng cụ lao động
+42|565.9|Bảng số 86
+42|588.8|Đơn vị THSD Mức tiêu hao
+42|596.9|TT Danh mục dụng cụ
+42|604.9|tính (tháng) (ca/10.000 m²)
+42|624.2|1 Chổi có cán cái 06 1,497
+42|646.9|2 Xẻng có cán cái 12 1,497
+42|669.5|3 Thiết bị báo hiệu cái 06 1,497
+42|692.1|4 Quần áo bảo hộ lao động bộ 06 1,497
+42|714.6|5 Mũ bảo hộ lao động cái 06 1,497
+42|737.3|6 Găng tay bảo hộ lao động đôi 01 1,497
+42|759.8|7 Khẩu trang than hoạt tính cái 01 1,497
+43|62.0|8 Giầy bảo hộ lao động đôi 06 0,748
+43|84.5|9 Ủng cao su đôi 12 0,748
+43|107.1|10 Quần áo mưa bộ 12 0,748
+43|129.8|11 Áo phản quang cái 12 1,497
+43|152.3|12 Xe đẩy tay cái 24 1,497
+43|178.3|3. Điều kiện áp dụng
+43|200.0|- Khung thời gian tổ chức thực hiện công việc từ 18h00 hôm trước đến
+43|216.2|6h00 sáng hôm sau; đây không phải thời gian làm việc liên tục 12 giờ của một
+43|232.3|người lao động. Việc bố trí ca/kíp, thời giờ làm việc bình thường, làm việc ban
+43|248.3|đêm, làm thêm giờ và thời giờ nghỉ ngơi phải tuân thủ Bộ luật Lao động số
+43|264.4|45/2019/QH14, Nghị định số 145/2020/NĐ-CP và các quy định pháp luật có liên
+43|280.5|quan.
+43|302.6|- Định mức tại các Bảng trên được xác định tại đô thị loại II, tại các khu
+43|318.8|vực khác được điều chỉnh theo hệ số (KKV) tại bảng dưới đây:
+43|340.9|Bảng số 87
+43|363.7|TT Khu vực Hệ số (KKV)
+43|380.0|1 Đô thị loại III, IV, V 0,94
+43|402.9|XIII. QG.05 Công tác quét đường phố bằng cơ giới
+43|425.1|1. Định mức lao động
+43|446.8|1.1. Nội dung công việc
+43|468.9|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+43|491.0|- Xe ôtô quét hút theo đúng lịch trình quy định, tới điểm quét đỗ cách mép
+43|507.1|vỉa 0,2m - 0,3m, bật đèn công tác, kiểm tra các thông số trước khi cho xe vận
+43|523.3|hành.
+43|545.4|- Đảm bảo tốc độ xe khi quét hút đạt từ 4 km/h - 5 km/h.
+43|567.5|- Khi rác đầy thì tiến hành đổ rác đúng nơi quy định.
+43|589.5|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+43|611.6|1.2. Định biên, định mức
+43|633.7|Bảng số 88
+43|656.7|TT Hạng mục công việc Định biên Định mức (công đơn/km)
+43|673.0|Quét đường phố bằng cơ
+43|681.0|1 01 LX II 0,0335
+43|689.1|giới
+44|58.7|2. Định mức sử dụng máy móc, thiết bị
+44|80.6|Bảng số 89
+44|103.4|TT Danh mục thiết bị Đơn vị tính Mức tiêu hao (ca/km)
+44|119.7|1 Ô tô quét hút 5-7 m³ cái 0,0335
+44|142.7|3. Định mức dụng cụ lao động
+44|164.5|Bảng số 90
+44|187.3|Đơn vị THSD Mức tiêu hao
+44|195.3|TT Danh mục dụng cụ
+44|203.3|tính (tháng) (ca/km)
+44|222.8|1 Quần áo bảo hộ lao động bộ 06 0,0335
+44|245.3|2 Mũ bảo hộ lao động cái 06 0,0335
+44|267.9|3 Găng tay bảo hộ lao động đôi 01 0,0335
+44|290.6|4 Khẩu trang than hoạt tính cái 01 0,0335
+44|313.2|5 Giầy bảo hộ lao động đôi 06 0,0335
+44|335.7|6 Áo phản quang cái 12 0,0335
+44|361.8|4. Định mức vật liệu
+44|383.5|Bảng số 91
+44|406.3|Mức tiêu hao (tính cho
+44|414.3|TT Danh mục vật liệu Đơn vị tính
+44|422.4|01 km)
+44|438.7|1 Chổi quét hút bộ 0,0038
+44|455.4|2 Nước sạch m³ 0,150
+44|478.3|5. Định mức tiêu hao nhiên liệu
+44|500.0|Bảng số 92
+44|522.9|TT Danh mục nhiên liệu Mức tiêu hao (lít/km)
+44|539.3|1 Dầu diesel vận hành ô tô quét hút 5-7 m³ 1,675
+44|584.1|XIV. DTDPV.01 Công tác duy trì dải phân cách bằng thủ công
+44|606.5|1. Định mức lao động
+44|628.2|1.1. Nội dung công việc
+44|650.3|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+44|672.4|- Di chuyển công cụ thu chứa đến nơi làm việc.
+44|694.5|- Đặt biển báo cảnh giới an toàn giao thông.
+44|716.5|- Dùng chổi quét sạch đường sát dải phân cách có chiều rộng là 1,5m.
+44|738.6|- Vun gọn thành đống, xúc lên xe gom (đối với dải phân cách mềm: luồn
+44|754.8|chổi qua kẽ các thanh chắn quét sạch cả phần đường đặt dải phân cách).
+45|58.4|- Đẩy công cụ thu rác về điểm tập kết rác để chuyển sang xe chuyên dùng.
+45|80.6|- Dọn sạch các điểm tập kết rác sau khi chuyển rác sang xe chuyên dùng.
+45|102.7|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+45|124.7|1.2. Định biên, định mức
+45|146.8|Bảng số 93
+45|169.6|TT Hạng mục công việc Định biên Định mức (công đơn/km)
+45|186.1|Duy trì dải phân cách
+45|194.1|1 01 NC II.IV 0,664
+45|202.1|bằng thủ công
+45|225.1|2. Định mức dụng cụ lao động
+45|246.8|Bảng số 94
+45|269.7|Đơn vị THSD Mức tiêu hao
+45|277.8|TT Danh mục dụng cụ
+45|285.8|tính (tháng) (ca/km)
+45|305.1|1 Chổi có cán cái 06 0,664
+45|327.8|2 Xẻng có cán cái 12 0,664
+45|350.4|3 Thiết bị báo hiệu cái 06 0,664
+45|372.9|4 Quần áo bảo hộ lao động bộ 06 0,664
+45|395.5|5 Mũ bảo hộ lao động cái 06 0,664
+45|418.2|6 Găng tay bảo hộ lao động đôi 01 0,664
+45|440.7|7 Khẩu trang than hoạt tính cái 01 0,664
+45|463.3|8 Giầy bảo hộ lao động đôi 06 0,332
+45|486.0|9 Ủng cao su đôi 12 0,332
+45|508.5|10 Quần áo mưa bộ 12 0,332
+45|531.1|11 Áo phản quang cái 12 0,664
+45|553.8|12 Xe đẩy tay cái 24 0,664
+45|579.7|3. Điều kiện áp dụng
+45|601.4|- Định mức tại các Bảng trên áp dụng cho công tác duy trì dải phân cách
+45|617.5|tại các đô thị có yêu cầu duy trì dải phân cách trên đường phố (dải phân cách cứng,
+45|633.7|dải phân cách mềm).
+45|655.8|- Định mức tại các Bảng trên được xác định tại đô thị loại II, tại các khu
+45|671.9|vực khác được điều chỉnh theo hệ số (KKV) tại bảng dưới đây:
+45|694.0|Bảng số 95
+45|716.8|TT Khu vực Hệ số (KKV)
+45|733.2|1 Đô thị loại III, IV, V 0,94
+45|756.0|XV. TVH.01 Công tác tua vỉa hè, thu dọn phế thải ở gốc cây, cột điện,
+46|58.6|miệng cống hàm ếch
+46|80.9|1. Định mức lao động
+46|102.7|1.1. Nội dung công việc
+46|124.7|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+46|146.8|- Di chuyển công cụ thu chứa đến nơi làm việc.
+46|168.9|- Cảnh giới, bảo đảm an toàn giao thông trong khi tác nghiệp.
+46|191.0|- Dùng xẻng, chổi tua sạch thành vỉa và vỉa. Dùng chổi gom rác ở miệng
+46|207.2|hàm ếch và dùng xẻng gom, xúc rác ở miệng hàm ếch.
+46|229.3|- Dọn sạch rác, phế thải ở gốc cây, cột điện (khối lượng phế thải < 0,5 m³)
+46|245.3|(nếu có); bấm nhổ cỏ xung quanh (nếu có); phát cây 2 bên vỉa hè (nếu có), xúc
+46|261.4|rác lên phương tiện chứa.
+46|283.5|- Di chuyển công cụ thu rác về điểm tập kết để chuyển rác sang xe chuyên
+46|299.6|dùng.
+46|321.8|- Tuyên truyền, vận động nhân dân giữ gìn vệ sinh.
+46|343.9|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+46|366.0|1.2. Định biên, định mức
+46|388.0|Bảng số 96
+46|410.8|TT Hạng mục công việc Định biên Định mức (công đơn/km)
+46|427.3|Tua vỉa hè, thu dọn phế
+46|443.4|1 thải ở gốc cây, cột điện, 01 NC II.IV 0,670
+46|459.4|miệng cống hàm ếch
+46|482.4|2. Định mức dụng cụ lao động
+46|504.1|Bảng số 97
+46|527.0|Đơn vị THSD Mức tiêu hao
+46|535.1|TT Danh mục dụng cụ
+46|543.1|tính (tháng) (ca/km)
+46|562.4|1 Chổi có cán cái 06 0,670
+46|585.1|2 Xẻng có cán cái 12 0,670
+46|607.7|3 Thiết bị báo hiệu cái 06 0,670
+46|630.2|4 Quần áo bảo hộ lao động bộ 06 0,670
+46|652.9|5 Mũ bảo hộ lao động cái 06 0,670
+46|675.5|6 Găng tay bảo hộ lao động đôi 01 0,670
+46|698.1|7 Khẩu trang than hoạt tính cái 01 0,670
+46|720.6|8 Giầy bảo hộ lao động đôi 06 0,335
+46|743.3|9 Ủng cao su đôi 12 0,335
+46|765.8|10 Quần áo mưa bộ 12 0,335
+47|62.0|11 Áo phản quang cái 12 0,670
+47|84.5|12 Xe đẩy tay cái 24 0,670
+47|110.5|3. Điều kiện áp dụng
+47|132.2|Định mức tại các Bảng trên được xác định tại đô thị loại II, tại các khu vực
+47|148.4|khác được điều chỉnh theo hệ số (KKV) tại bảng dưới đây:
+47|170.5|Bảng số 98
+47|193.3|TT Khu vực Hệ số (KKV)
+47|209.6|1 Đô thị loại III, IV, V 0,94
+47|232.5|XVI. TNRD.01 Công tác tưới nước, rửa đường bằng ô tô tưới nước <
+47|248.6|10 m³
+47|270.8|1. Định mức lao động
+47|292.5|1.1. Nội dung công việc
+47|314.6|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+47|336.8|- Xe lấy nước vào đúng vị trí quy định, các van phải được khóa, vòi phun
+47|352.9|phải được thông và để ở vị trí cao.
+47|375.0|- Để miệng téc đúng họng nước, khi téc đầy khoá van họng nước, đậy nắp
+47|391.0|téc, khoá chặt.
+47|413.1|- Xe ô tô đến điểm rửa đi với tốc độ 6 km/giờ, béc chếch 5°, áp lực phun
+47|429.2|nước 5 kg/cm².
+47|451.3|- Tiến hành phun tưới nước rửa đường theo đúng lộ trình quy định.
+47|473.5|- Sau khi xả hết téc nước xe về điểm lấy nước và lặp lại thao tác như trên.
+47|495.6|- Sau khi hoàn thành công việc xoay béc lên phía trên để tránh vỡ khi gặp
+47|511.7|ổ gà.
+47|533.7|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+47|555.8|1.2. Định biên, định mức
+47|577.9|Bảng số 99
+47|600.8|TT Hạng mục công việc Định biên Định mức (công đơn/km)
+47|617.1|Tưới nước, rửa đường bằng
+47|625.2|1 01 LX II 0,196
+47|633.2|ô tô tưới nước < 10 m³
+47|656.3|2. Định mức sử dụng máy móc, thiết bị
+47|678.0|Bảng số 100
+47|700.8|TT Danh mục thiết bị Đơn vị tính Mức tiêu hao (ca/km)
+47|717.1|1 Ô tô tưới nước < 10 m³ cái 0,196
+47|740.2|3. Định mức dụng cụ lao động
+47|761.9|Bảng số 101
+48|59.2|Đơn vị THSD Mức tiêu hao
+48|67.2|TT Danh mục dụng cụ
+48|75.3|tính (tháng) (ca/km)
+48|94.6|1 Quần áo bảo hộ lao động bộ 06 0,196
+48|117.2|2 Mũ bảo hộ lao động cái 06 0,196
+48|139.9|3 Găng tay bảo hộ lao động đôi 01 0,196
+48|162.4|4 Khẩu trang than hoạt tính cái 01 0,196
+48|185.0|5 Giầy bảo hộ lao động đôi 06 0,196
+48|207.7|6 Áo phản quang cái 12 0,196
+48|233.6|4. Định mức vật liệu
+48|255.3|Bảng số 102
+48|278.2|Mức tiêu hao (tính
+48|286.3|TT Danh mục vật liệu Đơn vị tính
+48|294.3|cho 01 km)
+48|310.6|1 Nước thô m³ 7,000
+48|333.6|5. Định mức tiêu hao nhiên liệu
+48|355.4|Bảng số 103
+48|378.2|TT Danh mục nhiên liệu Mức tiêu hao (lít/km)
+48|394.5|1 Dầu diesel vận hành ô tô tưới nước < 10 m³ 5,096
+48|417.3|XVII. VHBN.01 Công tác vận hành hệ thống bơm nước cấp nước rửa
+48|433.5|đường
+48|455.7|1. Định mức lao động
+48|477.5|1.1. Nội dung công việc
+48|499.5|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+48|521.6|- Kiểm tra cầu dao, hệ thống đường ống, téc chứa nước, đồng hồ đo lưu
+48|537.7|lượng nước, máy bơm bảo đảm trạng thái hoạt động tốt.
+48|559.9|- Đóng cầu dao điện bơm nước lên téc.
+48|582.0|- Đóng mở van xả nước khi xe đến lấy nước.
+48|604.1|- Định kỳ bảo dưỡng động cơ máy bơm, téc chứa nước, họng hút, đồng hồ
+48|620.1|đo lưu lượng nước.
+48|642.2|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+48|664.3|1.2. Định biên, định mức
+48|686.4|Bảng số 104
+48|709.3|Định mức (công đơn/100
+48|717.4|TT Hạng mục công việc Định biên
+48|725.4|m³ nước)
+48|741.7|Vận hành hệ thống bơm
+48|749.8|1 01 NC II.IV 0,435
+48|757.8|nước cấp nước rửa đường
+49|58.7|2. Định mức sử dụng máy móc, thiết bị
+49|80.6|Bảng số 105
+49|103.4|Mức tiêu hao (ca/100
+49|111.4|TT Danh mục thiết bị Đơn vị tính
+49|119.5|m³ nước)
+49|135.8|1 Máy bơm 24 kW cái 0,145
+49|158.8|3. Định mức dụng cụ lao động
+49|180.5|Bảng số 106
+49|203.3|Đơn vị THSD Mức tiêu hao
+49|211.4|TT Danh mục dụng cụ
+49|219.4|tính (tháng) (ca/100 m³ nước)
+49|238.9|1 Quần áo bảo hộ lao động bộ 06 0,435
+49|261.4|2 Mũ bảo hộ lao động cái 06 0,435
+49|284.0|3 Găng tay bảo hộ lao động đôi 01 0,435
+49|306.7|4 Khẩu trang than hoạt tính cái 01 0,435
+49|329.2|5 Giầy bảo hộ lao động đôi 06 0,435
+49|351.8|6 Áo phản quang cái 12 0,435
+49|377.8|4. Định mức tiêu hao năng lượng
+49|399.6|Bảng số 107
+49|422.4|TT Danh mục năng lượng Mức tiêu hao (kWh/100 m³ nước)
+49|438.7|Điện năng vận hành máy bơm 24
+49|446.8|1 7,25
+49|454.9|kW
+49|493.8|XVIII. VST.01 Công tác vệ sinh xe đẩy tay thu gom chất thải rắn sinh
+49|509.9|hoạt
+49|532.1|1. Định mức lao động
+49|553.9|1.1. Nội dung công việc
+49|576.0|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+49|598.1|- Di chuyển phương tiện đến địa điểm tập kết xe đẩy tay thu gom rác thải
+49|614.1|sinh hoạt.
+49|636.2|- Xịt nước, dùng chất tẩy rửa, bàn chải cọ rửa xe đẩy tay, lau khô bằng
+49|652.3|khăn.
+49|674.4|- Tiếp tục công việc cho đến hết ca làm việc.
+49|696.6|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+49|718.7|1.2. Định biên, định mức
+49|740.8|Bảng số 108
+50|59.2|TT Hạng mục công việc Định biên Định mức (công nhóm/xe)
+50|75.5|Vệ sinh xe đẩy tay thu
+50|91.6|1 gom chất thải rắn sinh 02 NC II.IV 0,0094
+50|107.7|hoạt
+50|130.7|2. Định mức dụng cụ lao động
+50|152.5|Bảng số 109
+50|175.3|Đơn vị THSD Mức tiêu hao
+50|183.3|TT Danh mục dụng cụ
+50|191.3|tính (tháng) (ca/xe)
+50|210.8|1 Bàn chải cái 06 0,0188
+50|233.3|2 Khăn lau cái 12 0,0188
+50|255.9|3 Quần áo bảo hộ lao động bộ 06 0,0188
+50|278.6|4 Mũ bảo hộ lao động cái 06 0,0188
+50|301.2|5 Găng tay bảo hộ lao động đôi 01 0,0188
+50|323.7|6 Khẩu trang than hoạt tính cái 01 0,0188
+50|346.4|7 Ủng cao su đôi 12 0,0094
+50|369.0|8 Giầy bảo hộ lao động đôi 06 0,0094
+50|391.5|9 Quần áo mưa bộ 12 0,0094
+50|414.1|10 Cây cọ rửa thùng cái 12 0,0188
+50|440.1|3. Định mức vật liệu
+50|461.8|Bảng số 110
+50|484.7|Đơn vị
+50|492.7|TT Danh mục vật liệu Mức tiêu hao (tính cho 01 xe)
+50|500.7|tính
+50|517.2|1 Nước sạch m³ 0,055
+50|533.7|2 Hóa chất tẩy rửa lít 0,009
+50|556.5|XIX. VSCC.01 Công tác duy trì nhà vệ sinh công cộng (nhà vệ sinh xây
+50|572.7|cố định)
+50|594.9|1. Định mức lao động
+50|616.7|1.1. Nội dung công việc
+50|638.7|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+50|660.9|- Quét mạng nhện, quét, dọn rác, phế thải khu vực nhà vệ sinh.
+50|682.9|- Dùng chất tẩy rửa, bàn chải, cây cọ rửa cọ rửa bồn cầu, chậu tiểu, chậu
+50|699.0|rửa, gương, sàn nhà vệ sinh.
+50|721.2|- Lau khô nhà vệ sinh sau khi cọ rửa.
+50|743.3|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+50|765.4|1.2. Định biên, định mức
+51|58.4|Bảng số 111
+51|81.3|Định mức (công đơn/01
+51|89.3|TT Hạng mục công việc Định biên
+51|97.4|nhà/lần)
+51|113.7|Duy trì nhà vệ sinh công
+51|129.8|1 cộng (nhà vệ sinh xây cố 01 NC II.IV 0,264
+51|146.0|định)
+51|168.9|2. Định mức dụng cụ lao động
+51|190.6|Bảng số 112
+51|213.4|Đơn vị THSD Mức tiêu hao
+51|221.5|TT Danh mục dụng cụ
+51|229.6|tính (tháng) (ca/01 nhà/lần)
+51|248.9|1 Bàn chải cái 06 0,264
+51|271.5|2 Khăn lau cái 12 0,264
+51|294.2|3 Quần áo bảo hộ lao động bộ 06 0,264
+51|316.8|4 Mũ bảo hộ lao động cái 06 0,264
+51|339.3|5 Găng tay bảo hộ lao động đôi 01 0,264
+51|361.9|6 Khẩu trang than hoạt tính cái 01 0,264
+51|384.6|7 Ủng cao su đôi 12 0,264
+51|407.1|8 Quần áo mưa bộ 12 0,132
+51|429.7|9 Cây cọ rửa cái 12 0,264
+51|455.7|3. Định mức vật liệu
+51|477.5|Bảng số 113
+51|500.3|Mức tiêu hao (tính
+51|516.3|TT Danh mục vật liệu Đơn vị tính cho 01 nhà vệ
+51|532.5|sinh/lần)
+51|551.9|1 Nước sạch m³ 0,600
+51|574.4|2 Hóa chất tẩy rửa lít 0,004
+51|600.3|XX. HDX.01 Công tác vệ sinh, hót đất xô trên mặt đường, rãnh tam
+51|616.4|giác lên phương tiện vận chuyển bằng thủ công
+51|638.6|1. Định mức lao động
+51|660.4|1.1. Nội dung công việc
+51|682.5|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+51|704.5|- Cảnh giới, bảo đảm an toàn giao thông trong khi tác nghiệp.
+51|726.6|- Cào, cuốc làm tơi đất xô trên mặt đường, rãnh tam giác và tiến hành xúc
+51|742.8|đất lên phương tiện vận chuyển, san gạt đất đều trên thùng xe, phủ bạt kín trước
+51|758.9|khi xe chạy.
+52|58.4|- Vệ sinh sạch sẽ tại vị trí đã được thu dọn đất.
+52|80.6|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+52|102.7|1.2. Định biên, định mức
+52|124.7|Bảng số 114
+52|147.5|Định mức (công
+52|155.6|TT Hạng mục công việc Định biên
+52|163.6|nhóm/tấn)
+52|180.1|Vệ sinh, hót đất xô trên
+52|196.1|mặt đường, rãnh tam giác
+52|204.2|1 02 NC II.IV 0,211
+52|212.2|lên phương tiện vận
+52|228.3|chuyển bằng thủ công
+52|251.3|2. Định mức dụng cụ lao động
+52|273.1|Bảng số 115
+52|295.9|Đơn vị THSD Mức tiêu hao
+52|303.9|TT Danh mục dụng cụ
+52|312.0|tính (tháng) (ca/tấn)
+52|331.4|1 Chổi có cán cái 06 0,422
+52|354.0|2 Xẻng có cán cái 12 0,422
+52|376.5|3 Quần áo bảo hộ lao động bộ 06 0,422
+52|399.1|4 Mũ bảo hộ lao động cái 06 0,422
+52|421.8|5 Găng tay bảo hộ lao động đôi 01 0,422
+52|444.3|6 Khẩu trang than hoạt tính cái 01 0,422
+52|466.9|7 Giầy bảo hộ lao động đôi 06 0,211
+52|489.6|8 Ủng cao su đôi 12 0,211
+52|512.1|9 Quần áo mưa bộ 12 0,211
+52|534.7|10 Áo phản quang cái 12 0,422
+52|557.4|11 Thiết bị báo hiệu cái 06 0,422
+52|583.2|C. CÔNG TÁC XỬ LÝ CHẤT THẢI RẮN SINH HOẠT
+52|605.3|I. XLRTSH.01 Vận hành cơ sở xử lý chất thải rắn sinh hoạt bằng công
+52|621.3|nghệ hỗn hợp, công suất từ 200 đến 250 tấn/ngày đêm.
+52|643.7|1. Định mức lao động
+52|665.4|1.1. Nội dung công việc
+52|687.5|- Chuẩn bị dụng cụ lao động và trang bị bảo hộ lao động.
+52|709.6|- Tiếp nhận và xử lý mùi rác tại kho lưu chứa.
+52|731.6|- Phân loại và làm tơi rác.
+52|753.7|- Nghiền rác thải thành sợi thô bằng máy nghiền thô.
+53|58.4|- Hệ thống tách hỗn hợp rác thành các thành phần nhỏ bằng máy sàng lồng.
+53|80.6|- Xử lý rác vô cơ: Phun men ủ khô ngay tại băng tải; Vận chuyển rác về
+53|96.7|khu vực lưu chứa để ủ men khô lần 1; Đảo rác – Kiểm tra chất lượng và Ủ giai
+53|112.7|đoạn 2; Đảo rác lần 2 – Đảo tơi kỹ lần 2; Sàng lồng rác vô cơ.
+53|134.8|- Xử lý rác hữu cơ: Ủ lên men; Ủ chín.
+53|156.9|- Thiêu hủy chất trơ không có khả năng thu hồi bằng lò đốt
+53|179.0|- Xử lý nước rỉ rác bằng hệ thống xử lý nước thải.
+53|201.2|- Vệ sinh, tập trung dụng cụ, phương tiện về nơi quy định.
+53|223.3|1.2. Định biên, định mức
+53|245.3|Bảng số 116
+53|268.1|Định mức
+53|284.2|(công
+53|300.4|TT Hạng mục công việc Định biên nhóm/01
+53|316.5|tấn rác
+53|332.6|đầu vào)
+53|349.4|I TIẾP NHẬN RÁC
+53|366.4|1 Chở rác qua trạm cân 80 tấn
+53|383.1|Công nhân vận hành trạm cân 01 NC III.IV 0,0134
+53|400.4|2 Bơm phun men khử mùi
+53|417.0|Công nhân điều khiển bơm phun men khử
+53|425.0|01 NC III.IV 0,0077
+53|433.0|mùi
+53|450.1|3 Máy xúc lật đẩy rác
+53|466.9|Công nhân điều khiển máy xúc lật 4,5 m³ 01 NC III.IV 0,0077
+53|484.1|II PHÂN LOẠI, LÀM TƠI RÁC
+53|502.3|Công nhân làm việc 02 NC III.IV 0,0134
+53|521.1|III NGHIỀN THÔ
+53|538.1|1 Nạp rác vào máy nghiền
+53|554.9|Công nhân điều khiển máy xúc đào 1,5 m³ 01 NC III.IV 0,0134
+53|571.9|2 Máy nghiền thô, dao kích thước 5 cm
+53|588.8|Công nhân điều khiển máy nghiền thô 01 NC III.IV 0,0134
+53|606.1|IV HỆ THỐNG SÀNG LỒNG 1
+53|623.1|1 Hệ thống sàng lồng
+53|639.8|Công nhân điều khiển hệ thống sàng lồng 01 NC III.IV 0,0134
+53|657.1|2 Hệ thống bơm phun men vi sinh
+53|673.7|Công nhân điều khiển bơm phun men vi
+53|681.7|01 NC III.IV 0,0077
+53|689.8|sinh
+53|706.6|VẬN CHUYỂN RÁC VÔ CƠ VỀ KHU
+53|714.7|V
+53|722.8|VỰC Ủ MEN
+53|739.3|Công nhân điều khiển máy xúc lật 4,5 m³ 01 NC III.IV 0,0102
+53|756.5|VI ĐẢO RÁC LẦN 1
+54|59.2|Định mức
+54|75.3|(công
+54|91.4|TT Hạng mục công việc Định biên nhóm/01
+54|107.5|tấn rác
+54|123.5|đầu vào)
+54|140.3|Máy xúc đào đảo rác
+54|157.1|Công nhân điều khiển máy xúc đào 1,5 m³ 01 NC III.IV 0,0102
+54|174.4|VII ĐẢO RÁC LẦN 2, PHUN MEN Ủ KHÔ
+54|191.3|1 Máy xúc đào đảo rác
+54|208.1|Công nhân điều khiển máy xúc đào 1,0 m³ 01 NC III.IV 0,0102
+54|225.4|2 Hệ thống bơm phun men vi sinh
+54|242.0|Công nhân điều khiển bơm phun men vi
+54|250.0|01 NC III.IV 0,0077
+54|258.1|sinh
+54|275.2|SÀNG LỒNG RÁC VÔ CƠ SAU Ủ (HỆ
+54|283.4|VIII
+54|291.4|THỐNG SÀNG LỒNG 2)
+54|308.4|Công nhân điều khiển hệ thống sàng lồng 01 NC III.IV 0,0077
+54|325.4|VẬN CHUYỂN RÁC VÔ CƠ VỀ ĐIỂM
+54|333.4|IX
+54|341.5|TẬP KẾT
+54|358.0|Công nhân điều khiển máy xúc lật 4,5 m³ 01 NC III.IV 0,0102
+54|375.3|X XỬ LÝ RÁC HỮU CƠ
+54|392.2|1 Máy xúc lật đẩy rác hữu cơ vào ủ
+54|409.0|Công nhân điều khiển máy xúc lật 4,5 m³ 01 NC III.IV 0,0077
+54|426.3|XI ĐẢO, PHUN MEN Ủ KHÔ MÙN
+54|443.2|1 Máy xúc đào đảo rác
+54|460.0|Công nhân điều khiển máy xúc đào 1,5 m³ 01 NC III.IV 0,0077
+54|477.3|2 Hệ thống bơm phun men vi sinh
+54|493.9|Công nhân điều khiển bơm phun men vi
+54|501.9|01 NC III.IV 0,0077
+54|510.0|sinh
+54|527.0|XII SÀNG MÙN
+54|543.8|Công nhân điều khiển hệ thống sàng mùn 01 NC III.IV 0,0102
+54|562.2|XIII XỬ LÝ TẠP CHẤT, CHẤT TRƠ
+54|581.4|1 Thiêu đốt bằng lò đốt (2 tấn/h)
+54|600.3|Công nhân điều khiển máy xúc đào 0,5 m³ 01 NC III.IV 0,0092
+54|619.7|Công nhân điều khiển xe nâng 5 tấn 01 NC III.IV 0,0092
+54|638.9|Công nhân vận hành lò đốt 02 NC III.IV 0,0092
+54|659.2|XIV HỆ THỐNG XỬ LÝ NƯỚC RỈ RÁC
+54|677.7|Công nhân vận hành hệ thống xử lý nước rỉ
+54|685.7|05 NC III.IV 0,0026
+54|693.7|rác
+55|58.7|2. Định mức sử dụng máy móc, thiết bị
+55|80.6|Bảng số 117
+55|103.4|Mức tiêu hao
+55|111.4|Đơn vị
+55|119.5|TT Danh mục thiết bị (ca/01 tấn rác đầu
+55|127.5|tính
+55|135.5|vào)
+55|155.3|I TIẾP NHẬN RÁC
+55|179.1|1 Chở rác qua trạm cân 80 tấn
+55|199.6|Trạm cân 80 tấn cái 0,0134
+55|219.9|2 Bơm phun men khử mùi
+55|241.1|Bơm phun men khử mùi 1,5 kW cái 0,0077
+55|261.4|3 Máy xúc lật đẩy rác
+55|281.1|Máy xúc lật 4,5 m³ cái 0,0077
+55|299.8|II NGHIỀN THÔ
+55|316.9|1 Nạp rác vào máy nghiền
+55|333.7|Máy xúc đào 1,5 m³ cái 0,0134
+55|350.6|2 Máy nghiền thô, dao kích thước 5 cm
+55|367.6|Máy nghiền thô 90 kW cái 0,0134
+55|384.9|III HỆ THỐNG SÀNG LỒNG 1
+55|401.8|1 Băng tải chuyển rác
+55|418.4|Băng tải từ máy nghiền qua sàng lồng
+55|426.6|cái 0,0134
+55|434.6|7,5 kW
+55|451.4|Băng tải sau sàng lồng 3,7 kW cái 0,0134
+55|468.6|2 Máy sàng lồng
+55|485.4|Máy sàng lồng 22 kW cái 0,0134
+55|502.4|XỬ LÝ RÁC VÔ CƠ SAU SÀNG
+55|510.5|IV
+55|518.5|LỒNG
+55|535.3|1 Băng tải chuyển rác
+55|552.1|Băng tải sau sàng lồng 3,7 kW cái 0,0134
+55|569.3|2 Hệ thống bơm phun men vi sinh
+55|586.1|Bơm phun men vi sinh 3 kW cái 0,0077
+55|603.5|VẬN CHUYỂN RÁC VÔ CƠ VỀ
+55|611.5|V
+55|619.7|KHU VỰC Ủ MEN
+55|636.6|Máy xúc lật 4,5 m³ cái 0,0102
+55|653.9|VI ĐẢO RÁC LẦN 1
+55|670.6|Máy xúc đào 1,5 m³ cái 0,0102
+55|687.6|ĐẢO RÁC LẦN 2, PHUN MEN Ủ
+55|695.7|VII
+55|703.7|KHÔ
+55|720.5|1 Máy xúc đào đảo rác
+55|737.3|Máy xúc đào 1,0 m³ cái 0,0102
+55|754.6|2 Hệ thống bơm phun men vi sinh
+56|59.2|Mức tiêu hao
+56|67.2|Đơn vị
+56|75.3|TT Danh mục thiết bị (ca/01 tấn rác đầu
+56|83.3|tính
+56|91.4|vào)
+56|107.9|Bơm phun men vi sinh 3 kW cái 0,0077
+56|125.2|VIII SÀNG LỒNG RÁC VÔ CƠ SAU Ủ
+56|142.1|1 Băng tải chuyển rác
+56|158.9|Băng tải sau sàng lồng 3,7 kW cái 0,0077
+56|176.2|2 Sàng lồng
+56|192.9|Máy sàng lồng 22 kW cái 0,0077
+56|214.5|IX Vận chuyển rác vô cơ về điểm tập kết
+56|235.6|Máy xúc lật 4,5 m³ cái 0,0102
+56|252.8|X XỬ LÝ RÁC HỮU CƠ
+56|269.8|1 Băng tải sau sàng lồng
+56|286.6|Băng tải sau sàng lồng 3,7 kW cái 0,0134
+56|303.8|2 Máy xúc lật đẩy rác hữu cơ vào ủ
+56|320.6|Máy xúc lật 4,5 m³ cái 0,0077
+56|337.9|XI ĐẢO, PHUN MEN Ủ KHÔ MÙN
+56|354.8|1 Máy xúc đào đảo rác
+56|371.6|Máy xúc đào 1,5 m³ cái 0,0134
+56|388.9|2 Hệ thống bơm phun men vi sinh
+56|405.6|Bơm phun men vi sinh 3 kW cái 0,0077
+56|422.8|XII SÀNG MÙN
+56|439.9|1 Băng tải chuyển rác
+56|456.6|Băng tải sau sàng mùn 2,2 kW cái 0,0102
+56|473.9|2 Sàng mùn
+56|490.7|Máy sàng mùn 22 kW cái 0,0102
+56|509.0|XIII XỬ LÝ TẠP CHẤT, CHẤT TRƠ
+56|528.2|1 Thiêu đốt bằng lò đốt
+56|547.3|Máy xúc đào 0,5 m³ cái 0,0092
+56|566.5|Xe nâng 5 tấn cái 0,0092
+56|585.7|Lò đốt 330 kW cái 0,0092
+56|606.0|XIV HỆ THỐNG XỬ LÝ NƯỚC RỈ RÁC
+56|626.5|Hệ thống xử lý nước rỉ rác 420 kW cái 0,0026
+56|651.6|3. Định mức dụng cụ lao động
+56|673.3|Bảng số 118
+56|696.1|Mức tiêu hao
+56|704.2|Đơn vị THSD
+56|712.2|TT Danh mục dụng cụ (ca/01 tấn rác
+56|720.3|tính (tháng)
+56|728.3|đầu vào)
+56|745.1|I TIẾP NHẬN RÁC
+56|762.1|1 Trạm cân 80 tấn
+57|59.2|Mức tiêu hao
+57|67.2|Đơn vị THSD
+57|75.3|TT Danh mục dụng cụ (ca/01 tấn rác
+57|83.3|tính (tháng)
+57|91.4|đầu vào)
+57|107.9|1 Quần áo bảo hộ lao động bộ 06 0,0134
+57|124.7|2 Mũ bảo hộ lao động cái 06 0,0134
+57|141.8|3 Găng tay bảo hộ lao động đôi 01 0,0134
+57|158.7|4 Khẩu trang than hoạt tính cái 01 0,0134
+57|175.7|5 Ủng bảo hộ lao động đôi 06 0,0134
+57|192.8|6 Áo phản quang cái 12 0,0134
+57|210.2|2 Bơm phun men khử mùi
+57|227.0|1 Quần áo bảo hộ lao động bộ 06 0,0077
+57|243.8|2 Mũ bảo hộ lao động cái 06 0,0077
+57|260.7|3 Găng tay bảo hộ lao động đôi 01 0,0077
+57|277.8|4 Khẩu trang than hoạt tính cái 01 0,0077
+57|294.8|5 Ủng bảo hộ lao động đôi 06 0,0077
+57|311.7|6 Áo phản quang cái 12 0,0077
+57|329.2|3 Máy xúc lật đẩy rác
+57|345.9|1 Quần áo bảo hộ lao động bộ 06 0,0077
+57|362.7|2 Mũ bảo hộ lao động cái 06 0,0077
+57|379.8|3 Găng tay bảo hộ lao động đôi 01 0,0077
+57|396.8|4 Khẩu trang than hoạt tính cái 01 0,0077
+57|413.7|5 Ủng bảo hộ lao động đôi 06 0,0077
+57|430.8|6 Áo phản quang cái 12 0,0077
+57|448.0|PHÂN LOẠI, LÀM TƠI
+57|456.1|II
+57|464.1|RÁC
+57|480.5|1 Quần áo bảo hộ lao động bộ 06 0,0268
+57|500.5|2 Mũ bảo hộ lao động cái 06 0,0268
+57|520.4|3 Găng tay bảo hộ lao động đôi 01 0,0268
+57|537.5|4 Khẩu trang than hoạt tính cái 01 0,0268
+57|554.5|5 Ủng bảo hộ lao động đôi 06 0,0268
+57|571.4|6 Áo phản quang cái 12 0,0268
+57|588.9|III NGHIỀN THÔ
+57|605.9|1 Nạp rác vào máy nghiền
+57|622.7|1 Quần áo bảo hộ lao động bộ 06 0,0134
+57|639.5|2 Mũ bảo hộ lao động cái 06 0,0134
+57|656.5|3 Găng tay bảo hộ lao động đôi 01 0,0134
+57|673.5|4 Khẩu trang than hoạt tính cái 01 0,0134
+57|690.5|5 Ủng bảo hộ lao động đôi 06 0,0134
+57|707.5|6 Áo phản quang cái 12 0,0134
+57|724.5|Máy nghiền thô, dao kích
+57|732.8|2
+57|740.6|thước 5 cm
+57|757.4|1 Quần áo bảo hộ lao động bộ 06 0,0134
+58|59.2|Mức tiêu hao
+58|67.2|Đơn vị THSD
+58|75.3|TT Danh mục dụng cụ (ca/01 tấn rác
+58|83.3|tính (tháng)
+58|91.4|đầu vào)
+58|107.7|2 Mũ bảo hộ lao động cái 06 0,0134
+58|124.7|3 Găng tay bảo hộ lao động đôi 01 0,0134
+58|141.8|4 Khẩu trang than hoạt tính cái 01 0,0134
+58|158.7|5 Ủng bảo hộ lao động đôi 06 0,0134
+58|175.7|6 Áo phản quang cái 12 0,0134
+58|193.0|HỆ THỐNG SÀNG
+58|201.1|IV
+58|209.1|LỒNG 1
+58|225.9|1 Hệ thống sàng lồng
+58|242.6|1 Quần áo bảo hộ lao động bộ 06 0,0134
+58|259.4|2 Mũ bảo hộ lao động cái 06 0,0134
+58|276.4|3 Găng tay bảo hộ lao động đôi 01 0,0134
+58|293.5|4 Khẩu trang than hoạt tính cái 01 0,0134
+58|310.4|5 Ủng bảo hộ lao động đôi 06 0,0134
+58|327.4|6 Áo phản quang cái 12 0,0134
+58|344.7|Hệ thống bơm phun men
+58|352.8|2
+58|360.8|vi sinh
+58|377.1|1 Quần áo bảo hộ lao động bộ 06 0,0077
+58|394.2|2 Mũ bảo hộ lao động cái 06 0,0077
+58|411.2|3 Găng tay bảo hộ lao động đôi 01 0,0077
+58|428.1|4 Khẩu trang than hoạt tính cái 01 0,0077
+58|445.2|5 Ủng bảo hộ lao động đôi 06 0,0077
+58|462.2|6 Áo phản quang cái 12 0,0077
+58|479.4|VẬN CHUYỂN RÁC VÔ
+58|495.5|V CƠ VỀ KHU VỰC Ủ
+58|511.7|MEN
+58|528.0|1 Quần áo bảo hộ lao động bộ 06 0,0102
+58|545.0|2 Mũ bảo hộ lao động cái 06 0,0102
+58|561.9|3 Găng tay bảo hộ lao động đôi 01 0,0102
+58|579.0|4 Khẩu trang than hoạt tính cái 01 0,0102
+58|596.0|5 Ủng bảo hộ lao động đôi 06 0,0102
+58|612.9|6 Áo phản quang cái 12 0,0102
+58|630.5|VI ĐẢO RÁC LẦN 1
+58|647.4|Máy xúc đào đảo rác
+58|664.0|1 Quần áo bảo hộ lao động bộ 06 0,0102
+58|681.0|2 Mũ bảo hộ lao động cái 06 0,0102
+58|698.1|3 Găng tay bảo hộ lao động đôi 01 0,0102
+58|715.0|4 Khẩu trang than hoạt tính cái 01 0,0102
+58|732.0|5 Ủng bảo hộ lao động đôi 06 0,0102
+58|749.0|6 Áo phản quang cái 12 0,0102
+59|59.2|Mức tiêu hao
+59|67.2|Đơn vị THSD
+59|75.3|TT Danh mục dụng cụ (ca/01 tấn rác
+59|83.3|tính (tháng)
+59|91.4|đầu vào)
+59|107.9|ĐẢO RÁC LẦN 2, PHUN
+59|116.0|VII
+59|124.0|MEN Ủ KHÔ
+59|140.8|1 Máy xúc đào đảo rác
+59|157.4|1 Quần áo bảo hộ lao động bộ 06 0,0102
+59|174.4|2 Mũ bảo hộ lao động cái 06 0,0102
+59|191.5|3 Găng tay bảo hộ lao động đôi 01 0,0102
+59|208.4|4 Khẩu trang than hoạt tính cái 01 0,0102
+59|225.4|5 Ủng bảo hộ lao động đôi 06 0,0102
+59|242.5|6 Áo phản quang cái 12 0,0102
+59|259.6|Hệ thống bơm phun men
+59|267.8|2
+59|275.8|vi sinh
+59|292.2|1 Quần áo bảo hộ lao động bộ 06 0,0077
+59|310.6|2 Mũ bảo hộ lao động cái 06 0,0077
+59|327.2|3 Găng tay bảo hộ lao động đôi 01 0,0077
+59|343.9|4 Khẩu trang than hoạt tính cái 01 0,0077
+59|360.4|5 Ủng bảo hộ lao động đôi 06 0,0077
+59|377.0|6 Áo phản quang cái 12 0,0077
+59|393.9|SÀNG LỒNG RÁC VÔ
+59|410.0|VIII CƠ SAU Ủ (HỆ THỐNG
+59|426.1|SÀNG LỒNG 2)
+59|442.4|1 Quần áo bảo hộ lao động bộ 06 0,0077
+59|459.4|2 Mũ bảo hộ lao động cái 06 0,0077
+59|476.5|3 Găng tay bảo hộ lao động đôi 01 0,0077
+59|493.4|4 Khẩu trang than hoạt tính cái 01 0,0077
+59|510.5|5 Ủng bảo hộ lao động đôi 06 0,0077
+59|527.5|6 Áo phản quang cái 12 0,0077
+59|544.7|VẬN CHUYỂN RÁC VÔ
+59|552.7|IX
+59|560.7|CƠ VỀ ĐIỂM TẬP KẾT
+59|577.2|1 Quần áo bảo hộ lao động bộ 06 0,0102
+59|594.1|2 Mũ bảo hộ lao động cái 06 0,0102
+59|611.1|3 Găng tay bảo hộ lao động đôi 01 0,0102
+59|628.2|4 Khẩu trang than hoạt tính cái 01 0,0102
+59|645.1|5 Ủng bảo hộ lao động đôi 06 0,0102
+59|662.2|6 Áo phản quang cái 12 0,0102
+59|679.6|X XỬ LÝ RÁC HỮU CƠ
+59|696.4|Máy xúc lật đẩy rác hữu
+59|704.5|1
+59|712.6|cơ vào ủ
+59|728.9|1 Quần áo bảo hộ lao động bộ 06 0,0077
+59|745.9|2 Mũ bảo hộ lao động cái 06 0,0077
+59|762.8|3 Găng tay bảo hộ lao động đôi 01 0,0077
+60|59.2|Mức tiêu hao
+60|67.2|Đơn vị THSD
+60|75.3|TT Danh mục dụng cụ (ca/01 tấn rác
+60|83.3|tính (tháng)
+60|91.4|đầu vào)
+60|107.7|4 Khẩu trang than hoạt tính cái 01 0,0077
+60|124.7|5 Ủng bảo hộ lao động đôi 06 0,0077
+60|141.8|6 Áo phản quang cái 12 0,0077
+60|158.9|ĐẢO, PHUN MEN Ủ
+60|167.0|XI
+60|175.0|KHÔ MÙN
+60|191.8|1 Máy xúc đào đảo rác
+60|208.4|1 Quần áo bảo hộ lao động bộ 06 0,0077
+60|225.4|2 Mũ bảo hộ lao động cái 06 0,0077
+60|242.5|3 Găng tay bảo hộ lao động đôi 01 0,0077
+60|259.4|4 Khẩu trang than hoạt tính cái 01 0,0077
+60|276.4|5 Ủng bảo hộ lao động đôi 06 0,0077
+60|293.5|6 Áo phản quang cái 12 0,0077
+60|310.6|Hệ thống bơm phun men
+60|318.8|2
+60|326.8|vi sinh
+60|343.2|1 Quần áo bảo hộ lao động bộ 06 0,0077
+60|360.2|2 Mũ bảo hộ lao động cái 06 0,0077
+60|377.1|3 Găng tay bảo hộ lao động đôi 01 0,0077
+60|394.2|4 Khẩu trang than hoạt tính cái 01 0,0077
+60|411.2|5 Ủng bảo hộ lao động đôi 06 0,0077
+60|428.1|6 Áo phản quang cái 12 0,0077
+60|445.6|XII SÀNG MÙN
+60|462.3|1 Quần áo bảo hộ lao động bộ 06 0,0102
+60|479.1|2 Mũ bảo hộ lao động cái 06 0,0102
+60|498.5|3 Găng tay bảo hộ lao động đôi 01 0,0102
+60|517.7|4 Khẩu trang than hoạt tính cái 01 0,0102
+60|537.0|5 Ủng bảo hộ lao động đôi 06 0,0102
+60|556.2|6 Áo phản quang cái 12 0,0102
+60|575.6|XỬ LÝ TẠP CHẤT,
+60|583.7|XIII
+60|591.7|CHẤT TRƠ
+60|608.4|Máy xúc đào chuyển rác
+60|616.4|1
+60|624.5|vào lò
+60|640.8|1 Quần áo bảo hộ lao động bộ 06 0,0092
+60|660.1|2 Mũ bảo hộ lao động cái 06 0,0092
+60|679.3|3 Găng tay bảo hộ lao động đôi 01 0,0092
+60|698.7|4 Khẩu trang than hoạt tính cái 01 0,0092
+60|717.9|5 Ủng bảo hộ lao động đôi 06 0,0092
+60|737.0|6 Áo phản quang cái 12 0,0092
+60|757.9|2 Xe nâng nạp rác vào lò
+61|59.2|Mức tiêu hao
+61|67.2|Đơn vị THSD
+61|75.3|TT Danh mục dụng cụ (ca/01 tấn rác
+61|83.3|tính (tháng)
+61|91.4|đầu vào)
+61|107.7|1 Quần áo bảo hộ lao động bộ 06 0,0092
+61|127.0|2 Mũ bảo hộ lao động cái 06 0,0092
+61|146.2|3 Găng tay bảo hộ lao động đôi 01 0,0092
+61|165.5|4 Khẩu trang than hoạt tính cái 01 0,0092
+61|184.7|5 Ủng bảo hộ lao động đôi 06 0,0092
+61|203.9|6 Áo phản quang cái 12 0,0092
+61|223.5|Thiêu đốt bằng lò đốt (2
+61|231.5|3
+61|239.6|tấn/h)
+61|255.9|1 Quần áo bảo hộ lao động bộ 06 0,0185
+61|276.7|2 Mũ bảo hộ lao động cái 06 0,0185
+61|297.4|3 Găng tay bảo hộ lao động đôi 01 0,0185
+61|318.2|4 Khẩu trang than hoạt tính cái 01 0,0185
+61|339.0|5 Ủng bảo hộ lao động đôi 06 0,0185
+61|359.7|6 Áo phản quang cái 12 0,0185
+61|380.7|HỆ THỐNG XỬ LÝ
+61|388.8|XIV
+61|396.8|NƯỚC RỈ RÁC
+61|413.1|1 Quần áo bảo hộ lao động bộ 06 0,0130
+61|433.9|2 Mũ bảo hộ lao động cái 06 0,0130
+61|454.6|3 Găng tay bảo hộ lao động đôi 01 0,0130
+61|475.4|4 Khẩu trang than hoạt tính cái 01 0,0130
+61|496.2|5 Ủng bảo hộ lao động đôi 06 0,0130
+61|516.9|6 Áo phản quang cái 12 0,0130
+61|544.1|4. Định mức tiêu hao năng lượng
+61|565.8|Bảng số 119
+61|588.6|Mức tiêu hao
+61|604.7|TT Danh mục năng lượng (kWh/01 tấn
+61|620.9|rác đầu vào)
+61|637.4|I TIẾP NHẬN RÁC
+61|654.0|1 Chở rác qua trạm cân 80 tấn
+61|670.5|Điện vận hành Trạm cân 80 tấn (3,5 kW) 0,0868
+61|687.6|2 Bơm phun men khử mùi
+61|703.9|Điện vận hành Bơm phun men khử mùi 1,5 kW 0,0213
+61|724.2|II NGHIỀN THÔ
+61|741.0|Máy nghiền thô, dao kích thước 5 cm
+61|757.9|Điện vận hành Máy nghiền thô 90 kW 2,2321
+62|59.2|Mức tiêu hao
+62|75.3|TT Danh mục năng lượng (kWh/01 tấn
+62|91.4|rác đầu vào)
+62|107.9|III HỆ THỐNG SÀNG LỒNG 1
+62|125.0|1 Băng tải chuyển rác
+62|141.8|Điện vận hành Băng tải từ máy nghiền qua sàng lồng 7,5 0,1860
+62|157.9|kW
+62|174.4|Điện vận hành Băng tải sau sàng lồng 3,7 kW 0,0918
+62|191.7|2 Máy sàng lồng
+62|208.4|Điện vận hành Máy sàng lồng 22 kW 0,5456
+62|225.7|IV XỬ LÝ RÁC VÔ CƠ SAU SÀNG LỒNG
+62|242.7|1 Băng tải chuyển rác
+62|259.4|Điện vận hành Băng tải sau sàng lồng 3,7 kW 0,0918
+62|276.7|2 Hệ thống bơm phun men vi sinh
+62|293.5|Điện vận hành Bơm phun men vi sinh 3 kW 0,0425
+62|310.6|V ĐẢO RÁC LẦN 2, PHUN MEN Ủ KHÔ
+62|327.7|Hệ thống bơm phun men vi sinh
+62|344.5|Điện vận hành Bơm phun men vi sinh 3 kW 0,0425
+62|361.6|VI SÀNG LỒNG RÁC VÔ CƠ SAU Ủ
+62|378.7|1 Băng tải chuyển rác
+62|395.5|Điện vận hành Băng tải sau sàng lồng 3,7 kW 0,0524
+62|412.6|2 Sàng lồng
+62|429.4|Điện vận hành Máy sàng lồng 22 kW 0,3118
+62|446.7|VII XỬ LÝ RÁC HỮU CƠ
+62|463.7|Băng tải sau sàng lồng
+62|480.5|Điện vận hành Băng tải sau sàng lồng 3,7 kW 0,0918
+62|497.7|VIII ĐẢO, PHUN MEN Ủ KHÔ MÙN
+62|514.7|Hệ thống bơm phun men vi sinh
+62|531.5|Điện vận hành Bơm phun men vi sinh 3 kW 0,0425
+62|548.7|IX SÀNG MÙN
+62|565.7|1 Băng tải chuyển rác
+62|582.5|Điện vận hành Băng tải sau sàng mùn 2,2 kW 0,0416
+62|599.7|2 Sàng mùn
+62|616.4|Điện vận hành Máy sàng mùn 22 kW 0,4157
+62|633.7|X XỬ LÝ TẠP CHẤT, CHẤT TRƠ
+62|653.1|1 Thiêu đốt bằng lò đốt
+62|672.0|Điện vận hành Lò đốt 330 kW 5,6292
+62|691.5|XI HỆ THỐNG XỬ LÝ NƯỚC RỈ RÁC
+62|712.0|Điện vận hành Hệ thống xử lý nước rỉ rác 420 kW 0,2525
+62|739.1|5. Định mức tiêu hao nhiên liệu
+62|760.8|Bảng số 120
+63|59.2|Mức tiêu hao
+63|75.3|TT Danh mục nhiên liệu (lít/01 tấn rác
+63|91.4|đầu vào)
+63|107.9|I TIẾP NHẬN RÁC
+63|124.6|Máy xúc lật đẩy rác
+63|144.3|Diesel vận hành Máy xúc lật 4,5 m³ 1,0277
+63|164.6|II NGHIỀN THÔ
+63|181.6|Nạp rác vào máy nghiền
+63|198.3|Diesel vận hành Máy xúc đào 1,5 m³ 1,1140
+63|215.6|III VẬN CHUYỂN RÁC VÔ CƠ VỀ KHU VỰC Ủ MEN
+63|248.8|Diesel vận hành Máy xúc lật 4,5 m³ 1,3703
+63|266.1|IV ĐẢO RÁC LẦN 1
+63|282.8|Diesel vận hành Máy xúc đào 1,5 m³ 0,8488
+63|300.1|V ĐẢO RÁC LẦN 2, PHUN MEN Ủ KHÔ
+63|317.1|Máy xúc đào đảo rác
+63|333.8|Diesel vận hành Máy xúc đào 1,0 m³ 0,6644
+63|351.1|VI Vận chuyển rác vô cơ về điểm tập kết
+63|376.5|Diesel vận hành Máy xúc lật 4,5 m³ 1,3703
+63|393.8|VII XỬ LÝ RÁC HỮU CƠ
+63|410.7|Máy xúc lật đẩy rác hữu cơ vào ủ
+63|427.5|Diesel vận hành Máy xúc lật 4,5 m³ 1,0277
+63|444.8|VIII ĐẢO, PHUN MEN Ủ KHÔ MÙN
+63|461.7|Máy xúc đào đảo rác
+63|478.5|Diesel vận hành Máy xúc đào 1,5 m³ 0,6366
+63|495.8|IX XỬ LÝ TẠP CHẤT, CHẤT TRƠ
+63|512.5|Diesel vận hành Máy xúc đào 0,5 m³ 0,6000
+63|529.5|Diesel vận hành Xe nâng 5 tấn 0,0739
+63|552.9|6. Định mức vật liệu
+63|574.7|Bảng số 121
+63|597.5|Mức tiêu hao (tính
+63|613.5|TT Danh mục vật liệu Đơn vị tính cho 01 tấn rác đầu
+63|629.6|vào)
+63|649.1|1 Men vi sinh kg 0,2024
+63|671.7|2 PAC kg 2,6025
+63|694.2|3 Vôi kg 4,4242
+63|716.9|4 H SO lít 3,9037
+63|722.4|2 4
+63|739.4|5 Polymer kg 0,0130
+63|762.0|6 H O kg 0,6505
+63|767.5|2 2
+64|58.7|7. Điều kiện áp dụng
+64|80.6|a) Định mức này chỉ áp dụng đối với cơ sở xử lý chất thải rắn sinh hoạt
+64|96.7|chưa phân loại tại nguồn bằng công nghệ hỗn hợp, có khối lượng tiếp nhận, xử lý
+64|112.7|thực tế trong chế độ vận hành bình thường từ 200 đến 250 tấn/ngày đêm; đồng
+64|128.8|thời phải trùng khớp về các công đoạn, trình tự công nghệ, phương thức phân
+64|144.9|dòng và xử lý, cấu hình, chức năng và thông số kỹ thuật chủ yếu của máy móc,
+64|161.0|thiết bị với nội dung tại khoản 1.1 điểm 1 mục I phần C và hệ thống thiết bị được
+64|177.2|lượng hóa tại Bảng số 117.
+64|199.3|b) Định mức được xây dựng cho chuỗi công nghệ gồm các công đoạn
+64|215.3|chính: tiếp nhận và xử lý mùi; phân loại, làm tơi; nghiền thô; sàng, tách các thành
+64|231.4|phần; xử lý phần chất thải vô cơ; xử lý phần chất thải hữu cơ; xử lý tạp chất, chất
+64|247.5|trơ không có khả năng thu hồi bằng lò đốt; xử lý nước rỉ rác và các công việc phụ
+64|263.6|trợ trực tiếp phục vụ quá trình vận hành. Chuỗi công nghệ này phù hợp với các
+64|279.8|công đoạn thực tế đang được lượng hóa trong các bảng định mức.
+64|301.9|c) Đơn vị sản phẩm của định mức là 01 tấn chất thải rắn sinh hoạt đầu vào
+64|318.0|được tiếp nhận để xử lý. Các hao phí lao động, máy móc, thiết bị, dụng cụ, năng
+64|334.0|lượng, nhiên liệu và vật liệu quy định tại các bảng định mức được xác định tương
+64|350.1|ứng với 01 tấn chất thải rắn sinh hoạt đầu vào.
+64|372.2|d) Định mức chỉ bao gồm các hao phí trực tiếp phục vụ các công đoạn thuộc
+64|388.3|chuỗi công nghệ quy định tại điểm b mục này. Không bao gồm các công đoạn chế
+64|404.5|biến, phối trộn, bổ sung phụ gia, tinh chế, ép viên, đóng gói hoặc các công đoạn
+64|420.6|khác nhằm tạo, hoàn thiện sản phẩm thương mại sau xử lý như RPF/RDF, nhiên
+64|436.6|liệu tái chế, phân compost, vật liệu san lấp, vật liệu xây dựng và các sản phẩm
+64|452.7|thương mại khác, trừ trường hợp các công đoạn này đã được khảo sát, xây dựng
+64|468.8|và ban hành định mức riêng theo quy định.
+64|490.9|đ) Không áp dụng định mức này đối với cơ sở chỉ thực hiện một hoặc một
+64|507.1|số công đoạn riêng lẻ hoặc có khác biệt về đối tượng chất thải đầu vào, trình tự
+64|523.2|công nghệ, phương thức phân dòng, phương thức xử lý, cấu hình, chức năng hoặc
+64|539.3|thông số kỹ thuật chủ yếu của máy móc, thiết bị. Cơ sở có cùng mức tiếp nhận,
+64|555.3|xử lý từ 200 đến 250 tấn/ngày đêm nhưng không đồng thời đáp ứng đầy đủ các
+64|571.4|điều kiện tại điểm a cũng không thuộc phạm vi áp dụng mã XLRTSH.01.
+64|593.5|e) Trường hợp điều kiện thực tế không đáp ứng đầy đủ các điều kiện tại
+64|609.6|điểm a mục này thì phải tổ chức khảo sát, xác định hoặc xây dựng định mức phù
+64|625.8|hợp theo quy định pháp luật có liên quan; không vận dụng tương tự, quy đổi, nội
+64|641.9|suy hoặc ngoại suy mã XLRTSH.01 để áp dụng.

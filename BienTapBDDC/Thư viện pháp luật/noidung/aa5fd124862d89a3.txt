@@ -1,0 +1,543 @@
+1|58.6|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|73.6|Độc lập – Tự do – Hạnh phúc
+1|77.7|TỈNH PHÚ THỌ
+1|104.5|Số: 31/2026/QĐ-UBND Phú Thọ, ngày 25 tháng 6 năm 2026
+1|138.8|QUYẾT ĐỊNH
+1|157.5|Ban hành Quy chế phối hợp thực hiện thủ tục hành chính không phụ thuộc
+1|174.8|vào địa giới hành chính trong phạm vi tỉnh Phú Thọ
+1|218.6|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|243.7|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15, được
+1|262.6|sửa đổi, bổ sung bởi Luật số 87/2025/QH15;
+1|287.6|Căn cứ Nghị định số 78/2025/NĐ-CP ngày 01 tháng 4 năm 2025 của Chính
+1|306.7|phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật
+1|325.6|Ban hành văn bản quy phạm pháp luật năm 2025, được sửa đổi, bổ sung bởi Nghị
+1|344.6|định số 187/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ;
+1|369.7|Căn cứ Nghị định số 45/2020/NĐ-CP ngày 08 tháng 4 năm 2020 của
+1|388.6|Chính phủ về thực hiện thủ tục hành chính trên môi trường điện tử;
+1|413.6|Căn cứ Nghị định số 42/2022/NĐ-CP ngày 24 tháng 6 năm 2022 của
+1|432.7|Chính phủ quy định về việc cung cấp thông tin và dịch vụ công trực tuyến của
+1|451.7|cơ quan nhà nước trên môi trường mạng;
+1|476.6|Căn cứ Nghị định số 118/2025/NĐ-CP ngày 09 tháng 6 năm 2025 của
+1|495.7|Chính phủ về thực hiện cơ chế một cửa, một cửa liên thông trong giải quyết thủ
+1|514.7|tục hành chính, được sửa đổi, bổ sung bởi Nghị định số 367/2025/NĐ-CP ngày
+1|533.6|31/12/2025 của Chính phủ;
+1|558.7|Căn cứ Thông tư số 03/2025/TT-VPCP ngày 15 tháng 9 năm 2025 của Bộ
+1|577.7|trưởng, Chủ nhiệm Văn phòng Chính phủ về việc hướng dẫn thi hành một số nội
+1|596.6|dung của Nghị định số 118/2025/NĐ-CP ngày 09 tháng 6 năm 2025 của Chính
+1|615.7|phủ về thực hiện thủ tục hành chính theo cơ chế một cửa, một cửa liên thông tại
+1|634.7|Bộ phận Một cửa và Cổng Dịch vụ công quốc gia;
+1|659.7|Căn cứ Thông tư số 01/2023/TT-VPCP ngày 05 tháng 4 năm 2023 của Bộ
+1|678.7|trưởng, Chủ nhiệm Văn phòng Chính phủ quy định một số nội dung và biện
+1|697.7|pháp thi hành trong số hóa hồ sơ, kết quả giải quyết thủ tục hành chính và thực
+1|716.7|hiện thủ tục hành chính trên môi trường điện tử;
+1|741.7|Theo đề nghị của Chánh Văn phòng Ủy ban nhân dân tỉnh tại Tờ trình số
+1|760.7|1012/TTr-VP ngày 02 tháng 06 năm 2026;
+2|60.9|Ủy ban nhân dân Quyết định ban hành Quy chế phối hợp thực hiện thủ tục
+2|80.0|hành chính không phụ thuộc vào địa giới hành chính trong phạm vi tỉnh Phú
+2|98.9|Thọ.
+2|123.9|Điều 1. Ban hành kèm theo Quyết định này Quy chế phối hợp thực hiện
+2|143.0|thủ tục hành chính không phụ thuộc vào địa giới hành chính trong phạm vi tỉnh
+2|161.9|Phú Thọ.
+2|186.9|Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày 15 tháng 7 năm 2026.
+2|212.0|Điều 3. Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc các Sở; Thủ
+2|230.9|trưởng các Ban, ngành thuộc tỉnh, cơ quan ngành dọc đóng trên địa bàn tỉnh;
+2|249.9|Chủ tịch Ủy ban nhân dân các xã, phường và cơ quan, đơn vị, tổ chức, cá nhân
+2|269.0|có liên quan chịu trách nhiệm thi hành Quyết định này./.
+2|310.6|TM. ỦY BAN NHÂN DÂN
+2|326.8|CHỦ TỊCH
+2|367.3|Trần Duy Đông
+3|51.6|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+3|66.5|TỈNH PHÚ THỌ Độc lập – Tự do – Hạnh phúc
+3|108.4|QUY CHẾ
+3|124.6|Phối hợp thực hiện thủ tục hành chính không phụ thuộc vào địa giới
+3|140.7|hành chính trong phạm vi tỉnh Phú Thọ
+3|156.5|(Ban hành kèm theo Quyết định số 31/2026/QĐ-UBND)
+3|184.9|Chương I
+3|209.0|QUY ĐỊNH CHUNG
+3|241.1|Điều 1. Phạm vi điều chỉnh
+3|264.9|Quy chế này quy định nguyên tắc, quy trình thực hiện và trách nhiệm phối
+3|282.9|hợp giữa các Trung tâm Phục vụ hành chính công các cấp trên địa bàn tỉnh với
+3|300.9|cơ quan, đơn vị, địa phương có thẩm quyền giải quyết thủ tục hành chính trong
+3|318.9|việc tiếp nhận, chuyển hồ sơ, luân chuyển hồ sơ giấy, hồ sơ gốc, giải quyết và
+3|336.9|trả kết quả thủ tục hành chính không phụ thuộc vào địa giới hành chính trong
+3|354.9|phạm vi tỉnh Phú Thọ; quy định việc xử lý sai sót, sự cố, theo dõi, giám sát, kinh
+3|372.9|phí thực hiện và trách nhiệm tổ chức thực hiện.
+3|397.2|Điều 2. Đối tượng áp dụng
+3|420.9|1. Các cơ quan giải quyết thủ tục hành chính
+3|444.9|Cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh; Ủy ban nhân dân cấp xã;
+3|462.9|Ban quản lý các khu công nghiệp và các cơ quan, đơn vị có nhiệm vụ, quyền
+3|480.9|hạn giải quyết thủ tục hành chính.
+3|504.9|2. Cán bộ, công chức, viên chức có trách nhiệm giải quyết thủ tục hành chính
+3|522.9|thuộc các cơ quan quy định tại khoản 1 Điều này.
+3|546.9|3. Doanh nghiệp cung ứng dịch vụ bưu chính công ích, doanh nghiệp cung
+3|564.9|ứng dịch vụ để thực hiện công việc hỗ trợ theo hợp đồng dịch vụ, nhân viên theo
+3|582.9|hợp đồng lao động được ký kết theo quy định của pháp luật.
+3|606.9|4. Tổ chức, cá nhân có yêu cầu thực hiện thủ tục hành chính (sau đây gọi
+3|625.0|chung là tổ chức, cá nhân).
+3|649.0|5. Tổ chức, cá nhân được thuê hoặc được ủy quyền thực hiện thủ tục hành
+3|667.0|chính theo quy định của pháp luật.
+3|691.2|Điều 3. Giải thích từ ngữ
+3|715.0|Trong Quy chế này, các từ ngữ dưới đây được hiểu như sau:
+3|739.2|1. Thực hiện thủ tục hành chính không phụ thuộc vào địa giới hành
+3|757.0|chính trong phạm vi tỉnh: Là việc cho phép tổ chức, cá nhân nộp hồ sơ và nhận
+4|53.3|kết quả giải quyết thủ tục hành chính thuộc thẩm quyền giải quyết của các cơ
+4|71.3|quan hành chính trên địa bàn tỉnh Phú Thọ thông qua Cổng Dịch vụ công quốc
+4|89.3|gia, dịch vụ bưu chính công ích hoặc trực tiếp tại bất kỳ Trung tâm Phục vụ
+4|107.3|hành chính công trong phạm vi tỉnh, không phân biệt cấp chính quyền, địa giới
+4|125.3|hành chính nơi cư trú, nơi đặt trụ sở hoặc nơi đã cấp giấy tờ liên quan cho tổ
+4|143.3|chức, cá nhân.
+4|167.3|2. Đơn vị tiếp nhận: Là các cơ quan, đơn vị, tổ chức được giao nhiệm vụ
+4|185.3|tiếp nhận hồ sơ thủ tục hành chính ban đầu theo quy định, bao gồm: Trung tâm
+4|203.3|Phục vụ hành chính công các cấp trên địa bàn tỉnh; và các tổ chức, doanh nghiệp
+4|221.3|được ủy quyền hoặc hợp đồng thực hiện dịch vụ tiếp nhận hồ sơ theo quy định
+4|239.3|của pháp luật.
+4|263.4|3. Cơ quan giải quyết: Cơ quan có thẩm quyền thụ lý, xử lý và ban hành kết
+4|281.4|quả giải quyết thủ tục hành chính theo quy định.
+4|305.4|4. Luân chuyển hồ sơ: Việc chuyển hồ sơ giấy, hồ sơ gốc, tài liệu kèm theo
+4|323.4|(nếu có) và kết quả giải quyết thủ tục hành chính giữa đơn vị tiếp nhận và cơ
+4|341.4|quan giải quyết.
+4|365.4|5. Kết quả giải quyết thủ tục hành chính: Văn bản, giấy tờ, giấy phép, giấy
+4|383.4|chứng nhận hoặc thông báo giải quyết theo quy định; trường hợp kết quả điện tử
+4|401.4|thì thực hiện theo quy định về cung cấp, trả kết quả điện tử và lưu trữ.
+4|425.6|Điều 4. Nguyên tắc phối hợp
+4|449.4|1. Bảo đảm đúng thẩm quyền, đúng trình tự, thủ tục; lấy tổ chức, cá nhân làm
+4|467.4|trung tâm phục vụ; giảm tối đa thời gian, chi phí tuân thủ của người dân, doanh
+4|485.4|nghiệp.
+4|509.4|2. Phối hợp kịp thời, thông suốt, không đùn đẩy trách nhiệm; rõ đầu mối chủ
+4|527.4|trì, rõ trách nhiệm phối hợp, rõ thời hạn xử lý.
+4|551.4|3. Bảo đảm an toàn, toàn vẹn, bảo mật thông tin hồ sơ; bảo quản hồ sơ giấy,
+4|569.4|hồ sơ gốc trong suốt quá trình luân chuyển.
+4|593.4|4. Bảo đảm công khai, minh bạch trong tiếp nhận, xử lý, luân chuyển và trả
+4|611.4|kết quả; bảo đảm khả năng truy vết, đối soát trên Hệ thống thông tin giải quyết
+4|629.4|thủ tục hành chính.
+4|653.7|Chương II
+4|677.7|TIẾP NHẬN, GIẢI QUYẾT VÀ LUÂN CHUYỂN HỒ SƠ
+4|725.7|Điều 5. Phạm vi tiếp nhận thủ tục hành chính không phụ thuộc vào địa
+4|743.6|giới hành chính
+5|53.3|1. Thực hiện theo danh mục thủ tục hành chính hoặc nhóm thủ tục hành
+5|71.3|chính không phụ thuộc vào địa giới hành chính trong phạm vi tỉnh do Chủ tịch
+5|89.3|Ủy ban nhân dân tỉnh ban hành, công bố, cập nhật theo thẩm quyền.
+5|113.3|2. Trường hợp thủ tục hành chính không thực hiện tiếp nhận trực tiếp tại
+5|131.3|Trung tâm Phục vụ hành chính công cấp tỉnh, cấp xã theo khoản 3 Điều 14 Nghị
+5|149.3|định số 118/2025/NĐ-CP thì thực hiện theo quyết định của cơ quan có thẩm
+5|167.3|quyền.
+5|191.6|Điều 6. Nguyên tắc, hình thức và phương thức luân chuyển hồ sơ
+5|215.3|1. Việc luân chuyển hồ sơ và kết quả giải quyết thủ tục hành chính được thực
+5|233.3|hiện theo quy định tại Điều 20 Nghị định số 118/2025/NĐ-CP của Chính phủ và
+5|251.3|các quy định của pháp luật có liên quan; phải được theo dõi, đối soát, cập nhật
+5|269.4|đầy đủ, kịp thời trên Hệ thống thông tin giải quyết thủ tục hành chính hoặc sổ
+5|287.4|theo dõi theo quy định; không được làm kéo dài thời hạn giải quyết thủ tục hành
+5|305.4|chính đã được công bố, trừ trường hợp pháp luật chuyên ngành có quy định
+5|323.4|khác.
+5|347.4|2. Hồ sơ luân chuyển bao gồm chiều đi và chiều về:
+5|371.4|a) Chiều đi: Từ đơn vị tiếp nhận đến cơ quan có thẩm quyền giải quyết.
+5|395.4|b) Chiều về: Từ cơ quan có thẩm quyền giải quyết về đơn vị tiếp nhận để trả
+5|413.4|kết quả/hồ sơ gốc (nếu có) cho tổ chức, cá nhân.
+5|437.4|3. Việc luân chuyển hồ sơ, kết quả giải quyết thủ tục hành chính phải bảo
+5|455.4|đảm:
+5|479.4|a) Đúng cơ quan, đơn vị, đúng mã hồ sơ, đúng danh mục bàn giao;
+5|503.4|b) An toàn, bảo mật thông tin, tránh mất, thất lạc, hư hỏng hồ sơ, tài liệu;
+5|527.4|c) Có khả năng kiểm tra, đối soát, truy vết quá trình luân chuyển thông qua
+5|545.4|nhật ký luân chuyển, biên bản bàn giao, phiếu giao nhận hoặc hình thức xác
+5|563.4|nhận khác theo quy định.
+5|587.4|4. Việc luân chuyển hồ sơ giấy, hồ sơ gốc và kết quả giải quyết thủ tục hành
+5|605.4|chính được thực hiện theo một trong các phương thức sau:
+5|629.4|a) Cá nhân của cơ quan, đơn vị được giao nhiệm vụ trực tiếp thực hiện việc
+5|647.4|luân chuyển;
+5|671.4|b) Thông qua doanh nghiệp cung ứng dịch vụ bưu chính công ích theo quy
+5|689.4|định của pháp luật;
+5|713.4|c) Phương thức khác theo quy định của pháp luật, bảo đảm yêu cầu về an
+5|731.4|toàn, bảo mật và có chứng từ giao nhận, xác nhận quá trình luân chuyển.
+6|53.3|5. Thời hạn và tần suất luân chuyển hồ sơ, kết quả giải quyết thủ tục hành
+6|71.3|chính được xác định căn cứ vào tính chất hồ sơ, khoảng cách địa lý và phương
+6|89.3|thức luân chuyển; bảo đảm việc tiếp nhận, giải quyết và trả kết quả thủ tục hành
+6|107.3|chính được thực hiện kịp thời, đúng thời hạn theo quy định.
+6|131.6|Điều 7. Tiếp nhận hồ sơ và quy trình bàn giao chiều đi
+6|155.3|1. Việc tiếp nhận hồ sơ thủ tục hành chính không phụ thuộc vào địa giới hành
+6|173.3|chính và việc chuyển hồ sơ điện tử, hồ sơ giấy đến cơ quan có thẩm quyền giải
+6|191.3|quyết được thực hiện theo quy định tại Điều 20 Nghị định số 118/2025/NĐ-CP
+6|209.3|của Chính phủ.
+6|233.3|2. Trường hợp hồ sơ được luân chuyển hoàn toàn trên môi trường điện tử thì
+6|251.3|việc xác nhận giao nhận được thực hiện thông qua chức năng của Hệ thống
+6|269.4|thông tin giải quyết thủ tục hành chính.
+6|293.4|3. Trường hợp luân chuyển hồ sơ giấy: cá nhân được phân công nhiệm vụ
+6|311.4|tiếp nhận hồ sơ thực hiện kiểm đếm, lập danh mục tài liệu và bàn giao hồ sơ cho
+6|329.4|cá nhân hoặc đơn vị vận chuyển. Cá nhân hoặc đơn vị vận chuyển có trách
+6|347.4|nhiệm thực hiện việc đóng gói, dán niêm phong bảo đảm an toàn trước sự chứng
+6|365.4|kiến của cá nhân tiếp nhận hồ sơ; các bên tiến hành lập biên bản bàn giao (Biểu
+6|383.4|mẫu – 01), nhập thông tin vào Bảng tổng hợp luân chuyển hồ sơ chiều đi (Biểu
+6|401.4|mẫu – 03) để thực hiện vận chuyển.
+6|425.4|4. Cơ quan giải quyết tiếp nhận, đối soát danh mục; ký xác nhận nhận hồ sơ;
+6|443.4|cập nhật tình trạng nhận hồ sơ trên hệ thống. Trường hợp phát hiện thiếu, không
+6|461.4|đúng danh mục hoặc hư hỏng niêm phong thì lập biên bản tại thời điểm nhận,
+6|479.4|thông báo kịp thời cho đơn vị tiếp nhận để phối hợp xử lý và xác định trách
+6|497.4|nhiệm theo quy định.
+6|521.6|Điều 8. Giải quyết thủ tục hành chính, quy trình bàn giao kết quả chiều về
+6|545.4|1. Cơ quan có thẩm quyền giải quyết thủ tục hành chính có trách nhiệm thụ
+6|563.4|lý, giải quyết thủ tục hành chính và chuyển kết quả giải quyết về đơn vị tiếp
+6|581.4|nhận theo quy định tại Điều 20 Nghị định số 118/2025/NĐ-CP của Chính phủ,
+6|599.4|và pháp luật có liên quan.
+6|623.4|2. Trường hợp trả kết quả hoặc trả lại hồ sơ gốc bằng bản giấy, cơ quan giải
+6|641.4|quyết có trách nhiệm:
+6|665.4|a) Cơ quan giải quyết thực hiện kiểm đếm, đối soát danh mục tài liệu và bàn
+6|683.4|giao kết quả giải quyết hoặc hồ sơ gốc cho cá nhân hoặc đơn vị vận chuyển. Cá
+6|701.4|nhân hoặc đơn vị vận chuyển có trách nhiệm trực tiếp thực hiện việc đóng gói,
+6|719.4|dán niêm phong bảo đảm an toàn trước sự chứng kiến của đại diện cơ quan giải
+6|737.4|quyết;
+7|53.3|b) Các bên tiến hành lập và ký xác nhận Biên bản bàn giao hồ sơ, tài liệu
+7|71.3|chiều về theo quy định tại Biểu mẫu số 02;
+7|95.3|c) Cơ quan giải quyết và đơn vị vận chuyển có trách nhiệm cập nhật đầy đủ,
+7|113.3|chính xác thông tin vào Bảng tổng hợp luân chuyển kết quả giải quyết thủ tục
+7|131.3|hành chính theo Biểu mẫu số 04 để theo dõi, quản lý và đối soát;
+7|155.3|d) Cá nhân hoặc đơn vị vận chuyển thực hiện trách nhiệm vận chuyển gói hồ
+7|173.3|sơ đã niêm phong về đơn vị tiếp nhận ban đầu theo đúng thời hạn quy định.
+7|197.3|3. Cá nhân được giao nhiệm vụ tại đơn vị tiếp nhận có trách nhiệm tiếp nhận,
+7|215.3|đối soát, xác nhận việc nhận kết quả và cập nhật tình trạng hồ sơ trên Hệ thống
+7|233.3|thông tin giải quyết thủ tục hành chính hoặc sổ theo dõi theo quy định.
+7|257.4|4. Trường hợp kết quả trả về không khớp thông tin hồ sơ, thiếu tài liệu, sai
+7|275.4|đối tượng hoặc có dấu hiệu hư hỏng, đơn vị tiếp nhận phải thông báo kịp thời
+7|293.4|cho cơ quan giải quyết để phối hợp xử lý, điều chỉnh theo quy định.
+7|317.4|5. Thực hiện lưu trữ, quản lý chứng từ giao nhận theo quy định của pháp luật.
+7|341.6|Điều 9. Trả kết quả giải quyết thủ tục hành chính
+7|365.4|Đơn vị tiếp nhận có trách nhiệm:
+7|389.4|1. Thông báo cho tổ chức, cá nhân về việc trả kết quả giải quyết thủ tục hành
+7|407.4|chính và thực hiện trả kết quả theo quy định.
+7|431.4|2. Hướng dẫn tổ chức, cá nhân thực hiện nghĩa vụ tài chính (nếu có) theo quy
+7|449.4|định của pháp luật.
+7|473.4|3. Cập nhật tình trạng trả kết quả giải quyết thủ tục hành chính trên Hệ thống
+7|491.4|thông tin giải quyết thủ tục hành chính hoặc sổ theo dõi theo quy định.
+7|515.4|4. Trường hợp tổ chức, cá nhân chưa đến nhận kết quả, cá nhân được phân
+7|533.4|công tiếp nhận hồ sơ và trả kết quả tại đơn vị tiếp nhận có trách nhiệm lưu giữ,
+7|551.4|bảo quản kết quả giải quyết thủ tục hành chính theo quy định.
+7|575.4|5. Trường hợp cá nhân được phân công thực hiện nhiệm vụ tiếp nhận hồ sơ,
+7|593.4|trả kết quả tại đơn vị tiếp nhận thôi thực hiện nhiệm vụ, chuyển công tác hoặc
+7|611.4|được thay thế, phải thực hiện bàn giao đầy đủ hồ sơ, kết quả giải quyết thủ tục
+7|629.4|hành chính chưa trả cho tổ chức, cá nhân và các tài liệu có liên quan cho người
+7|647.4|được giao tiếp nhận nhiệm vụ. Việc bàn giao phải được lập thành biên bản bằng
+7|665.4|văn bản và lưu theo quy định.
+7|689.7|Điều 10. Phối hợp trong quá trình giải quyết thủ tục hành chính
+7|713.4|1. Trong quá trình giải quyết thủ tục hành chính, trường hợp phát sinh yêu
+7|731.4|cầu phối hợp để bổ sung hồ sơ, cung cấp thông tin, thực hiện xin lỗi tổ chức, cá
+7|749.4|nhân hoặc xử lý các nội dung có liên quan khác, cơ quan, đơn vị có nhu cầu phối
+7|767.4|hợp thực hiện trao đổi trực tiếp hoặc bằng văn bản hành chính theo quy định.
+8|53.3|2. Cơ quan, đơn vị được đề nghị phối hợp có trách nhiệm trả lời đầy đủ, đúng
+8|71.3|thời hạn và chịu trách nhiệm về nội dung phối hợp, cung cấp thông tin.
+8|95.3|3. Việc phối hợp giữa các cơ quan, đơn vị trong quá trình giải quyết thủ tục
+8|113.3|hành chính phải bảo đảm kịp thời, chính xác, không làm ảnh hưởng đến thời hạn
+8|131.3|giải quyết thủ tục hành chính theo quy định.
+8|155.6|Điều 11. Xử lý hồ sơ, kết quả giải quyết thủ tục hành chính có sai sót,
+8|173.6|mất, thất lạc hoặc hư hỏng
+8|197.3|1. Các cơ quan, tổ chức, cá nhân có liên quan trong quá trình tiếp nhận, giải
+8|215.3|quyết, luân chuyển và trả kết quả thủ tục hành chính có trách nhiệm bảo đảm an
+8|233.3|toàn hồ sơ, kết quả giải quyết thủ tục hành chính; kịp thời phát hiện, xử lý sự cố
+8|251.3|phát sinh và chịu trách nhiệm trước pháp luật, cơ quan có thẩm quyền về các sai
+8|269.4|sót thuộc phạm vi quản lý.
+8|293.4|2. Trường hợp chuyển hồ sơ không đúng cơ quan có thẩm quyền giải quyết:
+8|317.4|a) Cơ quan nhận nhầm hồ sơ có trách nhiệm thông báo ngay cho cơ quan,
+8|335.4|đơn vị chuyển hồ sơ để phối hợp xử lý và chuyển trả hồ sơ theo quy định;
+8|359.4|b) Cơ quan, tổ chức, cá nhân chuyển sai hồ sơ có trách nhiệm kịp thời thu
+8|377.4|hồi, chuyển hồ sơ đến đúng cơ quan có thẩm quyền giải quyết và cập nhật lại
+8|395.4|trạng thái hồ sơ trên Hệ thống thông tin giải quyết thủ tục hành chính;
+8|419.4|c) Trường hợp việc chuyển sai hồ sơ làm ảnh hưởng đến thời hạn giải quyết
+8|437.4|thủ tục hành chính thì cơ quan, đơn vị có liên quan thực hiện việc xin lỗi tổ
+8|455.4|chức, cá nhân và xác định trách nhiệm, xử lý chi phí phát sinh theo quy định của
+8|473.4|pháp luật có liên quan.
+8|497.4|3. Trường hợp kết quả giải quyết thủ tục hành chính có sai sót:
+8|521.4|a) Khi phát hiện kết quả giải quyết có sai sót do lỗi của cơ quan hoặc người
+8|539.4|có thẩm quyền giải quyết, đơn vị tiếp nhận có trách nhiệm chuyển lại hồ sơ, kết
+8|557.4|quả kèm theo thông tin về nội dung sai sót để cơ quan giải quyết thực hiện đính
+8|575.4|chính;
+8|599.4|b) Cơ quan có thẩm quyền giải quyết có trách nhiệm thực hiện đính chính và
+8|617.4|chuyển lại kết quả cho đơn vị tiếp nhận chậm nhất trong thời hạn 03 ngày làm
+8|635.4|việc kể từ ngày nhận được thông tin phản ánh;
+8|659.4|c) Cán bộ, công chức, viên chức, nhân viên có liên quan chịu trách nhiệm về
+8|677.4|chi phí phát sinh liên quan đến việc đính chính theo quy định của pháp luật.
+8|701.4|4. Trường hợp hồ sơ, kết quả giải quyết thủ tục hành chính bị mất, thất lạc
+8|719.4|hoặc hư hỏng:
+9|53.3|a) Cơ quan, tổ chức, cá nhân có liên quan có trách nhiệm phối hợp với tổ
+9|71.3|chức, cá nhân có hồ sơ, giấy tờ bị mất, thất lạc hoặc hư hỏng để khắc phục hậu
+9|89.3|quả;
+9|113.3|b) Xác định rõ trách nhiệm của cơ quan, tổ chức, cá nhân làm mất, thất lạc
+9|131.3|hoặc hư hỏng hồ sơ, kết quả để thực hiện việc chi trả chi phí phát sinh trong việc
+9|149.3|xin cấp lại hồ sơ, giấy tờ; thực hiện xin lỗi tổ chức, cá nhân bị ảnh hưởng và các
+9|167.3|trách nhiệm khác theo quy định của pháp luật;
+9|191.3|c) Trường hợp làm mất, thất lạc, hư hỏng hồ sơ, kết quả giải quyết thủ tục
+9|209.3|hành chính có liên quan đến hành vi vi phạm pháp luật thì tùy theo tính chất,
+9|227.3|mức độ của hành vi vi phạm, tổ chức, cá nhân có hành vi vi phạm sẽ bị xử lý
+9|245.3|theo quy định của pháp luật.
+9|269.6|Điều 12. Trách nhiệm trong trường hợp chậm luân chuyển, quá hạn giải
+9|287.6|quyết thủ tục hành chính
+9|311.4|1. Cơ quan, tổ chức, cá nhân tham gia tiếp nhận, luân chuyển, giải quyết thủ
+9|329.4|tục hành chính có trách nhiệm bảo đảm việc luân chuyển hồ sơ, kết quả giải
+9|347.4|quyết thủ tục hành chính đúng thời gian theo quy định; không làm ảnh hưởng
+9|365.4|đến tiến độ giải quyết thủ tục hành chính.
+9|389.4|2. Trường hợp việc luân chuyển hồ sơ, kết quả giải quyết thủ tục hành chính
+9|407.4|bị chậm hoặc có nguy cơ chậm luân chuyển ảnh hưởng đến thời hạn giải quyết
+9|425.4|thủ tục hành chính, tổ chức, cá nhân thực hiện luân chuyển có trách nhiệm kịp
+9|443.4|thời thông báo cho cơ quan, đơn vị liên quan để phối hợp xử lý.
+9|467.4|3. Trường hợp chậm luân chuyển hoặc luân chuyển hồ sơ, kết quả giải quyết
+9|485.4|thủ tục hành chính không bảo đảm thời gian theo quy định dẫn đến quá hạn giải
+9|503.4|quyết thủ tục hành chính, cơ quan, đơn vị có liên quan có trách nhiệm:
+9|527.4|a) Khẩn trương phối hợp xử lý, hoàn thành việc luân chuyển hồ sơ, kết quả
+9|545.4|giải quyết thủ tục hành chính trong thời gian sớm nhất;
+9|569.4|b) Rà soát, xác định rõ nguyên nhân, thời điểm phát sinh chậm luân chuyển
+9|587.4|và trách nhiệm của từng cơ quan, đơn vị, cá nhân trong quá trình tiếp nhận, luân
+9|605.4|chuyển, giải quyết hồ sơ;
+9|629.4|c) Cập nhật đầy đủ tình trạng xử lý, nguyên nhân chậm luân chuyển và kết
+9|647.4|quả phối hợp xử lý trên Hệ thống thông tin giải quyết thủ tục hành chính hoặc sổ
+9|665.4|theo dõi theo quy định.
+9|689.4|4. Trước thời điểm hết hạn giải quyết, nếu xác định hồ sơ không thể hoàn
+9|707.4|thành đúng thời hạn, cơ quan có thẩm quyền giải quyết phải:
+9|731.4|a) Thông báo bằng văn bản cho đơn vị tiếp nhận;
+10|53.3|b) Gửi văn bản xin lỗi tổ chức, cá nhân trong đó ghi rõ lý do quá hạn, thời
+10|71.3|gian đề nghị gia hạn trả kết quả theo quy định;
+10|95.3|c) Nêu rõ lý do, thời gian gia hạn và thời gian trả kết quả dự kiến.
+10|119.3|5. Việc thông báo, xin lỗi và hẹn lại thời gian trả kết quả phải được thực hiện
+10|137.3|theo đúng quy định của pháp luật.
+10|171.7|Chương III
+10|195.7|KINH PHÍ THỰC HIỆN
+10|229.9|Điều 13. Nguyên tắc chi trả chi phí luân chuyển
+10|253.6|1. Chi phí luân chuyển hồ sơ giấy/hồ sơ gốc và kết quả giải quyết thủ tục
+10|271.6|hành chính là chi phí phục vụ hoạt động chuyên môn của cơ quan nhà nước,
+10|289.6|được bảo đảm theo quy định của pháp luật về ngân sách nhà nước và các quy
+10|307.6|định có liên quan; không làm phát sinh chi phí thực hiện thủ tục hành chính cho
+10|325.6|tổ chức, cá nhân ngoài quy định của pháp luật.
+10|349.6|2. Nguyên tắc thực hiện: Hoạt động vận chuyển phát sinh từ đơn vị nào thì
+10|367.6|đơn vị đó chịu trách nhiệm thanh toán chi phí vận chuyển tương ứng.
+10|391.6|3. Việc chi trả phải có chứng từ hợp lệ, hợp pháp; thanh toán đúng chế độ,
+10|409.6|định mức và hướng dẫn của cơ quan tài chính.
+10|433.9|Điều 14. Nguồn kinh phí thực hiện
+10|457.7|1. Kinh phí phối hợp thực hiện thủ tục hành chính không phụ thuộc địa giới
+10|475.7|hành chính trong phạm vi tỉnh Phú Thọ được dự toán trong tổng kinh phí chi
+10|493.7|thường xuyên cho hoạt động quản lý nhà nước của cơ quan, đơn vị, địa phương
+10|511.7|hàng năm theo quy định của pháp luật về ngân sách nhà nước.
+10|535.7|2. Ngoài kinh phí do ngân sách nhà nước đảm bảo, cơ quan, địa phương được
+10|553.7|sử dụng các nguồn hợp pháp khác theo quy định để thực hiện thủ tục hành chính
+10|571.7|không phụ thuộc địa giới hành chính trong phạm vi tỉnh Phú Thọ.
+10|595.9|Điều 15. Lập dự toán, sử dụng, thanh toán và quyết toán kinh phí
+10|619.7|Việc lập dự toán, sử dụng, thanh toán và quyết toán kinh phí phối hợp thực
+10|637.7|hiện thủ tục hành chính không phụ thuộc địa giới hành chính trong phạm vi tỉnh
+10|655.7|Phú Thọ thực hiện theo quy định của pháp luật về ngân sách nhà nước, pháp luật
+10|673.7|chuyên ngành, văn bản quy phạm pháp luật liên quan.
+10|697.9|Điều 16. Thu phí, lệ phí
+10|719.7|1. Đối với hồ sơ thủ tục hành chính được tiếp nhận không phụ thuộc vào địa
+10|737.0|giới hành chính trong phạm vi tỉnh, đơn vị tiếp nhận hồ sơ có trách nhiệm hướng
+11|51.3|dẫn, hỗ trợ tổ chức, cá nhân thực hiện thanh toán phí, lệ phí bằng phương thức
+11|68.7|thanh toán trực tuyến trên Cổng Dịch vụ công quốc gia theo quy định.
+11|94.0|2. Việc thu, nộp, quản lý, sử dụng phí, lệ phí thực hiện theo quy định của
+11|111.4|pháp luật về phí, lệ phí, pháp luật về ngân sách nhà nước, hóa đơn, chứng từ và
+11|128.8|pháp luật chuyên ngành có liên quan; Quy chế này không làm thay đổi thẩm
+11|146.1|quyền thu, mức thu, đối tượng thu, cơ quan quản lý khoản thu đã được cơ quan
+11|163.5|có thẩm quyền quy định
+11|188.9|3. Việc lập, cấp biên lai thu phí, lệ phí thuộc trách nhiệm của cơ quan có
+11|206.2|thẩm quyền giải quyết thủ tục hành chính theo quy định của pháp luật về phí, lệ
+11|223.6|phí và hóa đơn, chứng từ.
+11|259.4|Chương IV
+11|283.5|TỔ CHỨC THỰC HIỆN
+11|324.8|Điều 17. Trách nhiệm của Văn phòng Ủy ban nhân dân tỉnh
+11|348.6|1. Tham mưu Ủy ban nhân dân tỉnh chỉ đạo, điều hành phối hợp; theo dõi,
+11|366.6|đôn đốc, kiểm tra và tổng hợp tình hình thực hiện Quy chế trên địa bàn toàn
+11|384.6|tỉnh.
+11|408.6|2. Phối hợp với Sở Tài chính trong việc rà soát, bảo đảm kinh phí thực hiện,
+11|426.6|đề xuất điều chỉnh (nếu cần) để bảo đảm triển khai ổn định.
+11|450.8|Điều 18. Trách nhiệm của Sở Tài chính
+11|474.6|1. Căn cứ nguồn lực và khả năng cân đối ngân sách, căn cứ nhiệm vụ cụ thể,
+11|492.6|tham mưu trình cấp có thẩm quyền bố trí kinh phí phối hợp thực hiện thủ tục
+11|510.6|hành chính không phụ thuộc địa giới hành chính trong phạm vi tỉnh Phú Thọ.
+11|534.6|2. Phối hợp các cơ quan, đơn vị liên quan hướng dẫn hoặc tham mưu cấp có
+11|552.6|thẩm quyền giải quyết các vướng mắc phát sinh thuộc lĩnh vực tài chính trong
+11|570.6|quá trình thực hiện.
+11|594.8|Điều 19. Trách nhiệm của Trung tâm Phục vụ hành chính công cấp tỉnh,
+11|612.8|cấp xã
+11|636.6|1. Tiếp nhận, hướng dẫn tổ chức, cá nhân chuẩn bị hồ sơ thủ tục hành chính
+11|654.6|theo quy định; thực hiện số hóa hồ sơ thủ tục hành chính đầu vào và cập nhật
+11|672.6|đầy đủ, chính xác thông tin vào Hệ thống thông tin giải quyết thủ tục hành
+11|690.6|chính.
+11|714.6|2. Công chức, viên chức và người lao động được cử đến thực hiện nhiệm vụ
+11|732.6|tại Trung tâm Phục vụ hành chính công có trách nhiệm kiểm đếm, lập danh mục
+11|750.6|và bàn giao hồ sơ cho cá nhân hoặc đơn vị được giao nhiệm vụ vận chuyển để
+11|768.6|thực hiện việc đóng gói, niêm phong và luân chuyển hồ sơ giấy, hồ sơ gốc (nếu
+12|53.3|có) đến cơ quan có thẩm quyền giải quyết theo đúng trình tự, thủ tục và thời hạn
+12|71.3|quy định tại Điều 7 Quy chế này.
+12|95.3|3. Công chức, viên chức và người lao động được cử đến thực hiện nhiệm vụ
+12|113.3|tại Trung tâm Phục vụ hành chính công có trách nhiệm trực tiếp tiếp nhận, đối
+12|131.3|soát và ký nhận hồ sơ gốc, kết quả giải quyết thủ tục hành chính luân chuyển về
+12|149.3|(chiều về) theo đúng quy định tại Điều 8 Quy chế này; cập nhật kịp thời trạng
+12|167.3|thái đã nhận kết quả trên Hệ thống thông tin giải quyết thủ tục hành chính; thông
+12|185.3|báo và trả kết quả giải quyết thủ tục hành chính hoặc hồ sơ gốc (nếu có) cho tổ
+12|203.3|chức, cá nhân theo đúng phiếu hẹn; hướng dẫn tổ chức, cá nhân thực hiện đầy
+12|221.3|đủ nghĩa vụ tài chính (nếu có); quản lý, lưu trữ chứng từ giao nhận, biên bản bàn
+12|239.3|giao, hóa đơn, biên lai thu phí, lệ phí (nếu có) trong quá trình tiếp nhận và trả kết
+12|257.4|quả theo quy định của pháp luật.
+12|281.4|4. Trường hợp phát hiện kết quả trả về có sai sót, thiếu sót hoặc không đúng
+12|299.4|quy định, công chức, viên chức và người lao động được cử đến thực hiện nhiệm
+12|317.4|vụ tại Trung tâm Phục vụ hành chính công phải kịp thời báo cáo và thông báo
+12|335.4|cho cơ quan giải quyết để phối hợp xử lý, đính chính theo quy định tại khoản 3
+12|353.4|Điều 11 Quy chế này.
+12|377.4|5. Thực hiện trách nhiệm chi trả chi phí vận chuyển hồ sơ theo chiều đi quy
+12|395.4|định tại khoản 2 Điều 13; thực hiện lập dự toán, quản lý, sử dụng và thanh quyết
+12|413.4|toán kinh phí theo quy định tại Điều 15 Quy chế này.
+12|437.6|Điều 20. Trách nhiệm của cơ quan có thẩm quyền giải quyết thủ tục
+12|455.6|hành chính
+12|479.4|1. Tiếp nhận, đối soát hồ sơ điện tử và hồ sơ giấy do Trung tâm Phục vụ hành
+12|497.4|chính công luân chuyển đến theo đúng trình tự, thủ tục quy định tại Điều 7 Quy
+12|515.4|chế này; xác nhận tình trạng nhận hồ sơ trên Hệ thống thông tin giải quyết thủ
+12|533.4|tục hành chính.
+12|557.4|2. Thụ lý và giải quyết hồ sơ thủ tục hành chính đúng thẩm quyền, đúng trình
+12|575.4|tự và thời hạn quy định. Sau khi có kết quả giải quyết, có trách nhiệm thực hiện
+12|593.4|số hóa kết quả giải quyết thủ tục hành chính và cập nhật kịp thời kết quả bản
+12|611.4|điện tử lên Hệ thống thông tin giải quyết thủ tục hành chính theo quy định.
+12|635.4|3. Thực hiện kiểm đếm, đối soát danh mục kết quả giải quyết hoặc hồ sơ gốc
+12|653.4|(nếu có) và bàn giao cho cá nhân hoặc đơn vị vận chuyển thực hiện việc đóng
+12|671.4|gói, dán niêm phong bảo đảm đúng quy trình, thẩm quyền và thời hạn quy định
+12|689.4|tại Điều 8 Quy chế này.
+12|713.4|4. Chủ trì, phối hợp với các cơ quan, tổ chức, cá nhân có liên quan để kịp
+12|731.4|thời đính chính, khắc phục và chịu chi phí phát sinh nếu để xảy ra sai sót, mất,
+12|749.4|thất lạc hoặc hư hỏng hồ sơ, kết quả giải quyết thủ tục hành chính thuộc phạm vi
+12|767.4|xử lý của đơn vị mình theo quy định tại Điều 11 Quy chế này.
+13|53.3|5. Thực hiện trách nhiệm chi trả chi phí vận chuyển hồ sơ theo chiều về theo
+13|71.3|quy định tại khoản 2 Điều 13; lập dự toán, quản lý, sử dụng và thanh quyết toán
+13|89.3|kinh phí theo quy định tại Điều 15 Quy chế này.
+13|113.6|Điều 21. Trách nhiệm về thời hạn giải quyết thủ tục hành chính
+13|138.7|1. Việc đánh giá kết quả giải quyết thủ tục hành chính (trước hạn, đúng hạn,
+13|156.7|quá hạn), thống kê, báo cáo, xếp loại chất lượng phục vụ, xem xét trách nhiệm,
+13|174.7|kiểm điểm, xử lý vi phạm (nếu có) được thực hiện trên cơ sở kết quả giải quyết
+13|192.7|của cơ quan có thẩm quyền, bảo đảm nguyên tắc đúng thẩm quyền, đúng trách
+13|210.7|nhiệm, đúng vai trò trong thực hiện thủ tục hành chính không phụ thuộc vào địa
+13|228.7|giới hành chính.
+13|252.7|2. Kết quả giải quyết thủ tục hành chính trước hạn, đúng hạn hoặc quá hạn
+13|270.7|được xác định và tính trách nhiệm trực tiếp đối với cơ quan, đơn vị có thẩm
+13|288.7|quyền giải quyết thủ tục hành chính.
+13|312.7|3. Kết quả đánh giá thời hạn giải quyết thủ tục hành chính là căn cứ để đánh
+13|330.7|giá mức độ hoàn thành nhiệm vụ, xác định trách nhiệm người đứng đầu, phục vụ
+13|348.7|công tác xếp loại thi đua, khen thưởng, kỷ luật, đánh giá chất lượng phục vụ và
+13|366.7|quản lý hiệu quả hoạt động của các cơ quan, đơn vị theo quy định.
+13|390.9|Điều 22. Trách nhiệm của doanh nghiệp cung ứng dịch vụ bưu chính
+13|408.9|công ích và doanh nghiệp cung ứng dịch vụ hỗ trợ
+13|432.7|1. Bố trí nhân sự, phương tiện bảo đảm tần suất, thời gian và an toàn trong
+13|450.7|quá trình luân chuyển hồ sơ giấy, kết quả giải quyết thủ tục hành chính hai chiều
+13|468.7|(chiều đi và chiều về) giữa Trung tâm Phục vụ hành chính công cấp tỉnh, cấp xã
+13|486.7|và cơ quan có thẩm quyền giải quyết theo đúng phương thức, thời hạn quy định
+13|504.7|tại Quy chế này.
+13|528.7|2. Nhân viên bưu chính, người trực tiếp vận chuyển có trách nhiệm thực hiện
+13|546.7|việc kiểm tra tình trạng niêm phong, đối soát danh mục tài liệu, ký nhận biên
+13|564.7|bản bàn giao hồ sơ, kết quả giải quyết thủ tục hành chính với công chức, viên
+13|582.7|chức, người lao động tại quầy của Trung tâm và tại cơ quan giải quyết theo đúng
+13|600.7|trình tự, thủ tục quy định tại Điều 7 và Điều 8 Quy chế này.
+13|624.7|3. Bảo đảm tính nguyên vẹn của bì thư, gói hồ sơ, kết quả giải quyết thủ tục
+13|642.7|hành chính và bí mật thông tin của tổ chức, cá nhân trong suốt quá trình vận
+13|660.7|chuyển; không tự ý mở niêm phong, làm rách, ướt, hư hỏng hoặc làm thất lạc hồ
+13|678.7|sơ, kết quả giải quyết.
+13|702.7|4. Chủ trì phối hợp với các bên liên quan để tìm kiếm, khắc phục nếu xảy ra
+13|720.7|sự cố trong quá trình vận chuyển. Trường hợp để xảy ra mất, thất lạc hoặc hư
+13|738.7|hỏng hồ sơ, kết quả giải quyết thủ tục hành chính trong quá trình vận chuyển
+13|756.7|thuộc phạm vi trách nhiệm của mình, đơn vị cung ứng dịch vụ bưu chính, đơn vị
+14|53.3|vận chuyển phải chịu trách nhiệm và gánh chịu chi phí làm lại hồ sơ, kết quả
+14|71.3|giải quyết theo đúng quy định tại khoản 4 Điều 11 Quy chế này và các thỏa
+14|89.3|thuận trong hợp đồng dịch vụ (nếu có).
+14|113.3|5. Thực hiện chế độ báo cáo theo yêu cầu của cơ quan nhà nước có thẩm
+14|131.3|quyền; chấp hành kiểm tra, giám sát và các yêu cầu quản lý khác theo quy định.
+14|155.6|Điều 23. Theo dõi, kiểm tra và xử lý vướng mắc
+14|179.3|Các cơ quan, đơn vị có trách nhiệm theo dõi tình hình thực hiện Quy chế;
+14|197.3|định kỳ hoặc đột xuất báo cáo kết quả thực hiện, đồng thời phản ánh những khó
+14|215.3|khăn, vướng mắc phát sinh trong quá trình thực hiện về Văn phòng Ủy ban nhân
+14|233.3|dân tỉnh để tổng hợp.
+14|257.6|Điều 24. Sửa đổi, bổ sung Quy chế
+14|281.4|Việc sửa đổi, bổ sung Quy chế do Văn phòng Ủy ban nhân dân tỉnh chủ trì,
+14|299.4|phối hợp Sở Tài chính và các cơ quan, đơn vị liên quan tham mưu cho Ủy ban
+14|317.4|nhân dân tỉnh xem xét, quyết định./.
+15|51.3|BIỂU MẪU LUÂN CHUYỂN HỒ SƠ TTHC
+15|68.4|(Ban hành kèm theo Quy chế phối hợp thực hiện thủ tục hành chính không phụ
+15|86.0|thuộc vào địa giới hành chính trong phạm vi tỉnh Phú Thọ)
+15|132.8|DANH MỤC BIỂU MẪU
+15|164.8|Stt Biểu mẫu Loại biểu mẫu Ghi chú
+15|193.1|1. Biểu mẫu – 01 Biên bản bàn giao hồ sơ, tài liệu chiều đi
+15|221.7|2. Biểu mẫu – 02 Biên bản bàn giao hồ sơ, tài liệu chiều về
+15|250.4|3. Biểu mẫu – 03 Bảng tổng hợp luân chuyển hồ sơ theo
+15|266.5|tháng – chiều đi
+15|295.0|4. Biểu mẫu – 04 Bảng tổng hợp luân chuyển kết quả/hồ sơ
+15|311.1|theo tháng – chiều về
+16|58.5|BIỂU MẪU-01. BIÊN BẢN BÀN GIAO TÀI LIỆU CHIỀU ĐI
+16|88.0|CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+16|106.6|Độc lập - Tự do - Hạnh phúc
+16|155.3|….., ngày ……. tháng ……. năm …
+16|185.0|BIÊN BẢN BÀN GIAO HỒ SƠ, TÀI LIỆU CHIỀU ĐI1
+16|236.6|Hôm nay, vào lúc …… giờ …….. phút, ngày ……. tháng ……. năm .........
+16|255.2|Tại: ..................................................................................................................
+16|273.7|Chúng tôi gồm:
+16|292.4|Bên giao (cá nhân tiếp nhận hồ sơ tại Trung tâm PV HCC): ..................
+16|310.6|Ông (bà) ………………………… Chức vụ: .................................................
+16|329.5|Bên vận chuyển: ...........................................................................................
+16|347.6|Ông (bà) ………………………… Chức vụ: .................................................
+16|365.2|Bên nhận (cơ quan có thẩm quyền giải quyết TTHC): ............................
+16|382.3|Ông (bà) ………………………… Chức vụ: .................................................
+16|399.7|Tiến hành bàn giao bộ hồ sơ TTHC:
+16|417.1|1. Mã hồ sơ: ...................................................................................................
+16|434.5|2. Tên thủ tục hành chính: ..............................................................................
+16|451.9|3. Hồ sơ bao gồm:
+16|487.2|Bản gốc/bản Số trang
+16|495.1|STT Tên tài liệu Ghi chú
+16|503.2|sao
+16|519.3|1 …………………………….
+16|535.6|2 …………………………….
+16|552.3|Tổng:
+16|567.5|Biên bản bàn giao này được lập thành 03 bản có giá trị pháp lý như nhau,
+16|584.9|mỗi bên giữ 01 bản.
+16|610.2|ĐẠI DIỆN BÊN GIAO BÊN VẬN CHUYỂN BÊN NHẬN
+16|623.8|(Ký và ghi họ tên) (Ký và ghi họ tên) (Ký và ghi họ tên)
+16|740.6|1 Biên bản bàn giao được in thành 03 bản: 01 bản lưu tại Trung tâm Phục vụ HCC (đơn vị tiếp nhận) gồm chữ ký
+16|753.8|của bên Bàn giao và Bên vận chuyển; 02 Bản bao gồm đầy đủ chữ ký của Bên giao, Bên vận chuyển và bên
+16|766.2|nhận, trong đó 01 bản lưu tại đơn vị vận chuyển, 01 bản lưu tại đơn vị nhận bàn giao.
+17|58.5|BIỂU MẪU-02. BIÊN BẢN BÀN GIAO HỒ SƠ, TÀI LIỆU CHIỀU VỀ
+17|108.3|CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM2
+17|128.0|Độc lập - Tự do - Hạnh phúc
+17|174.8|….., ngày ……. tháng ……. năm …
+17|205.4|BIÊN BẢN BÀN GIAO TÀI LIỆU CHIỀU VỀ
+17|230.6|Hôm nay, vào lúc …… giờ …….. phút, ngày ……. tháng ……. năm .........
+17|249.2|Tại: ..................................................................................................................
+17|267.7|Chúng tôi gồm:
+17|286.3|Bên giao (đơn vị có thẩm quyền giải quyết TTHC): .................................
+17|303.6|Ông (bà) ………………………… Chức vụ: .................................................
+17|322.3|Bên vận chuyển: ...........................................................................................
+17|340.4|Ông (bà) ………………………… Chức vụ: .................................................
+17|358.2|Bên nhận (cá nhân tiếp nhận hồ sơ tại Trung tâm PV HCC): .................
+17|376.3|Ông (bà) ………………………… Chức vụ: .................................................
+17|393.7|Tiến hành bàn giao bộ hồ sơ TTHC:
+17|411.1|1. Mã hồ sơ: ...................................................................................................
+17|428.5|2. Tên thủ tục hành chính: ..............................................................................
+17|445.9|3. Hồ sơ bao gồm:
+17|463.9|Bản gốc/bản Số trang
+17|471.9|STT Tên tài liệu Ghi chú
+17|479.8|sao
+17|495.9|1 …………………………….
+17|512.3|2 …………………………….
+17|528.9|Tổng:
+17|544.1|Biên bản bàn giao này được lập thành 03 bản có giá trị pháp lý như nhau,
+17|561.5|mỗi bên giữ 01 bản.
+17|586.8|ĐẠI DIỆN BÊN GIAO BÊN VẬN CHUYỂN ĐẠI DIỆN BÊN NHẬN
+17|600.4|(Ký và ghi họ tên) (Ký và ghi họ tên) (Ký và ghi họ tên)
+17|740.6|2 Biên bản bàn giao được in thành 03 bản: 1 bản lưu tại Trung tâm Phục vụ hành chính công (đơn vị tiếp nhận)
+17|753.8|gồm chữ ký của bên Bàn giao và Bên vận chuyển; 02 Bản bao gồm đầy đủ chữ ký của Bên bàn giao, Bên vận
+17|766.2|chuyển và bên nhận bàn giao, trong đó 01 bản lưu tại đơn vị vận chuyển, 01 bản lưu tại đơn vị nhận bàn giao.
+18|58.5|BIỂU MẪU-03. BẢNG TỔNG HỢP LUÂN CHUYỂN HỒ SƠ THEO
+18|76.0|THÁNG – CHIỀU ĐI
+18|97.0|ĐƠN VỊ: ……………………………………. THÁNG: ……………/20……
+18|123.0|Hình Đơn
+18|129.8|Mã Đơn vị Người
+18|136.8|Ngày Tên thức vị/cá Ngày Ghi
+18|143.6|STT hồ giải nhận (ký,
+18|150.6|gửi TTHC luân nhân vận nhận chú
+18|157.4|sơ quyết họ tên)
+18|164.4|chuyển chuyển
+18|577.7|Chốt số liệu: ………………………….
+18|603.0|Người lập: …………………… Ký: …………………
+19|58.5|BIỂU MẪU-04. BẢNG TỔNG HỢP LUÂN CHUYỂN KẾT QUẢ GIẢI
+19|76.0|QUYẾT TTHC/HỒ SƠ THEO THÁNG – CHIỀU VỀ
+19|97.0|ĐƠN VỊ: ……………………………………. THÁNG: ……………/20……
+19|123.0|Mã Hình Đơn vị/cá Đơn vị Người
+19|129.8|Ngày Tên Ngày Ghi
+19|136.8|STT hồ thức luân nhân vận tiếp nhận nhận (ký,
+19|143.6|gửi TTHC nhận chú
+19|150.6|sơ chuyển chuyển hồ sơ họ tên)
+19|616.7|Chốt số liệu: ………………………….
+19|642.0|Người lập: …………………… Ký: …………………

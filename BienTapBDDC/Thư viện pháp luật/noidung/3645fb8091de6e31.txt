@@ -1,0 +1,215 @@
+1|58.6|UỶ BAN NHÂN DÂN CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|73.6|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|107.3|Số: 81/2026/QĐ-UBND Phú Thọ, ngày 09 tháng 11 năm 2026
+1|155.1|QUYẾT ĐỊNH
+1|172.7|Sửa đổi, bổ sung Phụ lục ban hành kèm theo Quyết định số 103/2025/QĐ-
+1|190.5|UBND ngày 20 tháng 11 năm 2025 của Ủy ban nhân dân tỉnh Phú Thọ quy
+1|208.1|định về quản lý các tuyến đê và hành lang bảo vệ đối với đê cấp IV, cấp V
+1|225.9|trên địa bàn tỉnh Phú Thọ
+1|267.0|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15 ngày 16
+1|287.0|tháng 6 năm 2025;
+1|310.0|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15 ngày
+1|330.0|19 tháng 02 năm 2025 được sửa đổi, bổ sung một số điều bởi Luật Ban hành văn
+1|350.0|bản quy phạm pháp luật số 87/2025/QH15 ngày 25 tháng 6 năm 2025;
+1|373.0|Căn cứ Luật Đê điều số 79/2006/QH11 ngày 29 tháng 11 năm 2006 được
+1|393.0|sửa đổi, bổ sung một số điều bởi Luật Phòng, chống thiên tai và Luật Đê điều số
+1|413.0|60/2020/QH14 ngày 17 tháng 6 năm 2020 và số 146/2025/QH15 ngày 11 tháng
+1|433.1|12 năm 2025;
+1|456.0|Căn cứ Nghị định số 113/2007/NĐ-CP ngày 28 tháng 06 năm 2007 của
+1|476.0|Chính phủ Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đê điều;
+1|499.1|Căn cứ Nghị định số 66/2021/NĐ-CP ngày 06 tháng 7 năm 2021 của Chính
+1|519.0|phủ Quy định chi tiết thi hành một số điều của Luật Phòng, chống thiên tai và Luật
+1|539.0|sửa đổi, bổ sung một số điều của Luật Phòng, chống thiên tai và Luật Đê điều;
+1|562.1|Căn cứ Nghị định số 53/2026/NĐ-CP ngày 05 tháng 02 năm 2026 của
+1|582.0|Chính phủ sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đê điều
+1|602.1|và phòng, chống thiên tai;
+1|625.1|Theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường tại Tờ trình số
+1|645.0|1392/TTr-SNN&MT ngày 20 tháng 10 năm 2026;
+1|668.1|Ủy ban nhân dân tỉnh ban hành Quyết định sửa đổi, bổ sung Phụ lục ban
+1|688.1|hành kèm theo Quyết định số 103/2025/QĐ-UBND ngày 20 tháng 11 năm 2025
+1|708.0|quy định về quản lý các tuyến đê và hành lang bảo vệ đối với đê cấp IV, cấp V
+1|728.1|trên địa bàn tỉnh Phú Thọ.
+2|61.6|Điều 1. Sửa đổi, bổ sung Phụ lục Tổng hợp các tuyến đê cấp IV, cấp V trên
+2|81.7|địa bàn tỉnh Phú Thọ ban hành kèm theo Quyết định số 103/2025/QĐ-UBND
+2|101.7|ngày 20 tháng 11 năm 2025 của UBND tỉnh Phú Thọ (chi tiết tại Phụ lục ban
+2|121.6|hành kèm theo Quyết định này).
+2|144.7|Điều 2. Điều khoản thi hành
+2|167.7|1. Quyết định này có hiệu lực kể từ ngày 01 tháng 12 năm 2026.
+2|190.6|2. Chánh Văn phòng Ủy ban nhân dân tỉnh; Thủ trưởng các sở, ban, ngành;
+2|210.7|Chủ tịch Ủy ban nhân dân các xã, phường và các tổ chức, cá nhân có liên quan
+2|230.7|chịu trách nhiệm thi hành Quyết định này./.
+2|273.6|TM. ỦY BAN NHÂN DÂN
+2|289.6|KT. CHỦ TỊCH
+2|305.8|PHÓ CHỦ TỊCH
+2|354.1|Đinh Công Sứ
+3|57.7|PHỤ LỤC
+3|72.7|Tổng hợp các tuyến đê cấp IV, cấp V trên địa bàn tỉnh Phú Thọ sửa đổi, bổ sung
+3|94.4|(Ban hành kèm theo Quyết định số 81/2026/QĐ-UBND)
+3|126.4|Theo Quyết định 103/2025/QĐ-UBND
+3|132.1|Nay sửa đổi, bổ sung thành
+3|137.9|ngày 20/11/2025
+3|143.9|STT Xã, phường Tuyến đê
+3|151.2|Chiều dài
+3|157.0|Lý trình Chiều dài (km) Cấp đê Lý trình Cấp đê
+3|162.6|(km)
+3|181.5|Tả Thao K0+000 - K16+500 16,5 IV
+3|199.1|1 Xã Đan Thượng Giữ nguyên
+3|204.8|Đê bối Liên Phương K0+000 - K2+300 2,3 V
+3|222.6|Tổng 18,8
+3|242.7|2 Xã Hạ Hòa Tả Thao K16+500- K21+600 5,1 IV Giữ nguyên
+3|267.5|Tả Thao K21+600- K30+900 9,3 IV
+3|285.0|3 Xã Vĩnh Chân Giữ nguyên
+3|289.7|Đê bối Vụ Cầu K0+000 - K2+000 2 V
+3|307.5|Tổng 11,3
+3|325.0|4 Xã Hoàng Cương Tả Thao K30+900-K39+900 9 IV Giữ nguyên
+3|346.6|5 Xã Chí Tiên Tả Thao K39+900-K46+500 6,6 IV K39+900-K46+300 6,4 Giữ nguyên
+3|365.9|Tả Thao K46+500-K57+700 11,2 IV K46+300-K57+700 11,4 Giữ nguyên
+3|381.8|6 Xã Liên Minh Đê bối Lương Lỗ K0+000 - K4+200 4,2 V Giữ nguyên
+3|400.3|Tổng 15,4 Tổng 15,6
+3|423.1|7 Phường Âu Cơ Tả Thao K57+700-K61+500 3,8 IV Giữ nguyên
+3|445.9|Hữu Thao K0+000-K9+200 9,2 IV K0+000-K13+450 13,45 Giữ nguyên
+3|467.4|Tả Ngòi Vần K0+000-K1+500 1,5 V Giữ nguyên
+3|474.0|8 Xã Hiền Lương
+3|488.4|Hữu Ngòi Vần K0+000 - K1+600 1,6 IV Giữ nguyên
+3|505.9|Tổng 12,3 Tổng 16,55
+3|525.7|9 Xã Văn Lang Hữu Thao K9+200 - K21+700 12,5 IV K13+450 - K21+700 8,25 Giữ nguyên
+4|59.9|Theo Quyết định 103/2025/QĐ-UBND
+4|65.7|Nay sửa đổi, bổ sung thành
+4|71.4|ngày 20/11/2025
+4|77.4|STT Xã, phường Tuyến đê
+4|84.6|Chiều dài
+4|90.4|Lý trình Chiều dài (km) Cấp đê Lý trình Cấp đê
+4|96.1|(km)
+4|110.1|Tả Ngòi Lao K0+000 - K2+300 2,3 IV Giữ nguyên
+4|129.1|Hữu Ngòi Lao K0+000 - K12+200 12,2 IV Giữ nguyên
+4|150.4|Tả Ngòi Giành K4+200 - K5+400 1,2 IV Giữ nguyên
+4|168.1|Tổng 28,2 Tổng 23,95
+4|185.8|Hữu Thao K21+700-K25+600 3,9 IV
+4|204.8|Tả Ngòi Giành K0+000 - K4+200 4,2 IV
+4|215.4|10 Xã Tiên Lương Giữ nguyên
+4|223.8|Hữu Ngòi Giành K0+000 - K9+000 9 IV
+4|245.2|Tổng 17,1
+4|266.3|Hữu Thao K25+600-K35+500 9,9 IV Giữ nguyên
+4|287.6|11 Xã Cẩm Khê Tả Ngòi Me - - - K0+000-K3+190 3,19 IV
+4|309.2|Tổng 9,9 Tổng 13,09
+4|329.0|Hữu Thao K35+500-K37+300 1,8 IV K35+500-K38+100 2,6 Giữ nguyên
+4|350.0|Tả Ngòi Me K0+000-K8+200 8,2 IV K3+190-K7+000 3,81 Giữ nguyên
+4|364.1|12 Xã Phú Khê
+4|374.7|Hữu Ngòi Me K0+000 - K9+500 9,5 IV K0+000 – K6+860 6,86 Giữ nguyên
+4|398.3|Tổng 19,5 Tổng 13,27
+4|419.6|Hữu Thao K37+300-K45+600 8,3 IV K38+100-K45+600 7,5 Giữ nguyên
+4|438.9|Tả Ngòi Me - - - K7+000-K8+200 1,2 IV
+4|445.7|13 Xã Hùng Việt
+4|458.0|Hữu Ngòi Me - - - K6+860 – K9+500 2,64 IV
+4|475.9|Tổng 8,3 Tổng 11,34
+4|495.7|Hữu Thao K45+600-K49+000 3,4 IV
+4|507.3|14 Xã Đồng Lương Giữ nguyên
+4|520.3|Tả Bứa K5+800- K8+300 2,5 IV
+5|59.9|Theo Quyết định 103/2025/QĐ-UBND
+5|65.7|Nay sửa đổi, bổ sung thành
+5|71.4|ngày 20/11/2025
+5|77.4|STT Xã, phường Tuyến đê
+5|84.6|Chiều dài
+5|90.4|Lý trình Chiều dài (km) Cấp đê Lý trình Cấp đê
+5|96.1|(km)
+5|112.9|Tổng 5,9
+5|134.3|K49+000-K51+300 2,3 IV Giữ nguyên
+5|144.6|Hữu Thao
+5|155.5|K66+600- K70+000 3,4 IV Giữ nguyên
+5|173.3|15 Xã Vạn Xuân
+5|176.7|Tả Bứa K3+200-K5+800 2,6 IV Giữ nguyên
+5|198.2|Hữu Bứa K4+100-K12+300 8,2 IV K4+200-K12+300 8,1 Giữ nguyên
+5|216.3|Tổng 16,5 Tổng 16,4
+5|233.6|Tả Bứa K0+000-K3+200 3,2 IV Giữ nguyên
+5|251.2|16 Xã Thọ Văn
+5|254.6|Hữu Bứa K0+000-K4+100 4,1 IV K0+000-K4+200 4,2 Giữ nguyên
+5|272.4|Tổng 7,3 Tổng 7,4
+5|289.9|17 Xã Hiền Quan Hữu Thao K51+300-K66+600 15,3 IV Giữ nguyên
+5|311.1|Hữu Thao K70+000-K78+000 8 IV Giữ nguyên
+5|334.5|Tả Đà K31+000- K33+000 2 IV K31+300- K33+000 1,7 Giữ nguyên
+5|343.3|18 Xã Tam Nông
+5|355.9|Đê bối Hồng Đà K0+000 - K3+700 3,7 V Giữ nguyên
+5|375.4|Tổng 13,7 Tổng 13,4
+5|396.3|Tả Lô K0+000- K12+700 12,7 IV Giữ nguyên
+5|414.2|Hữu Lô K8+120-K11+500 3,38 IV K8+120-K14+000 5,88 Giữ nguyên
+5|423.9|19 Xã Đoan Hùng
+5|434.9|Hữu Chảy K14+200-K14+700 0,5 IV Giữ nguyên
+5|455.1|Tổng 16,58 Tổng 19,08
+5|472.5|Hữu Lô K0+000 - K8+120 8,12 IV
+5|493.5|20 Xã Chí Đám Tả Chảy K0+000 - K18+100 18,1 IV Giữ nguyên
+5|516.2|Tổng 26,22
+6|59.9|Theo Quyết định 103/2025/QĐ-UBND
+6|65.7|Nay sửa đổi, bổ sung thành
+6|71.4|ngày 20/11/2025
+6|77.4|STT Xã, phường Tuyến đê
+6|84.6|Chiều dài
+6|90.4|Lý trình Chiều dài (km) Cấp đê Lý trình Cấp đê
+6|96.1|(km)
+6|112.7|Hữu Lô K11+500- K27+000 15,5 IV K14+000- K27+000 13,0 Giữ nguyên
+6|133.8|21 Xã Chân Mộng Tả Ngòi Rợm - - - K0+000 - K1+900 1,9 V
+6|155.5|Tổng 15,5 Tổng 14,9
+6|178.7|Hữu Lô K27+000- K34+000 7,0 IV Giữ nguyên
+6|203.6|Tả Ngòi Rợm K0+000 - K1+900 1,9 V - - -
+6|208.6|22 Xã Phú Mỹ
+6|226.0|Hữu Ngòi Rợm - - - K0+000 - K1+700 1,7 V
+6|244.4|Tổng 8,9 Tổng 8,7
+6|262.1|Hữu Lô K34+000-K42+000 8,0 IV Giữ nguyên
+6|283.1|23 Xã Dân Chủ Hữu Ngòi Rợm K0+000 - K1+700 1,7 V - - -
+6|304.6|Tổng 9,7 Tổng 8,0
+6|325.7|24 Xã Bình Phú Hữu Lô K42+000-K59+180 17,18 IV Giữ nguyên
+6|347.0|25 Phường Vân Phú Hữu Lô K59+180-K62+500 3,32 IV Giữ nguyên
+6|368.3|Tả Đà K0+000 - K10A 10,0 IV
+6|392.9|26 Xã Yên Sơn Hữu Ngòi Lạt K0+000 - K2+100 2,1 IV Giữ nguyên
+6|418.1|Tổng 12,1
+6|441.6|Tả Đà K0+000 - K15+800 15,8 IV
+6|460.4|27 Xã Tu Vũ Tả Ngòi Lạt K0+000 - K2+000 2,0 IV Giữ nguyên
+6|481.8|Tổng 17,8
+6|505.3|28 Xã Thanh Thủy Tả Đà K15+800-K23+500 7,7 IV Giữ nguyên
+7|59.9|Theo Quyết định 103/2025/QĐ-UBND
+7|65.7|Nay sửa đổi, bổ sung thành
+7|71.4|ngày 20/11/2025
+7|77.4|STT Xã, phường Tuyến đê
+7|84.6|Chiều dài
+7|90.4|Lý trình Chiều dài (km) Cấp đê Lý trình Cấp đê
+7|96.1|(km)
+7|114.9|29 Xã Đào Xá Tả Đà K23+500-K31+000 7,5 IV K23+500-K31+300 7,8 Giữ nguyên
+7|137.4|30 Xã Tây Cốc Hữu Chảy K0+000 - K14+200 14,2 IV Giữ nguyên
+7|154.2|Đê bao Đông Nam Việt
+7|159.9|K0+000 - K3+00 3 V
+7|165.6|Trì
+7|173.3|Phường Thanh
+7|179.1|31 Giữ nguyên
+7|184.8|Miếu Đê bối Bạch Hạc K0+000 - K4+800 4,8 V
+7|204.3|Tổng 7,8
+7|224.2|32 Xã Xuân Lũng Đê bối Xuân Huy K0+000 - K1+300 1,3 V Giữ nguyên
+7|244.5|Đê bối Vĩnh Lại-Bản
+7|250.2|33 Xã Bản Nguyên K0+000 - K4+800 4,8 V Giữ nguyên
+7|256.0|Nguyên
+7|270.5|Phường Nông
+7|276.3|34 Đê bối Thụy Vân K0+000 - K1+300 1,3 V Giữ nguyên
+7|282.0|Trang
+7|302.2|35 Xã Xuân Lãng Cà Lồ - Bình Xuyên K0+000 - K2+945 2,945 IV Giữ nguyên
+7|326.8|36 Phường Xuân Hòa Cà Lồ - Nam Viêm K0+000 - K8+350 8,35 IV K0+000 - K3+260 3,26 Giữ nguyên
+7|348.7|Cà Lồ - Nam Viêm - - - K3+260 - K8+350 5,09 IV
+7|366.2|Cà Lồ - Phúc Yên K0+000 - K5+490 5,49 IV Giữ nguyên
+7|377.0|37 Phường Phúc Yên
+7|386.3|Cà Lồ - Tiền Châu K0+000 - K5+450 5,45 IV Giữ nguyên
+7|407.7|Tổng 10,94 Tổng 16,03
+7|426.3|38 Xã Hải Lựu Bối Đôn Nhân K0+000 - K4+423 4,423 V Giữ nguyên
+7|450.1|39 Xã Vĩnh Thành Bối Vĩnh Tường - Yên Lạc K0+000 - K6+500 6,5 V K0+000 - K4+500 4,5 Giữ nguyên
+7|476.1|40 Xã Vĩnh Phú Bối Vĩnh Tường - Yên Lạc K6+500 - K16+500 10 V K4+500 - K16+500 12 Giữ nguyên
+7|502.0|41 Xã Liên Châu Bối Vĩnh Tường - Yên Lạc K16+500-K23+300 6,8 V K16+500-K23+100 6,6 Giữ nguyên
+8|59.9|Theo Quyết định 103/2025/QĐ-UBND
+8|65.7|Nay sửa đổi, bổ sung thành
+8|71.4|ngày 20/11/2025
+8|77.4|STT Xã, phường Tuyến đê
+8|84.6|Chiều dài
+8|90.4|Lý trình Chiều dài (km) Cấp đê Lý trình Cấp đê
+8|96.1|(km)
+8|114.9|42 Xã Nguyệt Đức Bối Vĩnh Tường - Yên Lạc K23+300-K26+835 3,535 V K23+100-K26+835 3,735 Giữ nguyên
+8|138.6|43 Xã Thịnh Minh Phú Cường K0+000 - K19+230 19,23 IV Giữ nguyên
+8|159.7|44 Phường Hòa Bình Trung Minh K0+000 - K4+500 4,5 IV Giữ nguyên
+8|180.9|Thanh Lương K0+000 - K4+845 4,845 IV Giữ nguyên Giữ nguyên V
+8|202.2|45 Xã Cao Dương Xuân Dương K0+000 - K4+155 1,115 IV K0+000 - K1+155 1,155 V
+8|223.8|Tổng 5,96 Tổng 6
+8|245.0|46 Xã Yên Trị Yên Trị K0+000 - K0+221 3,179 IV K0+000 - K3+179 Giữ nguyên V

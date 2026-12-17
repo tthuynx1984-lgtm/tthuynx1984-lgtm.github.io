@@ -1,0 +1,456 @@
+1|58.1|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|73.0|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|111.1|Số: /2025/QĐ-UBND Phú Thọ, ngày tháng năm 2025
+1|161.2|QUYẾT ĐỊNH
+1|177.3|Ban hành Quy định một số nội dung về bảo vệ môi trường
+1|193.4|trên địa bàn tỉnh Phú Thọ
+1|243.7|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|265.7|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15 được
+1|281.8|sửa đổi, bổ sung bởi Luật số 87/2025/QH15;
+1|303.9|Căn cứ Luật Bảo vệ môi trường số 72/2020/QH14;
+1|326.0|Căn cứ Nghị định số 08/2022/NĐ-CP ngày 10 tháng 01 năm 2022 của
+1|342.1|Chính phủ quy định chi tiết một số điều của Luật Bảo vệ môi trường được sửa
+1|358.3|đổi, bổ sung một số điều bởi Nghị định số 05/2025/NĐ-CP ngày 06 tháng 01 năm
+1|374.4|2025 của Chính phủ;
+1|396.4|Căn cứ Nghị định số 78/2025/NĐ-CP ngày 01 tháng 4 năm 2025 của Chính
+1|412.5|phủ Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành
+1|428.6|Luật ban hành văn bản quy phạm pháp luật được sửa đổi, bổ sung một số điều
+1|444.7|bởi Nghị định số 187/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ;
+1|466.9|Theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường;
+1|489.0|Ủy ban nhân dân ban hành Quyết định Quy định một số nội dung về bảo
+1|505.1|vệ môi trường trên địa bàn tỉnh Phú Thọ.
+1|527.1|Điều 1. Ban hành kèm theo Quyết định này Quy định một số nội dung về
+1|543.2|bảo vệ môi trường trên địa bàn tỉnh Phú Thọ.
+1|565.3|Điều 2. Điều khoản thi hành.
+1|587.5|1. Quyết định này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2026.
+1|609.6|2. Các Quyết định sau đây hết hiệu lực kể từ ngày Quyết định này có hiệu
+1|625.7|lực thi hành:
+1|647.8|a) Quyết định số 38/2022/QĐ-UBND ngày 15 tháng 11 năm 2022 của Ủy
+1|663.9|ban nhân dân tỉnh Vĩnh Phúc về ban hành một số quy định về bảo vệ môi trường
+1|679.9|trên địa bàn tỉnh Vĩnh Phúc;
+1|702.0|b) Quyết định số 04/2025/QĐ-UBND ngày 15 tháng 01 năm 2025 của Ủy
+1|718.2|ban nhân dân tỉnh Hoà Bình về việc Quy định về tuyến đường, thời gian vận
+1|734.3|chuyển chất thải rắn sinh hoạt chất thải rắn công nghiệp thông thường phải xử lý
+1|750.4|và chất thải nguy hại trên địa bàn tỉnh Hoà Bình;
+2|52.6|c) Quyết định số 06/2025/QĐ-UBND ngày 15 tháng 01 năm 2025 của Ủy ban
+2|68.7|nhân dân tỉnh Hoà Bình về việc Quy định khu vực, địa điểm đổ thải đối với vật chất
+2|84.8|nạo vét từ hệ thống giao thông đường thủy nội địa trên địa bàn tỉnh Hòa Bình;
+2|107.0|3. Chánh Văn phòng Ủy ban nhân dân tỉnh; Thủ trưởng các sở, ban,
+2|123.1|ngành, đoàn thể tỉnh; Chủ tịch Ủy ban nhân dân các xã, phường; Thủ trưởng
+2|139.1|các cơ quan, đơn vị, tổ chức và các cá nhân có liên quan chịu trách nhiệm thi
+2|155.2|hành Quyết định này./.
+2|189.1|Nơi nhận: TM. ỦY BAN NHÂN DÂN
+2|202.4|- Văn phòng Chính phủ; KT. CHỦ TỊCH
+2|215.2|- Website Chính phủ;
+2|221.5|PHÓ CHỦ TỊCH
+2|227.8|- Vụ Pháp chế (Bộ NNMT);
+2|240.4|- Cục Kiểm tra văn bản và Quản lý xử lý
+2|253.1|vi phạm hành chính (Bộ Tư pháp);
+2|265.7|- TTTU, TT HĐND tỉnh;
+2|278.4|- Đoàn ĐBQH tỉnh;
+2|291.0|- Ủy ban MTTQ Việt Nam tỉnh Phú Thọ;
+2|303.6|- Chủ tịch, các PCT UBND tỉnh;
+2|316.4|- Các sở, ban, ngành, đoàn thể; Phan Trọng Tấn
+2|329.0|- CVP, các PCVP UBND tỉnh;
+2|341.7|- UBND xã, phường;
+2|354.3|- Báo và Phát thanh, truyền hình Phú Thọ;
+2|366.9|- Trung tâm TTCB (Cổng TTĐT tỉnh) đăng tải;
+2|379.6|- CV NCTH;
+2|392.2|- Lưu: VT, NN2 .
+2|396.4|(ĐDH)
+3|58.8|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+3|73.8|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+3|107.3|QUY ĐỊNH
+3|123.5|Một số nội dung về bảo vệ môi trường trên địa bàn tỉnh Phú Thọ
+3|139.4|(Kèm theo Quyết định số: /2025/QĐ-UBND)
+3|171.8|Chương I
+3|187.9|QUY ĐỊNH CHUNG
+3|209.9|Điều 1. Phạm vi điều chỉnh
+3|231.9|1. Quy định chi tiết thi hành điểm c khoản 5 Điều 51; điểm b khoản 6 Điều
+3|248.0|52; khoản 6 Điều 53; khoản 6 Điều 62; khoản 6 Điều 65; khoản 4 Điều 77; điểm
+3|264.1|c khoản 5 Điều 81 và khoản 3 Điều 83 của Luật Bảo vệ môi trường.
+3|286.2|2. Quy định chi tiết thi hành khoản 4 Điều 64 của Nghị định số
+3|302.2|08/2022/NĐ-CP ngày 10 tháng 01 năm 2022 của Chính phủ quy định chi tiết một
+3|318.3|số điều của Luật Bảo vệ môi trường (sau đây gọi tắt là Nghị định số 08/2022/NĐ-
+3|334.5|CP).
+3|356.6|3. Việc quy định chi tiết các điều, khoản, điểm quy định tại khoản 1 và
+3|372.7|khoản 2 Điều này, bao gồm các nội dung cụ thể như sau:
+3|394.8|a) Khuyến khích tổ chức thực hiện xã hội hóa đầu tư xây dựng, kinh doanh
+3|410.8|và vận hành công trình hạ tầng bảo vệ môi trường tại các khu sản xuất, kinh doanh,
+3|426.9|dịch vụ tập trung, cụm công nghiệp;
+3|449.0|b) Lộ trình thực hiện đối với cơ sở đang hoạt động trên địa bàn tỉnh không
+3|465.2|đáp ứng khoảng cách an toàn về môi trường;
+3|487.3|c) Quy định khu vực, địa điểm đổ thải, nhận chìm đối với vật chất nạo vét
+3|503.4|từ hệ thống giao thông đường thủy nội địa;
+3|525.5|d) Quy định thời gian vận chuyển chất thải rắn công nghiệp thông thường
+3|541.5|và chất thải nguy hại, chất thải rắn sinh hoạt;
+3|563.6|đ) Quy định về thu gom, vận chuyển và xử lý chất thải rắn y tế nguy hại;
+3|585.8|e) Quy định về quản lý chất thải nhựa.
+3|607.9|4. Những nội dung không quy định trong Quy định này thì thực hiện theo
+3|624.0|quy định của pháp luật hiện hành có liên quan. Trường hợp các văn bản quy phạm
+3|640.1|pháp luật dẫn chiếu tại quy định này được sửa đổi, bổ sung, thay thế thì thực hiện
+3|656.3|theo quy định tương ứng tại văn bản sửa đổi, bổ sung, thay thế đó.
+3|678.6|Điều 2. Đối tượng áp dụng
+3|700.5|Quy định này áp dụng đối với các cơ quan, tổ chức, hộ gia đình, cộng đồng
+3|716.5|dân cư và cá nhân (sau đây gọi tắt là tổ chức, cá nhân) hoạt động trên địa bàn tỉnh
+3|732.6|Phú Thọ có liên quan đến các nội dung bảo vệ môi trường được quy định tại Điều
+3|748.7|1 Quy định này.
+4|52.8|Chương II
+4|68.9|MỘT SỐ QUY ĐỊNH CỤ THỂ
+4|97.0|Điều 3. Khuyến khích, ưu đãi, hỗ trợ tổ chức thực hiện xã hội hóa đầu
+4|113.2|tư xây dựng, kinh doanh và vận hành công trình hạ tầng bảo vệ môi trường
+4|129.3|tại các khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp
+4|151.1|1. Chủ đầu tư Dự án thuộc ngành, nghề thu gom, xử lý nước thải theo quy
+4|167.2|định tại điểm c khoản 1 Phụ lục XXX ban hành kèm theo Nghị định số
+4|183.3|08/2022/NĐ-CP được hưởng ưu đãi, hỗ trợ đầu tư xây dựng, kinh doanh và vận
+4|199.4|hành công trình hạ tầng bảo vệ môi trường.
+4|221.6|2. Đối tượng quy định tại khoản 1 Điều này được hưởng các ưu đãi, hỗ trợ
+4|237.7|về đất đai, vốn đầu tư, thuế, phí và lệ phí gồm:
+4|259.7|a) Hỗ trợ về đất đai theo quy định tại khoản 1 Điều 132 Nghị định số
+4|275.8|08/2022/NĐ-CP quy định chi tiết thi hành một số điều của Luật Bảo vệ môi
+4|291.9|trường, cụ thể như sau: Nhà nước ưu tiên bố trí quỹ đất gắn với các công trình,
+4|308.0|hạng mục công trình hạ tầng kỹ thuật (đường giao thông, điện, cấp thoát nước,
+4|324.1|thông tin liên lạc, năng lượng) sẵn có ngoài phạm vi dự án nối với hệ thống hạ
+4|340.3|tầng kỹ thuật chung của khu vực không thông qua hình thức đấu giá quyền sử
+4|356.4|dụng đất. Trường hợp nhà nước không bố trí được quỹ đất gắn với các công trình,
+4|372.4|hạng mục công trình hạ tầng kỹ thuật sẵn có ngoài phạm vi dự án nối với hệ thống
+4|388.5|hạ tầng kỹ thuật chung của khu vực, chủ đầu tư dự án được hưởng chính sách như
+4|404.6|hỗ trợ đầu tư xây dựng kết cấu hạ tầng theo quy định của pháp luật về đầu tư;
+4|426.7|b) Ưu đãi từ Quỹ bảo vệ môi trường theo quy định tại điểm b khoản 1 Điều
+4|442.9|133 Nghị định số 08/2022/NĐ-CP, cụ thể như sau: Vay vốn với lãi suất ưu đãi tối
+4|459.0|đa không quá 50% mức lãi suất tín dụng đầu tư của nhà nước do cơ quan có thẩm
+4|475.1|quyền công bố tại thời điểm cho vay, tổng mức vay vốn không quá 70% tổng mức
+4|491.1|đầu tư xây dựng công trình; được ưu tiên hỗ trợ sau đầu tư từ nguồn chênh lệch
+4|507.2|thu chi hàng năm;
+4|529.3|c) Ưu đãi về thuế, phí và lệ phí theo quy định tại Điều 134 Nghị định
+4|545.5|số 08/2022/NĐ-CP được sửa đổi, bổ sung tại khoản 49 Điều 1 Nghị định số
+4|561.6|05/2025/NĐ-CP ngày 06 tháng 01 năm 2025 của Chính phủ.
+4|583.9|Điều 4. Lộ trình thực hiện đối với cơ sở đang hoạt động trên địa bàn
+4|600.0|tỉnh không đáp ứng khoảng cách an toàn về môi trường
+4|621.8|1. Cơ sở sản xuất, kinh doanh, dịch vụ và kho tàng quy định tại khoản 2
+4|637.9|Điều 53 Luật Bảo vệ môi trường đã đi vào hoạt động trước ngày 12 tháng 8 năm
+4|654.0|2025 không đảm bảo về khoảng cách an toàn về môi trường đối với khu dân cư
+4|670.2|theo QCVN 01:2021/BXD - Quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng
+4|686.3|của Bộ trưởng Bộ Xây dựng (sau đây gọi tắt là QCVN 01:2021/BXD) và QCVN
+4|702.4|01:2025/BTNMT - Quy chuẩn kỹ thuật quốc gia về khoảng cách an toàn về môi
+4|718.5|trường đối với khu dân cư của cơ sở sản xuất, kinh doanh, dịch vụ và kho tàng có
+4|734.5|nguy cơ phát tán bụi, mùi khó chịu, tiếng ồn tác động xấu đến sức khỏe con người
+4|750.6|(sau đây gọi tắt là QCVN 01:2025/BTNMT) thực hiện theo một trong các phương
+4|766.8|án như sau:
+5|52.6|a) Di dời đến vùng khác đảm bảo khoảng cách an toàn về môi trường đối
+5|68.7|với khu dân cư theo QCVN 01:2025/BTNMT;
+5|89.7|b) Chấm dứt hoạt động;
+5|110.8|c) Chuyển đổi sang ngành nghề không thuộc đối tượng quy định tại khoản
+5|127.0|2 Điều 53 Luật Bảo vệ môi trường.
+5|148.0|2. Cơ sở sản xuất, kinh doanh, dịch vụ thuộc Danh mục loại hình sản xuất,
+5|164.2|kinh doanh, dịch vụ có nguy cơ gây ô nhiễm môi trường tại Phụ lục II Nghị định
+5|180.3|số 08/2022/NĐ-CP được sửa đổi bổ sung bởi Nghị định 05/2025/NĐ-CP ngày 06
+5|196.4|tháng 01 năm 2025 của Chính phủ quy định tại khoản 1 Điều này thực hiện xong
+5|212.6|trước ngày 31 tháng 12 năm 2030.
+5|233.6|3. Cơ sở sản xuất, kinh doanh, dịch vụ không thuộc Danh mục loại hình
+5|249.8|sản xuất, kinh doanh, dịch vụ có nguy cơ gây ô nhiễm môi trường tại Phụ lục II
+5|265.9|Nghị định số 08/2022/NĐ-CP được sửa đổi bổ sung bởi Nghị định 05/2025/NĐ-
+5|282.0|CP ngày 06 tháng 01 năm 2025 của Chính phủ quy định tại khoản 1 Điều này thực
+5|298.0|hiện xong trước ngày 31 tháng 12 năm 2035.
+5|319.0|4. Trong quá trình thực hiện lộ trình theo quy định tại khoản 2 và khoản 3
+5|335.2|Điều này, chủ cơ sở sản xuất, kinh doanh, dịch vụ và kho tàng đang hoạt động
+5|351.3|vẫn phải thực hiện các biện pháp bảo vệ môi trường, thu gom, xử lý chất thải theo
+5|367.4|quy định về quản lý chất thải và các yêu cầu khác được quy định trong giấy phép
+5|383.5|môi trường và giấy phép môi trường thành phần đã được cơ quan nhà nước cấp.
+5|404.8|Điều 5. Quy định khu vực, địa điểm đổ thải, nhận chìm đối với vật chất
+5|420.9|nạo vét từ hệ thống giao thông đường thủy nội địa
+5|441.8|1. Quy định điều kiện kỹ thuật xác định khu vực, địa điểm đổ thải, nhận
+5|457.9|chìm như sau:
+5|479.0|a) Khu vực, địa điểm đổ thải, nhận chìm có quy mô đáp ứng duy trì hoạt
+5|495.1|động ổn định, an toàn, tuân thủ các quy định của luật pháp có liên quan, không
+5|511.3|tạo ra các xung đột về lợi ích và môi trường;
+5|532.3|b) Khu vực, địa điểm đổ thải phải phù hợp với quy hoạch, kế hoạch sử dụng
+5|548.5|đất và các quy hoạch khác có liên quan của Trung ương và địa phương; được xem
+5|564.6|xét trên cơ sở các điều kiện về địa chất, thủy văn, không làm cản trở dòng chảy
+5|580.7|và thoát lũ, không nằm ở vị trí đầu nguồn nước, đảm bảo tuân thủ các quy định
+5|596.7|của pháp luật về thủy lợi, đê điều, phòng chống thiên tai, bảo vệ môi trường và
+5|612.8|quy định về vùng bảo hộ vệ sinh khu vực lấy nước sinh hoạt đối với các công trình
+5|628.9|khai thác, sử dụng tài nguyên nước đã được cấp phép trên địa bàn tỉnh.
+5|649.9|2. Quy định về khu vực, địa điểm tiếp nhận chất nạo vét được thực hiện
+5|666.1|theo Điều 7 Nghị định số 57/2024/NĐ-CP ngày 20 tháng 5 năm 2024 của Chính
+5|682.2|phủ về quản lý hoạt động nạo vét trong vùng nước cảng biển và vùng nước đường
+5|698.4|thủy nội địa.
+5|719.7|Điều 6. Quy định thời gian vận chuyển chất thải rắn công nghiệp thông
+5|735.8|thường và chất thải nguy hại, chất thải rắn sinh hoạt
+5|756.6|1. Đối với đường trong đô thị: Thời gian hoạt động từ 9 giờ đến 16 giờ và
+5|772.8|từ 20 giờ đến 6 giờ sáng hôm sau.
+6|52.6|2. Đối với đường ngoài đô thị: Không giới hạn thời gian vận chuyển.
+6|73.8|Điều 7. Quy định về thu gom, vận chuyển và xử lý chất thải rắn y tế
+6|90.1|nguy hại
+6|110.8|1. Công tác thu gom, vận chuyển chất thải rắn y tế nguy hại.
+6|131.9|a) Các cơ sở y tế hợp đồng với cơ sở thực hiện dịch vụ xử lý chất thải nguy
+6|148.1|hại có Giấy phép môi trường, Giấy phép xử lý chất thải nguy hại được cơ quan
+6|164.2|nhà nước có thẩm quyền cấp để thu gom, vận chuyển;
+6|185.2|b) Các cơ sở y tế tự vận chuyển chất thải rắn y tế nguy hại của mình hoặc
+6|201.4|hợp đồng với Bệnh viện, Trung tâm Y tế (mô hình cụm) trong phạm vi xã, phường
+6|217.5|khu vực lân cận để vận chuyển về lưu giữ, xử lý theo quy định;
+6|238.5|c) Việc chuyển giao chất thải rắn y tế nguy hại theo mô hình cụm phải được
+6|254.7|ghi vào sổ giao nhận chất thải y tế nguy hại theo mẫu quy định tại Phụ lục số 06
+6|270.8|của Thông tư số 20/2021/TT-BYT và lập chứng từ chất thải nguy hại theo mẫu số
+6|287.0|04 Phụ lục III ban hành kèm theo Thông tư số 02/2022/TT-BTNMT;
+6|308.0|d) Thiết bị, phương tiện vận chuyển chất thải rắn y tế nguy hại của chủ
+6|324.1|nguồn thải, Bệnh viện tuyến tỉnh, Trung tâm Y tế phải đáp ứng quy định tại Điều
+6|340.3|42 Thông tư số 02/2022/TT-BTNMT.
+6|361.3|2. Xử lý chất thải rắn y tế nguy hại
+6|382.4|a) Cơ sở y tế ký hợp đồng với cơ sở thực hiện dịch vụ xử lý chất thải nguy
+6|398.5|hại để chuyển giao, vận chuyển, xử lý chất thải rắn y tế nguy hại;
+6|419.6|b) Cơ sở y tế ký hợp đồng với Bệnh viện tuyến tỉnh, Trung tâm Y tế để
+6|435.7|chuyển giao, vận chuyển, xử lý chất thải y tế nguy hại cho cụm (phạm vi địa bàn
+6|451.9|xã, phường lân cận);
+6|472.9|c) Cơ sở y tế có công trình xử lý chất thải y tế nguy hại được tự xử lý chất
+6|489.1|thải y tế nguy hại và được xử lý chất thải y tế nguy hại cho các cơ sở y tế trong
+6|505.2|phạm vi địa bàn các xã, phường lân cận khi công trình xử lý chất thải y tế nguy
+6|521.3|hại còn dư công suất và tình trạng thiết bị, công trình xử lý chất thải y tế nguy hại
+6|537.3|còn tốt, vận hành ổn định, đáp ứng yêu cầu về bảo vệ môi trường và có giấy phép
+6|553.4|môi trường theo quy định;
+6|574.4|d) Bệnh viện tuyến tỉnh, Trung tâm Y tế có công trình, thiết bị xử lý chất
+6|590.6|thải y tế nguy hại tham gia xử lý cho cơ sở y tế lân cận phải xây dựng kế hoạch
+6|606.7|thu gom, vận chuyển, xử lý chất thải y tế nguy hại trong hồ sơ, báo cáo đề xuất
+6|622.8|cấp giấy phép môi trường (gồm: Địa điểm, mô hình xử lý chất thải y tế nguy hại;
+6|639.0|Phạm vi, phương thức thu gom, vận chuyển chất thải y tế nguy hại; Thông tin về
+6|655.1|tổ chức, cá nhân tham gia thực hiện việc thu gom, vận chuyển và xử lý chất thải
+6|671.2|y tế nguy hại).
+6|692.4|Điều 8. Quy định về quản lý chất thải nhựa
+6|713.3|1. Khuyến khích việc tái sử dụng, tái chế chất thải nhựa phục vụ hoạt động
+6|729.5|sản xuất hàng hóa, vật liệu xây dựng, công trình giao thông; khuyến khích nghiên
+6|745.6|cứu, hạn chế việc sử dụng nước uống đóng chai sử dụng một lần, bao bì nhựa khó
+6|761.6|phân hủy sinh học và sản phẩm nhựa sử dụng một lần.
+7|52.6|2. Tổ chức, cá nhân sản xuất có sử dụng nhựa PE, PP trong các bao bì quy
+7|68.7|định tại các điểm d, đ và e khoản 2 Điều 77 Nghị định số 08/2022/NĐ-CP, được
+7|84.8|sửa đổi, bổ sung tại Nghị định số 05/2025/NĐ-CP, phải sử dụng tối thiểu 20%
+7|101.0|nhựa tái chế trong các bao bì nêu trên kể từ ngày 01 tháng 01 năm 2028; phải sử
+7|117.1|dụng tối thiểu 30% nhựa tái chế trong các bao bì nêu trên kể từ ngày 01 tháng 01
+7|133.1|năm 2030.
+7|154.1|3. Giảm phát thải nhựa trong hoạt động kinh doanh, dịch vụ
+7|175.3|a) Tổ chức, cá nhân không lưu hành và sử dụng sản phẩm nhựa sử dụng
+7|191.5|một lần (trừ sản phẩm được chứng nhận nhãn sinh thái Việt Nam), bao bì nhựa
+7|207.5|khó phân hủy sinh học (gồm túi ni-lông khó phân hủy sinh học, hộp nhựa xốp
+7|223.6|đóng gói hoặc chứa đựng thực phẩm) và sản phẩm, hàng hóa chứa vi nhựa tại các
+7|239.7|trung tâm thương mại, siêu thị, khách sạn, khu du lịch (trừ các sản phẩm, hàng
+7|255.8|hóa đóng gói sẵn bằng bao bì nhựa khó phân hủy của nhà sản xuất) theo lộ trình
+7|272.0|quy định tại khoản 4 Điều 64 Nghị định số 08/2022/NĐ-CP;
+7|293.0|b) Chợ, cửa hàng tiện lợi không cung cấp miễn phí túi ni-lông khó phân
+7|309.1|hủy sinh học kể từ ngày 01 tháng 07 năm 2026; tổ chức, cá nhân bán hàng trực
+7|325.3|tuyến có trách nhiệm giảm thiểu sử dụng bao bì nhựa, vật liệu chống sốc bằng
+7|341.4|nhựa hoặc thu hồi các bao bì nhựa, vật liệu chống sốc không để thất thoát ra môi
+7|357.4|trường;
+7|378.4|c) Chợ, cửa hàng tiện lợi không lưu hành và sử dụng sản phẩm nhựa sử
+7|394.6|dụng một lần, bao bì nhựa khó phân hủy sinh học (gồm túi ni-lông khó phân hủy
+7|410.7|sinh học, hộp nhựa xốp đóng gói, chứa đựng thực phẩm), trừ sản phẩm, hàng hóa
+7|426.8|có bao bì nhựa khó phân hủy sinh học kể từ ngày 01 tháng 07 năm 2028.
+7|447.8|4. Giảm phát thải nhựa trong hoạt động sinh hoạt
+7|468.9|a) Các cơ quan, đơn vị nhà nước ở địa phương không sử dụng sản phẩm
+7|485.1|nhựa sử dụng một lần (trừ sản phẩm được chứng nhận Nhãn sinh thái Việt Nam),
+7|501.2|bao bì nhựa khó phân hủy sinh học (gồm túi ni-lông khó phân hủy sinh học, hộp
+7|517.3|nhựa xốp đóng gói, chứa đựng thực phẩm);
+7|538.4|b) Tổ chức, cá nhân không sử dụng bao bì nhựa khó phân hủy sinh học
+7|554.5|(gồm túi ni-lông khó phân hủy sinh học, hộp nhựa xốp đóng gói, chứa đựng thực
+7|570.6|phẩm) để chứa đựng, tiếp xúc trực tiếp với thực phẩm, trừ sản phẩm, hàng hóa có
+7|586.8|bao bì nhựa khó phân hủy sinh học kể từ ngày 01 tháng 01 năm 2028.
+7|608.0|Chương III
+7|624.2|TỔ CHỨC THỰC HIỆN
+7|646.3|Điều 9. Trách nhiệm của các sở, ban, ngành
+7|668.2|1. Sở Nông nghiệp và Môi trường
+7|690.3|a) Chủ trì phối hợp với các cơ quan liên quan tổ chức tuyên truyền, phổ
+7|706.3|biến Luật Bảo vệ môi trường, các văn bản hướng dẫn và quy định này; tổ chức
+7|722.4|tập huấn, bồi dưỡng nâng cao nhận thức cộng đồng về bảo vệ môi trường;
+7|744.6|b) Tổ chức kiểm tra việc chấp hành các quy định pháp luật về bảo vệ môi
+7|760.7|trường của tổ chức, cá nhân liên quan theo kế hoạch và theo chỉ đạo của cấp có
+8|52.6|thẩm quyền; kiến nghị, đề xuất của các cơ quan, đơn vị khác; giải quyết kiến nghị
+8|68.7|phản ánh về bảo vệ môi trường trên địa bàn tỉnh theo thẩm quyền;
+8|90.8|c) Phối hợp với Uỷ ban nhân dân các xã, phường rà soát khu vực, điểm đổ
+8|107.0|thải, nhận chìm đối với vật chất nạo vét từ hệ thống giao thông đường thủy nội
+8|123.1|địa trên địa bàn tỉnh;
+8|145.1|d) Chủ trì theo dõi việc triển khai quy định này, phối hợp với các cơ quan
+8|161.2|liên quan tổng hợp, đánh giá kết quả thực hiện, báo cáo Bộ Nông nghiệp và Môi
+8|177.3|trường và Ủy ban nhân dân tỉnh.
+8|199.4|2. Sở Xây dựng
+8|221.6|a) Hướng dẫn, kiểm tra và tổ chức thực hiện các quy định về lập, thẩm định,
+8|237.7|phê duyệt quy hoạch đô thị và nông thôn, thiết kế đô thị theo quy định; hướng
+8|253.7|dẫn, kiểm tra việc thực hiện các tiêu chuẩn, quy chuẩn kỹ thuật quốc gia về quy
+8|269.8|hoạch đô thị và nông thôn;
+8|291.9|b) Chủ trì phối hợp với Sở Nông nghiệp và Môi trường và các đơn vị xây
+8|308.0|dựng xây dựng hệ thống thu gom, xử lý nước thải đô thị, khu dân cư tập trung trên
+8|324.1|địa bàn tỉnh; hướng dẫn, kiểm tra việc thực hiện các quy định trong hoạt động đầu
+8|340.3|tư xây dựng các công trình bảo vệ môi trường theo quy định của pháp luật về xây
+8|356.4|dựng;
+8|378.4|c) Chủ trì, phối hợp với Sở Nông nghiệp và Môi trường, Ủy ban nhân dân
+8|394.5|các xã, phường kiểm tra công tác thu gom, xử lý, vận chuyển vật chất nạo vét từ
+8|410.6|vùng nước đường thủy nội địa của tỉnh.
+8|432.7|3. Sở Tài chính
+8|454.9|a) Căn cứ khả năng cân đối ngân sách, chủ trì, phối hợp với các cơ quan,
+8|471.0|đơn vị có liên quan tham mưu cấp có thẩm quyền bố trí nguồn kinh phí (nguồn
+8|487.1|vốn sự nghiệp, nguồn vốn đầu tư) cho các hoạt động bảo vệ môi trường trên địa
+8|503.1|bàn tỉnh theo quy định của Luật Ngân sách nhà nước, Luật Đầu tư công và các
+8|519.2|quy định hiện hành;
+8|541.3|b) Chủ trì, phối hợp với các cơ quan liên quan thẩm định và trình Ủy ban
+8|557.5|nhân dân tỉnh xem xét chấp thuận chủ trương đầu tư và chấp thuận nhà đầu tư đối
+8|573.6|với các dự án đầu tư mới hoặc mở rộng trong lĩnh vực môi trường thuộc phạm vi
+8|589.7|ngoài khu công nghiệp theo quy định pháp luật về đầu tư; hướng dẫn trình tự, thủ
+8|605.7|tục đầu tư, mở rộng đầu tư đối với các dự án đầu tư trong lĩnh vực môi trường
+8|621.8|thuộc phạm vi ngoài khu công nghiệp;
+8|643.9|c) Chủ trì tham mưu Ủy ban nhân dân tỉnh về thẩm định nguồn vốn, khả
+8|660.0|năng cân đối vốn đối với các dự án đầu tư từ nguồn ngân sách nhà nước và các
+8|676.2|nguồn vốn hợp pháp khác nhằm phục vụ phát triển cơ sở hạ tầng trong lĩnh vực
+8|692.3|bảo vệ môi trường, thu gom và xử lý chất thải; tổng hợp, báo cáo Ủy ban nhân
+8|708.4|dân tỉnh làm cơ sở để cấp có thẩm quyền xem xét, quyết định chủ trương đầu tư
+8|724.5|theo quy định của pháp luật;
+8|746.5|d) Tăng cường công tác kiểm tra, giám sát quản lý sử dụng kinh phí sự
+8|762.6|nghiệp môi trường;
+9|52.6|đ) Hướng dẫn tổ chức đấu thầu tập trung để lựa chọn các đơn vị cung cấp
+9|68.7|dịch vụ thu gom, vận chuyển và xử lý chất thải rắn sinh hoạt trên địa bàn tỉnh.
+9|90.8|4. Ban Quản lý các khu công nghiệp
+9|113.0|a) Chỉ đạo, đôn đốc và tổ chức kiểm tra, giám sát các chủ đầu tư, kinh doanh
+9|129.1|hạ tầng khu công nghiệp, các doanh nghiệp sản xuất kinh doanh tại các khu công
+9|145.1|nghiệp trong công tác phân loại, thu gom, vận chuyển, xử lý rác thải của các doanh
+9|161.2|nghiệp, đầu tư hoàn chỉnh hạ tầng bảo vệ môi trường, thu gom và xử lý nước thải
+9|177.3|của các khu công nghiệp trên địa bàn tỉnh;
+9|199.4|b) Tăng cường công tác kiểm tra, giám sát chấp hành pháp luật về bảo vệ
+9|215.6|môi trường, thu gom và xử lý chất thải của các chủ đầu tư hạ tầng khu công nghiệp,
+9|231.7|các doanh nghiệp sản xuất kinh doanh trong các khu công nghiệp;
+9|253.7|c) Chủ trì đề xuất thu hút đầu tư hạ tầng bảo vệ môi trường đối với các Khu
+9|269.8|công nghiệp do Nhà nước làm chủ đầu tư đến thời điểm quy định này có hiệu lực
+9|285.9|chưa có hệ thống xử lý nước thải tập trung.
+9|308.0|5. Sở Công Thương
+9|330.1|a) Chủ trì đề xuất thu hút đầu tư hạ tầng bảo vệ môi trường đối với các Cụm
+9|346.3|công nghiệp do Nhà nước làm chủ đầu tư đến thời điểm quy định này có hiệu lực
+9|362.4|chưa có hệ thống xử lý nước thải tập trung;
+9|384.4|b) Chỉ đạo, đôn đốc và tổ chức kiểm tra, giám sát các chủ đầu tư và kinh
+9|400.5|doanh hạ tầng cụm công nghiệp phải đầu tư hoàn hoàn chỉnh hạ tầng bảo vệ môi
+9|416.6|trường, thu gom và xử lý nước thải của các cụm công nghiệp;
+9|438.7|c) Chủ trì, phối hợp với Sở Nông nghiệp và Môi trường chỉ đạo các trung
+9|454.9|tâm thương mại, siêu thị, chợ, cửa hàng tiện lợi thực hiện quản lý chất thải nhựa
+9|471.0|theo quy định tại Điều 8 của Quy định này.
+9|493.1|6. Sở Giáo dục và Đào tạo
+9|515.1|a) Chỉ đạo, hướng dẫn triển khai thực hiện nhiệm vụ bảo vệ môi trường,
+9|531.2|tuyên truyền, phổ biến nâng cao nhận thức về bảo vệ môi trường, vệ sinh môi
+9|547.3|trường trong lĩnh vực giáo dục, đào tạo;
+9|569.5|b) Chỉ đạo các cơ sở giáo dục rà soát các nội dung về bảo vệ môi trường,
+9|585.6|vệ sinh môi trường tích hợp, lồng ghép vào môn học, hoạt động giáo dục theo
+9|601.7|hướng dẫn của Bộ Giáo dục và Đào tạo; tổ chức các hoạt động ngoại khóa về bảo
+9|617.7|vệ môi trường phù hợp với lớp học, cấp học bảo đảm hiệu quả, thiết thực;
+9|639.8|c) Phối hợp với các Sở, ngành tổ chức các hoạt động tuyên truyền, các cuộc
+9|655.9|thi tìm hiểu về phân loại rác thải tại nguồn, thu gom rác thải, vệ sinh môi trường
+9|672.0|phù hợp với lứa tuổi học sinh ở từng cấp học.
+9|694.2|7. Sở Nội vụ
+9|716.3|a) Hàng năm theo lĩnh vực quản lý, chỉ đạo các cơ sở giáo dục dạy nghề
+9|732.4|trên địa bàn tỉnh ban hành kế hoạch triển khai thực hiện nhiệm vụ tuyên truyền,
+9|748.4|phổ biến nâng cao nhận thức về vệ sinh môi trường;
+10|52.6|b) Chỉ đạo cơ sở giáo dục nghề nghiệp rà soát chương trình, nội dung, thời
+10|68.7|lượng giảng dạy và biên tập tài liệu, hướng dẫn giáo dục về vệ sinh môi trường
+10|84.8|lồng ghép vào môn học hoặc hoạt động ngoại khóa phù hợp với khóa học bảo đảm
+10|101.0|các biện pháp tuyên truyền, giáo dục dưới các hình thức trực quan, sinh động, dễ
+10|117.1|hiểu, dễ nhớ và dễ thực hiện.
+10|139.1|8. Sở Văn hóa, Thể thao và Du lịch
+10|161.2|a) Chỉ đạo, hướng dẫn tăng cường công tác tuyên truyền thu gom rác thải,
+10|177.3|vệ sinh môi trường; tuyên truyền biểu dương các điển hình tiên tiến, lên án mạnh
+10|193.4|mẽ các hành vi vi phạm pháp luật về bảo vệ môi trường trên báo chí, hệ thống
+10|209.6|thông tin cơ sở và các phương tiện truyền thông khác;
+10|231.7|b) Chủ trì thực hiện tuyên truyền trực quan, sử dụng pa-nô, áp phích, các
+10|247.7|vật dụng được in ấn thông tin tuyên truyền, biểu trưng nhận diện thông điệp bảo
+10|263.8|vệ môi trường tại các địa điểm du lịch, các cửa ngõ ra vào tỉnh và ở trung tâm các
+10|279.9|xã, phường;
+10|302.0|c) Chủ trì triển khai thí điểm và nhân rộng các mô hình không sử dụng túi
+10|318.1|ni-lông tại các khu du lịch, khu di tích lịch sử, danh thắng;
+10|340.3|d) Chủ trì chỉ đạo, hướng dẫn các địa phương thực hiện xây dựng hương
+10|356.4|ước, quy ước có lồng ghép nội dung về bảo vệ môi trường;
+10|378.4|đ) Chỉ đạo các khách sạn, khu du lịch thực hiện quản lý chất thải nhựa theo
+10|394.5|quy định tại Điều 8 của Quy định này.
+10|416.6|9. Sở Y tế
+10|438.7|a) Chủ trì, tuyên truyền, hướng dẫn, kiểm tra, giám sát việc thực hiện công
+10|454.9|tác phân loại chất thải tại nguồn, thu gom, xử lý chất thải, vệ sinh môi trường tại
+10|471.0|các bệnh viện, cơ sở khám, chữa bệnh trên địa bàn tỉnh;
+10|493.1|b) Chỉ đạo các cơ sở y tế trên địa bàn tỉnh thực hiện quản lý chất thải y tế
+10|509.1|theo Quy định này và quy định về quản lý chất thải y tế trong phạm vi khuôn viên
+10|525.2|cơ sở y tế theo Thông tư số 20/2021/TT-BYT ngày 26 tháng 11 năm 2021 của Bộ
+10|541.3|trưởng Bộ Y tế;
+10|563.5|c) Phối hợp với Sở Nông nghiệp và Môi trường thẩm định phương án thu
+10|579.6|gom, vận chuyển, xử lý chất thải y tế nguy hại theo mô hình cụm trong hồ sơ cấp
+10|595.7|giấy phép môi trường của Bệnh viện tuyến tỉnh, Trung tâm Y tế trình Ủy ban nhân
+10|611.7|dân tỉnh xem xét, phê duyệt.
+10|633.8|10. Sở Tư pháp
+10|655.9|a) Thực hiện lồng ghép nội dung bảo vệ môi trường trong chương trình kế
+10|672.0|hoạch giáo dục, phổ biến pháp luật hàng năm;
+10|694.2|b) Phối hợp tham gia rà soát, thẩm định ban hành các văn bản pháp luật về
+10|710.3|bảo vệ môi trường.
+10|732.4|11. Sở Khoa học và Công nghệ
+10|754.4|a) Chủ trì, phối hợp với các sở, ngành và đơn vị có liên quan nghiên cứu,
+10|770.5|đẩy mạnh ứng dụng tiến bộ khoa học công nghệ trong công tác bảo vệ môi trường,
+11|52.6|đặc biệt là lĩnh vực tái chế, tái sử dụng, xử lý chất thải, xử lý, khắc phục ô nhiễm
+11|68.7|môi trường;
+11|90.8|b) Chủ trì, phối hợp với các cơ quan, đơn vị liên quan thẩm định công nghệ
+11|107.0|hoặc có ý kiến về công nghệ đối với các dự án đầu tư có nguy cơ tác động xấu
+11|123.1|đến môi trường theo thẩm quyền; thúc đẩy hoạt động chuyển giao công nghệ, ứng
+11|139.1|dụng tiến bộ khoa học - kỹ thuật và công nghệ trong xử lý chất thải phát sinh trên
+11|155.2|địa bàn.
+11|177.3|12. Công an tỉnh
+11|199.4|Tăng cường công tác đấu tranh, phòng chống tội phạm về môi trường, kịp
+11|215.6|thời phát hiện và xử lý các hành vi xả thải gây ô nhiễm môi trường và đổ trộm
+11|231.7|chất thải.
+11|253.7|13. Thanh tra tỉnh
+11|275.8|Tăng cường công tác thanh tra trách nhiệm bảo vệ môi trường của cơ quan,
+11|291.9|tổ chức thuộc tỉnh; thanh tra việc chấp hành pháp luật về bảo vệ môi trường của
+11|308.0|dự án lớn, có nguy cơ ô nhiễm môi trường cao trên địa bàn tỉnh.
+11|330.1|14. Báo và Phát thanh, truyền hình Phú Thọ
+11|352.3|a) Phối hợp với Sở Nông nghiệp và Môi trường và các cơ quan liên quan
+11|368.4|thường xuyên cập nhật, đưa tin về các chủ trương, chính sách, quy định pháp luật
+11|384.4|về bảo vệ môi trường;
+11|406.5|b) Sản xuất các chương trình chuyên đề về hoạt động quản lý rác thải trên
+11|422.6|địa bàn; đưa tin về các mô hình hiệu quả, các phong trào hoặc địa phương điển
+11|438.7|hình trong công tác bảo vệ môi trường; xây dựng và duy trì thường xuyên các
+11|454.9|chuyên mục, chuyên trang về bảo vệ môi trường trên Trang thông tin Báo và Phát
+11|471.0|thanh, Truyền hình Phú Thọ;
+11|493.1|c) Khuyến khích thiết lập tài khoản trên các mạng xã hội để tương tác, tuyên
+11|509.1|truyền, phổ biến, nâng cao nhận thức, giáo dục pháp luật về bảo vệ môi trường.
+11|531.2|15. Văn phòng Uỷ ban nhân dân tỉnh
+11|553.3|Chỉ đạo xây dựng chuyên mục, chuyên trang về bảo vệ môi trường trên
+11|569.5|Cổng Thông tin điện tử tỉnh Phú Thọ. Thiết lập tài khoản trên các mạng xã hội để
+11|585.6|tương tác, tuyên truyền, phổ biến, nâng cao nhận thức, giáo dục pháp luật về bảo
+11|601.7|vệ môi trường.
+11|624.0|Điều 10. Trách nhiệm của Ủy ban nhân dân các xã, phường
+11|645.8|1. Tổ chức thực hiện Luật Bảo vệ môi trường và các văn bản hướng dẫn
+11|661.9|trên địa bàn theo thẩm quyền; truyền thông, tuyên truyền, phổ biến giáo dục pháp
+11|678.0|luật về bảo vệ môi trường nâng cao nhận thức cộng đồng về bảo vệ môi trường
+11|694.2|trên địa bàn. Hướng dẫn hộ gia đình, cá nhân, cộng đồng dân cư thực hiện quy
+11|710.3|định về bảo vệ môi trường tại địa phương.
+11|732.4|2. Chịu trách nhiệm trước Hội đồng nhân dân tỉnh, Ủy ban nhân dân tỉnh
+11|748.4|về tình hình chất lượng vệ sinh môi trường và kết quả triển khai các chương trình,
+11|764.5|kế hoạch, phong trào bảo vệ môi trường trên địa bàn quản lý.
+12|52.6|3. Đầu tư, khuyến khích xã hội hóa và quản lý quá trình đầu tư cho công
+12|68.7|tác thu gom, vận chuyển, xây dựng công trình xử lý chất thải rắn sinh hoạt trên
+12|84.8|địa bàn theo quy định của pháp luật.
+12|107.0|4. Rà soát đưa vào quy hoạch, kế hoạch sử dụng đất, quy hoạch khu vực,
+12|123.1|điểm đổ thải, nhận chìm đối với vật chất nạo vét từ hệ thống giao thông đường
+12|139.1|thủy nội địa.
+12|161.2|5. Tổ chức rà soát, phân loại các cơ sở sản xuất, kinh doanh, dịch vụ và kho
+12|177.3|tàng đang hoạt động trên địa bàn không đáp ứng khoảng cách an toàn về môi
+12|193.4|trường, đề xuất lộ trình thực hiện gửi Sở Nông nghiệp và Môi trường tổng hợp,
+12|209.6|báo cáo Ủy ban nhân dân tỉnh trước ngày 30 tháng 6 năm 2026.
+12|231.7|6. Tiếp nhận, giải quyết các tranh chấp, khiếu nại, tố cáo và các yêu cầu
+12|247.7|kiến nghị về chất thải rắn sinh hoạt trong phạm vi quyền hạn của mình hoặc
+12|263.8|chuyển đến cơ quan nhà nước có thẩm quyền để giải quyết.
+12|285.9|7. Định kỳ báo cáo công tác bảo vệ môi trường địa bàn quản lý và đánh giá,
+12|302.0|kết quả triển khai thực hiện Quy định này gửi Sở Nông nghiệp và Môi trường để
+12|318.1|tổng hợp, báo cáo Ủy ban nhân dân tỉnh theo quy định.
+12|340.5|Điều 11. Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh Phú Thọ
+12|362.4|Đề nghị Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh Phú Thọ vận động toàn
+12|378.4|thể hội viên, đoàn viên và các tầng lớp nhân dân tích cực tham gia công tác bảo
+12|394.5|vệ môi trường; chủ trì phát động và duy trì các phong trào thu gom rác thải và vệ
+12|410.6|sinh môi trường; xây dựng khu dân cư, tuyến đường tự quản về vệ sinh môi
+12|426.7|trường; xây dựng, hình thành tuyến phố, tuyến đường, tổ dân phố, khu dân cư, tự
+12|442.9|quản, văn minh “Sáng - Xanh - Sạch - Đẹp”; xây dựng và phát triển các phong
+12|459.0|trào tự quản bảo vệ môi trường gắn với thực hiện nông thôn mới, nông thôn mới
+12|475.1|nâng cao, kiểu mẫu; thường xuyên giám sát, phản biện về công tác bảo vệ môi
+12|491.1|trường theo quy định.
+12|513.5|Điều 12. Điều khoản thi hành
+12|535.3|1. Giao Sở Nông nghiệp và Môi trường chủ trì theo dõi việc triển khai quy
+12|551.5|định này.
+12|573.6|2. Trong quá trình tổ chức thực hiện Quy định này, nếu có khó khăn, vướng
+12|589.7|mắc các sở, ban, ngành cấp tỉnh, Ủy ban nhân dân xã, phường và các tổ chức, cá
+12|605.7|nhân có liên quan kịp thời phản ánh về Sở Nông nghiệp và Môi trường để tổng
+12|621.8|hợp báo cáo, trình Ủy ban nhân dân tỉnh xem xét, quyết định./.

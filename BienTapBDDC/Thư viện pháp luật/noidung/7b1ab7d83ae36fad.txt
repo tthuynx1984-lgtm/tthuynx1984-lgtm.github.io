@@ -1,0 +1,102 @@
+1|37.8|Phụ lục số 141
+1|46.4|BẢNG GIÁ ĐẤT Ở, ĐẤT THƯƠNG MẠI DỊCH VỤ, ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ TAM DƯƠNG BẮC
+1|55.2|(Kèm theo Nghị quyết số: 85 /NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|63.2|ĐVT: 1.000 đồng/m²
+1|72.0|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+1|76.9|STT Tên đường phố
+1|82.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số thửa Số tờ Số thửa Số tờ
+1|92.8|Địa phận xã Đồng Tĩnh (cũ) 11.000 4.500 1.100 6.500 2.800 900 4.900 2.000 700 81 11 500 22
+1|98.5|1 Đường Hợp Châu – Đồng Tĩnh
+1|104.4|Địa phận xã Hoàng Hoa (cũ) 12.000 4.000 1.200 6.000 2.500 900 5.000 2.000 700 34 7 1 35
+1|116.0|2 Đường nối từ đường Hợp Châu - Đồng Tĩnh đi thị trấn Hoa Sơn (cũ) 9.300 3.100 700 5.500 1.800 600 4.000 1.500 500
+1|127.7|3 Đường huyện ĐH26 (TL309C đi xã Đại Đình cũ) Địa phận xã Đồng Tĩnh (cũ) 7.600 2.300 700 4.500 1.900 600 3.400 700 500 5 16 98 31
+1|139.8|Giao QL2C Giao Kênh Bến Tre thôn 13 7.000 2.500 700 7.600 2.700 600 4.600 1.200 500 251 44 103 54
+1|147.6|4 Đường huyện ĐH26C (cầu Đôi- Phù Liễn- Lũng Hữu) Đường Bảo chúc Hoàng Hoa
+1|154.0|Giao Kênh Bến Tre thôn 13 3.000 1.600 700 1.600 850 300 1.200 400 200 26 229 21 52
+1|157.7|(Hồ Thôn 8)
+1|167.6|Địa phận xã Đồng Tĩnh (cũ) 6.600 2.200 700 3.900 1.800 600 2.900 600 500 181 25 559 21
+1|173.4|5 Đường ĐT 309C - Hoàng Hoa- Đồng Tĩnh
+1|179.3|Địa phận xã Hoàng Hoa (cũ) 6.600 2.200 700 3.900 1.800 600 2.900 600 500
+1|190.8|ĐườngnốitừđườngTL309C(xãHoàngHoa(cũ)-đi
+1|194.7|6 Từ đường TL309C (xã Hoàng Hoa cũ) Đi thôn Cổ Tích, xã Đồng Tĩnh (cũ) 6.600 1.800 700 3.900 1.500 600 2.900 500 500 312 26 506 21
+1|198.4|thôn Cổ Tích)
+1|207.9|ĐườngnốitừđườngHợpChâu-ĐồngTĩnhđikhu
+1|211.7|7 Từ đường Hợp Châu - Đồng Tĩnh Đi khu Danh thắng Tây Thiên. 9.300 3.100 700 5.500 1.900 600 4.100 1.400 500 439 22 5 16
+1|215.4|Danh thắng Tây Thiên.
+1|225.9|8 Khu đất đấu giá và dịch vụ đồng Cát trên (không bao gồm các thửa tiếp giáp đường TL309C và đường Hợp Châu - Đồng Tĩnh) 5.600 4.000 3.000
+1|238.5|9 Đường từ cầu Phần Thạch - Hồ Đảm Đang - Đến QL2C địa phận xã Đồng Tĩnh (cũ) 6.100 1.500 900 2.900 1.200 800 1.700 900 600
+1|250.1|10 QL 2C Thuộc địa phận xã Tam Dương Bắc 11.700 3.100 700 6.900 1.900 600 5.200 1.400 500 215 56 10 5
+1|261.7|11 QL 2C cũ 5.300 2.000 700 2.400 900 700 1.400 700 700
+1|273.4|12 Khu gia đình quân nhân trung tâm huấn luyện Bộ đội Biên phòng 5.600 2.200 700 5.000 2.100 600 3.000 700 500
+1|285.0|13 Đường huyện ĐH26B: Từ Quốc lộ 2C xã An Hòa (cũ)- giao với ĐH26C - TL 309C (chợ Diện) 8.000 2.300 700 7.100 2.200 600 4.300 700 500
+1|296.7|14 Đường từ hồ Đảm Đang đi Trường mầm non Đồng Tĩnh 4.100 1.900 700 1.600 850 300 2.900 600 500
+1|308.3|15 Đường Hoàng Hoa - Đồng Tĩnh 3.600 3.100 700 1.600 850 300 3.100 600 500 Thôn Tiên Phong,xã Đồng Tĩnh
+1|320.1|16 Khu tái định cư đường Đường nối từ đường Hợp Châu - Đồng Tĩnh đi thị trấn Hoa Sơn (cũ) 8.600 5.200 100 5.500 1.900 600 4.600 1.200 500
+1|332.1|17 Khu tái định cư đường Đường Hợp Châu - Đồng Tĩnh 12.000 8.500 7.000 6.000 2.500 900 5.000 2.000 700
+1|344.1|18 Đường 309 Địa phận xã Hoàng Hoa (cũ) 15.000 5.000 2.000 11.000 3.700 1.600 8.300 1.600 1.200 45 218 40 2
+1|359.1|19 Đường huyện ĐH25 (Bảo Chúc - Hoàng Hoa) Đoạn 2 Từ giáp địa phận TT. Hợp Hòa (cũ) Đến giáp đường ĐT309C 3.600 1.700 600 1.600 800 480 1.200 500 360 42 245 26 488
+1|374.9|20 Khu đất dịch vụ, giãn dân, đấu giá QSDĐ, đất Tái định cư Đồng Cửa Đình (Không bao gồm các thửa đất tiếp giáp đường Hợp Châu - Đồng Tĩnh) 4.600 4.100 3.100
+1|390.8|21 Khu đất dịch vụ đấu giá quyền sử dụng đất, và giao đất ở tại Đồng Dộc Sau (Mặt cắt 13,5m không bao gồm các thửa đất tiếp giáp đường 309) 6.600 5.800 4.400
+1|403.8|Khu đất dịch vụ, đấu giá QSD đất và giao đất ở Đồng Dốc Trên (Mặt cắt đường 13,5m không bao gồm các thửa đất tiếp giáp đường Hợp Châu -
+1|408.0|22 6.600 5.800 4.400
+1|411.4|Đồng Tĩnh và đường 309C)
+1|421.6|Khu đất dịch vụ, đấu giá QSD đất và giao đất ở Đồng Đám Mạ (Mặt cắt đường 13,5m không bao gồm các thửa đất tiếp giáp đường Hợp Châu -
+1|425.8|23 6.600 5.800 4.400
+1|429.2|Đồng Tĩnh)
+1|442.3|24 Khu đất dịch vụ, đấu giá QSD đất và giao đất ở Đồng Rừng Thầy ( Không bao gồm các thửa đất tiếp giáp đường Bảo Chúc - Hoàng Hoa) 6.600 5.800 4.400
+1|455.7|25 Đường đồng tĩnh - Hoàng Hoa 3.600 1.700 700 1.600 800 500 3.100 600 500
+1|466.6|26 Đường nối từ đường Hợp Châu-Đồng Tĩnh đến thị trấn hoa sơn (cũ) TT Lập Thạch (cũ) (đường 36m) 11.600 3.700 700 5.100 1.600 700 3.100 1.200 700
+1|479.8|Đường 309, từ đường rẽ đi Hoàng Hoa đến ngã rẽ đi Tây Thiên (giáp băng 1 đường 302) 3.600 2.300 700 1.800 1.000 600 1.600 800 500 Thửa 314 tờ 83; Thửa 488 tờ 37
+1|492.6|Đường 309, Từ nhà ông Quý Huệ thôn Quan Ngoại Đến Chợ Tam Quan, đến nhà ông Phi
+1|496.4|3.600 2.300 700 1.800 1.000 600 1.600 800 500 Thửa 501 tờ 61; Thửa 193 tờ 45
+1|500.1|Hạnh thôn Quan Nội
+1|509.0|Đấtkhudâncưkhuvực2bêntrụcđường302,309
+1|512.7|27 Đường 309 Từ nhà ông Hiên thôn Kiên Tràng đến nhà ông Sương Ca thôn Quan Ngoại 3.100 2.000 700 1.900 1.000 600 1.700 800 500 Thửa 128 tờ 76 đến Thửa 84 tờ 69
+1|516.6|thuộc xã Tam Quan (cũ)
+1|526.2|Đường 302, Từ giáp xã Hồ Sơn đến cây xăng thôn Nhân Lý 4.100 2.500 700 2.400 1.300 600 1.700 800 500 Thửa 78 tờ 57 đến Thửa 144 tờ 37
+1|537.1|Đường 302, Từ cây xăng thôn Nhân Lý Đến hết địa phận xã Tam Quan (cũ) 3.600 2.000 700 1.800 1.400 600 1.600 800 500 Thửa 420 tờ 37 đến Thửa 24 tờ 13
+1|548.0|Đường Hợp Châu - Đồng Tĩnh 5.600 3.200 700 2.500 1.300 600 1.900 900 500 Thửa 20 tờ 92 đến thửa 48 tờ 66
+1|565.1|588 Bảng giá đất xã Tam Dương Bắc
+2|38.5|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+2|43.4|STT Tên đường phố
+2|48.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số thửa Số tờ Số thửa Số tờ
+2|58.9|Đường ĐH 65, đoạn từ Bưu điện Hồ Sơn đến Ngã ba thôn Quan Đình ( Giao giữu đường
+2|62.6|2.000 1.500 700 1.000 600 500 600 500 300 Thửa 143 tờ 81 đến Thửa 469 tờ 80
+2|66.5|ĐH 65 với Đường Cửu Yên Hợp Châu - Quan Đình Tam Quan
+2|80.0|Đoạn Từ giáp nhà ông Phong chợ Tam Quan Đến giáp trường Mầm non Tam Quan 1.400 1.000 700 900 700 500 600 500 300 Thửa 664 tờ 53 đến thửa 10 tờ 44
+2|93.5|Đoạn Từ giáp băng 1 đường 309 cổng chợ Tam Quan đi xóm làng Chanh Đến hết bờ hồ
+2|97.3|1.400 1.000 700 900 700 500 600 500 300 Thửa 681 tờ 53 đến thửa 166 tờ 53
+2|101.0|làng Chanh
+2|113.0|Đoạn Từ đầu bờ hồ Làng Chanh đi Hoàng Hoa Đến hết địa phận Tam Quan (cũ) 1.400 1.000 700 900 700 500 600 500 300 Thửa 56 tờ 53 đến thửa 13 tờ 42
+2|128.9|Đoạn Từ đầu bờ hồ Làng Chanh đi thôn Kiên Tháp Đến hết địa phận xã Tam Quan (cũ) 1.400 1.000 700 900 700 500 600 500 300 Thửa 56 tờ 53 đến 479 tờ 58
+2|140.2|Đất 2 bên đường các trục đường khác thuộc xã Tam
+2|143.9|28
+2|147.0|Quan (cũ) Đoạn Từ giáp băng 1 đường 309 (giáp nhà ông Quý Tành) Đến gốc gạo hết nhà ông Dũng 1.400 1.000 700 900 700 500 700 500 300 Thửa 430 tờ 61 đến 565 tờ 70
+2|162.7|Đoạn Từ kho Đồng Thanh thôn Quan Đình đi Kim Long 1.400 1.000 700 900 700 500 700 500 300 Thửa 06 tờ 79 đến 176 tờ 88
+2|178.2|Đường Hồ Sơn - Lõng Sâu (Đoạn qua xã Tam Quan cũ), Từ Hồ Sơn đi Lõng Sâu 1.400 1.000 700 900 700 500 700 500 300 Thửa 184 tờ 41 đến thửa 01 tờ 10
+2|193.6|Đoạn Từ Đền Trình Đến hết thôn Yên Chung giáp xã Hoàng Hoa (cũ) 1.400 1.000 700 900 700 500 700 500 300 Thửa 126 tờ 13 đến thửa 13 tờ 32
+2|205.2|Đoạn giáp băng 1 đường TL 302 ) Giáp trạm kiểm lâm Tam Quan) đến giáp băng 1 đường
+2|209.1|1.400 1.000 700 900 700 500 700 500 300 Thửa 261 tờ 47 đến Thửa 80 tờ 29
+2|212.8|Hồ Sơn - Lõng Sâu ( Ngã 4 nhà ông bà Chong Minh)
+2|226.1|Trường Mầm Non Tam Quan đền nhà ông bà Lực Thảo đến giáo băng 1 đường TL 302 1.400 1.000 700 900 700 500 700 500 300 Thửa 471 tờ 44 đến thửa 151 tờ 24
+2|240.3|Đường ĐH 65, đoạn từ Ngã ba thôn Quan Đình đến NVH thôn Làng Mấu 2.200 1.700 900 1.000 600 400 600 500 300 Thủa 444 tờ 80 đến thửa 91 tờ 70
+2|251.5|Đường ĐH 65, đoạn từ NVH thôn Làng Mấu đi tiểu học Tam Quan II đến nhà Bà Ngưu (
+2|255.3|2.000 1.500 700 1.000 600 500 600 500 300 Thửa 109 tờ 70 đến
+2|259.1|Giáp băng 1 đường TL 309)
+2|274.0|Khu thiết chế văn hóa Kiểu mẫu thôn Đồng Bùa (Băng 2 đường Hồ Sơn - Lõng Sâu, sau
+2|277.8|800 600 400 400 400 300 300 300 200 Thửa 81 tờ 29 đến thửa 63 tờ 19
+2|281.5|nhà Chong Minh) đến đền Bùa, dọc theo Suối Bùa đến địa phận Vườn Quốc gia Tam Đảo
+2|297.7|Nhà Anh Luật Hà (Quan Đình) - Đi Hợp Châu. 1.400 1.000 700 900 700 500 600 500 300 Thửa 117 tờ 80 đến 220 tờ 89
+2|308.6|29 Các tuyến đường mới thuộc xã Tam Quan (cũ) Băng 2 đường Tỉnh lộ 302 (Sau nhà ông Chung Dung) – đi nhà ông Khiết - đến giáp băng
+2|313.4|1.400 1.000 700 900 700 500 600 500 300 Thửa 675 tờ 47 đến thửa 250 tờ 71
+2|317.2|1 đường ĐH 65
+2|328.1|Nhà Bà Tô (thôn Quan Đình) – đi rừng Ông Lại – đi Hồ Sơn 1.400 1.000 700 900 700 500 600 500 300 Thửa 18 tờ 80 đến thửa 29 tờ 73
+2|339.8|Nhà Đăng Thanh (Quan Đình) – đi nhà Hiền Sinh- đi nhà Thủy (Quan Đình) 1.400 1.000 700 900 700 500 600 500 300 Thửa 562 tờ 80 đến thửa 06 tờ 93
+2|351.4|Nhà Châm Yến (Thôn Quan Ngoại) – Trạm Bơm Yên Chung. 1.400 1.000 700 900 700 500 600 500 300 Thửa 204 tờ 53 đến thửa 100 tờ 22
+2|362.3|Đưòng Từ Ngã ba giao giữa đường Hồ Sơn - Lõng Sâu ( Nhà Lê Văn Cường) Đoạn qua
+2|369.9|thôn Đồng Bùa với đường Đồng Bùa Tam Quan - Làng Hà xã Hồ Sơn (cũ), đi thôn Làng 800 600 400 400 400 300 300 300 200 Thửa 49 tờ 41 đến thửa 363 tờ 41
+2|377.4|Hà xã Hồ Sơn (cũ) ( Đến Hết địa phận Thôn Đồng Bùa)
+2|389.0|Đường nối từ đường Hợp Châu-Đồng Tĩnh qua thôn
+2|392.7|30 Giao đường Hợp Châu - Đồng Tĩnh Giao ĐH 26 4.000 1.200 700 2.800 900 700 2.000 600 300
+2|396.5|Tràng Dầu tới ĐH 26
+2|565.1|589 Bảng giá đất xã Tam Dương Bắc

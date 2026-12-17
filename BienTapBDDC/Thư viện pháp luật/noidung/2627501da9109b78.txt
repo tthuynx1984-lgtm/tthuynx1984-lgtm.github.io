@@ -1,0 +1,84 @@
+1|37.3|Phụ lục số 142
+1|43.8|BẢNG GIÁ ĐẤT Ở, ĐẤT THƯƠNG MẠI DỊCH VỤ, ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ VĨNH HƯNG
+1|50.2|(Kèm theo Nghị quyết số: 85 /NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|56.7|ĐVT: 1.000 đồng/m²
+1|63.9|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+1|67.7|STT Tên đường phố
+1|72.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số thửa Số tờ Số thửa Số tờ
+1|80.1|1 Khu đất đấu giá QSD đất Đồng Chục, xã Nghĩa Hưng 9.900 5.900 5.000
+1|89.3|2 Đất khu dân cư nông thôn thuộc thôn Nghĩa Lập (thuộc xã Nghĩa Hưng cũ) 8.000 5.000 2.000 4.500 3.000 1.000 3.000 1.500 900
+1|98.6|3 Khu đất đấu giá QSD đất, đất dịch vụ thôn Sen 9.900 5.900 5.000
+1|107.8|4 Đường trục chính liên thôn Sen-Đình-Chợ (thuộc xã Nghĩa Hưng cũ) 8.000 5.000 2.000 4.500 3.000 1.000 3.000 1.500 900
+1|117.0|Các ô đất tiếp giáp với đường tránh Thổ Tang - Tân Tiến (khi chưa sáp nhập) - Đại Đồng 24.200 14.500 12.100
+1|121.6|5 Khu đất đấu giá Đồng Giang Dưới
+1|126.3|Đường >=9,5m và Đường <9,5m 17.600 10.600 8.800
+1|135.5|6 Khu đất đấu giá QSD đất đồng Ao Múc, thôn Thượng Lạp 16.500 9.900 8.300
+1|144.8|7 Đất hai bên đường trục chính thôn Thượng Lạp 14.000 8.000 5.000
+1|154.0|8 Khu đất đấu giá QSD đất Trại Trâu 4.000 2.400 2.000
+1|163.2|9 Khu đất đấu giá QSD đất Đồng Đình 7.700 4.600 3.900
+1|172.5|10 Khu đấu giá mở rộng nhà văn hoá thôn 3 27.500 16.500 13.800
+1|181.7|11 Đường 27m, 28m (khu chợ đầu mối) 17.600 10.600 8.800
+1|191.0|12 Đất thổ cư hai bên đường quốc lộ 2: Thuộc địa phận xã Nghĩa Hưng cũ 22.000 5.000 3.300 13.200 3.000 2.500 11.000 2.500 1.800
+1|200.2|13 Đất thổ cư hai bên đường quốc lộ 2: Thuộc địa phận xã Đại Đồng cũ 22.000 4.400 1.700 13.200 2.600 1.300 11.000 2.200 900
+1|210.1|Đến tim đường rẽ vào UBND xã Tân Tiến (khi
+1|213.7|Từ giáp xã Đại Đồng cũ 22.000 4.000 2.200 16.500 3.000 1.700 13.200 2.400 1.300
+1|217.1|Đất thổ cư hai bên đường quốc lộ 2: Thuộc địa phận xã Tân Tiến (khi chưa sáp chưa sáp nhập)
+1|221.5|14
+1|225.1|nhập) Từ tim đường rẽ vào UBND xã Tân Tiến (khi chưa sáp Đến hết địa phận xã Tân Tiến (khi chưa sáp nhập)
+1|230.3|22.000 4.000 2.200 16.500 3.000 1.700 13.200 2.400 1.300
+1|233.8|nhập) (Cầu Trắng)
+1|243.3|Từ Cầu Trắng Đến hết Công ty Phương Nam 16.500 12.400 8.300 34 32 34 856
+1|247.4|15 Đất thổ cư hai bên đường quốc lộ 2: Thuộc địa phận xã Yên Lập cũ
+1|252.5|Từ giáp Công ty Phương Nam Đến hết địa phận xã Yên Lập (cũ) 13.200 3.900 1.700 7.900 2.300 1.300 6.600 2.000 900 34 854 30 543
+1|261.3|Thuộc địa phận xã Tân Tiến (khi chưa sáp nhập) 66.000 46.200 33.000 8 324 16 11
+1|265.9|16 Đất thổ cư hai bên đường tỉnh lộ 304
+1|270.5|Thuộc địa phận xã Đại Đồng (khi chưa sáp nhập) 60.000 46.000 33.000
+1|279.8|17 Đất thổ cư hai bên đường tỉnh lộ 309: Thuộc địa phận xã Đại Đồng 18.200 6.600 1.700 10.900 4.000 1.300 9.100 3.300 900
+1|289.5|Từ giáp địa phận xã Đại Đồng Đến hết nhà ông Phú Vẻ 18.700 6.600 1.700 11.200 4.000 1.300 9.400 3.300 900 27 544;534 16 502;233
+1|298.9|Đến hết nhà ông Thà Vệ (cuối khu dân cư xóm
+1|302.0|18 Đất thổ cư hai bên đường tỉnh lộ 309: Thuộc địa phận xã Nghĩa Hưng Từ giáp nhà ông Phú Vẻ 22.000 6.600 1.700 13.200 4.000 1.300 11.000 3.300 900
+1|306.0|Chợ)
+1|315.4|Từ giáp nhà ông Thà Vệ Đến hết địa phận xã Nghĩa Hưng 16.500 5.500 1.700 9.900 3.300 1.300 8.300 2.800 900
+1|324.2|19 Khu đất đấu giá QSD đất sau đường 309 giáp chợ Trục mở mới 13.000 9.000 6.000
+1|333.4|20 Khu đất đấu giá QSD đất ở ao thôn Chợ (từ nhà ông Lại đến bờ ao ông Quyển) 7.700 4.600 3.900
+1|342.7|21 Đường Vòng tránh: Đại Đồng (cũ) - Tân Tiến (khi chưa sáp nhập) - Thổ Tang 13.800 5.000 1.700 8.300 3.000 1.300 6.900 2.500 900 20 341 6 146
+1|352.4|Đường nối QL 2 từ ngã tư Tân Tiến (khi chưa sáp nhập) đến đê Tả Đáy thuộc Từ QL2 Đến đường sắt 16.500 13.200 11.600 22 469 32 585
+1|356.5|22
+1|360.1|địa phận xã Yên Lập Từ đường sắt Đến đê Tả Đáy 6.600 2.200 1.700 4.000 1.300 1.300 3.300 1.100 900 22 453 22 80
+1|372.2|Từ giáp Quốc lộ 2 Đến tim đường rẽ vào UBND xã Đại Đồng 17.600 9.000 3.000 10.600 7.000 2.000 8.800 4.000 1.000
+1|376.4|Đường nối Quốc lộ 2 (vị trí nhà bà Sinh Đào) đến đường Vòng tránh Thổ
+1|382.8|23 Tang - Vĩnh Sơn (khi chưa sáp nhập) - Tân Tiến (khi chưa sáp nhập) - Đại Đến tim đường Vòng tránh Thổ Tang - Vĩnh Sơn
+1|389.8|Đồng (thuộc địa phận xã Đại Đồng) Từ tim đường rẽ vào UBND xã Đại Đồng (khi chưa sáp nhập) - Tân Tiến (khi chưa sáp 13.800 5.000 1.700 8.300 3.000 1.300 6.900 2.500 900
+1|396.9|nhập) - Đại
+1|407.0|Đường nối Quốc lộ 2 (vị trí nhà bà Sinh Đào) đến đường Vòng tránh Thổ Từ tim đường Vòng tránh Thổ Tang - Vĩnh Sơn (khi
+1|414.1|24 Tang - Vĩnh Sơn (khi chưa sáp nhập) - Tân Tiến (khi chưa sáp nhập) - Đại chưa sáp nhập) - Tân Tiến (khi chưa sáp nhập) - Đại Đến hết khu 4 7.700 2.800 1.700 5.400 2.000 1.300 3.900 1.400 900
+1|421.2|Đồng (thuộc địa phận xã Đại Đồng) Đồng
+1|435.2|25 Đường nối QL2 với đường Vòng tránh Thổ Tang - Vĩnh Sơn (khi chưa sáp nhập) - Tân Tiến (khi chưa sáp nhập) - Đại Đồng (đường vào đài tưởng niệm liệt sỹ xã Đại Đồng) 6.600 2.800 1.700 4.000 1.700 1.300 3.300 1.400 900 20 341 19 227
+1|450.6|Đường nối QL 2 với đường Vòng tránh Thổ Tang - Vĩnh Sơn (khi chưa sáp Từ giáp QL2 Đến tim đường rẽ vào Trạm Y tế xã Tân Tiến cũ 13.800 8.800 2.200 9.700 6.200 1.700 6.900 4.400 1.200
+1|457.7|26 nhập) - Tân Tiến (khi chưa sáp nhập) - Đại Đồng (đường xóm Mới đi thôn
+1|464.8|Nội) Từ tim đường rẽ vào Trạm Y tế xã Đến hết thôn nội 11.000 8.800 2.200 6.600 5.300 1.700 5.500 4.400 1.200 9 328 21 51
+1|476.6|27 Đất thổ cư hai bên đường từ thôn Thượng Lạp đến đường 27m 8.300 3.300 1.800 5.800 2.600 1.400 4.200 2.000 1.000 1 465 9 290
+1|488.2|28 Khu dân cư Cụm KT - XH Tân Tiến (khi chưa sáp nhập) (băng 2, băng 3, trừ các vị trí đã có ở trên) 38.500 28.900 23.100
+1|499.7|Các khu dân cư quy hoạch còn lại thuộc các xã (trừ các vị trí đã có trong Bảng Đất hai bên đường >= 9,5m 8.800 5.300 4.400
+1|505.4|29
+1|509.0|giá) Đất hai bên đường < 9,5m 6.600 4.000 3.300
+1|521.6|Đường TL 304 22.000 15.400 12.100 8 554 13;13 839;408
+1|530.9|Đường 27m 15.400 10.800 8.000 13 977 13 694
+1|535.5|30 Khu Trung tâm thương mại và nhà ở Phúc Sơn
+1|540.1|Đường từ 16,5m đến 19,5m 13.200 9.200 6.600 8 263 13 102
+1|549.4|Đường 13,5m và khu vực còn lại 11.000 7.700 5.500 14 411 14 395
+1|565.4|590 Bảng giá đất xã Nghĩa Hưng
+2|37.9|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+2|41.8|STT Tên đường phố
+2|46.2|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số thửa Số tờ Số thửa Số tờ
+2|55.2|31 Đường trục trung tâm xã Từ giáp xã Thổ Tang Đường QL2 13.000 5.000 2.000 9.000 3.000 1.300 6.500 2.500 900
+2|64.1|Đến đường song song với tuyến đường sắt (tuyến
+2|67.7|Đoạn từ QL2 13.000 5.000 1.700 8.300 3.000 1.300 6.900 2.500 900
+2|71.2|phía Nam)
+2|74.3|32 Đường Vành đai 4 (từ QL2 đến hết địa phận xã Vĩnh Hưng
+2|78.4|Đến đường song song với tuyến đường sắt (tuyến phía
+2|82.0|Đến hết địa phận xã Vĩnh Hưng 7.700 2.800 1.700 5.400 2.000 1.300 3.900 1.400 900
+2|85.5|Nam)
+2|95.1|33 Đường song song với tuyến đường sắt (tuyến phía Bắc và tuyến phía Nam) 11.000 8.800 2.200 6.600 5.300 1.700 5.500 4.400 1.200
+2|108.0|34 Đường QL2 đoạn cải tuyến từ QL2 cũ nối với đường song song với đường sắt 14.000 9.000 7.000
+2|565.4|591 Bảng giá đất xã Nghĩa Hưng

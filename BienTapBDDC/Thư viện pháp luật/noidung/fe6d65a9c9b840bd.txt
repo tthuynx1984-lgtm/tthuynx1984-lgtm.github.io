@@ -1,0 +1,143 @@
+1|37.8|Phụ lục số 123
+1|45.5|BẢNG GIÁ ĐẤT Ở, ĐẤT THƯƠNG MẠI DỊCH VỤ, ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ TAM DƯƠNG
+1|53.0|(Kèm theo Nghị quyết số: 85 /2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|60.7|ĐVT: 1.000 đồng/m²
+1|68.1|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+1|72.0|STT Tên đường phố
+1|76.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số tờ Số thửa Số tờ Số thửa
+1|85.0|Cầu Thụy Yên Đường rẽ QL2C đi Cầu Bì La 18.000 4.200 2.500 12.900 2.900 1.800 9.000 2.100 1.300 49 63 44 30
+1|94.8|Đường rẽ QL2C đi Cầu Bì La Cổng UBND xã Tam Dương 21.000 4.600 3.000 16.200 3.200 2.100 10.500 2.300 1.500 44 30 22 217
+1|104.4|1 Quốc lộ 2C Cổng UBND xã Tam Dương Hết thôn Liên Bình 15.000 3.000 1.800 11.600 2.100 1.300 7.500 1.500 900 22 217 10 294
+1|114.5|Hết thôn Liên Bình Tiếp giáp xã Hoàng An 12.000 2.000 1.200 9.200 1.400 800 6.000 1.000 600 10 294 3 159
+1|124.3|Tiếp giáp địa phận xã Hội Thịnh Đến Cầu Thụy Yên 15.000 3.000 1.500 8.000 1.300 550 4.800 1.000 400 46 152 8 71
+1|134.2|Km4 Nhà điều hành đường Cao tốc 10.000 5.000 2.000 5.300 2.750 750 4.000 2.000 550
+1|138.8|2 Quốc lộ 2B cũ
+1|144.0|Giao QL2B mới Cầu Số 8 (cũ) 10.000 5.000 2.000 6.200 3.100 750 4.650 2.350 550
+1|153.6|3 Quốc lộ 2B mới Thuộc địa phận xã Tam Dương 22.000 15.000 8.000 7.500 5.100 750 5.600 3.850 550
+1|163.7|Tiếp giáp QL2C Đến nhà Bảo hiểm xã hội 22.000 4.200 2.500 15.400 2.900 1.800 11.000 2.100 1.300 27 1552 31 77
+1|173.5|Từ nhà Bảo hiểm xã hội Đến hết địa phận thị trấn Hợp Hòa (cũ) 16.500 4.200 2.500 11.600 2.900 1.800 8.300 2.100 1.300 31 77 36 133
+1|178.2|4 Tỉnh lộ 309
+1|183.4|Tiếp giáp QL 2C Đường rẽ vào thôn Bảo Chúc 22.000 4.200 2.500 15.400 2.900 1.800 11.000 2.100 1.300 27 304 24 342
+1|193.2|tiếp giáp địa phận TT Hợp Hòa (cũ) Hết địa phận xã Hướng Đạo (cũ) 10.000 4.000 800 8.000 2.800 600 5.000 2.000 400 18 78 3 12
+1|203.1|Tiếp giáp QL2B cũ Hồ Đồng Bông 15.000 5.000 1.500 4.550 1.250 750 3.400 950 550
+1|212.7|5 Tỉnh lộ 309B Hồ Đồng Bông tiếp giáp địa phận xã Hướng Đạo (cũ) 13.000 4.500 1.500 3.450 1.100 750 2.600 800 550
+1|222.5|Tiếp giáp ĐT 309- Địa phận xã Hướng Đạo (cũ) 10.000 4.000 800 7.700 2.800 600 5.000 2.000 400
+1|232.6|Tiếp giáp với QL2B mới Tiếp giáp QL2B cũ 30.000 9.000 1.500 6.600 1.400 750 4.950 1.050 550
+1|242.4|Tiếp giáp với QL2B cũ Tiếp giáp địa phận xã Gia Khánh (cũ) 12.000 5.000 1.500 5.300 1.550 750 4.000 1.200 550
+1|247.1|6 Tỉnh lộ 310C
+1|252.3|Tiếp giáp với QL2B mới Tiếp giáp địa phận xã Hướng Đạo (cũ) 15.000 5.000 1.500 4.000 1.350 750 3.000 1.000 550
+1|261.9|Địa phận xã Hướng Đạo (cũ) 15.000 4.000 800 11.600 2.800 600 7.500 2.000 400
+1|271.9|7 Đường ĐT 310C Từ QL2C vòng xuyến Đạo Tú Tiếp giáp địa phận xã Hướng Đạo (cũ) 13.000 5.000 1.500 6.600 2.600 650 4.950 1.900 500
+1|282.0|Từ QL2C đi nhà máy Hoa Quả Hết địa phận xã Đạo Tú (cũ) 8.000 4.000 1.500 5.300 2.650 650 4.000 2.000 500
+1|286.5|8 Đường ĐH28B
+1|291.9|Từ giao QL2C qua nhà máy bê tông Đạo Tú đến xã Duy Phiên (cũ) 8.000 4.000 1.500 5.300 2.650 650 4.000 2.000 500
+1|305.2|9 Đường ĐH 28D Từ tiếp giáp QL2C qua Chợ Đạo Tú, thôn Cẩm Trạch Tiếp giáp ngã 3 đường 310C (mới) 10.000 8.000 1.500 5.900 4.700 650 4.100 3.300 500
+1|318.2|Giao giữa QL2B cũ với ĐT310 Tỉnh lộ 310 8.000 4.000 1.500 5.500 2.750 750 4.200 2.100 550
+1|327.8|10 Đường huyện ĐH21 (Kim Long - Tam Quan) Tỉnh lộ 310 Giao với ĐT309B 10.000 4.000 1.500 6.400 2.600 750 4.800 2.000 550
+1|337.8|Từ giao với ĐT309B Đến tiếp giáp đường Hợp Châu - Đồng Tĩnh 8.000 4.000 1.500 5.500 2.750 750 4.200 2.100 550
+1|347.4|11 Đường huyện ĐH21(từ tiếp giáp đường Hợp Châu Đồng Tĩnh đến giáp địa phận xã Tam Quan) 8.000 4.000 1.500 5.500 2.750 750 4.200 2.100 550
+1|356.7|Từ QL 2C (Trung tâm BDCT huyện) - UBND xã Hướng Đạo cũ - ĐT309) - địa phận thị trấn Hợp Hoà
+1|360.6|8.000 4.000 2.500 6.200 3.700 2.500 4.400 2.700 1.800
+1|364.2|(cũ)
+1|372.6|12 Đường ĐH24B Từ QL 2C (Trung tâm BDCT huyện) - UBND xã Hướng Đạo (cũ) - ĐT 309 (thuộc địa phận xã Hướng
+1|376.6|5.000 3.000 800 3.900 2.300 600 2.700 1.600 400
+1|380.2|Đạo cũ)
+1|389.2|Đoạn từ TL 309 - Đến hết bờ hồ Dộc Cỏ tiếp giáp ĐH 24, Thuộc địa phận xã Hướng Đạo (cũ) 5.000 3.000 800 3.900 2.300 600 2.700 1.600 400
+1|399.0|13 Đường ĐH25 Đường Bảo Chúc - Hoàng Hoa Thuộc địa phận xã Tam Dương 6.600 2.000 1.500 4.600 1.400 1.100 3.300 1.000 800 24 342 7 6
+1|409.6|Đường nối từ đường QL2C đến Cầu Bì La (thuộc địa
+1|413.1|14 Từ QL2C Đến cầu Bì La 11.000 4.500 2.600 7.700 3.200 1.800 5.500 2.300 1.300 17 457 16 521
+1|417.2|phận xã Hợp Hòa)
+1|428.0|15 Đường từ ĐT 309 (km12+643) - Trường Tiểu học B Hợp Hòa- QL2C (km29+283) (Địa phận xã Tam Dương) 13.200 3.500 2.600 9.200 2.500 1.800 6.600 1.800 1.300 28 603 32 682
+1|440.0|QL 2C (Cầu thiện) Ngã tư tiếp giáp TL 309 27.500 19.300 13.800
+1|445.4|16 Đường trục xã Phía Tây (TT Hợp Hòa cũ)
+1|451.3|Ngã tư tiếp giáp TL 309 Hết địa phận TT Hợp Hòa (cũ) 19.800 4.500 2.600 13.900 3.200 1.800 9.900 2.300 1.300
+1|462.3|17 Đường trục xã Phía Đông (TT Hợp Hòa cũ) 13.200 9.200 6.600
+1|473.6|18 Khu dân cư Đồng Bông (Không bao gồm các ô tiếp giáp đường TL309) 11.000 7.700 5.500
+1|484.9|19 Khu dân cư tổ dân phố Điền Lương (Đồng Cổng Huyện sau đài truyền thanh) 11.000 7.700 5.500
+1|496.2|20 Khu đất dịch vụ, đấu giá QSDĐ tại đồng Quao ( không bao gồm các ô tiếp giáp với đường có tên) 11.000 7.700 5.500
+1|507.4|21 Khu đất dịch vụ, đấu giá QSDĐ đồng Cổng Cái (không bao gồm các ô tiếp giáp với đường có tên) 11.000 7.700 5.500
+1|518.7|22 Khu đất giãn dân, đấu giá QSDĐ đồng Cửa Đình, Thôn Tiên Rằm (Không bao gồm các ô tiếp giáp với đường có tên) 8.800 6.200 4.400
+1|530.0|23 Khu đất giãn dân, đấu giá QSDĐ đồng Đình Nội, Thôn Liên Bình (Không bao gồm các ô tiếp giáp Đường có tên) 4.400 3.200 2.200
+1|541.3|24 Các thửa tiếp giáp mặt đường liên xã (cũ) Hợp Hòa - An Hòa 6.600 4.900 3.300
+1|565.1|557 Bảng giá đất xã Tam Dương
+2|37.4|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+2|41.3|STT Tên đường phố
+2|45.6|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số tờ Số thửa Số tờ Số thửa
+2|54.7|25 Khu đất giãn dân, đấu giá QSDĐ đồng Xay Thôn Đồi 6.600 4.600 3.300
+2|66.0|26 Khu đất giãn dân, đấu giá QSDĐ Ao Vinh Phú 5.500 3.900 2.800
+2|77.3|27 Khu đất giãn dân, đấu giá đồng Đình Thế (Đồng Cấp 3) (Không bao gồm các ô tiếp giáp với đường có tên) 16.500 11.600 8.300
+2|88.6|28 Khu dân cư đồng Cổng Huyện và Đồng Đình Thế (Không bao gồm các ô tiếp giáp với đường có tên) 11.000 7.700 5.500
+2|99.8|29 Khu dân cư đồng Cầu Thiện (Không bao gồm các ô tiếp giáp với đường có tên) 11.000 7.700 5.500
+2|111.1|30 Khu dân cư đồng Sào (Không bao gồm các ô tiếp giáp với đường có tên) 5.500 3.900 2.800
+2|122.4|31 Khu dân cư đồng Cổng Cái 11.000 7.700 5.500
+2|134.8|Các thửa tiếp giáp đường nối từ QL2C đến đường TL 309 đi trường Tiểu học B đến Quốc Lộ 2C 13.200 9.200 6.600
+2|140.4|32 Khu dân cư đồng Thực Phẩm
+2|147.1|Các thửa còn lại (Không bao gồm các ô tiếp giáp với đường có tên) 11.000 7.700 5.500
+2|158.4|Từ đường nội thị phía Tây - QL2C - Đình Bảo Chúc 6.000 3.000 2.600 4.600 2.800 1.800 3.300 2.000 1.300
+2|164.0|33 Đường liên thôn An Hoà - Hợp Hoà
+2|169.7|Từ QL2C - Đình Bảo Chúc 4.000 2.500 2.000 3.000 1.900 1.500 2.000 1.300 1.000
+2|181.0|34 Khu TĐC phục vụ GPMB Khu công nghiệp Tam Dương 1, khu vực 2 tại khu Cánh Buồm (Trừ ô bám đường có tên) 3.500 2.100 1.400
+2|192.2|35 Khu dân cư Đồng Me (đồng Trạm Xá) băng 2 6.600 4.600 3.300
+2|203.5|36 Từ đường nối từ QL2C đến đường QL2C đi ĐT309 8.000 4.500 3.000 6.200 3.700 2.500 4.400 2.700 1.800
+2|214.8|37 Đường từ QL 2C đi nhà văn hóa Thôn Đông Cao 6.000 4.000 2.600 4.600 2.800 1.800 3.300 2.000 1.300
+2|226.1|38 Khu đất đấu giá QSDĐ và giao đất ở tại TT Hợp Hoà(cũ) - Hướng Đạo (cũ) 13.200 8.000 9.200 5.600 6.600 4.000
+2|237.4|39 Đường Hợp Châu – Đồng Tĩnh Địa phận xã Tam Dương 13.000 5.000 1.500 4.800 1.900 750 3.600 1.400 550
+2|248.7|Địa phận TT Kim Long (cũ) 6.000 4.000 1.500 700 550 500 550 450 400
+2|259.9|40 Đường Hướng Đạo- chợ số 8 Địa phận xã Hướng Đạo (cũ) 8.000 4.000 800 4.600 2.800 600 3.200 2.000 400
+2|271.5|Cổng Nhà bà Vê - Thôn Điền Trù Hết Hồ Tò Voi - Thôn Mé 1.500 1.000 800 1.100 800 600 800 500 400
+2|282.5|41 Khu đất dịch vụ, giãn dân, tái định cư và dân cư đấu giá QSDĐ (khu vực 2) tại khu Đồng Xuân, thôn Hữu Thủ 14.000 8.300 6.200
+2|293.8|42 Khu dân cư Trường Sỹ quan tăng Thiết giáp (Khu may mặc Kim Long) không bao gôm các ô tiếp giáp QL 2B mới 14.000 5.000 3.700
+2|305.1|41 Khu đồng Gốc Gạo: Không bao gồm các ô tiếp giáp với đường đã có tên 9.000 5.600 4.200
+2|316.4|44 Khu tái định cư đường cao tốc Nội Bài -Lào Cai ( không bao gồm các thửa đất tiếp giáp Đường huyện ĐH21) 12.500 1.900 1.400
+2|327.6|43 Khu tái định cư đường 500KV (không bao gồm các thửa đất tiếp giáp Đường ĐH21 (Kim Long - Tam Quan) (Đoạn 2) 12.500 1.900 1.400
+2|338.9|46 Khu làng quân nhân X32-Kho Y 12.000 1.800 1.400
+2|350.2|45 Khu đất đấu giá, giãn dân (05-06) Thôn Gô ( không bao gồm các thửa đất tiếp giáp Tỉnh lộ 310C 12.500 1.900 1.400
+2|361.5|48 Khu đất dịch vụ, đấu giá đồng Cửa Đình, thôn Đồng Vang (không bao gồm các thửa đất tiếp giáp đường Hợp Châu – Đồng Tĩnh) 8.000 5.000 3.700
+2|372.8|47 Khu đất dịch vụ, đấu giá khu May Mặc, thôn Đồng Ăng (Không gồm các ô đất tiếp giáp đường ĐT 310) 12.000 4.300 3.200
+2|384.0|50 Khu TĐC khu công nghiệp Tam Dương II - khu A, Thôn Đồng Tâm (Trục đường Hợp Châu - Đồng Tĩnh) 13.000 8.000 6.000 9.100 5.600 4.200 6.400 3.900 2.900
+2|395.8|51 Đường vành đai KCN Tam Dương I-Khu vực II Từ Trạm điện 110KV Đạo Tú Hết địa phận xã Đạo Tú (cũ) 12.000 10.000 2.300 6.100 5.100 650 4.600 3.800 500
+2|406.6|52 Đường Hợp Thịnh - Đạo Tú thuộc địa phận xã Tam Dương 15.000 12.000 1.500 11.000 8.800 650 8.250 6.600 500
+2|417.9|53 Khu Tái định cư Cao Tốc Nội Bài-Lào Cai (Thôn Lẻ, mặt cắt 7,5 m) 5.000 3.500 2.500
+2|429.2|54 Khu tái định cư đường dây 500 KV Đồng Bắn thôn Lẻ (Mặt cắt 7,5 m) 5.000 3.500 2.500
+2|441.0|55 Đường Đạo Tú - Thanh Vân Từ tiếp giáp QL2C Thôn Đình, xã Thanh Vân 6.500 3.300 2.600 4.600 2.300 1.800 3.300 1.700 1.300
+2|451.2|Đi qua địa phận hết thôn Đoàn Kết xã Đạo Tú
+2|455.0|56 Đường liên xã Từ Cầu chui đường Cao Tốc 10.000 5.000 1.500 7.100 3.300 600 5.100 2.600 450
+2|458.7|đi xã Hướng Đạo (cũ)
+2|469.0|57 Khu đất TĐC khu công nghiệp Tam Dương I khu vực II thôn Cõi 2.300 1.600 1.100
+2|481.4|58 Khu đất đấu giá, đất dịch vụ và giao đất giãn dân khu đồng Cầu Đỏ, thôn Hủng Guột (Không bao gồm các ô tiếp giáp với Đường Quốc lộ 2C) 9.000 6.300 4.600
+2|494.0|59 Đường huyện ĐH24 Đường TL309B Đường Vành đai khu công nghiêp) 6.000 4.000 800 5.300 2.300 600 3.700 1.600 400
+2|506.1|60 Khu đất đấu giá quyền sử dụng đất thôn Bồ Yên (Mặt cắt đường <13,5m không bao gồm các thửa đất tiếp giáp mặt đường Tỉnh lộ 309) 11.000 6.000 4.400 7.700 4.200 3.100 5.500 3.000 2.200
+2|518.5|61 Đoạn từ TL 309B ( Hồ Dộc Khuyến - đến hết Hồ Dộc Cỏ) ĐH 24 6.000 4.000 800 5.300 2.300 600 3.700 1.600 400
+2|530.9|62 Khu đấu giá quyền sử dụng đất khu Đồng Tướng ( Mặt cắt đường < 13,5 m không bao gồm các thửa đất tiếp giáp mặt đường TL 310C) 13.200 9.200 6.600
+2|543.2|63 Khu đấu giá quyền sử dụng đất khu Chòm Sen ( Mặt cắt đường < 13,5 m không bao gồm các thửa đất tiếp giáp mặt đường TL 310C) 13.200 9.200 6.600
+2|565.1|558 Bảng giá đất xã Tam Dương
+3|37.4|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+3|41.3|STT Tên đường phố
+3|45.6|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số tờ Số thửa Số tờ Số thửa
+3|55.1|Khu đấu đất TĐC Khu công nghiệp Tam Dương 1, khu Các ô tiếp giáp với đường giao thông nội khu có mặt cắt đường 13,5m (Trừ các ô tiếp giáp với đường có
+3|59.9|vực 2 ( Mặt cắt đường < 13,5 m không bao gồm các tên) 3.300 2.300 1.600
+3|70.2|64 thửa đất tiếp giáp mặt đường ĐH 24; Đường nối từ
+3|77.0|đường Vành đai khu CN đến đường Hợp Châu - Đồng Các ô tiếp giáp với đường giao thông nội khu có mặt cắt đường 7,5m(Trừ các ô tiếp giáp với đường có
+3|81.0|2.200 1.500 1.100
+3|84.6|Tĩnh) tên)
+3|96.5|Đoạn nhà ông Khuyến Hoa Ngã 5 Nhà bà Ân 1.000 900 800 800 700 600 500 500 400
+3|106.3|Ngã 5 Nhà bà Ân Ngã 3 Nhà ông Sơn Đè - Thôn Giếng Mát 1.000 900 800 800 700 600 500 500 400
+3|116.2|Ngã 3 Nhà ông Sơn Đè - THôn Giếng Mát Ngã 3 Nhà ông Y Thanh - Thôn Cổng Sau 1.000 900 800 800 700 600 500 500 400
+3|126.1|Đến Ngã Ba hộ ông Giáp Ngọc (Thôn Cổng
+3|129.6|Ngã 3 Cổng ông Tuyến Lụa ( Thôn Dộc Lịch) 1.000 900 800 800 700 600 500 500 400
+3|133.7|Sau)
+3|143.0|Đoạn từ Cổng Chùa Thôn Chùa Đến Hết Hồ Dộc Mé 1.000 900 800 800 700 600 500 500 400
+3|152.6|Ngã 3 ông Trường Yến ( Thôn Mé) tiếp giáp địa
+3|156.1|Từ Hồ Dộc Mé 1.000 900 800 800 700 600 500 500 400
+3|160.2|phận xã Kim Long cũ
+3|169.2|Ngã ba Nhà ông Quân Gần - Thôn Giếng Mát Ngã ba Nhà ông Châu Huệ - Thôn Bồ Yên 1.500 1.000 800 1.100 700 600 800 500 400
+3|174.8|65 Đường giao thông nông thôn
+3|179.0|Ngã ba Nhà ông Thạch Viên Thôn Yên Sơn Ngã ba Nhà ông Điều Thôn Yên Sơn 1.500 1.000 800 1.100 700 600 800 500 400
+3|188.6|Khu dân cư XN Gà Tam Dương 1.000 900 800 800 700 600 500 500 400
+3|198.7|Đoạn từ Nhà ông Bắc Be Đến hết địa phận xã Hướng Đạo cũ 2.000 1.000 800 1.500 800 600 1.000 500 400
+3|208.6|Đoạn từ Nhà ông Chung Hoài Đến nhà ông Tư Uyên 1.000 900 800 800 700 600 500 500 400
+3|218.4|Đến nhà ông Tư Uyên Đến Ngã Ba hộ ông Giáp Ngọc 1.000 900 800 800 700 600 500 500 400
+3|228.3|Đoạn từ cổng nhà ông Kìu Đến hết đất Kho Vũ Khí 1.000 900 800 800 700 600 500 500 400
+3|238.1|Đoạn từ Đập Hướng Đạo Hết Đập Làng Dọc ( tiếp giáp ĐH 24B) 1.000 900 800 800 700 600 500 500 400
+3|250.8|Xóm Chòm Sen từ Ngã ba Nhà ông Điệp thôn Quế Đến hết đất nhà ông Tâm Kim thôn Quế 1.500 1.000 800 1.100 800 600 800 500 400
+3|565.1|559 Bảng giá đất xã Tam Dương

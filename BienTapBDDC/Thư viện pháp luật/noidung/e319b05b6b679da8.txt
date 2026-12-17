@@ -1,0 +1,149 @@
+1|31.9|Phụ lục số 24
+1|46.7|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ HOÀNG CƯƠNG
+1|61.9|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|75.6|ĐVT: 1.000 đồng/m²
+1|94.8|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|102.3|STT Tên đường, phố
+1|110.2|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|123.9|Giáp địa giới hành chính Giáp địa giới hành chính
+1|130.0|1 Đường Quốc lộ 2D 5.000 2.800 2.000 2.000 1.100 800 1.500 550 300
+1|136.5|xã Vĩnh Chân xã Chí Tiên
+1|148.9|Giáp địa giới hành chính Ngã ba cổng chính nhà
+1|155.1|2 9.000 5.000 3.600 3.600 2.000 1.400 2.700 1.000 600
+1|161.5|xã Thanh Ba máy xi măng Sông Thao
+1|174.0|Ngã ba nhà máy xi măng Đường rẽ vào nhà văn hóa
+1|180.1|3 7.600 4.200 3.000 3.000 1.700 1.200 2.300 900 500
+1|186.6|Sông Thao khu 2 Ninh Dân
+1|192.3|Đường TL 314
+1|199.1|Đường rẽ vào nhà văn hóa Giáp địa giới hành chính
+1|205.2|4 4.000 2.200 1.600 1.600 900 600 1.200 500 300
+1|211.7|khu 2 Ninh Dân xã Đông Thành
+1|224.2|Đường nội bộ xi măng
+1|230.3|5 Đường tỉnh 314 mới 5.000 2.800 2.000 2.000 1.100 800 1.500 600 300
+1|236.8|Sông Thao
+1|249.3|Giáp địa giới hành chính
+1|261.8|6 Quốc lộ 2D xã Thanh Ba (xã Hanh Cù 6.800 3.800 2.700 2.700 1.500 1.100 2.000 800 400
+1|274.5|cũ)
+1|287.0|Giáp địa giới hành chính
+1|299.5|7 Quốc lộ 2D xã Thanh Ba (xã Đồng 2.200 1.200 900 900 500 400 700 300 200
+1|312.2|Xuân cũ đi qua cầu Bật)
+1|324.7|Trường tiểu học Hoàng
+1|330.8|8 Tỉnh lộ 314 2.200 1.200 900 900 500 400 700 300 200
+1|337.3|Cương
+1|352.5|Cổng trường Tiểu học Ngã ba đường rẽ đi khu 1,
+1|358.7|9 1.800 1.000 700 700 400 300 500 200 100
+1|365.1|Hoàng Cương khu 2 Hoàng Cương
+1|382.7|Ngã ba đường rẽ đi khu 1,
+1|389.0|10 Giáp Quốc lộ 2D 2.900 1.600 1.200 1.200 700 500 900 400 200
+1|395.3|Đường liên xã khu 2 Hoàng Cương
+1|410.3|Nút giao với đường giao
+1|422.7|11 Quốc lộ 2D thông nông thôn 3 (Kho 2.200 1.200 900 900 500 400 700 300 200
+1|435.5|Muối)
+1|447.9|Giáp địa giới hành chính
+1|454.1|12 Ngã ba Kho Muối 5.000 2.800 2.000 2.000 1.100 800 1.500 600 300
+1|460.5|xã Liên Minh
+1|474.8|Trụ sở công an xã Hoàng Giáp địa giới hành chính
+1|481.1|13 2.500 1.400 1.000 1.000 600 400 800 300 200
+1|487.4|Cương xã Thanh Ba
+1|503.6|Trụ sở ủy ban xã Hoàng
+1|509.8|14 Dốc Chiến Thắng 1.800 1.000 700 750 400 300 600 200 100
+1|516.2|Cương
+1|532.4|Ngã ba giáp nhà Trung Giáp địa giới hành chính
+1|538.7|15 1.400 800 600 600 300 200 480 200 100
+1|545.0|Đào xã Chí Tiên
+1|572.1|154 Bảng giá đất xã Hoàng Cương
+2|31.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|39.4|STT Tên đường, phố
+2|47.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|61.0|Ngã ba Sen xã Ninh Dân Giáp địa giới hành chính
+2|67.1|16 5.400 3.000 2.200 2.200 1.200 900 1.600 600 300
+2|73.6|cũ xã Đông Thành
+2|86.1|Trụ sở UBND xã Ninh Đường nối với đường
+2|92.2|17 2.500 1.400 1.000 1.000 600 400 800 300 200
+2|98.7|Dân cũ TL314
+2|111.1|Cổng nhà máy xi măng Cổng trụ sở Ủy ban xã
+2|117.3|18 1.800 1.000 700 700 400 300 500 200 100
+2|123.7|Sông Thao Ninh Dân cũ
+2|136.2|Trụ sở Ủy ban xã Ninh Giáp xưởng sửa chữa ô tô
+2|142.3|19 1.800 1.000 700 700 400 300 500 200 100
+2|148.2|Đường liên xã Dân cũ Cường Hương khu 2
+2|161.3|Quốc lộ 2D vào ga Vũ Ẻn
+2|173.8|20 đi qua UBND xã Vũ Yển Nút giao với ĐT314C 2.200 1.200 900 900 500 400 700 300 200
+2|186.5|cũ
+2|199.0|Dốc Sơn giáp xã Hoàng
+2|205.1|21 Quốc lộ 2D 2.200 1.200 900 900 500 400 700 300 200
+2|211.6|Cương
+2|230.2|22 Nhà văn hóa khu 5 Vũ Yển Nút giao với ĐT314C 2.200 1.200 900 900 500 400 700 300 200
+2|249.0|23 Đường liên khu 1.100 600 400 400 250 200 300 200 100
+2|261.6|24 Khu Bắc Sơn Nhà ông Vượng Xiêm Nhà ông Vinh Hà 1.400 800 600 600 300 200 400 200 100
+2|274.4|Nhà ông Tiến Hà, ông
+2|280.5|25 Khu Thống Nhất Nhà bà Yến Hải 1.400 800 600 600 300 200 400 200 100
+2|287.0|Tuấn Hà
+2|299.3|26 Khu Quyết Thắng Nhà ông Quảng Liên Nhà bà Tiển Ngọc 1.400 800 600 600 300 200 400 200 100
+2|311.9|27 Khu Quyết Tiến Nhà bà Châm Lộc Nhà ông Hồng (Thính) 1.400 800 600 600 300 200 400 200 100
+2|324.5|28 Khu An Ninh 1 Nhà bà Tiểu Phương Nhà ông Sơn Tới 1.400 800 600 600 300 200 400 200 100
+2|339.4|Nhà bà Lan Anh, ông
+2|345.7|29 Nhà ông Diệu 1.400 800 600 600 300 200 400 200 100
+2|352.0|Phước
+2|364.1|Khu Tây Sơn Đi khu Thanh Ba (nhà văn
+2|373.0|30 Ngã ba khu Hồng Phong 1.400 800 600 600 300 200 400 200 100
+2|379.5|hóa)
+2|391.9|31 ĐT 314C NVH khu 4 xã Vũ Yển cũ 1.400 800 600 600 300 200 400 200 100
+2|406.7|Nhà ông Tứ qua nhà ông
+2|413.0|32 Nhà ông Cao Hằng 1.400 800 600 600 300 200 400 200 100
+2|419.4|Các tuyến đường khác Uyên Lập
+2|437.4|33 Quốc lộ 2D Nhà bà Lưu 1.400 800 600 600 300 200 400 200 100
+2|453.2|Khu dân cư, khu đấu
+2|459.5|*
+2|465.8|giá
+2|479.0|Khu đấu giá trụ sở
+2|485.3|34 4.200 1.800 1.400
+2|491.6|UBND xã Hoàng Cương
+2|507.0|Khu đấu giá tại khu
+2|513.2|35 4.600 1.900 1.550
+2|519.6|Quyết Thắng
+2|535.0|Khu tái định cư xi măng
+2|541.2|36 1.400 600 400
+2|547.6|Phú Thọ (Băng 2)
+2|572.1|155 Bảng giá đất xã Hoàng Cương
+3|31.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|39.4|STT Tên đường, phố
+3|47.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|61.0|Khu đấu giá trụ sở làm
+3|67.1|37 3.600 1.500 1.200
+3|73.6|việc cũ trạm thuế Vũ Ẻn
+3|86.1|Khu đấu giá Đồng Uẩn
+3|92.2|38 9.000 3.800 3.000
+3|98.7|khu 5, Nông Giữa khu 2
+3|111.0|Khu TĐC dự án đường
+3|123.6|kết nối từ trung tâm xã
+3|136.2|Thanh Ba đi cụm Công
+3|148.7|39 nghiệp Bãi Ba Đông 5.400 2.250 1.800
+3|161.4|Thành qua TL314 với nút
+3|174.0|giao IC9 cao tốc Nội Bài -
+3|186.6|Lào Cai
+3|199.1|Khu TĐC dự án Đầu tư
+3|205.2|40 1.100 450 360
+3|211.7|mở rộng nhà máy Z121
+3|224.2|Đất băng 2 lô A1, A3,
+3|236.7|41 A4, A5, A6 khu TĐC số 1.800 700 500
+3|249.4|1 xi măng Sông Thao
+3|261.9|Đất tại vị trí lô A2, khu
+3|274.4|42 TĐC số A1 xi măng Sông 1.800 700 500
+3|287.1|Thao
+3|299.6|Đất băng 2, 3 khu TĐC
+3|312.1|43 số 2 và TĐC số 2 mở 1.000 550 400
+3|324.8|rộng
+3|337.3|Đất băng 2, 3, 4 của khu
+3|343.4|44 1.400 600 400
+3|349.9|đất 8%
+3|368.5|Đất khu tái định cư 400
+3|381.1|45 hộ Rừng Làng: Vị trí nằm 900 425 320
+3|393.7|2 bên đường trục chính
+3|412.5|Đất khu tái định cư 400
+3|425.0|46 hộ Rừng Làng: Các lô 600 350 260
+3|437.7|còn lại
+3|450.2|Các tuyến đường khác
+3|462.7|47 chưa có tên trong bảng 1.100 450 300
+3|475.4|giá
+3|572.1|156 Bảng giá đất xã Hoàng Cương

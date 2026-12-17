@@ -1,0 +1,58 @@
+1|30.8|Phụ lục số 104
+1|44.6|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ QUYẾT THẮNG
+1|58.9|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|72.6|ĐVT: 1.000 đồng/m²
+1|86.4|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|93.3|STT Tên đường, phố
+1|100.6|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|114.3|Giáp địa phận xã Lạc Giáp địa phận xã Toàn
+1|120.9|1 Đường Tỉnh lộ 436 2.500 1.380 1.000 1.320 570 400 1.160 500 300
+1|127.6|Sơn Thắng
+1|141.5|Đường liên xã nhánh Giáp đường tỉnh 436: Giáp xã Thượng Cốc:
+1|148.1|2 2.500 1.380 1.000 1.320 570 400 1.160 500 300
+1|154.8|1 Xóm Băn Chao Xóm Trang
+1|168.7|Đường liên xã nhánh Giáp đường tỉnh 436: Giáp xã Thượng Cốc:
+1|175.3|3 2.500 1.380 1.000 1.320 570 400 1.160 500 300
+1|182.1|2 Xóm Be Dưới Xóm Anh
+1|201.5|Đường liên xã nhánh 1:
+1|214.7|4 Cầu nối Băn Chao và Sân thể thao xóm Chẳm 1.500 830 600 600 330 280 450 300 250
+1|228.2|Trám Chất
+1|247.7|Đường liên xã Nhánh 1:
+1|260.9|5 Sân thể thao xóm Trẳm gần trạm y tế Phúc Tuy 1.200 660 480 550 270 200 360 280 200
+1|274.4|cũ
+1|293.0|6 Đường tỉnh 436 Ông Sư xóm Bai Chim 1.800 830 600 1.200 500 350 1.160 500 280
+1|316.0|7 Chợ Phú Lương Đường liên xã nhánh 1 2.500 1.380 1.000 1.320 570 400 1.160 500 300
+1|339.1|8 Ngã ba đường tỉnh 436 Đi bà Sinh xóm Bán 840 470 340 710 310 200 620 270 180
+1|361.8|Đường tỉnh 436: xóm
+1|368.4|9 Đường trục xã Đi xóm Vó 840 470 340 710 310 200 620 270 180
+1|375.1|Mương Chóng
+1|393.2|Đường tỉnh 436: xóm Đi đường liên xã nhánh
+1|399.8|10 1.200 660 480 550 270 200 360 280 200
+1|406.5|Ong Man 2: xóm Dồng Cài
+1|425.1|Đường liên xã nhánh 2: Đường liên xã nhánh 1:
+1|431.7|11 1.200 660 480 550 270 200 360 280 200
+1|438.5|xóm Dồng Cài xóm Rảy
+1|459.5|Đường liên xã nhánh 2: Đường liên xã nhánh 1:
+1|466.1|12 1.200 660 480 550 270 200 360 280 200
+1|472.8|xóm Dồng Cài xóm Châu Tróng
+1|489.3|Đường liên xã nhánh 1:
+1|502.5|13 Nhà ông Bẹt xóm Vó nhà ông Dụng xóm 960 530 390 650 450 250 500 300 190
+1|516.0|Quyển
+1|530.0|Nhà văn hóa xóm Châu Quán nhà ông Dương
+1|536.6|14 840 470 340 710 310 200 620 270 180
+1|543.4|Tróng xóm Ba Khoang
+1|571.4|436 Bảng giá đất xã Quyết Thắng
+2|30.8|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.7|STT Tên đường, phố
+2|45.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|58.7|Đường liên xã nhánh 2:
+2|65.3|15 Sân thể thao xóm Đảng 2 1.500 830 600 600 330 280 450 300 250
+2|72.0|xóm Vó
+2|78.5|Đường trục xã
+2|85.9|Giáp đường tỉnh 436:
+2|92.5|16 Đi xóm Đảng 2 1.200 660 480 550 270 200 360 280 200
+2|99.3|xóm Be Trên
+2|116.3|Các tuyến đường
+2|129.5|17 khác chưa có tên 500 300 200
+2|142.9|trong bảng giá
+2|571.4|437 Bảng giá đất xã Quyết Thắng

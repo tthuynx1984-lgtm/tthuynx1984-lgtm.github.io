@@ -1,0 +1,79 @@
+1|30.7|Phụ lục số 61
+1|43.8|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ LAI ĐỒNG
+1|57.2|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|70.0|ĐVT: 1.000 đồng/m²
+1|83.0|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|89.5|STT Tên đường, phố
+1|96.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|109.2|Giáp địa giới hành chính Giáp địa giới hành chính
+1|115.6|1 Đường Quốc lộ 32 2.640 1.450 1.060 1.060 580 420 790 440 320
+1|122.1|xã Tân Sơn xã Thu Cúc
+1|135.2|Nhà ông Quyết ngã ba
+1|141.7|2 Hết nhà ông Hùng 1.200 660 480 480 260 190 360 200 140
+1|148.2|Vèo
+1|161.2|3 Hết nhà ông Hùng Giáp khu Thừ 2 960 530 380 380 210 150 290 160 120
+1|174.2|4 Giáp khu Phắt Cầu Mít 1, giáp Xuân 2 720 400 290 290 160 120 220 120 110
+1|187.2|5 Cầu Mít 1, giáp Xuân 2 Nhà văn hoá Bến Thân 660 360 260 260 150 110 200 110 100
+1|193.2|Đường tỉnh 316I
+1|200.2|6 Cây xăng Cầu Cửa Thang 5.400 2.970 2.160 2.250 1.240 900 1.800 990 720
+1|213.1|Hết nhà ông Tịnh, khu
+1|219.6|7 Đường rẽ khu Đoàn Kết 1.500 830 600 600 330 240 450 250 180
+1|226.1|Vường
+1|239.2|8 Hộ bà Mai khu Xuân 1 Dốc Con Ma 400 220 160 160 120 110 120 110 100
+1|252.1|9 Dốc Con Ma Hộ nhà ông Việt 350 190 140 160 110 100 120 110 100
+1|265.1|10 Cầu Cửa Thang Ngã ba Sông Hào 1.800 990 720 720 400 290 540 300 220
+1|278.0|11 Giáp quốc lộ 32A Cầu Lai Đồng 1.200 660 480 480 260 190 360 200 140
+1|284.0|Đường tỉnh 316
+1|291.0|12 Cầu Lai Đồng Cầu Vường 3.600 1.980 1.440 1.440 790 580 1.080 590 430
+1|304.0|13 Cầu Vường Khu Mít 1 1.200 660 480 480 260 190 360 200 140
+1|316.9|14 Giáp khu Thừ 2 Ngã tư nhà ông Sơn 540 300 220 220 120 110 160 110 100
+1|329.9|15 Ngã tư nhà ông Sơn Ngã ba Bưu điện 600 330 240 240 130 100 180 140 120
+1|335.9|Đường tỉnh 316H
+1|342.9|Giáp địa giới hành chính
+1|349.3|16 Ngã ba Bưu điện 360 200 140 160 150 130 120 110 100
+1|355.8|xã Xuân Đài
+1|368.9|Nhà ông Trung, xóm
+1|375.4|17 Đường liên xã Nhà ông Tủng 540 300 220 220 120 110 160 110 100
+1|381.9|Chiềng
+1|401.4|18 Khu Mít 1 Nhà văn hoá khu Măng 2 480 260 190 280 150 110 210 120 110
+1|421.0|Ngã ba nhà ông Thân,
+1|427.5|19 Sân bóng khu 12 360 200 140 160 150 130 120 110 100
+1|434.0|xóm Dọc
+1|444.9|Đường trục chính
+1|449.9|20 Cầu Xuân 2 Giáp khu Kết 480 260 190 280 150 110 210 120 110
+1|465.9|Ngã ba Trường tiểu học
+1|472.4|21 Ngã ba Bưu điện 480 260 190 280 150 110 210 120 110
+1|478.8|(Sận - Lèn)
+1|493.8|22 Nhà ông Sơn Giáp khu Ít 340 190 130 200 110 80 150 110 100
+1|508.8|Đất khu Đồng Than đoạn
+1|521.8|từ nhà ông Sơn (giáp Đất khu Đồng Than nhà
+1|528.3|23 Đi Lai Đồng (ĐT 316H) 300 170 120 150 140 130 130 110 100
+1|534.8|QL32) đi Lai Đồng (ĐT ông Sơn (giáp QL32)
+1|547.7|316H)
+1|571.7|288 Bảng giá đất xã Lai Đồng
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.1|STT Tên đường, phố
+2|44.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|56.8|Đoạn từ nhà ông Nhiệt,
+2|63.3|Nhà ông Nhiệt, khu
+2|69.8|24 khu Vường đến nhà ông Nhà ông Bằn khu Đoàn 600 330 240 240 130 100 180 140 120
+2|76.3|Vường
+2|82.8|Bằn khu Đoàn
+2|95.8|Đất ở trong khu dân cư
+2|101.8|25 Toàn tuyến 360 200 140 160 150 130 130 120 110
+2|108.8|Khu Chiềng, Vường, Đồng
+2|128.4|Đất ở trong khu dân cư khu
+2|134.4|26 Toàn tuyến 300 170 120 150 140 130 130 110 100
+2|141.3|Đoàn Kết, Vường, Phắt
+2|161.1|* Khu Đấu giá
+2|173.8|27 Đấu giá khu Chợ 5.000 2.000 1.500
+2|186.8|28 Đấu giá khu Đồng Ró 5.000 2.000 1.500
+2|199.8|Đấu giá trước cửa Nhà văn
+2|206.3|29 5.000 2.000 1.500
+2|212.8|Hoá khu Vường 1
+2|225.8|30 Đấu giá khu Thính 3.500 1.400 1.050
+2|238.8|31 Đấu giá khu Thừ 2 4.000 1.600 1.200
+2|251.8|Các tuyến đường khác
+2|258.2|32 350 140 110
+2|264.7|chưa có tên trong bảng giá
+2|571.7|289 Bảng giá đất xã Lai Đồng

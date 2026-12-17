@@ -1,0 +1,39 @@
+1|32.1|Phụ lục số 27
+1|47.0|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ LIÊN MINH
+1|62.5|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|76.3|ĐVT: 1.000 đồng/m²
+1|95.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|103.4|STT Tên đường, phố
+1|111.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|127.4|Giáp địa giới hành Nghĩa trang Phương
+1|133.7|1 5.000 2.800 2.000 2.000 1.100 800 1.500 800 600
+1|140.1|chính xã Chí Tiên Nhuế
+1|157.2|Nghĩa trang Phương Đường rẽ đi phường
+1|163.6|2 5.000 2.800 2.000 2.000 1.100 800 1.500 800 600
+1|170.0|Nhuế Âu Cơ
+1|183.4|Đường Đê Tả Thao
+1|187.1|Đường rẽ đi phường
+1|193.5|3 Nghĩa trang Tăng Nhi 5.000 2.800 2.000 2.000 1.100 800 1.500 800 600
+1|199.9|Âu Cơ
+1|215.9|4 Nghĩa trang Tăng Nhi Chùa Bảo Sái 5.000 2.800 2.000 2.000 1.100 800 1.500 800 600
+1|230.0|Giáp địa giới hành
+1|236.2|5 Chùa Bảo Sái 5.000 2.800 2.000 2.000 1.100 800 1.500 800 600
+1|242.7|chính phường Âu Cơ
+1|258.4|Ngã ba tiếp nối đê Tả Giáp địa giới hành
+1|264.8|6 4.300 2.400 1.700 1.700 1.000 700 1.300 700 500
+1|271.1|Thao chính phường Âu Cơ
+1|280.1|Đường liên xã
+1|290.0|Ngã ba đường rẽ đi Giáp địa giới hành
+1|296.3|7 4.300 2.400 1.700 1.700 1.000 700 1.300 700 500
+1|302.7|nhà văn hóa khu 5 cũ chính xã Chí Tiên
+1|320.7|8 Đất hai bên đường liên khu 1.400 770 560 560 310 220 420 230 170
+1|340.4|9 Nhà ông Thử (Khu 2) Nhà ông Lực (Khu 6) 4.700 2.600 1.900 1.900 1.000 700 1.400 800 600
+1|355.2|Các tuyến đường khác Đất hai bên đường đê bối thuộc địa bàn xã
+1|364.8|10 2.200 1.200 900 900 500 300 600 400 300
+1|370.8|Lương Lỗ
+1|388.5|11 Đoạn đường trong khu dân cư 1.400 800 600 600 300 200 500 300 200
+1|408.8|12 Khu đấu giá ao ông Tụy 4.500 1.900 1.500
+1|427.4|Các tuyến đường khác chưa có
+1|433.7|13 1.100 400 300
+1|440.2|tên trong bảng giá
+1|571.9|163 Bảng giá đất xã Liên Minh

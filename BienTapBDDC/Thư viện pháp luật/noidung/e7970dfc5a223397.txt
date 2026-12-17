@@ -1,0 +1,99 @@
+1|32.1|Phụ lục số 36
+1|47.0|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ VĨNH CHÂN
+1|62.5|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|76.3|ĐVT: 1.000 đồng/m²
+1|94.5|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|100.8|STT Tên đường, phố
+1|107.6|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|120.2|Giáp địa giới hành chính xã
+1|126.4|1 Chùa Phúc Sơn 4.300 2.400 1.700 1.700 1.000 700 1.300 700 500
+1|132.9|Hạ Hòa
+1|145.5|2 Giáp chùa Phúc Sơn Nhà ông Toàn Vinh 4.300 2.400 1.700 1.700 1.000 700 1.300 700 500
+1|158.2|3 Giáp nhà ông Toàn Vinh Cống Ngòi Chan 4.800 2.600 1.900 1.900 1.100 800 1.400 800 600
+1|164.2|Đường Quốc lộ 2D
+1|170.9|4 Cống Ngòi Chan Nghĩa trang liệt sĩ 6.000 3.300 2.400 2.400 1.300 1.000 1.800 1.000 700
+1|183.6|5 Nghĩa trang liệt sĩ Trường tiểu học Vụ Cầu 6.000 3.300 2.400 2.400 1.300 1.000 1.800 1.000 700
+1|196.5|Giáp địa giới hành chính xã
+1|202.7|6 Trường tiểu học Vụ Cầu 5.400 3.000 2.200 2.200 1.200 900 1.600 900 600
+1|209.2|Hoàng Cương
+1|221.9|Đường rẽ trường THCS
+1|228.2|7 Ngã 3 giáp Quốc lộ 2D 4.800 2.600 1.900 1.900 1.100 800 1.400 800 600
+1|234.7|Vĩnh Chân
+1|247.4|Đường rẽ trường THCS
+1|253.6|8 Trạm y tế Vĩnh Chân 5.400 3.000 2.200 2.200 1.200 900 1.600 900 600
+1|260.1|Vĩnh Chân
+1|272.8|Giáp nhà ông Lượng, Khu 5
+1|278.7|Đường tỉnh 320D
+1|285.4|9 Giáp Trạm y tế Vĩnh Chân Yên Luật cũ, đoạn ngã 3 rẽ 3.000 1.700 1.200 1.200 700 500 900 500 400
+1|298.3|vào chùa Đông Yên
+1|311.0|Nhà ông Lượng Khu 5 Yên
+1|317.4|Giáp địa giới hành chính xã
+1|323.6|10 Luật cũ, đoạn ngã 3 đường rẽ 2.100 1.160 840 840 460 340 630 350 250
+1|330.1|Yên Kỳ
+1|336.4|vào chùa Đông Yên
+1|349.0|11 Ngân hàng nông nghiệp Cầu Bờ Lối 3.000 1.700 1.200 1.200 700 500 900 500 400
+1|361.8|12 Cầu Bờ Lối Ngã 3 ông Kiên Hằng 1.400 770 560 560 310 220 420 230 170
+1|367.8|Đường trục chính
+1|374.5|13 Ngã 3 bà Liễu Cửa ngòi 2 miệng 1.100 600 400 400 250 200 300 200 100
+1|387.2|14 Cửa ngòi 2 miệng Ngã 4 đường tỉnh 320D 1.200 700 500 500 300 200 400 200 100
+1|400.0|Ngã ba Bưu điện điểm Lang
+1|406.3|15 Đường sắt cắt ngang 4.200 2.300 1.700 1.700 900 700 1.300 700 500
+1|412.8|Sơn
+1|425.5|Nhà ông Thắng Huyền (Khu
+1|431.8|16 Đường sắt cắt ngang 3.600 2.000 1.400 1.400 800 600 1.100 600 400
+1|438.2|3 Lang Sơn cũ)
+1|451.0|Nhà ông Ngọc (Khu 1 Lang Ngã 3 nhà ông Tùng Lĩnh
+1|457.2|17 2.700 1.500 1.100 1.100 600 400 800 400 300
+1|463.7|Sơn cũ) (Khu 2 Lang Sơn cũ)
+1|473.9|Đường liên xã
+1|477.8|Cổng trường tiểu học Mai
+1|484.1|18 Kênh Lửa Việt 2.100 1.160 840 840 460 340 630 350 250
+1|490.6|Tùng
+1|506.2|Giáp địa giới hành chính xã Giáp nhà ông Tuần Tình
+1|512.4|19 2.400 1.300 1.000 1.000 500 400 700 400 300
+1|518.9|Hạ Hòa (Lang Sơn cũ)
+1|534.5|Nhà ông Tuần Tình (Lang Giáp ngã 3 nhà ông Hiền
+1|540.7|20 3.000 1.700 1.200 1.200 700 500 900 500 400
+1|547.2|Sơn cũ) Liệu (Khu 3 Lang Sơn cũ)
+1|571.9|194 Bảng giá đất xã Vĩnh Chân
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.1|STT Tên đường, phố
+2|43.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|62.8|Ngã 3 nhà ông Hiền Liệu Ngã 3 nhà ông Hải Hoa Yên
+2|69.0|21 2.100 1.160 840 840 460 340 630 350 250
+2|75.5|(Khu 3 Lang Sơn cũ) Luật cũ (giáp TL 320D)
+2|94.0|Đường liên xã Giáp địa giới hành chính xã
+2|100.8|22 Đường rẽ đập Thắng Lợi 2.500 1.400 1.000 1.000 600 400 800 400 300
+2|107.3|Yên Kỳ
+2|120.0|Ngã 3 nhà ông Dụ Liệu khu
+2|126.3|23 Lối rẽ đập Thắng Lợi 2.500 1.400 1.000 1.000 600 400 800 400 300
+2|132.8|4, xã Yên Luật cũ
+2|145.0|24 Đoạn đường liên thôn xóm 800 440 320 320 180 130 240 130 100
+2|158.2|Ngã tư đường tỉnh 320D
+2|164.6|Giáp nhà ông Liên Thuần
+2|170.8|25 (cổng ngân hàng cũ) qua 2.700 1.500 1.100 1.100 600 400 800 400 300
+2|177.3|khu 9 Vĩnh Chân cũ
+2|183.6|UBND xã Vĩnh Chân cũ
+2|189.5|Các tuyến đường khác
+2|196.3|26 Nhà ông Hạnh, khu 7 Nhà ông Phách khu 7 2.400 1.300 1.000 1.000 500 400 700 400 300
+2|209.1|Nhà ông Liên Thuần khu 9 Khu 12 Thôn Chân Lao Vĩnh
+2|215.3|27 1.000 550 400 500 280 200 400 220 160
+2|221.8|Vĩnh Chân cũ Chân cũ
+2|234.4|28 Khu 13 Vụ Cầu Khu 14 Vụ Cầu 1.000 550 400 500 280 200 400 220 160
+2|247.3|* Khu đấu giá
+2|259.5|Đấu giá khu 2 Lang
+2|265.7|29 4.000 1.600 1.200
+2|272.2|Sơn cũ
+2|284.9|Đấu giá khu 2 Yên
+2|291.2|30 4.000 1.600 1.200
+2|297.7|Luật cũ
+2|310.4|Đấu giá khu 2 Mai
+2|316.6|31 4.000 1.600 1.200
+2|323.1|Tùng cũ
+2|335.8|Đấu giá khu 11 Chân
+2|342.1|32 3.700 1.500 1.100
+2|348.6|Lao Vĩnh Chân cũ
+2|361.3|Các tuyến đường khác
+2|373.9|33 chưa có tên trong 500 200 150
+2|386.7|bảng giá
+2|571.9|195 Bảng giá đất xã Vĩnh Chân

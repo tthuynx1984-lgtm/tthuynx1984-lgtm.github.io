@@ -1,0 +1,84 @@
+1|30.7|Phụ lục số 83
+1|43.4|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ ĐỨC NHÀN
+1|56.4|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|69.0|ĐVT: 1.000 đồng/m²
+1|87.3|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|93.5|STT Tên đường, phố
+1|100.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|112.7|Giáp địa giới hành chính xã Nhà ông Sại (thửa 106 tờ
+1|118.8|1 520 410 290 390 170 140 340 200 150
+1|125.3|Tân Pheo LN01)
+1|137.8|Giáp địa giới hành chính
+1|144.0|Nhà ông Sại (thửa 106 tờ
+1|150.3|2 tỉnh Sơn La (xóm Ấm, xã 520 410 290 390 170 140 340 200 150
+1|156.6|LN01)
+1|163.0|Đức Nhàn)
+1|171.3|Đưởng Tỉnh lộ 433
+1|181.7|Giáp địa giới hành chính xã
+1|188.0|3 Ngã ba Xóm Nà Mười 520 410 290 390 170 140 340 200 150
+1|194.3|Tân Pheo (xóm Nà Lốc)
+1|215.7|Ngã ba Mọc qua nghĩa
+1|221.9|4 Hết xóm Nghê 410 290 270 170 140 130 200 150 120
+1|228.3|trang Mọc
+1|249.8|Trường trung học cơ sở Giáp địa giới hành chính xã
+1|256.0|5 400 220 160 250 200 150 200 140 100
+1|262.4|Mường Chiềng Tân Pheo (xóm Ca Lông)
+1|274.4|Đường liên xã
+1|281.2|Giáp địa giới hành chính xã
+1|293.7|6 Ngã ba Bản Hạ Tân Pheo (ngã ba Cửa 400 220 160 250 200 150 200 140 100
+1|306.4|Bao)
+1|318.9|Ngã ba giáp đường tỉnh
+1|325.0|7 Hết xóm Đầm Phế 290 270 230 190 150 130 170 160 150
+1|331.5|433
+1|346.7|Ngã ba Xóm Nghê qua
+1|359.2|8 trường PTDTBT Tiểu học Ngã ba xóm Nghê 250 200 150 180 140 120 150 120 100
+1|371.9|và Trung học Đồng Nghê
+1|393.5|Trụ sở Ủy ban nhân dân xã
+1|406.1|Ngã 3 đường đi xóm Mường Tuổng (cũ), kéo dài
+1|412.4|9 410 290 270 170 140 130 200 150 120
+1|418.8|Tuổng Bãi thêm 200 m về hướng nhà
+1|431.4|Đường trục chính ông Lanh, xóm Đầm Phế
+1|450.2|Đường liên thôn đi xóm
+1|456.3|10 290 270 230 190 150 130 170 160 150
+1|462.8|Kế, Pù Hao
+1|480.6|Đường liên thôn từ Bản Hạ
+1|486.8|11 290 270 230 190 150 130 170 160 150
+1|493.2|vào khu Đá Trắng
+1|516.1|Đường liên xã kéo dài từ
+1|522.4|Ngã ba đường đi xóm
+1|528.6|12 trục đường tỉnh lộ 433 vào 290 270 230 190 150 130 170 160 150
+1|535.0|Tuổng Bãi
+1|541.3|xóm Tuổng Đồi, kéo dài
+1|572.1|372 Bảng giá đất xã Đức Nhàn
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.0|STT Tên đường, phố
+2|43.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|56.0|Đường liên thôn (đường ô
+2|68.6|tô) từ khu vực II vào hết
+2|74.9|13 Đường trục chính 290 270 230 190 150 130 170 160 150
+2|81.3|địa phận xóm Tuổng Đồi,
+2|93.9|Đầm Phế, xóm Tuổng Bãi
+2|106.3|Đường trục chính nội xóm
+2|112.5|14 250 200 150 180 140 120 150 120 100
+2|118.9|Bưa Cốc
+2|131.4|Đường trục chính nội xóm
+2|137.5|15 250 200 150 180 140 120 150 120 100
+2|144.0|Cơi
+2|156.5|Đường trục chính nội xóm
+2|162.6|16 250 200 150 180 140 120 150 120 100
+2|169.1|Bưa Sen
+2|181.6|Đường trục chính nội xóm
+2|187.3|17 Đường liên thôn, xóm 250 200 150 180 140 120 150 120 100
+2|194.2|Nước Mọc
+2|206.7|Đường trục chính nội xóm
+2|212.8|18 250 200 150 180 140 120 150 120 100
+2|219.3|Ấm
+2|231.6|Đường trục chính nội xóm
+2|244.2|Chiềng Cang, xóm Nà
+2|250.5|19 250 200 150 180 140 120 150 120 100
+2|256.8|Mười, xóm Bản Hạ, xóm
+2|269.4|Kế
+2|291.5|Các tuyến đường khác
+2|304.1|20 chưa có tên trong bảng 290 190 170
+2|316.7|giá
+2|572.1|373 Bảng giá đất xã Đức Nhàn

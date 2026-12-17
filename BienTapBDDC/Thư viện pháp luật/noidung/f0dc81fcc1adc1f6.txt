@@ -1,0 +1,136 @@
+1|30.9|Phụ lục số 67
+1|44.3|BẢNG GIÁ ĐẤT Ở, ĐẤT THƯƠNG MẠI DỊCH VỤ, ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ SƠN LƯƠNG
+1|58.1|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|71.5|ĐVT: 1.000 đồng/m²
+1|86.0|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|93.8|STT Tên đường, phố
+1|102.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|118.5|Giáp địa giới hành chính
+1|125.0|1 Cầu Trắng Mỹ Lung (cũ) 940 520 370 370 210 150 280 160 110
+1|131.5|xã Văn Lang
+1|151.8|2 Cầu Trắng Mỹ Lung (cũ) Cầu Ngòi Lao 940 520 370 370 210 150 280 160 110
+1|173.0|3 Cầu Ngòi Lao Trạm y tế 2.880 1.580 1.150 1.150 630 460 860 480 350
+1|193.1|4 Trạm y tế Khe Roóc 3.600 1.980 1.440 1.440 790 580 1.080 590 430
+1|214.4|5 Khe Roóc Khe Thừa 2.880 1.580 1.150 1.150 630 460 860 480 350
+1|236.6|6 Khe Thừa Khu tái định cư Trổ Lao 840 460 340 340 190 130 250 140 100
+1|258.1|7 Khu tái định cư Trổ Lao Cầu Ngồi Rùa 4.200 2.310 1.680 1.680 920 670 1.260 690 500
+1|272.9|Đường Quốc lộ 70B
+1|280.8|8 Cầu Ngồi Rùa Nhà ông Hà Tiến Sơn 4.200 2.310 1.680 1.680 920 670 1.260 690 500
+1|298.1|Giáp nhà ông Hà Tiến
+1|304.6|9 Cầu ông Ghi 5.400 2.970 2.160 2.160 1.190 860 1.620 890 650
+1|311.1|Sơn
+1|324.4|Điểm trường mầm non
+1|330.9|10 Cầu ông Ghi 4.200 2.310 1.680 1.680 920 670 1.260 690 500
+1|337.3|Lương Sơn
+1|353.5|Điểm trường mầm non
+1|360.0|11 Cầu A 3.500 1.930 1.400 1.400 770 560 1.050 580 420
+1|366.5|Lương Sơn
+1|385.8|12 Cầu A Nhà ông Đoan 5.400 2.970 2.160 2.160 1.190 860 1.620 890 650
+1|410.8|Giáp địa giới hành chính
+1|417.3|13 Nhà ông Đoan 3.500 1.930 1.400 1.400 770 560 1.050 580 420
+1|423.8|xã Xuân Viên
+1|451.5|14 Ngã ba Sơn Lương Cầu Sáu Hợp 3.600 1.980 1.440 1.440 790 580 1.080 590 430
+1|479.2|15 Cầu Sáu Hợp Hết Trạm kiểm lâm 3.000 1.650 1.200 1.200 660 480 900 500 360
+1|483.3|Đường tỉnh 321C
+1|505.0|Giáp địa giới hành chính
+1|511.5|16 Giáp Trạm kiểm lâm 2.040 1.120 820 820 450 330 610 340 250
+1|518.0|xã Tiên Lương
+1|539.5|Giáp địa giới hành chính
+1|545.9|17 Đường tỉnh 321B Ngã ba cầu Ngòi rùa 3.600 1.980 1.440 1.440 790 580 1.080 590 430
+1|552.4|xã Văn Lang
+1|571.7|302 Bảng giá đất xã Sơn Lương
+2|31.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|39.7|STT Tên đường, phố
+2|47.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|65.7|18 Cầu Ngòi Lao Hết dốc Mo 940 520 370 370 210 150 280 160 110
+2|84.8|Giáp địa giới hành chính
+2|91.3|19 Hết dốc Mo 700 390 280 280 150 110 210 150 120
+2|97.8|xã Hiền Lương
+2|116.5|Đường liên xã Giáp địa giới hành chính Đường ống nước Phai
+2|124.2|20 600 330 240 240 130 110 180 120 100
+2|130.6|xã Xuân Viên Ngà
+2|153.7|Giáp địa giới hành chính
+2|160.2|21 Cây xăng Mỹ Lương 3.000 1.650 1.200 1.200 660 480 900 500 360
+2|166.6|xã Văn Lang
+2|185.4|Cụm công nghiệp Lương
+2|191.9|22 Đường trục chính Quốc lộ 70B 1.500 830 600 600 330 240 450 250 180
+2|198.4|Sơn
+2|214.8|Đoạn nối từ QL 70B
+2|221.3|23 Quốc lộ 70B Trường mầm non 4.800 2.640 1.920 1.920 1.060 770 1.440 790 580
+2|227.8|đến trường mầm non
+2|248.4|Đoạn từ trường mầm
+2|261.4|24 non đến Đường tỉnh Trường mầm non Đường tỉnh 321C 720 400 300 300 160 120 220 120 110
+2|274.3|321C
+2|300.4|25 Đường JICA Giáp xã Xuân An cũ Giáp xã Mỹ Lương cũ 720 400 300 300 160 120 220 120 110
+2|329.2|Dọc các tuyến đường
+2|342.1|26 thôn xóm thuộc khu 660 360 260 290 160 120 210 110 100
+2|355.1|trung tâm và chợ xã
+2|375.6|Khu đấu giá, tái
+2|382.0|*
+2|388.6|định cư
+2|402.1|Khu đấu giá quyền
+2|415.1|sử dụng đất ở khu
+2|428.1|27 Vĩnh Thịnh, xã Sơn 5.500 2.200 1.650
+2|441.0|Lương (xã Mỹ
+2|454.0|Lương cũ)
+2|472.1|Khu đấu giá khu 9
+2|478.6|28 2.880 1.200 960
+2|485.1|(Mỹ Lung cũ)
+2|506.3|Khu đấu giá quyền
+2|519.3|sử dụng đất ở khu 5,
+2|525.8|29 8.000 4.000 3.200
+2|532.3|xã Sơn Lương (xã
+2|545.2|Mỹ Lung cũ)
+2|571.7|303 Bảng giá đất xã Sơn Lương
+3|31.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|39.7|STT Tên đường, phố
+3|47.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|65.9|Khu đấu giá quyền
+3|78.9|sử dụng đất ở khu 7,
+3|85.4|30 5.000 2.000 1.500
+3|91.9|xã Sơn Lương (xã
+3|104.8|Mỹ Lung cũ)
+3|125.7|Khu Tái định cư Liên
+3|132.2|31 500 200 150
+3|138.7|An
+3|156.4|Khu đấu giá quyền
+3|169.4|sử dụng đất ở khu
+3|182.4|32 Đồng Ve - Văn Phú, 6.000 2.400 1.800
+3|195.4|xã Sơn Lương (xã
+3|208.3|Mỹ Lương cũ)
+3|229.6|Khu Tái định cư khu
+3|242.5|Sơn tình, xã Sơn
+3|249.0|33 500 200 150
+3|255.5|Lương (Lương Sơn
+3|268.4|Cũ)
+3|296.4|Khu đấu giá quyền
+3|309.4|sử dụng đất ở khu
+3|322.3|34 Tân Lập - Xuân Tân, 5.000 2.000 1.500
+3|335.3|xã Sơn Lương (xã
+3|348.3|Lương Sơn cũ)
+3|374.2|Khu đấu giá quyền
+3|387.1|sử dụng đất ở khu
+3|400.1|35 Sơn Tình, xã Sơn 5.000 2.000 1.500
+3|413.1|Lương (xã Lương
+3|426.0|Sơn cũ)
+3|449.7|Khu đấu giá quyền
+3|462.6|sử dụng đất ở khu
+3|475.6|36 Đình A - Tân Sơn, xã 6.500 2.600 1.950
+3|488.6|Sơn Lương (xã
+3|501.5|Lương Sơn cũ)
+3|530.3|Khu đất đấu giá
+3|536.8|37 600 250 200
+3|543.3|thuộc khu vực còn lại
+3|571.7|304 Bảng giá đất xã Sơn Lương
+4|31.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|39.7|STT Tên đường, phố
+4|47.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|62.6|Đất tại các khu tái
+4|75.5|định cư đã xây dựng
+4|82.0|38 600 240 180
+4|88.5|hạ tầng thuộc các xã,
+4|101.5|thị trấn
+4|115.9|Các tuyến đường
+4|128.8|39 khác chưa có tên 360 160 120
+4|141.8|trong bảng giá
+4|571.7|305 Bảng giá đất xã Sơn Lương

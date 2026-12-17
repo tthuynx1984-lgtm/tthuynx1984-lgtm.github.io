@@ -1,0 +1,172 @@
+1|31.6|Phụ lục số 115
+1|45.9|BẢNG GIÁ ĐẤT Ở, ĐẤT THƯƠNG MẠI DỊCH VỤ, ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ LẠC LƯƠNG
+1|59.4|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|72.3|ĐVT: 1.000 đồng/m²
+1|85.3|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|91.6|STT Tên đường, phố
+1|98.6|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|111.3|Giáp ranh xã Yên Thủy
+1|124.1|(xóm Đội 2) chạy dọc theo Hết địa phận xã Lạc
+1|130.5|1 Đường Hồ Chí Minh 9.500 7.130 4.750 6.200 4.300 1.900 5.300 3.700 2.700
+1|137.0|hai bên đường đi về phía xã Lương (xóm Hợp Lý)
+1|149.8|An Bình
+1|162.7|Điểm giao nhau với đường
+1|169.0|Điểm giao nhau với đường
+1|175.5|Hồ Chí Minh (xóm Đội 2)
+1|181.9|2 Đường Quốc lộ 21B Hồ Chí Minh (xóm Bãi 2.550 1.990 1.420 1.700 1.400 1.000 1.500 1.200 800
+1|188.4|chạy dọc theo hai bên
+1|194.7|Cả)
+1|201.2|đường
+1|214.1|Ngã ba đường Hồ Chí Minh Hết địa phận xã Lạc
+1|226.9|3 Đường tỉnh 443 (xóm Tròng) chạy dọc theo Lương (giáp với xã Yên 2.350 1.830 1.310 1.600 1.300 900 1.400 1.100 800
+1|239.7|hai bên đường Phú)
+1|252.6|Đường liên xã Yên
+1|265.4|4 Thủy - Lạc Lương - Giáp ranh giới xã Yên Thủy Giáp ranh giới xã Lạc Sơn 2.300 1.730 1.440 760 570 480 660 500 420
+1|278.3|Lạc Sơn
+1|297.9|Ngã tư đường Hồ Chí Minh
+1|310.8|(thửa đất số 14, tờ bản đồ số
+1|317.3|Ngã tư tiếp giáp đường ĐT
+1|323.6|5 47, xóm Bãi Đa) chạy dọc 2.200 1.720 1.230 1.500 1.200 800 1.300 1.000 700
+1|330.1|443
+1|336.5|theo hai bên đường đi về
+1|349.3|xóm Yên Tân
+1|369.1|Ngã tư tiếp giáp đường ĐT Ngã ba UBND xã Lạc Sỹ
+1|375.5|6 1.150 960 770 570 480 380 500 420 340
+1|382.0|443 cũ
+1|406.4|Ngã ba đường Hồ Chí Minh
+1|414.5|Đường liên xã, trục
+1|419.3|(xóm Thịnh Minh) chạy dọc
+1|425.8|xã Hết địa phận xã Lạc
+1|432.1|7 theo hai bên đường (đường 2.200 1.720 1.230 1.500 1.200 800 1.300 1.000 700
+1|438.6|Lương
+1|445.0|Liên Phú 3) qua chợ Bông
+1|457.8|Bạc đi xã An Bình
+1|484.9|Ngã tư gần UBND xã Lạc
+1|497.8|Lương cũ chạy dọc theo hai
+1|510.6|bên đường đi hướng xóm Hết địa phận xã Lạc
+1|517.1|8 1.600 1.340 1.070 790 660 530 690 580 470
+1|523.5|Nhuội giao với đường liên Lương (giáp xã Yên Thủy)
+1|536.3|xã Yên Thủy - Lạc Lương -
+1|549.2|Lạc Sơn
+1|571.8|528 Bảng giá đất xã Lạc Lương
+2|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.0|STT Tên đường, phố
+2|44.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|56.7|Ngã tư đường Hồ Chí Minh
+2|69.5|(thửa đất số 41, tờ bản đồ số
+2|76.0|Đường liên thôn xóm,
+2|82.4|9 79 - xóm Bãi Đa) chạy dọc Hết địa phận xóm Bãi Đa 1.750 970 700 1.200 900 600 900 600 500
+2|88.9|trục xóm
+2|95.2|theo hai bên đường đi về
+2|108.1|phía xóm Ráng
+2|126.4|Xóm Bãi Đa (thửa đất số 31,
+2|139.3|tờ bản đồ số 105) đi xóm Xóm Tròng tiếp giáp với
+2|145.7|10 1.150 840 480 780 560 370 650 470 300
+2|152.1|Chồn Nâu qua xóm Khuyển, đường Hồ Chí Minh
+2|164.9|xóm Hồng
+2|187.5|Điểm tiếp giáp với đường
+2|200.4|Hồ Chí Minh (thửa đất số
+2|213.2|132, tờ bản đồ số 19 - xóm
+2|226.1|Hợp Nhất) chạy dọc theo Điểm giao nhau với đường
+2|238.9|11 hai bên đường đi về phía Hồ Chí Minh (thửa đất số 1.650 1.240 660 1.100 700 400 900 700 400
+2|251.7|xóm Hợp Lý qua ngã tư 1, tờ bản đồ số 8)
+2|264.6|(thửa đất số 81, tờ bản đồ số
+2|277.4|7) tiếp tục chạy dọc theo hai
+2|290.3|bên đường
+2|307.4|Ngã ba đường Hồ Chí Minh
+2|320.3|12 đi sòng Roi điểm đầu thửa Điểm cuối thửa 22, tờ 10 1.650 1.210 880 1.100 800 500 900 700 400
+2|327.2|Đường liên thôn xóm,
+2|333.1|số 3, tờ 20
+2|340.1|trục xóm
+2|350.3|Cầu Gò Đối đi về phía xóm
+2|356.8|13 Hết xóm Minh Tiến 1.650 1.210 880 1.100 800 500 900 700 400
+2|363.1|Minh Tiến (xóm Ang cũ)
+2|386.8|Xóm Minh Tiến (từ thửa đất
+2|393.2|Hết địa phận xóm Minh
+2|399.6|14 số 55, tờ bản đồ số 47 đi về 1.650 1.210 880 1.100 800 500 900 700 400
+2|406.1|Tiến
+2|412.5|phía xóm Quyết Thắng
+2|438.1|Ngã ba đường Quốc lộ 21B Xóm Hiệu tiếp giáp đường
+2|444.6|15 1.650 1.210 880 1.100 800 500 900 700 400
+2|451.0|cũ Bảo Hiệu đi Hữu Lợi
+2|476.7|16 Nhà ông Lục xóm Đầm Nhà bà Thượng xóm Hồng 1.650 1.210 880 1.100 800 500 900 700 400
+2|496.0|Đường Hồ Chí Minh giáp
+2|502.3|17 Quèn Tối 1.650 1.210 880 1.100 800 500 900 700 400
+2|508.8|nhà ông Dán
+2|521.7|Ngã ba ông Bùi Văn Xuân
+2|534.5|18 đến ngã ba nhà ông Quách Hồ xóm Ráng 1.050 800 450 430 430 340 650 510 290
+2|547.4|Văn Thủy đi thẳng
+2|571.8|529 Bảng giá đất xã Lạc Lương
+3|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|37.0|STT Tên đường, phố
+3|44.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|56.7|Ngã ba đường liên xã và
+3|69.5|xóm Hơm (thửa đất số 1, tờ
+3|75.9|19 Hồ Hơm 1.050 800 450 430 430 340 650 510 290
+3|82.4|79) chạy dọc theo hai bên
+3|95.2|đường xóm Hơm
+3|108.1|Nhà ông Trương Đức Chiến
+3|114.4|Hết đất nhà ông Trương
+3|120.9|20 (thửa 83, tờ 79) chạy dọc 2 1.050 800 450 430 430 340 650 510 290
+3|127.3|Đức Dịu (thửa 74, tờ 76)
+3|133.7|bên đường
+3|146.6|Ngã ba xóm Khạ đi qua nhà Nhà ông Quách Văn Lực
+3|152.9|21 1.050 800 450 430 430 340 650 510 290
+3|159.4|văn hóa xóm Khạ (tờ 42 thửa 101)
+3|178.6|Ngã ba giáp nhà ông Bùi
+3|185.1|Nhà ông Bùi Văn Bạch (tờ
+3|191.5|22 Văn Tho đi qua nhà văn hóa 1.050 800 450 430 430 340 650 510 290
+3|198.0|15 thửa 109)
+3|204.3|xóm Bèo đi quan hồ bèo
+3|223.7|Ngã ba bê tông cạnh nhà
+3|230.0|Đường liên xã Yên Lạc -
+3|236.5|ông Nhầu, xóm Pơng chạy
+3|242.9|23 Đa Phúc - Bình Chân 1.050 800 450 430 430 340 650 510 290
+3|249.3|dọc theo hai bên đường đi
+3|255.7|(huyện Lạc Sơn)
+3|262.2|xóm Bèo
+3|275.0|Nhà văn hóa xóm Lương
+3|287.9|Thành chạy dọc theo hai
+3|293.7|24 Đường liên thôn xóm, Đường ĐT 443 1.050 800 450 430 430 340 650 510 290
+3|300.7|bên đường đi hướng xóm
+3|306.6|trục xóm
+3|313.6|Quyết Thắng
+3|326.4|Ngã ba nhà ông Pi, xóm
+3|332.8|Nhà ông Trương Đức Dim,
+3|339.2|25 Ráng chạy rọc theo hai bên 1.050 800 450 430 430 340 650 510 290
+3|345.6|xóm Sào
+3|352.1|đường
+3|364.9|Ngã ba UBND xã Lạc Sỹ Hết đất ở nhà ông Bùi và
+3|377.8|26 (cũ) chạy dọc theo hai bên hết đất ở của nhà ông Bùi 850 700 600 340 290 250 290 250 220
+3|390.6|đường đi xóm Thống Nhất Văn Dìn, xóm Sào Vót
+3|403.4|Hết đất nhà ông Bùi Văn
+3|409.8|27 UBND xã Lạc Sỹ cũ 850 700 600 340 290 250 290 250 220
+3|416.3|Ương (xóm Dân Lập)
+3|435.5|Ngầm qua suối Cái, xóm Hết đất ở nhà ông Bùi Văn
+3|442.0|28 900 500 360 560 420 300 470 370 230
+3|448.3|Thống Nhất Đoàn, xóm Thống Nhất
+3|467.7|Ngã 4 đường tỉnh 443 đến
+3|474.0|Xóm Quyết Thắng (hết địa
+3|480.5|29 nhà văn hóa xóm Lương 900 500 360 560 420 300 470 370 230
+3|486.9|phận xóm Lương Cao)
+3|493.3|Cao
+3|506.2|Ngã ba xóm Ráng đi qua Nhà ông Bùi Văn Dình (tờ
+3|512.5|30 900 500 360 560 420 300 470 370 230
+3|519.0|xóm Nhang 49 thửa 32) xóm Sào
+3|531.9|Ngã ba cổng Chào Lương Hết khu dân cư Lương
+3|538.2|31 900 500 360 560 420 300 470 370 230
+3|544.7|Tiến Tiến
+3|571.8|530 Bảng giá đất xã Lạc Lương
+4|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|37.0|STT Tên đường, phố
+4|44.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|56.7|Nhà ông Bùi Văn Dậu thửa Hết đất nhà Quách tất
+4|63.0|32 900 500 360 560 420 300 470 370 230
+4|69.0|Đường liên thôn xóm, đất số 213, tờ 106 Minh thửa 165, tờ 99
+4|81.9|trục xóm Nhà ông Bùi Trọng Khang Ngã ba giáp nhà ông Bùi
+4|88.7|33 900 500 360 560 420 300 470 370 230
+4|95.2|thửa đất số 184, tờ 105 Văn Lành thửa 19, tờ 93
+4|108.1|Các tuyến đường
+4|120.9|34 khác chưa có tên 500 190 140
+4|133.7|trong bảng giá
+4|571.8|531 Bảng giá đất xã Lạc Lương

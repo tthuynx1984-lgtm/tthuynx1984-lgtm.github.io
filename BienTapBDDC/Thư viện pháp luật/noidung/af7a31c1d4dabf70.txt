@@ -1,0 +1,139 @@
+1|53.0|HỘI ĐỒNG NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|68.0|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|98.8|Số: 84/2025/NQ-HĐND Phú Thọ, ngày 30 tháng 12 năm 2025
+1|146.2|NGHỊ QUYẾT
+1|162.4|Quy định chế độ ưu đãi miễn tiền thuê đất đối với dự án thuộc danh mục
+1|178.5|các loại hình, tiêu chí quy mô, tiêu chuẩn xã hội hóa do Thủ tướng
+1|194.6|Chính phủ quyết định, dự án phi lợi nhuận và cơ sở thực hiện xã hội hóa
+1|210.7|trên địa bàn tỉnh Phú Thọ
+1|248.6|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|270.8|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15
+1|286.9|được sửa đổi, bổ sung bởi Luật số 87/2025/QH15;
+1|309.0|Căn cứ Luật Đầu tư số 61/2020/QH14 được sửa đổi, bổ sung bởi Luật số
+1|325.0|03/2022/QH15 và Luật số 57/2024/QH15;
+1|347.1|Căn cứ Luật Đất đai số 31/2024/QH15 được sửa đổi, bổ sung bởi Luật số
+1|363.2|43/2024/QH15;
+1|385.3|Căn cứ Nghị định số 31/2021/NĐ-CP ngày 26 tháng 3 năm 2021 của
+1|401.5|Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đầu tư
+1|417.6|được sửa đổi, bổ sung bởi Nghị định số 239/2025/NĐ-CP ngày 03 tháng 9 năm
+1|433.7|2025 của Chính phủ;
+1|455.7|Căn cứ Nghị định số 103/2024/NĐ-CP ngày 30 tháng 7 năm 2024 của
+1|471.8|Chính phủ quy định về tiền sử dụng đất, tiền thuê đất được sửa đổi, bổ sung bởi
+1|487.9|Nghị định số 291/2025/NĐ-CP ngày 06 tháng 11 năm 2025 của Chính phủ;
+1|510.1|Căn cứ Nghị định số 230/2025/NĐ-CP ngày 19 tháng 8 năm 2025 của
+1|526.2|Chính phủ quy định các trường hợp khác được miễn, giảm tiền sử dụng đất, tiền
+1|542.3|thuê đất theo quy định tại khoản 2 điều 157 Luật Đất đai năm 2024;
+1|564.3|Xét Tờ trình số 11538/TTr-UBND ngày 16 tháng 12 năm 2025 của Ủy ban
+1|580.4|nhân dân tỉnh về đề nghị ban hành Nghị quyết quy định chế độ ưu đãi miễn tiền
+1|596.5|thuê đất đối với dự án thuộc danh mục các loại hình, tiêu chí quy mô, tiêu chuẩn
+1|612.6|xã hội hóa do Thủ tướng Chính phủ quyết định và dự án phi lợi nhuận trên địa
+1|628.8|bàn tỉnh Phú Thọ; Báo cáo thẩm tra của Ban Kinh tế - Ngân sách Hội đồng nhân
+1|644.9|dân tỉnh; ý kiến thảo luận của đại biểu Hội đồng nhân dân tỉnh tại kỳ họp;
+1|667.0|Hội đồng nhân dân ban hành Nghị quyết quy định chế độ ưu đãi miễn tiền
+1|683.1|thuê đất đối với dự án thuộc danh mục các loại hình, tiêu chí quy mô, tiêu chuẩn
+1|699.1|xã hội hóa do Thủ tướng Chính phủ quyết định, dự án phi lợi nhuận và cơ sở
+1|715.2|thực hiện xã hội hóa trên địa bàn tỉnh Phú Thọ.
+1|737.6|Điều 1. Phạm vi điều chỉnh
+1|759.5|Nghị quyết này quy định chế độ ưu đãi miễn tiền thuê đất đối với dự án
+1|775.6|thuộc danh mục các loại hình, tiêu chí quy mô, tiêu chuẩn xã hội hóa do Thủ
+2|52.7|tướng Chính phủ quyết định, dự án phi lợi nhuận và cơ sở thực hiện xã hội hóa
+2|68.9|trên địa bàn tỉnh Phú Thọ, bao gồm:
+2|91.0|1. Dự án sử dụng đất vào mục đích sản xuất, kinh doanh thuộc lĩnh vực
+2|107.1|ưu đãi đầu tư (ngành, nghề ưu đãi đầu tư) hoặc địa bàn ưu đãi đầu tư theo quy
+2|123.2|định tại điểm a khoản 1 Điều 157 Luật Đất đai năm 2024, đồng thời đáp ứng
+2|139.3|một trong các điều kiện sau đây:
+2|161.3|a) Là dự án phi lợi nhuận;
+2|183.5|b) Thuộc danh mục các loại hình, tiêu chí quy mô, tiêu chuẩn xã hội hóa
+2|199.6|do Thủ tướng Chính phủ quyết định.
+2|221.7|Lĩnh vực ưu đãi đầu tư (ngành, nghề ưu đãi đầu tư) được xác định theo
+2|237.8|quy định của Luật Đầu tư và các văn bản hướng dẫn thi hành.
+2|259.9|Địa bàn ưu đãi đầu tư được xác định theo quy định của Luật Đầu tư, các
+2|276.0|văn bản hướng dẫn thi hành Luật Đầu tư và Quyết định số 1687/QĐ-UBND
+2|292.0|ngày 10 tháng 11 năm 2025 của Ủy ban nhân dân tỉnh Phú Thọ về việc công bố
+2|308.2|danh mục địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn, địa bàn có
+2|324.3|điều kiện kinh tế - xã hội khó khăn của tỉnh Phú Thọ.
+2|346.4|2. Cơ sở thực hiện xã hội hóa được hưởng chính sách khuyến khích phát
+2|362.5|triển xã hội hóa (có dự án xã hội hóa được cơ quan nhà nước có thẩm quyền phê
+2|378.6|duyệt theo quy định của pháp luật và được Nhà nước cho thuê đất để thực hiện)
+2|394.6|theo quy định tại Nghị định số 69/2008/NĐ-CP ngày 30 tháng 5 năm 2008 của
+2|410.8|Chính phủ về chính sách khuyến khích xã hội hóa đối với các hoạt động trong
+2|426.9|lĩnh vực giáo dục, dạy nghề, y tế, văn hóa, thể thao, môi trường được sửa đổi, bổ
+2|443.0|sung bởi Nghị định số 59/2014/NĐ-CP ngày 16/6/2014 của Chính phủ sửa đổi,
+2|459.1|bổ sung một số điều của Nghị định số 69/2008/NĐ-CP ngày 30 tháng 5 năm
+2|475.2|2008 của Chính phủ về chính sách khuyến khích xã hội hóa đối với các hoạt
+2|491.3|động trong lĩnh vực giáo dục, dạy nghề, y tế, văn hóa, thể thao, môi trường và
+2|507.3|Quyết định số 1466/QĐ-TTg ngày 10 tháng 10 năm 2008 của Thủ tướng Chính
+2|523.5|phủ được sửa đổi, bổ sung bởi Quyết định số 693/QĐ-TTg và Quyết định số
+2|539.6|1470/QĐ-TTg nhưng không thuộc trường hợp được miễn, giảm tiền thuê đất
+2|555.7|theo quy định tại điểm a khoản 1 Điều 157 Luật Đất đai năm 2024.
+2|578.0|Điều 2. Đối tượng áp dụng
+2|599.9|Cơ quan nhà nước, tổ chức, cá nhân sử dụng đất và các đối tượng khác có
+2|616.0|liên quan đến việc miễn tiền thuê đất theo quy định tại Nghị quyết này.
+2|638.4|Điều 3. Nguyên tắc áp dụng chế độ ưu đãi
+2|660.3|Việc áp dụng chế độ ưu đãi miễn tiền thuê đất theo Nghị quyết này phải
+2|676.3|tuân thủ các nguyên tắc quy định tại Điều 38 Nghị định số 103/2024/NĐ-CP ngày
+2|692.4|30 tháng 7 năm 2024 của Chính phủ, được sửa đổi, bổ sung bởi Nghị định số
+2|708.5|291/2025/NĐ-CP của Chính phủ và các nguyên tắc sau đây:
+2|730.6|1. Dự án đang được hưởng chế độ ưu đãi miễn tiền thuê đất theo quy định tại
+2|746.6|Nghị quyết này mà trong quá trình thực hiện có điều chỉnh làm cho dự án không
+2|762.8|còn đáp ứng các quy định tại Điều 1 Nghị quyết này thì không được tiếp tục hưởng
+3|52.7|chế độ ưu đãi miễn tiền thuê đất theo Nghị quyết này kể từ thời điểm điều chỉnh.
+3|74.9|2. Đối với dự án thực hiện trên địa bàn nhiều phường, xã có chế độ ưu đãi
+3|91.0|khác nhau thì việc miễn tiền thuê đất được xác định theo diện tích đất thuê tương
+3|107.1|ứng với từng địa bàn áp dụng chế độ ưu đãi.
+3|129.4|Điều 4. Chế độ ưu đãi đối với trường hợp quy định tại khoản 1 Điều 1
+3|145.5|Nghị quyết này
+3|167.3|1. Miễn tiền thuê đất cho toàn bộ thời hạn thuê đất đối với:
+3|189.5|a) Dự án phi lợi nhuận;
+3|211.6|b) Dự án thuộc danh mục các loại hình, tiêu chí, quy mô, tiêu chuẩn về xã
+3|227.7|hội hóa do Thủ tướng Chính phủ quyết định, đồng thời thuộc danh mục ngành,
+3|243.8|nghề đặc biệt ưu đãi đầu tư hoặc ngành, nghề ưu đãi đầu tư trong các lĩnh vực:
+3|259.9|giáo dục, y tế, môi trường.
+3|282.0|2. Đối với các dự án còn lại được miễn thêm 10 (mười) năm tiền thuê đất
+3|298.0|sau thời gian được miễn tiền thuê đất theo quy định tại khoản 2 Điều 39 và từ
+3|314.2|điểm a đến điểm d khoản 3 Điều 39 Nghị định số 103/2024/NĐ-CP.
+3|336.6|Điều 5. Chế độ ưu đãi đối với trường hợp quy định tại khoản 2 Điều 1
+3|352.6|Nghị quyết này
+3|374.5|1. Miễn tiền thuê đất cho toàn bộ thời hạn thuê đất đối với dự án thuộc
+3|390.6|danh mục các loại hình, tiêu chí, quy mô, tiêu chuẩn về xã hội hóa do Thủ tướng
+3|406.6|Chính phủ quyết định trong các lĩnh vực: giáo dục - đào tạo, dạy nghề, y tế, môi
+3|422.8|trường do cơ sở xã hội hóa theo quy định tại khoản 2 Điều 1 Nghị quyết này
+3|438.9|thực hiện.
+3|461.0|2. Đối với các dự án thuộc danh mục các loại hình, tiêu chí, quy mô, tiêu
+3|477.1|chuẩn về xã hội hóa do Thủ tướng Chính phủ quyết định còn lại do cơ sở xã hội
+3|493.2|hóa theo quy định tại khoản 2 Điều 1 Nghị quyết này thực hiện được miễn tiền
+3|509.3|thuê đất trong thời hạn 13 (mười ba) năm.
+3|531.6|Điều 6. Điều khoản chuyển tiếp
+3|553.5|Dự án đang được hưởng ưu đãi về miễn tiền thuê đất theo các quy định
+3|569.6|trước đây mà mức ưu đãi cao hơn mức ưu đãi quy định tại Nghị quyết này thì
+3|585.7|tiếp tục được hưởng mức ưu đãi đang áp dụng cho thời gian thuê đất còn lại.
+3|601.8|Trường hợp mức ưu đãi đang hưởng thấp hơn mức ưu đãi theo quy định tại Nghị
+3|617.9|quyết này thì được áp dụng mức ưu đãi theo quy định tại Nghị quyết này cho
+3|634.0|thời hạn thuê đất còn lại, kể từ ngày Nghị quyết này có hiệu lực thi hành.
+3|656.4|Điều 7. Hiệu lực thi hành
+3|678.3|1. Nghị quyết này có hiệu lực kể từ ngày 08 tháng 01 năm 2026.
+3|700.3|2. Các Nghị quyết sau đây hết hiệu lực kể từ ngày Nghị quyết này có hiệu
+3|716.4|lực thi hành:
+3|738.5|a) Nghị quyết số 01/2025/NQ-HĐND ngày 09 tháng 4 năm 2025 của Hội
+3|754.6|đồng nhân dân tỉnh Vĩnh Phúc Quy định chế độ ưu đãi miễn tiền thuê đất đối với
+3|770.6|các dự án sử dụng đất vào mục đích sản xuất kinh doanh thuộc lĩnh vực ưu đãi
+4|52.7|đầu tư (ngành, nghề ưu đãi đầu tư) hoặc địa bàn ưu đãi đầu tư trên địa bàn tỉnh
+4|68.9|Vĩnh Phúc.
+4|91.0|b) Nghị quyết số 26/2021/NQ-HĐND ngày 09 tháng 12 năm 2021 của
+4|107.1|Hội đồng nhân dân tỉnh Phú Thọ Quy định một số chính sách khuyến khích xã
+4|123.2|hội hóa trong lĩnh vực giáo dục, đào tạo, văn hóa, thể thao, môi trường trên địa
+4|139.3|bàn tỉnh Phú Thọ.
+4|161.3|c) Nghị quyết số 12/2023/NQ-HĐND ngày 14 tháng 07 năm 2023 của
+4|177.5|Hội đồng nhân dân tỉnh Phú Thọ bổ sung lĩnh vực y tế vào Nghị quyết số
+4|193.6|26/2021/NQ-HĐND ngày 09 tháng 12 năm 2021 của Hội đồng nhân dân tỉnh
+4|209.7|Phú Thọ quy định một số chính sách khuyến khích xã hội hóa trong lĩnh vực
+4|225.8|giáo dục, đào tạo, văn hóa, thể thao, môi trường trên địa bàn tỉnh Phú Thọ.
+4|248.1|Điều 8. Tổ chức thực hiện
+4|270.0|1. Giao Ủy ban nhân dân tỉnh tổ chức thực hiện Nghị quyết này.
+4|292.0|2. Thường trực Hội đồng nhân dân, các Ban của Hội đồng nhân dân, các
+4|308.2|Tổ đại biểu Hội đồng nhân dân và đại biểu Hội đồng nhân dân tỉnh giám sát việc
+4|324.3|triển khai thực hiện Nghị quyết này.
+4|346.4|Nghị quyết này đã được Hội đồng nhân dân tỉnh Phú Thọ khóa XIX, kỳ
+4|362.5|họp chuyên đề thứ Năm thông qua ngày 30 tháng 12 năm 2025.
+4|392.7|CHỦ TỊCH
+4|429.0|Bùi Đức Hinh

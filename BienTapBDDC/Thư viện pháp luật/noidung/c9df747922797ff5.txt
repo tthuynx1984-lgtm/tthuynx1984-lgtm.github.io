@@ -1,0 +1,148 @@
+1|30.7|Phụ lục số 80
+1|43.5|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ VÂN SƠN
+1|56.8|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|69.3|ĐVT: 1.000 đồng/m²
+1|87.4|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|93.8|STT Tên đường phố
+1|100.6|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|115.5|Trạm bảo tồn Ngọc Sơn -
+1|121.8|Giáp xã Mường Bi (xóm
+1|128.2|1 Ngổ Luông (xóm Biện, 210 190 170 160 150 140 140 130 120
+1|134.6|Khao, Quyết Chiến cũ)
+1|140.9|Quyết Chiến cũ)
+1|158.6|Trạm bảo tồn Ngọc Sơn - Ngã ba cửa hàng xăng dầu
+1|171.3|2 Ngổ Luông (xóm Biện, Tuấn Khánh (xóm Biện, 240 220 200 200 190 180 190 180 170
+1|184.0|Quyết Chiến cũ) Quyết Chiến cũ)
+1|189.9|Đường Tỉnh lộ 440
+1|201.7|Ngã ba cửa hàng xăng dầu
+1|208.0|Đất ông Quỳnh (xóm Bò,
+1|214.4|3 Tuấn Khánh (xóm Biệng, 220 200 180 170 160 150 150 140 130
+1|220.7|Lũng Vân cũ)
+1|227.1|Quyết Chiến cũ)
+1|242.3|Ngã ba công an xã Vân
+1|248.7|Đất ông Quýnh (xóm Bò,
+1|255.1|4 Sơn (xóm Bò, Lũng Vân 300 220 190 270 210 190 250 180 120
+1|261.4|Lũng Vân cũ)
+1|267.8|cũ)
+1|287.5|Ngã ba cửa hàng xăng dầu Ngã ba đi Thác Thung
+1|300.2|5 Tuấn Khánh (xóm Biệng, (xóm Bắc Thung, Quyết 220 200 180 170 160 150 150 140 130
+1|312.9|Quyết Chiến cũ). Chiến cũ)
+1|339.7|Ngã ba đi Thác Thung Trường TH & THCS Ngổ
+1|352.4|6 (xóm Bắc Thung, Quyết Luông (xóm Luông Dưới, 200 180 160 150 140 130 130 120 110
+1|365.1|Chiến cũ) Ngổ Luông cũ)
+1|391.6|Trường TH & THCS Ngổ
+1|398.0|Đất ông Phức (xóm Luông
+1|404.4|7 Luông (xóm Luông Dưới, 200 180 160 150 140 130 130 120 110
+1|410.8|Dưới, Ngổ Luông cũ)
+1|413.9|Đường Tỉnh lộ 436B
+1|417.1|Ngổ Luông cũ)
+1|444.6|Đất ông Phức (xóm Luông Đất ông Phúc (xóm Luông
+1|451.0|8 200 180 160 150 140 130 130 120 110
+1|457.3|Dưới, Ngổ Luông cũ) Dưới, Ngổ Luông cũ)
+1|486.0|Đất ông Phúc (xóm Luông Đất ông Tiến (xóm Luông
+1|492.4|9 220 200 180 170 160 150 150 140 130
+1|498.7|Dưới, Ngổ Luông cũ) Dưới, Ngổ Luông cũ)
+1|521.1|Đất tiếp giáp xã Ngọc Sơn
+1|527.4|Đất ông Tiến (xóm Luông
+1|533.8|10 (xóm Trẳm, Ngổ Luông 200 180 160 150 140 130 130 120 110
+1|540.1|Dưới, Ngổ Luông cũ)
+1|546.5|cũ)
+1|571.9|361 Bảng giá đất xã Vân Sơn
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.1|STT Tên đường phố
+2|43.9|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|56.4|Ngã ba công an xã Vân
+2|62.8|Đất ông Thông (xóm Lở,
+2|69.1|11 Sơn (xóm Bò, Lũng Vân 300 220 190 270 210 190 250 180 120
+2|75.5|Lũng Vân cũ)
+2|81.9|cũ)
+2|94.1|Tuyến đường ĐH56 Đất ông Thông (xóm Lở, Đất ông Bừng (xóm Mý,
+2|101.0|12 210 190 170 160 150 140 140 130 120
+2|107.3|Lũng Vân cũ) Bắc Sơn cũ)
+2|120.0|Đất ông Bừng (xóm Mý, Đất ông Ngọc (xóm Hò,
+2|126.4|13 200 180 160 150 140 130 130 120 110
+2|132.8|Bắc Sơn cũ) Bắc Sơn cũ)
+2|145.5|Đất ông Ngọc (xóm Hò, Trường mầm non Bắc Sơn
+2|151.8|14 200 180 160 150 140 130 130 120 110
+2|158.2|Bắc Sơn cũ) (xóm Hò, Bắc Sơn cũ)
+2|173.7|Tuyến đường ĐH56 Tiếp giáp với xã Mai Châu
+2|180.5|Trường mầm non Bắc Sơn
+2|186.9|15 (xóm Hày Dưới, Bắc Sơn 200 180 160 150 140 130 130 120 110
+2|193.3|(xóm Hò, Bắc Sơn cũ)
+2|199.6|cũ)
+2|215.7|Ngã ba công an xã Vân Đến trường mầm non Nam
+2|228.4|16 Sơn (xóm Bò, Lũng Vân Sơn (xóm Dồ, Nam Sơn 210 190 170 160 150 140 140 130 120
+2|241.1|cũ) cũ)
+2|247.0|Tuyến đường ĐH56B
+2|260.2|Trường mầm non Nam Sơn Đất ông Thiệp (xóm Tớn
+2|266.6|17 200 180 160 150 140 130 130 120 110
+2|272.9|(xóm Dồ, Nam Sơn cũ) Trong, Nam Sơn cũ)
+2|294.9|Ngã ba tiếp giáp đường Đất ông Thiên (xóm Biệng,
+2|301.3|18 200 180 160 150 140 130 130 120 110
+2|307.6|tỉnh 440 Quyết Chiến cũ)
+2|311.2|Tuyến đường từ TL440
+2|324.0|đi xóm Cá
+2|327.3|Thửa đất ông Thiên (xóm Thửa đất ông Biểu (xóm
+2|333.7|19 200 180 160 150 140 130 130 120 110
+2|340.0|Biệng, Quyết Chiến cũ) Cá, Quyết Chiến cũ)
+2|361.0|Thửa đất ông Tình và đi
+2|373.8|Tuyến đường từ Ngã ba tiếp giáp đường đến Thác Thung và đi khu
+2|380.1|20 200 180 160 150 140 130 130 120 110
+2|386.5|TL436B đi Thung tỉnh 436B Bãi Pặng (xóm Bắc Thung,
+2|399.2|Quyết Chiến cũ)
+2|421.1|Tuyến đường từ TL440 Ngã ba tiếp giáp đường Đất ông Biền (xóm Lự,
+2|427.4|21 210 190 170 160 150 140 140 130 120
+2|433.8|đi xóm Lự tỉnh 440 đất ông Thắng Lũng Vân cũ)
+2|451.7|Ngã ba công an xã Vân
+2|458.0|Tuyến đường TL440 đi Đất ông Niêu (xóm Hượp,
+2|464.4|22 Sơn (xóm Bò, Lũng Vân 210 190 170 160 150 140 140 130 120
+2|470.8|xóm Hượp Lũng Vân cũ)
+2|477.1|cũ)
+2|489.8|Các thửa đất hai bên đường
+2|502.4|Tuyến đường từ ĐH56 Ngã ba đất ông Ngân (xóm nội xóm Bục và đến đất
+2|508.8|23 210 190 170 160 150 140 140 130 120
+2|515.2|đi xóm Bục Lở, Lũng Vân cũ) nhà ông Chứi (xóm Bục,
+2|528.0|Lũng Vân cũ)
+2|540.6|Tuyến đường từ ĐH56 Ngã ba trạm y tế Bắc Sơn Thửa đất ông Nảnh (xóm
+2|547.0|24 200 180 160 150 140 130 130 120 110
+2|553.3|đi xóm Hày Trên cũ Hày Trên, Bắc Sơn cũ)
+2|571.9|362 Bảng giá đất xã Vân Sơn
+3|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|37.1|STT Tên đường phố
+3|43.9|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|62.8|Các thửa đất hai bên đường
+3|75.5|Tuyến đường từ ĐH56 nội xóm Hày Dưới và đến
+3|81.9|25 Tiếp giáp đường huyện 56 210 160 140
+3|88.2|đi xóm Hày Dưới thửa đất ông Đạo (xóm
+3|101.0|Hày Trên, Bắc Sơn cũ)
+3|120.0|Các thửa đất hai bên đường
+3|132.6|Tuyến đường từ Ngã ba tiếp giáp đường nội xóm Chiến đến và đến
+3|139.0|26 230 190 170
+3|145.4|ĐH56B đi xóm Chiến huyện 56B đất nhà văn hóa xóm
+3|158.2|Chiến, Nam Sơn cũ
+3|170.8|Tuyến đường từ Ngã ba tiếp giáp đường Đất ông Quê (xóm Xôm,
+3|177.2|27 210 160 140
+3|183.5|ĐH56B đi xóm Xôm huyện 56B Nam Sơn cũ)
+3|196.3|Ngã ba tiếp giáp đường
+3|202.6|Đất nhà văn hóa xã (xóm
+3|209.0|28 huyện 56B trường TH 250 210 180
+3|215.3|Dồ, Nam Sơn cũ)
+3|221.7|&THCS Nam Sơn
+3|227.6|Tuyến đường từ
+3|234.4|Đến đất ông Việt và đến
+3|240.3|ĐH56B đi xóm Dồ và
+3|247.1|29 Đất nhà văn hóa xã thửa đất số xóm Dồ, Nam 220 180 160
+3|253.0|Bương Bái
+3|259.9|Sơn cũ
+3|272.6|Thửa đất xóm Dồ, Nam Đất ông Tứa (xóm Bương
+3|278.9|30 210 160 140
+3|285.3|Sơn cũ Bái, Nam Sơn cũ)
+3|298.0|Tuyến đường từ
+3|304.4|Tiếp giáp đường huyện Đất ông Chừn (xóm Tớn
+3|310.8|31 ĐH56B đi xóm Tớn 210 160 140
+3|317.1|56B đất nhà ông Thiệp Trong, Nam Sơn cũ)
+3|323.5|Trong
+3|336.2|Các tuyến đường khác
+3|348.9|32 chưa có tên trong bảng 200 150 130
+3|361.6|giá
+3|571.9|363 Bảng giá đất xã Vân Sơn

@@ -1,0 +1,31 @@
+1|30.7|Phụ lục số 70
+1|44.4|BẢNG GIÁ ĐẤT Ở, ĐẤT THƯƠNG MẠI DỊCH VỤ, ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ TRUNG SƠN
+1|58.3|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|71.7|ĐVT: 1.000 đồng/m²
+1|85.0|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|91.7|STT Tên đường, phố
+1|98.9|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|112.2|Tràn cửa khe Lạc khu
+1|118.8|1 Ngã ba khu Cả 3.000 1.650 1.200 1.200 660 480 900 500 360
+1|125.7|Nai
+1|131.9|Đường tỉnh 321
+1|139.1|Tràn cửa khe Lạc khu Tràn Khe Cam khu
+1|145.7|2 1.800 990 720 720 400 290 540 300 220
+1|152.6|Nai Dùng
+1|172.6|3 Ngã ba khu Cả Tràn cửa Bi khu Ngọt 1.800 990 720 720 400 290 540 300 220
+1|179.0|Đường liên xã
+1|192.8|4 Ngã ba khu Cả Tràn khu Dích 1.200 660 480 480 260 190 360 200 140
+1|206.2|5 Xóm Dùng Đi Sáu Khe 450 250 180 180 150 120 140 130 110
+1|212.6|Đường liên thôn, xóm
+1|219.3|6 Đất vị trí khu Trung tâm Đồng Măng 450 250 180 180 150 120 140 130 110
+1|233.0|Khu đấu giá, khu tái
+1|239.6|*
+1|246.4|định cư
+1|259.2|7 Đấu giá QSDĐ khu Cả 3.000 1.200 900
+1|272.7|Đất tại các khu tái định
+1|286.0|8 cư đã xây dựng hạ tầng 600 240 180
+1|299.6|thuộc các xã, thị trấn
+1|313.1|Các tuyến đường khác
+1|326.4|9 chưa có tên trong bảng 300 120 100
+1|339.9|giá
+1|571.3|311 Bảng giá đất xã Trung Sơn

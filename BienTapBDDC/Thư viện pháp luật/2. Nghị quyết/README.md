@@ -1,6 +1,6 @@
 # 2. Nghị quyết – Thư viện pháp luật
 
-[← Thư viện pháp luật](..) · cập nhật 16/12/2026
+[← Thư viện pháp luật](..) · cập nhật 17/12/2026
 
 | Số hiệu | Tên văn bản | Ban hành | Hiệu lực | Tình trạng | Ghi chú | Tệp PDF |
 |---|---|---|---|---|---|---|

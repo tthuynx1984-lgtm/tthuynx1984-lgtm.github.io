@@ -1,0 +1,131 @@
+1|32.0|Phụ lục số 37
+1|47.2|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ VĂN LANG
+1|61.3|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|74.1|ĐVT: 1.000 đồng/m²
+1|93.4|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|100.9|STT Tên đường, phố
+1|108.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|122.4|Ngã 3 xã Bằng Giã cũ Nhà văn hóa khu 8 xã
+1|128.8|1 5.800 3.200 2.300 2.300 1.300 900 1.700 1.000 700
+1|135.3|(gần Bưu điện xã) Bằng Giã cũ
+1|148.4|Nhà văn hóa khu 8 xã Hết địa giới hành chính xã
+1|154.9|2 5.000 2.800 2.000 2.000 1.100 800 1.500 800 600
+1|161.4|Bằng Giã cũ Bằng Giã cũ
+1|174.4|Giáp địa giới hành chính Cầu Lạch Đình khu 5, xã
+1|180.9|3 4.300 2.400 1.700 1.700 1.000 700 1.300 700 500
+1|187.4|xã Bằng Giã cũ Vô Tranh cũ
+1|200.5|Cầu Lạch Đình khu 5, xã Cầu Mông Cày khu 6, xã
+1|206.5|4 Đường Quốc lộ 70B 3.200 1.800 1.300 1.300 700 500 1.000 500 400
+1|213.5|Vô Tranh cũ Vô Tranh cũ
+1|226.6|Cầu Mông Cày khu 6, xã Ngã ba đường dẫn đi cầu
+1|233.0|5 4.000 2.200 1.600 1.600 900 600 1.200 700 500
+1|239.5|Vô Tranh cũ mới
+1|252.6|Ngã ba đường dẫn đi cầu Ngã 3 cầu Mỹ Lung, khu
+1|259.1|6 2.200 1.200 900 900 500 300 600 400 300
+1|265.6|Mới 9
+1|278.6|Ngã 3 Cầu Mỹ Lung, khu Phân trại số 1 - Trại giam
+1|285.1|7 3.200 1.800 1.300 1.300 700 500 1.000 500 400
+1|291.6|9 Tân Lập
+1|304.7|Giáp nhà của đội sửa chữa
+1|311.2|Ngã 3 xã Bằng Giã cũ
+1|317.7|8 đường bộ qua Cầu Ngòi 5.800 3.200 2.300 2.300 1.300 900 1.700 1.000 700
+1|324.1|(gần bưu điện xã)
+1|330.6|Lao (mới)
+1|343.7|Giáp nhà của Đội sửa Hết địa giới hành chính
+1|356.7|9 chữa đường bộ qua Cầu khu 7 Bằng Giã cũ giáp xã 10.800 5.900 4.300 4.300 2.400 1.700 3.200 1.800 1.300
+1|369.6|Ngòi Lao (mới) Hiền Lương
+1|382.7|Giáp nhà của đội sửa chữa
+1|388.7|Đường Quốc lộ 32C
+1|395.7|10 đường bộ qua Cầu Ngòi Cống Ngòi Quê 6.100 3.400 2.400 2.400 1.300 1.000 1.800 1.000 700
+1|408.6|Lao (mới)
+1|421.7|Cổng Trường tiểu học
+1|428.2|11 Giáp Ngòi Giành 5.000 2.800 2.000 2.000 1.100 800 1.500 800 600
+1|434.7|Minh Côi
+1|447.8|Hết địa giới hành chính xã
+1|454.2|Cổng Trường tiểu học
+1|460.7|12 Minh Côi cũ (giáp xã Văn 4.300 2.400 1.700 1.700 1.000 700 1.300 700 500
+1|467.2|Minh Côi
+1|473.7|Lang cũ)
+1|486.8|Ngã ba đường rẽ đi
+1|493.2|13 Cống Ngòi Khuân 5.000 2.800 2.000 2.000 1.100 800 1.500 800 600
+1|499.7|UBND xã Bằng Giã cũ
+1|512.8|Hết địa giới hành chính xã
+1|518.8|Đường tỉnh 321B
+1|525.8|14 Giáp cống Ngòi Khuân Bằng Giã cũ (giáp xã Vô 3.600 2.000 1.400 1.400 800 600 1.100 600 400
+1|538.7|Tranh cũ)
+1|551.8|15 Giáp xã Bằng Giã cũ Ngã ba đi Tỉnh lộ 321 cũ 3.600 2.000 1.400 1.400 800 600 1.100 600 400
+1|571.7|196 Bảng giá đất xã Văn Lang
+2|31.5|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|38.9|STT Tên đường, phố
+2|46.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|60.4|Hết địa giới hành chính xã
+2|66.9|16 Đường tỉnh 321B Ngã ba đi Tỉnh lộ 321 cũ 2.200 1.200 900 900 500 300 600 400 300
+2|73.4|Vô Tranh cũ
+2|86.5|Ngã ba xã Văn Lang cũ,
+2|93.0|17 Ngã ba Dốc Mét 2.500 1.400 1.000 1.000 600 400 800 400 300
+2|99.4|xã Bằng Giã cũ
+2|112.5|Ngã ba đường tránh lũ xã
+2|119.0|Ngã ba đường rẽ vào
+2|125.5|18 Bằng Giã cũ, xã Văn Lang 3.600 2.000 1.400 1.400 800 600 1.100 600 400
+2|132.0|UBND xã Văn Lang cũ
+2|138.4|cũ
+2|151.5|Ngã ba đường tránh lũ xã Hết địa giới hành chính xã
+2|164.5|19 Bằng Giã cũ, xã Văn Lang Văn Lang cũ giáp xã Minh 2.900 1.600 1.200 1.200 600 500 900 500 300
+2|170.5|Đường tránh lũ
+2|177.4|cũ Côi cũ
+2|190.6|Giáp Quốc lộ 32C (Ngã Giếng Thờ cống chui
+2|203.5|20 ba đường rẽ vào chợ Minh đường Cao Tốc, khu 3 xã 5.000 2.800 2.000 2.000 1.100 800 1.500 800 600
+2|216.5|Côi) Minh Côi cũ
+2|229.6|Giếng Thờ cống chui Hết địa giới hành chính xã
+2|242.5|21 đường cao tốc khu 3, xã Minh Côi cũ (giáp xã Văn 2.900 1.600 1.200 1.200 600 500 900 500 300
+2|255.5|Minh Côi cũ Lang cũ)
+2|268.6|Hết địa giới hành chính xã
+2|275.0|Giáp địa giới hành chính
+2|281.5|22 Bằng Giã cũ (giáp xã Vô 1.400 800 600 600 300 200 400 250 200
+2|288.0|xã Văn Lang cũ
+2|294.5|Tranh cũ)
+2|307.6|Hết địa giới hành chính xã
+2|313.6|Đường liên vùng Giáp địa giới hành chính
+2|320.5|23 Văn Lang cũ (giáp xã 2.200 1.200 900 900 500 300 600 400 300
+2|327.0|huyện Cẩm Khê cũ
+2|333.5|Bằng Giã cũ)
+2|346.6|Giáp địa giới hành chính Hết địa giới hành chính xã
+2|353.1|24 2.900 1.600 1.200 1.200 600 500 900 500 300
+2|359.5|xã Bằng Giã cũ Vô Tranh cũ
+2|372.6|Giáp đường tránh lũ đi
+2|379.1|Ngã 3 đường rẽ đi UBND
+2|385.6|25 qua khu 2, khu 3 xã Bằng 1.300 720 520 520 290 210 390 220 160
+2|392.1|xã Bằng Giã cũ
+2|398.5|Giã cũ
+2|411.6|Giáp địa giới hành chính
+2|418.1|26 Tỉnh lộ 321B 1.200 660 480 500 280 200 400 220 160
+2|424.6|xã Văn Lang cũ
+2|437.7|Hết địa giới hành chính xã Giáp địa giới hành chính
+2|444.2|27 1.800 1.000 700 700 400 300 500 300 200
+2|450.6|Minh Côi cũ xã Tiên Lương cũ
+2|463.1|Đường liên xã Hết địa giới hành chính xã
+2|470.2|UBND xã Vô Tranh cũ
+2|476.7|28 Vô Tranh cũ giáp xã Hiền 1.200 700 500 500 300 200 400 200 100
+2|483.2|(Công an xã Văn Lang)
+2|489.6|Lương
+2|502.7|29 Ngã ba đường đi cầu mới Tỉnh lộ 321B 1.800 1.000 700 700 400 300 500 300 200
+2|515.2|30 Đoạn đường liên xã còn lại 2.200 700 500 500 300 200 400 200 100
+2|528.7|31 Đường tránh lũ Cây si khu 2 1.000 700 500 500 300 200 400 200 100
+2|541.6|32 UBND xã Đi khu 1 2.200 700 500 500 300 200 400 200 100
+2|554.6|33 Miếu cửa rừng khu 4 Nhà ông Chúc khu 2 2.200 700 500 500 300 200 400 200 100
+2|571.7|197 Bảng giá đất xã Văn Lang
+3|31.5|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|38.9|STT Tên đường, phố
+3|46.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|60.9|Đất 2 bên đường ngõ xóm thuộc băng 2, 3, 4 dọc theo
+3|73.9|34 QL32C (đoạn từ Cống Ngòi Quê đến hạt 9 QLĐB) và 2.200 700 500 500 300 200 400 200 100
+3|86.8|giáp sông Hồng
+3|99.9|Đường liên xã Cầu qua Ngòi Lao đường
+3|107.8|35 Giáp xã Bằng Giã 2.200 900 720
+3|114.3|liên vùng
+3|127.4|36 Ngã 3 nối Quốc lộ 70B Giáp xã Xuân Áng 2.200 700 500 900 300 200 720 300 200
+3|139.9|37 Đoạn đường liên xã còn lại 2.500 700 500 1.050 500 300 840 400 200
+3|153.3|Các tuyến đường khác
+3|166.3|38 chưa có tên trong 600 200 200
+3|179.2|bảng giá
+3|571.7|198 Bảng giá đất xã Văn Lang

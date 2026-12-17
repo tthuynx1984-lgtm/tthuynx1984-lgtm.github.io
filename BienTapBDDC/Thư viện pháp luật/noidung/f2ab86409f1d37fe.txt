@@ -1,0 +1,411 @@
+1|30.7|Phụ lục số 76
+1|43.8|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ TÂN LẠC
+1|57.2|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|70.0|ĐVT: 1.000 đồng/m²
+1|90.8|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|97.3|STT Tên đường, phố
+1|106.6|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|119.4|Giáp địa giới hành chính Đầu đường rẽ vào khu
+1|125.8|1 3.750 1.800 1.500 2.600 1.250 1.040 2.340 1 .100 910
+1|132.3|Mường Thàng Đoàn Kết
+1|145.4|Đường rẽ vào khu Đoàn Đường rẽ vào khu Mường
+1|151.9|2 9.750 5.250 3.750 6.090 3.280 2.340 5.390 2 .930 2.110
+1|158.4|Kết Cộng
+1|171.4|Đường rẽ vào khu Mường
+1|177.9|3 Đường vào sân vận động cũ 13.600 9.750 5.250 7.490 6.090 3.280 6.560 5 .390 2.930
+1|184.4|Cộng
+1|204.0|4 Đường vào sân vận động cũ Bục tròn ngã ba 18.630 13.600 9.750 9.830 7.490 6.090 8.660 6 .560 5.390
+1|210.0|Đường Quốc lộ 6
+1|223.6|5 Bục tròn ngã ba Hết Cầu I 18.630 13.600 9.750 9.830 7.490 6.090 8.660 6 .560 5.390
+1|236.5|Đường rẽ vào khu Đồng
+1|243.0|6 Cầu I 13.600 9.750 5.250 7.490 6.090 3.280 6.560 5 .390 2.930
+1|249.5|Văn (hướng đi Sơn La)
+1|262.6|Đường rẽ vào khu Đồng Đường rẽ vào khu Đồng
+1|269.0|7 9.750 5.250 3.750 6.090 3.280 2.340 5.390 2 .930 2.110
+1|275.5|Văn (hướng đi Sơn La) Tiến
+1|288.6|Đường rẽ vào khu Đồng Giáp địa giới hành chính
+1|295.1|8 5.250 3.750 1.800 3.640 2.600 1.250 3.250 2 .340 1.100
+1|301.6|Tiến Toàn Thắng
+1|314.7|Tuyến đường QL12B từ Đường rẽ vào đơn vị D743
+1|321.1|9 18.630 13.600 9.750 9.830 7.490 6.090 8.660 6 .560 5.390
+1|327.6|Bục tròn ngã ba và hết đất nhà ông Dị
+1|340.7|Đường rẽ vào trường THPT
+1|347.2|Tuyến đường QL12B từ
+1|353.7|10 Tân Lạc (hướng đi Lạc 13.600 9.750 5.250 7.490 6.090 3.280 6.560 5 .390 2.930
+1|360.1|đường rẽ vào đơn vị D743
+1|366.6|Sơn)
+1|379.7|Tuyến Quốc lộ 12B từ
+1|386.2|Đường rẽ vào khu Mường
+1|392.7|11 đường rẽ vào trường THPT 9.750 5.250 3.750 6.090 3.280 2.340 5.390 2 .930 2.110
+1|399.1|Định (cạnh nhà bà Ngọ)
+1|405.6|Tân Lạc
+1|422.1|Tuyến 12B từ nhà bà Ngọ Tiếp giáp xã Tử Nê cũ (đất
+1|431.4|Tuyến đường QL12B
+1|435.0|12 (đường rẽ vào khu Mường Trạm Thực nghiệm lâm 5.250 3.750 1.800 3.640 2.600 1.250 3.250 2 .340 1.100
+1|448.0|Định) nghiệp);
+1|464.4|Đất trạm Thực nghiệm lâm
+1|470.9|Đường rẽ vào xóm Chùa
+1|477.4|13 nghiệp (tiếp giáp thị trấn 1.950 810 210 1.040 440 130 910 3 80 120
+1|483.9|(hết đất nhà bà Minh)
+1|490.4|Mãn Đức cũ)
+1|506.8|Đường rẽ vào xóm Chùa Hết đất cây xăng nhà ông
+1|513.3|14 2.920 1.950 810 2.110 1.040 440 1.850 9 10 380
+1|519.8|(hết đất nhà bà Minh) Vân
+1|536.2|Hết đất cây xăng nhà ông Giáp xã Thanh Hối cũ (đất
+1|542.7|15 1.950 810 210 1.040 440 130 910 380 120
+1|549.2|Vân nhà ông Truyền)
+1|571.7|341 Bảng giá đất xã Tân Lạc
+2|32.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|39.4|STT Tên đường, phố
+2|48.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|68.1|Đoạn từ Km 85+350 (tiếp
+2|74.6|Km 86+200 (Thửa đất số
+2|81.1|giáp xã Đông Lai cũ -Thửa
+2|87.6|16 425 tờ bản đồ 50 - Cầu 2.500 1.500 490 1.350 600 360 1.180 5 40 320
+2|94.0|đất số 196 tờ bản đồ 60 và
+2|100.5|Thanh Hối 2).
+2|107.0|thửa đất số 39 tờ bản đồ 61)
+2|134.1|Tiếp giáp xã Tử Nê cũ Km 86+200 (Thửa đất số
+2|147.1|17 (Thửa đất số 45 và 46 tờ 411 và 371 tờ bản đồ số 50 - 1.500 750 420 1.040 520 300 910 4 60 260
+2|160.0|bản đồ số 14 cầu Thanh Hối 2).
+2|184.5|Hết đất nhà ông Sơn, thửa
+2|197.5|18 Cầu Đông Lai I đất số 35, tờ bản đồ số 35, 1.760 830 470 1.410 660 380 1.240 5 90 330
+2|210.5|(xóm Đồng Tâm)
+2|231.7|Nhà bà Nụ, thửa đất số
+2|244.7|19 363, tờ bản đồ số 28, (xóm Tiếp giáp xã Thanh Hối cũ 1.760 830 470 1.410 660 380 1.240 5 90 330
+2|257.6|Tân Lai)
+2|274.9|Nhà bà Nụ, thửa đất số 363,
+2|287.9|Nhà ông Sơn, thửa đất số tờ bản đồ số 28, (xóm Tân
+2|300.9|20 35, tờ bản đồ số 35, (xóm Lai), và từ Cầu Đông Lai I 830 470 150 660 380 130 590 3 30 110
+2|307.3|Tuyến đường QL12B
+2|313.8|Đồng Tâm) đến đất tiếp giáp xã Ngọc
+2|326.8|Mỹ cũ
+2|340.0|Nhà ông Kim xóm Tân Km 80+900 (cạnh nhà ông
+2|346.5|21 2.920 1.950 810 2.110 1.040 440 1.850 9 10 380
+2|352.9|Ngọc Dịch - Hậu xóm Dường)
+2|366.0|Đất nhà ông Kim xóm Tân
+2|372.5|22 Tiếp giáp xã đông Lai cũ 880 400 170 710 320 140 620 2 90 130
+2|379.0|Ngọc.
+2|398.5|23 Nhà ông Dịch Hậu Tiếp giáp huyện Lạc Sơn cũ 880 400 170 710 320 140 620 2 90 130
+2|422.0|Tuyến đường vành đai thị
+2|434.9|trấn đoạn đường từ ngã ba
+2|441.4|24 Cầu Khoang Môn 5.250 3.750 1.800 3.640 2.600 1.250 3.250 2 .340 1.100
+2|447.9|cạnh Ban chỉ huy quân sự
+2|460.8|huyện Tân Lạc cũ
+2|479.7|Tuyến đường vành đai thị
+2|492.6|trấn đoạn từ ngã ba tiếp
+2|499.1|25 Hết đất nhà ông Hải Nâng 5.250 3.750 1.800 3.640 2.600 1.250 3.250 2 .340 1.100
+2|505.6|giáp với QL6 (cạnh trạm
+2|518.6|biến áp khu 6)
+2|537.4|Tuyến đường đôi từ ngã ba Sân vận động trung tâm
+2|543.9|26 5.250 3.750 1.800 3.640 2.600 1.250 3.250 2 .340 1.100
+2|550.4|với đường QL12B huyện Tân Lạc Cũ
+2|571.7|342 Bảng giá đất xã Tân Lạc
+3|32.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|39.4|STT Tên đường, phố
+3|48.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|61.5|Tuyến đường bê tông vành
+3|74.5|27 đai thị trấn đoạn đường từ Cầu Khoang Môn 3.750 1.800 1.500 2.600 1.250 1.040 2.340 1 .100 910
+3|87.4|nhà ông Hải Nâng
+3|100.5|Hết đất nhà bà Đàn (cạnh
+3|107.0|Tuyến đường đi Mỹ Hòa cũ
+3|113.5|28 ngã ba đường đi khu dân cư 3.750 1.800 1.500 2.600 1.250 1.040 2.340 1 .100 910
+3|120.0|(từ ngã ba với đường QL6)
+3|126.4|K850);
+3|139.5|Tuyến đường đi trường
+3|152.5|THCS Kim Đồng từ ngã ba Cổng trường THCS Kim
+3|159.0|29 3.750 1.800 1.500 2.600 1.250 1.040 2.340 1 .100 910
+3|165.4|với QL6 (cạnh nhà ông Đồng
+3|178.4|Bình)
+3|191.5|Ngã ba đường rẽ xuống khu
+3|198.0|Đường đi đơn vị D743 từ
+3|204.5|Minh Khai (đến hết đất nhà
+3|211.0|30 ngã ba với QL12B (Nhà 3.750 1.800 1.500 2.600 1.250 1.040 2.340 1 .100 910
+3|217.4|ông Lê Minh Khu Chiềng
+3|223.9|ông Thắng Khu Tân Thịnh)
+3|230.4|Khến);
+3|248.6|Các thửa đất tiếp giáp với
+3|261.6|hai bên trục đường từ ngã
+3|268.1|31 Hết nhà ông Huy (Hon Đa). 3.750 1.800 1.500 2.600 1.250 1.040 2.340 1 .100 910
+3|274.6|ba với QL12B (đường đi
+3|287.5|khu Mường Đầm)
+3|303.0|Tuyến đường QL12B
+3|312.3|Tuyến đường đi Mỹ Hòa từ
+3|318.7|Ngã tư (cạnh nhà ông Hà
+3|325.2|32 nhà bà Đàn (cạnh ngã ba 1.800 1.500 750 1.250 1.040 520 1.100 9 10 460
+3|331.7|Văn Thuần)
+3|338.2|đường đi khu dân cư K850)
+3|364.1|Tuyến đường từ ngã ba với
+3|370.6|Ngã tư (cạnh nhà ông Hà
+3|377.1|33 QL6 (đối diện nhà ông 1.800 1.500 750 1.250 1.040 520 1.100 9 10 460
+3|383.5|Văn Thuần)
+3|390.0|Hoan Thuận)
+3|415.5|Tuyến đường từ ngã ba với
+3|422.0|Hết đất nhà Ông Tện
+3|428.4|34 QL6 (đối diện nhà ông 1.800 1.500 750 1.250 1.040 520 1.100 9 10 460
+3|434.9|Dương (khu Đồng Văn);
+3|441.4|Đằng)
+3|466.4|Tuyến đường liên khu từ Ngã ba với đường vành đai
+3|479.3|35 cổng trường THCS Kim (cạnh nhà ông Quỳnh Thư 1.800 1.500 750 1.250 1.040 520 1.100 9 10 460
+3|492.3|Đồng khu An Thịnh)
+3|515.3|Đường từ ngã ba với đường
+3|528.3|36 vành đai cạnh nhà bà Sinh Hết đất nhà ông Nhiển 1.800 1.500 750 1.250 1.040 520 1.100 9 10 460
+3|541.3|khu Tân Thịnh
+3|571.7|343 Bảng giá đất xã Tân Lạc
+4|32.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|39.4|STT Tên đường, phố
+4|48.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|61.6|Các thửa đất tiếp giáp với
+4|74.6|hai bên tuyến đường liên xã
+4|81.1|Ngầm gốc Quéo (khu Ban
+4|87.6|37 từ nhà ông Hòa Thái khu 1.800 1.500 750 1.250 1.040 520 1.100 9 10 460
+4|94.0|Rừng)
+4|100.5|An Thịnh (ngã ba đường đi
+4|113.5|Mường Phoi)
+4|126.7|Tuyến đường bê tông từ
+4|133.2|38 Hết đất nhà ông Trương 1.800 1.500 750 1.250 1.040 520 1.100 9 10 460
+4|139.6|cổng K850
+4|152.7|Tuyến đường bê tông liên
+4|159.2|Ngã ba với đường liên xã
+4|165.7|39 khu từ hết đất nhà bà Thại 1.500 750 420 1.040 520 300 910 4 60 260
+4|172.2|(đi khu Mường Phoi)
+4|178.6|(khu Ban Rừng)
+4|201.7|Tuyến đường đi K802 từ
+4|214.7|40 nhà ông Tện Dương (khu Tiếp giáp đất xã Mường Bi 1.500 750 420 1.040 520 300 910 4 60 260
+4|227.6|Đồng Văn)
+4|259.8|Tuyến đường từ nhà ông Ngã tư đường đi xã Mường
+4|266.3|41 1.500 750 420 1.040 520 300 910 4 60 260
+4|272.8|Bằng (khu Đồng Văn) Bi (cạnh nhà ông Thuần)
+4|301.6|Đường đi xã Mỹ Hòa từ ngã
+4|305.2|Tuyến đường QL12B
+4|314.5|42 tư Khu Mường Cộng (cạnh Giáp xã Mỹ Hòa cũ 1.500 750 420 1.040 520 300 910 4 60 260
+4|327.5|nhà ông Hà Văn Thuần
+4|352.9|Tuyến đường từ Nghĩa Hết nhà ông Hà Văn Bi
+4|359.4|43 750 420 380 520 300 260 460 2 60 240
+4|365.9|trang thị trấn cũ (khu Văn Đai)
+4|387.6|Ngã ba nhà văn hoá Ban
+4|394.1|44 Tiếp giáp xã Tử Nê cũ 380 300 270 260 210 190 240 1 90 170
+4|400.6|Rừng cũ
+4|422.2|Tuyến đường từ nhà ông Hà
+4|428.7|45 QL6 cạnh nhà ông Đằng 380 300 270 260 210 190 240 1 90 170
+4|435.2|Văn Bi (khu Văn Đai)
+4|458.0|Tuyến đường bê tông từ Đường bê tông khu Hồng
+4|470.9|46 Trường TH và THCH Quy Dương gần cầu Hồng 380 300 270 260 210 190 240 1 90 170
+4|483.9|Hậu Dương.
+4|505.8|Các thửa đất hai bên tuyến
+4|518.8|đường liên xã (Tử Nê - Lỗ Hết ngã ba trường mầm non
+4|525.3|47 810 770 450 480 460 270 420 350 240
+4|531.8|Sơn) từ nhà bà Duyên xóm đường rẽ đi xóm Sung;
+4|544.7|3 thửa 353, tờ bản đồ số 23
+4|571.7|344 Bảng giá đất xã Tân Lạc
+5|32.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+5|39.4|STT Tên đường, phố
+5|48.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+5|61.5|Đường rẽ đi xóm Sung xã
+5|68.0|48 Nhà ông Cường (xóm 1) 810 770 450 480 460 270 420 350 240
+5|74.5|Thanh Hối
+5|92.2|Ngã ba trường mầm non đi Hết đất nhà ông Hung (xóm
+5|98.7|49 270 250 220 240 220 200 230 210 190
+5|105.2|Lỗ Sơn Bin)
+5|126.7|50 Nhà ông Đức (xóm Chùa) Hết sân vận động 270 250 220 240 220 200 230 210 190
+5|143.7|Các thửa đất tiếp giáp hai
+5|156.7|bên tuyến đường liên xã
+5|167.2|Đường trục xã Thanh Hối - Gia Mô từ Ngầm Nại (Thửa đất số
+5|176.1|51 490 350 310 400 280 250 350 260 220
+5|182.6|QL12b nhà ông Trần Viết 334, tờ bản đồ 59)
+5|195.6|Bảo (Thửa đất số 562, tờ
+5|208.6|bản đồ 51) xóm Tân Tiến
+5|228.4|Các thửa đất hai bên đường
+5|234.8|Hết đất nhà ông Nhật xóm
+5|241.3|trục xã từ ngã ba nối với
+5|247.8|52 Bào 1 (Thửa đất số 168 tờ 490 350 310 400 280 250 350 260 220
+5|254.3|Quốc lộ 12B (xóm Cụ thửa
+5|260.8|bản đồ 25).
+5|267.2|293, 294 tờ bản đồ số 32)
+5|286.9|Hết nhà ông Râm (xóm
+5|293.4|53 Nhà ông Lý (xóm Chùa) 270 250 220 240 220 200 230 210 190
+5|299.9|chùa)
+5|313.0|Hết đất nhà ông Bùi Văn
+5|319.5|54 Nhà ông Sự (xóm Ổ Gà) 470 330 300 380 270 250 330 240 210
+5|325.9|Thị (xóm Đồi Bưng)
+5|341.5|Nhà ông Đức (Ngã ba Quốc Hết đất nhà ông Bùi Văn
+5|348.0|55 470 330 300 380 270 250 330 240 210
+5|354.5|lộ 12B) Lan (xóm Chông Vạch)
+5|370.1|Nhà ông Bùi Văn Xét (xóm Hết nhà ông Bùi Văn Mỵ
+5|376.6|56 470 330 300 380 270 250 330 240 210
+5|383.1|Từ) (xóm Đồng Tâm)
+5|396.1|Nhà ông Hòa (xóm Đồng Hết nhà bà Chừng (xóm
+5|402.6|57 470 330 300 380 270 250 330 240 210
+5|408.7|Đường trục thôn, Tâm) Đồng Tâm)
+5|421.7|xóm Nhà ông Hà (ngã ba Quốc Nhà ông Mão (xóm Đồng
+5|428.7|58 470 330 300 380 270 250 330 240 210
+5|435.2|lộ 12B) Tâm)
+5|448.2|Nhà ông Long (ngã ba Hết nhà bà Thuận (xóm
+5|454.7|59 470 330 300 380 270 250 330 240 210
+5|461.2|Quốc lộ 12B) Đồng Tâm)
+5|474.3|Nhà bà Thành (ngã ba Quốc Hết nhà nhà ông Diện (xóm
+5|480.8|60 470 330 300 380 270 250 330 240 210
+5|487.2|lộ 12B) Đồng Tâm)
+5|500.3|Nhà ông Bùi Văn Tứ (ngã Hết nhà ông Òm (xóm
+5|506.8|61 470 330 300 380 270 250 330 240 210
+5|513.3|ba Quốc lộ 12B) Đồng Tâm)
+5|528.9|Nhà ông Chính (ngã ba Nhà ông Trần Hồng Năng
+5|535.4|62 470 330 300 380 270 250 330 240 210
+5|541.9|Quốc lộ 12B) (xóm Tân Lai)
+5|571.7|345 Bảng giá đất xã Tân Lạc
+6|32.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+6|39.4|STT Tên đường, phố
+6|48.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+6|63.9|Nhà ông Kiểm (ngã ba Hết nhà ông Bùi Ngọc
+6|70.4|63 470 330 300 380 270 250 330 240 210
+6|76.9|Quốc lộ 12B) Dược (xóm Tân Lai)
+6|94.8|Nhà ông Nam (ngã ba Quốc Hết đất nhà ông Bùi Văn
+6|101.2|64 470 330 300 380 270 250 330 240 210
+6|107.7|lộ 12B) Dựm (xóm Cóm)
+6|123.3|Nhà ông Bùi Văn Ban (ngã Hết đất nhà ông Bùi Văn
+6|129.8|65 470 330 300 380 270 250 330 240 210
+6|136.3|ba Quốc lộ 12B) Tậu (xóm Cóm)
+6|149.4|Hết nhà ông Hương (xóm Ổ
+6|155.8|66 Nhà ông Điệp (xóm Ổ Gà) 470 330 300 380 270 250 330 240 210
+6|162.3|Gà)
+6|175.4|Nhà ông Bùi Văn Thị (xóm
+6|181.9|67 Chân đập Hồ Bưng 220 190 180 200 190 180 190 180 170
+6|188.4|Đồi Bưng)
+6|201.5|Nhà ông Lan (xóm Chông Chân Cầu Treo (xóm
+6|208.0|68 220 190 180 200 190 180 190 180 170
+6|214.4|Vạch) Chông Gạch)
+6|227.5|Nhà ông Bùi Văn Cộng Hết nhà ông Bùi Văn Đẹ
+6|234.0|69 220 190 180 200 190 180 190 180 170
+6|240.5|(xóm Đồng Tâm) (xóm Quế Bái)
+6|253.6|Hết nhà bà Ninh (xóm
+6|260.0|70 Nhà ông My (xóm Quê Bái) 220 190 180 200 190 180 190 180 170
+6|266.5|Đồng Tâm)
+6|283.6|Nhà ông Sánh (xóm Đồng Hết nhà ông Lằng (xóm Tân
+6|290.0|71 220 190 180 200 190 180 190 180 170
+6|296.5|Tâm) Lai)
+6|300.3|Đường trục thôn,
+6|313.2|xóm Nhà ông Niên (xóm Bái
+6|320.1|72 Nhà ông Liên (Xóm Cóm) 220 190 180 200 190 180 190 180 170
+6|326.5|Trang)
+6|339.6|Nhà ông Òi (xóm Mu Nhà ông Bùi Văn Minh
+6|346.1|73 220 190 180 200 190 180 190 180 170
+6|352.6|Biệng) (xóm Bùi Cút)
+6|369.5|Nhà ông Bùi Văn Ân (xóm Nhà ông Nghị (xóm Quạng
+6|376.0|74 220 190 180 200 190 180 190 180 170
+6|382.5|Quạng 2) Lảng)
+6|399.3|Nhà ông Bùi Văn Minh
+6|405.7|75 Nhà ông Bật (xóm Phung 2) 220 190 180 200 190 180 190 180 170
+6|412.2|(xóm Vừa Sống)
+6|428.4|Nhà ông Bùi Văn Lon (xóm Nhà ông Bùi Văn Tợm
+6|434.9|76 220 190 180 200 190 180 190 180 170
+6|441.4|Cọi Vỉnh) (xóm Cọi Vỉnh)
+6|462.6|Nhà ông Bùi Văn Phong Nhà ông Bùi Văn Hiển
+6|469.1|77 220 190 180 200 190 180 190 180 170
+6|475.6|(xóm Phung 2) (xóm Cầu Phung)
+6|498.8|Nhà ông Bùi Văn Đởm Nhà ông Diêng (xóm Mu
+6|505.2|78 220 190 180 200 190 180 190 180 170
+6|511.7|(xóm Mu Biệng) Biêng)
+6|534.9|Nhà ông Bùi Văn Phức Nhà ông Ạm (xóm Cọi
+6|541.4|79 220 190 180 200 190 180 190 180 170
+6|547.9|(xóm Cọi Vỉnh) Vỉnh)
+6|571.7|346 Bảng giá đất xã Tân Lạc
+7|32.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+7|39.4|STT Tên đường, phố
+7|48.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+7|61.5|Nhà ông Dần (xóm Cọi Nhà ông Tường Xóm (Cọi
+7|68.0|80 220 190 180 200 190 180 190 180 170
+7|74.5|Vỉnh) Vỉnh)
+7|87.1|Đường trục thôn, Nhà ông Trí (xóm Tân Nhà ông Đinh Văn Phú
+7|94.0|81 220 190 180 200 190 180 190 180 170
+7|100.0|xóm Ngọc) (xóm Cọi Vỉnh)
+7|113.6|Nhà ông Bùi Văn Ân (xóm Nhà ông Hán (xóm Quạng
+7|120.1|82 220 190 180 200 190 180 190 180 170
+7|126.6|Quạng 2) 2)
+7|146.4|Các thửa đất tiếp giáp
+7|159.3|hai bên tuyến đường
+7|172.3|liên xã còn lại, đường
+7|185.2|liên xóm, đường trục
+7|191.8|83 210 190 180 190 180 170 180 170 160
+7|198.2|xóm có nền đường
+7|211.2|rộng bằng hoặc trên
+7|224.2|2,5 m đã giải nhựa
+7|237.1|hoặc bê tông
+7|263.6|Các thửa đất hai bên trục
+7|276.6|đường chính liên thôn còn
+7|283.1|Đường trục thôn đấu
+7|289.6|lại (có nền đường rộng bằng
+7|296.0|nối với Quốc lộ 12B
+7|302.5|trên 2,5 m đã rải nhựa hoặc
+7|309.0|84 tính từ ngã ba với 810 770 450 480 460 270 420 350 240
+7|315.5|bê tông) nối với QL12B
+7|322.0|đường Quốc lộ sâu
+7|328.5|tính từ ngã ba với đường
+7|334.9|vào 150 m
+7|341.4|Quốc lộ sâu vào 150 m (khu
+7|354.4|vực xã Tử Nê cũ)
+7|374.3|Các thửa đất hai bên đường
+7|387.3|(Có nền đường rộng bằng
+7|400.2|hoặc trên 2,5 m đã giải
+7|413.2|85 nhựa hoặc bê tông) nối với 490 350 310 400 280 250 350 260 220
+7|426.2|QL12B tính từ ngã ba chỉ
+7|432.4|Đường trục thôn đấu
+7|439.1|giới giao thông sâu vào 150
+7|445.4|nối với Quốc lộ 12B
+7|452.1|m (xã Thanh Hối cũ)
+7|458.3|tính từ ngã ba với
+7|465.4|Các thửa đất hai bên đường
+7|471.3|đường Quốc lộ sâu
+7|478.4|(Có nền đường rộng bằng
+7|484.2|vào 150 m
+7|491.3|hoặc trên 2,5 m đã giải
+7|504.3|86 nhựa hoặc bê tông) nối với 470 330 300 380 270 250 330 240 210
+7|517.2|QL12B tính từ ngã ba chỉ
+7|530.2|giới giao thông sâu vào 150
+7|543.2|m (xã Đông Lai cũ)
+7|571.7|347 Bảng giá đất xã Tân Lạc
+8|32.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+8|39.4|STT Tên đường, phố
+8|48.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+8|61.7|Các thửa đất tiếp giáp với
+8|74.7|hai bên tuyến đường liên
+8|87.7|xã, hai bên trục đường
+8|94.2|Đường trục thôn đấu
+8|100.6|chính liên thôn (có nền
+8|107.1|nối với Quốc lộ 12B
+8|113.6|đường rộng bằng hoặc trên
+8|120.1|87 tính từ ngã ba với 400 350 310 320 280 250 290 250 220
+8|126.6|2,5 m đã rải nhựa hoặc bê
+8|133.0|đường Quốc lộ sâu
+8|139.5|tông) nối với QL12B tính từ
+8|146.0|vào 150 m
+8|152.5|ngã ba với đường Quốc lộ
+8|165.4|sâu vào 150 m (khu vực xã
+8|178.4|Ngọc Mỹ cũ)
+8|191.6|Các khu đô thị, dân
+8|198.1|*
+8|204.6|cư
+8|217.0|Đường phố loại D1: Mặt cắt
+8|223.4|12.500 4.500 3.380
+8|229.6|Khu dân cư thị trấn từ 20m trở lên
+8|236.0|88
+8|242.5|Mãn Đức cũ Đường phố loại D2: Mặt cắt
+8|249.5|10.500 3.780 2.840
+8|256.0|từ 13m đến 20m
+8|269.3|Đường phố loại D1: Mặt cắt
+8|275.8|12.500 4.500 3.380
+8|282.0|Khu dân cư thị trấn từ 20m trở lên
+8|288.5|89
+8|295.0|Mường Khến cũ Đường phố loại D2: Mặt cắt
+8|302.2|10.500 3.780 2.840
+8|308.7|từ 13m đến 20m
+8|322.2|Nhóm các thửa đất ở
+8|335.1|Khu nhà ở Shophouse tiếp giáp đường 31.550 11.360 8.530
+8|348.0|Shophouse Chiềng Quốc lộ 12B
+8|354.5|90
+8|361.0|khến TT Mãn Đức Nhóm các thửa đất ở
+8|373.9|Cũ Shophouse tiếp giáp đường 24.340 8.770 6.580
+8|387.7|quy hoạch 13m
+8|401.1|Các tuyến đường
+8|414.0|91 khác chưa có tên 200 170 150
+8|427.0|trong bảng giá
+8|571.7|348 Bảng giá đất xã Tân Lạc

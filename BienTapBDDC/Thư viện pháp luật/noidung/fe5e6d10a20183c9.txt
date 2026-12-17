@@ -1,0 +1,2929 @@
+1|73.6|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|87.8|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|119.7|Số: 144/2025/QĐ-UBND Phú Thọ, ngày 31 tháng 12 năm 2025
+1|152.2|QUYẾT ĐỊNH
+1|168.3|Ban hành một số định mức kinh tế - kỹ thuật dịch vụ sự nghiệp công
+1|184.4|sử dụng ngân sách nhà nước lĩnh vực Nông nghiệp và Môi trường
+1|200.5|trên địa bàn tỉnh Phú Thọ
+1|238.6|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|261.7|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15;
+1|281.7|Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp
+1|301.6|luật số 87/2025/QH15;
+1|324.7|Căn cứ Luật Lâm nghiệp số 16/2017/QH14;
+1|347.7|Căn cứ Luật Thủy sản số 18/2017/QH14;
+1|370.6|Căn cứ Luật Trồng trọt số 31/2018/QH14;
+1|393.7|Căn cứ Luật Chăn nuôi số 32/2018/QH14;
+1|416.7|Căn cứ Luật Đất đai số 31/2024/QH15;
+1|439.7|Căn cứ Nghị định số 32/2019/NĐ-CP ngày 10 tháng 4 năm 2019 của
+1|459.7|Chính phủ quy định giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm,
+1|479.7|dịch vụ công sử dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên;
+1|502.7|Căn cứ Nghị định số 60/2021/NĐ-CP ngày 26 tháng 6 năm 2021 của
+1|522.7|Chính phủ về cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập;
+1|545.7|Căn cứ Nghị định số 111/2025/NĐ-CP ngày 22 tháng 5 năm 2025 của
+1|565.7|Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 60/2021/NĐ-CP ngày
+1|585.7|26 tháng 6 năm 2021 của Chính phủ quy định cơ chế tự chủ tài chính của đơn vị
+1|605.7|sự nghiệp công lập;
+1|628.7|Căn cứ Thông tư số 06/2021/TT-BNNPTNT ngày 15 tháng 7 năm 2021
+1|648.7|của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về xây dựng,
+1|668.8|ban hành định mức kinh tế - kỹ thuật, sản phẩm dịch vụ công do Bộ Nông
+1|688.7|nghiệp và Phát triển nông thôn quản lý;
+1|711.7|Theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường tại Tờ trình
+1|731.8|số 1122/TTr-SNN&MT ngày 31 tháng 12 năm 2025 (được Sở Tư pháp thẩm
+1|751.7|định tại Báo cáo số 2480/BC-STP ngày 12 tháng 12 năm 2025);
+2|77.0|Ủy ban nhân dân tỉnh ban hành Quyết định ban hành một số định mức
+2|97.0|kinh tế - kỹ thuật dịch vụ sự nghiệp công sử dụng ngân sách nhà nước lĩnh vực
+2|116.9|Nông nghiệp và Môi trường trên địa bàn tỉnh Phú Thọ.
+2|140.0|Điều 1. Ban hành kèm theo Quyết định này 06 định mức kinh tế - kỹ
+2|160.0|thuật dịch vụ sự nghiệp công sử dụng ngân sách nhà nước lĩnh vực Nông
+2|179.9|nghiệp và Môi trường trên địa bàn tỉnh Phú Thọ, cụ thể như sau:
+2|203.0|1. Điều tra, khảo sát, đánh giá chất lượng, theo dõi diễn biến dinh dưỡng
+2|223.0|đất sản xuất nông nghiệp; chi tiết tại Phụ lục số 01 kèm theo Quyết định này.
+2|245.9|2. Phân tích, kiểm nghiệm vật tư nông nghiệp phục vụ công tác quản lý
+2|266.0|nhà nước; chi tiết tại Phụ lục số 02 kèm theo Quyết định này.
+2|289.0|3. Cải tạo nâng cao chất lượng đàn bò thịt, bò sữa bằng thụ tinh nhân tạo;
+2|309.0|chi tiết tại Phụ lục số 03 kèm theo Quyết định này.
+2|332.0|4. Bảo vệ và Phát triển rừng; chi tiết tại Phụ lục số 04 kèm theo Quyết định
+2|352.0|này.
+2|375.0|5. Xây dựng vườn cung cấp vật liệu giống (vườn giống gốc) cây lâm
+2|395.0|nghiệp, cây lâm sản, vườn lưu giữ giống các loại cây lâm nghiệp, cây bản địa;
+2|415.0|chi tiết tại Phụ lục số 05 kèm theo Quyết định này.
+2|438.0|6. Tuần tra bảo vệ rừng phòng hộ; phát triển rừng; chi tiết tại Phụ lục số
+2|458.0|06 kèm theo Quyết định này.
+2|481.1|Điều 2. Tổ chức thực hiện
+2|504.0|1. Sở Nông nghiệp và Môi trường: Chịu trách nhiệm về nội dung, cơ
+2|524.0|sở pháp lý trình Ủy ban nhân dân tỉnh ban hành định mức kinh tế - kỹ thuật
+2|544.1|dịch vụ sự nghiệp công sử dụng ngân sách nhà nước thuộc lĩnh vực Nông
+2|564.0|nghiệp và Môi trường; hướng dẫn, kiểm tra giám sát việc tổ chức triển khai,
+2|584.0|thực hiện bảo đảm tuân thủ đúng quy định pháp luật hiện hành
+2|607.1|2. Sở Tài chính chịu trách nhiệm kiểm tra, giám sát chặt chẽ việc sử dụng
+2|627.0|kinh phí của các đơn vị, đảm bảo thực hiện đúng quy định pháp luật.
+2|650.1|Điều 3. Điều khoản thi hành
+2|673.1|1. Quyết định này có hiệu lực kể từ ngày 10 tháng 01 năm 2026.
+2|696.0|2. Quyết định này thay thế Quyết định số 45/2024/QĐ-UBND ngày 15
+2|716.1|tháng 10 năm 2024 của Ủy ban nhân dân tỉnh Vĩnh Phúc ban hành Định mức
+2|736.1|kinh tế - kỹ thuật đối với các danh mục dịch vụ sự nghiệp công sử dụng ngân
+3|77.0|sách nhà nước trong lĩnh vực Nông nghiệp và Phát triển nông thôn trên địa
+3|97.0|bàn tỉnh Vĩnh Phúc.
+3|119.9|3. Chánh Văn phòng Ủy ban nhân dân tỉnh; Thủ trưởng các sở, ban, ngành;
+3|140.0|Giám đốc Kho bạc nhà nước khu vực VIII và Chủ tịch Uỷ ban nhân dân các xã,
+3|160.0|phường và các tổ chức, cá nhân có liên quan căn cứ Quyết định thi hành./.
+3|203.0|TM. ỦY BAN NHÂN DÂN
+3|219.1|KT. CHỦ TỊCH
+3|235.1|PHÓ CHỦ TỊCH
+3|272.2|Đinh Công Sứ
+4|58.6|Phụ lục số 01: ĐỊNH MỨC KINH TẾ - KỸ THUẬT
+4|74.8|Tên sản phẩm, dịch vụ: Điều tra, khảo sát, đánh giá chất lượng, theo dõi diễn
+4|90.9|biến dinh dưỡng đất sản xuất nông nghiệp
+4|106.7|(Kèm theo Quyết định số: 144/2025/QĐ-UBND ngày 31/12/2025 của UBND tỉnh
+4|122.8|Phú Thọ)
+4|167.2|PHẦN I: QUY ĐỊNH CHUNG
+4|201.4|1. Phạm vi điều chỉnh
+4|223.3|Định mức kinh tế - kỹ thuật (sau đây viết tắt là ĐMKTKT) này được áp dụng
+4|239.3|đối với hoạt động điều tra, khảo sát, đánh giá chất lượng, theo dõi diễn biến dinh
+4|255.4|dưỡng đất sản xuất nông nghiệp nhằm xây dựng bản đồ độ phì nhiêu của đất, bản đồ
+4|271.5|đề xuất sử dụng phân bón để khuyến cáo bón phân cân đối cho một số loại cây trồng
+4|287.6|chính của tỉnh.
+4|310.0|2. Đối tượng áp dụng
+4|331.9|Định mức này áp dụng cho các tổ chức, cá nhân, đơn vị sự nghiệp công lập có
+4|348.0|thực hiện hoạt động điều tra, khảo sát, đánh giá chất lượng, theo dõi diễn biến dinh
+4|364.0|dưỡng đất sản xuất nông nghiệp sử dụng ngân sách nhà nước trên địa bàn tỉnh Phú
+4|380.1|Thọ.
+4|402.4|3. Căn cứ xây dựng định mức kinh tế - kỹ thuật
+4|424.3|Luật Đất đai ngày 18 tháng 01 năm 2024; Luật sửa đổi, bổ sung một số điều
+4|440.5|của Luật Đất đai số 31/2024/QH15;
+4|462.6|Nghị định số 32/2019/NĐ-CP ngày 10 tháng 4 năm 2019 của Chính phủ quy
+4|478.7|định giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử
+4|494.7|dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên;
+4|516.8|Nghị định số 106/2020/NĐ-CP ngày 10 tháng 9 năm 2020 của Chính phủ quy
+4|532.9|định về vị trí việc làm trong đơn vị sự nghiệp công lập;
+4|555.1|Nghị định số 145/2020/NĐ-CP ngày 14 tháng 12 năm 2020 của Chính phủ quy
+4|571.2|định chi tiết và hướng dẫn thi hành một số điều của Bộ Luật lao động về điều kiện lao
+4|587.3|động và quan hệ lao động;
+4|609.4|Nghị định số 60/2021/NĐ-CP ngày 10/4/2021 của Chính phủ quy định cơ chế tự
+4|625.5|chủ tài chính của đơn vị sự nghiệp công lập;
+4|647.5|Nghị định số 111/2025/NĐ-CP ngày 22/5/2025 của Chính phủ sửa đổi, bổ sung
+4|663.6|một số điều của Nghị định số 60/2021/NĐ-CP ngày 26/6/2021 của Chính phủ quy
+4|679.8|định cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập;
+4|701.9|Thông tư số 11/2025/TT-BKHCN ngày 30 tháng 12 năm 2024 của Bộ trưởng
+4|718.0|Bộ Khoa học Công nghệ Quy định mã số và tiêu chuẩn chức danh nghề nghiệp viên
+4|734.0|chức chuyên ngành khoa học và công nghệ; tiêu chuẩn, điều kiện xét thăng hạng chức
+4|750.1|danh nghề nghiệp viên chức chuyên ngành khoa học và công nghệ;
+5|68.0|Thông tư số 11/2025/TT-BNNMT ngày 01/07/2025 của Bộ trưởng Bộ Nông
+5|84.1|nghiệp và Môi trường quy định kỹ thuật điều tra, đánh giá đất đai; kỹ thuật bảo vệ,
+5|100.1|cải tạo, phục hồi đất;
+5|122.2|Thông tư số 50/2024/TT-BTNMT ngày 31/12/2024 của Bộ trưởng Bộ Tài
+5|138.3|nguyên và Môi trường Quy định mức kinh tế - kỹ thuật điều tra, đánh giá đất đai cấp
+5|154.4|vùng và cả nước;
+5|176.6|Thông tư số 20/2017/TT-BTNMT ngày 08/8/2017 của Bộ trưởng Bộ Tài
+5|192.7|nguyên và Môi trường ban hành định mức kinh tế - kỹ thuật hoạt động quan trắc môi
+5|208.7|trường;
+5|230.8|Thông tư số 23/2023/TT-BTC ngày 25/4/2023 của Bộ trưởng Bộ Tài chính
+5|246.9|hướng dẫn chế độ quản lý, tính hao mòn, khấu hao tài sản cố định tại cơ quan, tổ
+5|263.0|chức đơn vị và tài sản cố định do Nhà nước giao cho doanh nghiệp quản lý không
+5|279.2|tính thành phần vốn Nhà nước tại doanh nghiệp;
+5|301.3|Thông tư số 06/2021/TT-BNNPTNT ngày 15/7/2021 của Bộ trưởng Bộ Nông
+5|317.4|nghiệp và PNTN Quy định về xây dựng, ban hành định mức kinh tế - kỹ thuật sản
+5|333.4|phẩm, dịch vụ công do Bộ Nông nghiệp và PTNT quản lý;
+5|355.5|Quyết định số 3617/QĐ-BKHCN ngày 3617/QĐ-BKHCN ngày 27/12/2012 về
+5|371.6|việc công bố tiêu chuẩn quốc gia;
+5|393.7|Quyết định số 1485/QĐ-UBND ngày 22/10/2025 ban hành danh mục dịch vụ
+5|409.9|sự nghiệp công sử dụng ngân sách nhà nước lĩnh vực Nông nghiệp và Môi trường
+5|426.0|trên địa bàn tỉnh Phú Thọ.
+5|448.3|4. Phương pháp xây dựng định mức kinh tế - kỹ thuật
+5|470.1|- Phương pháp thống kê, tổng hợp: Căn cứ số liệu thống kê hằng năm hoặc
+5|486.2|trong các kỳ báo cáo (số liệu thống kê phải đảm bảo độ tin cậy, tính pháp lý trong
+5|502.3|thời gian ba năm liên tục trước thời điểm xây dựng định mức kinh tế - kỹ thuật) và
+5|518.5|dựa vào kinh nghiệm thực tế hoặc các thông số so sánh để xây dựng định mức kinh tế
+5|534.6|- kỹ thuật
+5|556.7|- Phương pháp so sánh: Căn cứ vào các định mức của công việc, sản phẩm
+5|572.7|tương đương đã thực hiện trong thực tế để xây dựng định mức kinh tế - kỹ thuật.
+5|594.8|- Phương pháp tiêu chuẩn: Căn cứ vào các tiêu chuẩn, quy định của nhà nước
+5|610.9|về thời gian lao động, chế độ nghỉ ngơi, mức tiêu hao máy móc, thiết bị để xây dựng
+5|627.0|định mức lao động, định mức máy móc, thiết bị cho từng công việc hoặc nhóm công
+5|643.2|việc.
+5|665.5|5. Định mức kinh tế kỹ thuật thành phần
+5|687.4|Định mức kinh tế kỹ thuật gồm các định mức thành phần sau: (1) Định mức
+5|703.5|công lao động; (2) Định mức máy móc thiết bị; (3). Định mức dụng cụ, vật tư, vật
+5|719.5|liệu
+5|742.0|5.1. Định mức lao động
+6|68.0|Định mức lao động là mức tiêu hao lao động sống cần thiết của người lao động
+6|84.1|theo chuyên môn, nghiệp vụ để hoàn thành một dịch vụ sự nghiệp công gồm có: Lao
+6|100.1|động trực tiếp và lao động gián tiếp.
+6|122.2|- Công lao động trực tiếp, thực hiện các nội dung công việc: điều tra, khảo sát,
+6|138.3|đánh giá chất lượng, theo dõi diễn biến dinh dưỡng đất... trong đó phân ra:
+6|160.4|+ Định mức công của lao động có chuyên môn thực hiện các nội dung công
+6|176.6|việc: Điều tra, khảo sát, đánh giá chất lượng, theo dõi diễn biến dinh dưỡng đất;
+6|192.7|chuẩn bị hóa chất, xử lý mẫu, cân, phân tích, tính toán, xử lý và báo cáo kết quả...
+6|208.7|Yêu cầu trình độ đại học trở lên, được đào tạo chuyên môn phù hợp, có kinh nghiệm
+6|224.8|làm việc ít nhất 06 năm (tương đương với hệ số lương bậc 3 (3,0) trở lên).
+6|246.9|- Công lao động gián tiếp là định mức lao động quản lý, chuyên môn, nghiệp
+6|263.0|vụ, thừa hành, phục vụ thực hiện các nội dung công việc: Quản lý, duy trì hệ thống,
+6|279.2|hành chính…Yêu cầu trình độ từ đại học trở lên, đối với lãnh đạo có ít nhất 10 năm
+6|295.3|kinh nghiệp; đối với cán bộ hành chính có ít nhất 3 năm kinh nghiệm (tương đương
+6|311.4|với số lượng trung bình bậc 4 (3,33) trở lên và bậc 2(2,67) trở lên).
+6|333.4|- Khi không còn hệ số lương để tính theo lương cơ bản thì tiền công sẽ được
+6|349.5|tính tương đương. ( Ví dụ: KS3 tiền công là = hệ số x lương cơ sở = 3,0 x 2.340.000
+6|365.6|= 7.020.000 đồng thì lương của KS3 sẽ được tính tương đương theo quy định)
+6|388.0|5.2. Định mức máy móc, thiết bị
+6|409.9|Định mức máy móc, thiết bị là thời gian sử dụng máy móc, thiết bị cần thiết đối
+6|426.0|với từng loại thiết bị để hoàn thành một dịch vụ sự nghiệp công; đảm bảo được các
+6|442.1|tiêu chí, tiêu chuẩn do cơ quan có thẩm quyền ban hành.
+6|464.1|+ Xác định chủng loại thiết bị;
+6|486.2|+ Xác định thông số kỹ thuật cơ bản của thiết bị;
+6|508.3|+ Xác định thời gian sử dụng từng chủng loại thiết bị;
+6|530.5|+ Tổng hợp định mức thiết bị.
+6|552.9|5.3. Định mức dụng cụ, vật tư, vật liệu
+6|574.7|Định mức vật tư, hóa chất là mức tiêu hao từng loại vật tư, hóa chất, dụng cụ
+6|590.7|cần thiết để hoàn thành một dịch vụ sự nghiệp công đạt các yêu cầu theo quy định
+6|606.8|(thực hiện từng bước công việc).
+6|628.9|- Định mức sử dụng: là lượng vật tư hóa chất cần thiết sử dụng để thực hiện và
+6|645.0|hoàn thành một sản phẩm.
+6|667.2|- Định mức thu hồi: là mức độ thu hồi được của vật tư hóa chất sau khi sử dụng
+6|683.3|để hoàn thành một sản phẩm; tỷ lệ thu hồi được hiểu bằng phần trăm.
+6|705.4|- Định mức tiêu hao: là lượng vật tư hóa chất tiêu hao sau khi thực hiện và
+6|721.5|hoàn thành một sản phẩm.
+6|743.5|+ Xác định chủng loại vật tư;
+6|765.6|+ Xác định số lượng/khối lượng theo từng loại vật tư;
+7|68.0|+ Xác định tỷ lệ (%) thu hồi vật tư;
+7|90.1|+ Xác định yêu cầu kỹ thuật cơ bản của vật tư.
+7|112.4|6. Quy trình cung cấp sản phẩm dịch vụ
+7|134.6|6.1. Quy trình thực hiện theo các bước sau:
+7|156.3|- Bước 1: Thu thập thông tin, tài liệu, số liệu, bản đồ và kế hoạch điều tra thực
+7|172.4|địa
+7|194.6|- Bước 2: Điều tra khảo sát thực địa
+7|216.7|- Bước 3: Xây dựng bản đồ độ phì nhiêu của đất, bản đồ đề xuất phân bón
+7|238.7|- Bước 4: Đề xuất các giải pháp sử dụng phân bón hợp lý cho một số cây trồng
+7|254.8|chính
+7|276.9|- Bước 5: Xây dựng báo cáo tổng kết kết quả thực hiện nhiệm vụ
+7|299.0|- Bước 6: Nghiệm thu kết quả thực hiện nhiệm vụ
+7|371.6|6.1. Hệ số áp dụng:
+7|395.5|- Căn cứ định mức kinh tế kỹ thuật đã được phê duyệt tính cho 01 bản đồ hoặc
+7|411.4|tính cho 1 chỉ tiêu để tính định mức tương ứng.
+7|435.6|- Kế thừa các nội dung của nhiệm vụ khác đã thực hiện.
+7|459.7|- Hệ số áp dụng với diện tích 427.262,1 diên tích đất sản xuất nông nghiệp (Niên
+7|475.8|giám thống kê tỉnh Phú Thọ năm 2024 sau sáp nhập 3 tỉnh)
+7|500.0|7. Quy định chữ viết tắt
+7|525.0|TT Nội dung viết tắt Viết tắt
+7|541.7|1 Kỹ sư bậc 1 và tương đương KS1
+7|558.5|2 Kỹ sư bậc 2 và tương đương KS2
+7|575.4|3 Kỹ sư bậc 3 và tương đương KS3
+7|592.2|4 Kỹ sư bậc 4 và tương đương KS4
+7|609.1|5 Kỹ sư bậc 5 và tương đương KS5
+7|625.9|6 Kỹ sư bậc 6 và tương đương KS6
+7|642.7|7 Kỹ sư chính bậc 2 và tương đương KSC2
+7|659.7|9 Dung tích hấp thu CEC
+7|676.5|10 Kali tổng số K O (%)
+7|682.0|2
+7|693.4|11 Nitơ tổng số N (%)
+7|710.2|12 Phốt pho tổng số P O (%)
+7|715.7|2 5
+7|727.0|13 Độ chua của đất pH
+7|732.5|kcl
+7|743.9|14 Thời hạn sử dụng dụng cụ, máy móc, thiết Thời hạn (tháng)
+7|760.0|bị (tháng)
+9|86.8|PHẦN II: ĐỊNH MỨC KINH TẾ - KỸ THUẬT
+9|114.9|1. Định mức lao động
+9|143.7|Định Định mức
+9|151.3|TT Định mức lao động
+9|158.3|biên (công nhóm)
+9|174.1|(1) (2) (3) (4) (5)
+9|189.7|I Định mức lao động trực tiếp Nội nghiệp Ngoại nghiệp
+9|205.8|Phần 1 Điều tra, khảo sát, đánh giá chất lượng, theo dõi diễn biến dinh
+9|220.4|dưỡng đất sản xuất nông nghiệp (không tính điều tra lấy mẫu đất,
+9|235.3|phân tích mẫu đất)
+9|251.4|Bước 1 Thu thập thông tin, tài liệu, số liệu, bản đồ và kế hoạch điều tra
+9|266.4|thực địa
+9|281.7|1 Thu thập bổ sung thông tin, tài liệu, số liệu, bản đồ
+9|297.3|Thu thập Thu thập nhóm các tài liệu, số liệu, bản đồ, về điều kiện tự
+9|304.9|Nhóm
+9|312.3|1.1 nhiên, tài nguyên đất có liên quan đến chất lượng đất; các kết quả 10 50
+9|319.8|3KS3
+9|327.3|nghiê nghnghiên cứu đã có về thực trạng độ phì của đất
+9|342.9|Thu thập nhóm các thông tin, tài liệu, số liệu về điều kiện xã hội, thực Nhóm
+9|357.9|1.2 trạng sản xuất nông nghiệp, tình hình canh tác và các kết quả nghiên 2KS3 96 175
+9|372.9|cứu đã có về sử dụng phân bón của các loại cây trồng chính trong tỉnh
+9|388.5|2 Đánh giá, lựa chọn các thông tin, tài liệu, số liệu, bản đồ đã thu thập
+9|404.3|Nhóm
+9|411.7|Tổng hợp, phân tích, đánh giá về tính chính xác, khách quan, thời sự
+9|419.3|2.1 4KS3 67
+9|426.7|của thông tin, tài liệu, số liệu, bản đồ đã thu thập.
+9|449.9|Lựa chọn thông tin, tài liệu, số liệu, bản đồ có thể sử dụng, xác định Nhóm
+9|457.3|2.2 50
+9|464.9|những thông tin, tài liệu, số liệu, bản đồ cần điều tra bổ sung 4KS3
+9|480.6|3 Xác định nội dung và kế hoạch điều tra thực địa
+9|496.2|Nhóm
+9|503.8|3.1 Chuẩn bị bản đồ kết quả điều tra 82
+9|511.2|4KS3
+10|68.9|Định Định mức
+10|76.4|TT Định mức lao động
+10|83.5|biên (công nhóm)
+10|99.2|Xác định thông tin, nội dung, số lượng điểm, khu vực cần điều tra tại Nhóm
+10|106.7|3.2 33
+10|114.2|thực địa lên bản đồ 4KS3
+10|129.9|Nhóm
+10|137.3|4 Xây dựng báo cáo kết quả kế hoạch điều tra thực địa 72
+10|144.8|2KS3
+10|160.9|Bước 2 Điều tra khảo sát thực địa
+10|183.7|1 Điều tra tình hình canh tác
+10|207.9|Nhóm
+10|216.0|1.1 Lập mẫu phiếu điều tra (1 phiếu) 1
+10|224.0|2KS3
+10|239.6|Phân tích, tính toán, đánh giá, tổng hợp thông tin điều tra theo phiếu Nhóm
+10|247.2|1.2 0,25
+10|254.6|vào mẫu biểu (0,25 công/phiếu) 1KS3
+10|277.8|Điều tra phục vụ chỉnh lý bản đồ độ phì nhiêu của đất. (không bao Nhóm
+10|285.2|2 10 160
+10|292.6|gồm công lấy mẫu đất) 3KS3
+10|315.9|Nhóm
+10|323.4|3 Điều tra tình hình canh tác một số cây trồng chính. 25
+10|330.8|4KS3
+10|351.6|Xây dựng bản đồ độ phì nhiêu của đất, bản đồ đề xuất phân bón
+10|359.0|Bước 3
+10|366.6|(định mức công tính cho 1 đơn vị bản đồ)
+10|386.6|Nhóm
+10|394.1|1 Xây dựng bản đồ độ phì nhiêu của đất cấp xã; cấp tỉnh 224
+10|401.5|3KS3
+10|417.2|Xây dựng bản đồ đề xuất phân bón cho một số loại cây trồng chính Nhóm
+10|424.7|2 224
+10|432.3|cấp xã; cấp tỉnh 3KS3
+10|448.3|Đề xuất các giải pháp sử dựng phân bón hợp lý cho một số cây
+10|455.8|Bước 4
+10|463.2|trồng chính
+10|486.0|Nhóm
+10|493.5|1 Phân tích, đánh giá thực trạng chất lượng đất. 57
+10|501.0|1KS3
+10|524.2|2 Xác định các yêu cầu về dinh dưỡng của một số loại cây trồng chính Nhóm 90
+11|68.9|Định Định mức
+11|76.4|TT Định mức lao động
+11|83.5|biên (công nhóm)
+11|99.2|và đề xuất phương pháp bón phân hợp lý cho một số loại cây trồng 1KS3,
+11|114.2|chính 1KS2
+11|130.3|Xây dựng báo cáo tổng hợp kết quả điều tra, khảo sát, đánh giá
+11|145.1|Bước 5 chất lượng, theo dõi diễn biến dinh dưỡng đất sản xuất nông
+11|160.1|nghiệp
+11|175.5|Nhóm
+11|190.4|1 Xây dựng các phụ lục, bản đồ thu nhỏ đính kèm báo cáo 1KS4, 54
+11|205.4|1KS6
+11|221.1|Nhóm
+11|228.6|Biên soạn báo cáo tổng hợp kết quả điều tra, khảo sát, đánh giá chất
+11|236.0|2 1KS6, 20
+11|243.4|lượng, theo dõi diễn biến dinh dưỡng đất sản xuất nông nghiệp
+11|251.0|1KS2
+11|266.7|Nhóm
+11|281.6|3 Xây dựng báo cáo tóm tắt, báo cáo tổng kết nhiệm vụ 1KS3, 13
+11|296.6|1KS2
+11|317.3|Điều tra lấy mẫu phân tích ( Số lượng mẫu và phương pháp lấy
+11|324.7|Phần 2
+11|332.3|mẫu)
+11|359.5|1.1. Tổng số lượng mẫu thu thập
+11|382.5|Khu vực đồng bằng
+11|397.5|- Bản đồ tỷ lệ 1/5.000 với Diện tích 3 ha/1 mẫu đất
+11|412.4|- Bản đồ tỷ lệ 1/10.000 với Diện tích 7 ha/1 mẫu đất
+11|419.9|1.1.1 2KS3
+11|427.4|- Bản đồ tỷ lệ 1/25.000 với Diện tích 15ha/1 mẫu đất 0,1/mẫu đất
+11|442.3|- Bản đồ tỷ lệ 1/50.000 với Diện tích 60ha/1 mẫu đất
+11|457.3|- Bản đồ tỷ lệ 1/100.000 với Diện tích 240ha/1 mẫu đất
+11|473.1|Khu vực Trung du
+11|487.9|- Bản đồ tỷ lệ 1/5.000 với Diện tích 5 ha/1 mẫu đất
+11|495.5|1.1.2 2KS3
+11|502.9|- Bản đồ tỷ lệ 1/10.000 với Diện tích 10 ha/1 mẫu đất 0,2/mẫu đất
+11|517.8|- Bản đồ tỷ lệ 1/25.000 với Diện tích 20ha/1 mẫu đất
+12|68.9|Định Định mức
+12|76.4|TT Định mức lao động
+12|83.5|biên (công nhóm)
+12|99.2|- Bản đồ tỷ lệ 1/50.000 với Diện tích 80 ha/1 mẫu đất
+12|114.2|- Bản đồ tỷ lệ 1/100.000 với Diện tích 320 ha/1 mẫu đất
+12|129.9|1.1.3 Khu vực Miền núi 2KS3 0,2/mẫu đất
+12|145.3|- Bản đồ tỷ lệ 1/5.000 với Diện tích 7 ha/1 mẫu đất
+12|160.3|- Bản đồ tỷ lệ 1/10.000 với Diện tích 25 ha/1 mẫu đất
+12|175.3|- Bản đồ tỷ lệ 1/25.000 với Diện tích 30 ha/1 mẫu đất
+12|190.2|- Bản đồ tỷ lệ 1/50.000 với Diện tích 120 ha/1 mẫu đất
+12|205.2|- Bản đồ tỷ lệ 1/100.000 với Diện tích 480 ha/1 mẫu đất
+12|221.5|Phần 3 Phân tích mẫu đất
+12|237.8|1 Độ chua (pH ) 1KS3 0,4
+12|242.3|KCl
+12|254.6|2 Chất hữu cơ tổng số (OM%) 1KS3 0,45
+12|271.4|3 Dung tích hấp thu (CEC) 1KS3 0,4
+12|288.1|4 Ni tơ tổng số (N%) 1KS3 0,75
+12|304.9|5 Phốt pho tổng số (P O %). 1KS3 0,75
+12|309.4|2 5
+12|321.6|6 Kali tổng số (K O%). 1KS3 0,75
+12|326.0|2
+12|337.3|7 Ca2+ 1KS3 0,45
+12|354.1|8 Mg2+ 1KS3 0,45
+12|370.8|9 K+ 1KS3 0,45
+12|387.6|10 Na+ 1KS3 0,45
+12|404.3|Định mức công lao động gián tiếp (Bậc 4 đại học 3,33 trở lên và
+12|412.2|II
+12|419.3|bậc 2(2,67) trở lên)
+12|435.0|- Định mức lao động gián tiếp (Quản lý, duy trì hệ thống QLCL, hành
+12|449.9|chính) bằng 10% định mức công lao động trực tiếp.
+13|96.3|2. Định mức máy móc, thiết bị
+13|119.1|Định mức thiết bị
+13|126.5|TT Tên thiết bị Thống số kỹ thuật cơ bản
+13|133.7|(giờ)/chỉ tiêu (thông số)
+13|149.8|Phần
+13|157.3|Điều tra, khảo sát, đánh giá chất lượng, theo dõi diễn biến dinh dưỡng đất sản xuất nông nghiệp
+13|164.7|1-2
+13|181.2|1 Máy vi tính CPU Intel Core i5-8550U (1.8 GHz up to 4.0 Ghz); 8GB 0,1
+13|198.8|2 Máy điều hòa nhiệt độ Điều hòa một chiều, công suất 12000BTU 0,06
+13|216.6|3 Máy tính xách tay Màn hình: 15.6’’,Full HD CPU: i5, 1115G4, 3GHz 0,1
+13|234.3|4 Máy scan A0 Máy in khổ lớn 0,05
+13|252.1|5 Máy scan A4 0,05
+13|269.8|6 Máy in A3 0,05
+13|287.6|7 Máy in màu A4 0,05
+13|305.4|8 Máy in A4 0,05
+13|323.1|9 Máy in Plotter 0,05
+13|340.9|10 Máy chiếu Projector 0,3
+13|358.7|11 Máy phô tô Độ phân giải i600x600 dpi; A4, A6; Letter 0,5
+13|376.4|12 Máy định vị cầm tay GPRS 0,3
+13|394.2|13 Đèn led sáng Bóng dài 1,2m; công suất: 18W 0,4
+13|411.8|14 Bàn làm việc Loại thông dụng 0,4
+13|430.2|15 Ghế Ghế dùng cho phòng thí nghiệm 0,4
+13|448.0|16 Tủ đựng tài liệu Tủ sắt 0,1
+13|464.5|Phần 3 Phân tích mẫu đất
+13|479.8|Vận tốc tối đa: 2000rpm; Độ chính xác: +2%
+13|487.3|1 Máy khuấy từ 0,05
+13|494.8|Công suất tiêu thụ điện năng: 420W
+13|509.4|2 pH mette (thiết bị đo pH) Khoảng đo: pH 0.0 – 14; Nhiệt độ: -10 ÷ 1100 C; ORP: -199 0,05
+14|68.9|Định mức thiết bị
+14|76.4|TT Tên thiết bị Thống số kỹ thuật cơ bản
+14|83.5|(giờ)/chỉ tiêu (thông số)
+14|99.2|÷ 2000 mV
+14|116.0|3 Thiết bị phá mẫu Kích cỡ sàng 0,1 – 1mm 0,05
+14|133.7|4 Thiết bị cất Thiết bị chuyên dụng 0,025
+14|151.0|5 Thiết bị lọc nước siêu sạch Độ sạch đạt được 18,2 MΩ-cm 0,05
+14|167.1|Khả năng cân tối đa: 210g; Bước nháy: 10-4 g; Độ lặp lại:
+14|175.6|6 Cân phân tích 0,035
+14|183.1|0,0001g
+14|198.8|7 Tủ sấy Nhiệt độ từ nhiệt độ phòng tới 2200C 0,05
+14|217.6|8 Máy cất Nitơ Công suất điện: 2100W 0,05
+14|234.3|Máy trắc quang Khoảng bước sóng: 320-1100 nm
+14|241.8|9 0,07
+14|249.3|(Máy quang phổ UV-VIS) Độ chính xác quang:+/- 0,005A
+14|264.9|Kích thước ngoài: 1340x713x1410 mm; Kích thước trong:
+14|279.9|10 Tủ hút 1340x713x1410mm; vận tốc gió vào: 0,5m/s; cường độ sáng 0,025
+14|294.9|có thể điều chỉnh: 1000 lux
+14|311.6|11 Máy vi tính CPU Intel Core i5-8550U;(1.8GHz up to 4.0 Ghz); 8GB 0,1
+14|329.4|12 Tủ lạnh bảo quản mẫu Tủ lạnh chuyên dụng để bảo quản mẫu 0,035
+14|346.1|- Nhiệt độ có thể tối đa: 1200
+14|353.6|13 Lò nung 0,035
+14|361.1|- Công suất điện tiêu thụ: 4,6 Kw
+14|377.7|14 Bếp điều chỉnh nhiệt Thống số thông dụng 0,048
+14|395.5|15 Máy hút ẩm Công suất: 1,5kw 0,025
+14|412.3|Hệ thống xử lý khí thải,
+14|418.7|16 Công suất 15.000m3/h 0,1
+14|427.2|nước thải
+14|443.9|17 Máy hút bụi Máy hút bụi cho phòng thí nghiệm 0,003
+14|461.7|18 Máy in đen trắng Khổ giấy in: tối đa khổ A4 0,05
+14|479.4|19 Quạt trần Loại thông dụng 0,057
+14|497.2|20 Quạt thông gió Hút mùi, hút hơi nóng để tạo sự thông thoáng 0,057
+14|514.9|21 Đèn led sáng Bóng dài 1,2m; công suất: 18W 0,4
+15|68.9|Định mức thiết bị
+15|76.4|TT Tên thiết bị Thống số kỹ thuật cơ bản
+15|83.5|(giờ)/chỉ tiêu (thông số)
+15|100.3|22 Bàn làm việc Loại thông dụng 0,4
+15|118.0|23 Ghế Ghế dùng cho phòng thí nghiệm 0,4
+15|135.8|24 Tủ đựng tài liệu Tủ sắt 0,1
+15|180.9|3. Định mức dụng cu, vật tư, vật liệu
+15|203.8|Định mức vật tư
+15|214.2|Đơn vị
+15|221.6|Yêu cầu kỹ thuật Tỷ lệ (%) Tiêu hao
+15|229.0|TT Tên vật tư, vật liệu tính Sử dụng
+15|239.5|thu hồi (%)
+15|259.8|(1) (2) (3) (4) (5) (6) (7)
+15|275.8|I Dụng cụ, vật tư
+15|291.6|Điều tra, khảo sát, đánh giá chất lượng, theo dõi diễn biến dinh dưỡng đất sản xuất nông nghiệp
+15|299.0|Phần 1-2
+15|306.1|(Tính cả các nội dung điều tra khoanh đất; điều tra lấy mẫu phân tích)
+15|324.3|1 Quần áo bảo hộ lao động Bộ Chất liệu cotton 20 (6 tháng) 100
+15|344.9|2 Quần áo mưa Bộ Chất liệu nilon 20 (12 tháng) 100
+15|365.5|3 Ba lô Cái Chất liệu vải 10 (24 tháng) 100
+15|386.1|4 Bình đựng nước uống Cái Chất liệu Inox 10 (36 tháng) 100
+15|405.7|Dụng cụ chuyên dùng trong
+15|420.7|5 Bộ dụng cụ đào đất Bộ điều tra, đánh giá chất 10 (24 tháng) 100
+15|435.7|lượng dinh dưỡng đất
+15|456.7|6 Mực in A3 Hộp 2 100
+15|471.7|Phục vụ cho in khổ giấy
+15|480.6|7 Mực in A4 Hộp 5 100
+15|486.7|lớn
+15|505.6|8 Mực in màu A4 Hộp 2 100
+16|68.9|Định mức vật tư
+16|79.3|Đơn vị
+16|86.7|Yêu cầu kỹ thuật Tỷ lệ (%) Tiêu hao
+16|94.3|TT Tên vật tư, vật liệu tính Sử dụng
+16|104.6|thu hồi (%)
+16|129.2|9 Mực in Ploter (06 hộp) Bộ 2 100
+16|154.1|10 Mực phô tô Hộp 1 100
+16|179.1|11 Đầu phun màu A0 Chiếc 1 100
+16|204.1|12 Đầu phun màu A4 Chiếc 2 100
+16|224.7|13 Giấy A3 Gram 2 100
+16|244.6|14 Giấy A4 Gram Giấy in 17,5 100
+16|269.6|15 Giấy in A0 Cuộn 4 100
+16|292.8|16 Thước dây 100 m Cuộn Dài 100m 5 100
+16|313.4|17 Thùng tôn đựng tài liệu Cái Chất liệu tôn 4 100
+16|331.9|Phần 4 Phân tích mẫu đất
+16|347.6|Đối với nhóm chỉ tiêu (Độ chua pH ; Dung tích hấp thu (CEC); Ni tơ tổng số (N%); Phốt pho tổng số
+16|352.1|1 KCl
+16|361.4|(P O %); Kali tổng số (K O%; Chất hữu cơ tổng số (OM%); Ca2+; Mg2+; K+ ; Na+) tính cho một chỉ tiêu
+16|367.0|2 5 2
+16|382.7|1.1 Chai đựng hoá chất cái Chất liệu thủy tinh 3 (12 tháng) 80 20
+16|406.1|1.2 Cốc đong 250 ml cái 2 (12 tháng) 80 20
+16|429.0|1.3 Cốc đong 100 ml cái 3 (12 tháng) 80 20
+16|454.0|1.4 Cốc thủy tinh có mỏ 50 ml cái 2 (12 tháng) 80 20
+16|478.8|1.5 Pipet bầu 50 ml cái 1 (12 tháng) 80 20
+16|503.8|1.6 Pipet bầu 20 ml cái 1 (12 tháng) 80 20
+17|68.9|Định mức vật tư
+17|79.3|Đơn vị
+17|86.7|Yêu cầu kỹ thuật Tỷ lệ (%) Tiêu hao
+17|94.3|TT Tên vật tư, vật liệu tính Sử dụng
+17|104.6|thu hồi (%)
+17|129.2|1.7 Pipet bầu 10 ml cái 1 (12 tháng) 80 20
+17|154.1|1.8 Pipet bầu 5 ml cái 1 (12 tháng) 80 20
+17|179.1|1.9 Pipet 1ml cái 1 (12 tháng) 80 20
+17|204.1|1.10 Pipet 2ml cái 1(12 tháng) 80 20
+17|228.9|1.11 Pipet 5ml Cái 1 (12 tháng) 80 20
+17|253.9|1.12 Pipet 10 ml Cái 1 (12 tháng) 80 20
+17|278.8|1.13 Pipet 50 ml Cái 1 (12 tháng) 80 20
+17|299.6|1.14 Bình định mức 50ml cái 3(12 tháng) 80 20
+17|319.5|1.15 Bình định mức 100ml cái 3 (12 tháng) 80 20
+17|344.5|1.16 Bình định mức 250ml cái 3 (12 tháng) 80 20
+17|351.9|Chất liệu thủy tinh, đạt
+17|366.9|1.17 Bình định mức 500ml cái độ chính xác phân tích 3 (12 tháng) 80 20
+17|394.4|1.18 Bình định mức 1000ml cái 3 (12 tháng) 80 20
+17|419.4|1.19 Bình định mức 200ml cái 3 (12 tháng) 80 20
+17|440.1|Bình tam giác chịu nhiệt Chất liệu thủy tinh chịu
+17|447.5|1.20 cái 5 (12 tháng) 80 20
+17|455.1|250ml nhiệt
+17|470.8|1.21 Phễu lọc Φ6 cái 3 (12 tháng) 80 20
+17|490.7|1.22 Đũa thủy tinh cái Chất liệu thủy tinh 2 (12 tháng) 80 20
+17|515.7|1.23 Ống công phá mẫu cái 2 (12 tháng) 80 20
+18|68.9|Định mức vật tư
+18|79.3|Đơn vị
+18|86.7|Yêu cầu kỹ thuật Tỷ lệ (%) Tiêu hao
+18|94.3|TT Tên vật tư, vật liệu tính Sử dụng
+18|104.6|thu hồi (%)
+18|124.9|1.24 Micopipep 5ml cái 2 (12 tháng) 80 20
+18|134.9|Chất liệu nhựa
+18|144.9|1.25 Đầu cone 5 ml cái 2 (12 tháng) 80 20
+18|165.5|1.26 Cuvet cái Thạch anh 2 (12 tháng) 80 20
+18|181.3|1.27 Bình Keldarl cái 2 (12 tháng) 80 20
+18|191.2|Chất liệu thủy tinh
+18|201.2|1.28 Đĩa phơi mẫu cái 5 (12 tháng) 80 20
+18|222.0|1.29 Khay đựng mẫu sàng rây cái 2 (36 tháng) 80 20
+18|237.7|1.30 Bình tia cái 1 (12 tháng) 80 20
+18|247.6|Chất liệu nhựa
+18|257.6|1.31 Cốc nhựa cái 2 (36 tháng) 80 20
+18|279.3|1.32 Quả bóp cái Chất liệu cao su 2(36 tháng) 80 20
+18|297.1|1.33 Chổi cọ bình thí nghiệm cái 2 (1 tháng) 80 20
+18|308.0|Chất liệu cước
+18|319.1|1.34 Chổi cọ bình phá mẫu cái 2 (1 tháng) 80 20
+18|341.9|1.35 Găng tay một lần Đôi Loại hộp: 100 đôi 5 (1 tháng) 0 100
+18|358.5|Khẩu trang dùng trong y
+18|366.0|1.36 Khẩu trang y tế cái 5 (1 tháng) 0 100
+18|373.5|tế
+18|390.2|1.37 Áo blu cái Chất liệu cotton 1 (6 tháng) 80 20
+18|408.0|1.38 Dép đi trong phòng thí nghiệm Đôi Chất liệu nhựa 1 (6tháng) 80 20
+18|425.0|II Định mức vật liệu
+18|440.4|1 Độ chua (pH )
+18|444.9|KCl
+18|456.1|Hóa chất phân tích, thông
+18|463.6|1.1 KCl gam 4 100
+18|471.0|thường
+18|486.7|1.2 Bao đựng mẫu cái Chất liệu nilon 1 100
+18|502.5|Nước rửa dụng cụ phòng
+18|509.9|1.3 Nước rửa dụng cụ Lít 0,3 100
+18|517.5|thí nghiệm
+19|68.9|Định mức vật tư
+19|79.3|Đơn vị
+19|86.7|Yêu cầu kỹ thuật Tỷ lệ (%) Tiêu hao
+19|94.3|TT Tên vật tư, vật liệu tính Sử dụng
+19|104.6|thu hồi (%)
+19|124.9|1.4 Khăn lau 30 x 30 cái Chất liệu cotton 0,01 100
+19|140.9|2 Chất hữu cơ tổng số (OM%)
+19|156.3|2.1 K Cr O gam 13 100
+19|160.7|2 2 7
+19|176.2|2.2 H SO ml 12,5 100
+19|180.7|2 4
+19|201.2|2.3 FeSO (NH ) SO .H O gam 24,5 100
+19|205.7|4 4 2 4 2
+19|208.8|Hóa chất phân tích, thông
+19|223.6|2.4 C H N .H O gam thường 0,4 100
+19|230.6|12 8 2 2
+19|251.1|2.5 H PO ml 25 100
+19|255.6|3 4
+19|276.1|2.6 Diphenylamin gam 1 100
+19|296.7|2.7 Cồn lau dụng cụ ml Cồn khử trùng 10 100
+19|312.5|2.8 Bao đựng mẫu cái Chất liệu nilon 1 100
+19|328.2|2.9 Giấy băng lọc xanh Hộp Dạng hộp 0,1 100
+19|343.9|2.10 Khăn lau 30 x 30 cái Chất liệu cotton 0,01 100
+19|360.0|3 Dung tích hấp thu (CEC)
+19|375.3|3.1 CH COOH gam 9,65 100
+19|379.8|3
+19|395.3|3.2 NH OH gam 19 100
+19|399.7|4
+19|420.2|3.3 Etanol ml 25 100
+19|427.7|Hóa chất phân tích thông
+19|442.7|3.4 KCl gam thường 12,5 100
+19|470.2|3.5 HCl ml 12,5 100
+19|495.0|3.6 H BO gam 5 100
+19|499.5|3 3
+20|68.9|Định mức vật tư
+20|79.3|Đơn vị
+20|86.7|Yêu cầu kỹ thuật Tỷ lệ (%) Tiêu hao
+20|94.3|TT Tên vật tư, vật liệu tính Sử dụng
+20|104.6|thu hồi (%)
+20|129.2|3.7 NaOH gam 5 100
+20|149.8|3.8 H SO tiêu chuẩn ml Ống chuẩn 12,5 100
+20|154.3|2 4
+20|165.5|3.9 Bromocresol xanh gam Hóa chất phân tích thông 0,2 100
+20|183.1|3.10 Metyl đỏ gam thường 0,2 100
+20|206.2|3.11 Cồn lau dụng cụ ml Cồn khủ trùng 10 100
+20|222.0|Màng lọc 0,2 mm hoặc Chất liệu PTFE, kích
+20|229.4|3.12 Cái 0,5 100
+20|236.8|tương đương thước lỗ lọc 0,22 µm
+20|252.6|3.13 Khăn lau 30 x 30 cái Chất liệu cotton 0,01 100
+20|268.6|4 Ni tơ tổng số (N%)
+20|284.0|4.1 NaOH gam 2 100
+20|303.9|4.2 H BO ml 0,2 100
+20|308.4|3 3
+20|328.9|4.3 K S O gam 0,5 100
+20|333.4|2 2 8
+20|353.9|4.4 KNO gam 0,6 100
+20|358.3|3
+20|378.8|4.5 Glyxin ml 0,5 100
+20|386.3|Hóa chất phân tích thông
+20|401.3|4.6 NaC7H5NaO3 ml thường 0,5 100
+20|428.7|4.7 K2SO4 gam 2 100
+20|453.6|4.8 HCl ml 1 100
+20|478.6|4.9 H2SO4 ml 10 100
+20|503.5|4.10 Hợp kim Devarda gam 0,2 100
+21|68.9|Định mức vật tư
+21|79.3|Đơn vị
+21|86.7|Yêu cầu kỹ thuật Tỷ lệ (%) Tiêu hao
+21|94.3|TT Tên vật tư, vật liệu tính Sử dụng
+21|104.6|thu hồi (%)
+21|129.2|4.11 Cồn lau dụng cụ ml 10 100
+21|149.8|4.12 Giấy lọc Hộp Cồn khủ trùng 10 100
+21|165.5|4.13 Giấy lau Hộp Dạng hộp 0,05 100
+21|181.6|5 Phốt pho tổng số (P O %)
+21|186.1|2 5
+21|197.0|5.1 H SO Gam 0,8 100
+21|201.5|2 4
+21|216.9|5.2 Phenolphtalein Gam 0,2 100
+21|241.9|5.3 K S O Gam 0,2 100
+21|246.3|2 2 8
+21|261.8|Hóa chất phân tích thông
+21|266.8|5.4 (NH ) Mo O .4H O Gam 0,6 100
+21|271.3|4 6 7 24 2
+21|276.8|thường
+21|291.8|5.5 NaOH 1N Ml 0,5 100
+21|316.8|5.6 Kali antimontatrat Gam 0,4 100
+21|341.7|5.7 Axit Ascorbic Ml 0,3 100
+21|362.4|5.8 Dung dịch chuẩn P-PO ml Tinh khiết phân tích 0,5 100
+21|366.8|4
+21|378.1|5.9 Cồn lau dụng cụ ml Cồn khủ trùng 10 100
+21|393.8|5.10 Giấy lọc băng xanh Hộp Dạng hộp 0,05 100
+21|409.5|5.11 Khăn lau 30 x 30 cái Chất liệu cotton 0,01 100
+21|425.5|6 Kali tổng số (K O%)
+21|430.0|2
+21|440.9|6.1 HF ml 0,8 100
+21|455.9|Hóa chất phân tích, thông
+21|460.8|6.2 HCIO ml 0,4 100
+21|465.3|4
+21|470.9|thường
+21|485.8|6.3 HCl ml 0,4 100
+21|506.5|6.4 Dung dịch chuẩn K ml Tinh khiết phân tích 10 100
+21|522.3|6.5 CsCl Gam Hóa chất phân tích, thông 0,4 100
+22|68.9|Định mức vật tư
+22|79.3|Đơn vị
+22|86.7|Yêu cầu kỹ thuật Tỷ lệ (%) Tiêu hao
+22|94.3|TT Tên vật tư, vật liệu tính Sử dụng
+22|104.6|thu hồi (%)
+22|129.2|6.6 Al(NO ) ml thường 0,5 100
+22|133.6|3 3
+22|149.8|6.7 Cồn lau dụng cụ ml Cồn khử trùng 10 100
+22|165.5|6.8 Giấy lọc băng xanh Hộp Dạng hộp 0,05 100
+22|181.3|6.9 Khăn lau 30 x 30 cái Chất liệu cotton 0,01 100
+22|198.1|7 Ca2+
+22|222.4|7.1 KCl Gam 17,5 100
+22|248.5|7.2 Trilon B Gam 0,5 100
+22|273.4|7.3 NaOH Gam 2,5 100
+22|298.4|7.4 NH Cl Gam 3,4 100
+22|302.9|4
+22|323.4|7.5 NH OH ml 28,5 100
+22|327.8|4
+22|348.3|7.6 HCl ml Hóa chất phân tích, thông 0,3 100
+22|364.7|thường
+22|373.3|7.7 Hydroxylamin Gam 0,15 100
+22|398.3|7.8 K Fe(CN) gam 0,3 100
+22|402.7|4 6
+22|423.2|7.9 KCN Gam 0,3 100
+22|448.2|7.10 Trietanolamin Gam 0,2 100
+22|473.2|7.11 Eriochrom đen Gam 0,2 100
+22|498.0|7.12 Murexit Gam 0,2 100
+23|68.9|Định mức vật tư
+23|79.3|Đơn vị
+23|86.7|Yêu cầu kỹ thuật Tỷ lệ (%) Tiêu hao
+23|94.3|TT Tên vật tư, vật liệu tính Sử dụng
+23|104.6|thu hồi (%)
+23|129.7|7.13 Cồn lau dụng cụ ml Cồn khử trùng 10,0 100
+23|158.5|7.14 Giấy lọc hộp Dạng hộp 0,05 100
+23|188.7|7.15 Giấy lau Hộp Dạng hộp 0,01 100
+23|210.0|8 Mg2+
+23|231.1|8.1 KCl Gam 17,5 100
+23|255.7|8.2 Trilon B Gam 0,5 100
+23|280.6|8.3 NaOH Gam 2,5 100
+23|305.6|8.4 NH Cl Gam 3,4 100
+23|310.1|4
+23|330.6|8.5 NH OH ml 28,5 100
+23|335.0|4
+23|355.5|8.6 HCl ml 0,3 100
+23|365.4|Hóa chất phân tích, thông
+23|380.3|8.7 Hydroxylamin Gam thường 0,15 100
+23|405.5|8.8 K Fe(CN) gam 0,3 100
+23|409.9|4 6
+23|430.5|8.9 KCN Gam 0,2 100
+23|462.4|8.10 Trietanolamin Gam 0,2 100
+23|494.4|8.11 Eriochrom đen Gam 0,2 100
+23|519.4|8.12 Murexit Gam 0,2 100
+24|68.9|Định mức vật tư
+24|79.3|Đơn vị
+24|86.7|Yêu cầu kỹ thuật Tỷ lệ (%) Tiêu hao
+24|94.3|TT Tên vật tư, vật liệu tính Sử dụng
+24|104.6|thu hồi (%)
+24|129.5|8.13 Cồn lau dụng cụ ml Cồn khử trùng 10,000 100
+24|153.1|8.14 Giấy lọc hộp Dạng hộp 0,050 100
+24|178.3|8.15 Giấy lau Hộp Loại thông thường 0,010 100
+24|199.7|9 K+
+24|216.1|9.1 CH COOH ml 10,3 100
+24|220.5|3
+24|236.0|9.2 NH OH ml 10,0 100
+24|240.5|4
+24|256.0|Hóa chất phân tích, thông
+24|261.0|9.3 CsCl Gam 0,6 100
+24|270.9|thường
+24|285.9|9.4 Al(NO ) Gam 6,5 100
+24|290.4|3 3
+24|310.9|9.5 Dung dịch chuẩn K ml 5,0 100
+24|331.5|9.6 Cồn lau dụng cụ ml Cồn khử trùng 10,0 100
+24|347.3|9.7 Giấy lọc hộp Dạng hộp 0,05 100
+24|364.9|9.8 Giấy lau Hộp Loại thông thường 0,01 100
+24|388.4|10 Na+ 100
+24|417.1|10.1 CH COOH ml 10,3 100
+24|421.6|3
+24|442.8|10.2 NH OH ml 10,0 100
+24|447.3|4
+24|457.1|Hóa chất phân tích, thông
+24|467.8|10.3 CsCl Gam 0,6 100
+24|472.0|thường
+24|492.7|10.4 Al(NO ) Gam 6,5 100
+24|497.2|3 3
+24|517.6|10.5 Dung dịch chuẩn Na Ml 5,0 100
+25|68.9|Định mức vật tư
+25|79.3|Đơn vị
+25|86.7|Yêu cầu kỹ thuật Tỷ lệ (%) Tiêu hao
+25|94.3|TT Tên vật tư, vật liệu tính Sử dụng
+25|104.6|thu hồi (%)
+25|131.3|10.6 Cồn lau dụng cụ ml Cồn khử trùng 10,0 100
+25|159.9|10.7 Giấy lọc hộp Dạng hộp 0,05 100
+25|183.0|10.8 Giấy lau Hộp Loại thông thường 0,01 100
+25|200.0|Phần 4 Phần tích mẫu đất (tính cho 01 chỉ tiêu) và phục vụ công tác khác
+25|216.4|1 Điện KW 15 100
+25|234.2|2 Nước lít 200 100
+25|263.0|Ghi chú: Khi các TCVN; QCVN và các văn bản hết hiệu lực sẽ được thay thế bằng TCVN; QCVN và các văn bản tương ứng.
+27|74.8|Phụ lục số 02: ĐỊNH MỨC KINH TẾ - KỸ THUẬT
+27|90.9|Tên sản phẩm, dịch vụ: Phân tích, kiểm nghiệm vật tư nông nghiệp phục vụ
+27|107.0|công tác quản lý nhà nước
+27|122.8|(Kèm theo Quyết định số: 144/2025/QĐ-UBND ngày 31/12/2025 của UBND tỉnh
+27|138.9|Phú Thọ)
+27|171.4|PHẦN I: QUY ĐỊNH CHUNG
+27|211.5|1. Phạm vi điều chỉnh
+27|235.4|Định mức kinh tế - kỹ thuật (sau đây viết tắt là ĐMKTKT) này được áp dụng
+27|251.6|đối với hoạt động phân tích, kiểm nghiệm vật tư nông nghiệp phục vụ công tác quản
+27|267.6|lý nhà nước.
+27|291.9|2. Đối tượng áp dụng
+27|315.8|Định mức này áp dụng cho các tổ chức, cá nhân có thực hiện; hoạt động phân
+27|331.9|tích, kiểm nghiệm vật tư nông nghiệp phục vụ công tác quản lý nhà nước sử dụng
+27|348.0|ngân sách nhà nước trên địa bàn tỉnh Phú Thọ.
+27|372.2|3. Căn cứ xây dựng định mức kinh tế - kỹ thuật
+27|396.2|Nghị định số 32/2019/NĐ-CP ngày 10 tháng 4 năm 2019 của Chính phủ quy
+27|412.3|định giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử
+27|428.4|dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên;
+27|452.5|Nghị định số 106/2020/NĐ-CP ngày 10 tháng 9 năm 2020 của Chính phủ quy
+27|468.6|định về vị trí việc làm trong đơn vị sự nghiệp công lập;
+27|492.7|Nghị định số 145/2020/NĐ-CP ngày 14 tháng 12 năm 2020 của Chính phủ quy
+27|508.9|định chi tiết và hướng dẫn thi hành một số điều của Bộ Luật lao động về điều kiện lao
+27|524.9|động và quan hệ lao động;
+27|549.1|Nghị định số 60/2021/NĐ-CP ngày 10/4/2021 của Chính phủ quy định cơ chế tự
+27|565.1|chủ tài chính của đơn vị sự nghiệp công lập;
+27|589.3|Căn cứ Nghị định số 111/2025/NĐ-CP ngày 22 tháng 5 năm 2025 của Chính phủ
+27|605.4|sửa đổi, bổ sung một số điều của Nghị định số 60/2021/NĐ-CP ngày 21 tháng 6 năm
+27|621.4|2021 của Chính phủ quy định cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập;
+27|645.6|Thông tư liên tịch số 36/2015/TTLT-BNNPTNT-BNV ngày 20/10/2015 quy
+27|661.7|định mã số và tiêu chuẩn chức danh nghề nghiệp của viên chức chuyên ngành trồng
+27|677.7|trọt và bảo vệ thực vật;
+27|701.9|Thông tư số 06/2021/TT-BNNPTNT ngày 15/7/2021 của Bộ trưởng Bộ Nông
+27|718.0|nghiệp và PNTN Quy định về xây dựng, ban hành định mức kinh tế - kỹ thuật sản
+27|733.9|phẩm, dịch vụ công do Bộ Nông nghiệp và PTNT quản lý;
+28|68.0|Thông tư số 23/2023/TT-BTC ngày 25/4/2023 của Bộ trưởng Bộ Tài chính
+28|84.1|hướng dẫn chế độ quản lý, tính hao mòn, khấu hao tài sản cố định tại cơ quan, tổ
+28|100.1|chức đơn vị và tài sản cố định do Nhà nước giao cho doanh nghiệp quản lý không
+28|116.1|tính thành phần vốn Nhà nước tại doanh nghiệp;
+28|140.3|Tiêu chuẩn quốc gia TCVN ISO/IEC 17025:2017 Yêu cầu chung về năng lực
+28|156.3|của các phòng thử nghiệm và hiệu chuẩn;
+28|180.5|Tiêu chuẩn quốc gia TCVN 8548:2011 Hạt giống cây trồng - Phương pháp
+28|196.6|kiểm nghiệm; Quy chuẩn kỹ thuật quốc gia về chất lượng hạt giống lúa QCVN 01-
+28|212.7|54:2011/BNNPTNT; Quy chuẩn kỹ thuật quốc gia về chất lượng hạt giống ngô thụ
+28|228.8|phấn tự do QCVN 01-47/2011/BNNPTNT; Quy chuẩn kỹ thuật quốc gia về chất
+28|245.0|lượng hạt giống lúa lai 3 dòng QCVN 01-50:2011/BNNPTNT; Quy chuẩn kỹ thuật
+28|261.1|quốc gia về chất lượng hạt giống lúa lai 2 dòng QCVN 01-51:2011/BNNPTNT; Quy
+28|277.2|chuẩn kỹ thuật quốc gia về chất lượng hạt giống ngô lai QCVN 01-
+28|293.2|53:2011/BNNPTNT; TCVN 9304:2012 - yêu cầu kỹ thuật về hạt giống đậu; TCVN
+28|309.2|8548:2011;
+28|333.4|Quy chuẩn về chất lượng phân bón QCVN 01-189:2019; Tiêu chuẩn quốc gia
+28|349.4|TCVN 9486:2018; TCVN 12105:2018.
+28|373.6|Quyết định số 1485/QĐ-UBND ngày 22/10/2025 của UBND tỉnh ban hành
+28|389.7|danh mục dịch vụ sự nghiệp công sử dụng ngân sách nhà nước lĩnh vực Nông nghiệp
+28|405.7|và Môi trường trên địa bàn tỉnh Phú Thọ;
+28|430.1|4. Phương pháp xây dựng định mức kinh tế - kỹ thuật
+28|454.1|- Phương pháp thống kê, tổng hợp: Căn cứ số liệu thống kê hằng năm hoặc
+28|470.1|trong các kỳ báo cáo (số liệu thống kê phải đảm bảo độ tin cậy, tính pháp lý trong
+28|486.2|thời gian ba năm liên tục trước thời điểm xây dựng định mức kinh tế - kỹ thuật) và
+28|502.3|dựa vào kinh nghiệm thực tế hoặc các thông số so sánh để xây dựng định mức kinh tế
+28|518.4|- kỹ thuật.
+28|542.5|- Phương pháp so sánh: Căn cứ vào các định mức của công việc, sản phẩm
+28|558.6|tương đương đã thực hiện trong thực tế để xây dựng định mức kinh tế - kỹ thuật.
+28|582.7|- Phương pháp tiêu chuẩn: Căn cứ vào các tiêu chuẩn, quy định của nhà nước
+28|598.8|về thời gian lao động, chế độ nghỉ ngơi, mức tiêu hao máy móc, thiết bị để xây dựng
+28|615.0|định mức lao động, định mức máy móc, thiết bị cho từng công việc hoặc nhóm công
+28|631.0|việc.
+28|655.2|- Phương pháp phân tích thực nghiệm: Căn cứ kết quả triển khai khảo sát, thực
+28|671.3|nghiệm theo từng quy trình, nội dung công việc để phân tích, tính toán từng yếu tố
+28|687.4|cấu thành định mức (lựa chọn những công việc không xác định được qua ba phương
+28|703.5|pháp trên hoặc xác định được nhưng chưa chính xác mà cần phải kiểm nghiệm thực
+28|719.4|tế).
+28|743.8|5. Định mức kinh tế kỹ thuật thành phần
+29|68.0|Định mức kinh tế kỹ thuật gồm các định mức thành phần sau: (1) Định mức
+29|84.1|công lao động; ; (2) Định mức máy móc thiết bị (3) Định mức vật tư hóa chất; (4)
+29|100.0|Định mức năng lượng, nhiên liệu.
+29|124.5|5.1. Định mức lao động
+29|148.4|Định mức lao động là mức tiêu hao lao động sống cần thiết của người lao động
+29|164.5|theo chuyên môn, nghiệp vụ để hoàn thành một dịch vụ sự nghiệp công gồm có: Lao
+29|180.4|động trực tiếp và lao động gián tiếp.
+29|204.7|- Công lao động trực tiếp, thực hiện các nội dung công việc: đánh giá, kiểm
+29|220.7|nghiệm, chuẩn bị vật tư, hoá chất, thiết bị, hoàn thiện biên bản làm việc...trong đó
+29|236.7|phân ra:
+29|261.0|+ Định mức công của lao động có chuyên môn thực hiện các nội dung công
+29|277.0|việc: đánh giá, kiểm nghiệm, chuẩn bị hóa chất, xử lý mẫu, cân, phân tích, tính toán,
+29|293.1|xử lý và báo cáo kết quả... Yêu cầu trình độ đại học trở lên, được đào tạo chuyên môn
+29|309.2|phù hợp, có kinh nghiệm làm việc ít nhất 03 năm (tương đương với hệ số lương bậc 2
+29|325.2|(2,67) trở lên).
+29|349.4|- Công lao động gián tiếp là định mức lao động quản lý, chuyên môn, nghiệp
+29|365.5|vụ, thừa hành, phục vụ thực hiện các nội dung công việc: Quản lý, duy trì hệ thống,
+29|381.7|hành chính…Yêu cầu trình độ từ đại học trở lên, đối với lãnh đạo có ít nhất 10 năm
+29|397.8|kinh nghiệp; đối với cán bộ hành chính có ít nhất 3 năm kinh nghiệm (tương đương
+29|413.8|với số lượng trung bình bậc 4 (3,33) trở lên với lãnh đạo quản lý và bậc 2(2,67) trở
+29|429.8|lên đối với thừa hành, phục vụ).
+29|454.1|- Khi không còn hệ số lương để tính theo lương cơ bản thì tiền công sẽ được
+29|470.1|tính tương đương. ( Ví dụ: KS3 tiền công là = hệ số x lương cơ sở = 3,0 x 2.340.000
+29|486.1|= 7.020.000 đồng thì lương của KS3 sẽ được tính tương đương theo quy định)
+29|534.7|5.2. Định mức máy móc, thiết bị
+29|558.6|Định mức máy móc, thiết bị là thời gian sử dụng máy móc, thiết bị cần thiết
+29|574.7|đối với từng loại thiết bị để hoàn thành một dịch vụ sự nghiệp công; đảm bảo được
+29|590.7|các tiêu chí, tiêu chuẩn do cơ quan có thẩm quyền ban hành; đơn vị tính là ca (ca),
+29|606.7|mỗi ca tương ứng với 08 giờ làm việc. Trong đó:
+29|630.9|+ Xác định chủng loại thiết bị;
+29|655.0|+ Xác định thông số kỹ thuật cơ bản của thiết bị;
+29|679.1|+ Xác định thời gian sử dụng từng chủng loại thiết bị;
+29|703.1|+ Tổng hợp định mức thiết bị.
+29|727.6|5.3. Định mức dụng cụ, vật tư, vật liệu
+30|68.0|Định mức vật tư, hóa chất là mức tiêu hao từng loại vật tư, hóa chất, dụng cụ
+30|84.1|cần thiết để hoàn thành một dịch vụ sự nghiệp công đạt các yêu cầu theo quy định
+30|100.0|(thực hiện từng bước công việc).
+30|124.3|- Định mức sử dụng: là lượng vật tư hóa chất cần thiết sử dụng để thực hiện và
+30|140.2|hoàn thành một sản phẩm.
+30|164.5|- Định mức thu hồi: là mức độ thu hồi được của vật tư hóa chất sau khi sử dụng
+30|180.4|để hoàn thành một sản phẩm; tỷ lệ thu hồi được hiểu bằng phần trăm.
+30|204.7|- Định mức tiêu hao: là lượng vật tư hóa chất tiêu hao sau khi thực hiện và
+30|220.6|hoàn thành một sản phẩm.
+30|244.7|+ Xác định chủng loại vật tư;
+30|268.9|+ Xác định số lượng/khối lượng theo từng loại vật tư;
+30|292.9|+ Xác định tỷ lệ (%) thu hồi vật tư;
+30|317.0|+ Xác định yêu cầu kỹ thuật cơ bản của vật tư.
+30|341.5|5.4. Định mức năng lượng, nhiên liệu
+30|365.4|Định mức năng lượng, nhiên liệu là mức tiêu hao năng lượng, nhiên liệu cần
+30|381.4|thiết để hoàn thành một dịch vụ sự nghiệp công đạt các yêu cầu theo quy định (thực
+30|397.4|hiện từng bước công việc).
+30|421.5|- Xác định mức tiêu hao điện năng, nước.
+30|445.7|- Xác định mức tiêu hao xăng dầu.
+30|470.0|6. Quy trình cung cấp sản phẩm dịch vụ
+30|494.1|6.1. Quy trình thực hiện
+30|517.9|Quy trình thực hiện theo các bước sau:
+30|542.0|- Bước 1: Chuẩn bị hoạt động dịch vụ
+30|566.1|- Bước 2: Lập kế hoạch thực hiện
+30|590.4|- Bước 3: Bộ phận một cửa tiếp nhận mẫu (Giống cây trồng, đất, nước, phân
+30|606.3|bón)
+30|630.5|- Bước 4: Gửi mẫu phân tích nên phòng thử nghiệm
+30|654.6|- Bước 5: Phòng thử nghiệm tiến hành phân tích mẫu
+30|678.6|- Bước 6: Phòng thử nghiệm gửi kết quả phân tích cho Bộ phận 1 cửa
+30|702.7|- Bước 7: Bộ phận 1 cửa trả phiếu kết quả phân tích
+30|726.9|- Bước 8: Kết thúc dịch vụ
+30|751.3|6.2. Hệ số áp dụng
+31|68.0|- Căn cứ định mức kinh tế kỹ thuật đã được phê duyệt tính cho 01 chỉ tiêu
+31|84.1|hoặc 1 mẫu để tính định mức tương ứng cho mẫu hạt giống cây trồng và mẫu phân
+31|100.0|bón.
+31|124.3|- Đối với hoạt động phân tích mẫu đất, mẫu nước áp dụng các định mức kinh tế
+31|140.2|- kỹ thuật đã được trung ương ban hành.
+32|58.5|7. Quy định chữ viết tắt
+32|91.3|TT Nội dung viết tắt Viết tắt
+32|123.5|1 Kỹ sư bậc 1 và tương đương KS1
+32|153.2|2 Kỹ sư bậc 2 và tương đương KS2
+32|185.7|3 Kỹ sư bậc 3 và tương đương KS3
+32|218.2|4 Kỹ sư bậc 4 và tương đương KS4
+32|250.8|5 Kỹ sư bậc 5 và tương đương KS5
+32|283.4|6 Kỹ sư bậc 6 và tương đương KS6
+32|318.9|7 Định mức kinh tế - kỹ thuật ĐMKTKT
+32|351.5|8 Quy chuẩn kỹ thuật quốc gia QCVN
+32|384.0|9 Tiêu chuẩn quốc gia TCVN
+32|413.6|Thời hạn sử dụng dụng cụ, máy móc, thiết bị
+32|421.7|10 Thời hạn (tháng)
+32|429.7|(tháng)
+33|58.6|PHẦN II: ĐỊNH MỨC KINH TẾ - KỸ THUẬT
+33|96.9|I. Kiểm nghiệm giống cây trồng
+33|119.0|1. Lấy mẫu giống cây trồng (Định mức tính cho 1 mẫu)
+33|141.1|1.1 Định mức công lao động
+33|163.9|TT Định mức lao động Định mức (công)
+33|180.7|(1) (2) (3)
+33|198.9|1 Định mức lao động trực tiếp (Bậc 2 đại học 2,67 trở lên) 0,2
+33|217.2|Công chuẩn bị dụng cụ, thiết bị, lấy mẫu điển hình, lập mẫu gửi, mẫu thử nghiệm, lập
+33|225.2|0,2
+33|233.2|biên bản làm việc
+33|249.8|Định mức công lao động gián tiếp (Bậc 4 đại học 3,33 trở lên với lãnh đạo quản lý và
+33|258.1|2
+33|266.0|bậc 2(2,67) trở lên đối với thừa hành, phục vụ)
+33|282.6|Định mức lao động gián tiếp (Quản lý, duy trì hệ thống QLCL, hành chính) bằng 10% định mức công lao động
+33|290.6|-
+33|298.6|trực tiếp.
+33|321.5|1.2. Định mức máy móc thiết bị
+33|350.4|Định mức thiết bị
+33|357.8|TT Tên thiết bị Thông số kỹ thuật cơ bản
+33|365.4|(giờ/mẫu)
+33|386.9|(1) (2) (3) (4)
+33|409.9|1 Cân đĩa loại 5kg Khả năng cân tối đa: 5000g; Bước nhảy: 10-1g 0,1 (5 năm)
+33|439.6|2 Dụng cụ chia mẫu Chất liệu Inox 0,1 (5 năm)
+33|469.2|3 Xiên lấy mẫu Chất liệu Inox 0,1 (5 năm)
+34|58.6|1.3. Định mức vật tư
+34|85.3|Định mức vật tư
+34|104.7|Tỷ lệ
+34|109.6|TT Tên vật tư Đơn vị tính Yêu cầu kỹ thuật
+34|112.7|Tiêu hao
+34|120.8|Sử dụng (%)
+34|128.8|(%)
+34|136.9|thu hồi
+34|155.6|(1) (2) (3) (4) (5) (6) (7)
+34|174.9|I Dụng cụ, vật tư
+34|192.9|1 Túi bóng Cái Loại thông dụng 15 100
+34|217.2|2 Găng tay Đôi Loại thông dụng 1 100
+34|240.7|3 Túi đựng tài liệu Cái Túi Clear khổ A vừa ngang tờ giấy A4 1 100
+34|258.3|1
+34|266.4|4 Áo blu Cái Chất liệu cotton 80 20
+34|274.4|(6 tháng)
+34|293.1|5 Khẩu trang Hộp Loại dùng trong y tế; Hộp: 50 cái 0,05 100
+34|315.8|6 Băng dính Cuộc Kích thước 1F2; trọng lượng 800g 1 100
+34|336.3|1
+34|344.4|7 Kéo cắt Cái Chất liệu: Hợp kim; không gỉ 80 20
+34|352.4|(6 tháng)
+34|373.1|8 Vòng chun Kg Loại: 1000 cái/kg 0,01 100
+34|397.7|9 Bút ghi Cái Loại thông dụng 2 100
+34|419.9|10 Bút lông dầu Cái Loại thông dụng 1 100
+34|439.1|II Nguyên liệu năng lượng
+34|456.3|1 Xăng xe khoán Km/lít 0,2 100
+34|472.8|2 Điện KW 2,5 100
+34|489.4|3 Nước Lít 15 100
+34|506.2|III Chi phí khác Theo các quy định và thực tế
+34|523.2|2. Kiểm nghiệm mẫu giống cây trồng (định mức cho 01 mẫu)
+35|58.6|2.1. Định mức công lao động
+35|75.3|Định mức
+35|82.9|TT Định mức lao động
+35|90.3|(Công)
+35|105.5|(1) (2) (3)
+35|125.5|I Định mức lao động trực tiếp (Bậc 2 đại học 2,67 trở lên)
+35|148.6|1 Kiểm nghiệm mẫu hạt giống lúa 1,7
+35|171.8|- Công chia mẫu, chuẩn bị dụng cụ thiết bị 0,1
+35|195.1|- Xác định độ sạch, hạt khác loài 0,2
+35|218.2|- Xác định độ ẩm 0,25
+35|241.4|- Xác định khối lượng 1000 hạt 0,25
+35|264.7|- Thử tỷ lệ nảy mầm 0,6
+35|287.8|- Xác định hạt khác giống có thể phân biệt được 0,3
+35|311.0|2 Kiểm nghiệm mẫu hạt giống ngô 1,15
+35|334.3|- Công chia mẫu, chuẩn bị dụng cụ thiết bị 0,1
+35|357.5|- Xác định độ sạch 0,2
+35|380.6|- Xác định độ ẩm 0,25
+35|403.9|- Thử tỷ lệ nảy mầm 0,6
+35|427.1|3 Kiểm nghiệm mẫu hạt giống Lạc 1,45
+35|450.3|- Công chia mẫu, chuẩn bị dụng cụ thiết bị 0,1
+35|473.5|- Xác định độ sạch 0,2
+35|496.7|- Xác định độ ẩm 0,25
+35|519.8|- Thử tỷ lệ nảy mầm 0,6
+36|59.2|Định mức
+36|66.7|TT Định mức lao động
+36|74.2|(Công)
+36|92.7|- Xác định quả khác giống có thể phân biệt được 0,3
+36|116.0|4 Kiểm nghiệm mẫu hạt giống Đậu tương 1,45
+36|139.1|- Công chia mẫu, chuẩn bị dụng cụ thiết bị 0,1
+36|162.3|- Xác định độ sạch 0,1
+36|185.6|- Xác định độ ẩm 0,25
+36|208.8|- Thử tỷ lệ nảy mầm 0,6
+36|231.9|- Xác định hạt khác giống có thể phân biệt được 0,3
+36|255.2|5 Kiểm nghiệm mẫu hạt rau các loại 1,25
+36|278.4|- Công chia mẫu, chuẩn bị dụng cụ thiết bị 0,1
+36|301.5|- Xác định độ sạch 0,2
+36|324.8|- Xác định độ ẩm 0,25
+36|348.0|- Thử tỷ lệ nảy mầm 0,7
+36|367.9|Định mức công lao động gián tiếp (Bậc 4 đại học 3,33 trở lên với lãnh đạo quản lý và
+36|376.2|II
+36|384.0|bậc 2(2,67) trở lên đối với thừa hành, phục vụ)
+36|400.5|Định mức lao động gián tiếp (Quản lý, duy trì hệ thống QLCL, hành chính) bằng 10% định mức công lao
+36|408.6|-
+36|416.6|động trực tiếp.
+37|58.6|2.2. Định mức máy móc, thiết bị
+37|97.0|Định mức thiết bị
+37|104.6|TT Tên thiết bị Thông số kỹ thuật cơ bản
+37|112.0|(giờ/chỉ tiêu)
+37|143.6|(1) (2) (3) (4)
+37|160.9|Khả năng cân tối đa: 2200g; Bước nhảy: 10-2g; Độ lặp lại: 0,01g
+37|167.0|1 Cân kỹ thuật 0,2
+37|189.7|Khả năng cân tối đa: 210g; Bước nhảy: 10-4g; Độ lặp lại: 0,0001g
+37|195.8|2 Cân phân tích 0,2
+37|218.6|Nhiệt độ từ nhiệt độ phòng tới 2200C
+37|224.7|3 Tủ sấy 0,2
+37|247.4|Nhiệt độ từ 2 -140C
+37|253.5|4 Tủ bảo quản mẫu 2
+37|276.2|Tủ đặt tỷ lệ nảy Dung tích: 300 lít; Nhiệt độ từ: 0 - 600C; Độ ẩm từ: 40 – 90%RH
+37|284.4|5 7
+37|292.4|mầm
+37|309.0|Hệ quang học UI2, có ngăn vật kính 6 vị trí Thị kính 10X có hiệu
+37|317.0|6 Kính hiển vi 0,5
+37|325.1|chỉnh tiêu cự và chia độ Diop
+37|341.6|Độ phóng đại 10X; Đường kính 130mm
+37|347.7|7 Kính lúp 0,5
+37|370.5|Inox không gỉ: 07 hàng rãnh/hàng, chiều rộng hàng rãnh 1cm
+37|376.7|8 Thùng chia mẫu 0,1
+37|399.3|Máy điều hoà nhiệt Máy điều hòa nhiệt độ 2 chiều 18.000 BTU
+37|407.4|9 7
+37|415.4|độ 2 chiều
+37|432.1|Công suất hút ẩm: 16 lít/ngày ; kích thước: 575x315x285
+37|438.3|10 Máy hút ẩm 7
+37|460.9|Tốc độ nghiền: 3000-6500 vòng/phút; tốc độ lấy mẫu: 5kg/giờ
+37|467.1|11 Máy nghiền hạt thô 0,1
+37|489.8|Kích thước: khoảng 48 x 56 x 86 cm, chưa gồm ống thổi
+37|497.9|12 Máy thổi hạt 0,1
+37|505.9|Công suất motor 1/2 HP; Tốc độ: 3450 vòng/phút
+38|58.6|2.3. Định mức dụng cụ, vật tư
+38|82.6|Định mức vật tư
+38|97.9|TT Tên vật tư Đơn vị tính Yêu cầu kỹ thuật Tỷ lệ (%) Tiêu hao
+38|106.9|Sử dụng
+38|114.4|thu hồi (%)
+38|130.4|I Dụng cụ, vật tư
+38|147.2|1 Khay đựng mẫu Cái Chất liệu nhựa 2 (6 tháng) 80 20
+38|163.9|2 Dụng cụ gạt mẫu Cái Chất liệu Inox 2 (6 tháng) 80 20
+38|180.4|3 Xiểng chia mẫu Cái Chất liệu Inox 2 (6 tháng) 80 20
+38|197.0|4 Phanh gắp hạt Cái Chất liệu Inox 2 (6 tháng) 80 20
+38|213.7|5 Túi bóng Cái Chất liệu PE 20 100
+38|230.2|6 Găng tay Đôi Chất liệu cao su 8 100
+38|246.8|7 Túi đựng tài liệu Cái Chất liệu PE 6 100
+38|263.5|8 Áo blu Cái Chất liệu Cotton 6 (6 tháng) 80 20
+38|280.0|9 Khẩu trang Hộp Loại dùng trong y tế; Hộp: 50 cái 0,2 100
+38|296.6|10 Băng dính Cuộn Dạng cuộn 2 100
+38|313.3|11 Đĩa pettri Cái Chất liệu thuỷ tinh, ĐK 90mm 10 (6 tháng) 80 20
+38|329.9|12 Kéo cắt Cái Chất liệu: Hợp kim; không gỉ 1 (6 tháng) 80 20
+38|346.4|13 Vòng chun Kg Loại: 1000 cái/kg 0,05 100
+38|363.1|14 Bút ghi Cái Loại thông dụng 2 100
+38|379.7|15 Bút lông dầu Cái Loại thông dụng 1 100
+38|396.2|16 Giấy đặt nẩy mầm Tờ Dạng thấm nước 10 100
+38|412.9|17 Cốc nhôm có nắp Cái Chất liệu nhôm 5 (6 tháng) 80 20
+38|429.5|18 Giá đặt nảy mầm tờ Chất liệu nhôm 1 80 20
+38|450.7|II Nguyên liệu năng lượng
+38|475.8|1 Điện KW 15 100
+38|501.1|2 Nước Lít 60 100
+39|58.6|II. LẤY MẪU VÀ KIỂM NGHIỆM CHẤT LƯỢNG PHÂN BÓN
+39|80.8|1. Lấy mẫu phân bón
+39|102.9|1.1. Lấy mẫu phân bón dạng rắn (Định mức tính cho 1 mẫu)
+39|125.1|1.1.1. Định mức công lao động
+39|147.5|Định mức
+39|155.1|TT Định mức lao động
+39|162.5|(công)
+39|190.8|1 Định mức lao động trực tiếp (Bậc 2 đại học 2,67 trở lên) 0,2
+39|225.3|Công chuẩn bị dụng cụ, thiết bị, lấy mẫu điển hình, lập mẫu gửi, mẫu thử nghiệm, lập biên bản làm
+39|233.5|- 0,2
+39|241.5|việc
+39|268.0|Định mức công lao động gián tiếp(Bậc 4 đại học 3,33 trở lên với lãnh đạo quản lý và bậc 2(2,67)
+39|276.1|2
+39|284.1|trở lên đối với thừa hành, phục vụ)
+39|310.7|Định mức lao động gián tiếp (Quản lý, duy trì hệ thống QLCL, hành chính) bằng 10% định mức công lao động
+39|318.7|-
+39|326.7|trực tiếp.
+39|360.7|1.1.2. Định mức máy móc thiết bị
+39|391.9|Định mức thiết
+39|399.5|TT Tên thiết bị Thông số kỹ thuật cơ bản
+39|406.9|bị (giờ/mẫu)
+39|430.9|1 Cân đĩa loại 5kg Khả năng cân tối đa: 5000g; Bước nhảy: 10-1g 0,1
+39|463.0|2 Dụng cụ chia mẫu Chất liệu Inox 0,1
+39|490.3|3 Xiên lấy mẫu Chất liệu Inox 0,1
+39|524.6|1.1.3. Định mức vật tư
+40|75.3|Định mức vật tư
+40|95.3|Thu
+40|100.3|TT Tên vật tư ĐVT Yêu cầu kỹ thuật Tiêu hao
+40|110.3|Sử dụng hồi
+40|117.8|(%)
+40|125.2|(%)
+40|142.9|I Vật tư tiêu hao
+40|163.5|1 Túi bóng Cái Loại thông dụng 6 100
+40|184.3|2 Găng tay Đôi Loại dùng trong y tế; Hộp: 50 đôi 1 100
+40|205.2|3 Túi đựng tài liệu Cái Túi Clear khổ A vừa ngang tờ giấy A4 1 100
+40|226.0|4 Áo blu Cái Chất liệu cotton 1(6 tháng) 80 20
+40|246.9|5 Khẩu trang Hộp Loại dùng trong y tế; Hộp: 50 cái 0,05 100
+40|267.7|6 Băng dính Cuộn Kích thước 1F2; trọng lượng 800g 1 100
+40|288.6|7 Kéo cắt Cái Chất liệu: Hợp kim 1(12 tháng) 80 20
+40|309.5|8 Chun vòng Kg Loại: 1000 cái/kg 0,01 100
+40|330.3|9 Bút ghi Cái Loại thông dụng 2 100
+40|351.1|10 Búi lông Cái Loại thông dụng 1 100
+40|372.0|11 Keo 502 Lọ Loại 5gram/lọ 0,01 100
+40|392.9|12 Giấy A4 Tờ Loại 500 tờ/gam 10 100
+40|414.0|II Nguyên liệu năng lượng
+40|434.5|1 Xăng xe khoán Km/lít 0,2 100
+40|455.4|2 Điện KW 1,5 100
+40|476.3|3 Nước Lít 20 100
+40|511.3|1.2. Lấy mẫu phân bón dạng lỏng (Định mức tính cho 1 mẫu)
+41|58.7|1.2.1. Định mức công lao động
+41|93.7|TT Định mức lao động Định mức (công)
+41|133.0|1 Định mức lao động trực tiếp (Bậc 2 đại học 2,67 trở lên) 0,2
+41|165.2|Công chuẩn bị dụng cụ, thiết bị, lấy mẫu điển hình, lập mẫu gửi, mẫu thử
+41|173.2|- 0,2
+41|181.3|nghiệm, lập biên bản làm việc
+41|205.4|Định mức công lao động gián tiếp (Bậc 4 đại học 3,33 trở lên với lãnh đạo quản
+41|213.4|2
+41|221.5|lý và bậc 2(2,67) trở lên đối với thừa hành, phục vụ)
+41|245.6|Định mức lao động gián tiếp (Quản lý, duy trì hệ thống QLCL, hành chính) bằng 10% định mức công lao
+41|253.6|-
+41|261.7|động trực tiếp.
+41|294.4|1.2.2. Định mức máy móc thiết bị
+41|322.9|Định mức
+41|337.9|TT Tên thiết bị Thông số kỹ thuật cơ bản thiết bị
+41|352.8|(giờ/mẫu)
+41|374.6|1 Cốc định mức Cốc thủy tinh có vạch chia mẫu 5 ml, thể tích 1.000 ml 0,1
+41|399.8|2 Dụng cụ chứa mẫu Thùng nhựa chịu axit, thể tích 3 lít 0,2
+41|426.9|3 Phễu Chất liệu nhựa 0,1
+41|460.8|4 Chai lấy mẫu Chất liệu thủy tinh, có dây buộc 0,1
+42|58.7|1.2.3. Định mức dụng cụ, vật tư
+42|79.0|Định mức vật tư
+42|94.3|TT Tên vật tư ĐVT Yêu cầu kỹ thuật
+42|98.2|Sử dụng Thu hồi Tiêu hao
+42|113.2|(%) (%)
+42|132.4|I Dụng cụ, vật tư
+42|155.0|1 Chai đựng mẫu Chai Chai nhựa chịu axit , thể tích 500 ml 3 100
+42|177.9|2 Găng tay Đôi Loại dùng trong y tế; Hộp: 50 đôi 2 100
+42|200.8|3 Túi đựng tài liệu Cái Túi Clear khổ A vừa ngang tờ giấy A4 1 100
+42|220.0|1
+42|227.6|4 Áo blu Cái Chất liệu cotton 80 20
+42|235.0|(6 tháng)
+42|254.2|5 Khẩu trang cái Loại dùng trong y tế; Hộp: 50 cái 2 100
+42|277.2|6 Băng dính Cuộn Kích thước 1F2; trọng lượng 800g 1 100
+42|296.4|1
+42|303.8|7 Kéo cắt Cái Chất liệu: Hợp kim 80 20
+42|311.4|(12 tháng
+42|330.6|8 Bút ghi Cái Loại thông dụng 2 100
+42|353.5|9 Búi lông Cái Loại thông dụng 1 100
+42|376.4|10 Keo 502 Lọ Loại 5gram/lọ 0,01 100
+42|399.5|11 Giấy A4 Tờ Loại 500 tờ/gam 10 100
+42|422.7|II Nguyên liệu năng lượng
+42|441.6|Km/lít 100
+42|445.3|1 Xăng xe khoán 0,2
+42|464.5|100
+42|468.3|2 Điện KW 2,5
+42|487.5|100
+42|491.3|3 Nước Lít 20
+43|58.6|1.3. Lấy mẫu phân bón vi sinh (Định mức tính cho 1 mẫu)
+43|80.9|1.3.1. Định mức công lao động
+43|103.4|Định mức
+43|110.8|TT Định mức lao động
+43|118.4|(công)
+43|133.5|1 Định mức lao động trực tiếp (Bậc 2 đại học 2,67 trở lên)
+43|150.2|Công chuẩn bị dụng cụ, thiết bị, lấy mẫu điển hình, lập mẫu gửi, mẫu thử nghiệm, lập biên bản
+43|158.2|- 0,3
+43|166.3|làm việc
+43|182.8|Định mức công lao động gián tiếp(Bậc 4 đại học 3,33 trở lên với lãnh đạo quản lý và bậc 2(2,67)
+43|190.9|2
+43|198.9|trở lên đối với thừa hành, phục vụ)
+43|215.6|Định mức lao động gián tiếp (Quản lý, duy trì hệ thống QLCL, hành chính) bằng 10% định mức công lao động
+43|223.6|-
+43|231.7|trực tiếp.
+43|264.7|1.3.2. Định mức máy móc thiết bị
+43|283.0|Định mức thiết bị
+43|290.5|TT Tên thiết bị Thông số kỹ thuật cơ bản
+43|298.0|(giờ/mẫu)
+43|315.1|Dải nhiệt độ 5oC÷137oC Độ phân giải 1 oC
+43|331.2|1 Nồi hấp khử trùng Thời gian từ 1÷250 phút 0,25
+43|347.3|Áp suất hấp sấy tiệt trùng lớn nhất 0,26Mpa
+43|364.8|Dải nhiệt độ: (0 ÷ 250) 0C
+43|372.8|2 Tủ sấy nhiệt ổn định 0,2
+43|380.9|Độ phân giải: 1 oC
+43|401.9|- Phân bón dạng lỏng: Chai lấy mẫu, chất liệu thủy tinh, có dây buộc
+43|409.9|3 Dụng cụ lấy mẫu 0,1
+43|417.9|- Phân bón dạng rắn: xiên lấy mẫu, chất liệu inox
+43|438.4|- Phân bón dạng lỏng: Thùng nhựa chịu axit, thể tích 3 lít
+43|446.4|4 Dụng cụ chứa mẫu 0,1
+43|454.5|- Phân bón dạng rắn: Bạt dứa, kích thước 2x1 m
+43|471.5|- Phân bón dạng lỏng: Phễu nhựa, cốc thủy tinh có vạch chia mẫu 5
+43|487.6|5 Dụng cụ chia mẫu ml, thể tích 1.000 ml 1
+43|503.6|- Phân bón dạng rắn: thìa, xẻng inox
+44|58.7|1.3.3. Định mức vật tư
+44|81.7|Định mức vật tư
+44|97.5|Tiêu
+44|104.3|ĐVT Yêu cầu kỹ thuật Thu hồi
+44|111.8|TT Tên vật tư Sử dụng hao
+44|119.9|(%)
+44|127.4|(%)
+44|148.9|I Vật tư tiêu hao
+44|171.2|- Phân bón dạng lỏng:chai nhựa chịu axit
+44|187.4|, thể tích 500 ml
+44|195.4|1 Dụng cụ đựng mẫu Chai/túi 3 (6 tháng) 100
+44|203.5|- Phân bón dạng rắn: Túi kích thước 18
+44|219.6|x28 (cm) 33 cái/100g
+44|236.8|2 Găng tay Đôi Loại dùng trong y tế; Hộp: 50 đôi 2 100
+44|260.2|3 Túi đựng tài liệu Cái Túi Clear khổ A vừa ngang tờ giấy A4 1 100
+44|288.7|4 Áo blu Cái Chất liệu cotton 1 (6 tháng) 80 20
+44|316.8|5 Khẩu trang cái Loại dùng trong y tế; Hộp: 50 cái 2 100
+44|345.2|6 Băng dính Cuộn Kích thước 1F2; trọng lượng 800g 1 100
+44|373.8|7 Kéo cắt Cái Chất liệu: Hợp kim 1 (12 tháng) 80 20
+44|402.1|8 Bút ghi Cái Loại thông dụng 2 100
+44|430.3|9 Búi lông Cái Loại thông dụng 1 100
+44|458.4|10 Keo 502 Lọ Loại 5gram/lọ 0,01 100
+44|486.7|11 Giấy A4 Tờ Loại 500 tờ/gam 10 100
+44|515.5|12 Cồn 90 Lọ Loại 500 ml/lọ 0,01 100
+45|59.6|Định mức vật tư
+45|75.4|Tiêu
+45|82.3|ĐVT Yêu cầu kỹ thuật Thu hồi
+45|89.7|TT Tên vật tư Sử dụng hao
+45|97.9|(%)
+45|105.3|(%)
+45|126.1|13 Bông y tế gói Loại 5 gram/gói 1 100
+45|149.2|II Nguyên liệu năng lượng
+45|173.9|1 Xăng xe khoán Km/lít 0,2 100
+45|203.8|2 Điện KW 2,5 100
+45|227.0|3 Nước Lít 20 100
+45|250.5|2. Kiểm nghiểm chất lượng phân bón
+45|272.6|2.1. Định mức công lao động
+45|299.2|TT Định mức lao động Định mức (Công)
+45|322.1|(1) (2) (3)
+45|342.3|I Định mức lao động trực tiếp (Bậc 2 đại học 2,67 trở lên)
+45|365.6|1 Độ ẩm 0,3
+45|389.3|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+45|412.8|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,25
+45|436.3|2 Hàm lượng Nts 0,5
+45|459.9|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+45|483.5|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,45
+45|507.0|3 Hàm lượng P2O5hh 0,7
+46|63.2|TT Định mức lao động Định mức (Công)
+46|82.5|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+46|106.0|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,65
+46|129.5|4 Hàm lượng K2Ohh 0,35
+46|153.2|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+46|176.7|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,25
+46|200.2|5 Hàm lượng Ca (hoặc CaO) 0,7
+46|223.8|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+46|247.4|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,65
+46|270.9|6 Hàm lượng Mg (hoặc MgO) 0,7
+46|294.4|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+46|318.0|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,65
+46|341.6|7 Hàm lượng S 0,7
+46|365.1|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+46|388.7|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,65
+46|412.2|8 Hàm lượng SiO2hh 1
+46|435.9|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,1
+46|459.4|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,9
+46|482.9|9 Hàm lượng B 0,8
+46|506.4|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+47|63.2|TT Định mức lao động Định mức (Công)
+47|82.5|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,75
+47|106.0|10 Hàm lượng Fe 0,7
+47|129.5|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+47|153.2|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,65
+47|176.7|11 Hàm lượng Cu 0,7
+47|200.2|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+47|223.8|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,65
+47|247.4|12 Hàm lượng Mn 0,7
+47|270.9|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+47|294.4|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,65
+47|318.0|13 Hàm lượng Zn 0,7
+47|341.6|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+47|365.1|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,65
+47|388.7|14 Hàm lượng axit humic, axit fulvic 0,7
+47|412.2|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+47|435.9|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,65
+47|459.4|15 Hàm lượng chất hữu cơ 0,4
+47|482.9|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+47|506.4|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,35
+48|63.2|TT Định mức lao động Định mức (Công)
+48|82.5|16 Tỷ lệ C/N 0,8
+48|106.0|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+48|129.5|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,75
+48|153.2|17 pH 0,35
+48|158.3|H2O
+48|176.7|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+48|200.2|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,3
+48|223.8|18 Khối lượng riêng hoặc tỷ trọng 0,35
+48|247.4|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+48|270.9|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,3
+48|294.4|19 Cỡ hạt 0,8
+48|318.0|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+48|341.6|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,65
+48|365.1|20 0,35
+48|368.9|Hàm lượng axit tự do
+48|388.7|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+48|412.2|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,3
+48|435.9|21 Hàm lượng Pb 0,9
+48|459.4|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,1
+48|482.9|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,8
+48|506.4|22 Hàm lượng Cd 0,9
+49|63.2|TT Định mức lao động Định mức (Công)
+49|82.5|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,1
+49|106.0|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,8
+49|129.5|23 Hàm lượng Hg 0,9
+49|153.2|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,1
+49|176.7|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,9
+49|200.2|24 Hàm lượng As 0,9
+49|223.8|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,1
+49|247.4|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,8
+49|270.9|25 Vi sinh vật cố định nitơ 0,9
+49|294.4|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,1
+49|321.2|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,8
+49|347.9|26 Vi sinh vật phân giải phốt pho khó tan 0,9
+49|371.4|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,1
+49|395.0|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,8
+49|418.5|27 Vi sinh vật phân giải xenlulo 0,9
+49|442.1|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,1
+49|465.6|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,8
+49|489.2|28 0,9
+49|493.0|Vi sinh vật có ích khác
+49|512.8|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,1
+50|63.2|TT Định mức lao động Định mức (Công)
+50|82.5|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,8
+50|106.0|29 Vi khuẩn E.coli 0,8
+50|129.5|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,05
+50|153.2|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,75
+50|176.7|30 Vi khuẩn Salmonella 0,9
+50|200.2|- Công chuẩn bị dụng cụ, thiết bị, chia mẫu... 0,1
+50|223.8|- Chuẩn bị hoá chất, xử lý mẫu, cân, phân tích, tính toán, báo cáo kết quả 0,8
+50|254.0|II Định mức công lao động gián tiếp (Bậc 4 đại học 3,33 trở lên với lãnh đạo quản lý
+50|270.1|và bậc 2(2,67) trở lên đối với thừa hành, phục vụ)
+50|297.6|- Định mức lao động gián tiếp (Quản lý, duy trì hệ thống QLCL, hành chính) bằng 10% định mức công lao động
+50|313.8|trực tiếp.
+50|448.2|`
+51|58.6|2.2. Định mức máy móc, thiết bị
+51|98.9|Định mức
+51|113.9|TT Tên thiết bị Thống số kỹ thuật cơ bản Đơn vị tính thiết bị
+51|128.8|(giờ/chỉ tiêu)
+51|158.1|I Nhóm với nhóm các chỉ tiêu chất lượng (N, P,N; hữu cơ; độ ẩm, tỷ trọng) tính cho một chỉ tiêu
+51|180.7|cái
+51|184.0|1 Máy nghiền mẫu Kích cỡ sàng 0,1 – 1mm 0,1
+51|204.1|Khả năng cân tối đa: 210g; Bước nháy: 10-4 g; cái
+51|212.1|2 Cân phân tích 0,2
+51|220.2|Độ lặp lại: 0,0001g
+51|236.8|Khả năng cân tối đa: 2200g; Bước nháy: 10-2g; cái
+51|244.9|3 Cân kỹ thuật 0,2
+51|252.9|Độ lặp lại: 0,01g
+51|269.5|cái
+51|273.0|4 Máy lắc Tốc độ lắc: 0-800 vòng/phút 0,2
+51|293.0|cái
+51|296.4|5 Tủ sấy Nhiệt độ từ nhiệt độ phòng tới 2200C 0,3
+51|316.4|Công suất: 1600W; nhiệt độ tối đa giới hạn ở Bộ
+51|324.5|6 Máy công phá mẫu 0,3
+51|332.5|4300C
+51|349.1|Bộ
+51|352.5|7 Máy cất đạm Công suất điện: 2100W 0,4
+51|372.6|Máy trắc quang (Máy quang Bộ
+51|380.6|8 Khoảng bước sóng: 320-1100 nm 0,1
+51|388.7|phổ UV-VIS)
+51|405.2|cái
+51|408.7|9 Máy cất nước Công suất: 4 lít/h 0,2
+51|428.8|cái
+51|432.1|10 Máy quang kế ngọn lửa Thang đo: 0-199.9pm 0,1
+51|452.2|cái
+51|455.7|11 Máy hút ẩm Công suất: 1,5kw 0,02
+51|475.7|Công suất: 1000W; nguồn điện 220/110V; cái
+51|483.7|12 Bếp điện 0,1
+51|491.8|tự động điều chỉnh nhiệt độ
+51|508.3|Hệ thống
+51|511.8|13 Hệ thống xử lý khí thải, nước Công suất 15.000m3/h 0,001
+52|66.8|Định mức
+52|81.7|TT Tên thiết bị Thống số kỹ thuật cơ bản Đơn vị tính thiết bị
+52|96.7|(giờ/chỉ tiêu)
+52|119.5|thải
+52|142.9|cái
+52|146.3|14 Máy điều hòa nhiệt độ Điều hòa một chiều, công suất 12000BTU 0,067
+52|166.4|cái
+52|169.7|15 Tủ lạnh lưu hoá chất Tủ lạnh chuyên dụng để bảo quản hoá chất 0,04
+52|189.8|Kích thước ngoài: 1340x713x1410 mm; Kích cái
+52|205.9|thước trong: 1340x713x1410mm; vận tốc gió vào:
+52|213.9|16 Tủ hút 0,2
+52|222.0|0,5m/s; cường độ sáng có thể điều chỉnh được:
+52|238.2|1000 lux
+52|254.7|cái
+52|259.5|17 Máy hút bụi Máy hút bụi công nghiệp 0,003
+52|281.0|Điều khiển nhiẹt độ bằng độ vi xử lý PID, hiển thị cái
+52|289.0|18 Thiết bị điều nhiệt lạnh 0,2
+52|297.1|số trên màn hình TFT
+52|313.8|cái
+52|318.6|19 Bình hút ẩm Chất liệu thủy tinh đường kính 30 -35cm 0,025
+52|340.1|CPU Intel Core i5-8550U (1.8GHz up to 4.0 Ghz); cái
+52|348.1|20 Máy vi tính 0,3
+52|356.1|8GB
+52|372.7|cái
+52|377.6|21 Máy in đen trắng Khổ giấy in: tối đa khổ A4 0,05
+52|399.0|cái
+52|403.9|22 Quạt trần Loại thông dụng 0,1
+52|425.3|cái
+52|430.2|23 Quạt thông gió Hút mùi, hút hơi nóng để tạo ra sự thông thoáng 0,067
+52|451.7|cái
+52|456.5|24 Đèn led sáng Bóng dài 1,2m; công suất: 18W 0,4
+52|478.0|cái
+52|482.8|25 Bàn làm việc Loại thông dụng 0,1
+52|504.2|cái
+52|509.0|26 Ghế Ghế dùng cho phòng thí nghiệm 0,1
+53|66.8|Định mức
+53|81.7|TT Tên thiết bị Thống số kỹ thuật cơ bản Đơn vị tính thiết bị
+53|96.7|(giờ/chỉ tiêu)
+53|119.5|cái
+53|124.3|27 Tủ đựng tài liệu Tủ gỗ hoặc sắt 0,1
+53|146.0|Đối với nhóm chỉ tiêu kim loại, (Ca; Mg; SiO2; Bo; Fe; Cu; Mn; Zn; Hàm lượng axit humic; axit fulvic;
+53|154.0|II
+53|162.1|axit tự do; tổng chất hữu cơ; tỷ lệ C/N; pH; …; Pb; Cd; As; Cu; Zn; Cr) tính cho một chỉ tiêu
+53|178.4|Bước sóng: 185 - 900 nm; Độ chính xác (nm) ±
+53|186.6|1 Máy quang phổ ASS Bộ 0,03
+53|194.6|0,5 at 541,94 nm; Độ lặp (nm) ± 0,04 nm
+53|217.4|2 Tủ sấy Nhiệt độ từ nhiệt độ phòng tới 2200C cái 0,02
+53|240.3|Buồng phá mẫu dung tích ≥ 65L; Tấn số vi sóng:
+53|248.4|3 Máy phá mẫu cái 0,03
+53|256.4|2450MHz; Công suất lớn nhất vi sóng: 1800W
+53|279.3|4 Máy nghiền mẫu Kích cỡ sàng 0,1 – 1mm cái 0,1
+53|302.3|Khả năng cân tối đa: 210g; Bước nháy: 10-4g;
+53|310.3|5 Cân phân tích cái 0,2
+53|318.3|Độ lặp lại: 0,0001g
+53|335.0|Khả năng cân tối đa: 2200g; Bước nháy: 10-2 g;
+53|343.1|6 Cân kỹ thuật cái 0,2
+53|351.1|Độ lặp lại: 0,01g
+53|367.7|Hệ thống xử lý khí thải, nước
+53|375.7|7 Công suất 15.000m3/h Hệ thống 0,001
+53|383.7|thải
+53|406.7|8 Máy cất nước Công suất: 4 lít/h cái 0,3
+53|435.9|9 Bộ phân tích thuỷ ngân và asen Dùng phân tích Hg và As Bộ 0,035
+53|465.1|10 Máy điều hòa nhiệt độ Điều hòa một chiều, công suất 12000BTU cái 0,16
+53|494.3|11 Lò vi sóng phá mẫu Công suất: 900W cái 0,03
+54|66.8|Định mức
+54|81.7|TT Tên thiết bị Thống số kỹ thuật cơ bản Đơn vị tính thiết bị
+54|96.7|(giờ/chỉ tiêu)
+54|125.7|12 Máy lọc nước siêu sạch Độ sạch đạt được 18,2 MΩ-cm cái 0,2
+54|155.0|13 Tủ lạnh lưu hóa chất Tủ lạnh chuyên dụng để bảo quản hoá chất cái 0,04
+54|177.8|Điều khiển nhiẹt độ bằng độ vi xử lý PID, hiển thị
+54|186.0|14 Thiết bị điều nhiệt lạnh cái 0,1
+54|194.0|số trên màn hình TFT
+54|210.6|Kích thước ngoài: 1340x713x1410 mm; Kích
+54|226.6|thước trong: 1340x713x1410mm; vận tốc gió vào:
+54|234.7|15 Tủ hút cái 0,2
+54|242.7|0,5m/s; cường độ sáng có thể điều chỉnh được:
+54|258.8|1000 lux
+54|275.5|CPU Intel Core i5-8550U(1.8GHz up to 4.0 Ghz);
+54|283.5|16 Máy vi tính cái 0,5
+54|291.6|8GB
+54|314.5|17 Máy In đen trắng Khổ giấy in: tối đa khổ A4 cái 0,03
+54|343.7|18 Quạt trần Loại thông dụng cái 0,1
+54|372.8|19 Quạt thông gió Hút mùi, hút hơi nóng tạo ra sự thông thoáng cái 0,15
+54|402.1|20 Đèn led sáng Bóng dài 1,2m; công suất: 18W cái 0,7
+54|431.3|21 Bàn làm việc Loại thông dụng cái 0,2
+54|460.5|22 Ghế Ghế dùng cho phòng thí nghiệm cái 0,7
+54|489.7|23 Tủ đựng tài liệu Tủ gỗ hoặc sắt cái 0,1
+54|517.7|III Đối với nhóm chỉ tiêu Vi sinh vật; vi khuẩn tính cho một chỉ tiêu
+55|66.8|Định mức
+55|81.7|TT Tên thiết bị Thống số kỹ thuật cơ bản Đơn vị tính thiết bị
+55|96.7|(giờ/chỉ tiêu)
+55|119.5|Kích thước ngoài: D1230 x R745 x C2100mm;
+55|135.5|Kích thước buồng: D1150 x R635 x C550mm;
+55|143.6|1 Tủ cấy vi sinh cái 0,1
+55|151.6|Tủ cấy có 2 màng lọc: 1 lọc thô và 1 lọc tinh
+55|167.7|HEPA.
+55|184.4|Hệ thống xử lý khí thải, nước
+55|192.4|2 Công suất 15.000m3/h Hệ thống 0,001
+55|200.5|thải
+55|217.0|Khả năng cân tối đa: 210g; Bước nháy: 10-4 g;
+55|225.1|3 Cân phân tích cái 0,2
+55|233.1|Độ lặp lại: 0,0001g
+55|249.8|Khả năng cân tối đa: 2200g; Bước nháy: 10-2g;
+55|257.8|4 Cân kỹ thuật cái 0,2
+55|265.9|Độ lặp lại: 0,01g
+55|288.8|5 Máy cất nước Công suất: 4 lít/h cái 0,32
+55|318.0|6 Tủ sấy Nhiệt độ từ nhiệt độ phòng tới 2200C cái 0,2
+55|340.9|Nhiệt độ từ 0 (ít nhất 200C dưới nhiệt độ môi
+55|348.9|7 Tủ ấm cái 0,2
+55|357.0|trường) đến 700C
+55|373.5|Thể tích: 32 lít; Kích thước trong: rộng 400 x cao
+55|389.6|8 Tủ lạnh ấm 320 x sâu 250 mm; Kích thước ngoài: r585 x c704 cái 0,2
+55|405.8|x 524 mm
+55|428.6|9 Tủ lạnh lưu hóa chất Tủ lạnh chuyên dụng dùng để lưu hoá chất cái 0,04
+55|457.9|10 Máy lọc nước siêu sạch Độ sạch đạt được 18,2 MΩ-cm cái 0,2
+55|487.1|11 Nồi hấp sạch Thang nhiệt độ: 100-1370C; Áp suất: 4Bar cái 0,1
+55|516.2|12 Nồi hấp bẩn Thang nhiệt độ: 100-1370C; Áp suất: 4Bar cái 0,1
+56|66.8|Định mức
+56|81.7|TT Tên thiết bị Thống số kỹ thuật cơ bản Đơn vị tính thiết bị
+56|96.7|(giờ/chỉ tiêu)
+56|125.7|13 Lò vi sóng Công suất: 900W cái 0,2
+56|155.0|14 Máy hút ẩm Công suất: 1,5kw cái 0,2
+56|177.8|CPU Intel Core i5-8550U (1.8GHz up to 4.0 Ghz);
+56|186.0|15 Máy vi tính cái 0,5
+56|194.0|8GB
+56|216.8|16 Máy In đen trắng Khổ giấy in: tối đa khổ A4 cái 0,05
+56|246.1|17 Đèn led sáng Bóng dài 1,2m; công suất: 18W cái 0,3
+56|275.2|18 Quạt trần Loại thông dụng cái 0,2
+56|304.4|19 Máy điều hòa nhiệt độ Điều hòa một chiều, công suất 18000BTU cái 0,3
+56|333.7|20 Bàn làm việc Loại thông dung cái 0,2
+56|362.9|21 Ghế Ghế dùng cho phòng thí nghiệm cái 0,05
+56|392.0|22 Tủ đựng tài liệu Tủ gỗ hoặc sắt cái 0,1
+56|431.3|2.3. Định mức vật tư, hoá chất
+56|453.3|Định mức vật tư
+56|468.4|Đơn vị
+56|473.9|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+56|481.3|tính Tiêu hao
+56|488.9|Sử dụng (%)
+56|496.3|(%)
+56|503.8|thu hồi
+56|519.0|(1) (2) (3) (4) (5) (6) (7)
+57|64.4|Định mức vật tư
+57|79.6|Đơn vị
+57|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+57|92.6|tính Tiêu hao
+57|100.0|Sử dụng (%)
+57|107.6|(%)
+57|115.0|thu hồi
+57|133.6|I Dụng cụ; vật tư
+57|155.6|1 Đối với nhóm chỉ tiêu (Độ ẩm; N-P-K) tính cho một chỉ tiêu
+57|178.9|1.1 Chai đựng hoá chất cái Chất liệu thủy tinh 1 (12 tháng) 80 20
+57|204.8|1.2 Cốc đong 250 ml cái 2 (12 tháng) 80 20
+57|230.8|1.3 Cốc đong 100 ml cái 3 (12 tháng) 80 20
+57|256.9|1.4 Cốc thủy tinh có mỏ 50 ml cái 2 (12 tháng) 80 20
+57|282.8|1.5 Pipet bầu 50 ml cái 1 (12 tháng) 80 20
+57|308.9|1.6 Pipet bầu 20 ml cái 1 (12 tháng) 80 20
+57|334.9|1.7 Pipet bầu 10 ml cái 1 (12 tháng) 80 20
+57|339.8|Chất liệu thủy tinh,
+57|355.9|chia vạch
+57|360.8|1.8 Pipet bầu 5 ml cái 1 (12 tháng) 80 20
+57|386.9|1.9 Pipet 1ml cái 1 (12 tháng) 80 20
+57|412.9|1.10 Pipet 2ml Cái 1 (12 tháng) 80 20
+57|438.9|1.11 Pipet 5ml Cái 1 (12 tháng) 80 20
+57|464.9|1.12 Pipet 10 ml Cái 1 (12 tháng) 80 20
+57|490.9|1.13 Pipet 50 ml Cái 1 (12 tháng) 80 20
+57|516.8|1.14 Bình định mức 50ml cái Chất liệu thủy tinh, 3 (12 tháng) 80 20
+58|64.4|Định mức vật tư
+58|79.6|Đơn vị
+58|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+58|92.6|tính Tiêu hao
+58|100.0|Sử dụng (%)
+58|107.6|(%)
+58|115.0|thu hồi
+58|130.3|đạt độ chính xác phân
+58|134.9|1.15 Bình định mức 100ml cái 3 (12 tháng) 80 20
+58|146.3|tích
+58|161.0|1.16 Bình định mức 250ml cái 3 (12 tháng) 80 20
+58|186.9|1.17 Bình định mức 500ml cái 3 (12 tháng) 80 20
+58|213.0|1.18 Bình định mức 1000ml cái 3 (12 tháng) 80 20
+58|239.0|1.19 Bình định mức 200ml cái 3 (12 tháng) 80 20
+58|260.2|Chất liệu thủy tinh
+58|268.3|1.20 Bình tam giác chịu nhiệt 250ml cái 5 (12 tháng) 80 20
+58|276.3|chịu nhiệt
+58|297.7|1.21 Phễu lọc Φ6 cái 3 (12 tháng) 80 20
+58|323.6|1.22 Đũa thủy tinh cái Chất liệu thủy tinh 2 (12 tháng) 80 20
+58|349.7|1.23 Ống công phá mẫu cái 2 (12 tháng) 80 20
+58|375.7|1.24 Micopipep 5ml cái 2 (12 tháng) 80 20
+58|388.7|Chất liệu nhựa
+58|401.6|1.25 Đầu cone 5 ml Cái 2 (12 tháng) 80 20
+58|427.7|1.26 Cuvet 1cm cái Thạch anh 2 (12 tháng) 80 20
+58|453.7|1.27 Bình Keldarl cái 2 (12 tháng) 80 20
+58|466.7|Chất liệu thủy tinh
+58|479.7|1.28 Buret 25ml cái 1 (12 tháng)
+58|505.7|1.29 Cối sứ loại nhỏ cái Chất liệu sứ 2 (12 tháng) 80 20
+59|64.4|Định mức vật tư
+59|79.6|Đơn vị
+59|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+59|92.6|tính Tiêu hao
+59|100.0|Sử dụng (%)
+59|107.6|(%)
+59|115.0|thu hồi
+59|136.4|1.30 Cháy sứ cái 2 (12 tháng) 80 20
+59|165.2|1.31 Chén nung mẫu cái 2 (12 tháng)
+59|194.1|1.32 Bình tia cái 1 (12 tháng) 80 20
+59|208.5|Chất liệu nhựa
+59|222.9|1.33 Cốc nhựa cái 2 (36 tháng) 80 20
+59|251.8|1.34 Quả bóp cái Chất liệu cao su 2 (12 tháng) 80 20
+59|280.6|1.35 Chổi cọ bình thí nghiệm cái 2 (12 tháng) 80 20
+59|287.0|Loại chổi cọ đố thí
+59|303.1|nghiệm
+59|309.5|1.36 Chổi cọ bình phá mẫu cái 2 (12 tháng) 80 20
+59|338.4|1.37 Găng tay một lần Đôi Loại hộp: 100 đôi 5 0 100
+59|361.1|Khẩu trang dùng
+59|369.1|1.38 Khẩu trang y tế cái 5 0 100
+59|377.1|trong y tế
+59|399.9|1.39 Áo blu cái Chất liệu cotton 1 (6 tháng) 80 20
+59|428.8|1.40 Dép đi trong phòng thí nghiệm Đôi Chất liệu nhựa 1 (6 tháng) 80 20
+59|451.7|Đối với nhóm chỉ tiêu kim loại; kim loại nặng (Ca; Mg; SiO2; Bo; Fe; Cu; Mn; Zn; Hàm lượng axit
+59|467.9|2 humic; axit fulvic; axit tự do; tổng chất hữu cơ; tỷ lệ C/N; pH; tỷ trọng …Pb; Cd; As; Cu; Zn; Cr) tính
+59|484.0|cho một chỉ tiêu
+59|500.3|2.1 Chai đựng hoá chất cái Chất liệu thủy tinh 3 (12 tháng) 80 20
+59|519.4|2.2 Cốc đong 250 ml cái Chất liệu thủy tinh, 2 (12 tháng) 80 20
+60|64.4|Định mức vật tư
+60|79.6|Đơn vị
+60|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+60|92.6|tính Tiêu hao
+60|100.0|Sử dụng (%)
+60|107.6|(%)
+60|115.0|thu hồi
+60|130.3|2.3 Cốc đong 100 ml cái chia vạch, đạt độ 3 (12 tháng) 80 20
+60|146.3|chính xác phân tích
+60|153.8|2.4 Cốc đong 50 ml cái 2 (12 tháng) 80 20
+60|175.0|2.5 Pipet bầu 50 ml cái 1 (12 tháng) 80 20
+60|196.2|2.6 Pipet bầu 20 ml cái 1 (12 tháng) 80 20
+60|215.1|2.7 Pipet bầu 10 ml cái 1 (12 tháng) 80 20
+60|234.1|2.8 Pipet bầu 5 ml cái 1 (12 tháng) 80 20
+60|253.3|2.9 Pipet 1ml cái 1 (12 tháng) 80 20
+60|273.1|2.10 Pipet 2ml cái 1 (12 tháng) 80 20
+60|292.8|2.11 Pipet 5ml cái 1 (12 tháng) 80 20
+60|309.9|2.12 Pipet 10 ml cái 1 (12 tháng) 80 20
+60|327.2|2.13 Pipet 50 ml cái 1 (12 tháng) 80 20
+60|345.9|2.14 Bình định mức 50ml cái 1 (12 tháng) 80 20
+60|366.3|2.15 Bình định mức 100ml cái 1 (12 tháng) 80 20
+60|384.6|2.16 Bình định mức 250ml cái 1 (12 tháng) 80 20
+60|401.1|2.17 Bình định mức 500ml cái 1 (12 tháng) 80 20
+60|418.1|2.18 Bình định mức 1000ml Cái 1 (12 tháng) 80 20
+60|436.3|2.19 Bình định mức 200ml Cái 1 (12 tháng) 80 20
+60|454.1|Chất liệu thủy tinh
+60|462.1|2.20 Bình tam giác chịu nhiệt 250ml cái 2 (12 tháng) 80 20
+60|470.2|chịu nhiệt
+60|487.9|2.21 Phễu lọc Φ6 cái 3 (12 tháng) 80 20
+60|497.4|Chất liệu thủy tinh
+60|506.9|2.22 Đũa thủy tinh cái 2 (12 tháng) 80 20
+61|64.4|Định mức vật tư
+61|79.6|Đơn vị
+61|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+61|92.6|tính Tiêu hao
+61|100.0|Sử dụng (%)
+61|107.6|(%)
+61|115.0|thu hồi
+61|131.5|2.23 Ống công phá mẫu cái 2 (12 tháng) 80 20
+61|150.4|2.24 Micopipep 5ml cái 2 (12 tháng) 80 20
+61|169.3|2.25 Micopipep 1ml cái Chất liệu nhựa 2 (12 tháng) 80 20
+61|188.2|2.26 Đầu cone 5 ml cái 2 (12 tháng) 80 20
+61|207.2|2.27 Cuvet 1cm cái Thạch anh 2 (12 tháng) 80 20
+61|226.2|2.28 Bình Keldarl cái 2 (12 tháng) 80 20
+61|235.6|Chất liệu thủy tinh
+61|245.1|2.29 Buret 50 ml cái 5 (12 tháng) 80 20
+61|264.1|2.30 Đèn D2 cái Chất liệu thủy tinh 1 (12 tháng) 80 20
+61|283.0|2.31 Đèn HCL cái Loại thông dụng 1 (12 tháng) 80 20
+61|302.0|2.32 Ống graphite cái Loại thông dụng 1 (12 tháng) 80 20
+61|321.0|2.33 Bình tia cái 1 (12 tháng) 80 20
+61|330.5|Chất liệu nhựa
+61|339.9|2.34 Cốc nhựa cái 2 (36 tháng) 80 20
+61|358.9|2.35 Chổi cọ dụng cụ thí nghiệm cái Chất liệu cước 2 (12 tháng) 80 20
+61|377.9|2.36 Khẩu trang y tế cái Loại dùng một lần 10 0 100
+61|396.7|2.37 Áo blu cái Chất liệu cotton 1 (6 tháng) 80 20
+61|415.7|2.41 Dép đi trong phòng thí nghiệm Đôi Chất liệu nhựa 1 (6 tháng) 80 20
+61|438.5|3 Đối với nhóm chỉ tiêu Vi sinh vật; vi khuẩn tính cho một chỉ tiêu
+61|464.2|3.1 Chai đựng hóa chất Cái Chất liệu thủy tinh 3 (12 tháng) 80 20
+61|485.5|Chất liệu thủy tinh,
+61|493.6|3.2 Ống nghiệm có nắp Cái 15 (12 tháng) 80 20
+61|501.6|nắp vặn
+62|64.4|Định mức vật tư
+62|79.6|Đơn vị
+62|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+62|92.6|tính Tiêu hao
+62|100.0|Sử dụng (%)
+62|107.6|(%)
+62|115.0|thu hồi
+62|134.9|3.3 Ống nghiệm không nắp Cái Chất liệu thủy tinh 15 (12 tháng) 80 20
+62|161.0|3.4 Giá đựng ống nghiệm Cái Chất liệu inox 15 (12 tháng) 80 20
+62|182.2|400ml; chất liệu
+62|190.3|3.5 Túi dập mẫu cái 5 0 100
+62|198.3|Polyethylene
+62|219.7|3.6 Đèn cồn cái Chất liệu thủy tinh 1 (12 tháng) 80 20
+62|245.6|3.7 Micropipet 0,1ml Cái 2 (12 tháng) 80 20
+62|271.6|3.8 Micropipet 1 ml Cái Chất liệu nhựa 2 (12 tháng) 80 20
+62|297.7|3.9 Micropipet 5 ml Cái 2 (12 tháng) 80 20
+62|318.9|Chất liệu thủy tinh,
+62|335.0|3.10 Cốc thủy tinh 1000ml Cái đạt độ chính xác phân 2 (12 tháng) 80 20
+62|351.2|tích
+62|369.3|Chất liệu thủy tinh,
+62|372.5|3.11 Cốc thủy tinh 250ml Cái 5 (12 tháng) 80 20
+62|385.4|đạt độ chính xác phân
+62|398.5|3.12 Bình định mức 50ml Cái 5 (12 tháng) 80 20
+62|401.6|tích
+62|423.8|3.13 Màng lọc Cái Chất liệu PTFE, 2 (1 tháng) 80 20
+62|448.5|3.14 Đĩa petri Cái 1 (12 tháng) 80 20
+62|460.7|Chất liệu thủy tinh
+62|473.1|3.15 Ống đong 1 lít Cái 1 (12 tháng) 80 20
+62|497.6|3.16 Que cấy trang Cái Chất liệu inox 2 (12 tháng) 80 20
+63|64.4|Định mức vật tư
+63|79.6|Đơn vị
+63|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+63|92.6|tính Tiêu hao
+63|100.0|Sử dụng (%)
+63|107.6|(%)
+63|115.0|thu hồi
+63|134.2|3.17 Đầu cone 0,1ml Cái 1 (12 tháng) 80 20
+63|158.8|3.18 Đầu cone 1ml Cái 1 (12 tháng) 80 20
+63|183.4|3.19 Đầu cone 5 ml Cái 1 (12 tháng) 80 20
+63|208.0|3.20 Đũa thủy tinh Cái 1 (12 tháng) 80 20
+63|220.4|Chất liệu thủy tinh
+63|232.6|3.21 Bình định mức 1000ml Cái 2 (12 tháng) 80 20
+63|257.2|3.22 Bình nhựa 2 lít Cái 2 (36 tháng) 80 20
+63|281.8|3.23 Bình nhựa 5 lít Cái 2 (36 tháng) 80 20
+63|294.2|Chất liệu nhựa
+63|306.5|3.24 Chai nhựa 0,5 lít Cái 2 (36 tháng) 80 20
+63|331.1|3.25 Bình xịt cồn Cái 1 (12 tháng) 80 20
+63|355.7|3.26 Áo blu Cái Chất liệu cotton 1 (6 tháng) 80 20
+63|380.3|3.27 Dép xốp Đôi Chất liệu nhựa 1 (6 tháng) 80 20
+63|404.9|3.28 Găng tay dùng một lần Đôi Loại: Hộp 100 cái 4 80 20
+63|429.5|3.29 Khẩu trang y tế Cái Dùng một lần 4 80 20
+63|454.3|II Hoá chất
+63|478.9|1 Độ ẩm
+63|499.3|Nước rửa dụng cụ
+63|507.4|Nước rửa dụng cụ lít 0,2 100
+63|515.4|PTN
+64|64.4|Định mức vật tư
+64|79.6|Đơn vị
+64|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+64|92.6|tính Tiêu hao
+64|100.0|Sử dụng (%)
+64|107.6|(%)
+64|115.0|thu hồi
+64|130.5|2 Hàm lượng Nts
+64|148.7|2.1 Ống chuẩn A. Sunfuric 0,1N ống 0,1 100
+64|161.0|Ống chuẩn
+64|167.2|2.2 Ống chuẩn HCl 0,1N ống 0,1 100
+64|187.5|2.3 Ống chuẩn amonisulfat ống 0,1 100
+64|209.8|2.4 NaOH gam 40 100
+64|230.1|2.5 H3BO3 gam 10 100
+64|250.5|2.6 K2SO4 gam 60 100
+64|270.8|2.7 CuSO4 gam 3 100
+64|291.2|2.8 H2SO4 đậm đặc ml 90 100
+64|311.5|2.9 Hỗn Hợp Dewarda gam 3,6 100
+64|331.9|2.10 Đá bọt gam 1,5 100
+64|340.4|Hóa chất phân tích
+64|352.3|2.11 Chất chống tạo bọt gam 1,5 100
+64|356.5|thông thường
+64|372.6|2.12 Na2S2O3 gam 0,5 100
+64|397.1|2.13 Se gam 0,3 100
+64|424.5|2.14 (NH4)2SO4 Gam 0,007 100
+64|453.3|2.15 Metyl đỏ Gam 0,1 100
+64|483.0|2.16 Bromocresol xanh Gam 0,1 100
+64|508.8|2.17 Metyl xanh gam Hóa chất phân tích 0,1 100
+65|64.4|Định mức vật tư
+65|79.6|Đơn vị
+65|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+65|92.6|tính Tiêu hao
+65|100.0|Sử dụng (%)
+65|107.6|(%)
+65|115.0|thu hồi
+65|130.3|thông thường
+65|133.5|2.18 KI gam 0,25 100
+65|156.8|2.19 HgCl2 gam 0,15 100
+65|180.0|2.20 Cồn 96 độ ml 15 100
+65|203.1|2.21 Acid Salixilic gam 0,6 100
+65|226.4|2.22 Natri thiosulfat gam 15 100
+65|248.2|2.23 Giấy chỉ thị pH Tệp 0,0015 100
+65|267.0|3 Hàm lượng P2O5hh
+65|292.3|3.1 HCl đặc ml 45 100
+65|319.5|3.2 HNO3 đặc ml 160 100
+65|346.7|3.3 Acid Citric gam 61 100
+65|373.8|3.4 Amoni hydroxit (NH4OH) ml 290 100
+65|392.9|Hóa chất phân tích
+65|400.9|3.5 NH4Cl gam 6 100
+65|409.1|thông thường
+65|428.1|3.6 Phenolphtalein (25g) Gam 0,1 100
+65|455.3|3.7 NH4NO3 Gam 60 100
+65|482.4|3.8 MgCl2.6H2O; MgCl2 Gam 6 100
+65|509.5|3.9 AgNO3 Gam 0,15 100
+66|64.4|Định mức vật tư
+66|79.6|Đơn vị
+66|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+66|92.6|tính Tiêu hao
+66|100.0|Sử dụng (%)
+66|107.6|(%)
+66|115.0|thu hồi
+66|135.5|3.10 Ống Chuẩn A. Sunfuric 0.1N ống Ống chuẩn 0,1 100
+66|162.7|3.11 Metyl đỏ gam 6 100
+66|168.2|Hóa chất phân tích
+66|184.3|thông thường
+66|189.8|3.12 Rượu Etylic 95% C2H5OH ml 12 100
+66|211.8|Dạng hộp, Giấy lọc
+66|219.8|3.13 Giấy lọc băng xanh Hộp 0,1 100
+66|227.8|mịn
+66|249.7|3.14 Cồn lau dụng cụ ml Cồn khử trùng 15 100
+66|271.8|4 Hàm lượng K2Ohh
+66|288.2|Dung dịch chuẩn,
+66|296.2|4.1 Chuẩn gốc 1000ppm ml 10 100
+66|304.3|tinh khiết phân tích
+66|324.2|4.2 Acid clohidric ml 4 100
+66|327.7|Hóa chất phân tích
+66|343.8|thông thường
+66|347.4|4.3 CsCl gam 13 100
+66|370.5|4.4 Giấy lọc băng xanh Hộp Dạng hộp 0,05 100
+66|393.8|4.5 Cồn lau dụng cụ ml Cồn khử trùng 15 100
+66|413.9|5 Hàm lượng Ca (hoặc CaO)
+66|436.9|Dung dịch chuẩn,
+66|445.0|5.1 Chuẩn gốc 1000ppm ml 5 100
+66|453.0|tinh khiết phân tích
+66|472.9|5.2 Axit nitric ml 45 100
+66|488.0|Hóa chất phân tích
+66|496.1|5.3 Axit Clohydric ml 20 100
+66|504.1|thông thường
+66|519.2|5.4 HClO4 ml 1 100
+67|64.4|Định mức vật tư
+67|79.6|Đơn vị
+67|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+67|92.6|tính Tiêu hao
+67|100.0|Sử dụng (%)
+67|107.6|(%)
+67|115.0|thu hồi
+67|133.5|5.5 Lantan clorua gam 15 100
+67|156.8|5.6 Chuẩn EDTA ml Chất chuẩn phân tích 200 100
+67|180.0|5.7 Axit sulfuric (H2SO4) ml 10 100
+67|203.1|5.8 Zirconyl clorua (ZrOCl2.8H2O) gam 0,2 100
+67|206.7|Hóa chất phân tích
+67|222.8|thông thường
+67|226.4|5.9 NNatri hydroxit (NaOH) tinh thể gam 2 100
+67|249.6|5.10 Kali hydroxit (KOH) tinh thể gam 5 100
+67|272.7|5.11 Natri clorua (NaCl) tinh thể gam 2 100
+67|296.0|5.12 Amoni clorua (NH4Cl) tinh thể gam 0,8 100
+67|315.8|Amoni hydroxit (NH4OH) đậm
+67|324.0|5.13 ml 6 100
+67|327.5|Hóa chất phân tích
+67|332.0|đặc
+67|343.5|thông thường
+67|351.8|5.14 Kali cyanua (KCN) tinh thể gam 2 100
+67|375.1|5.15 Chất chỉ thị calcein gam 0,002 100
+67|398.3|5.17 Rượu etylic 95 % ml 2 100
+67|418.2|Chất chỉ thị ETOO
+67|426.2|5.16 gam 0,002 100
+67|434.3|(C30H12N3O7SNa)
+67|454.2|5.17 Rượu etylic 95 % ml 2 100
+67|477.4|5.18 Giấy lọc băng xanh Hộp Dạng hộp 0,05 100
+67|500.6|5.19 Cồn lau dụng cụ ml Cồn khử trùng 15 100
+68|64.4|Định mức vật tư
+68|79.6|Đơn vị
+68|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+68|92.6|tính Tiêu hao
+68|100.0|Sử dụng (%)
+68|107.6|(%)
+68|115.0|thu hồi
+68|133.7|6 Hàm lượng Mg (hoặc MgO)- Định mức như Ca (hoặc CaO)
+68|157.0|7 Hàm lượng S
+68|180.0|7.1 Axit Clohidric ml 40 100
+68|195.1|Hóa chất phân tích
+68|203.1|7.2 Axit.Nitric ml 90 100
+68|211.2|thông thường
+68|226.4|7.3 BaCl2 gam 3 100
+68|246.2|Dạng hộp, Giấy lọc
+68|254.4|7.4 Giấy lọc băng xanh Hộp 0,1 100
+68|262.4|mịn
+68|282.2|7.5 Cồn lau dụng cụ ml Cồn khử trùng 15 100
+68|302.4|8 Hàm lượng SiO2hh 100
+68|324.3|8.1 Chuẩn gốc 1000ppm ml Tinh khiết phân tích 5 100
+68|344.7|8.2 Axit sulfuric (H2SO4) đậm đặc ml 2 100
+68|363.2|Amoni molipdat
+68|379.3|8.3 tetrahydrat [(NH4)6Mo7O24.4H2 gam 2 100
+68|395.4|O]
+68|412.1|Amoni hydroxit (NH4OH) đậm
+68|420.1|8.4 ml 1 100
+68|424.3|Hóa chất phân tích
+68|428.1|đặc (25 %)
+68|440.4|thông thường
+68|444.7|Natri cacbonat (Na2CO3) dạng
+68|452.8|8.5 Gam 5 100
+68|460.8|rắn
+68|479.3|8.6 Amoni nitrat (NH4NO3) dạng rắn Gam 8 100
+68|499.7|8.7 Axit tactaric (C4H6O6) dạng rắn Gam 0,015 100
+68|520.0|8.8 Giấy lọc băng xanh Hộp Dạng hộp 0,05 100
+69|64.4|Định mức vật tư
+69|79.6|Đơn vị
+69|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+69|92.6|tính Tiêu hao
+69|100.0|Sử dụng (%)
+69|107.6|(%)
+69|115.0|thu hồi
+69|132.1|8.9 Cồn lau dụng cụ ml Cồn khử trùng 15 100
+69|150.8|9 Hàm lượng Bo 100
+69|172.9|9.1 Chuẩn gốc 1000 ppm ml 5 100
+69|183.0|Tinh khiết phân tích
+69|193.2|9.2 Axit Clohydric ml 30 100
+69|213.6|9.3 Hydro peroxit (H2O2) đậm đặc ml 20 100
+69|233.8|9.4 Axit axetic (CH3COOH) đậm đặc ml 4 100
+69|252.3|Muối EDTA (EDTA-
+69|258.6|9.5 gam Hóa chất phân tích 1 100
+69|268.4|Na2) (C10H14N2Na2O82H20)
+69|274.6|thông thường
+69|285.1|Azomethin -
+69|293.1|9.6 gam 0,1 100
+69|301.2|H (C17H12NNaO8S2) tinh thể
+69|319.7|9.7 Axit ascorbic (C6H8O6) tinh thể gam 2 100
+69|339.9|9.8 Giấy lọc băng xanh Hộp Dạng hộp 0,2 100
+69|360.3|9.9 Cồn lau dụng cụ ml Cồn khử trùng 15 100
+69|381.0|10 Hàm lượng Fe
+69|401.0|10.1 Chuẩn gốc 1000 ppm ml Tinh khiết phân tích 5 100
+69|421.4|10.2 Axit.Nitric ml Hóa chất phân tích 15 100
+69|439.7|10.3 Axit Clohydric ml thông thường 50 100
+69|462.1|10.4 HClO4 ml Tinh khiết phân tích 3 100
+69|480.6|Độ tinh khiết để phân
+69|488.6|10.5 Khí axetylen bình 0,002 100
+69|496.7|tích ≥ 99%
+69|515.2|10.6 Giấy lọc băng xanh Hộp Dạng hộp 0,05 100
+70|64.4|Định mức vật tư
+70|79.6|Đơn vị
+70|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+70|92.6|tính Tiêu hao
+70|100.0|Sử dụng (%)
+70|107.6|(%)
+70|115.0|thu hồi
+70|132.1|10.7 Cồn lau dụng cụ ml Cồn khử trùng 15 100
+70|150.8|11 Hàm lượng Cu (Như Hàm lượng Fe)
+70|173.1|12 Hàm lượng Mn (Như Hàm lượng Fe)
+70|193.4|13 Hàm lượng Zn (Như Hàm lượng Fe)
+70|216.3|14 Hàm lượng axit humic, axit fulvic
+70|240.4|14.1 A.Sunfuric ml 300 100
+70|263.6|14.2 H3PO4 ml 60 100
+70|286.8|14.3 Na4P2O7.10H2O gam 14 100
+70|310.1|14.4 FeSO4(NH4)2SO4.6H2O gam 40 100
+70|318.3|Hóa chất thông
+70|330.0|O.phenalthrolin monohydrat
+70|334.4|thường để phân tích
+70|338.0|14.5 gam 0,06 100
+70|346.1|(C12H6N2.H2O)
+70|366.0|14.6 FeSO4.7H2O gam 0,02 100
+70|389.1|14.7 NaOH gam 4 100
+70|412.3|14.8 K2Cr2O7 gam 6 100
+70|435.6|14.9 Giấy lọc băng xanh Hộp Dạng hộp 0,1 100
+70|458.8|14.10 Cồn lau dụng cụ ml Cồn khử trùng 15 100
+70|481.3|15 Hàm lượng chất hữu cơ (Như Hàm lượng humic)
+70|503.2|16 Tỷ lệ C/N (Như Hàm lượng chất hữu cơ và Nts)
+70|522.4|17 pH
+70|527.3|H2O
+71|64.4|Định mức vật tư
+71|79.6|Đơn vị
+71|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+71|92.6|tính Tiêu hao
+71|100.0|Sử dụng (%)
+71|107.6|(%)
+71|115.0|thu hồi
+71|134.9|17.1 Chuẩn pH 4 ml 3 100
+71|161.0|17.2 Chuẩn pH 7 ml Chất chuẩn phân tích 3 100
+71|186.9|17.3 Chuẩn pH 9 ml 3 100
+71|213.0|17.4 Cồn lau dụng cụ ml Cồn khử trùng 15 100
+71|234.4|18 Khối lượng riêng hoặc tỷ trọng
+71|264.9|18.1 Cồn lau dụng cụ ml Cồn khử trùng 15 100
+71|286.5|19
+71|291.2|Hàm lượng axit tự do
+71|317.0|19.1 Ống chuẩn NaOH 0,1N ống Ống chuẩn 0,01 100
+71|342.9|19.2 Metyl đỏ (C15H15N3O2) tinh thể. gam 0,003 100
+71|364.3|Metylen xanh (C16H18CIN3S)
+71|367.7|Hóa chất thông
+71|372.3|19.3 gam 0,0015 100
+71|380.4|tinh thể.
+71|383.7|thường để phân tích
+71|396.9|Dimetyl vàng (C14H15N3)tinh
+71|405.0|19.4 gam 0,0006 100
+71|413.0|thể.
+71|434.4|19.5 Giấy lọc băng xanh Hộp Dạng hộp 0,05 100
+71|460.5|19.6 Cồn lau dụng cụ ml Cồn khử trùng 15 100
+71|481.9|20 Hàm lượng Pb
+71|502.1|20.1 Chuẩn gốc 1000 ppm ml Tinh khiết phân tích 1 100
+72|64.4|Định mức vật tư
+72|79.6|Đơn vị
+72|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+72|92.6|tính Tiêu hao
+72|100.0|Sử dụng (%)
+72|107.6|(%)
+72|115.0|thu hồi
+72|132.8|20.2 Axit.Nitric ml Hóa chất thông 15 100
+72|151.4|20.3 Axit Clohydric ml thường để phân tích 50 100
+72|173.1|20.4 HClO4 ml Tinh khiết phân tích 3 100
+72|189.8|Độ tinh khiết để phân
+72|197.8|20.5 Khí argon bình 0,002 100
+72|205.9|tích ≥ 99,99
+72|225.3|20.6 Giấy lọc băng xanh Hộp Dạng hộp 0,05 100
+72|244.9|20.7 Cồn lau dụng cụ ml Cồn khử trùng 15 100
+72|261.8|21 Hàm lượng Cd (Như Pb)
+72|278.4|22 Hàm lượng Hg
+72|300.8|22.1 Chuẩn gốc 1000 ppm ml Tinh khiết phân tích 1 100
+72|322.7|22.2 Axit.Nitric ml 15 100
+72|341.7|22.3 Axit Clohydric ml 50 100
+72|352.4|Hóa chất thông
+72|360.1|22.4 KI gam 2 100
+72|368.5|thường để phân tích
+72|381.1|22.5 NaOH gam 5 100
+72|400.5|22.6 NaBH4 gam 0,3 100
+72|417.1|Độ tinh khiết để phân
+72|425.1|22.7 Khí argon bình 0,002 100
+72|433.2|tích ≥ 99,99
+72|451.8|22.8 Giấy lọc băng xanh Hộp Dạng hộp 0,05 100
+72|474.5|22.9 Cồn lau dụng cụ ml Cồn khử trùng 15 100
+72|495.5|23 Hàm lượng As
+72|516.5|23.1 Chuẩn gốc 1000 ppm ml Tinh khiết để phân 1 100
+73|64.4|Định mức vật tư
+73|79.6|Đơn vị
+73|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+73|92.6|tính Tiêu hao
+73|100.0|Sử dụng (%)
+73|107.6|(%)
+73|115.0|thu hồi
+73|130.3|tích
+73|161.0|23.2 Axit.Nitric ml 15 100
+73|186.9|23.3 Axit Clohydric ml 50 100
+73|204.9|Tinh khiết để phân
+73|213.0|23.4 KI gam 2 100
+73|221.0|tích
+73|239.0|23.5 NaOH gam 5 100
+73|264.9|23.6 NaBH4 gam 0,3 100
+73|286.3|Tinh khiết để phân
+73|302.4|23.7 Khí argon bình tích; độ tinh khiết ≥ 0,002 100
+73|318.5|99,99%
+73|335.0|Tinh khiết để phân
+73|351.2|23.8 Khí axetylen bình tích; độ tinh khiết ≥ 0,002 100
+73|367.3|99%
+73|388.5|23.9 Giấy lọc băng xanh Hộp Dạng hộp 0,05 100
+73|414.6|23.10 Cồn lau dụng cụ ml Cồn khử trùng 15 100
+73|436.1|24 Vi sinh vật cố định nitơ
+73|458.9|24.1 Chuẩn Azotobacter Chủng 0,005 100
+73|476.9|Hóa chất tinh khiết
+73|484.9|24.2 Chuẩn Rhizobium Chủng 0,005 100
+73|493.0|dùng cho vi sinh
+73|511.0|24.3 NaCl gam 4,25 100
+74|64.4|Định mức vật tư
+74|79.6|Đơn vị
+74|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+74|92.6|tính Tiêu hao
+74|100.0|Sử dụng (%)
+74|107.6|(%)
+74|115.0|thu hồi
+74|134.9|24.4 Pepton gam 0,5 100
+74|161.0|24.5 PCA gam 6,75 100
+74|186.9|24.6 Cồn 960 ml 20 100
+74|213.0|24.7 Manitol gam 1 100
+74|239.0|24.8 K2HPO4 gam 0,2 100
+74|264.9|24.9 MgSO4 gam 0,2 100
+74|291.0|24.10 K2SO4 gam 0,1 100
+74|309.0|Hóa chất tinh khiết
+74|317.0|24.11 CaCO3 gam 5 100
+74|325.1|dùng cho vi sinh
+74|342.9|24.12 Dung dịch công gô đỏ gam 0,01 100
+74|369.0|24.13 Thạch Agar gam 15 100
+74|393.0|25 Vi sinh vật phân giải phốt pho khó tan
+74|415.2|25.1 Chuẩn Bacellus megaterium Chủng 0,005 100
+74|438.4|25.2 NaCl gam 4,25 100
+74|453.5|Hóa chất tinh khiết
+74|461.5|25.3 Pepton gam 0,5 100
+74|469.6|dùng cho vi sinh
+74|484.8|25.4 PCA gam 6,75 100
+74|508.0|25.5 Cồn 960 ml 20 100
+75|64.4|Định mức vật tư
+75|79.6|Đơn vị
+75|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+75|92.6|tính Tiêu hao
+75|100.0|Sử dụng (%)
+75|107.6|(%)
+75|115.0|thu hồi
+75|133.5|25.6 Ca3(PO4)2 gam 2,5 100
+75|156.8|25.7 (NH4)2SO4 gam 0,5 100
+75|180.0|25.8 KCl gam 0,2 100
+75|203.1|25.9 MnSO4 gam 0,1 100
+75|226.4|25.10 FeSO4 gam 0,1 100
+75|249.6|25.11 Glucoza gam 10 100
+75|272.7|25.12 Thạch Agar gam 20 100
+75|296.0|25.13 Nấm men gam 0,5 100
+75|319.2|25.14 Lexitin gam 2,5 100
+75|344.7|26 Vi sinh vật phân giải xenlulo
+75|372.0|26.1 Chuẩn Bacellus megaterium Chủng 0,005 100
+75|399.5|26.2 NaCl gam 4,25 100
+75|426.8|26.3 Pepton Gam 0,5 100
+75|432.6|Hóa chất tinh khiết
+75|448.7|dùng cho vi sinh
+75|454.3|26.4 PCA Gam 6,75 100
+75|481.8|26.5 Cồn 96o Ml 20 100
+75|509.3|26.6 K2HPO4 Gam 0,75 100
+76|64.4|Định mức vật tư
+76|79.6|Đơn vị
+76|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+76|92.6|tính Tiêu hao
+76|100.0|Sử dụng (%)
+76|107.6|(%)
+76|115.0|thu hồi
+76|135.7|26.7 MgSO4 Gam 0,5 100
+76|163.1|26.8 (NH4)2SO4 Gam 0,5 100
+76|190.6|26.9 KCl Gam 0,25 100
+76|218.0|26.10 CaCl2 Gam 0,1 100
+76|245.5|26.11 L-Asparagine Gam 0,25 100
+76|273.0|26.12 Thạch Agar Gam 22,5 100
+76|300.4|26.13 Nấm men Gam 0,75 100
+76|327.8|26.14 Xenlulo Gam 15 100
+76|354.8|27 Vi sinh vật có ích khác ( như vi sinh vật phân giải xenlulo)
+76|380.9|28 Vi khuẩn E.coli
+76|406.5|28.1 Canh thang lactose LT gam 10 100
+76|432.6|28.2 Canh thang BGBL gam 20 100
+76|450.6|Hóa chất tinh khiết
+76|458.7|28.3 NaCl gam 0,1 100
+76|466.7|dùng cho vi sinh
+76|484.6|28.4 C5H8NO4Na gam 0,1 100
+76|510.6|28.5 K2HPO4 gam 2 100
+77|64.4|Định mức vật tư
+77|79.6|Đơn vị
+77|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+77|92.6|tính Tiêu hao
+77|100.0|Sử dụng (%)
+77|107.6|(%)
+77|115.0|thu hồi
+77|134.9|28.6 C4H9OH ml 25 100
+77|161.0|28.7 Pepton gam 10 100
+77|186.9|28.8 Lactoza gam 20 100
+77|192.0|Hóa chất tinh khiết
+77|208.0|dùng cho vi sinh
+77|213.0|28.9 Chất chiết cao thịt bò ml 6 100
+77|239.0|28.10 Bromothymol xanh gam 0,005 100
+77|264.9|28.11 NH4Cl gam 0,005 100
+77|291.0|28.12 CaCl2 gam 0,2 100
+77|317.0|28.13 Aspartic gam 0,01 100
+77|342.9|28.14 MgSO4.7H2O gam 0,01 100
+77|360.9|Hóa chất tinh khiết
+77|369.0|28.15 Pantotenic gam 0,01 100
+77|377.0|dùng cho vi sinh
+77|395.0|28.16 Thiamin gam 0,01 100
+77|420.9|28.17 Ferric citrate Gam 0,01 100
+77|447.0|28.18 Thạch Agar Gam 22,5 100
+77|473.1|28.19 Môi trường tổng hợp Gam 20 100
+77|499.0|28.20 Cồn lau dụng cụ ml Cồn khử trùng 15 100
+78|64.4|Định mức vật tư
+78|79.6|Đơn vị
+78|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+78|92.6|tính Tiêu hao
+78|100.0|Sử dụng (%)
+78|107.6|(%)
+78|115.0|thu hồi
+78|135.2|29 Vi khuẩn Salmonella
+78|161.0|29.1 Chuẩn Salmonella Chủng 0,005 100
+78|186.9|29.2 NaCl gam 0,1 100
+78|213.0|29.3 BPW gam 4,5 100
+78|237.6|29.4 RVS gam 1,36 100
+78|260.7|29.5 MKTTn gam 0,89 100
+78|284.0|29.6 Brila agar gam 1,04 100
+78|307.2|29.7 XLD agar gam Hóa chất tinh khiết 2,83 100
+78|326.1|dùng cho vi sinh
+78|330.3|29.8 TSA gam 4,0 100
+78|353.6|29.9 Ure agar gam 2,4 100
+78|376.8|29.10 Tryptone gam 1,5 100
+78|399.9|29.11 TSI Gam 6,6 100
+78|423.2|29.12 LDC Gam 1,4 100
+78|446.4|29.13 Kháng nguyên O Ml 0,01 100
+78|469.6|29.14 Kháng nguyên Vi Ml 0,01 100
+78|492.8|29.15 Kháng nguyên H Ml 0,01 100
+78|516.0|29.16 Cồn lau dụng cụ ml Cồn khử trùng 150 100
+79|64.4|Định mức vật tư
+79|79.6|Đơn vị
+79|85.1|TT Tên vật tư Yêu cầu kỹ thuật Tỷ lệ
+79|92.6|tính Tiêu hao
+79|100.0|Sử dụng (%)
+79|107.6|(%)
+79|115.0|thu hồi
+79|135.2|III Năng lượng nhiên liệu
+79|161.0|1 Điện năng KW 13 100
+79|186.9|2 Nước lít 120 100
+79|236.4|Ghi chú: Khi các TCVN; QCVN và các văn bản hết hiệu lực sẽ được thay thế bằng TCVN; QCVN và các văn bản tương ứng.
+80|58.6|Phụ lục số 03: ĐỊNH MỨC KINH TẾ - KỸ THUẬT
+80|80.8|Tên sản phẩm dịch vụ: Cải tạo, nâng cao chất lượng đàn bò thịt, bò sữa bằng
+80|96.9|thụ tinh nhân tạo
+80|118.7|(Kèm theo Quyết định số: 144/2025/QĐ-UBND ngày 31/12/2025 của UBND tỉnh Phú
+80|134.8|Thọ)
+80|175.1|PHẦN I: QUY ĐỊNH CHUNG
+80|199.4|1.Phạm vi điều chỉnh
+80|218.2|Định mức Kinh tế - kỹ thuật này được áp dụng đối với hoạt động cải tạo nâng
+80|234.3|cao chất lượng đàn bò thịt, bò sữa bằng thụ tinh nhân tạo trên địa bàn tỉnh.
+80|253.6|2. Đối tượng áp dụng
+80|272.6|Định mức này áp dụng cho Sở Nông nghiệp & Môi trường cơ quan quản lý trực
+80|288.7|thuộc được ủy quyền giao nhiệm vụ, đặt hàng hoặc đấu thầu (gọi tắt là cơ quan đặt
+80|304.8|hàng), UBND các xã, phường, các đơn vị Sự nghiệp công lập do cơ quan có thẩm
+80|320.8|quyền của Nhà nước thành lập theo quy định của pháp luật, có tư cách pháp nhân,
+80|336.9|cung cấp dịch vụ công sử dụng ngân sách nhà nước.
+80|356.2|3. Căn cứ xây dựng
+80|375.1|Luật chăn nuôi số 32/2018/QH14 ngày 19/11/2018; Nghị định số
+80|391.3|13/2020/NĐ-CP ngày 21/01/2020 của chính phủ về hướng dẫn chi tiết luật chăn
+80|407.4|nuôi;
+80|426.4|Nghị định số 32/2019/NĐ-CP ngày 10/4/2019 của Chính phủ về giao nhiệm
+80|442.5|vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử dụng NSNN từ
+80|458.6|nguồn kinh phí chi thường xuyên;
+80|477.7|Nghị định số 60/2021/NĐ-CP ngày 10/4/2021 của Chính phủ quy định cơ chế tự
+80|493.9|chủ tài chính của đơn vị sự nghiệp công lập;
+80|513.0|Nghị định số 111/2025/NĐ-CP ngày 22/5/2025 của Chính phủ sửa đổi, bổ
+80|529.1|sung một số điều của Nghị định số 60/2021/NĐ-CP ngày 26/6/2021 của Chính phủ
+80|545.1|quy định cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập;
+80|564.2|Thông tư số 06/2021/TT-BNNPTNT ngày 15/7/2021 của Bộ trưởng Bộ Nông
+80|580.3|nghiệp & PTNT, quy định về xây dựng, ban hành định mức kinh tế - kỹ thuật, sản
+80|596.4|phẩm dịch vụ công do Bộ Nông nghiệp & PTNT quản lý;
+80|617.5|Tiêu chuẩn Quốc gia TCVN 11908:2017 yêu cầu kỹ thuật đối với các giống bò
+80|636.1|nội, TCVN 9120:2011 yêu cầu kỹ thuật đối với giống bò Brahman, TCVN
+80|654.6|8925:2012 tinh bò sữa, bò thịt - Đánh giá chất lượng; QCVN 2016/BNNPTNT Quy
+80|673.0|chuẩn quốc gia về tinh vật nuôi: phần 1: Tinh bò.
+80|696.6|Quyết định số 726/QĐ - BNN-CN ngày 24/02/2022 của Bộ nông nghiệp &
+80|712.6|PTNT về ban hành định mức kinh tế kỹ thuật khuyến nông Trung ương;
+81|58.4|Quyết định số 1485/QĐ-UBND ngày 22/10/2025 của UBND tỉnh ban hành
+81|77.0|danh mục dịch vụ sự nghiệp công sử dụng ngân sách nhà nước lĩnh vực Nông nghiệp
+81|95.5|và Môi trường trên địa bàn tỉnh Phú Thọ;
+81|120.2|4. Phương pháp xây dựng định mức kinh tế - kỹ thuật
+81|144.5|- Phương pháp tiêu chuẩn: căn cứ các tiêu chuẩn, quy định đã ban hành để xác
+81|163.0|định mức tiêu hao đối với từng nội dung chi tiết, trên cơ sở đó tính toán xây dựng
+81|181.5|định mức kinh tế - kỹ thuật.
+81|206.0|- Phương pháp phân tích khảo sát: đây là phương pháp xây dựng định mức dựa
+81|224.6|vào các tài liệu thu thập được trong khảo sát.
+81|249.3|5. Định mức kinh tế kỹ thuật thành phần
+81|273.6|Định mức kinh tế kỹ thuật gồm các định mức thành phần sau: (1) Định mức
+81|292.2|công lao động; (2) Định mức vật tư (3) Định mức triển khai.
+81|317.0|5.1. Định mức lao động
+81|341.1|Định mức lao động là mức tiêu hao lao động sống cần thiết của người lao động
+81|359.6|theo chuyên môn, nghiệp vụ để hoàn thành một dịch vụ sự nghiệp công gồm có: Lao
+81|378.2|động trực tiếp và lao động gián tiếp.
+81|400.6|- Công lao động trực tiếp, thực hiện các nội dung công việc: Thực hiện công
+81|419.2|tác thụ tinh nhân tạo cho đàn bò trên địa bàn tỉnh. Định mức công của lao động có
+81|437.7|chuyên môn thực hiện các nội dung công việc: Bảo quản cấp phát tinh bò. Yêu cầu
+81|456.2|trình độ đại học trở lên, được đào tạo chuyên môn phù hợp.
+81|483.1|5.2. Định mức máy móc, thiết bị
+81|513.2|Định mức máy móc, thiết bị là thời gian sử dụng máy móc, thiết bị cần thiết đối
+81|531.8|với từng loại thiết bị để hoàn thành một dịch vụ sự nghiệp công; đảm bảo được các
+81|550.3|tiêu chí, tiêu chuẩn do cơ quan có thẩm quyền ban hành; đơn vị tính là ca (ca), mỗi ca
+81|568.8|tương ứng với 08 giờ làm việc. Trong đó:
+81|591.3|+ Xác định chủng loại thiết bị;
+81|607.4|+ Xác định thông số kỹ thuật cơ bản của thiết bị;
+81|623.5|+ Xác định thời gian sử dụng từng chủng loại thiết bị;
+81|639.6|+ Tổng hợp định mức thiết bị.
+81|656.1|5.3. Định mức vật tư
+81|671.9|Định mức vật tư là mức tiêu hao từng loại vật tư dụng cụ cần thiết để hoàn
+81|688.0|thành một dịch vụ sự nghiệp công đạt các yêu cầu theo quy định (thực hiện từng bước
+81|704.1|công việc).
+81|720.1|- Định mức sử dụng: là lượng vật tư cần thiết sử dụng để thực hiện và hoàn
+81|736.2|thành một sản phẩm.
+81|752.3|- Định mức thu hồi: là mức độ thu hồi được của vật tư sau khi sử dụng để hoàn
+81|768.5|thành một sản phẩm; tỷ lệ thu hồi được hiểu bằng phần trăm.
+82|58.4|- Định mức tiêu hao: là lượng vật tư tiêu hao sau khi thực hiện và hoàn thành
+82|74.6|một sản phẩm.
+82|90.7|+ Xác định chủng loại vật tư;
+82|106.7|+ Xác định số lượng/khối lượng theo từng loại vật tư;
+82|122.8|+ Xác định tỷ lệ (%) thu hồi vật tư;
+82|138.9|+ Xác định yêu cầu kỹ thuật cơ bản của vật tư.
+82|155.2|6. Quy trình cung cấp sản phẩm dịch vụ
+82|171.2|Quy trình cung cấp sản phẩm, dịch vụ công trên địa bàn tỉnh Phú Thọ đối với
+82|187.3|dịch vụ: Cải tạo nâng cao chất lượng đàn bò thịt, bò sữa bằng thụ tinh nhân tạo thực
+82|203.3|hiện theo Nghị định số 32/2019/NĐ-CP ngày 10/4/2019 của Chính phủ quy định giao
+82|219.4|nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử dụng ngân
+82|235.5|sách nhà nước. Các bước thực hiện cụ thể:
+82|257.6|Bước 1: Giai đoạn chuẩn bị và khảo sát: Khảo sát và lập danh sách đàn bò cái
+82|273.8|theo số liệu thống kê, theo thực tế khảo sát --> Xây dựng tiêu chuẩn đánh giá, chọn
+82|289.9|lọc (Thiết lập tiêu chí phù hợp) --> Tập huấn và tuyên truyền (Hướng dẫn người chăn
+82|306.0|nuôi trong việc theo dõi động dục) --> Mua sắm, vận chuyển, bảo quản tinh (thiết bị
+82|322.0|bảo quản bằng Bình Nitơ lỏng).
+82|344.1|Bước 2: Phối hợp với các xã trên địa bàn tỉnh xây dựng đội ngũ đẫn tinh viên
+82|360.2|bò tại các địa phương (lựa chọn đào tạo lại, đào tạo mới dẫn tinh viên bò).
+82|382.3|Bước 3: Phối giống cho đàn bò: Phối hợp với chính quyền các xã cấp phát tinh
+82|398.5|bò cho dẫn tinh viên tại các địa phương. Các dẫn tinh viên bò phối hợp với người dân
+82|414.6|theo dõi bò động dục -->xác định thời điểm phối tinh -->Thực hiện kỹ thuật thụ tinh
+82|430.7|nhân tạo --> Ghi chép tổng hợp danh sách kết quả phối giống và quản lý hồ sơ phối
+82|446.7|giống.
+83|80.8|PHẦN II: ĐỊNH MỨC KINH TẾ - KỸ THUẬT
+83|102.9|I. Định mức lao động
+83|138.5|Đơn vị Tiêu chuẩn, yêu cầu
+83|146.0|TT Diễn giải nội dung Số lượng
+83|153.4|tính kỹ thuật
+83|185.6|1 Công lao động phổ thông (Người dân đối ứng) Công Đáp ứng yêu cầu kỹ thuật
+83|222.2|Tháng/ cán
+83|230.2|2 Cán bộ chỉ đạo, hướng dẫn kỹ thuật 18 Trung cấp trở lên, chuyên môn phù hợp
+83|238.3|bộ
+83|277.2|II. Định mức giống, vật tư
+83|316.4|Định mức vật tư
+83|331.5|TT Đơn vị tính Tiêu chuẩn, yêu cầu
+83|339.7|Tên giống, vật tư Tỷ lệ % Tiêu hao
+83|346.5|Sử dụng kỹ thuật
+83|354.7|thu hồi (%)
+83|372.2|Giống được công nhận TBKT,
+83|380.0|1 Giống Con
+83|388.3|công bố Tiêu chuẩn cơ sở
+83|405.1|2 Tinh đông lạnh
+83|421.5|- Bò thịt Liều/con/năm 02 0 100
+83|430.5|0,2-0,5 ml/liều
+83|439.2|- Bò sữa Liều/con/năm 04 0 100
+83|460.1|3 Ni tơ lỏng Lít/con 02 0 100 Độ tinh khiết 99,999%
+83|481.7|4 Găng tay, ống gen Găng tay có 5 ngón, chất liệu Polyethylen dai,
+83|497.8|- Bò thịt Bộ/con/năm 02 0 100 độ bền cao
+84|59.0|- Ống gen phù hợp với 2 loại cọng rạ 0,25ml và
+84|75.2|0,5 ml, làm bằng chựa PVC trung tính
+84|90.9|- Bò sữa Bộ/con/năm 04 0 100
+84|131.8|III. Định mức triển khai
+84|158.0|Tiêu chuẩn, yêu cầu
+84|165.5|TT Diễn giải nội dung Đơn vị tính Số lượng
+84|173.0|kỹ thuật
+84|188.5|1 Tập huấn kỹ thuật
+84|205.0|Số lần Lần 02
+84|213.0|Số lượng ≤ 30 người/lớp
+84|222.0|Thời gian Ngày 01
+84|239.0|2 Hội nghị sơ kết, tổng kết
+84|255.6|Hội nghị sơ kết Hội nghị 01
+84|274.5|Hội nghị tổng kết Hội nghị 01
+84|294.3|3 Tuyên truyền trên các phương tện thông tin của CM hoặc phóng sự 02
+84|310.4|ngành (Báo, Đài)
+84|341.3|4 Chi phí quản lý (so với tổng chi phí) % 5
+85|58.6|Phụ lục số 04: ĐỊNH MỨC KINH TẾ - KỸ THUẬT
+85|74.8|Tên sản phẩm, dịch vụ: Bảo vệ và phát triển rừng
+85|90.7|(Kèm theo Quyết định số: 144/2025/QĐ-UBND ngày 31/12/2025 của UBND tỉnh Phú
+85|106.7|Thọ)
+85|151.1|PHẦN I: QUY ĐỊNH CHUNG
+85|179.2|1. Phạm vi áp dụng:
+85|203.6|Định mức Kinh tế - kỹ thuật (sau đây viết tắt là ĐMKTKT) này được áp dụng
+85|222.1|thực hiện: Bảo vệ và phát triển rừng, cụ thể nội dung đơn vị thực hiện hoạt động giảm
+85|240.5|vật liệu cháy trên địa bàn tỉnh Phú Thọ, bao gồm địa hình đồi núi thấp, cháy rừng
+85|259.2|thường xuyên, cự ly di chuyển 1.000-5.000m.
+85|283.9|2. Đối tượng áp dụng:
+85|308.1|- Sở Nông nghiệp & Môi trường, UBND các xã, phường trực thuộc tỉnh; cơ
+85|326.6|quan quản lý trực thuộc được ủy quyền giao nhiệm vụ, đặt hàng hoặc đấu thầu (gọi
+85|345.2|tắt là cơ quan đặt hàng).
+85|369.7|- Đơn vị sự nghiệp công lập do cơ quan có thẩm quyền của Nhà nước thành lập
+85|388.2|theo quy định của pháp luật, có tư cách pháp nhân, cung cấp dịch vụ công sử dụng
+85|406.6|ngân sách nhà nước, phục vụ quản lý nhà nước.
+85|431.5|3. Căn cứ xây dựng định mức kinh tế - kỹ thuật
+85|455.7|Luật Lâm nghiệp số 16/2017/QH14 ngày 15/11/2017;
+85|480.2|Nghị định số 156/2018/NĐ-CP ngày 16/11/2018 của Chính Phủ quy định chi tiết
+85|498.8|thi hành một số điều của Luật Lâm nghiệp;
+85|523.3|Nghị định số 60/2021/NĐ-CP ngày 10/4/2021 của Chính phủ Quy định cơ chế tự
+85|541.8|chủ tài chính của đơn vị sự nghiệp công lập;
+85|566.3|Thông tư số 06/2021/TT-BNN&PTNT ngày 15/7/2021 của Bộ trưởng Bộ
+85|584.9|Nông nghiệp & Phát triển nông thôn quy định về xây dựng định mức kinh tế - kỹ
+85|603.3|thuật sản phẩm, dịch vụ công do Bộ nông nghiệp & PTNT quản lý;
+85|627.9|Thông tư số 21/2023/TT-BNNPTNT ngày 15 tháng 12 năm 2023 của Bộ
+85|646.5|trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định một số định mức kinh tế -
+85|664.9|kỹ thuật về lâm nghiệp.
+85|689.4|Quyết định số 1485/QĐ-UBND ngày 22/10/2025 của UBND tỉnh về việc ban
+85|707.9|hành danh mục sự nghiệp công sử dụng dịch vụ công sử dụng ngân sách nhà nước
+85|726.5|lĩnh vực Nông nghiệp & Môi trường trên địa bàn tỉnh Phú Thọ.
+85|751.2|4. Phương pháp xây dựng định mức kinh tế - kỹ thuật
+86|58.4|- Phương pháp thống kê: đây là phương pháp xây dựng định mức dựa vào các
+86|77.0|tài liệu thu thập về hao phí thời gian (sản lượng) thực tế để hoàn thành công việc theo
+86|95.5|từng thời điểm, công đoạn khác nhau. Thời gian (sản lượng) quy định trong mức
+86|113.9|thường lấy bằng giá trị trung bình.
+86|138.5|- Phương pháp tiêu chuẩn: căn cứ các tiêu chuẩn, quy định đã ban hành để xác
+86|157.0|định mức tiêu hao đối với từng nội dung chi tiết, trên cơ sở đó tính toán xây dựng
+86|175.5|định mức kinh tế - kỹ thuật.
+86|200.2|5. Định mức kinh tế kỹ thuật thành phần
+86|224.6|Định mức kinh tế kỹ thuật gồm các định mức thành phần sau: (1) Định mức
+86|240.7|công lao động; (2) Định mức công cụ dụng cụ lao động.
+86|263.1|5.1. Định mức lao động
+86|287.2|Định mức lao động là mức tiêu hao lao động sống cần thiết của người lao động
+86|305.8|theo chuyên môn, nghiệp vụ để hoàn thành một dịch vụ sự nghiệp công gồm có: Lao
+86|324.3|động trực tiếp và lao động gián tiếp.
+86|349.2|5.2. Định mức vật tư, dụng cụ lao động
+86|373.3|Định mức vật tư, dụng cụ lao động là mức tiêu hao từng loại vật tư, dụng cụ
+86|391.9|lao động cần thiết để hoàn thành một dịch vụ sự nghiệp công đạt các yêu cầu theo
+86|410.4|quy định (thực hiện từng bước công việc).
+86|434.9|- Định mức sử dụng: là lượng vật tư, dụng cụ lao động cần thiết sử dụng để
+86|453.5|thực hiện và hoàn thành một sản phẩm.
+86|477.9|- Định mức thu hồi: là mức độ thu hồi được của vật tư dụng cụ lao động sau
+86|496.4|khi sử dụng để hoàn thành một sản phẩm; tỷ lệ thu hồi được hiểu bằng phần trăm.
+86|520.9|- Định mức tiêu hao: là lượng vật tư hóa chất tiêu hao sau khi thực hiện và
+86|537.1|hoàn thành một sản phẩm.
+86|559.2|+ Xác định chủng loại vật tư;
+86|581.3|+ Xác định số lượng/khối lượng theo từng loại vật tư;
+86|603.3|+ Xác định yêu cầu kỹ thuật cơ bản của vật tư.
+86|625.7|6. Quy trình cung cấp sản phẩm, dịch vụ công
+86|647.5|Cháy rừng là một trong những nguyên nhân gây tổn thất to lớn về kinh tế và
+86|663.6|môi trường sinh thái, làm suy giảm diện tích và chất lượng rừng. Để chủ động đối
+86|679.8|phó và hạn chế thấp nhất thiệt hại do cháy rừng gây ra, cần có những biện pháp làm
+86|695.9|giảm vật liệu cháy dưới tán rừng bao gồm:
+86|718.0|- Lập kế hoạch, hồ sơ thiết kế làm giảm vật liệu cháy đối với khu rừng có nguy
+86|734.0|cơ cháy cao theo từng lô, khoảnh, diện tích, trạng thái rừng, cấp thực bì, đặc điểm địa
+86|750.1|hình.
+87|58.4|- Vật liệu cháy rừng gồm những cành khô, lá rụng, cỏ khô, lau nem, tế guột và
+87|74.6|các thành phần thực vật đã bị chết có thể cháy được trong rừng.
+87|96.7|- Thực hiện giảm vật liệu cháy rừng là một biện pháp (giải pháp) phòng cháy
+87|112.7|rừng tích cực và có thể chủ động thực hiện trong công tác phòng cháy chữa cháy rừng,
+87|128.8|biện pháp này tuy công lao động nhiều nhưng ít gây ảnh hưởng đối với môi trường
+87|144.9|rừng và có thể được áp dụng cả ở những nơi trên đất dốc, núi đá hoặc nơi gần nguồn
+87|161.0|nước (không được dùng các chất diệt cỏ), cụ thể:
+87|183.2|+ Bước 1: Phát dọn và chặt gốc cây: Gồm vật liệu dễ cháy rừng gồm những
+87|199.3|gốc, cành khô, lá rụng, cỏ khô, lau nem, tế guột và các thành phần thực vật đã bị chết
+87|215.3|có thể cháy được trong rừng.
+87|237.4|+ Bước 2: Thu gom, vận chuyển toàn bộ vật liệu cháy rừng ra khỏi khu rừng
+87|253.5|đến nơi tập kết; điểm tập kết vật liệu cháy phải là nơi đất trống cách xa các khu rừng
+87|269.6|đang thực hiện phương án giảm vật liệu cháy và các khu rừng lân cận, vật liệu cháy
+87|285.8|phải được bảo vệ và đảm bảo an toàn về phòng cháy không làm ảnh hưởng đến hoạt
+87|301.9|động sản xuất và sinh hoạt của người dân xung quanh.
+87|324.0|+ Bước 3: Xử lý vật liệu cháy: Thực hiện đốt vật liệu cháy đã thu gom và chia
+87|342.4|thành ô nhỏ; khi thực bì vừa đủ bén lửa thì tiến hành đốt dọn ngay, không đợi thực bì
+87|360.9|khô hoàn toàn mới đốt. Sau khi đốt, dùng cào, cuốc lấp tàn tro, hạn chế, tránh để sót
+87|379.5|tàn lửa gây nguy hại đến rừng, gây ảnh hưởng xấu đến con người và sinh vật sống
+87|398.0|xung quanh.
+88|58.6|PHẦN II: ĐỊNH MỨC KINH TẾ - KỸ THUẬT
+88|80.8|1. Định mức lao động
+88|108.9|STT Định mức lao động ĐVT Định mức
+88|134.1|A Định mức lao động trực tiếp
+88|153.5|Công lao động: Nội dung Dọn và chặt gốc cây (Độ dốc >25°, chiếm 30%
+88|169.7|1 tổng diện tích; địa hình đồi núi thấp cháy rừng thường xuyên; cự ly di Công 62 m²/công
+88|185.8|chuyển >2000m)
+88|202.5|Công lao động: Nội dung Phát dọn và chặt gốc cây (Độ dốc 20-25°, chiếm
+88|218.6|2 70% tổng diện tích; địa hình đồi núi thấp cháy rừng thường xuyên; cự ly di Công 77 m²/công
+88|234.7|chuyển 1.000-2.000m)
+88|255.1|B Định mức công lao động gián tiếp
+88|277.2|10% tổng số công lao
+88|285.2|1 Lao động gián tiếp (kiểm tra, giám sát, nghiệm thu, chỉ đạo kỹ thuật) %
+88|293.2|động trực tiếp
+88|318.1|Ghi chú: Công lao động trực tiếp Nhóm I, mục 1, phụ lục Thông tư 17/2019/TT- BLĐTBXH hoặc lao động phổ thông,
+88|334.2|cấp bậc công việc 4/7, hệ số lương 2,55; Lao động gián tiếp Viên chức loại A1 Nghị định 204/2004/NĐ-CP hoặc kỹ sư trong các
+88|350.3|công ty lâm nghiệp, cấp bậc công việc 4/9, hệ số lương 3,33, mức lương cơ sở 2.340.000 đồng/tháng.
+88|372.6|2. Định mức công cụ, dụng cụ
+88|405.8|Stt Định mức công cụ, dụng cụ ĐVT Định mức
+88|446.8|1 Dụng cụ lao động (Dao phát, cuốc, xẻng); Bảo hộ lao động Bộ/người 33
+90|58.6|Phụ lục số 05: ĐỊNH MỨC KINH TẾ - KỸ THUẬT
+90|74.8|Tên sản phẩm dịch vụ: Xây dựng vườn cung cấp vật liệu giống (vườn giống gốc)
+90|90.9|cây lâm nghiệp,
+90|107.0|cây lâm sản; vườn lưu giữ giống các loại cây lâm nghiệp, cây bản địa
+90|122.8|(Kèm theo Quyết định số: 144/2025/QĐ-UBND ngày 31/12/2025 của UBND tỉnh Phú
+90|138.9|Thọ)
+90|183.4|Phần I. QUY ĐỊNH CHUNG
+90|205.5|1. Phạm vi áp dụng
+90|225.3|Định mức kinh tế - kỹ thuật (sau đây viết tắt là ĐMKTKT) này được áp dụng
+90|241.4|thực hiện cho các công việc sau:
+90|261.6|- Xây dựng vườn cung cấp vật liệu giống “vườn giống gốc” cây lâm nghiệp,
+90|277.6|cây lâm sản;
+90|297.8|- Xây dựng vườn lưu trữ giống các loại cây lâm nghiệp, cây bản địa, cây lâm
+90|313.9|sản quý
+90|334.2|2. Đối tượng áp dụng
+90|354.1|- Sở Nông nghiệp & Môi trường, UBND các xã, phường trực thuộc tỉnh; cơ
+90|370.2|quan quản lý trực thuộc được ủy quyền giao nhiệm vụ, đặt hàng hoặc đấu thầu (gọi
+90|386.2|tắt là cơ quan đặt hàng).
+90|406.3|- Đơn vị sự nghiệp công lập do cơ quan có thẩm quyền của Nhà nước thành lập
+90|422.5|theo quy định của pháp luật, có tư cách pháp nhân, cung cấp dịch vụ công sử dụng
+90|438.6|ngân sách nhà nước, phục vụ quản lý nhà nước.
+90|458.9|3. Căn cứ xây dựng định mức
+90|478.8|- Nghị định số 27/2021/NĐ-CP ngày 25/3/2021 của Chính phủ Về quản lý
+90|494.9|giống cây trồng lâm nghiệp;
+90|514.9|- Nghị định số 60/2021/NĐ-CP ngày 10/4/2021 của Chính phủ Quy định cơ chế
+90|531.1|tự chủ tài chính của đơn vị sự nghiệp công lập;
+90|551.1|- Thông tư số 06/2021/TT-BNN&PTNT ngày 15/7/2021 của Bộ trưởng Bộ
+90|567.2|Nông nghiệp & PTNT quy định về xây dựng định mức kinh tế - kỹ thuật sản phẩm,
+90|583.3|dịch vụ công do Bộ nông nghiệp & PTNT quản lý;
+90|603.5|- Thông tư số 21/2023/TT-BNNPTNT ngày 15/12/2023 của Bộ trưởng Bộ
+90|619.6|Nông nghiệp và PTNT Quy định quy định một số định mức kinh tế - kỹ thuật về lâm
+90|635.7|nghiệp;
+90|655.8|- Thông tư số 22/2021/TT-BNNPTNT ngày 29/12/2021 của Bộ trưởng Bộ
+90|671.9|Nông nghiệp và PTNT Quy định danh mục loài cây trồng lâm nghiệp chính; công
+90|688.0|nhận giống và nguồn giống cây trồng lâm nghiệp;
+90|708.0|- Quyết định số 4782/QĐ-BNN-KHCN ngày 25/12/2024 của Bộ Nông nghiệp
+90|724.2|& PTNT về việc ban hành định mức kinh tế kỹ thuật đối với lĩnh vực hoạt động khoa
+90|740.3|học và công nghệ cấp Bộ lĩnh vực Lâm nghiệp;
+91|58.4|- Quyết định số 38/2005/QĐ-BNNPTNT ngày 06/7/2005 của Bộ Nông nghiệp
+91|74.6|& PTNT về việc ban hành định mức kinh tế kỹ thuật khoanh nuôi xúc tiến tái sinh
+91|90.7|rừng và bảo vệ rừng;
+91|110.7|- Tiêu chuẩn Quốc gia TCVN 8760 - 1: 2017 Giống cây lâm nghiệp - Vườn
+91|126.8|cây đầu dòng;
+91|146.9|- Tiêu chuẩn Quốc gia TCVN 8760 - 2: 2021 Giống cây lâm nghiệp - Vườn
+91|163.0|cây đầu dòng;
+91|183.2|- Tiêu chuẩn Quốc gia TCVN 13701: 2023 Giống cây lâm nghiệp - Vườn lưu
+91|199.3|giữ giống gốc;
+91|219.3|- Quyết định số 1485/QĐ - UBND ngày 22/10/2025 của UBND tỉnh về việc
+91|235.4|ban hành danh mục sự nghiệp công sử dụng dịch vụ công sử dụng ngân sách nhà
+91|251.6|nước lĩnh vực Nông nghiệp & Môi trường trên địa bàn tỉnh Phú Thọ.
+91|271.9|4. Phương pháp xây dựng định mức kinh tế - kỹ thuật
+91|291.8|- Phương pháp thống kê: đây là phương pháp xây dựng định mức dựa vào các
+91|307.9|tài liệu thu thập về hao phí thời gian (sản lượng) thực tế để hoàn thành công việc theo
+91|324.0|từng thời điểm, công đoạn khác nhau. Thời gian (sản lượng) quy định trong mức
+91|340.0|thường lấy bằng giá trị trung bình.
+91|360.1|- Phương pháp phân tích khảo sát: đây là phương pháp xây dựng định mức dựa
+91|376.3|vào các tài liệu thu thập được trong khảo sát hoặc qua phiếu điều tra.
+91|396.3|- Phương pháp tiêu chuẩn: căn cứ các tiêu chuẩn, quy định đã ban hành để xác
+91|412.4|định mức tiêu hao đối với từng nội dung chi tiết, trên cơ sở đó tính toán xây dựng
+91|428.5|định mức kinh tế - kỹ thuật.
+91|448.7|- Phương pháp phân tích thực nghiệm: Trên cơ sở triển khai khảo sát, thực
+91|464.7|nghiệm theo từng quy trình, nội dung chi tiết để phân tích, tính toán từng yếu tố cấu
+91|480.8|thành định mức.
+91|501.2|5. Định mức kinh tế kỹ thuật thành phần
+91|521.0|Định mức kinh tế kỹ thuật gồm các định mức thành phần sau: Định mức công
+91|537.1|lao động; Định mức vật tư; Định mức máy móc, thiết bị chuyên dùng; Định mức
+91|553.3|nhiên liệu, năng lượng.
+91|573.7|5.1. Định mức lao động
+91|593.4|- Chi phí cấp bậc công việc (chi phí nhân công) trực tiếp, thực hiện các nội
+91|609.6|dung công việc: Lao động có chuyên môn; lao động phổ thông.
+91|630.0|5.2. Định mức vật tư
+91|649.8|Định mức vật tư là mức tiêu hao từng loại vật tư, nguyên vật liệu để hoàn
+91|665.9|thành một dịch vụ sự nghiệp công đạt các yêu cầu theo quy định (thực hiện từng bước
+91|682.0|công việc).
+91|702.0|- Định mức sử dụng: là lượng cây giống, phân bón, thuốc bảo vệ thực vật cần
+91|718.2|thiết sử dụng để thực hiện và hoàn thành một sản phẩm.
+91|738.2|- Định mức thu hồi: là mức độ thu hồi được của vật tư, nguyên vật liệu sau khi
+91|754.3|sử dụng để hoàn thành một sản phẩm; tỷ lệ thu hồi được hiểu bằng phần trăm.
+92|58.4|- Định mức tiêu hao: là lượng vật tư hóa chất tiêu hao sau khi thực hiện và
+92|74.6|hoàn thành một sản phẩm.
+92|94.6|+ Xác định chủng loại vật tư; nguyên vật liệu
+92|114.8|+ Xác định số lượng/khối lượng theo từng loại vật tư; nguyên vật liệu
+92|134.8|+ Xác định tỷ lệ (%) thu hồi vật tư; nguyên vật liệu
+92|155.0|+ Xác định yêu cầu kỹ thuật cơ bản của vật tư; nguyên vật liệu.
+92|175.4|5.3. Định mức năng lượng, nhiên liệu
+92|195.2|Định mức năng lượng, nhiên liệu là mức tiêu hao năng lượng, nhiên liệu cần
+92|211.3|thiết để hoàn thành một dịch vụ sự nghiệp công đạt các yêu cầu theo quy định (thực
+92|227.3|hiện từng bước công việc)
+92|247.4|- Xác định mức tiêu hao điện năng, nước.
+92|267.6|- Xác định mức tiêu hao xăng dầu.
+92|288.0|5.4. Định mức máy móc, thiết bị
+92|307.8|Định mức máy móc, thiết bị là thời gian cần thiết đối với từng loại máy móc,
+92|323.8|thiết bị để hoàn thành việc thực hiện một sản phẩm, dịch vụ công đạt được các tiêu
+92|339.9|chí, tiêu chuẩn do cơ quan có thẩm quyền ban hành, trong đó:
+92|360.1|a) Xác định danh mục, chủng loại máy móc, thiết bị;
+92|380.1|b) Xác định thông số kỹ thuật cơ bản của máy móc, thiết bị;
+92|400.3|c) Xác định thời gian sử dụng từng chủng loại máy móc, thiết bị: thời gian máy
+92|416.4|chạy có tải (tiêu hao vật tư, điện năng, nhiên liệu trong thời gian sử dụng); thời gian
+92|432.5|máy chạy không tải (không tiêu hao vật tư).
+92|452.7|6. Quy trình cung cấp sản phẩm, dịch vụ công
+92|472.7|Quy trình cung cấp sản phẩm, dịch vụ công Xây dựng vườn cung cấp vật liệu
+92|488.7|giống “vườn giống gốc” cây lâm nghiệp, cây lâm sản; Xây dựng vườn lưu trữ giống
+92|504.8|các loại cây lâm nghiệp, cây bản địa, cây lâm sản quý thực hiện theo Nghị định số
+92|520.9|32/2019/NĐ-CP ngày 10/4/2019 của Chính phủ quy định giao nhiệm vụ, đặt hàng
+92|537.1|hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử dụng Ngân sách Nhà nước từ
+92|553.2|nguồn kinh phí chi thường xuyên. Cụ thể các bước triển khai thực hiện:
+92|573.2|Bước 1: Xây dựng vườn cung cấp vật liệu giống “vườn giống gốc” cây lâm
+92|589.3|nghiệp, cây lâm sản; Xây dựng vườn lưu trữ giống các loại cây lâm nghiệp, cây bản
+92|605.4|địa, cây lâm sản quý theo đúng quy trình kỹ thuật. (Triển khai thực hiện thiết kế,
+92|621.6|hướng dẫn kỹ thuật xây dựng vườn vật liệu)
+92|641.7|Bước 2: Tiến hành theo dõi, chăm sóc, cắt tỉa, tạo chồi, theo dõi đánh giá khả
+92|657.7|năng sinh trưởng, phát triển, tiềm năng, năng suất, chống chịu sâu bệnh của các loài
+92|673.8|giống cây trồng.
+92|694.0|Bước 3: Nghiệm thu công việc xây dựng được vườn cung cấp vật liệu giống
+92|710.1|“vườn giống gốc” cung ứng cho người dân trên địa bàn tỉnh. Bảo tồn được nguồn
+92|726.1|giống bản địa, quý hiếm cho địa phương, những giống cây trồng đang dần bị thoái
+92|742.2|hoá.
+92|762.6|7. Quy định từ viết tắt
+93|80.8|STT Nội dung viết tắt Viết tắt
+93|107.6|1 Tiêu chuẩn Việt Nam TCVN
+93|134.7|2 Khoa học công nghệ KHCN
+93|161.8|3 Bộ Nông nghiệp và Phát triển nông thôn BNNPTNT
+93|189.0|4 Tiêu chuẩn Việt Nam TCVN
+94|74.8|PHẦN II: ĐỊNH MỨC KINH TẾ KỸ THUẬT
+94|113.0|1. Xây dựng vườn cung cấp vật liệu giống “vườn giống gốc” cây lâm nghiệp, cây lâm sản
+94|135.2|1.1. Nhóm loài cây lâm nghiệp
+94|156.9|- Loài cây: Cây lâm nghiệp theo Tiêu chuẩn Quốc gia TCVN 8760-1:2017 và Thông tư 22/2021/TT-BNNPTNT ngày
+94|173.0|29/12/2021 của Bộ Nông nghiệp và PTNT
+94|194.1|- Diện tích tối thiểu: 1.000 m2;
+94|216.2|- Mật độ và khoảng cách trồng: 2.800 cây/1.000m2; khoảng cách trồng 50x70 cm.
+94|239.7|a. Định mức lao động
+94|263.2|Định mức tính
+94|271.3|STT Định mức lao động ĐVT
+94|278.3|cho 1.000 m2
+94|297.7|1 Nhân công
+94|328.7|1.1 Lao động có chuyên môn
+94|356.5|-
+94|364.5|Thiết kế, hướng dẫn kỹ thuật xây dựng vườn vật liệu Công 6
+94|396.2|- Kiểm tra, giám sát, theo dõi đánh giá, nghiệm thu công việc Công 5
+94|431.3|- Chỉ đạo trồng vườn vật liệu Công 5
+94|466.5|- Chỉ đạo chăm sóc Công 6
+94|505.4|- Cắt tỉa, tạo chồi hom (4 lần/năm) Công 12
+95|67.6|1.2 Lao động phổ thông
+95|102.1|- Đào rãnh, lên luống và cuốc hố công 72
+95|137.6|- Vận chuyển, bón phân và vôi bột công 39
+95|172.9|- Đảo phân, lấp hố công 28
+95|208.3|- Vận chuyển, rải cây, trồng cây công 19
+95|241.6|Tưới nước bằng máy tại vườn (2 ngày/lần/3 tháng đầu sau khi trồng và sau cắt tỉa
+95|256.6|- tạo chồi 2 ngày/lần/15 ngày; lượng tưới 3-5l/ M2) M2/công 2.250
+95|273.8|Công cụ: Máy nổ honda công suất 1,5 KW
+95|297.7|-
+95|302.3|Vận chuyển cây con và trồng dặm bầu dưới 0,5 kg (bầu 7x9 và bầu 7x12) tỷ
+95|313.7|công 2
+95|321.6|lệ trồng dặm 10%.
+95|346.2|-
+95|356.3|Xới cỏ, vun gốc công 12
+95|392.3|- Bón phân (bón thúc năm 2 và 3) công 4
+95|424.3|b. Định mức về máy móc, thiết bị chuyên dùng
+95|448.0|Định mức máy móc, thiết bị (giờ)
+95|456.0|STT Tên máy móc thiết bị chuyên dùng Thông số kỹ thuật cơ bản
+95|463.0|tính cho 1.000 m2
+95|481.6|San ủi thực bì, mặt bằng và cày 4 giờ
+95|489.6|1 Yêu cầu công việc
+95|497.6|toàn diện (0,5 ca máy)
+95|522.7|c. Định mức về vật tư
+96|65.6|Định mức vật tư tính cho 1.000 m2
+96|84.9|STT Tên vật tư Đơn vị tính Yêu cầu kỹ thuật
+96|89.6|Tỷ lệ (%) Tiêu hao
+96|97.1|Sử dụng
+96|104.6|thu hồi (%)
+96|129.9|I Nguyên vật liệu
+96|157.1|1 Phân bón các loại
+96|186.9|- Phân hữu cơ bón lót 2kg/cây kg Phù hợp Quy chuẩn 5.600 100
+96|216.9|- Phân NPK bón lót 300g/cây kg Phù hợp Tiêu chuẩn 840 100
+96|246.1|Phân NPK bón thúc năm 2,3
+96|254.1|- kg Phù hợp Tiêu chuẩn 1.680 100
+96|262.2|(600g/cây)
+96|290.8|Vôi bột bón lót (100 kg/1.000
+96|298.9|- kg Dạng bột 100 100
+96|305.8|m2)
+96|336.8|2 Cây giống
+96|370.4|Cây giống (bao gồm 10%
+96|378.5|- cây 3.100
+96|386.5|trồng dặm)
+96|431.2|Thuốc diệt mối, trừ sâu,
+96|439.0|II 15% nguyên vật liệu 100
+96|447.4|nấm bệnh
+97|58.6|1.2. Định mức trồng vườn giống cây hạt (Mật độ trồng 1.666 cây/ha, các mật độ khác căn cứ vào mật độ 1.666 cây/ha
+97|74.9|làm cơ sở)
+97|96.7|- Loài cây: Nhóm loài cây lâm sản ngoài gỗ thân gỗ lấy quả, lấy hạt theo Tiêu chuẩn Quốc gia TCVN 8760-2:2021
+97|119.0|a. Định mức về công lao động
+97|141.5|Định mức tính cho
+97|150.5|STT Định mức lao động ĐVT
+97|158.5|10.000 m2
+97|181.2|1 Nhân công trực tiếp
+97|207.7|* Lao động có chuyên môn
+97|230.4|-
+97|240.1|Khảo sát hiện trường Công 5
+97|276.0|- Thiết kế chi tiết Công 10
+97|308.3|- Chỉ đạo trồng rừng giống Công 10
+97|334.3|Chỉ đạo chăm sóc hàng năm (3 năm) và (chỉ áp dụng cho cây bản địa từ
+97|343.9|- Công/năm 6
+97|353.6|năm 4, năm 5)
+97|380.4|- Bài cây tỉa thưa (2 lần x 5 công/lần) năm 1, năm 2 Công 10
+97|414.1|- Tỉa thưa lần 1 năm thứ 3 Công 20
+97|447.7|- Tỉa thưa lần 2 năm thứ 5 Công 20
+97|481.5|- Nghiệm thu hàng năm Công/năm 2
+98|65.8|- Thu thập và xử lý số liệu Công/năm 10
+98|99.4|- Báo cáo kết quả hàng năm Công/năm 10
+98|131.6|* Lao động phổ thông
+98|155.9|-
+98|162.1|Phát dọn thực bì toàn diện thủ công Công 25,9
+98|184.6|-
+98|192.6|Cuốc hố thủ công kích thước (40x40x40 cm) Công 25,62
+98|216.9|-
+98|220.5|Vận chuyển và bón phân thuốc bảo vệ thực
+98|228.6|Công 26,87
+98|236.6|vật lượng bón >1-2 kg
+98|256.5|-
+98|263.2|Lấp hố kích thước 40*40*40 cm Công 8,16
+98|295.2|- Vận chuyển cây con và trồng bầu dưới 0,5kg Công 8,63
+98|324.1|Tưới nước bằng máy tại vườn (2 ngày/lần/3 tháng đầu sau khi trồng và
+98|342.3|- sau cắt tỉa tạo chồi 2 ngày/lần/15 ngày; lượng tưới 3-5l/ M2) m2/công 2.250
+98|362.7|Công cụ: Máy nổ honda công suất 1,5 KW
+98|382.5|-
+98|396.8|Vận chuyển cây con và trồng dặm bầu dưới 0,5kg (tỷ lệ trồng dặm 10%) Công 1,21
+98|427.7|- Công
+98|432.6|Phát chăm sóc thủ công năm thứ nhất, thứ 2 (lần 1) 15,8
+98|454.1|Công
+98|462.0|- Phát chăm sóc thủ công năm thứ nhất (lần 2), thứ 2 (lần 2, lần 3) 10,5
+98|486.5|Công
+98|493.9|Phát chăm sóc thủ công
+98|502.0|- 13
+98|510.0|năm thứ 3 lần 1
+99|59.0|Công
+99|72.5|- Phát chăm sóc thủ công năm thứ 3 (lần 2, lần 3) và năm thứ 4, năm thứ 5 12,5
+99|102.8|Công
+99|106.6|Xới vun gốc cây thân gỗ, đường kính ≤80 cm (xới vun gốc 2 lần/năm/2
+99|114.7|- 7,93
+99|122.7|năm đầu)
+99|143.2|Công
+99|148.1|Xới vun gốc cây thân gỗ (ɸ 80-100cm)
+99|156.2|- 11,26
+99|164.2|(Xới vun gốc 2 lần/năm (năm 3)
+99|185.7|Công
+99|194.4|Xới vun gốc cây thân gỗ (ɸ ≥100cm)
+99|202.4|- 17,36
+99|210.4|Xới vun gốc 2 lần/năm (năm 4, năm 5)
+99|235.6|Công/năm
+99|248.7|- Bón phân bón thúc năm 2,3 (lượng phân bón < 0,5kg/lần) 9,80
+99|294.6|Bảo vệ rừng (rừng trồng giai đoạn kiến thiết cơ bản; khoanh nuôi xúc tiến Công
+99|305.1|- 7,28
+99|313.2|tái sinh tự nhiên, nuôi dưỡng rừng, làm giàu rừng)
+99|354.5|b. Định mức về máy móc, thiết bị chuyên dùng
+99|383.1|Định mức máy móc, thiết bị tính cho
+99|390.6|STT Tên thiết bị Thông số kỹ thuật cơ bản
+99|397.0|10.000 m2
+99|424.3|12 giờ
+99|435.4|1 Làm đất cơ giới, cày rạch Yêu cầu công việc
+99|446.4|(1,5 ca máy)
+99|474.1|c. Định mức về vật tư
+99|500.2|Định mức vật tư
+99|510.6|STT Tên vật tư Đơn vị tính Yêu cầu kỹ thuật
+99|514.0|tính cho 10.000 m2
+100|60.3|Tỷ lệ (%) Tiêu hao
+100|70.7|Sử dụng
+100|76.3|thu hồi (%)
+100|97.6|I Nguyên vật liệu
+100|126.3|1 Phân bón
+100|155.3|- Phân hữu cơ bón lót 2kg/cây kg Phù hợp Quy chuẩn 3.332 0 100
+100|181.9|Phân vô cơ bón lót 300g/cây
+100|189.9|- kg Phù hợp Tiêu chuẩn 500 0 100
+100|198.0|(Urea, NPK, lân)
+100|230.1|Phân vô cơ bón thúc (Urea, NPK
+100|238.2|- kg Phù hợp Tiêu chuẩn 1.333 0 100
+100|246.2|hoặc lân) 4 năm x 200g/cây/nă,
+100|280.9|- Vôi bột bón lót kg Dạng bột 100 0 100
+100|313.1|2 Cây giống cây 1.833 0 100
+100|344.7|3 Cọc tre thiết kế cái 1.666 0 100
+100|369.5|Cọc bê tông đánh dấu giữa các
+100|377.5|4 cái 50 0 100
+100|385.5|lặp
+100|410.3|5 Sơn bài cây Hộp 3 0 100
+100|440.1|6 Thuốc chống mối kg 83,5 0 100
+100|470.3|1. Xây dựng vườn lưu trữ giống các loài thông, keo, bạch đàn, phi lao và một một số loài cây bản địa (Mật độ trồng:
+100|487.7|1.666 cây/ha; (khoảng cách 3x2 m)
+101|58.3|a. Các bước công việc chính: Khảo sát hiện trường, thiết kế và bố trí vườn lưu giữ giống; Xử lý thực bì, làm đất, bón phân
+101|75.7|và lấp hố; Vận chuyển, rải cây và trồng cây; Trồng dặm; Bảo vệ và chăm sóc năm thứ nhất, chăm sóc 3 năm đầu đối với cây mọc
+101|93.1|nhanh và chăm sóc 5 năm đối với cây bản địa.
+101|116.9|b. Định mức về công lao động
+101|146.7|Định mức tính cho
+101|154.1|STT Định mức lao động ĐVT
+101|161.6|10.000 m2
+101|185.8|Nhân công trực tiếp
+101|207.1|1.1 Lao động có trình độ
+101|229.5|- Khảo sát hiện trường, thiết kế và bố trí vườn lưu giữ giống Công 15
+101|252.2|- Chỉ đạo trồng Công 10
+101|274.8|- Chỉ đạo chăm sóc hàng năm Công/năm 6
+101|297.4|- Nghiệm thu hàng năm Công/năm 2
+101|320.0|- Thu thập và xử lý số liệu Công/năm 10
+101|342.6|1.2 Lao động phổ thông
+101|365.3|- Phát dọn thực bì toàn diện thủ công Công 25,9
+101|387.8|- Cuốc hố thủ công kích thước (40x40x40 cm) Công 25,62
+101|407.4|Vận chuyển và bón phân thuốc bảo vệ thực Công
+101|415.4|- 26,87
+101|423.5|vật lượng bón >1-2 kg
+101|443.2|- Lấp hố kích thước 40*40*40 cm Công 8,16
+101|469.1|- Vận chuyển cây con và trồng bầu dưới 0,5kg Công 8,63
+101|492.0|Tưới nước bằng máy tại vườn (2 ngày/lần/3 tháng đầu sau khi
+101|502.3|- M2/công 2.250
+101|511.3|trồng và sau cắt tỉa tạo chồi 2 ngày/lần/15 ngày; lượng tưới 3-
+102|66.4|Định mức tính cho
+102|73.9|STT Định mức lao động ĐVT
+102|81.3|10.000 m2
+102|105.7|Nhân công trực tiếp
+102|122.4|5l/ M2)
+102|142.9|Công cụ: Máy nổ honda công suất 1,5 KW
+102|162.8|Vận chuyển cây con và trồng dặm bầu dưới 0,5kg (tỷ lệ trồng
+102|170.8|- Công 1,21
+102|178.9|dặm 10%)
+102|198.4|- Phát chăm sóc thủ công năm thứ nhất, thứ 2 (lần 1) Công 15,8
+102|221.1|- Phát chăm sóc thủ công năm thứ nhất (lần 2), thứ 2 (lần 2, lần 3) Công 10,5
+102|240.7|Phát chăm sóc thủ công Công
+102|248.7|- 13
+102|256.8|năm thứ 3 lần 1
+102|273.3|Phát chăm sóc thủ công năm thứ 3 (lần 2, lần 3) và năm thứ 4, Công
+102|281.4|- 12,5
+102|289.4|năm thứ 5
+102|306.1|Xới vun gốc cây thân gỗ, đường kính<=0.8m (xới vun gốc 2 Công
+102|314.1|- 7,93
+102|322.2|lần/năm/2 năm đầu)
+102|338.7|Xới vun gốc cây thân gỗ (ɸ 80-100cm) Công
+102|346.8|- 11,26
+102|354.8|(Xới vun gốc 2 lần/năm (năm 3)
+102|371.5|Xới vun gốc cây thân gỗ (ɸ >=100cm) Công
+102|379.5|- 17,36
+102|387.6|Xới vun gốc 2 lần/năm (năm 4, năm 5)
+102|407.1|- Bón phân bón thúc năm 2,3 (lượng phân bón < 0,5kg/lần) Công/năm 9,79
+102|426.8|Bảo vệ rừng (rừng trồng giai đoạn kiến thiết cơ bản; khoanh nuôi
+102|434.9|- Công/năm 7,28
+102|442.9|xúc tiến tái sinh tự nhiên, nuôi dưỡng rừng, làm giàu rừng)
+102|487.9|b. Định mức về máy móc, thiết bị chuyên dùng
+102|515.3|STT Tên thiết bị Thông số kỹ thuật cơ bản Định mức máy móc, thiết bị tính cho 10.000 m2
+103|59.0|12 giờ
+103|70.0|1 Làm đất cơ giới, cày rạch Yêu cầu công việc
+103|75.1|(1,5 ca máy)
+103|97.9|c. Định mức về vật tư
+103|131.8|Định mức vật tư
+103|147.1|STT Tên vật tư Đơn vị tính Yêu cầu kỹ thuật
+103|155.5|Tỷ lệ (%) Tiêu hao
+103|162.9|Sử dụng
+103|170.3|thu hồi (%)
+103|191.8|1 Cây giống
+103|215.4|- Cây giống Cây 1.833 0 100
+103|233.4|2 Phân bón các loại
+103|251.1|- Phân hữu cơ bón lót (2kg/hố) Kg Phù hợp Quy chuẩn 3332 0 100
+103|269.1|Phân vô cơ bón lót (Urea, NPK,
+103|277.2|- Kg Phù hợp Tiêu chuẩn 500 0 100
+103|285.2|lân)(300g/hố)
+103|306.9|Phân vô cơ bón thúc 2 năm (200g
+103|315.0|- Kg Phù hợp Tiêu chuẩn 667 0 100
+103|323.0|/cây /năm x 2 năm)
+103|346.1|- Cọc tre thiết kế Cái 1.666 0 100
+103|369.9|- Thuốc chống mối Kg Dạng bột 83,5 0 100
+104|58.6|Phụ lục số 06: ĐỊNH MỨC KINH TẾ - KỸ THUẬT
+104|74.8|Tên sản phẩm, dịch vụ: Tuần tra bảo vệ rừng phòng hộ; phát triển rừng
+104|96.7|(Kèm theo Quyết định số: 144/2025/QĐ-UBND ngày 31/12/2025 của UBND tỉnh Phú
+104|112.7|Thọ)
+104|163.1|Phần I: QUY ĐỊNH CHUNG
+104|191.2|1. Phạm vi điều chỉnh
+104|213.1|Định mức kinh tế - kỹ thuật (sau đây viết tắt là ĐMKTKT) này được áp dụng
+104|230.3|thực hiện cho các công việc sau: Hoạt động tuần tra bảo vệ rừng phòng hộ, phát triển
+104|247.7|rừng.
+104|271.5|2. Đối tượng áp dụng
+104|293.2|- Sở Nông nghiệp & Môi trường, UBND các xã, phường trực thuộc tỉnh; cơ
+104|310.6|quan quản lý trực thuộc được ủy quyền giao nhiệm vụ, đặt hàng hoặc đấu thầu (gọi
+104|328.0|tắt là cơ quan đặt hàng).
+104|351.3|- Đơn vị sự nghiệp công lập do cơ quan có thẩm quyền của Nhà nước thành lập
+104|368.7|theo quy định của pháp luật, có tư cách pháp nhân, cung cấp dịch vụ công sử dụng
+104|386.1|ngân sách nhà nước.
+104|409.9|3. Căn cứ xây dựng định mức kinh tế - kỹ thuật
+104|431.6|Nghị định số 32/2019/NĐ-CP ngày 10/4/2019 của Chính phủ quy định giao
+104|449.0|nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử dụng Ngân
+104|466.3|sách Nhà nước từ nguồn kinh phí chi thường xuyên;
+104|489.7|Nghị định số 60/2021/NĐ-CP ngày 10/4/2021 của Chính phủ quy định cơ chế
+104|507.1|tự chủ tài chính của đơn vị sự nghiệp công lập;
+104|530.5|Nghị định số 111/2025/NĐ-CP ngày 22/5/2025 của Chính phủ sửa đổi, bổ sung
+104|547.9|một số điều của Nghị định số 60/2021/NĐ-CP ngày 26/6/2021 của Chính phủ quy
+104|565.2|định cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập;
+104|588.6|- Thông tư số 06/2021/TT-BNNPTNT ngày 15/7/2021 của Bộ trưởng Bộ Nông
+104|606.0|nghiệp và PTNT Quy định về xây dựng, ban hành định mức kinh tế - kỹ thuật sản
+104|623.4|phẩm, dịch vụ công do Bộ Nông nghiệp và PTNT quản lý;
+104|646.7|- Thông tư số 21/2023/TT-BNNPTNT ngày 15/12/2023 của Bộ trưởng Bộ
+104|664.1|Nông nghiệp và PTNT Quy định một số định mức kinh tế - kỹ thuật về lâm nghiệp;
+104|687.5|- Thông tư số 08/2017/TT-BNNPTNT ngày 28/3/2021 của Bộ trưởng Bộ Nông
+104|704.9|nghiệp và PTNT Quy định về tập huấn chuyên môn, nghiệp vụ và trang phục đối với
+104|722.3|lực lượng bảo vệ rừng chuyên trách của chủ rừng;
+105|58.2|- Quyết định số 38/2005/QĐ-BNN ngày 06/7/2005 của Bộ nông nghiệp &
+105|75.7|PTNT về việc ban hành định mức kinh tế kỹ thuật khoanh nuôi xúc tiến tái sinh rừng
+105|93.1|và bảo vệ rừng;
+105|116.5|- Quyết định số 1485/QĐ-UBND ngày 22/10/2025 ban hành danh mục dịch vụ
+105|133.9|sự nghiệp công sử dụng ngân sách nhà nước lĩnh vực Nông nghiệp và Môi trường
+105|151.1|trên địa bàn tỉnh Phú Thọ.
+105|174.9|4. Phương pháp xây dựng định mức kinh tế - kỹ thuật
+105|196.6|- Phương pháp thống kê: Đây là phương pháp xây dựng định mức dựa vào các
+105|214.0|tài liệu thu thập về hao phí thời gian (sản lượng) thực tế để hoàn thành công việc theo
+105|231.4|từng thời điểm, công đoạn khác nhau. Thời gian (sản lượng) quy định trong mức
+105|248.8|thường lấy bằng giá trị trung bình.
+105|272.1|- Phương pháp phân tích khảo sát: Đây là phương pháp xây dựng định mức dựa
+105|289.5|vào các tài liệu thu thập được trong khảo sát hoặc qua phiếu điều tra.
+105|312.9|- Phương pháp tiêu chuẩn: Căn cứ các tiêu chuẩn, quy định đã ban hành để xác
+105|330.3|định mức tiêu hao đối với từng nội dung chi tiết, trên cơ sở đó tính toán xây dựng
+105|347.7|định mức kinh tế - kỹ thuật.
+105|371.0|- Phương pháp phân tích thực nghiệm: Trên cơ sở triển khai khảo sát, thực
+105|388.4|nghiệm theo từng quy trình, nội dung chi tiết để phân tích, tính toán từng yếu tố cấu
+105|405.8|thành định mức.
+105|429.6|5. Định mức kinh tế kỹ thuật thành phần
+105|451.3|Định mức kinh tế kỹ thuật gồm các định mức thành phần sau: Định mức công
+105|468.7|lao động; Định mức vật tư, dụng cụ lao động; Định mức năng lượng, nhiên liệu.
+105|492.5|5.1. Định mức lao động
+105|514.1|Định mức lao động là mức tiêu hao lao động sống cần thiết của người lao động
+105|531.5|theo chuyên môn, nghiệp vụ để hoàn thành một dịch vụ sự nghiệp công gồm có: Lao
+105|548.9|động trực tiếp và lao động gián tiếp.
+105|572.7|5.2. Định mức vật tư, dụng cụ lao động
+105|594.3|Định mức vật tư, dụng cụ lao động là mức tiêu hao từng loại vật tư, dụng cụ
+105|611.8|lao động cần thiết để hoàn thành một dịch vụ sự nghiệp công đạt các yêu cầu theo
+105|629.2|quy định (thực hiện từng bước công việc).
+105|652.5|- Định mức sử dụng: Là lượng vật tư, dụng cụ lao động cần thiết sử dụng để
+105|669.9|thực hiện và hoàn thành một sản phẩm.
+105|693.3|- Định mức thu hồi: là mức độ thu hồi được của vật tư dụng cụ lao động sau
+105|710.7|khi sử dụng để hoàn thành một sản phẩm; tỷ lệ thu hồi được hiểu bằng phần trăm.
+105|734.0|- Định mức tiêu hao: Là lượng vật tư hóa chất tiêu hao sau khi thực hiện và hoàn
+105|750.2|thành một sản phẩm.
+106|58.4|+ Xác định chủng loại vật tư;
+106|80.6|+ Xác định số lượng/khối lượng theo từng loại vật tư;
+106|102.7|+ Xác định yêu cầu kỹ thuật cơ bản của vật tư.
+106|125.1|5.3. Định mức năng lượng, nhiên liệu
+106|146.7|Định mức năng lượng, nhiên liệu là mức tiêu hao năng lượng, nhiên liệu cần
+106|164.1|thiết để hoàn thành một dịch vụ sự nghiệp công đạt các yêu cầu theo quy định (thực
+106|181.5|hiện từng bước công việc)
+106|204.9|- Xác định mức tiêu hao xăng dầu.
+106|227.3|6. Quy trình cung cấp sản phẩm, dịch vụ công
+106|249.2|Công tác tuần tra bảo vệ rừng là một biện pháp phòng chống cháy rừng tích
+106|265.3|cực, chủ động thực hiện theo các bước sau:
+106|287.4|Bước 1. Chuẩn bị tuần tra: Xây dựng các tuyến tuần tra, lịch trình tuần tra, các
+106|303.4|thông tin số liệu bản đồ cần thiết, sổ tuần tra rừng.
+106|325.5|Bước 2. Tổ chức tuần tra bảo vệ rừng
+106|347.7|- Tuần tra bảo vệ rừng theo tuyến tuần tra và lịch trình tuần tra. Quá trình tuần
+106|363.8|tra bảo vệ rừng cần được ghi chép vào sổ tuần tra rừng.
+106|385.9|- Các vụ việc phá rừng, khai thác rừng, lấn chiếm rừng trên tuyến và điểm tuần
+106|402.0|tra: cần được lập biên bản, ghi âm ghi hình cụ thể.
+106|424.0|- Các vụ viện săn, bắt, bẫy động vật rừng, gỡ bẫy động vật rừng trên tuyến,
+106|440.1|điểm tuần tra: cần được lập biên bản sự việc, ghi âm, hình nhân sự sự việc tại hiện
+106|456.2|trường nếu có thể.
+106|478.4|Bước 3. Xây dựng Báo cáo kết quả tuần tra
+106|500.5|Toàn bộ quá trình tuần tra bảo vệ rừng của các tổ tuần tra được tổng hợp lại
+106|516.6|thành báo cáo kết quả tuần tra.
+107|64.5|Phần II: ĐỊNH MỨC KINH TẾ - KỸ THUẬT
+107|101.5|1. Định mức lao động tuần tra bảo vệ rừng phòng hộ
+107|155.6|STT Định mức lao động Định mức (công nhóm)
+107|180.6|(1) (2) (3)
+107|200.6|I Lao động trực tiếp 7,28 công/ha/năm
+107|223.2|Chuẩn bị tuần tra: Thu thập thông tin tài liệu, bản đồ, hồ sơ (Yêu cầu trình độ đại học trở
+107|231.6|1
+107|239.2|lên, được đào tạo chuyên môn phù hợp, có kinh nghiệm làm việc ít nhất 03 năm
+107|261.9|Tổ chức tuần tra bảo vệ rừng (Công nhân Nhóm I, mục 1, phụ lục Thông tư 17/2019/TT-
+107|270.3|2
+107|278.0|BLĐTBXH hoặc lao động phổ thông
+107|309.6|Kiểm tra, phát hiện việc phá rừng, khai thác rừng, lấn chiếm đất rừng trên tuyến và điểm
+107|325.7|tuần tra; ngăn chặn, yêu cầu tạm dừng hành vi vi phạm, ghi âm, ghi hình để ghi nhận sự việc
+107|341.7|2.1 tại hiện trường, lập biên bản và thông tin kịp thời đến người có thẩm quyền để chỉ đạo xử lý.
+107|357.8|Xác định các địa điểm bị phá rừng, khai thác rừng, lấn chiếm đất rừng; xác định các nguyên
+107|373.9|nhân phá rừng, khai thác rừng, lấn chiếm đất rừng, mất rừng.
+107|411.5|Kiểm tra, phát hiện, ngăn chặn việc săn, bắt, bẫy động vật rừng, gỡ bẫy bắt động vật rừng
+107|427.5|2.2 trên tuyến, điểm tuần tra rừng; ghi âm, ghi hình để ghi nhận sự việc tại hiện trường, lập biên
+107|443.7|bản và thông tin kịp thời đến người có thẩm quyền đề chỉ đạo xử lý;
+107|469.2|Báo cáo kết quả tuần tra: Yêu cầu trình độ đại học trở lên, được đào tạo chuyên môn phù
+107|477.3|3
+107|485.3|hợp, có kinh nghiệm làm việc ít nhất 03 năm
+107|505.2|II Định mức lao động gián tiếp (Chỉ đạo chung, xây dựng kế hoạch, hướng tuyến, kiểm tra,
+108|68.6|STT Định mức lao động Định mức (công nhóm)
+108|93.5|(1) (2) (3)
+108|110.6|nghiệm thu; yêu cầu đại học trở lên
+108|143.2|1 Xây dựng các tuyến tuần tra bảo vệ rừng
+108|170.6|10% công lao động trực
+108|178.6|2 Xây dựng lịch trình tuần tra bảo vệ rừng
+108|186.7|tiếp
+108|214.0|3 Lao động quản lý, giám sát, chỉ đạo kỹ thuật, nghiệm thu
+108|258.4|* Cách tính tổng công lao động tuần tra bảo vệ rừng
+108|280.3|Công thức tính tổng công lao động tuần tra bảo vệ rừng trong điều kiện hỗn hợp theo cự ly đi làm và loại rừng được tính
+108|296.4|như sau:
+108|390.1|Trong đó:
+108|412.2|- TCLĐ: Tổng công lao động, đơn vị tính là công/năm.
+108|434.3|- S: Là diện tích rừng tuần tra bảo vệ của chủ rừng (ha).
+108|456.5|- Si: Là diện tích rừng tuần tra bảo vệ tương ứng với hệ số cự ly di chuyển Ki.
+108|478.6|- Ki: Là hệ số cự ly di chuyển, được tính theo cự ly di chuyển:
+108|500.6|+ Hệ số cự ly di chuyển Ki = 1,0: cự ly di chuyển dưới 20 km.
+108|522.7|+ Hệ số cự ly di chuyển Ki = 1,05: cự ly di chuyển từ 20 km trở lên.
+109|58.4|- Sj: Là diện tích rừng tuần tra bảo vệ tương ứng với hệ số loại rừng Kj:
+109|80.6|- Kj: Là hệ số loại rừng, được tính theo loại rừng:
+109|102.7|+ Hệ số Kj = 1: Rừng trồng.
+109|124.7|+ Hệ số Kj = 1,05: Rừng tự nhiên.
+109|146.8|* Thời gian thực hiện: Thực hiện từ 01/01 đến 31/12 hằng năm
+109|174.9|2. Định mức vật tư, dụng cụ lao động (Không quá 5% chi phí nhân công)
+109|199.2|Định mức vật tư
+109|216.1|STT Tên vật tư Đơn vị tính Yêu cầu kỹ thuật Tỷ lệ (%)
+109|225.2|Sử dụng Tiêu hao
+109|233.7|thu hồi
+109|251.1|(1) (2) (3) (4) (5) (6) (7)
+109|268.5|1 Quần áo mùa hè Bộ Chất liệu cotton 2 100
+109|288.8|2 Quần áo thu đông Bộ Chất liệu cotton 1 50 50
+109|310.9|3 Áo bông Bộ Có 3 lớp, ở giữa có lớp bông dày 1 67 33
+109|330.2|4 Thắt lưng Chiếc Da nhựa polime 1 50 50
+109|348.3|5 Giày da Đôi Chất liệu bằng da 1 50 50
+109|366.5|6 Giày đi rừng Đôi Giày vải cao cổ xanh, đế cao su 2 100
+109|390.7|7 Mũ mềm Chiếc Mũ tai bèo vành rộng 1 50 50
+109|416.0|Mũ Cối:
+109|432.1|8 Mũ cứng bảo hộ Chiếc - Bọc vải, quai da 1 100
+109|448.2|- Chịu lực Chịu va đập tốt
+109|469.1|Chất liệu Cotton
+109|472.2|9 Bít tất Đôi 2 100
+109|495.0|10 Áo mưa Bộ Chất liệu Vải Dù, không thấm nước 1 50 50
+109|517.6|11 Bản đồ giấy Tờ in trên giấy A0 1 100
+110|60.5|Định mức vật tư
+110|77.5|STT Tên vật tư Đơn vị tính Yêu cầu kỹ thuật Tỷ lệ (%)
+110|86.6|Sử dụng Tiêu hao
+110|95.1|thu hồi
+110|113.9|12 Sơn Bình Bình sơn dạng xịt cầm tay 1 100
+110|136.5|13 Sổ ghi chép Cuốn Khổ giấy A5 1 100
+110|160.1|14 Dao phát Chiếc Chất liệu thép, cán gỗ hoặc ống thép 1 100
+110|183.8|15 Đèn pin Chiếc Đèn pin led 1 100
+110|206.4|16 Dây thừng Cuộn Dây dù, sợi, nilon 1 100
+110|229.0|17 Ba lô Chiếc Chất liệu: Vải bố màu xanh 1 100
+110|254.6|- Chi phí vật tư không quá 5% nhân công (Thông tư số 21/2023/ TT-BNNPTNT, Khoản 3, Điều 10) Trang phục của lực
+110|270.7|lượng bảo vệ rừng theo Thông tư số 08/2017/TT-BNNPTNT.
+110|293.0|3. Định mức năng lượng nhiên liệu
+110|327.6|STT Hạng mục công việc Đơn vị tính Định mức
+110|366.9|1 Nhiên liệu đi lại (xăng xe máy, mô tô đi từ nơi làm việc đến cửa rừng) lít/km 0,03

@@ -1,0 +1,61 @@
+1|61.3|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|75.4|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|100.3|Số: 133/2025/QĐ-UBND Phú Thọ, ngày 19 tháng 12 năm 2025
+1|136.5|QUYẾT ĐỊNH
+1|152.6|Phân cấp cho Chủ tịch Ủy ban nhân dân cấp xã phê duyệt hỗ trợ liên kết
+1|168.8|sản xuất và tiêu thụ sản phẩm nông nghiệp trên địa bàn tỉnh Phú Thọ
+1|206.7|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|228.8|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15
+1|244.9|được sửa đổi, bổ sung bởi Luật số 87/2025/QH15;
+1|267.0|Căn cứ Nghị định số 98/2018/NĐ-CP ngày 05 tháng 7 năm 2018 của
+1|283.0|Chính phủ về chính sách khuyến khích phát triển hợp tác, liên kết trong sản xuất
+1|299.2|và tiêu thụ sản phẩm nông nghiệp;
+1|321.3|Căn cứ Nghị định số 131/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của
+1|337.4|Chính phủ về quy định phân định thẩm quyền của chính quyền địa phương 02
+1|353.5|cấp trong lĩnh vực quản lý nhà nước của Bộ Nông nghiệp và Môi trường;
+1|375.6|Căn cứ Nghị quyết số 44/2025/NQ-HĐND ngày 25 tháng 11 năm 2025 của
+1|391.6|Hội đồng nhân dân tỉnh Phú Thọ quy định chính sách hỗ trợ liên kết sản xuất và
+1|407.8|tiêu thụ sản phẩm nông nghiệp trên địa bàn tỉnh Phú Thọ;
+1|429.9|Theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường tại Tờ trình số
+1|446.0|1000/TTr-SNNMT ngày 12 tháng 12 năm 2025;
+1|468.1|Ủy ban nhân dân ban hành Quyết định phân cấp cho Chủ tịch Ủy ban
+1|484.2|nhân dân cấp xã phê duyệt hỗ trợ liên kết sản xuất và tiêu thụ sản phẩm nông
+1|500.3|nghiệp trên địa bàn tỉnh Phú Thọ.
+1|528.6|Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng
+1|550.5|1. Phạm vi điều chỉnh
+1|572.6|Quyết định này phân cấp cho Chủ tịch Ủy ban nhân dân cấp xã phê duyệt
+1|588.7|hỗ trợ liên kết sản xuất và tiêu thụ sản phẩm nông nghiệp trên địa bàn tỉnh Phú
+1|604.8|Thọ theo quy định tại Khoản 3 Điều 17 Nghị định số 98/2018/NĐ-CP ngày 05
+1|620.9|tháng 7 năm 2018 của Chính phủ về chính sách khuyến khích phát triển hợp tác,
+1|637.0|liên kết trong sản xuất và tiêu thụ sản phẩm nông nghiệp; Điều 40 Nghị định số
+1|653.2|131/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của Chính phủ quy định phân định
+1|669.3|thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước
+1|685.3|của Bộ Nông nghiệp và Môi trường.
+1|707.4|2. Đối tượng áp dụng
+1|729.5|a) Chủ tịch Ủy ban nhân dân các xã, phường trên địa bàn tỉnh Phú Thọ.
+1|751.6|b) Các cơ quan, đơn vị, tổ chức, cá nhân có liên quan đến chính sách hỗ
+1|767.6|trợ liên kết sản xuất và tiêu thụ sản phẩm nông nghiệp trên địa bàn tỉnh Phú Thọ.
+2|63.5|Điều 2. Phân cấp phê duyệt hỗ trợ liên kết
+2|85.4|Chủ tịch Ủy ban nhân dân cấp xã phê duyệt hỗ trợ liên kết sản xuất và tiêu
+2|101.6|thụ sản phẩm nông nghiệp đối với dự án liên kết hoặc kế hoạch đề nghị hỗ trợ
+2|117.7|liên kết sản xuất và tiêu thụ sản phẩm nông nghiệp có phạm vi thực hiện liên kết
+2|133.7|trên địa bàn quản lý.
+2|156.1|Điều 3. Trách nhiệm của Chủ tịch Ủy ban nhân dân cấp xã
+2|177.9|1. Tổ chức thực hiện nội dung được phân cấp quy định tại Điều 2 Quyết
+2|194.0|định này; chịu trách nhiệm trước pháp luật và Ủy ban nhân dân tỉnh về quyết định
+2|210.2|phê duyệt các dự án liên kết, kế hoạch đề nghị hỗ trợ liên kết.
+2|232.3|2. Kiểm tra, đánh giá việc thực hiện nhiệm vụ được phân cấp, định kỳ gửi
+2|248.3|báo cáo kết quả thực hiện về Sở Nông nghiệp và Môi trường trước ngày 20/12
+2|264.4|hàng năm.
+2|286.8|Điều 4. Hiệu lực thi hành
+2|308.6|1. Quyết định này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026.
+2|330.7|2. Bãi bỏ Quyết định số 29/2020/QĐ-UBND ngày 06 tháng 7 năm 2020 của
+2|346.9|Ủy ban nhân dân tỉnh Vĩnh Phúc ban hành quy định thực hiện chính sách hỗ trợ
+2|363.0|liên kết sản xuất và tiêu thụ sản phẩm nông nghiệp trên địa bàn tỉnh Vĩnh Phúc.
+2|385.0|3. Chánh Văn phòng Uỷ ban nhân dân tỉnh; Giám đốc các Sở: Nông nghiệp
+2|401.1|và Môi trường, Tài chính; Chủ tịch Uỷ ban nhân dân các xã, phường và các cơ quan,
+2|417.2|đơn vị, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.
+2|447.9|TM. ỦY BAN NHÂN DÂN
+2|462.8|KT. CHỦ TỊCH
+2|477.8|PHÓ CHỦ TỊCH
+2|518.5|Đinh Công Sứ

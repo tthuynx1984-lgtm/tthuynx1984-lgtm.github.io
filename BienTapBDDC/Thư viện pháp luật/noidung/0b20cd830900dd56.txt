@@ -1,0 +1,209 @@
+1|32.1|Phụ lục số 47
+1|47.0|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ VẠN XUÂN
+1|62.5|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|76.3|ĐVT: 1.000 đồng/m²
+1|95.4|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|103.1|STT Tên đường, phố
+1|110.9|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|124.7|Nhà bà Luận, ông Sơn (ngã
+1|131.0|1 Giáp xã Tam Nông 13.000 7.200 5.200 5.200 2.900 2.100 3.900 2.200 1.600
+1|137.4|tư Cổ Tiết)
+1|150.2|Giáp nhà bà Luận, ông Sơn Nút giao nhau đường 32 và
+1|156.4|2 10.000 5.500 4.000 4.000 2.200 1.600 3.000 1.700 1.200
+1|162.9|(ngã tư Cổ Tiết) liên vùng mới
+1|175.6|Nút giao nhau đường 32 và
+1|181.8|3 Giáp xã Thọ Văn 10.000 5.500 4.000 4.000 2.200 1.600 3.000 1.700 1.200
+1|188.3|liên vùng mới
+1|200.9|4 Cầu Phong Châu Bưu điện (bên phải đường) 13.000 7.200 5.200 5.200 2.900 2.100 3.900 2.200 1.600
+1|213.8|Đường rẽ xuống nhà bà
+1|219.7|Quốc lộ 32
+1|226.4|5 Cầu Phong Châu Phong Đáp (khu 23 Vạn 13.000 7.200 5.200 5.200 2.900 2.100 3.900 2.200 1.600
+1|239.2|Xuân)
+1|251.9|Đường rẽ vào trụ sở Quân
+1|258.2|6 Nhà ông Trường Vân 10.000 5.500 4.000 4.250 2.200 1.600 3.200 1.700 1.200
+1|264.7|sự xã Vạn Xuân
+1|277.4|Đường rẽ vào trụ sở Quân Đường rẽ vào nhà văn hóa
+1|283.6|7 7.000 3.900 2.800 3.500 1.900 1.400 2.600 1.400 1.000
+1|290.1|sự xã Vạn Xuân khu 6, xã Lam Sơn cũ
+1|302.8|Đường rẽ vào nhà văn hóa
+1|309.1|8 Cầu Tứ Mỹ 4.800 2.600 1.900 2.000 1.100 800 1.500 830 600
+1|315.6|khu 6, xã Lam Sơn cũ
+1|328.3|Đường rẽ ra trạm điện 110
+1|334.5|9 Ngã tư Cổ Tiết 12.000 6.600 4.800 4.800 2.600 1.900 3.600 2.000 1.400
+1|341.0|(khu Sủng)
+1|353.7|Đường rẽ ra trạm điện 110
+1|360.0|10 Đầu đê rẽ ra Sông Hồng 6.000 3.300 2.400 2.400 1.300 960 1.800 1.000 700
+1|366.4|(khu Sủng)
+1|379.0|11 Đầu đê rẽ ra Sông Hồng Giáp xã Hiền Quan 4.000 2.200 1.600 1.600 900 600 1.200 700 500
+1|396.0|Điểm tiếp giáp QL 32 (ngã
+1|402.3|Đường rẽ đi khu 2 xã Tam
+1|408.6|12 tư giao đường liên vùng 4.000 2.200 1.600 1.600 900 600 1.200 700 500
+1|415.1|Nông
+1|421.4|mới)
+1|438.4|Tỉnh lộ 315
+1|443.6|Nghĩa trang liệt sỹ xã Tam
+1|449.9|13 2 điểm tiếp giáp QL 32 7.500 4.100 3.000 3.000 1.700 1.200 2.300 1.200 900
+1|456.4|Nông
+1|474.5|Đường rẽ vào cổng phụ
+1|480.7|14 Đập Trổ Lội 4.000 2.200 1.600 1.600 900 600 1.200 700 500
+1|487.2|trường Mỹ Văn (Hà Cửu)
+1|505.6|Đường rẽ vào cổng phụ Hết Sân vận động xã Quang
+1|511.9|15 7.000 3.900 2.800 2.800 1.500 1.100 2.100 1.200 800
+1|518.3|trường Mỹ Văn (Hà Cửu) Húc cũ
+1|536.8|Đoạn nối ĐT 315 (cầu Cây
+1|543.0|16 Tiếp giáp đường 315C 1.200 700 500 500 300 200 400 200 100
+1|549.5|Me)
+1|571.9|242 Bảng giá đất xã Vạn Xuân
+2|31.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|39.4|STT Tên đường, phố
+2|47.2|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|61.0|Địa giới hành chính xã Vạn
+2|67.3|Sân vận động xã Quang Húc
+2|73.6|17 Xuân - xã Thọ Văn (nhà 5.000 2.800 2.000 2.000 1.100 800 1.500 800 600
+2|80.1|cũ
+2|86.4|máy gạch sông Vàng)
+2|99.2|Đường tỉnh 315, cổng ông
+2|111.3|18 Tỉnh lộ 315 Quang - khu 20, xã Vạn Giáp xã Tam Nông 2.000 1.100 800 800 400 300 600 300 200
+2|124.6|Xuân cũ
+2|137.3|Đường rẽ đi UBND xã
+2|143.7|Điểm tiếp giáp Quốc lộ 32
+2|149.9|19 Quang Húc cũ (đường tỉnh 3.000 1.700 1.200 1.200 700 500 900 500 400
+2|156.4|(đường Tránh lũ)
+2|162.8|315C)
+2|175.5|Điểm văn hóa xã Quang
+2|181.8|Ranh giới 2 xã Hiền Quan -
+2|188.1|20 Húc (ông Hoàn, khu 6, xã 2.500 1.400 1.000 1.000 600 400 800 400 300
+2|194.6|Vạn Xuân (Lam Sơn cũ)
+2|200.5|Huyện lộ 72 Quang Húc cũ)
+2|213.7|Ngã ba nhà ông Đào Vĩnh,
+2|219.9|21 Hết cầu Quang Húc 2.500 1.400 1.000 1.000 600 400 800 400 300
+2|226.4|khu 4, xã Quang Húc cũ
+2|239.1|Giáp địa giới xã Đồng
+2|245.3|22 Đầu cầu Quang Húc (khu B) 2.500 1.400 1.000 1.000 600 400 800 400 300
+2|251.8|Lương cũ
+2|264.5|Nhà ông Hùng Tính khu 3 Địa giới hành chính xã Vạn
+2|270.8|23 1.500 800 600 600 300 200 500 300 200
+2|277.3|xã Quang Húc cũ Xuân-xã Thọ Văn (khu B)
+2|283.1|Huyện lộ 74
+2|290.0|Trường Mầm Non khu B
+2|296.2|24 Hết nhà ông Mỹ Đa 1.200 660 480 480 260 190 360 200 140
+2|302.7|qua nhà Ngữ Hướng
+2|315.4|Giáp địa giới Thọ Văn (Tề
+2|321.7|25 Hết nhà ông Mỹ Đa 1.100 610 440 440 240 180 330 180 130
+2|328.2|Lễ cũ)
+2|340.9|Đường huyện số 73 Giáp đường tỉnh 315 (Km Hết địa giới xã Vạn Xuân,
+2|347.1|26 4.000 2.200 1.600 1.600 880 640 1.200 660 480
+2|353.6|(Vạn Xuân - Bắc Sơn) 2+300) giáp xã Hiền Quan
+2|366.3|Hết địa phận xã Đồng
+2|372.6|27 Nút giao ĐT315 và ĐT315C 3.000 1.650 1.200 1.200 660 480 900 500 360
+2|379.0|Lương
+2|384.9|Đường liên vùng
+2|391.8|Nút giao 32C với đường liên
+2|398.0|28 Đường rẽ khu 2 Hương Nộn 4.000 2.200 1.600 1.600 880 640 1.200 660 480
+2|404.5|vùng
+2|423.6|Địa giới hành chính Tam Cầu Ngọc Tháp (đoạn thuộc
+2|429.8|29 Đường Hồ Chí Minh 5.000 2.750 2.000 2.000 1.100 800 1.500 900 600
+2|436.3|Nông - Vạn Xuân địa phận xã Vạn Xuân cũ)
+2|462.2|Đất hai bên đường giao thông nông thôn Vạn Xuân - Thọ
+2|469.0|30 4.000 2.200 1.600 1.600 880 640 1.200 660 480
+2|475.0|Văn (đoạn thuộc địa giới hành chính xã Vạn Xuân)
+2|498.5|Đất ở Trung tâm xã, chợ, khu vực (có đường giao thông)
+2|503.5|31 Đất ở các vị trí khác 3.000 1.650 1.200 1.200 660 480 900 500 360
+2|511.2|cách về hai phía 150 m
+2|533.4|Các tuyến đường trong Khu tái định cư cụm công nghiệp
+2|540.3|32 2.500 1.380 1.000 1.250 550 400 1.000 410 300
+2|546.1|Tam Nông
+2|571.9|243 Bảng giá đất xã Vạn Xuân
+3|31.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|39.4|STT Tên đường, phố
+3|47.2|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|63.3|Đất giao thông nối Đoạn từ QL32 đi ĐT316 kết nối khu
+3|76.0|33 công nghiệp Tam Nông với khu công nghiệp Trung Hà 5.300 2.900 2.110 2.200 1.210 880 1.760 970 700
+3|88.7|(đường nối 2 khu công nghiệp)
+3|104.7|34 Cầu Phong Châu Điểm tiếp giáp QL 32 13.000 7.150 5.200 5.200 2.860 2.080 3.900 2.150 1.560
+3|117.5|Nhánh rẽ từ Cầu Phong Trạm than địa giới xã Vạn
+3|123.8|35 3.000 1.650 1.200 1.250 688 500 1.000 550 400
+3|130.2|Châu Xuân - Tam Nông
+3|142.5|36 Đường giao thông trục chính nội xã 790 440 320 530 290 210 400 220 160
+3|155.7|Tiếp giáp QL32 (nhà ông Tiếp giáp QL32 (nhà ông
+3|161.9|37 3.000 1.650 1.200 1.250 688 500 1.000 550 400
+3|168.4|Trương Phương) Nguyên Xuân)
+3|181.1|Nhà Nguyễn Thị Hoa (số tờ
+3|187.4|38 Đất ở các vị trí khác Giáp xã Thọ Văn 2.000 1.100 800 800 440 320 600 330 240
+3|193.9|22, số thửa 228)
+3|206.6|Nhà Lê Anh Xuyến khu 3
+3|212.8|39 NVH khu 1 2.000 1.100 800 800 440 320 600 330 240
+3|219.3|(số tờ 68, số thửa 13)
+3|232.0|Nhà ông Thành khu 6 (số tờ Nhà ông Mai Phương Viên
+3|238.3|40 2.000 1.100 800 800 440 320 600 330 240
+3|244.7|16, số thửa 230) (số thửa 78, số tờ 7)
+3|257.5|Giáp ranh giới khu đô thị
+3|263.7|41 Điểm tiếp giáp ĐT 315C 3.000 1.650 1.200 1.200 660 480 900 500 360
+3|270.2|Quang Húc
+3|282.9|Đường rẽ đi Đảng ủy xã
+3|295.5|Quốc lộ 32 nhà ông Vũ Hữu Vạn Xuân (Hết thửa đất số
+3|301.9|42 4.000 2.200 1.600 1.600 880 640 1.200 660 480
+3|308.2|Quân khu 21 32 tờ bản đồ 99, nhà ông
+3|321.1|Nguyễn Đình Kiệm khu 18
+3|338.0|Đất ở hai bên đường
+3|350.6|43 thôn xóm có đường bê 560 310 220 450 250 180 340 190 130
+3|363.4|tông rộng 3,0 m trở lên
+3|384.8|Đất ở hai bên đường
+3|397.4|44 thôn xóm có đường bê 480 260 190 384 210 150 290 160 120
+3|410.3|tông nhỏ hơn 3,0 m
+3|435.0|Đất ở hai bên đường
+3|447.7|45 giao thông trục chính 480 260 190 384 210 150 290 160 120
+3|460.4|nội xã
+3|485.0|Khu đấu giá, khu tái
+3|491.3|*
+3|497.8|định cư
+3|519.6|Khu đấu giá quyền sử
+3|532.2|46 dụng đất tại khu 10, xã 7.000 3.500 2.800
+3|545.1|Lam Sơn
+3|571.9|244 Bảng giá đất xã Vạn Xuân
+4|31.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|39.4|STT Tên đường, phố
+4|47.2|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|61.0|Khu đấu giá Đồng Đính,
+4|67.2|47 15.000 7.500 6.000
+4|73.7|khu 21
+4|86.7|48 Khu đấu giá khu 20 Vạn Băng 1 5.000 2.000 1.500
+4|100.1|49 Xuân (Vạn Xuân cũ) Băng 2 4.000 1.600 1.200
+4|115.0|50 Khu đấu giá khu 3 Vạn Băng 1 6.000 2.400 1.800
+4|128.4|51 Xuân (Vạn Xuân cũ) Băng 2 4.800 1.920 1.440
+4|143.3|52 Khu đấu giá khu 10 Vạn Băng 1 7.000 2.800 2.100
+4|156.8|53 Xuân (Lam Sơn cũ) Băng 2 5.600 2.240 1.680
+4|174.5|54 Khu TĐC dự án khu Băng 1 4.000 1.600 1.200
+4|187.2|công nghiệp Tam Nông
+4|198.3|55 (xã Vạn Xuân cũ) Băng 2 3.200 1.280 960
+4|218.0|Khu TĐC dự án khu
+4|223.5|56 Băng 1 4.000 1.600 1.200
+4|230.7|công nghiệp Tam Nông
+4|243.4|(khu 10, khu 15 xã Lam
+4|250.5|57 Băng 2 3.200 1.280 960
+4|256.1|Sơn cũ)
+4|270.9|Khu đấu giá quyền sử
+4|283.6|dụng đất tại khu 6 (giai
+4|289.9|58 5.000 2.000 1.500
+4|296.3|đoạn mở rộng) Quang
+4|309.1|Húc
+4|321.7|Khu TĐC đường liên
+4|334.4|vùng kết nối đường Hồ
+4|347.1|Chí Minh với QL70B,
+4|359.4|59 QL32C tỉnh Phú Thọ đi Băng 1 3.000 1.600 1.200
+4|372.6|tỉnh Yên Bái tại khu 20,
+4|385.3|xã Vạn Xuân, tỉnh Phú
+4|398.0|Thọ
+4|414.4|Khu đấu giá đất đường
+4|418.7|60 Băng 1 6.000 2.400 1.800
+4|427.1|Nối 2 khu Công nghiệp
+4|439.8|(Khu 18, khu 19 đoạn
+4|448.2|61 Băng 2 4.800 1.920 1.440
+4|452.5|giáp đầm Đức Phong)
+4|469.8|ĐấttạikhuvựcTáiđịnh
+4|482.4|62 cư thuộc dự án khu Đô 4.000 1.600 1.200
+4|495.2|thị Quang Húc
+4|508.0|Các tuyến đường khác
+4|520.6|63 chưa có tên trong bảng 410 330 250
+4|533.4|giá
+4|571.9|245 Bảng giá đất xã Vạn Xuân

@@ -1,0 +1,147 @@
+1|30.7|Phụ lục số 90
+1|43.4|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ PÀ CÒ
+1|56.4|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|68.8|ĐVT: 1.000 đồng/m²
+1|86.8|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|93.0|STT Tên đường, phố
+1|99.9|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|112.2|Giáp địa giới hành chính
+1|118.5|Hết đất nhà ông Hà Văn
+1|124.7|1 xã Mai Châu nhà ông Bùi 1.000 660 420 700 460 290 610 410 260
+1|131.1|Quỳnh (xóm Tam Hoa)
+1|136.8|Đường Quốc lộ 6 Văn Định xóm Bò Liêm
+1|149.9|Hết đất nhà ông Hà Văn Giáp địa giới hành chính
+1|156.0|2 700 460 290 490 330 210 430 280 180
+1|162.5|Quỳnh (xóm Tam Hòa) xã Vân Hồ (tỉnh Sơn La)
+1|175.0|Hết nhà ông Đinh Công
+1|181.2|3 Đầu cầu Pường 480 300 250 340 280 210 290 240 180
+1|187.6|Lưu (xóm Mượt)
+1|200.1|Hết nhà ông Đinh Công
+1|206.2|4 Khu tái định cư Táu Nà 300 230 160 210 170 120 190 140 110
+1|212.1|Đường Tỉnh lộ 439 Lưu (xóm Mượt)
+1|231.4|Giáp địa giới hành chính
+1|237.6|5 Khu tái định cư Táu Nà 300 230 160 210 170 120 190 140 110
+1|244.0|xã Xuân Nha (tỉnh Sơn La)
+1|262.8|Ngã ba Cây Đa (xóm Giáp địa giới hành chính
+1|269.0|6 Đường huyện 63 480 300 250 340 280 210 290 240 180
+1|275.4|Mượt) xã Bao La
+1|287.9|Giáp địa giới hành chính
+1|294.2|7 Nhà văn hoá xóm Pà Cò I 600 380 300 420 270 210 370 240 190
+1|300.5|xã Vân Hồ (tỉnh Sơn La)
+1|319.3|Hết địa giới hành chính xã
+1|325.5|8 Nhà văn hoá Xóm Pà Cò I 600 380 300 420 270 210 370 240 190
+1|331.9|Pà Cò (xóm Pà Háng Lớn)
+1|350.7|Ngã ba nhà ông Đỗ Đình
+1|356.5|9 Đường liên xã Nhà văn hoá Pà Cò I 300 230 160 210 170 120 190 140 110
+1|363.3|Chỉnh
+1|375.8|Giáp địa giới hành chính
+1|382.0|Ngã ba nhà ông Đỗ Đình
+1|388.3|10 xã Vân Hồ (xóm Pò 480 300 250 340 280 210 290 240 180
+1|394.6|Chỉnh (xóm Hang kia)
+1|401.0|Khôm)
+1|413.5|Ngã ba ông Đỗ Đình
+1|419.7|11 Đồn Công an xã Pà Cò 600 380 300 420 270 210 370 240 190
+1|426.1|Chỉnh xóm Hang Kia
+1|441.3|12 Trụ sở Công an xã Pà Cò Hết xóm Thung Mài 500 330 230 350 240 170 310 210 160
+1|459.6|13 Ngã ba Thung Mài Hết xóm Thung Ẳng 500 330 230 350 240 170 310 210 160
+1|481.3|Hết địa giới hành chính xã
+1|487.5|14 Ngã ba Tạ Xuân Hiệp 500 330 230 350 240 170 310 210 160
+1|493.9|Đường trục chính Pà Cò (xóm Thung Mạn)
+1|519.6|Nhà ông Đào Văn Toàn Sân vận động xã Pà Cò cũ
+1|532.2|15 (Quán sửa xe máy) xóm (chân dốc nhà ông Mùa A 600 380 300 420 270 210 370 240 190
+1|544.8|Xà Lính Lỳ)
+1|572.1|390 Bảng giá đất xã Pà Cò
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.0|STT Tên đường, phố
+2|43.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|56.2|Ngã ba xóm Pà Cò I (nhà Ông Sùng A Páo (xóm Pà
+2|62.3|16 340 270 210 250 190 150 210 170 140
+2|68.8|Ông Hàng A Khai) Háng Lớn)
+2|81.3|Ngã ba đường xuống Tà
+2|87.5|17 Khu dân cư 340 270 210 250 190 150 210 170 140
+2|93.9|Sông A
+2|106.3|Ngã ba nhà ông Mùa A Cắt ngõ xóm Pà Háng
+2|112.5|18 300 230 160 210 170 120 190 140 110
+2|118.9|Phong xóm Pà Háng lớn quan cũ nay là Pà Cò I
+2|131.4|Quán cơm Nguyễn Thị Ngã ba quán ông Thành
+2|137.7|19 480 300 250 340 280 210 290 240 180
+2|144.0|Phương xóm Hang Kia xóm Hang Kia
+2|156.5|Ngã 3 quán Mai Chứ đi
+2|162.7|Ngã 3 nhà ông Đua
+2|169.0|20 vào sân vận động xóm 480 300 250 340 280 210 290 240 180
+2|175.3|(Vàng) xóm Hang kia
+2|181.7|Hang Kia
+2|194.2|Nhà ông Vì Văn Hưng
+2|200.4|21 Nhà ông Hà Quang Nhân 300 230 160 210 170 120 190 140 110
+2|206.8|(Hin Pén, xóm Pheo)
+2|219.3|Hết nhà ông Hà Văn Khô
+2|225.4|22 Ngã ba xóm Pheo 300 230 160 210 170 120 190 140 110
+2|231.9|(xóm Mượt)
+2|244.4|Tiếp giáp nhà ông Vì Văn
+2|250.6|Hết nhà ông Lường Văn
+2|256.8|23 Hưng (Hin Pén, xóm 300 230 160 210 170 120 190 140 110
+2|263.2|Dựa, xóm Táu Nà
+2|269.6|Pheo)
+2|282.0|Nhà bà Lường Thị Xoan Hết nhà bà Vì Thị Hường
+2|288.2|24 300 230 160 210 170 120 190 140 110
+2|294.6|(xóm Bò Liêm) (xóm Bò Liêm)
+2|300.3|Đường trục chính
+2|307.1|Hết nhà bà Hà Thị Quê
+2|313.4|25 Nhà bà Vũ Thị Hà 300 230 160 210 170 120 190 140 110
+2|319.7|(xóm Bò Báu)
+2|332.2|Hết nhà ông Hà Văn
+2|338.3|26 Trạm Y Tế (Tân sơ cũ) 300 230 160 210 170 120 190 140 110
+2|344.8|Nghiệp (xóm Bò Báu)
+2|357.3|Nhà ông Hà Văn Quý Hết nhà ông Hà Quý
+2|363.5|27 300 230 160 210 170 120 190 140 110
+2|369.9|xóm Bò Báu Thương (xóm Bò Báu)
+2|382.4|Nhà ông Bàn Văn Tiến Hết nhà ông Bùi Văn Hoà
+2|388.5|28 300 230 160 210 170 120 190 140 110
+2|395.0|xóm Tam Hòa (xóm Tam Hoà)
+2|407.5|Qua chợ nhà ông Đào
+2|413.7|Ngã ba nhà ông Hàng A
+2|420.0|29 Văn Toàn (Quán sửa xe 600 380 300 420 270 210 370 240 190
+2|426.3|Danh xóm Xà Lính
+2|432.7|máy) Xà Lính
+2|445.2|Giáp Quốc lộ 6 nhà ông Hết nhà ông Hàng A Sĩ
+2|451.3|30 400 260 230 300 250 200 270 200 170
+2|457.8|Lý Văn Thành xóm Cang xóm Cang
+2|470.3|Nhà ông Tếnh A Páo Hết nhà ông Hân (xóm Pà
+2|476.5|31 400 260 230 300 250 200 270 200 170
+2|482.9|(xóm Pà Cò Lớn) Cò Lớn)
+2|495.3|Nhà ông Hà Văn Giáp
+2|501.4|32 Hết Đội 1 xóm Cun 300 230 160 210 170 120 190 140 110
+2|507.9|(xóm Mượt)
+2|520.4|33 Ngã ba đội 1 xóm Pheo Đội 4 xóm Pheo 300 230 160 210 170 120 190 140 110
+2|533.0|Ngã ba nhà văn hoá xóm
+2|539.2|34 Hết Đội 3 xóm Pheo 300 230 160 210 170 120 190 140 110
+2|545.6|Pheo
+2|572.1|391 Bảng giá đất xã Pà Cò
+3|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|37.0|STT Tên đường, phố
+3|43.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|56.2|Nhà Vàng a Sáng xóm
+3|62.4|35 Trạm hạ thế Hang Kia 300 230 160 210 170 120 190 140 110
+3|68.8|Hang Kia
+3|81.3|Nhà ông Chỉnh vòng sân Nhà ông Tỉnh xóm hang
+3|87.4|36 240 200 160
+3|93.9|bóng kia
+3|106.3|Nhà ông Vàng A Của
+3|112.1|37 Đường trục chính Ngã ba UBND xã Pà Cò 300 230 160 210 170 120 190 140 110
+3|118.9|(Dống) xóm Hang Kia
+3|131.4|Quán tạp hóa nhà Thành
+3|137.5|38 Ngã ba nhà Giàng Chu 240 200 160
+3|144.0|Thúy
+3|156.5|Nhà ông Vàng A Nhà
+3|162.7|39 Ngã ba nhà Giàng Chu 240 200 160
+3|169.1|xóm hang kia
+3|181.6|Khu tái định cư xóm
+3|194.1|40 Cun; khu tái định cư 300 210 190
+3|206.8|xóm Hin Pén
+3|219.3|Khu tái định cư xóm Táu
+3|225.5|41 300 210 190
+3|231.9|Nà
+3|244.4|Các tuyến đường khác
+3|256.8|42 chưa có tên trong bảng 290 220 190
+3|269.6|giá
+3|572.1|392 Bảng giá đất xã Pà Cò

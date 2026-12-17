@@ -1,0 +1,213 @@
+1|74.0|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|89.0|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|117.8|Số: 122/2025/QĐ-UBND Phú Thọ, ngày 09 tháng 12 năm 2025
+1|161.9|QUYẾT ĐỊNH
+1|184.0|Ban hành quy định tiêu chí bảo đảm yêu cầu phòng, chống thiên tai
+1|200.1|đối với công trình, nhà ở thuộc quyền sở hữu của hộ gia đình,
+1|216.2|cá nhân trên địa bàn tỉnh Phú Thọ
+1|255.4|Căn cứ Luật Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|276.4|Căn cứ Luật ban hành văn bản quy phạm pháp luật số 64/2025/QH15;
+1|294.4|được sửa đổi, bổ sung bởi Luật số 87/2025/QH15;
+1|315.4|Căn cứ Luật Phòng, chống thiên tai số 33/2013/QH13; được sửa đổi, bổ
+1|333.4|sung bởi Luật số 60/2020/QH14;
+1|354.4|Căn cứ Luật Xây dựng số 50/2014/QH13; được sửa đổi, bổ sung bởi Luật
+1|372.4|số 62/2020/QH14;
+1|393.4|Căn cứ Luật Nhà ở số 27/2023/QH15; được sửa đổi, bổ sung bởi Luật số
+1|411.4|43/2024/QH15;
+1|432.5|Căn cứ Luật Phòng thủ dân sự số 18/2023/QH15;
+1|453.5|Căn cứ Nghị định số 66/2021/NĐ-CP ngày 06 tháng 7 năm 2021 của
+1|471.5|Chính phủ quy định chi tiết thi hành một số điều của Luật Phòng, chống thiên
+1|489.5|tai và Luật sửa đổi, bổ sung một số điều của Luật phòng, chống thiên tai và
+1|507.5|Luật Đê điều;
+1|528.5|Căn cứ Nghị định số 131/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của
+1|546.5|Chính phủ quy định phân định thẩm quyền của chính quyền địa phương 02 cấp
+1|564.5|trong lĩnh vực quản lý nhà nước của Bộ Nông nghiệp và Môi trường;
+1|585.5|Căn cứ Thông tư số 18/2025/TT-BNNMT ngày 19 tháng 6 năm 2025 của
+1|603.5|Bộ trưởng Bộ Nông nghiệp và Môi trường quy định chi tiết về phân quyền, phân
+1|621.5|cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực đê điều và phòng,
+1|639.5|chống thiên tai;
+1|660.5|Căn cứ kết quả Phiên họp UBND tỉnh chuyên đề (lần 8) về xây dựng văn
+1|678.5|bản quy phạm pháp luật;
+1|699.5|Theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường tại Tờ trình
+1|717.5|số 946/TTr-SNNMT ngày 01 tháng 12 năm 2025 (được Sở Tư pháp thẩm định
+1|735.5|tại Báo cáo số 2269/BC-STP ngày 01 tháng 12 năm 2025);
+2|75.4|Ủy ban nhân dân ban hành Quyết định Quy định tiêu chí bảo đảm yêu
+2|93.4|cầu phòng, chống thiên tai đối với công trình, nhà ở thuộc quyền sở hữu của hộ
+2|111.4|gia đình, cá nhân trên địa bàn tỉnh Phú Thọ.
+2|132.4|Điều 1. Ban hành kèm theo Quyết định này Quy định tiêu chí bảo đảm
+2|150.4|yêu cầu phòng, chống thiên tai đối với công trình, nhà ở thuộc quyền sở hữu của
+2|168.4|hộ gia đình, cá nhân trên địa bàn tỉnh Phú Thọ.
+2|189.4|Điều 2. Quyết định này có hiệu lực kể từ ngày 01 tháng 01 năm 2026 và
+2|207.4|thay thế các Quyết định: số 32/2021/QĐ-UBND ngày 18 tháng 6 năm 2021 của
+2|225.4|Ủy ban nhân dân tỉnh Vĩnh Phúc quy định các tiêu chí bảo đảm yêu cầu phòng,
+2|243.4|chống thiên tai trong việc sử dụng công trình, nhà ở thuộc quyền sở hữu của hộ
+2|261.4|gia đình, cá nhân trên địa bàn tỉnh Vĩnh Phúc; số 09/2022/QĐ-UBND ngày
+2|279.4|28/02/2022 của UBND tỉnh Hòa Bình quy định tiêu chí đảm bảo yêu cầu phòng,
+2|297.4|chống thiên tai đối với hộ gia đình, cá nhân sử dụng công trình, nhà ở thuộc
+2|315.4|quyền sở hữu của mình, trên địa bàn tỉnh Hòa Bình; số 36/2022/QĐ-UBND
+2|333.4|ngày 16 tháng 11 năm 2022 của Ủy ban nhân dân tỉnh Phú Thọ ban hành Quy
+2|351.4|định tiêu chí đảm bảo yêu cầu phòng, chống thiên tai đối với công trình, nhà ở
+2|369.4|thuộc quyền sở hữu của hộ gia đình, cá nhân trên địa bàn tỉnh Phú Thọ.
+2|390.4|Điều 3. Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc các Sở; Thủ
+2|408.4|trưởng các, ban, ngành của tỉnh; Chủ tịch ủy ban nhân dân các xã, phường và
+2|426.4|các tổ chức, hộ gia đình, cá nhân có liên quan chịu trách nhiệm thi hành Quyết
+2|444.5|định này./.
+2|486.1|TM. UỶ BAN NHÂN DÂN
+2|502.2|KT. CHỦ TỊCH
+2|518.3|PHÓ CHỦ TỊCH
+2|550.5|Đinh Công Sứ
+3|73.6|UỶ BAN NHÂN DÂN CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM
+3|89.0|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+3|129.3|QUY ĐỊNH
+3|145.4|Tiêu chí bảo đảm yêu cầu phòng, chống thiên tai đối với công trình, nhà ở
+3|161.5|thuộc quyền sở hữu của hộ gia đình, cá nhân trên địa bàn tỉnh Phú Thọ
+3|183.3|(Ban hành kèm theo Quyết định số 122/2025/QĐ-UBND)
+3|226.5|Điều 1. Phạm vi điều chỉnh
+3|247.5|Quy định này quy định các tiêu chí bảo đảm yêu cầu phòng, chống thiên
+3|265.5|tai trong việc chuẩn bị xây dựng, xây dựng và quản lý vận hành, sử dụng công
+3|283.5|trình, nhà ở thuộc quyền sở hữu của hộ gia đình, cá nhân trên địa bàn tỉnh Phú
+3|301.5|Thọ theo quy định tại khoản 2 Điều 18a Luật Phòng, chống thiên tai số
+3|319.5|33/2013/QH13 (được sửa đổi, bổ sung tại khoản 11 Điều 1 Luật sửa đổi, bổ
+3|337.5|sung một số điều của Luật Phòng, chống thiên tai và Luật Đê điều số
+3|355.5|60/2020/QH14).
+3|376.5|Điều 2. Đối tượng áp dụng
+3|397.5|1. Các hộ gia đình, cá nhân chuẩn bị xây dựng, xây dựng và sử dụng công
+3|415.5|trình, nhà ở thuộc quyền sở hữu của mình trên địa bàn tỉnh Phú Thọ.
+3|436.5|2. Các cơ quan, tổ chức, cá nhân có liên quan đến hoạt động phòng,
+3|454.5|chống thiên tai trong việc sử dụng công trình, nhà ở thuộc quyền sở hữu của hộ
+3|472.5|gia đình, cá nhân.
+3|493.5|Điều 3. Giải thích từ ngữ
+3|514.5|1. Công trình của hộ gia đình, cá nhân là tài sản, vật kiến trúc khác không
+3|532.5|thuộc quy định tại khoản 1, khoản 2 Điều 2 Luật Nhà ở năm 2023 được xây dựng
+3|550.5|trên khuôn viên đất thuộc quyền sử dụng hợp pháp của hộ gia đình, cá nhân.
+3|571.5|2. Bảo đảm yêu cầu phòng, chống thiên tai trong việc chuẩn bị xây dựng,
+3|589.5|xây dựng và sử dụng công trình, nhà ở là những công việc nhằm bảo đảm, duy
+3|607.5|trì tính ổn định của công trình, nhà ở trước, trong và sau thiên tai, hạn chế đến
+3|625.6|mức thấp nhất thiệt hại do thiên tai gây ra và không làm gia tăng nguy cơ rủi ro
+3|643.6|thiên tai mới.
+3|664.6|Điều 4. Nguyên tắc bảo đảm yêu cầu phòng, chống thiên tai trong sử
+3|682.6|dụng công trình, nhà ở
+3|703.6|1. Tuân thủ các nguyên tắc cơ bản trong phòng, chống thiên tai được quy
+3|721.6|định tại Điều 4 Luật Phòng, chống thiên tai.
+4|75.4|2. Trong quá trình quản lý, vận hành, sử dụng công trình không làm gia
+4|93.4|tăng rủi ro thiên tai và xuất hiện sự cố công trình do thiên tai mới.
+4|114.4|3. Phát hiện, xử lý kịp thời, hiệu quả sự cố công trình và các hoạt động
+4|132.4|gia tăng rủi ro thiên tai.
+4|153.4|4. Thực hiện các biện pháp phòng ngừa thiên tai phù hợp để giảm thiểu
+4|171.4|rủi ro thiên tai.
+4|192.4|5. Bảo đảm an toàn về người, trang thiết bị, an toàn công trình và khu vực
+4|210.4|lân cận do tác động của việc quản lý, vận hành, sử dụng công trình.
+4|231.4|Điều 5. Các tiêu chí bảo đảm yêu cầu phòng, chống thiên tai trong
+4|249.4|việc sử dụng công trình, nhà ở
+4|270.4|1. Đối với công trình, nhà ở trong giai đoạn chuẩn bị xây dựng
+4|291.4|a) Các khu vực có nguy cơ xảy ra sạt lở đất, lũ, lũ quét (khu vực lòng, ven
+4|309.4|sông, suối; khu vực có địa hình, địa chất không an toàn đã được cơ quan có
+4|327.4|thẩm quyền xác định, khuyến cáo): Không được xây dựng công trình, nhà ở tại
+4|345.4|khu vực trên.
+4|366.4|b) Các khu vực thường xuyên xảy ra ngập lụt: Công trình, nhà ở phải
+4|384.4|được thiết kế xây dựng theo tiêu chí nhà kiên cố hoặc bán kiên cố bảo đảm an
+4|402.4|toàn chống lũ, ngập lụt.
+4|423.4|2. Đối với công trình, nhà ở đang thi công xây dựng
+4|444.5|a) Phải lập và thực hiện phương án bảo đảm an toàn cho người, thiết bị,
+4|462.5|công trình và các công trình lân cận, đặc biệt công tác bảo đảm an toàn đối với
+4|480.5|cần trục tháp, máy vận thăng và các thiết bị làm việc trên cao trong mùa mưa
+4|498.5|bão.
+4|519.5|b) Khi thi công, sửa chữa, cải tạo công trình, các bộ phận kết cấu chính
+4|537.5|của công trình gồm móng, cột, tường, sàn, mái và vật liệu xây dựng sử dụng tại
+4|555.5|công trình phải bảo đảm tuân thủ Quy chuẩn kỹ thuật Quốc gia về sản phẩm,
+4|573.5|hàng hóa vật liệu xây dựng theo quy định tại Thông tư số 04/2023/TT-BXD
+4|591.5|ngày 30/6/2023 của Bộ trưởng Bộ Xây dựng Ban hành Quy chuẩn kỹ thuật quốc
+4|609.5|gia về sản phẩm, hàng hóa vật liệu xây dựng và các quy chuẩn kỹ thuật quốc gia
+4|627.5|có liên quan; bảo đảm an toàn cho người, thiết bị và công trình trong điều kiện
+4|645.5|mưa, bão, gió mạnh và các hiện tượng thời tiết cực đoan.
+4|666.5|3. Đối với công trình, nhà ở hiện có
+4|687.5|a) Chủ sở hữu công trình thường xuyên theo dõi, quan sát, hoặc tổ chức
+4|705.5|quan trắc biến dạng của công trình, bộ phận công trình, nhà ở; kiểm tra hệ thống
+4|723.5|điện và đánh giá chất lượng công trình, bộ phận công trình, nhà ở; có biện pháp
+4|741.5|gia cố, giằng chống, đồng thời cắt, tỉa cây xanh để bảo đảm an toàn khi xảy ra
+5|75.4|các loại hình thiên tai như bão, lốc, sét, đặc biệt là nhà ở, công trình sử dụng
+5|93.4|mái tôn, mái fibro xi măng, trần nhựa, cửa kính, công trình gắn pano, biển
+5|111.4|quảng cáo, bồn chứa nước trên cao.
+5|132.4|b) Định kỳ tổ chức nạo vét, khơi thông hệ thống thoát nước xung quanh
+5|150.4|khu vực nhà ở, công trình. Trước mùa mưa lũ phải kiểm tra, rà soát và có biện
+5|168.4|pháp khắc phục sự cố kịp thời.
+5|189.4|c) Có phương án sơ tán người, tài sản khi xảy ra thiên tai; chuẩn bị nhân
+5|207.4|lực, vật tư, phương tiện, trang thiết bị, nhu yếu phẩm phục vụ hoạt động phòng,
+5|225.4|chống thiên tai theo phương châm “4 tại chỗ: Chỉ huy tại chỗ, lực lượng tại chỗ,
+5|243.4|phương tiện tại chỗ, hậu cần tại chỗ”, hướng dẫn của Ban Chỉ đạo Phòng thủ
+5|261.4|dân sự Quốc gia.
+5|282.4|4. Các khu vực thường xuyên xảy ra sét: Cần lắp đặt hệ thống chống sét
+5|300.4|cho công trình, nhà ở.
+5|321.4|5. Khuyến khích sự sáng tạo trong xây dựng công trình, nhà ở thuận tự
+5|339.4|nhiên, bảo vệ môi trường, thích ứng với biến đổi khí hậu, phù hợp với các
+5|357.4|nguyên vật liệu của địa phương và đáp ứng các quy định của Luật Xây dựng,
+5|375.4|Luật Nhà ở và các quy chuẩn, tiêu chuẩn hiện hành.
+5|396.4|Điều 6. Trách nhiệm của các cơ quan, tổ chức, cá nhân
+5|417.4|1. Sở Nông nghiệp và Môi trường: Chủ trì phối hợp với các cơ quan, đơn
+5|435.5|vị liên quan theo dõi, kiểm tra, đôn đốc và báo cáo việc thực hiện Quyết định
+5|453.5|này; phối hợp thông tin, truyền thông nâng cao nhận thức về phòng, chống thiên
+5|471.5|tai trong việc sử dụng công trình, nhà ở.
+5|492.5|2. Sở Xây dựng: Phối hợp với Sở Nông nghiệp và Môi trường và các cơ
+5|510.5|quan, đơn vị liên quan hướng dẫn, kiểm tra, đôn đốc việc thực hiện Quyết định
+5|528.5|này; hướng dẫn các địa phương thực hiện quy hoạch xây dựng, bảo đảm an toàn
+5|546.5|công trình, nhà ở thuộc sở hữu hộ gia đình, cá nhân trước thiên tai; phổ biến,
+5|564.5|hướng dẫn phân loại nhà ở an toàn và một số giải pháp về giằng chống nhà cửa
+5|582.5|trước mùa mưa bão.
+5|603.5|3. Các Sở, ngành theo chức năng nhiệm vụ được giao căn cứ các tiêu chí
+5|621.5|tại Quyết định này triển khai thực hiện tuyên truyền nâng cao nhận thức của các
+5|639.5|tổ chức, cá nhân liên quan về phòng chống thiên tai trong việc sử dụng công
+5|657.5|trình, nhà ở.
+5|678.5|4. Ủy ban nhân dân cấp xã
+5|699.5|a) Tổ chức thực hiện nội dung bảo đảm yêu cầu phòng, chống thiên tai
+5|717.5|trong việc sử dụng công trình, nhà ở trên địa bàn quản lý; phổ biến, tuyên truyền
+5|735.5|và thường xuyên hướng dẫn, kiểm tra, đôn đốc các hộ gia đình, cá nhân quản lý,
+6|75.4|vận hành và sử dụng công trình, nhà ở trên địa bàn quản lý theo các quy định tại
+6|93.4|Quyết định này.
+6|114.4|b) Tuyên truyền, phổ biến và yêu cầu người dân thực hiện các biện pháp
+6|132.4|phòng, chống thiên tai theo 04 bộ tài liệu hướng dẫn đã được đăng tải trên trang
+6|150.4|thông tin điện tử của Bộ Xây dựng (Gồm: Hướng dẫn nhà an toàn phòng chống
+6|168.4|bão, lũ; hướng dẫn phân loại nhà an toàn; khuyến cáo lắp đặt bồn nước cho nhà
+6|186.4|và công trình; quy trình kiểm định các công trình an ten thu phát sóng viễn
+6|204.4|thông, truyền thanh truyền hình).
+6|225.4|c) Phân công trách nhiệm cho các phòng, ban, đơn vị trực thuộc trong
+6|243.4|việc quản lý nhà nước về bảo đảm yêu cầu phòng, chống thiên tai đối với công
+6|261.4|trình, nhà ở do địa phương quản lý; tổ chức thường trực, chỉ huy việc phòng
+6|279.4|ngừa, ứng phó, khắc phục hậu quả thiên tai đối với công trình, nhà ở; thống kê
+6|297.4|thiệt hại đối với công trình, nhà ở thuộc sở hữu hộ gia đình, cá nhân do thiên
+6|315.4|tai gây ra trên địa bàn.
+6|336.4|d) Quản lý thực hiện quy hoạch xây dựng khu đô thị, điểm dân cư nông
+6|354.4|thôn thích ứng với đặc điểm thiên tai trên địa bàn, bảo đảm phát triển bền vững.
+6|375.4|đ) Hằng năm, trước mùa mưa, lũ tổ chức rà soát, đánh giá các công trình,
+6|393.4|nhà ở trên địa bàn, nhất là những khu vực thường xuyên xảy ra thiên tai, khu
+6|411.4|vực có nguy cơ cao bị ảnh hưởng các loại hình thiên tai; để triển khai các biện
+6|429.4|pháp xử lý kịp thời.
+6|450.5|e) Kiểm tra việc thực hiện các tiêu chí bảo đảm yêu cầu phòng, chống
+6|468.5|thiên tai đối với hộ gia đình, cá nhân.
+6|489.5|f) Xử lý theo thẩm quyền hoặc kiến nghị cơ quan nhà nước có thẩm
+6|507.5|quyền xử lý kịp thời các trường hợp không thực hiện theo quy định về an toàn
+6|525.5|công trình, nhà ở về bảo đảm yêu cầu phòng, chống thiên tai thuộc phạm vi
+6|543.5|quản lý.
+6|564.5|5. Hộ gia đình, cá nhân
+6|585.5|a) Có trách nhiệm thực hiện các quy định tại Quyết định này.
+6|606.5|b) Thực hiện các biện pháp phòng, chống thiên tai, phương án ứng phó
+6|624.5|thiên tai theo yêu cầu, hướng dẫn của chính quyền địa phương.
+6|645.5|c) Thường xuyên theo dõi trên các phương tiện thông tin đại chúng về
+6|663.5|bản tin dự báo, cảnh báo và sự chỉ đạo, hướng dẫn phòng, chống thiên tai của
+6|681.5|các cấp chính quyền địa phương.
+6|702.5|d) Chuẩn bị sẵn sàng vật tư, phương tiện theo khả năng để phòng, chống
+6|720.5|thiên tai; chủ động ứng phó, khắc phục hậu quả nhằm bảo đảm an toàn cho bản
+6|738.5|thân và gia đình khi thiên tai xảy ra.
+7|75.4|đ) Chấp hành sự hướng dẫn, chỉ đạo, chỉ huy của cơ quan, người có thẩm
+7|93.4|quyền về sơ tán người, phương tiện ra khỏi hoặc không đi vào khu vực nguy
+7|111.4|hiểm ảnh hưởng của thiên tai.
+7|132.4|e) Chấp hành việc kiểm tra, giám sát, xử lý của cơ quan quản lý nhà nước
+7|150.4|có thẩm quyền trong việc thực hiện các tiêu chí được quy định tại Điều 5 của
+7|168.4|Quy định này.
+7|189.4|Điều 7. Điều khoản thi hành
+7|210.4|1. Sở Nông nghiệp và Môi trường, Sở Xây dựng, các sở, ban, ngành; Ủy
+7|228.4|ban nhân dân cấp xã và các tổ chức, cá nhân có liên quan tổ chức triển khai việc
+7|246.4|thực hiện Quy định này.
+7|267.4|2. Trong quá trình thực hiện, nếu có phát sinh, vướng mắc, bất cập, các
+7|285.4|sở, ngành, địa phương và các tổ chức, cá nhân có liên quan phản ánh kịp thời về
+7|303.4|Sở Nông nghiệp và Môi trường để tổng hợp, báo cáo Ủy ban nhân dân tỉnh Phú
+7|321.4|Thọ xem xét, điều chỉnh, bổ sung cho phù hợp./.

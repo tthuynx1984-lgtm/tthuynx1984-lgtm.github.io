@@ -1,0 +1,236 @@
+1|31.8|Phụ lục số 116
+1|46.3|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ YÊN TRỊ
+1|59.5|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|71.8|ĐVT: 1.000 đồng/m²
+1|84.2|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|93.9|STT Tên đường, phố
+1|100.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|116.3|Hết địa phận xã Yên Trị
+1|128.6|1 Đường quốc lộ 12B Tiếp giáp xã Yên Thuỷ (tiếp giáp xã Nho Quan, 10.000 7.500 5.000 4.100 3.100 2.100 3.600 2.700 1.900
+1|141.0|tỉnh Ninh Bình)
+1|153.5|Điểm tiếp giáp với Quốc
+1|159.7|Ngã 5 xóm Á Đồng tiếp
+1|165.8|2 Đường tỉnh lộ 442 lộ 12B (trước trạm Kiểm 5.000 3.400 2.100 3.200 2.100 1.400 2.800 1.900 1.200
+1|172.1|giáp QL12B
+1|178.2|lâm cũ) Xóm Dương 1
+1|190.7|Ngã ba tiếp giáp đường
+1|203.1|3 QL12B (phòng khám đa Cầu suối Lù 4.000 2.700 1.700 2.600 1.800 1.100 2.200 1.700 1.100
+1|215.4|khoa Minh Đắc)
+1|227.9|Hết địa phận xã Yên Trị
+1|240.3|4 Cầu suối Lù (tiếp giáp xóm Tân Vượng 3.500 2.400 1.500 1.800 1.200 700 1.600 1.200 800
+1|252.6|xã Yên Thuỷ)
+1|270.4|Ngã ba Trạm Y tế xã
+1|276.5|Ngã ba xóm Phù Vệ (nhà
+1|281.3|5 Đường liên xã Đoàn Kết đi về phía 3.500 2.000 1.400 1.300 700 600 1.000 600 500
+1|288.9|ông Lãm)
+1|295.1|trường Tiểu học
+1|318.0|Ngã ba cổng Lữ tiếp giáp
+1|324.2|Ngã tư đường vào kho đạn
+1|330.4|6 đường QL12B đi về phía 6.000 4.700 3.400 3.600 2.800 2.100 3.200 2.400 1.600
+1|336.5|Lữ đoàn 299
+1|342.8|Lữ đoàn 299
+1|360.4|Ngã tư đường vào kho đạn Ngã ba gốc cây si, xóm
+1|366.6|7 4.000 3.000 2.000 2.600 2.000 1.300 2.200 1.700 1.100
+1|372.8|Lữ đoàn 299 Đại Đồng
+1|393.6|Ngã tư Đồn Dương tiếp Ngã ba tiếp giáp đường
+1|399.9|8 6.000 4.000 2.500 3.800 2.600 1.600 3.400 2.500 1.600
+1|406.0|giáp QL12B tỉnh 442
+1|437.0|Cầu Chu, xóm Liên Tiến Ngã ba Xóm Dương 2 tiếp
+1|449.3|9 (tiếp giáp đường tỉnh 442) giáp đường QL12B (gần 4.000 3.000 2.000 2.600 2.000 1.300 2.200 1.700 1.100
+1|461.7|qua Khu sinh thái Vó Ấm Ngân hàng nông nghiệp)
+1|465.3|Đường trục xã
+1|487.0|Tiếp giáp Quốc lộ 12B
+1|493.1|Tiếp giáp đường vào nhà
+1|499.4|10 (cạnh Bưu điện Đồn 5.000 3.800 2.500 3.200 2.400 1.600 2.800 2.100 1.400
+1|505.5|máy xi măng Xuân Sơn
+1|511.7|Dương)
+1|530.5|Ngã ba đường vào nhà Đường liên xã (xóm Đại
+1|536.6|11 3.000 2.300 1.500 2.000 1.500 1.000 1.700 1.300 800
+1|542.8|máy xi măng Xuân Sơn Đồng)
+1|572.2|532 Bảng giá đất xã Yên Trị
+2|30.4|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|40.2|STT Tên đường, phố
+2|46.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|65.5|Ngã tư nhà máy xi măng
+2|77.9|12 Quốc lộ 12B X18 (trước cửa nhà ông 5.000 3.900 2.800 3.000 2.300 1.700 2.600 2.100 1.500
+2|90.2|Vinh xóm Ba Cầu)
+2|116.0|Ngã tư nhà máy xi măng
+2|122.1|Cổng Trường Tăng Thiết
+2|128.4|13 X18 (trước cửa nhà ông 3.000 2.300 1.500 2.000 1.500 1.000 1.700 1.300 800
+2|134.5|Giáp
+2|140.7|Vinh xóm Ba Cầu)
+2|163.4|Xóm Chềnh (tiếp giáp
+2|169.7|14 Quốc lộ 12B 4.000 3.000 2.000 2.600 2.000 1.300 2.200 1.700 1.100
+2|175.8|đường tỉnh 442)
+2|193.0|Cổng xóm Đồi 1 đi qua
+2|205.3|các xóm Đồi 2, Yên Tiếp giáp Quốc lộ 12B
+2|217.7|15 Lương, xóm tích, Ao Hay, (nhà ông Bùi Văn Thẻ, 4.000 3.000 2.000 2.600 2.000 1.300 2.200 1.700 1.100
+2|230.1|Tân Thịnh, Tiểu học Yên xóm Liên Tiến)
+2|242.4|Trị
+2|263.4|Ngã ba tiếp giáp QL12B
+2|269.7|Nhà văn hóa xóm Tân
+2|275.8|16 (cạnh nhà ông Sơn xóm 4.000 3.000 2.000 2.600 2.000 1.300 2.200 1.700 1.100
+2|282.0|Thịnh
+2|288.1|Tân Thịnh)
+2|303.8|Đường trục xã Trường tiểu học, Trường
+2|310.7|17 Đường tỉnh 442 4.000 3.000 2.000 2.600 2.000 1.300 2.200 1.700 1.100
+2|316.8|trung học cơ sở Yên Trị
+2|331.4|Cổng làng văn hoá xóm
+2|337.5|18 Tiếp giáp đường tỉnh 442 5.000 3.400 2.100 3.200 2.100 1.400 2.800 1.900 1.200
+2|343.7|Tân Thành
+2|361.4|Ngã 5 xóm Á Đồng qua
+2|367.6|Tiếp giáp đường QL12B
+2|373.7|19 nhà văn hóa xóm Đồng 5.000 3.400 2.100 3.200 2.100 1.400 2.800 1.900 1.200
+2|380.0|(sân vận động Yên Trị)
+2|386.1|Mai
+2|401.8|Ngã ba xóm Yên Tiến
+2|408.0|Ngã ba cạnh nhà văn hóa
+2|414.2|20 trước cửa nhà văn hóa 4.000 3.000 2.000 2.600 2.000 1.300 2.200 1.700 1.100
+2|420.4|xóm Đồng Tâm
+2|426.5|xóm Yên Tiến
+2|445.0|21 Ngã 5 xóm Á Đồng Ngã ba xóm Á Đồng 3.000 2.300 1.500 2.000 1.500 1.000 1.700 1.300 800
+2|463.5|Ngã ba xóm Vố Dấp
+2|475.9|Ngã ba Xóm Đình, xã Yên đường đi xóm Rộc và xóm
+2|482.1|22 2.000 1.700 1.400 1.000 800 700 900 750 700
+2|488.2|Thuỷ Cương (nhà ông Đinh Văn
+2|500.6|Chừng)
+2|517.1|Xóm Thời 2 (tiếp giáp
+2|523.3|Hết địa phận xã Yên Trị
+2|529.5|23 Xóm Rò xã Yên Thuỷ) đi 1.100 900 800 700 500 400 600 450 400
+2|535.6|(tiếp xã Lạc Lương)
+2|541.9|qua ngã tư trạm y tế cũ
+2|572.2|533 Bảng giá đất xã Yên Trị
+3|30.4|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|40.2|STT Tên đường, phố
+3|46.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|62.5|Ngã ba TBA Yên Thời
+3|74.8|(nhà ông Trần Quang
+3|81.1|24 Ngã tư xóm Liên Hợp 1.100 900 800 700 600 500 600 500 400
+3|87.2|Minh) đi qua nhà văn hoá
+3|93.0|Đường trục xã
+3|99.6|Đôi Tân
+3|112.1|Ngã ba rẽ lên xóm Thạch
+3|118.3|25 Tiếp giáp QL12B 3.000 1.700 1.200 1.100 700 500 800 500 400
+3|124.4|Bình
+3|136.9|Ngã ba tiếp giáp QL12B Ngã tư kết nối xóm Ba
+3|143.1|26 2.000 1.100 800 700 500 400 600 400 300
+3|149.3|(Nhà bà Xuân) Cầu, xóm Thung
+3|161.7|Ngã ba tiếp giáp QL12B
+3|168.0|27 Ngã tư lên trường TTG 2.500 1.400 1.000 900 600 400 700 500 300
+3|174.1|(Nhà Quách Đại Vương)
+3|186.6|Hết đất ông Bùi Xuân
+3|192.9|28 Ngã ba nhà máy Xuân Sơn 1.500 900 600 600 400 300 500 300 200
+3|199.0|Thuỷ xóm Bờ Sông
+3|211.5|Ngã ba tiếp giáp QL12B
+3|217.7|Tiếp giáp đường liên xã
+3|223.8|29 qua trường Tiểu Học Ngọc 3.000 1.700 1.200 1.100 700 500 800 500 400
+3|230.1|(nhà ông Bùi Văn Huế)
+3|236.2|Lương A
+3|248.7|Cổng làng văn hoá Hổ Cổng làng văn hoá xóm
+3|254.9|30 2.000 1.100 800 700 500 400 600 400 300
+3|261.0|Long tiếp giáp ĐT442 Hổ 1
+3|273.5|Ngã tư tiếp giáp ĐT442
+3|285.9|(nhà ông Bùi Văn Tứ, Ngã tư tiếp giáp ĐT442
+3|292.1|31 2.000 1.500 1.000 1.300 1.000 700 1.100 800 600
+3|298.2|xóm Chềnh) qua trường (cây Xà Cừ)
+3|310.6|mầm non cũ
+3|326.3|Ngã 5 xóm Tân Thành đi
+3|332.4|Ngã 4 đường ra nhà ông
+3|338.7|32 qua sân kho cũ xóm Tân 2.000 1.500 1.000 1.300 1.000 700 1.100 800 600
+3|343.7|Đường liên thôn xóm Phượng tiếp giáp ĐT442
+3|351.0|Thành
+3|370.8|Ngã ba tiếp giáp đường
+3|383.2|33 QL12B (cổng làng văn Đường liên xã (Xóm Tích) 1.500 900 600 600 400 300 500 300 200
+3|395.6|hoá xóm Lòng)
+3|416.3|Ngã ba tiếp giáp đường
+3|422.5|Đường liên xã (Xóm Tân
+3|428.7|34 QL12B đi qua công ty 2.000 1.100 800 700 500 400 600 400 300
+3|434.8|Thịnh)
+3|441.1|may
+3|461.3|Ngã ba tiếp giáp đường Ngã tư NVH xóm Minh
+3|467.5|35 1.500 900 600 600 400 300 500 300 200
+3|473.7|QL12B Hoà
+3|493.4|Ngã ba tiếp giáp đường Ngã tư xóm Minh Hoà
+3|505.7|36 QL12B (đối diện cổng (nhà ông Đinh Công 1.500 900 600 600 400 300 500 300 200
+3|518.1|làng văn hoá xóm Lòng) Chiêm)
+3|536.6|Ngã ba nhà văn hoá Đồng Ngã tư nhà ông Đỗ Hữu
+3|542.7|37 1.500 900 600 600 400 300 500 300 200
+3|549.0|Tâm Lại xóm Yên Xá
+3|572.2|534 Bảng giá đất xã Yên Trị
+4|30.4|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|40.2|STT Tên đường, phố
+4|46.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|62.5|Ngã ba nhà văn hoá Đồng
+4|74.8|38 Tâm đi qua nhà văn hoá Đường đê Yên Trị 1.500 900 600 600 400 300 500 300 200
+4|87.2|Phú Yên cũ
+4|99.7|Ngã ba nhà văn hoá Đồng
+4|105.9|39 Đường đê Yên Trị 1.500 900 600 600 400 300 500 300 200
+4|112.1|Mai
+4|126.9|Tiếp giáp QL12B xóm Á
+4|133.2|40 Hồ Bai Cái 1.500 900 600 600 400 300 500 300 200
+4|139.3|Đồng
+4|156.6|Ngã ba nhà ông Nguyễn Nhà bà Quách Thị Hạnh
+4|162.8|41 1.500 900 600 600 400 300 500 300 200
+4|168.9|Huy Lanh xóm Á Đông xóm An Đồng
+4|186.2|Ngã ba xóm Đại Đồng đi
+4|192.5|42 Hết địa phận xã Yên Trị 2.000 1.300 1.000 1.200 800 700 1.100 700 600
+4|198.6|xóm Thanh Bình
+4|213.5|Ngã ba Đẹn Sổ, xóm
+4|219.7|43 Xóm Bờ Sông, xã Yên Trị 2.000 1.300 1.000 1.200 800 700 1.100 700 600
+4|225.9|Thanh Bình
+4|238.3|44 Ngã ba gần Cầu Suối Lù Xóm Cửa Luỹ 3.500 2.000 1.400 1.300 700 600 1.000 600 500
+4|256.9|Ngã ba nhà ông Bùi Văn
+4|269.3|Bảo xóm Nam Thái đi qua Ngã ba nhà ông Bùi Văn
+4|275.5|45 2.000 1.300 1.000 1.200 800 700 1.100 700 600
+4|281.7|xóm Mền 1, xóm Mền Chiến xóm Cửa Lũy
+4|294.0|Liên Kết, xóm Phủ Vệ
+4|303.3|Đường liên thôn xóm
+4|312.8|Ngã ba cổng chào xóm
+4|319.0|Ngã ba nhà ông Bùi Minh
+4|325.1|46 Đồng Lạc đi qua ngã tư 2.000 1.300 1.000 1.200 800 700 1.100 700 600
+4|331.4|Viện xóm Cửa Luỹ
+4|337.5|trường tiểu học
+4|350.0|Ngã ba nhà Văn hóa xóm
+4|356.2|Ngã ba nhà văn hoá xóm
+4|362.3|47 Phủ Vệ đi ngã ba nhà ông 2.000 1.300 1.000 1.200 800 700 1.100 700 600
+4|368.6|Mền Liên Kết
+4|374.7|Lãm
+4|390.4|Ngã ba nhà văn hóa xóm Ngã ba nhà văn hoá xóm
+4|396.5|48 2.000 1.300 1.000 1.200 800 700 1.100 700 600
+4|402.8|Nam Thái Mền Liên Kết
+4|421.6|Ngã ba trường Mầm non Ngã ba nhà ông Bùi Văn
+4|427.7|49 2.000 1.300 1.000 1.200 800 700 1.100 700 600
+4|434.0|xóm Mền 2 cũ Án
+4|452.3|Ngã ba đối diện trường Ngã ba trường THCS,
+4|458.6|50 2.000 1.300 1.000 1.200 800 700 1.100 700 600
+4|464.7|THCS, xóm Đồng Lạc xóm Đồng Lạc
+4|482.9|Ngã ba nhà ông Đinh Văn
+4|489.2|Nhà ông Bùi Minh
+4|495.3|51 Chừng xóm Vố Dấp đi 1.000 900 700 700 600 400 600 500 400
+4|501.5|Vương, xóm Cương
+4|507.7|qua ngã tư xóm Cương
+4|527.8|Ngã ba nhà ông Đinh Văn Ngã ba gần hộ ông Đinh
+4|534.1|52 1.000 900 700 700 600 400 600 500 400
+4|540.2|Chừng xóm Vố Dấp Văn Nghiên xóm Rộc
+4|572.2|535 Bảng giá đất xã Yên Trị
+5|30.4|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+5|40.2|STT Tên đường, phố
+5|46.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+5|62.5|Ngã ba đối diện nhà văn
+5|74.8|hoá xóm Đôi Tân đi qua Ngã ba gần nhà ông
+5|81.1|53 Đường liên thôn xóm 1.000 600 400 400 300 200 300 200 100
+5|87.2|trường mầm non cũ xóm Nguyễn Duy Tý
+5|99.6|Liên Hợp
+5|117.9|Khu đấu giá QSDĐ tại
+5|124.2|54 1.600 700 500
+5|130.3|xóm Hổ Long
+5|148.5|Các khu đấu giá Khu đấu giá QSDĐ tại
+5|154.9|55 3.500 1.300 1.000
+5|161.0|xóm Liên Tiến
+5|173.5|Khu đấu giá QSDĐ tại
+5|179.7|56 2.500 900 700
+5|185.9|xóm Đồng Tâm
+5|198.4|Các tuyến đường khác
+5|210.7|57 chưa có tên trong bảng 500 300 200
+5|223.1|giá
+5|572.2|536 Bảng giá đất xã Yên Trị

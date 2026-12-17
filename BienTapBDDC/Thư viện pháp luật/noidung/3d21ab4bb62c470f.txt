@@ -1,0 +1,70 @@
+1|31.6|Phụ lục số 58
+1|45.8|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ KHẢ CỬU
+1|59.5|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|72.1|ĐVT: 1.000 đồng/m²
+1|84.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|91.2|STT Tên đường, phố
+1|97.9|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|110.4|Ngã ba đi nhà văn hóa
+1|116.7|Giáp địa giới xã Văn
+1|122.9|1 khu Măng Chẵng (nhà 1.400 800 600 600 300 200 400 200 160
+1|129.3|Miếu
+1|135.6|ông Nhiệm)
+1|148.1|Ngã ba đi nhà văn hóa
+1|160.6|2 khu Măng Chẵng (nhà Hết nhà ông Án Chính 2.200 1.200 900 900 500 400 700 400 300
+1|166.5|Đường liên xã Văn Miếu -
+1|173.3|ông Nhiệm)
+1|179.1|Khả Cửu nhánh 1
+1|185.8|Giáp địa giới xã Thượng
+1|191.9|3 Giáp nhà ông Án Chính 1.900 1.000 800 800 400 300 600 300 200
+1|198.4|Cửu cũ
+1|210.8|4 Giáp xã Khả Cửu cũ Ngã ba Sinh Tàn 600 330 240 240 220 200 180 150 120
+1|223.4|5 Ngã ba Sinh Tàn Ngã ba vào xóm Vì 600 330 240 240 220 200 180 150 120
+1|236.0|6 Ngã ba xóm Vì Nhà ông Dân 500 280 200 200 180 170 170 140 110
+1|248.7|Ngã ba hộ ông Thủ giáp Hết hộ ông Xoạn, xóm
+1|254.8|7 1.900 1.000 800 800 400 300 600 300 200
+1|261.3|nhánh 1 Câu Chùa
+1|273.8|Giáp hộ ông Xoạn, xóm Giáp địa giới xã Đông
+1|279.9|8 800 400 300 300 200 100 200 150 130
+1|285.8|Đường liên xã Văn Miếu - Câu Chùa Cửu cũ
+1|298.4|Khả Cửu nhánh 2 Giáp địa giới xã Khả Cửu Hộ ông Trung, xóm Quét,
+1|305.0|9 1.800 1.000 700 700 400 300 500 300 200
+1|311.5|cũ xã Đông Cửu
+1|323.9|Nhà ông Trung, xóm Ngã tư trường Tiểu học
+1|330.1|10 1.400 800 600 600 300 200 400 200 160
+1|336.5|Quét Đông Cửu
+1|348.9|11 Ông Lê xóm Mu Đi xã Long Cốc 800 400 300 300 200 100 200 150 130
+1|361.1|12 Đường liên thôn gồm các xóm: Dấu, Bư, Bầu, Vừn 1.800 1.000 700 700 400 300 500 300 200
+1|367.4|Đường liên thôn, xóm
+1|374.1|13 Trường Tiểu học Giáp xã Long Cốc 1.800 1.000 700 700 400 300 500 300 200
+1|386.3|14 Đường liên thôn còn lại 800 400 300 300 200 100 200 150 130
+1|399.4|Đất khu Chợ từ nhà ông
+1|411.9|15 Oanh đến nhà ông Xuân, 2.500 1.400 1.000 1.000 600 400 800 400 300
+1|424.7|đến nhà ông Hải
+1|437.1|Đất khu trung tâm, khu
+1|443.3|16 1.400 800 600 600 300 200 400 200 160
+1|449.7|vực chợ
+1|462.1|Hạ tầng đấu giá quyền
+1|468.3|*
+1|474.7|sử dụng đất
+1|488.8|Vị trí đấu giá tiếp giáp đường liên xã Văn Miếu -
+1|495.6|17 2.800 1.100 800
+1|501.4|Đấu giá quyền sử dụng đất Khả Cửu nhánh 1
+1|514.0|khu Ngán Vị trí đấu giá tiếp giáp các đường quy hoạch trong
+1|523.6|18 2.300 1.200 900
+1|529.4|dự án
+1|542.5|Dự án sắp xếp, bố trí ổn
+1|548.6|19 1.600 700 500
+1|555.1|định dân cư xã Khả Cửu
+1|572.1|281 Bảng giá đất xã Khả Cửu
+2|30.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.0|STT Tên đường, phố
+2|43.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|56.2|Dự án tái định cư xóm Hạ
+2|62.3|20 500 200 160
+2|68.8|Thành
+2|80.8|21 Đất khu dân cư tập trung Xóm Bãi Lau (bên kia bờ suối), khu suối Lú, khu 600 240 180
+2|100.1|Các tuyến đường khác
+2|106.3|22 600 240 180
+2|112.7|chưa có tên trong bảng giá
+2|572.1|282 Bảng giá đất xã Khả Cửu

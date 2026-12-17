@@ -1,0 +1,215 @@
+1|31.9|Phụ lục số 42
+1|46.7|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ ĐỒNG LƯƠNG
+1|61.9|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|75.6|ĐVT: 1.000 đồng/m²
+1|89.2|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|96.4|STT Tên đường, phố
+1|104.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|117.5|Giáp địa giới hành chính xã
+1|123.6|1 Hết Cống 3 cửa 5.000 2.800 2.000 2.000 1.100 800 1.500 800 600
+1|130.1|Hùng Việt
+1|142.6|Hết cây đa (giáp đất nhà
+1|148.7|2 Hết Cống 3 cửa 8.800 4.800 3.500 3.500 1.900 1.400 2.600 1.500 1.100
+1|155.2|ông Thân Phú)
+1|167.7|Hết địa giới hành chính xã
+1|173.4|Đường Quốc lộ 32C Hết cây đa (giáp đất nhà
+1|180.1|3 Đồng Lương (giáp xã Vạn 5.000 2.800 2.000 2.000 1.100 800 1.500 800 600
+1|186.5|ông Thân Phú)
+1|192.9|Xuân)
+1|211.6|Lối rẽ nhà văn hóa khu Đồn
+1|217.8|4 Ngã ba cầu Tứ Mỹ 3.500 1.900 1.400 1.400 800 600 1.100 600 400
+1|224.2|Vực (đường QL 32C cũ)
+1|243.0|Hết đường rẽ vào trường
+1|255.5|5 Tiếp giáp Quốc lộ 32C Tiểu học xã Đồng Lương 4.200 2.300 1.700 1.700 900 700 1.300 700 500
+1|268.2|cũ
+1|280.7|Hết đường rẽ vào trường
+1|287.0|Tiếp giáp đường Liên Vùng
+1|293.2|6 Tiểu học xã Đồng Lương 3.200 1.800 1.300 1.300 700 500 1.000 500 400
+1|299.6|(TL 315D)
+1|305.9|cũ
+1|323.6|Giáp đất sân bay Quân sự
+1|336.2|Tiếp giáp đường Liên Vùng (xã Điêu Lương cũ) +
+1|342.4|7 3.400 1.500 1.100 1.100 600 400 800 500 300
+1|348.8|(TL 315D) nhánh rẽ ra đường Liên
+1|361.4|Vùng (nhà ông Đỗ Hải Lý)
+1|379.0|Đường Tỉnh lộ 313C Đường Liên vùng (TL
+1|391.6|315D hết đất nhà ông
+1|397.9|8 Sân bay Quân sự 2.500 1.400 1.000 1.000 600 400 800 400 300
+1|404.2|Nguyễn Đức Chính khu
+1|416.9|Xóm Làng)
+1|435.0|Nối đường Liên vùng (TL Đầu cầu Yên Dưỡng (hết
+1|447.5|9 315D từ nhà bà Nguyễn Thị đất ông Nguyễn Đình 3.000 1.700 1.200 1.200 700 500 900 500 400
+1|460.2|Ngọc) Nguyên khu Dốc Thặng)
+1|478.3|Giáp địa giới hành chính xã
+1|484.5|Cầu Yên Dưỡng (hết đất
+1|490.9|Hùng Việt (hết đất nhà ông
+1|497.1|10 ông Nguyễn Đình Nguyên 2.500 1.400 1.000 1.000 600 400 800 400 300
+1|503.5|Nguyễn Văn Hùng khu
+1|509.7|khu Dốc Thặng)
+1|516.1|Song Nưa)
+1|528.6|Đường liên vùng (TL Địa giới hành chính xã Giáp địa giới hành chính xã
+1|534.7|11 3.500 1.900 1.400 1.500 800 600 1.200 700 500
+1|541.2|315D) Đồng Lương Hùng Việt
+1|572.1|221 Bảng giá đất xã Đồng Lương
+2|31.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|38.9|STT Tên đường, phố
+2|46.6|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|60.0|Tiếp giáp Tỉnh lộ 313C Ngã rẽ đường liên khu (hết
+2|72.5|12 (nhà ông Hoàng Viên khu đất nhà ông Hương Duyên 3.000 1.700 1.200 1.500 800 600 1.200 600 500
+2|85.2|Xóm Đồi) khu Xóm Đồi)
+2|97.1|Đường Đê Sông Bứa Tiếp giáp địa giới hành
+2|103.8|Ngã rẽ đường liên khu (nhà
+2|110.2|chính xã Thọ Văn (hết đất
+2|116.4|13 ông Hương Duyên khu xóm 2.200 1.200 900 1.100 600 400 900 500 400
+2|122.8|nhà ông Long Xuân khu Xi
+2|129.0|Đồi)
+2|135.4|Hen)
+2|147.9|Đầu Cầu Või (nhà ông Lê
+2|154.0|14 Tiếp giáp QL 32C 2.100 1.160 840 840 460 340 630 350 250
+2|160.5|Tiến Mạnh khu Või)
+2|166.1|Đường đê tả hữu Ngòi
+2|172.9|Tiếp nối đường ĐH 42 (hết
+2|178.7|Cỏ
+2|185.4|15 Đầu Cầu Või đất nhà ông Hà Văn Hưng 2.100 1.160 840 840 460 340 630 350 250
+2|198.2|khu Đồng Chè)
+2|210.6|Tiếp giáp QL 32C (nhà ông
+2|216.8|16 Tiếp giáp xã Hùng Việt 3.000 1.400 1.000 1.000 600 400 800 400 300
+2|223.2|Ninh khu Trung Thị)
+2|242.0|Tiếp giáp đường Quốc lộ Nối đường trục xã (hết đất
+2|248.2|17 2.500 1.400 1.000 1.000 600 400 800 400 300
+2|254.6|32C (nhà ông Khánh Thể) nhà ông Mai khu Cự Minh)
+2|273.4|Tiếp giáp đường trục xã Tiếp giáp xã Hùng Việt (hết
+2|285.9|18 (nhà ông Công, khu Tân đất nhà ông Năm Trường 2.100 1.160 840 840 460 340 630 350 250
+2|298.6|Lập) khu Xóm Làng)
+2|311.1|Tiếp giáp đường đê sông
+2|317.3|Ngã ba đi Cầu Kẻng (hết
+2|323.6|19 Bứa (ông Tính Loan khu Xi 1.700 940 680 680 370 270 510 280 200
+2|329.9|đất nhà ông Tuấn Hiền)
+2|336.3|Hen)
+2|351.9|Ngã ba đi Cầu Kẻng (nhà Đường liên vùng (TL
+2|358.3|20 1.500 830 600 600 330 240 450 250 180
+2|364.5|ông Tuấn Hiền) 315D)
+2|376.5|Đường trục chính xã
+2|380.3|Tiếp giáp đường làng nghề
+2|386.6|Tiếp giáp đường TL313C
+2|392.8|21 (hết đất nhà ông Khai Tòng 1.700 940 680 680 370 270 510 280 200
+2|399.2|(đất nhà Dung Mai)
+2|405.5|khu Xi Hen)
+2|424.2|Tiếp giáp đường đê sông
+2|430.5|Tiếp giáp đường TL313C
+2|436.8|22 Bứa (hết đất nhà ông Thanh 2.000 1.000 700 700 400 300 500 300 200
+2|443.1|(nhà Xứ Hoàn)
+2|449.4|Dự khu Thống Nhất)
+2|468.2|Đường rẽ ra đình Thượng
+2|480.7|23 Quốc lộ 32C (hết đất nhà ông Hà Văn 2.100 1.160 840 840 460 340 630 350 250
+2|493.4|Sơn khu Sậu)
+2|505.8|Tỉnh lộ 313C (hết đất nhà
+2|512.0|Đường rẽ ra đình Thượng
+2|518.4|ông Hiệp Hội (khu Song
+2|524.6|24 (nhà ông Hà Văn Sơn khu 1.700 900 700 700 400 300 500 300 200
+2|531.0|Nưa) + tuyến rẽ đi gò Cốc,
+2|537.2|Sậu)
+2|543.6|tiếp giáp xã Hùng Việt)
+2|572.1|222 Bảng giá đất xã Đồng Lương
+3|31.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|38.9|STT Tên đường, phố
+3|46.6|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|62.8|Nhà ông Ninh (khu Trung Hết trường Tiểu học Điêu
+3|69.0|25 2.100 1.160 840 840 460 340 630 350 250
+3|75.4|Thị) (tiếp giáp QL 32C) Lương (khu Đồng Chè)
+3|93.6|Trạm y tế xã (khu Đồng Hết đất nhà ông Kế Thảo
+3|99.9|26 1.700 900 700 700 400 300 500 300 200
+3|106.2|Chè) (khu Sậu)
+3|121.7|Hết trường Tiểu học Đồng
+3|134.2|27 Nhà bà Tư Kha Lương thuộc địa bàn xã 2.000 1.100 800 800 400 300 600 300 200
+3|142.9|Đất hai bên đường liên
+3|146.9|Đồng Lương
+3|155.5|thôn, liên xóm
+3|161.7|Cổng trường Tiểu học Hết đất nhà ông Liên Chuẩn
+3|167.9|28 1.400 770 560 560 310 220 420 230 170
+3|174.3|Đồng Lương (khu Đồn Ngựa)
+3|189.3|Nhà Hông Đại (khu Đồn
+3|201.8|29 Vực) (tiếp giáp đường Bến đò Vực 1.400 770 560 560 310 220 420 230 170
+3|214.5|QL32C cũ)
+3|227.0|Nhà ông Tuấn Hiền (khu Hết đất nhà ông Định Lý
+3|233.2|30 1.500 830 600 600 330 240 450 250 180
+3|239.6|Đá Hen) (khu Đá Hen)
+3|252.0|Đất hai bên đường nhựa,
+3|264.5|31 bê tông rộng từ 3 m trở 1.200 700 500 500 300 200 400 200 130
+3|277.2|lên
+3|296.0|Đất hai bên đường nhựa,
+3|302.2|32 800 440 320 320 180 130 240 130 110
+3|308.6|bê tông rộng dưới 3 m
+3|327.4|Đất hai bên đường đất
+3|333.5|33 600 330 240 240 130 100 180 110 100
+3|340.0|rộng từ 3 m trở lên
+3|352.4|Khu dân cư, khu đấu
+3|358.6|*
+3|365.0|giá
+3|376.9|Khu tái định cư Yên
+3|383.0|34 3.000 1.200 900
+3|389.5|Dưỡng
+3|401.8|Xây dựng điểm dân cư
+3|414.5|nông thôn Gò Mâu, khu
+3|420.7|35 3.000 1.200 900
+3|427.1|Huân Trầm 1, xã Đồng
+3|439.7|Lương
+3|455.1|Xây dựng điểm dân cư
+3|467.7|nông thôn Cầu Trẹo,
+3|474.0|36 2.500 1.000 800
+3|480.3|khu Huân Trầm 2, xã
+3|492.9|Đồng Lương
+3|511.0|Xây dựng điểm dân cư
+3|523.7|nông thôn Gò Cọ, khu
+3|529.9|37 3.000 1.200 900
+3|536.3|Huân Trầm 2, xã Đồng
+3|548.9|Lương
+3|572.1|223 Bảng giá đất xã Đồng Lương
+4|31.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|38.9|STT Tên đường, phố
+4|46.6|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|59.9|Xây dựng điểm dân cư
+4|72.5|nông thôn Đồng Ao,
+4|78.7|38 4.000 1.600 1.200
+4|85.1|khu Xóm Làng, xã Đồng
+4|97.7|Lương
+4|110.2|Xây dựng điểm dân cư
+4|122.7|39 nông thôn Bãi Tế, khu 4.000 1.600 1.200
+4|135.4|Või, xã Đồng Lương
+4|147.7|Xây dựng điểm dân cư
+4|160.3|nông thôn đồi Bãi Bét,
+4|166.6|40 5.000 2.000 1.500
+4|172.9|khu Või, xã Đồng
+4|185.5|Lương
+4|197.9|Xây dựng điểm dân cư
+4|210.5|nông thôn đồi Đồng
+4|216.8|41 3.000 1.200 900
+4|223.1|Quán, khu Đồn Điền, xã
+4|235.7|Đồng Lương
+4|248.1|Xây dựng điểm dân cư
+4|260.7|nông thôn Dục Thừa,
+4|266.9|42 4.000 1.600 1.200
+4|273.3|khu Tân Phú, xã Đồng
+4|285.9|Lương
+4|298.2|Xây dựng điểm dân cư
+4|310.9|nông thôn Quan Dao,
+4|317.1|43 4.000 1.600 1.200
+4|323.5|khu Tân Phú, xã Đồng
+4|336.1|Lương
+4|348.4|Xây dựng điểm dân cư
+4|361.0|nông thôn Dốc Đỏ, khu
+4|367.3|44 4.000 1.600 1.200
+4|373.6|Vạn Thắng, xã Đồng
+4|386.2|Lương
+4|404.8|Xây dựng điểm dân cư
+4|417.5|45 nông thôn Gò Đình, khu 4.000 1.600 1.200
+4|430.1|Xi Hen, xã Đồng Lương
+4|448.8|Xây dựng điểm dân cư
+4|461.4|nông thôn Ao bà Giác,
+4|467.6|46 7.000 2.800 2.100
+4|474.0|khu Đồn Vực, xã Đồng
+4|486.6|Lương
+4|499.0|Các tuyến đường khác
+4|511.5|47 chưa có tên trong bảng 500 200 150
+4|524.3|giá
+4|572.1|224 Bảng giá đất xã Đồng Lương

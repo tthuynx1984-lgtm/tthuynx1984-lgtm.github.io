@@ -1,0 +1,52 @@
+1|38.1|Phụ lục số 131
+1|46.2|BẢNG GIÁ ĐẤT Ở, ĐẤT THƯƠNG MẠI DỊCH VỤ, ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ THÁI HÒA
+1|54.3|(Kèm theo Nghị quyết số: 85 /NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|62.4|ĐVT: 1.000 đồng/m²
+1|71.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+1|75.9|STT Tên đường, phố
+1|80.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số tờ Số thửa Số tờ Số thửa
+1|90.8|Giáp địa phận xã Liên Hòa Đường Quốc lộ 2C 3 .300 1 .700 1 .000 2 .400 1 .200 7 00 1 .800 9 00 5 00 Tờ bản đồ 43 523 Tờ bản đồ 50 239
+1|95.7|1 Đường tỉnh lộ 307
+1|101.7|Giáp địa phận xã Lập Thạch Giáp địa phận xã Liên Hòa 2 .750 1 .200 6 00 1 .700 9 00 5 00 1 .400 7 00 4 00 Tờ bản đồ 48 16 Tờ bản đồ 52 37
+1|112.6|Từ cầu Liễn Sơn Cửa hàng xăng dầu Hải Gia Long 3 .300 1 .700 1 .000 2 .400 1 .200 7 00 1 .800 9 00 5 00 Tờ 48 370 Tờ 16 178
+1|117.5|2 Đường Quốc lộ 2C
+1|123.5|Cửa hàng xăng dầu Hải Gia Long Hết địa phận xã Thái Hòa 2 .750 1 .700 8 00 1 .900 1 .100 6 00 1 .500 9 00 5 00 Tờ bản đồ 66 180 Tờ bản đồ 18 13
+1|134.0|Đoạn đi từ cầu Liễn Sơn (cũ) đến ngã ba đi cầu
+1|137.3|3 Cầu Liễn Sơn (cũ) Ngã ba đi cầu Liễn Sơn mới 2 .200 1 .100 7 00 1 .600 8 00 5 00 1 .200 6 00 4 00 Tờ bản đồ 44 648 Tờ bản đồ 48 115
+1|141.0|Liễn Sơn mới
+1|150.9|4 Đất khu dân cư hai bên đường liên xã, đường huyện lộ còn lại 1 .100 8 00 6 00 8 00 6 00 4 00 6 00 5 00 3 00 Tờ bản đồ 32 329 Tờ bản đồ 18 304
+1|161.4|Khu đấu giá Đồng Xốc, đoạn tiếp giáp đường QL 2C (băng 1) 1 5.400 9 .200 7 .700 Tờ bản đồ 33 từ 697 đến 711 Tờ bản đồ 33 từ Thửa 725 đến Thửa
+1|168.5|743
+1|174.4|Khu đất đấu giá, đất dịch vụ đất giãn dân khu vực
+1|177.5|5 Đồng Xốc, thôn Đình Tre, xã Thái Hòa Băng 2, Băng 3 khu đấu giá Đồng Xốc 9 .900 5 .900 5 .000 Tờ bản đồ 33 từ Thửa 682 đến Tờ bản đồ 33 từ Thửa đất số 714 đến
+1|184.6|Thửa 696 Thửa đất số 756
+1|194.1|Băng 4, Băng 5 khu đấu giá, dịch vụ Đồng Xốc 5 .500 3 .300 2 .800 Tờ bản đồ 32 Thửa đất số 534 Tờ bản đồ 32 Thửa đất số 570
+1|205.0|6 Khu đấu giá Cầu Thần, xã Liễn Sơn cũ 1 1.000 5 .500 6 .600 5 .500 Tờ bản đồ 49 590 Tờ 49 604
+1|215.9|7 Khu đấu giá dịch vụ Gốc Đa - Vinh Phú 4 .400 2 .600 2 .200 Tờ bản đồ 41 498 Tờ 41 519
+1|226.9|8 Khu Đấu giá Đồng Ngò 1 1.000 6 .600 5 .500 Tờ bản đồ 49 532 Tờ 49 548
+1|237.8|9 Khu đấu giá dịch vụ Cửa Đình - Dương Chỉ 2 .200 1 .300 1 .100 Tờ bản đồ 40 448 Tờ 40 457
+1|248.7|Khu vực Đấu giá quyền sử dụng đất tại đồng Ổ Gà Tiếp giáp đường QL 2C 1 2.100 7 .300 6 .100 Tờ bản đồ 73 344 Tờ bản đồ 73 49;51
+1|253.9|10
+1|257.7|thôn Hữu Phúc xã Bắc Bình cũ Tiếp giáp đường nội khu đấu giá 6 .600 4 .000 3 .300
+1|270.5|Khu vực Đấu giá quyền sử dụng đất tại Lò Ngói Tiếp giáp đường QL 2C 1 3.200 7 .900 6 .600 Tờ bản đồ 56 251 Tờ bản đồ 56 46
+1|275.7|11
+1|279.5|thôn Hữu Phúc xã Bắc Bình cũ Tiếp giáp đường nội khu đấu giá 7 .700 4 .600 3 .900
+1|292.4|12 Khu Tái định cư dự án Nghĩa trang nhân dân huyện Lập Thạch cũ 3 .300 2 .000 1 .700 Tờ bản đồ 33 31 Tờ bản đồ 33 21;40
+1|303.4|Tờ 66 Thửa 124 Tờ 63 (BB) thửa 211 (BB)
+1|306.6|13 Tuyến đường Từ Cầu Chang (xã Bắc Bình cũ) đi thôn Tây Sơn (xã Thái Hòa cũ) đến thôn Vinh Quang (xã Liễn Sơn cũ) 1 .100 8 00 6 00 8 00 6 00 4 00 6 00 5 00 3 00
+1|310.5|Tờ 11 (TH) Thửa 152(TH) Tờ 18 (TH) Thửa 304(TH)
+1|320.7|14 Tuyến đường Từ ngã ba Nhà Văn Hóa thôn Đá Trắng đến khu vực dân cư Vườn Quýt thôn Hồng Phong (xã Liễn Sơn cũ) 1 .100 8 00 6 00 8 00 6 00 4 00 6 00 5 00 3 00 Tờ 50 Thửa 569(LS) tờ 59 Thửa 13 (LS)
+1|331.6|15 Tuyến đường phòng hộ, cứu hộ rừng kết hợp đường giao thông khu vực Chùa Bảo Đài (xã Liễn Sơn cũ) 1 .100 8 00 6 00 8 00 6 00 4 00 6 00 5 00 3 00 Tờ 26 Thửa 15(LS) tờ 01 Thửa 1 (LS)
+1|342.6|16 Tuyến đường từ trường THCS Hoa Sơn đi thôn Vinh Phú, Vinh Quang, Bình Chỉ (Tuyến liên xã Liễn Sơn cũ) 1 .100 8 00 6 00 8 00 6 00 4 00 6 00 5 00 3 00
+1|352.4|Thửa 763 (TH) tờ 36 Thửa 137 (TH)
+1|355.5|17 Tuyến đường từ Quốc lộ 2C (Thổ cư bà Oanh Thành) thôn Đình Tre đi thôn Vinh Phú, thôn Thắng Lợi đến tỉnh lộ 307 (Thái Hòa cũ) 1 .100 8 00 6 00 8 00 6 00 4 00 6 00 5 00 3 00 Tờ 39; Tờ 50
+1|359.5|Thửa 519(LS) tờ 42 Thửa 217 (LS)
+1|368.5|18 Khu Vườn Quýt thôn Hồng Phong 1 .500 1 .000 8 00
+1|379.4|Tiếp giáp đường QL 2C 1 3.200 8 .700 7 .300
+1|384.6|19 Khu Cổng Ngựa thôn Làng Sen
+1|390.3|Tiếp giáp đường nội khu 7 .700 5 .100 4 .200
+1|401.2|Khu nhà ở nông thôn tại đồng Nhồi, thôn Rừng Tiếp giáp đường QL 2C 1 3.200 8 .700 7 .300
+1|406.4|20
+1|410.2|Khảng, xã Thái Hòa cũ Tiếp giáp đường nội khu 7 .700 5 .100 4 .200
+1|423.1|21 Khu đất đấu giá QSD đất Cung giao thông 15-Hạt 3 tại khu vực Liễn Sơn (cũ), xã Thái Hoà cũ 1 1.000 5 .500 6 .600 5 .500
+1|566.5|571 Bảng giá đất xã Thái Hòa

@@ -1,0 +1,233 @@
+1|31.7|Phụ lục số 33
+1|47.4|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ HẠ HÒA
+1|63.0|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|77.9|ĐVT: 1.000 đồng/m²
+1|96.0|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|101.8|STT Tên đường, phố
+1|108.8|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|121.0|Giáp địa giới hành chính Ngã ba đường đi Làng
+1|134.0|1 xã Yên Kỳ (xã Phương Trầm, xã Yên Kỳ (xã 2.800 1.600 1.100 1.100 600 500 900 500 300
+1|147.0|Viên cũ) Hương Xạ cũ)
+1|160.0|Ngã ba đường đi Làng
+1|173.0|2 Trầm, xã Yên Kỳ (xã Giao đường tỉnh lộ 314 3.300 1.800 1.300 1.300 700 500 1.000 500 400
+1|186.0|Hương Xạ cũ)
+1|198.7|Đường Quốc lộ 70B Đường rẽ vào NVH khu
+1|205.6|3 Giao đường tỉnh lộ 314 3.500 1.900 1.400 1.400 800 600 1.100 600 400
+1|211.7|(đường Hùng Vương) 2 (xã Ấm Hạ cũ)
+1|225.1|Đường rẽ vào NVH khu Giao thị trấn Hạ Hòa (cũ)
+1|231.6|4 3.000 1.700 1.200 1.200 700 500 900 500 400
+1|238.1|2 (xã Ấm Hạ cũ) và xã Ấm Hạ (cũ)
+1|251.2|Giao thị trấn Hạ Hòa (cũ) Ngã 3 dốc ông Thành
+1|257.6|5 5.700 3.100 2.300 2.300 1.300 900 1.700 900 700
+1|264.1|và xã Ấm Hạ (cũ) cháy
+1|277.2|Ngã 3 dốc ông Thành
+1|283.7|6 Cầu Hạ Hòa 7.600 4.200 3.000 3.000 1.700 1.200 2.300 1.300 900
+1|290.2|cháy
+1|303.3|Giáp xã Đan Thượng (xã Cầu Lửa Việt, khu 1 (thị
+1|309.7|7 7.600 4.200 3.000 4.800 2.600 1.900 3.600 2.000 1.400
+1|316.2|Tứ Hiệp cũ) trấn Hạ Hòa cũ)
+1|328.8|Đường Quốc lộ 2D (đường Cầu Lửa Việt, khu 1 (thị
+1|335.8|8 Ngã ba Bưu điện 9.500 5.200 3.800 4.800 2.600 1.900 3.600 2.000 1.400
+1|341.8|Lạc Long Quân) trấn Hạ Hòa cũ)
+1|355.3|Công ty TNHH chè Cúc
+1|361.8|9 Ngã ba Bưu điện 13.700 7.500 5.500 6.400 3.500 2.600 4.800 2.600 1.900
+1|368.3|Đạt
+1|381.4|Giáp địa giới hành chính
+1|387.9|Công ty TNHH chè Cúc
+1|394.3|10 Đường Quốc lộ 2D xã Vĩnh Chân (xã Lang 7.400 4.100 2.900 2.900 1.600 1.200 2.200 1.200 900
+1|400.8|Đạt
+1|407.3|Sơn cũ)
+1|427.5|Ngã 3 giao với đường Ngã tư đường vùng đồi
+1|434.0|11 4.000 2.200 1.600 1.600 900 600 1.200 700 500
+1|440.4|QL70B Gia Điền
+1|460.6|Ngã tư đường vùng đồi
+1|467.1|12 Ngã 3 nhà bà Huế 1.300 720 520 520 290 210 390 220 160
+1|471.8|Đường tỉnh 314 Gia Điền
+1|492.3|13 Ngã 3 nhà bà Huế Ngã 3 nhà ông Đức Liễu 1.600 900 600 600 400 300 500 300 200
+1|511.0|Giáp ngã 3 xã Đan
+1|517.5|14 Ngã 3 nhà ông Đức Liễu 1.300 720 520 520 290 210 390 220 160
+1|524.0|Thượng (Hà Lương cũ)
+1|543.5|15 Đường huyện 62 Cổng chùa khu 1 Khu 3, giáp xã Ấm Hạ cũ 1.300 720 520 520 290 210 390 220 160
+1|571.7|183 Bảng giá đất xã Hạ Hoà
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|36.5|STT Tên đường, phố
+2|43.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|55.7|Nhà ông Tăng (khu 5 thị Nhà ông Hai khu 4 (xã
+2|62.2|16 3.800 2.100 1.500 1.500 800 600 1.100 600 500
+2|68.7|trấn Hạ Hoà cũ) Minh Hạc cũ)
+2|81.8|Trạm biến áp số 4 (ngã
+2|94.8|Nhà ông Hai khu 4 (xã ba ông Thiện Tiệp),
+2|101.2|17 2.500 1.400 1.000 1.000 600 400 800 400 300
+2|107.7|Minh Hạc cũ) thuộc khu 4 xã Minh Hạc
+2|113.7|Đường huyện 60
+2|120.7|(cũ)
+2|133.8|Trạm biến áp số 4 (ngã
+2|140.2|Giáp địa giới hành chính
+2|146.7|ba ông Thiện Tiệp),
+2|153.2|18 xã Yên Kỳ (xã Lang Sơn 2.200 1.200 900 900 500 400 700 400 300
+2|159.7|thuộc khu 4 xã Minh Hạc
+2|166.2|cũ)
+2|172.6|(cũ)
+2|185.7|Đường rẽ vào Trường
+2|192.2|19 Ngã ba bưu điện 12.600 6.900 5.100 5.600 3.100 2.200 4.200 2.300 1.700
+2|198.7|THPT Hạ Hòa
+2|211.8|Đường rẽ vào Trường Ngã 3 rẽ vào trường tiểu
+2|217.8|20 Đường Âu Cơ 9.500 5.200 3.800 5.600 3.100 2.200 4.200 2.300 1.700
+2|224.8|THPT Hạ Hòa học Hạ Hòa
+2|237.8|Ngã 3 rẽ vào trường tiểu Đến ngã ba dốc ông
+2|244.3|21 8.400 4.600 3.400 5.600 3.100 2.200 4.200 2.300 1.700
+2|250.8|học Hạ Hòa Thành cháy, QL.70B
+2|263.9|22 Phố Ấm Thượng Ngã ba chợ Hạ Hòa Ga Ấm Thượng 9.500 5.200 3.800 5.600 3.100 2.200 4.200 2.300 1.700
+2|283.3|Nhà ông Khôi qua ngã tư
+2|289.8|23 Phố Ao Châu Giáp xã Minh Hạc (cũ) 8.200 4.500 3.300 3.300 1.800 1.300 2.500 1.400 1.000
+2|296.3|nối đường Quốc lộ 70B
+2|319.2|Ban Chỉ huy quân sự
+2|325.7|24 Phố Chu Văn An Nối ngã ba Quốc lộ 70B 6.300 3.500 2.500 2.500 1.400 1.000 1.900 1.000 800
+2|332.2|huyện (cũ)
+2|348.6|Nhà bà Loan Lý (qua nhà
+2|355.1|25 Bến thuyền Ao Châu 5.700 3.100 2.300 2.300 1.300 900 1.700 900 700
+2|361.6|ông Lý Kiểm)
+2|365.3|Phố Lửa Việt
+2|378.9|26 Nhà ông Kiểm Đập Bờ Dài 5.700 3.100 2.300 2.300 1.300 900 1.700 900 700
+2|396.0|Trung tâm Bồi dưỡng Đường vào trường THPT
+2|402.5|27 8.800 4.900 3.500 3.500 1.900 1.400 2.700 1.500 1.100
+2|409.0|Chính trị Hạ Hòa
+2|415.1|Phố Côn Nhạc
+2|422.1|Đường vào trường THPT Điểm giao với đường phố
+2|428.6|28 9.500 5.200 3.800 3.800 2.100 1.500 2.800 1.600 1.100
+2|435.0|Hạ Hòa Ao Châu
+2|448.1|Qua Chùa Kim Sơn đến
+2|454.6|29 Phố Trần Nhân Tông Hiệu sách nhân dân 5.700 3.100 2.300 2.300 1.300 900 1.700 900 700
+2|461.1|nhà ông Bình
+2|474.2|30 Phố Gò Mây Giáp nhà ông Hải Giang Nhà ông Dũng Minh 5.700 3.100 2.300 2.300 1.300 900 1.700 900 700
+2|487.1|Giao với đường Hùng
+2|493.6|31 Phố Tố Hữu Nhà ông Hoan Dương 12.600 6.900 5.100 5.100 2.800 2.000 3.800 2.100 1.500
+2|500.1|Vương (QL70B)
+2|513.2|Ngã 3 rẽ vào trường tiểu
+2|519.6|32 Phố Cao Sơn Nối đường phố Ao Châu 5.700 3.100 2.300 2.300 1.300 900 1.700 900 700
+2|526.1|học Hạ Hòa
+2|539.2|Giao với đường Hùng
+2|545.7|33 Phố Thao Giang Chợ Hạ Hòa 6.800 3.800 2.700 2.700 1.500 1.100 2.100 1.100 800
+2|552.2|Vương (QL70B)
+2|571.7|184 Bảng giá đất xã Hạ Hoà
+3|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|36.5|STT Tên đường, phố
+3|43.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|62.2|Cổng cũ Trung tâm y tế
+3|68.7|UBND huyện Hạ Hòa
+3|75.2|34 huyện Hạ Hòa và lối rẽ 10.000 5.500 4.000 4.000 2.200 1.600 3.000 1.600 1.200
+3|81.7|(cũ)
+3|88.2|đến đường phố Côn Nhạc
+3|94.3|Phố Hàn Thuyên
+3|107.7|Nhà ông Cường (Thanh),
+3|114.2|Giao với đường Hùng
+3|120.7|35 khu 5 (thị trấn Hạ Hòa 7.600 4.200 3.000 3.000 1.700 1.200 2.300 1.300 900
+3|127.2|Vương (QL70B)
+3|133.6|cũ)
+3|146.7|Ngã ba nhà ông Hưng
+3|153.2|36 Nhà bà Cánh khu 2 4.700 2.600 1.900 1.900 1.000 800 1.400 800 600
+3|159.7|Thủy giáp Quốc lộ 2D
+3|172.8|Nhà bà Cánh khu 2 (qua
+3|185.7|37 khu đấu giá Đầm Sen khu Nhà ông Lập Ước khu 3 4.700 2.600 1.900 2.300 1.200 900 1.800 1.000 700
+3|198.7|3)
+3|211.3|Đường trục chính xã Đất nhà ông Hoan Dương
+3|218.3|38 Nhà ông Lập Ước khu 3 3.200 1.700 1.300 1.500 800 600 1.200 700 500
+3|224.8|nối đường ĐH60
+3|237.8|Trạm biến áp số 4 (ngã
+3|250.8|ba ông Thiện Tiệp),
+3|257.3|39 Nhà bà Cánh khu 2 3.500 1.900 1.400 1.400 800 600 1.000 600 400
+3|263.8|thuộc khu 4 xã Minh Hạc
+3|276.7|(cũ)
+3|289.8|Ngã 3 cổng ông Thắng
+3|296.3|40 Cổng nhà văn hóa khu 4 1.300 720 520 600 290 210 480 220 160
+3|302.8|Điểu
+3|315.9|Giáp địa giới hành chính
+3|328.8|41 Tỉnh lộ 314 xã Đan Thượng (xã Tứ 1.300 720 520 520 290 210 390 220 160
+3|334.8|Đường liên xã
+3|341.8|Hiệp cũ)
+3|354.9|Cổng nhà bà Lựa, khu 3
+3|361.3|42 Nhà bà Thỏa, khu 8 1.300 720 520 520 290 210 390 220 160
+3|367.8|xã Ấm Hạ (cũ)
+3|380.4|43 Đoạn đường liên xã còn lại 1.100 600 400 400 250 200 300 200 100
+3|397.7|Ngã 3 tiếp giáp đường
+3|410.7|44 tỉnh 314 nhà ông Tân Nối với đường ĐH62 1.300 720 520 520 290 210 390 220 160
+3|423.6|Hoa
+3|444.5|Ngã 3 nhà ông Tú khu 7 Giao đường ĐH62 xã Gia
+3|451.0|45 1.300 720 520 520 290 210 390 220 160
+3|457.5|(xã Ấm Hạ cũ) Điền (cũ)
+3|472.6|Đường trục xã, nội thị
+3|478.6|Ngã ba đường đi Làng Giáp địa giới hành chính
+3|491.6|46 Trầm, xã Yên Kỳ (xã xã Yên Kỳ (xã Hương Xạ 1.300 720 520 520 290 210 390 220 160
+3|504.5|Hương Xạ cũ) cũ)
+3|524.1|Ngã ba đường đi Làng Giáp địa giới hành chính
+3|537.1|47 Trầm, xã Yên Kỳ (xã xã Yên Kỳ (xã Phương 1.300 720 520 520 290 210 390 220 160
+3|550.0|Hương Xạ cũ) Viên cũ)
+3|571.7|185 Bảng giá đất xã Hạ Hoà
+4|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|36.5|STT Tên đường, phố
+4|43.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|55.7|Cống qua đường gần nhà
+4|68.7|48 Văn hóa khu 6 (thị trấn Giáp xã Ấm Hạ (cũ) 4.000 2.200 1.600 1.600 900 600 1.200 700 500
+4|81.7|Hạ Hòa cũ)
+4|94.8|49 Viện Kiểm sát, Toà án Chợ Hạ Hòa 4.000 2.200 1.600 1.600 900 600 1.200 700 500
+4|107.2|50 Đường bê tông song song với đường sắt 4.000 2.200 1.600 1.600 900 600 1.200 700 500
+4|125.4|Ngã 3 tiếp giáp đường
+4|138.3|51 QL 70B (nhà ông Doanh Giao với đường ĐH62 1.100 600 400 400 250 200 300 200 100
+4|151.3|Tính)
+4|155.5|Các tuyến đường khác
+4|168.9|Ngã 3 nhà bà Tạch khu 3
+4|175.4|Nhà ông Châu Thảo khu
+4|181.9|52 (khu đấu giá Đầm Sen 2.500 1.400 1.000 1.200 700 500 1.000 500 400
+4|188.4|2 xã Minh Hạc (cũ)
+4|194.9|khu 3)
+4|208.0|Đoạn nắn tuyến từ nhà
+4|214.4|Nhà Luân Khoa khu 5
+4|220.9|53 ông Đạo Quế khu 4 (Gia 1.300 700 500 600 300 200 500 300 200
+4|227.4|(Gia Điền cũ)
+4|233.9|Điền cũ)
+4|251.0|54 Đường nội thị còn lại thuộc thị trấn Hạ Hòa cũ 3.200 1.700 1.300 1.300 700 500 900 500 400
+4|272.3|Giáp xã Đan Thượng (xã Cầu Lửa Việt, khu 1 (thị
+4|278.8|55 4.000 2.200 1.600 1.600 900 600 1.200 700 500
+4|285.2|Tứ Hiệp cũ) trấn Hạ Hòa cũ)
+4|293.4|Đường gom
+4|303.1|Đoạn đường liên thôn xóm của Ấm Hạ, Gia Điền,
+4|310.1|56 800 440 320 320 180 130 240 130 100
+4|316.1|Minh Hạc
+4|335.9|57 Đường 17,5 m 12.000 4.800 3.600
+4|345.0|Khu nhà ở đô thị Đầm Phai
+4|356.2|58 Đường 13,5 m 10.000 4.000 3.000
+4|372.3|Khu đấu giá, khu tái
+4|378.7|*
+4|385.2|định cư
+4|400.9|Khu đấu giá tại khu 10 TT
+4|407.4|59 13.000 6.000 4.500
+4|413.9|Hạ Hòa cũ (LK01)
+4|430.4|Khu đấu giá tại khu 3 TT
+4|436.8|60 13.000 5.600 4.200
+4|443.3|Hạ Hòa cũ
+4|456.4|Khu đấu giá tại khu 11 TT
+4|462.9|61 12.000 4.800 3.600
+4|469.4|Hạ Hòa cũ
+4|482.4|Khu đấu giá tại khu 8 Ấm
+4|488.9|62 5.000 2.000 1.500
+4|495.4|Hạ cũ
+4|508.5|Khu đấu giá tại khu 3
+4|515.0|63 6.000 2.400 1.800
+4|521.5|Minh Hạc cũ
+4|534.5|Khu TĐC tại khu 2 Ấm Hạ
+4|541.0|64 2.000 800 600
+4|547.5|cũ
+4|571.7|186 Bảng giá đất xã Hạ Hoà
+5|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+5|36.5|STT Tên đường, phố
+5|43.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+5|55.7|Khu TĐC tại khu 5 Ấm Hạ
+5|62.2|65 4.000 1.600 1.200
+5|68.7|cũ
+5|82.2|Các tuyến đường khác chưa có tên trong bảng giá tại
+5|89.1|66 2.100 800 600
+5|95.1|Các tuyến đường khác thị trấn Hạ Hòa cũ
+5|108.9|chưa có tên trong bảng giá Các tuyến đường khác chưa có tên trong bảng giá tại
+5|116.7|67 500 200 150
+5|122.7|xã Ấm Hạ, Minh Hạc, Gia Điền cũ
+5|571.7|187 Bảng giá đất xã Hạ Hoà

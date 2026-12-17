@@ -1,0 +1,206 @@
+1|39.0|Phụ lục số 150
+1|48.9|BẢNG GIÁ ĐẤT Ở, ĐẤT THƯƠNG MẠI DỊCH VỤ, ĐẤT CƠ SỞ SẢN XUẤT THUỘC ĐỊA BÀN XÃ TAM ĐẢO
+1|57.8|(Kèm theo Nghị quyết số: 85 /NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|65.7|ĐVT: 1.000 đồng/m²
+1|74.0|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+1|78.3|STT Tên đường phố
+1|83.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số thửa Số tờ Số thửa Số tờ
+1|91.6|Đường loại 1: Từ ngã ba Khách sạn VENUS chạy quanh vành đai công viên trung tâm Đến ngã ba đường rẽ Thửa 38 tờ 18 đến thửa 43 tờ 11 đến thửa 34
+1|95.9|59.800 24.000 13.700 22.200 12.700 8.800 20.500 11.800 8.200
+1|99.1|trường học tờ 18
+1|112.7|Đường cầu Quỷ 1 qua nhà khách UBND tỉnh Phú Thọ qua cầu Quỷ 2, qua nhà tưởng niệm Bác Hồ Đến khúc Thửa 5 tờ 19 đến thửa 39 tờ 12 đến thửa 19
+1|120.2|cua ngã ba đường rẽ vào nhà khách Nữ Vương vòng xuống Nhà nghỉ sân bay Nội Bài, chạy thẳng xuống nút 36.600 20.600 11.800 22.200 12.800 8.900 20.500 11.800 8.300 tờ 10. Thửa 12 tờ 20 đến thửa 7 tờ 27 đến
+1|127.8|giao đường xuống Thác Bạc (qua trụ sở UBND thị trấn Tam Đảo cũ) đến Cầu Quỷ 1 thửa 5 tờ 19
+1|142.1|1 Đất khu vực Thôn 1 Từ ngã ba đường rẽ vào trường học Đến hết phạm vi đất thuộc địa giới hành chính của Thị trấn Tam Đảo và
+1|149.6|các tuyến đường vành đai còn lại không nằm trong các tuyến đường thuộc vị trí 1 đường loại 1 (hết phạm vi đất Thửa 46 tờ 18 đến thửa 12 tờ 09. Thửa 75 tờ
+1|153.8|36.600 20.600 11.800 17.800 14.500 10.100 16.700 13.500 9.300
+1|157.2|thuộc địa giới hành chính của Thị trấn Tam Đảo cũ) và các tuyến đường vành đai còn lại không nằm trong các 19 đến thửa 01 tờ 13 đến thửa 9 tờ 10
+1|164.8|tuyến đường thuộc vị trí 1 đường loại 1
+1|175.7|Đất khu TĐC phục vụ GPMB dự án: Cải tạo, nâng cấp QL2B đoạn từ cầu Chân Suối (km13) đến khu du lịch
+1|179.5|20.000 5.800 4.100 Thửa 37 tờ 18
+1|183.2|Tam Đảo 1
+1|195.3|Đường loại 2: khu vực còn lại của thôn 1 19.500 7.800 6.400 11.600 6.800 4.600 8.700 5.100 3.500
+1|208.0|Đường loại 1: Đất ven đường quốc lộ 2B 19.800 8.900 6.600 3.200 1.600 1.100 2.400 1.200 800 Thửa 89 tờ 23 đến thửa 55 tờ 18
+1|220.0|Đường Từ quốc lộ 2B rẽ Cầu Cạn và đường bê tông
+1|227.5|qua nhà ông Nguyễn Văn Kiên, qua Đền Đức Thánh
+1|230.9|2 Đất thuộc Thôn 2 Trần, qua nhà ông Nguyễn Ngọc Vân Đến hết nhà ông 14.600 7.400 5.600 2.200 1.300 900 1.700 1.000 700 Thửa 15 tờ 16 đến thửa 37 tờ 24
+1|239.2|Đường loại 2:
+1|242.7|Nguyễn Thiện Hải.
+1|252.4|Đường Từ Km 21+500 Từ nhà ông Khánh vào Đến sát
+1|255.7|18.000 8.400 5.600 3.000 1.800 1.300 2.300 1.400 1.000 Thửa 71 tờ 24 đến thửa 43 tờ 25
+1|259.9|Công ty cổ phần xây dựng Lạc Hồng.
+1|267.7|Từ thửa 31, tờ bản đồ 48 đến thửa đất số
+1|271.5|3 Đường 42, Từ địa phận xã Hợp Châu đến giao đường QL2B cũ hết địa phận thị trấn Hợp Châu (cũ) 7.800 5.200 2.600 5.200 2.600 1.300 3.900 1.800 1.300
+1|275.3|470, tờ bàn đồ 13
+1|282.6|Từ thửa 36, tờ bản đồ 48 đến thửa đất số
+1|286.3|Từ cầu số 8 đến hết khu dân cư dự án 5 4.200 3.000 1.300 3.300 1.650 1.000 2.300 1.150 1.000
+1|290.2|130, tờ bàn đồ 35
+1|297.5|Từ thửa 130, tờ bản đồ 35 đến thửa đất số
+1|301.2|4 Quốc lộ 2B cũ Từ giáp khu dân cư dự án 5 qua ngã ba đi Tây Thiên đến hết chi nhánh điện 6.500 4.900 1.800 5.100 2.700 1.400 3.600 1.900 1.400
+1|305.1|37, tờ bàn đồ 12
+1|312.4|Từ thửa 37, tờ bản đồ 35 đến thửa đất số 73,
+1|316.1|Từ giáp chi nhánh điện đến hết địa phận Hợp Châu 4.200 3.000 1.300 2.640 1.300 1.000 1.900 1.000 800
+1|320.0|tờ bàn đồ 8
+1|327.3|Từ thửa 152, tờ bản đồ 12 đến thửa đất số
+1|331.0|5 Đường 302. Từ ngã tư nhà Dũng Hậu đi xã Minh Quang (cũ) Đến hết địa phận Hợp Châu cũ 7.950 5.550 1.300 5.600 3.900 900 3.900 2.700 600
+1|334.8|141, tờ bàn đồ 22
+1|342.2|Từ thửa 166, tờ bản đồ 55 đến thửa đất số
+1|345.9|6 Đoạn từ cầu Công Nông Binh đến điểm giao với đường Hợp Châu - Đồng Tĩnh 4.300 3.100 1.600 2.500 1.500 1.200 1.700 1.200 1.000
+1|349.7|58, tờ bàn đồ 56
+1|357.0|Từ thửa 329, tờ bản đồ 28 đến thửa đất số
+1|360.8|7 Đoạn từ giáp băng 1 QL2B cũ Đến cổng trường cấp I Hợp Châu 4.600 3.300 1.300 4.000 2.000 1.000 2.800 1.400 1.000
+1|364.6|382, tờ bàn đồ 28
+1|371.9|Từ thửa 439, tờ bản đồ 33 đến thửa đất số
+1|375.6|8 Đường Hợp Châu - Đồng Tĩnh, Từ giáp địa phận xã Kim Long (cũ) đến giáp địa phận thị trấn Gia Khánh (cũ) 6.800 4.700 1.400 4.000 1.900 1.200 2.900 1.400 1.200
+1|379.5|71, tờ bàn đồ 56
+1|386.8|Hai bên đường Quang Hà - Xạ Hương đoạn từ giáp vị trí 1 (nhà Minh Thắm) đến giáp địa phận xã Quang Minh
+1|391.0|3.300 2.200 1.350 1.600 1.400 1.200 1.200 1.100 800
+1|394.4|cũ
+1|403.6|Từ ngã 3 đường Hợp Châu - Tam Quan đến nhà ông Đỗ Văn Bằng (thôn Ao Mây) 2.600 1.800 1.250 1.600 1.400 1.200 1.200 1.100 800
+1|414.9|Từ ngã 3 xóm Đầm (đường Hợp Châu - Tam Đảo) đến nhà ông Hà Xuyên (thôn Bảo Phác 2.600 1.800 1.250 2.200 1.400 1.200 1.200 1.100 800
+1|428.0|Từ ngã 3 thôn Ao Mây đến hộ ông Nguyễn Hữu Đông, thôn Ao Mây (hết địa phận thị trấn Hợp Châu cũ) 2.600 1.800 1.250 1.400 700 400 1.000 500 300
+1|439.2|Từ thửa 147, tờ bản đồ 44 đến thửa đất số
+1|442.9|Đường Hợp Châu - Minh Quang 3.100 2.200 1.500 1.600 1.400 1.200 1.200 1.100 800
+1|446.7|154, tờ bàn đồ 37
+1|454.0|Từ thửa 146, tờ bản đồ 41 đến thửa đất số
+1|457.8|Từ đường Hợp Châu - Minh Quang Đến Trường Tiểu học Hợp Châu 3.100 2.200 1.500 1.600 1.400 1.200 1.200 1.100 800
+1|461.6|404, tờ bàn đồ 39
+1|465.1|Các tuyến đường chính trong xã Hợp Châu
+1|468.8|9 Từ thửa 297, tờ bản đồ 41 đến thửa đất số
+1|472.6|(cũ) Từ ngã ba thôn Bảo Phác đi Gia Khánh (cũ) đến hết địa phận xã Hợp Châu (cũ) 3.100 2.200 1.500 2.200 1.400 1.200 1.200 1.100 800
+1|476.5|23, tờ bàn đồ 47
+1|483.8|Từ thửa 168, tờ bản đồ 55 đến thửa đất số
+1|487.5|Từ sau vị trí 1 cầu Công nông binh đi trại giam Thanh Hà đến hết địa phận xã Hợp Châu (cũ) 3.100 2.200 1.500 2.500 1.500 1.200 1.200 1.100 800
+1|491.4|91, tờ bàn đồ 56
+1|498.7|Từ thửa 32, tờ bản đồ 13 đến thửa đất số 09,
+1|502.4|Từ đỉnh dốc km11 (giáp băng 1 QL2B) đi mỏ đá Minh Quang đến hết địa phận xã Hợp Châu (cũ) 3.700 2.400 1.500 2.500 1.400 1.200 1.500 1.200 800
+1|506.2|tờ bàn đồ 15
+1|513.6|Từ thửa 404, tờ bản đồ 28 đến thửa đất số
+1|517.3|Đường Hợp Châu - Tam Quan từ băng 2 QL 2B đến cầu Cửu Yên 4.000 3.000 1.500 3.200 1.600 1.200 1.600 1.500 800
+1|521.1|353, tờ bàn đồ 27
+1|528.5|Từ thửa 353, tờ bản đồ 28 đến thửa đất số
+1|532.2|Đường Hợp Châu - Tam Quan từ cầu Cửu Yên đến hết địa phận xã Hợp Châu (cũ) 3.200 2.200 1.500 2.500 1.500 1.200 1.300 1.100 800
+1|536.0|24, tờ bàn đồ 18
+1|543.3|Từ thửa 16, tờ bản đồ 30 đến thửa đất số
+1|547.1|Đường nội thị 17.5m đi qua công an huyện từ đường 42 đến ngã ba đường vành đai phía Tây 7.700 5.400 1.600 3.200 2.900 1.200 3.100 2.700 900
+1|550.9|162, tờ bàn đồ 20
+1|565.1|605 Bảng giá đất xã Tam Đảo
+2|38.3|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+2|42.6|STT Tên đường phố
+2|47.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số thửa Số tờ Số thửa Số tờ
+2|57.5|Các tuyến đường làm theo QH khu dân cư mới 4.300 2.800 2.000
+2|68.4|Từ thửa 12, tờ bản đồ 05 đến thửa đất số 29,
+2|72.1|Các tuyến đường quy hoạch khu biệt thự sân golf Tam Đảo 4.300 2.500 1.800
+2|75.9|tờ bàn đồ 09
+2|85.0|Từ thửa 520, tờ bản đồn 21 đến thửa đất số
+2|92.5|Các tuyến đường quy hoạch mới thuộc khu tái định cư tuyến quốc lộ 2B khu vực Thôn Tích Cực 5.100 4.000 2.800 536, tờ bàn đồ 21 và từ thửa 510, tờ bản đồn
+2|100.1|21 đến thửa đất số 492, tờ bàn đồ 21
+2|109.6|Đất dịch vụ, đất tái định cư, đất giãn dân, đấu giá QSDĐ dọc theo dự án đường nối Từ điểm giao đường Hợp Từ thửa 168, tờ bản đồ 45 đến thửa đất số
+2|113.9|3.100 1.600 1.200
+2|117.1|Châu - Đồng Tĩnh với ĐT 302 đi Tây Thiên 278, tờ bàn đồ 36
+2|127.7|Đất khu tái định cư, đấu giá đất thôn Sơn Long, xã Tam Đảo thuộc dự án đường nối Từ đường Quang Hà - Xạ Từ thửa 683, tờ bản đồ 14 đến thửa đất số
+2|132.0|4.000 1.600 1.200
+2|135.2|Hương với QL2B (cũ) đi Tam Đảo 491, tờ bàn đồ 13
+2|145.8|Khu đất TĐC phục vụ GPMB dự án: Đường nối từ điểm giao đường Hợp Châu - Đồng Tĩnh với ĐT 302 đi Từ thửa 168, tờ bản đồ 45 đến thửa đất số
+2|150.1|4.000 1.600 1.200
+2|153.4|Tây Thiên 278, tờ bàn đồ 36
+2|163.9|Khu tái định cư phục vụ GPMB dự án Cải tạo, nâng cấp QL2B đoạn từ Km9-Km13 và các dự án trên địa bàn Từ thửa 116, tờ bản đồ 12 đến thửa đất số
+2|168.2|4.400 3.100 3.200 1.100
+2|171.5|xã Tam Đảo tại khu vực Dốc Núc. 236, tờ bàn đồ 12
+2|177.2|Đường mới quy hoạch Thị Trấn Hợp Châu
+2|180.5|10 Từ thửa 692, tờ bản đồ 35 đến thửa đất số
+2|184.2|(cũ) Khu đất dịch vụ, đất giãn dân, đấu giá QSDĐ thôn Đồi Thông xã Tam Đảo 6.350 4.450 2.300 1.700
+2|188.0|708, tờ bàn đồ 35
+2|195.4|Từ thửa 627, tờ bản đồ 28 đến thửa đất số
+2|199.1|Khu đất dịch vụ, đất giãn dân, đấu giá QSDĐ Chơ trung tâm 6.350 4.450 2.300 1.700
+2|202.9|610, tờ bàn đồ 28
+2|210.3|Từ thửa 613, tờ bản đồ 35 đến thửa đất số
+2|214.0|Khu đất dịch vụ, đất giãn dân, đấu giá QSDĐ (thuộc thị trấn Hợp Châu cũ) 17.000 8.000 5.900 3.600
+2|217.8|710, tờ bàn đồ 40
+2|225.1|Từ thửa 213, tờ bản đồ 39 đến thửa đất số
+2|228.9|Khu đất dịch vụ, đất giãn dân, đấu giá QSDĐ thôn Yên Trung 4.000 2.800 2.300 1.800
+2|232.7|654, tờ bàn đồ 34
+2|240.0|Từ thửa 397, tờ bản đồ 29 đến thửa đất số
+2|243.7|Đoạn từ Trường Tiểu học Hợp Châu đến Khu đất dịch vụ, đất giãn dân, đấu giá QSDĐ thị trấn Hợp Châu (cũ) 3.700 2.400 1.500 2.500 1.400 1.200 1.700 1.200 1.000
+2|247.6|493, tờ bàn đồ 22
+2|254.9|Từ thửa 102, tờ bản đồ 50 đến thửa đất số
+2|258.6|Đường vành đai phía Đông đoạn từ ngã ba Hợp Châu - Đồng Tĩnh đến ngã ba đường Quang Hà -Xạ Hương 3.700 2.600 1.500 3.200 1.600 1.200 2.300 1.200 1.000
+2|262.5|119, tờ bàn đồ 23
+2|269.8|Đường vành đai phía Tây, đoạn từ ngã ba đường Hợp Châu - Đồng Tĩnh đến hết địa phận thị trấn Hợp Châu Từ thửa 82, tờ bản đồ 38 đến thửa đất số 32,
+2|274.0|3.700 2.600 1.500 3.200 1.600 1.200 2.300 1.200 1.000
+2|277.3|(cũ) tờ bàn đồ 19
+2|284.7|Khu tái định cư, khu ở cán bộ công nhân viên huyện Tam Đảo (cũ), QL2B cũ (cây xăng An Định) đến UBND Từ thửa 319, tờ bản đồ 28 đến thửa đất số
+2|288.9|6.100 4.300 4.900 2.400
+2|292.2|huyện Tam Đảo (cũ) 43, tờ bàn đồ 28
+2|299.5|Từ thửa 581, tờ bản đồ 19 đến thửa đất số
+2|303.3|Khu tái định cư phục vụ GPMB khu công nghiệp Tam Dương II - khu A tại thôn Cửu Yên, xã Tam Đảo 3.200 2.200 2.500 1.600
+2|307.1|714, tờ bàn đồ 18
+2|317.1|Từ ngã ba Quang Hà đến giáp khu dân cư chợ Lâm ( Đường rẽ đi thôn Trại Khóng) 1.900 1.400 400 1.300 700 300 900 500 200 Thửa 390 tờ 102 - Thửa 469 tờ 92
+2|329.8|Từ đường rẽ thôn Trại Khóng đến hết khu dân cư chợ Lâm (hết nhà bà Nhâm) 2.000 1.400 500 1.400 700 400 1.000 500 300 Thửa 432 tờ 92 - Thửa 77 tờ 91
+2|342.5|11 Đường 302 Từ giáp khu dân cư Chợ Lâm (giáp nhà bà Nhâm) Đến hết trạm y tế xã Minh Quang (cũ) 1.900 1.400 400 1.200 600 300 900 500 200 Thửa 77 tờ 91 - thửa 73 tờ 58
+2|355.2|Từ giáp Trạm Y tế xã đi UBND xã Minh Quang (cũ) Đến hết nhà ông Trần Quyền 1.900 1.400 400 1.300 700 300 1.000 500 200 Thửa 45 tờ 58 - thửa 480 tờ 49
+2|368.0|Từ giáp nhà ông Trần Quyền đi trại nuôi cá Trình đến hết địa phận xã Minh Quang (cũ) 1.400 1.000 400 1.000 500 300 800 400 200 Thửa 466 tờ 49 - thửa 140 tờ 20
+2|380.7|Đường bê tông Z192 ( Thôn Tân Lương) 1.000 700 400 700 400 300 500 400 200 thửa 318 tờ 96 - thửa 9, tờ 90
+2|394.5|Từ trường bắn Cam Lâm đi trường Mầm non xã Minh Quang (cũ) giáp nhà ông Đạo đến hết Đình Trại Khóng 1.000 700 400 700 400 300 500 400 200 Thửa 110, tờ 107 - thửa 15 tờ 105
+2|408.5|Từ Km 0 (Quang Hà) đi xã Trung Mỹ (cũ) đến hết địa phận xã Minh Quang (cũ) 1.100 700 400 900 400 300 700 300 200 Thửa 148 tờ 87 - thửa 565 tờ 98
+2|421.6|Từ đồi Phúc Hoà giáp địa phận xã Hợp Châu (cũ) đến hết xóm cây Thông 1.400 1.000 400 1.000 500 300 800 400 200 Thửa 327, tờ 26 - thửa 17, tờ 36
+2|434.7|Từ giáp băng 1 Đường 302 đi Mỏ đá Bảo Quân 1.000 700 400 700 400 300 500 400 200 Thửa 33, tờ 38 - thửa 628 tờ 29
+2|447.8|Từ giáp băng 1 khu dân cư chợ Lâm đến hết khu tái định cư đường dây 500kv Sơn La Hiệp Hòa 1.900 1.400 400 1.400 800 300 1.000 600 200 Thửa 621, tờ 92 - thửa 234, tờ 92
+2|460.9|Từ khu tái định cư đường dây 500kv Sơn La - Hiệp Hòa đến giáp trường bắn Cam Lâm 1.000 700 400 700 400 300 500 400 200 Thửa 705 tờ 92 - thửa 184, tờ 87
+2|464.5|12 Các trục đường khác xã Minh Quang (cũ)
+2|474.0|Từ trại nuôi cá Trình đến chân đập Xạ hương 1.000 700 400 700 400 300 500 400 200 Thửa 69 tờ 13 - thửa 147 tờ 13
+2|487.0|Đoạn đường Minh Quang - Thanh Lanh nối Từ đường TL310 đi Thanh Lanh xã Trung Mỹ (cũ) 1.000 700 400 700 400 300 500 400 200 Thửa 78 tờ 58 - thửa 570 tờ 50
+2|500.1|Khu đất dịch vụ, đấu giá Trại Khóng và khu Lồng Chấy 1.500 1.400 1.300 500 400 Thửa 621 tờ 92 - thửa 590 tờ 92
+2|513.2|Các tuyến đường quy hoạch khu biệt thự sân golf Tam Đảo 3.700 2.400 1.800 Thửa 136 tờ 13 - thửa 130 tờ 13
+2|524.6|Các tuyến đường quy hoạch mới thuộc khu tái định cư, đấu giá quyền sử dụng đất, đất ở cho cán bộ, chiến sỹ
+2|528.5|1.100 900 Thửa 499 tờ 102 - thửa 596 tờ 102
+2|532.2|của Trung tâm huấn luyện tổng hợp tăng thiết giáp và nhân dân xã Minh Quang (cũ)
+2|542.0|Khu tái định cư đấu giá QSDĐ, đất ở cho cán bộ, chiến sỹ Trung tâm huấn luyện tổng hợp Tăng thiết giáp,
+2|545.9|13.000 9.800 7.000 9.000 6.000 4.000 6.000 4.000 2.000 Thửa 499 tờ 102 - thửa 596 tờ 102
+2|549.6|đường ĐT 302 (hết địa phận Gia Khánh - Bình Xuyên cũ)
+2|565.1|606 Bảng giá đất xã Tam Đảo
+3|38.3|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+3|42.6|STT Tên đường phố
+3|47.5|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số thửa Số tờ Số thửa Số tờ
+3|56.7|Các tuyến đường quy hoạch trong các vực Khu tái định cư phục vụ giải phóng mặt bằng dự án Đường vành đai
+3|64.3|13 Các Dự án tái định cư 5 (Gồm: dọc theo tuyến đường ĐT302 trên địa bàn xã Minh Quang cũ và Đoạn đường từ ngã ba Cầu Tre giáp 450 400 350 300 250 200
+3|71.9|nhà Dung Biên đến hết Đình Làng Hà xã Hồ Sơn cũ)
+3|82.2|Thửa 154 tờ 51 đến thửa 20 tờ 44; Thửa 166
+3|85.9|Từ ngã ba rẽ Tây Thiên đếnTrạm Biến thế thôn Tân long đường rẽ đi thôn Núc Hạ 2.700 1.900 500 2.100 1.100 400 1.100 600 300
+3|89.8|tờ 51 đến thửa 145 tờ 44
+3|94.4|14 Hai bên đường Quốc Lộ 2B
+3|99.2|Thửa 16 tờ 44 đến thửa 07 tờ 23; Thửa 194
+3|103.0|Từ trạm biến thế thôn Tân Long đến Km13+800 (Cổng vườn Quốc gia Tam Đảo) 2.000 1.400 500 1.500 800 400 1.200 600 400
+3|106.8|tờ 44 đến thửa 79 tờ 23
+3|118.9|15 Khu biệt thự nhà vườn thuộc Sân Golf Tam Đảo 4.300 2.800
+3|133.8|Từ ngã ba đường rẽ Tây Thiên giáp nhà Dũng Hậu đến cầu Tràn xã Hồ Sơn (cũ) 4.200 2.900 500 3.700 1.800 400 2.800 1.400 300
+3|145.8|Thửa 23 tờ 41 đến thửa 255 tờ 26; Thửa 672
+3|149.6|16 Hai bên đường Tỉnh lộ 302 Từ cầu Tràn đến nghĩa trang liệt sỹ 2.250 1.600 500 1.800 900 400 1.400 700 300 tờ 41 đến thửa 279 tờ 26
+3|162.5|Thửa 254 tờ 26 đến thửa 08 tờ 12; Thửa 251
+3|166.3|Từ nghĩa trang liệt sỹ đến hết địa phận xã Hồ Sơn 2.000 1.400 500 1.600 800 400 1.200 600 300
+3|170.0|tờ 26 đến thửa 29 tờ 12
+3|182.0|Đường mặt cắt 13,5m 1.800 900 700
+3|193.2|Các tuyến đường QH, đất đấu giá, đất giản
+3|196.9|17 Đường mặt cắt 11,5m 1.600 800 700
+3|200.8|dân trên trục đường tỉnh lộ 302
+3|211.8|Đường mặt cắt 7,5m 1.300 900 900 500
+3|226.7|Thôn Cầu tre, Từ biến thế thôn Cầu Tre đến cống cầu Vai lửa 800 600 500 700 500 400 500 400 300 Thửa 338 tờ 26 đến thửa 15 tờ 33
+3|241.6|Thôn Cầu tre, Từ ngã 3 Cầu Tre giáp nhà Dung Biên Đến Đình Làng Hà 1.100 800 500 1.000 500 400 700 400 300 Thửa 463 tờ 27 đến thửa 237 tờ 14
+3|256.5|Thôn Cầu tre, Từ nhà chị Đào đường 302 rẽ đi Sơn Đồng Đến Kênh N2 cắt ngang 530 480 440 500 400 400 400 300 300 Thửa 230 tờ 33 đến thửa 231 tờ 33
+3|271.3|Thôn Cầu tre, Ngã 3 Cầu tràn TL 302 Đến ngã ba cửa đình thôn Sơn Đồng 530 480 440 500 400 400 400 300 300 Thửa 43 tờ 41 đến thửa 506 tờ 47
+3|286.2|Thôn Cầu tre, Từ TL 302 nhà Quyền Hà Đến đất nhà bà Mây 530 480 440 500 400 400 400 300 300 Thửa 441 tờ 34 đến thửa 352 tờ 27
+3|301.1|Thôn Cầu tre, Từ ông Bình Vinh rẽ sang thôn Đồng bả Đến nhà ông Trương Lương Đồng bả 530 480 440 500 400 400 400 300 300 Thửa 438 tờ 27 đến thửa 431 tờ 21
+3|316.0|18 Các khu vực khác theo thôn xã Hồ Sơn (cũ) Thôn Núc Hạ, Từ quốc lộ 2B rẽ vào thôn Đến hết nhà ông Phùng Xuân giáp đất Đồng Bả 900 600 500 700 400 400 500 300 300 Thửa 173 tờ 50 đến thửa 761 tờ 35
+3|330.9|Thôn Núc Hạ, Từ nhà ông Dương Văn Man thôn Núc hạ Đến giáp băng II trạm biến thế thôn Tân Long 900 600 600 700 400 400 500 300 300 Thửa 370 tờ 43 đến thửa 293 tờ 43
+3|345.8|Thôn Đồng Bả, Từ Quốc lộ 2B giáp băng 2 rẽ vào thôn Đến hết nhà ông Xuân Toàn 800 600 500 600 400 400 440 310 300 Thửa 76 tờ 37 đến thửa 291 tờ 29
+3|360.6|Thôn Đồng Bả, Từ nhà ông Xuân Toàn Đến đập tràn Hồ Làng Hà 800 600 500 600 400 400 440 310 300 Thửa 232 tờ 29 đến thửa 137 tờ 15
+3|375.5|Thôn Sơn Đồng, Từ ngã 3 cửa Đình giáp đất Cửu Yên (đường QH mới) Đến hết địa phận Hồ Sơn (cũ) 1.600 1.100 500 1.200 600 400 870 460 300 Thửa 55 tờ 54 đến thửa 74 tờ 39
+3|390.4|Thôn Sơn Đồng, Kênh N2 cắt ngang (lò gạch Bình Minh) đến cầu 1.200 800 500 1.000 600 400 900 430 300 Thửa 198 tờ 41 đến thửa 48 tờ 40
+3|405.3|Từ đình thôn Sơn Đồng chạy dọc đường trục chính liên thôn (hết địa phận xã Hồ Sơn cũ) 530 480 440 500 400 400 350 290 270 Thửa 318 tờ 47 đến thửa 09 tờ 39
+3|417.9|Các tuyến đường QH, đất đấu giá, đất giãn dân trên trục đưởng tỉnh lộ 302 (các ô đất quy hoạch có vị trí mặt
+3|421.6|2.300 1.600 500 1.800 900 400 1.380 670 300 Thửa 235 tờ 50 đến thửa 217 tờ 50
+3|425.5|đường TL.302)
+3|434.2|19 Các tuyến đường quy hoạch xã Hồ Sơn (cũ) Từ nhà ông Trần Ngọc Long thôn Làng Hà đến hết địa phận xã Hồ Sơn giáp thôn Đồng Bùa xã Tam Dương 530 480 440 500 400 400 350 290 270 Thửa 881 tờ 14 đến thửa 03 tờ 05
+3|441.8|Bắc
+3|452.8|Các vị trí còn lại 530 480 440 500 400 400 350 290 270
+3|565.1|607 Bảng giá đất xã Tam Đảo

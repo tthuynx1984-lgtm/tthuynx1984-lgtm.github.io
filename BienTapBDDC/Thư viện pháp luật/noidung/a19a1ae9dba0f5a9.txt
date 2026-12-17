@@ -1,0 +1,204 @@
+1|47.3|HỘI ĐỒNG NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|62.2|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|92.9|Số: 75/2025/NQ-HĐND Phú Thọ, ngày 10 tháng 12 năm 2025
+1|138.4|NGHỊ QUYẾT
+1|154.5|Quy định khu vực không được phép chăn nuôi và chính sách hỗ trợ
+1|170.6|di dời cơ sở chăn nuôi ra khỏi khu vực không được phép
+1|186.7|chăn nuôi trên địa bàn tỉnh Phú Thọ
+1|229.1|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|251.2|Căn cứ Luật ban hành văn bản quy phạm pháp luật số 64/2025/QH15
+1|267.2|được sửa đổi, bổ sung bởi Luật số 87/2025/QH15;
+1|289.2|Căn cứ Luật Ngân sách nhà nước số 89/2025/QH15;
+1|311.2|Căn cứ Luật Chăn nuôi số 32/2018/QH14;
+1|333.2|Căn cứ Nghị định 106/2024/NĐ-CP ngày 01 tháng 8 năm 2024 của Chính
+1|349.2|phủ quy định chính sách hỗ trợ nâng cao hiệu quả chăn nuôi;
+1|371.2|Xét Tờ trình số 10381/TTr-UBND ngày 01 tháng 12 năm 2025 của Ủy
+1|387.2|ban nhân dân tỉnh; Báo cáo thẩm tra của Ban Kinh tế - Ngân sách Hội đồng
+1|403.2|nhân dân tỉnh; ý kiến thảo luận của đại biểu Hội đồng nhân dân tỉnh tại kỳ họp.
+1|425.2|Hội đồng nhân dân tỉnh ban hành Nghị quyết quy định khu vực không
+1|441.2|được phép chăn nuôi và chính sách hỗ trợ di dời cơ sở chăn nuôi ra khỏi khu
+1|457.2|vực không được phép chăn nuôi trên địa bàn tỉnh Phú Thọ.
+1|479.3|Điều 1. Phạm vi điều chỉnh, đối tượng áp dụng
+1|501.2|1. Phạm vi điều chỉnh
+1|523.2|a) Nghị quyết này quy định khu vực trên địa bàn tỉnh Phú Thọ không
+1|539.3|được phép chăn nuôi các loại vật nuôi bao gồm gia súc, gia cầm và các loại động
+1|555.2|vật khác trong chăn nuôi; chính sách hỗ trợ di dời cơ sở chăn nuôi ra khỏi khu
+1|571.2|vực không được phép chăn nuôi.
+1|593.3|b) Nghị quyết này không áp dụng đối với trường hợp nuôi động vật làm
+1|609.2|cảnh, nuôi động vật trong phòng thí nghiệm mà không gây ô nhiễm môi trường.
+1|631.2|2. Đối tượng áp dụng
+1|653.3|a) Tổ chức, cá nhân có cơ sở chăn nuôi gia súc, gia cầm và các loại động
+1|669.3|vật khác trong chăn nuôi thuộc khu vực không được phép chăn nuôi trên địa bàn
+1|685.2|tỉnh Phú Thọ.
+1|707.3|b) Các cơ quan, tổ chức, cá nhân có liên quan trong việc thực hiện quy
+1|723.3|định tại Nghị quyết này.
+2|53.2|Điều 2. Khu vực không được phép chăn nuôi
+2|75.2|1. Khu vực không được phép chăn nuôi gia súc, gia cầm và các loại động
+2|91.3|vật khác trong chăn nuôi tại các khu vực được quy định trong Phụ lục ban hành
+2|107.2|kèm theo Nghị quyết này.
+2|129.2|2. Các cơ sở chăn nuôi được xây dựng và hoạt động trước ngày Nghị
+2|145.3|quyết này có hiệu lực thi hành thuộc khu vực quy định tại khoản 1 Điều này phải
+2|161.2|ngừng hoạt động chăn nuôi hoặc di dời đến địa điểm phù hợp.
+2|183.2|Điều 3. Chính sách hỗ trợ di dời cơ sở chăn nuôi ra khỏi khu vực
+2|199.3|không được phép chăn nuôi
+2|221.2|1. Đối tượng hỗ trợ
+2|243.2|Tổ chức, cá nhân có cơ sở chăn nuôi được xây dựng và hoạt động trước
+2|259.3|ngày Luật Chăn nuôi có hiệu lực thi hành và đang hoạt động tại khu vực không
+2|275.2|được phép chăn nuôi quy định tại khoản 1 Điều 2 Nghị quyết này được hỗ trợ di
+2|291.2|dời đến địa điểm mới phù hợp.
+2|313.3|2. Điều kiện hỗ trợ
+2|335.2|Cơ sở chăn nuôi được hỗ trợ phải đáp ứng các điều kiện sau:
+2|357.2|a) Thực hiện kê khai hoạt động chăn nuôi theo quy định của Luật Chăn nuôi.
+2|379.3|b) Tự thực hiện tháo dỡ, di dời cơ sở chăn nuôi.
+2|401.2|3. Nguyên tắc hỗ trợ
+2|423.2|a) Hỗ trợ có trọng tâm, có thời hạn phù hợp với khả năng cân đối nguồn
+2|439.3|lực của tỉnh.
+2|461.3|b) Mỗi cơ sở thuộc đối tượng hỗ trợ của Nghị quyết này chỉ được ngân
+2|477.2|sách tỉnh hỗ trợ một lần. Trường hợp cùng thời điểm và cùng một nội dung hỗ
+2|493.3|trợ, đối tượng thụ hưởng chính sách chỉ được lựa chọn một mức hỗ trợ cao nhất.
+2|515.3|c) Chính sách hỗ trợ được thực hiện sau khi cơ sở chăn nuôi hoàn thành
+2|531.2|việc tháo dỡ, di dời ra khỏi khu vực không được phép chăn nuôi, có xác nhận
+2|547.3|của Ủy ban nhân dân cấp xã.
+2|569.3|d) Các cơ sở chăn nuôi đã được nhận hỗ trợ theo chính sách hỗ trợ di dời
+2|585.2|cơ sở chăn nuôi ra khỏi khu vực không được phép chăn nuôi quy định tại Nghị
+2|601.3|quyết số 70/2021/NQ-HĐND ngày 09 tháng 12 năm 2021 được sửa đổi, bổ sung
+2|617.3|tại Nghị quyết số 432/2024/NQ-HĐND ngày 30 tháng 9 năm 2024 của Hội đồng
+2|633.2|nhân dân tỉnh Hòa Bình và Nghị quyết số 14/2022/NQ-HĐND ngày 12 tháng 12
+2|649.3|năm 2022 của Hội đồng nhân dân tỉnh Vĩnh Phúc không được nhận hỗ trợ tại
+2|665.3|nghị quyết này.
+2|687.3|4. Nội dung và mức hỗ trợ: Hỗ trợ một lần không quá 50% chi phí di dời
+2|703.3|vật nuôi đến địa điểm mới phù hợp; mức hỗ trợ tối đa không quá 400 triệu
+2|719.3|đồng/một cơ sở chăn nuôi.
+2|741.2|5. Nguồn kinh phí: Nguồn chi thường xuyên theo phân cấp ngân sách
+2|757.3|hiện hành.
+3|47.2|Điều 4. Hiệu lực thi hành
+3|69.2|1. Nghị quyết này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026.
+3|91.3|2. Các Nghị quyết sau hết hiệu lực kể từ ngày Nghị quyết này có hiệu lực thi hành
+3|113.2|a) Nghị quyết số 70/2021/NQ-HĐND ngày 09 tháng 12 năm 2021 của
+3|129.2|Hội đồng nhân dân tỉnh Hòa Bình quy định khu vực không được phép chăn nuôi
+3|145.3|và chính sách hỗ trợ khi đi di rời cơ sở chăn nuôi ra khỏi khu vực không được
+3|161.2|phép chăn nuôi trên địa bàn tỉnh Hòa Bình.
+3|183.2|b) Nghị quyết số 14/2022/NQ-HĐND ngày 12 tháng 12 năm 2022 của
+3|199.3|Hội đồng nhân dân tỉnh Vĩnh Phúc quy định khu vực không được phép chăn
+3|215.2|nuôi và chính sách hỗ trợ di dời cơ sở chăn nuôi ra khỏi khu vực không được
+3|231.2|phép chăn nuôi trên địa bàn tỉnh Vĩnh Phúc.
+3|253.3|c) Nghị quyết số 432/2024/NQ-HĐND ngày 30 tháng 09 năm 2024 của
+3|269.2|Hội đồng nhân dân tỉnh Hòa Bình sửa đổi, bổ sung Phụ lục kèm theo Nghị quyết
+3|285.2|số 70/2021/NQ-HĐND ngày 09/12/2021 của Hội đồng nhân dân tỉnh quy định
+3|301.3|khu vực không được phép chăn nuôi và chính sách hỗ trợ khi di dời cơ sở chăn
+3|317.2|nuôi ra khỏi khu vực không được phép chăn nuôi trên địa bàn tỉnh Hoà Bình.
+3|339.2|3. Đối với những hồ sơ đủ điều kiện nhưng chưa được hỗ trợ theo Nghị
+3|355.3|quyết số 14/2022/NQ-HĐND ngày 12 tháng 12 năm 2022 của Hội đồng nhân
+3|371.2|dân tỉnh Vĩnh Phúc, Nghị quyết số 70/2021/NQ-HĐND ngày 09 tháng 12 năm
+3|387.2|2021 của Hội đồng nhân dân tỉnh Hòa Bình được sửa đổi, bổ sung bởi Nghị
+3|403.3|quyết số 432/2024/NQ-HĐND ngày 30 tháng 09 năm 2024 của Hội đồng nhân
+3|419.2|dân tỉnh Hòa Bình thì tiếp tục được thực hiện hỗ trợ theo các quy định tại thời
+3|435.2|điểm nhận hồ sơ cho đến khi hoàn thành việc hỗ trợ.
+3|457.3|Điều 5. Tổ chức thực hiện
+3|479.3|1. Ủy ban nhân dân tỉnh tổ chức triển khai thực hiện Nghị quyết đảm bảo
+3|495.2|đúng các quy định của pháp luật.
+3|514.3|2. Thường trực Hội đồng nhân dân, các Ban Hội đồng nhân dân, các Tổ
+3|530.3|đại biểu Hội đồng nhân dân và đại biểu Hội đồng nhân dân tỉnh giám sát việc
+3|546.2|thực hiện Nghị quyết.
+3|568.3|Nghị quyết này đã được Hội đồng nhân dân tỉnh Phú Thọ khóa XIX, Kỳ
+3|584.3|họp thứ Hai thông qua ngày 10 tháng 12 năm 2025./.
+3|607.3|CHỦ TỊCH
+3|645.3|Bùi Đức Hinh
+4|47.3|Phụ lục
+4|71.8|KHU VỰC KHÔNG ĐƯỢC PHÉP CHĂN NUÔI
+4|87.9|TRÊN ĐỊA BÀN TỈNH PHÚ THỌ
+4|103.9|(Kèm theo Nghị quyết số 75/2025/NQ-HĐND ngày 10 tháng 12 năm 2025
+4|119.9|của Hội đồng nhân dân tỉnh Phú Thọ)
+4|177.3|STT Xã, Phường Khu vực không được phép chăn nuôi
+4|203.1|Các Khu dân cư (10 khu): Hòa Phong, Thông Đậu; Minh Bột, Hồng
+4|219.1|1 Phường Việt Trì Hải, Thành Công, Đoàn Kết, Hương Trầm, Bảo Đà, Dữu Lâu, 10 (thuộc
+4|234.9|xã Trưng Vương cũ).
+4|261.7|Các Khu dân cư (22 khu): Hồng Hà, Tiên Phú, Thi Đua, Thành Công,
+4|277.7|Mai Sơn 1, Mai Sơn 2, Âu Cơ, Minh Hà 1, Minh Hà 2, Sông Thao,
+4|285.6|2 Phường Thanh Miếu
+4|293.5|Thành Công, Hùng Vương, Hai Bà Trưng, Khu 1, Khu 3, Khu 4, Khu 5,
+4|309.4|Khu 6, Khu 7, Khu 8, Khu 9, Khu 11.
+4|336.2|Các Khu dân cư (07 khu): Phú Hà, Phú Cường, Phú Lợi, Phú An, 11, 12,
+4|344.2|3 Phường Phong Châu
+4|352.1|13.
+4|375.2|Các Khu dân cư (07 khu): Nguyễn Trãi, Cao Du, Tân Hưng, Tân Bình,
+4|383.2|4 Phường Âu Cơ
+4|391.1|Quang Trung, Nguyễn Du, Lê Đồng.
+4|414.1|Các Tổ dân phố (43 tổ): Láp Trại, Làng Thuỷ, Chùa Láp, Trần Phú, Láp
+4|430.1|Trên, An Lập, Bà Triệu, 18, Chợ Tổng, Bảo Linh, Mê Linh, Bảo Sơn,
+4|445.9|Đình Láp, Phố Láp, Xuân Mai, Nguyễn Viết Xuân, Chiền, Nguyễn Thái
+4|461.8|Học, Vĩnh Thành, Lê Xoay, Tân Lập, Tân Phúc, Tân Đình, Vĩnh Tân,
+4|470.1|5 Phường Vĩnh Phúc
+4|477.6|Trần Quốc Toản, Lý Tự Trọng, Tô Hiệu, Phố Mới, Phố Dinh, Trần Quốc
+4|493.6|Tuấn, Đầm Vạc, Sậu, An Định, An Sơn, Gẩu, Sơn Cao, Nguyễn Viết
+4|509.4|Xuân, Mê Linh, Minh Quyết, Đình Ấm, Gốc Đề, Thanh Giã 1, Thanh
+4|525.3|Giã 2.
+4|549.1|Các Tổ dân phố (11 tổ): Hùng Vương, Đông Thành; Quán Tiên, Tiên
+4|565.0|6 Phường Vĩnh Yên Sơn, Yên, Vĩnh Thịnh 1, Vĩnh Thịnh 2, Vĩnh Thịnh 3, Vĩnh Thịnh 4,
+4|580.9|Gạch, Lam Sơn.
+4|604.0|Các Tổ dân phố (41 tổ): Số 1-Hùng Vương, Số 2-Hùng Vương, Số 3-
+4|619.8|Hùng Vương, Số 4-Hùng Vương, Số 5-Hùng Vương, Số 6-Hùng Vương,
+4|635.8|Số 7-Hùng Vương, Số 8-Hùng Vương, Số 9-Hùng Vương, Số 1-Trưng
+4|651.7|Trắc, Số 2-Trưng Trắc, Số 3-Trưng Trắc, Số 4-Trưng Trắc, Số 5-Trưng
+4|667.5|Trắc, Số 6-Trưng Trắc, Số 7-Trưng Trắc, Số 8-Trưng Trắc, Số 9- Trưng
+4|675.4|7 Phường Phúc Yên
+4|683.3|Trắc, Số 10-Trưng Trắc, Số 1-Trưng Nhị, Số 2-Trưng Nhị, Số 3-Trưng
+4|699.3|Nhị, Số 4-Trưng Nhị, Số 5-Trưng Nhị, Số 6-Trưng Nhị, Số 7-Trưng Nhị,
+4|715.1|Số 8-Trưng Nhị, tổ 3 Đạm Nội, 4 Đạm Nội, Kim Xuyên, Đạm Phú, Cả
+4|731.0|Đông, Cả Đoài, Xuân Mai 1, Xuân Mai 2, Xuân Mai 3, Xuân Mới, Xuân
+4|746.8|Yên, Xuân Đức, Xuân Thượng 1, Xuân Thượng 2.
+5|54.3|STT Xã, Phường Khu vực không được phép chăn nuôi
+5|80.1|Các Tổ dân phố (15 tổ): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, Yên Mỹ 1,
+5|90.9|8 Phường Xuân Hòa
+5|96.0|Yên Mỹ 2.
+5|124.8|- Các Tổ dân phố (18 tổ): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15,
+5|140.6|16, 17, 18 (thuộc phường Phương Lâm cũ);
+5|159.5|- Các Tổ dân phố (14 tổ): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 (thuộc
+5|175.3|phường Đồng Tiến cũ);
+5|194.3|- Các Tổ dân phố (06 tổ): 4, 5, 6, 7, 8, 9 (thuộc phường Quỳnh Lâm cũ);
+5|213.1|- Các Tổ dân phố (04 tổ): Tân Lập 1, Tân Lập 2, Ngọc 1, Ngọc 2 (thuộc
+5|218.5|9 Phường Hòa Bình
+5|228.9|phường Trung Minh cũ);
+5|247.8|- Các Tổ dân phố (04 tổ): 9, 11, 13, 14 (thuộc phường Hữu Nghị cũ);
+5|266.7|- Các Tổ dân phố (03 tổ): 3, 6, 14 (thuộc phường Thịnh Lang cũ);
+5|285.6|- Các Tổ dân phố (18 tổ): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15,
+5|301.4|16, 18, 19 (thuộc phường Tân Thịnh cũ).
+5|335.5|10 Phường Kỳ Sơn Tổ 1, Tổ 2.
+5|358.1|Các Khu dân cư (11 khu): Thùy Nhật, Khu 12, Lâm Thao, Lâm Nghĩa,
+5|374.0|11 Xã Lâm Thao Phương Lai, Tiến Mới; các khu 5, 6, 9, 10, 11 (thuộc thị trấn Hùng Sơn
+5|389.9|cũ).
+5|412.4|Các Khu dân cư (05 khu): 5 ( thuộc thị trấn Đoan Hùng cũ); 8, 10 (thuộc
+5|420.4|12 Xã Đoan Hùng
+5|428.4|xã Ngọc Quan cũ); Thọ Sơn, Phú Thịnh.
+5|451.0|Các khu dân cư (08 khu): 6 (thuộc xã Minh Phú cũ), 5 (thuộc xã Chân
+5|466.8|Mộng cũ), 6 (thuộc xã Tiêu Sơn cũ), 5 (thuộc xã Yên Kiện cũ), 3 (thuộc
+5|474.7|13 Xã Chân Mộng
+5|482.7|xã Vân Đồn cũ), Tân Minh (thuộc xã Hùng Long cũ), 5 (thuộc xã Vụ
+5|498.6|Quang cũ), 3 (thuộc xã Minh Tiến cũ).
+5|521.2|14 Xã Tam Sơn Thôn Then, Thôn Lạc Kiều.
+5|543.9|15 Xã Tam Dương Thôn Giữa, Thôn Phố Me, Thôn Điền Lương.
+5|566.4|Các khu dân cư (06 khu): Tân Thịnh, Lê Lợi, Thọ Khánh, Quang Trung,
+5|574.3|16 Xã Hội Thịnh
+5|582.3|Hưng Thịnh, Lạc Thịnh.
+5|604.9|17 Xã Yên Lạc Thôn Vĩnh Đoài 3.
+5|627.5|18 Xã Bình Tuyền Thôn Tân Lập.
+5|650.7|- Các Tổ dân cư thuộc Khu 1 (04 tổ): 1, 2, 3, 4;
+5|669.5|- Các Tổ dân cư thuộc Khu 2 (14 tổ): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
+5|685.5|13, 14;
+5|704.3|- Các Tổ dân cư thuộc Khu 3 (06 tổ): 1, 2, 3, 4, 5, 6;
+5|715.3|19 Xã Cao Phong
+5|723.2|- Các Tổ dân cư thuộc Khu 4 (07 tổ): 1, 2, 3, 4, 5, 6, 7;
+5|742.0|- Các Tổ dân cư thuộc Khu 5 (11 tổ): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11;
+5|761.0|- Các Tổ dân cư thuộc Khu 6 (09 tổ): 1, 2, 3, 4, 5, 6, 7, 8, 9;
+5|779.8|- Các Tổ dân cư thuộc Khu 7 (04 tổ): 1, 2, 3, 4.
+6|54.3|STT Xã, Phường Khu vực không được phép chăn nuôi
+6|80.1|Các Tiểu khu (07 tiểu khu): Kim Lý, Công, Mu, Liên Phương, Thạch Lý,
+6|88.1|20 Xã Đà Bắc
+6|96.0|Bờ, Đoàn Kết.
+6|118.7|21 Xã Lạc Thủy Các Khu (08 khu): 1, 2, 3, 7, 8, 9, 10, Chéo Vòng.
+6|141.2|22 Xã An Nghĩa Các Thôn (05 thôn): Đồng Tâm, Đoàn Kết, Thắng Lợi, Đồi, Quyết Tiến.
+6|163.9|23 Xã Lương Sơn Các Tiểu khu (11 tiểu khu): 2, 3, 4, 6, 8, 9, 11, 12, 13, 14, Mỏ.
+6|186.5|Các Khu (07 khu): Tân Thịnh, Tâm Đức, Tân Hòa, Thanh Định, Minh
+6|194.4|24 Xã Tân Lạc
+6|202.3|Khai, Thanh Bình, An Thịnh.
+6|225.7|Tổng số: 355 khu vực

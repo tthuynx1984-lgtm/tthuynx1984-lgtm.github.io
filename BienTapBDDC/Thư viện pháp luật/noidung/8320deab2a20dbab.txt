@@ -1,0 +1,320 @@
+1|51.6|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|66.5|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|95.3|Số: /2025/QĐ-UBND Phú Thọ, ngày tháng 8 năm 2025
+1|125.6|QUYẾT ĐỊNH
+1|141.7|Quy định vị trí, chức năng, nhiệm vụ, quyền hạn
+1|157.8|và cơ cấu tổ chức của Chi cục Lâm nghiệp và Kiểm lâm
+1|173.9|trực thuộc Sở Nông nghiệp và Môi trường tỉnh Phú Thọ
+1|212.1|Căn cứ Luật Tổ chức chính quyền địa phương ngày 16 tháng 6 năm 2025;
+1|234.2|Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 19 tháng 02 năm
+1|250.3|2025; Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm
+1|266.4|pháp luật ngày 25 tháng 6 năm 2025;
+1|288.5|Căn cứ Luật Lâm nghiệp ngày 15 tháng 11 năm 2017;
+1|310.6|Căn cứ Nghị định số 01/2019/NĐ-CP ngày 01 tháng 01 năm 2019 của
+1|326.7|Chính phủ về Kiểm lâm và lực lượng chuyên trách bảo vệ rừng; Nghị định số
+1|342.8|159/2024/NĐ-CP ngày 18 tháng 12 năm 2024 của Chính phủ sửa đổi, bổ sung
+1|358.9|một số điều của Nghị định số 01/2019/NĐ-CP ngày 01 tháng 01 năm 2019 của
+1|375.0|Chính phủ về Kiểm lâm và lực lượng chuyên trách bảo vệ rừng;
+1|397.1|Căn cứ Nghị định số 150/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của
+1|413.2|Chính phủ quy định tổ chức các cơ quan chuyên môn thuộc UBND tỉnh, thành
+1|429.3|phố trực thuộc trung ương và Ủy ban nhân dân xã, phường, đặc khu thuộc tỉnh,
+1|445.4|thành phố trực thuộc trung ương;
+1|467.5|Căn cứ Thông tư số 19/2025/TT-BNNMT ngày 19 tháng 6 năm 2025 của
+1|483.6|Bộ trưởng Bộ Nông nghiệp và Môi trường hướng dẫn chức năng, nhiệm vụ,
+1|499.7|quyền hạn của cơ quan chuyên môn về Nông nghiệp và Môi trường thuộc Ủy
+1|515.8|ban nhân dân tỉnh, thành phố trực thuộc trung ương và Ủy ban nhân dân xã,
+1|531.9|phường, đặc khu thuộc tỉnh, thành phố trực thuộc trung ương;
+1|554.0|Theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường;
+1|576.1|Ủy ban nhân dân ban hành Quyết định Quy định vị trí, chức năng, nhiệm
+1|592.2|vụ, quyền hạn và cơ cấu tổ chức của Chi cục Lâm nghiệp và Kiểm lâm trực
+1|608.3|thuộc Sở Nông nghiệp và Môi trường tỉnh Phú Thọ.
+1|630.4|Điều 1. Vị trí và chức năng
+1|652.5|1. Chi cục Lâm nghiệp và Kiểm lâm là tổ chức hành chính trực thuộc Sở
+1|668.6|Nông nghiệp và Môi trường, giúp Giám đốc Sở tham mưu cho Ủy ban nhân dân
+1|684.7|tỉnh thực hiện chức năng quản lý nhà nước về quản lý, bảo vệ rừng, phòng cháy
+1|700.8|và chữa cháy rừng, bảo đảm chấp hành pháp luật về lâm nghiệp và đa dạng sinh
+1|716.9|học, bảo tồn thiên nhiên theo quy định của pháp luật.
+1|739.0|2. Chi cục Lâm nghiệp và Kiểm lâm có tư cách pháp nhân, có con dấu, tài
+1|755.1|khoản riêng, chịu sự chỉ đạo, quản lý của Sở Nông nghiệp và Môi trường theo
+1|771.2|quy định của pháp luật, đồng thời chịu sự chỉ đạo, hướng dẫn, kiểm tra về
+2|51.7|chuyên môn, nghiệp vụ của Cục Lâm nghiệp và Kiểm lâm, Cục Bảo tồn thiên
+2|67.8|nhiên và Đa dạng sinh học trực thuộc Bộ Nông nghiệp và Môi trường.
+2|89.9|3. Trụ sở của Chi cục Lâm nghiệp và Kiểm lâm: Đặt tại số 41, đường
+2|106.0|Nguyễn Tất Thành, phường Thanh Miếu, tỉnh Phú Thọ.
+2|128.1|Điều 2. Nhiệm vụ và quyền hạn
+2|150.2|1. Giúp Giám đốc Sở tham mưu, trình UBND tỉnh, Chủ tịch UBND tỉnh:
+2|172.3|a) Dự thảo nghị quyết của Hội đồng nhân dân tỉnh, quyết định của Ủy ban
+2|188.4|nhân dân tỉnh liên quan đến ngành, lĩnh vực thuộc phạm vi quản lý của Chi cục
+2|204.5|và các văn bản khác theo phân công của Sở;
+2|226.6|b) Dự thảo kế hoạch phát triển ngành, lĩnh vực; chương trình, biện pháp tổ
+2|242.7|chức thực hiện các nhiệm vụ về ngành, lĩnh vực trên địa bàn cấp tỉnh trong
+2|258.8|phạm vi quản lý của Chi cục;
+2|280.9|c) Dự thảo quyết định thực hiện xã hội hóa các hoạt động cung ứng dịch vụ
+2|297.0|sự nghiệp công theo ngành, lĩnh vực thuộc thẩm quyền của Ủy ban nhân dân tỉnh.
+2|319.1|2. Giúp Giám đốc sở tham mưu trình Chủ tịch Ủy ban nhân dân tỉnh dự
+2|335.2|thảo các văn bản thuộc thẩm quyền ban hành của Chủ tịch Ủy ban nhân dân
+2|351.3|tỉnh theo phân công.
+2|373.4|3. Tổ chức thực hiện các văn bản quy phạm pháp luật, chiến lược, quy hoạch,
+2|389.5|kế hoạch, chương trình, đề án, dự án, tiêu chuẩn quốc gia, quy chuẩn kỹ thuật
+2|405.6|quốc gia, định mức kinh tế - kỹ thuật trong lĩnh vực lâm nghiệp, kiểm lâm và đa
+2|421.7|dạng sinh học, bảo tồn thiên nhiên được cấp có thẩm quyền quyết định, phê
+2|437.8|duyệt; thông tin tuyên truyền, hướng dẫn, kiểm tra, theo dõi thi hành pháp luật về
+2|453.9|lĩnh vực lâm nghiệp thuộc phạm vi quản lý nhà nước được giao.
+2|476.0|4. Về lâm nghiệp, Kiểm lâm
+2|498.1|a) Tham mưu, giúp Giám đốc Sở Nông nghiệp và Môi trường, trình Uỷ
+2|514.2|ban nhân dân tỉnh ban hành theo thẩm quyền hoặc trình cấp có thẩm quyền ban
+2|530.3|hành và tổ chức thực hiện: chương trình, dự án phát triển lâm nghiệp bền vững
+2|546.4|tại địa phương; phân định ranh giới các loại rừng; quyết định giao rừng, cho
+2|562.5|thuê rừng, chuyển loại rừng, chuyển mục đích sử dụng rừng sang mục đích
+2|578.6|khác, thu hồi rừng; phương án trồng rừng thay thế khi chuyển mục đích sử dụng
+2|594.7|rừng sang mục đích khác; quyết định khung giá rừng tại địa phương; quyết định
+2|610.8|thành lập khu rừng đặc dụng, khu rừng phòng hộ tại địa phương; quyết định
+2|626.9|đóng, mở cửa rừng tự nhiên tại địa phương theo quy định; báo cáo về tình hình
+2|643.0|quản lý, sử dụng Quỹ bảo vệ và phát triển rừng ở cấp tỉnh;
+2|665.1|b) Giúp Sở Nông nghiệp và Môi trường tham mưu UBND tỉnh tổ chức thực
+2|681.2|hiện việc chỉ đạo, hướng dẫn, kiểm tra việc thực hiện chính sách chi trả dịch vụ
+2|697.3|môi trường rừng tại địa phương; chỉ đạo, hướng dẫn, kiểm tra việc trồng rừng,
+2|713.4|bảo vệ rừng đặc dụng, rừng phòng hộ, rừng thuộc sở hữu toàn dân nơi nhà nước
+2|729.5|chưa giao, chưa cho thuê; phát triển cây lâm nghiệp phân tán theo quy định;
+2|751.6|c) Giúp Sở Nông nghiệp và Môi trường tham mưu UBND tỉnh tổ chức
+2|767.7|thực hiện điều tra rừng, kiểm kê rừng, theo dõi diễn biến rừng theo quy định;
+3|51.7|cập nhật cơ sở dữ liệu, hồ sơ quản lý rừng ở địa phương; bảo vệ rừng; bảo tồn
+3|67.8|tài nguyên và đa dạng sinh học trong các loại rừng; phòng cháy và chữa cháy
+3|83.9|rừng; phòng, trừ sinh vật gây hại rừng; phát triển rừng; sử dụng rừng; khai thác
+3|100.0|lâm sản; tổ chức sản xuất lâm nghiệp gắn với chế biến và thương mại lâm sản
+3|116.1|tại địa phương;
+3|138.2|d) Tham mưu, giúp Giám đốc Sở Nông nghiệp và Môi trường trình Chủ
+3|154.3|tịch Uỷ ban nhân dân tỉnh phương án huy động, điều phối và phân công các
+3|170.4|lực lượng, phương tiện, thiết bị, dụng cụ, vật tư và các nguồn lực để chữa
+3|186.5|cháy rừng; bảo đảm các điều kiện phục vụ chữa cháy rừng; cấp, cấp lại giấy
+3|202.6|phép trong lĩnh vực lâm nghiệp thuộc thẩm quyền của Chủ tịch Uỷ ban nhân
+3|218.7|dân tỉnh theo quy định;
+3|240.8|đ) Thực hiện đầy đủ chức năng, nhiệm vụ, quyền hạn của kiểm lâm tại địa
+3|256.9|phương theo quy định của pháp luật;
+3|279.0|e) Hướng dẫn, kiểm tra về sản xuất lâm nghiệp, nông nghiệp, thủy sản kết
+3|295.1|hợp, nuôi trồng dược liệu trong rừng theo quy định của pháp luật;
+3|317.2|g) Hướng dẫn, kiểm tra việc thực hiện các quy định, tiêu chuẩn quốc gia,
+3|333.3|quy chuẩn kỹ thuật quốc gia về lâm nghiệp; xây dựng phương án, biện pháp, chỉ
+3|349.4|đạo, kiểm tra về sản xuất giống cây trồng lâm nghiệp và sử dụng vật tư lâm
+3|365.5|nghiệp; tổng hợp, cập nhật, công bố công khai danh mục nguồn giống cây trồng
+3|381.6|lâm nghiệp được công nhận hoặc hủy bỏ công nhận; trồng rừng; nuôi dưỡng
+3|397.7|rừng; làm giàu rừng; cải tạo rừng tự nhiên và khoanh nuôi tái sinh rừng; chế
+3|413.8|biến và thương mại lâm sản; phòng, chống dịch bệnh gây hại rừng; phòng cháy,
+3|429.9|chữa cháy rừng;
+3|452.0|h) Tổ chức thẩm định, trình cấp có thẩm quyền phê duyệt phương án quản
+3|468.1|lý rừng bền vững, đề án du lịch sinh thái, nghỉ dưỡng, giải trí trong rừng đặc
+3|484.2|dụng, rừng phòng hộ, rừng sản xuất thuộc địa phương quản lý, thiết kế, dự toán
+3|500.3|công trình lâm sinh theo quy định của pháp luật;
+3|522.4|i) Hướng dẫn, kiểm tra việc thực hiện các quy định về trách nhiệm của Uỷ
+3|538.5|ban nhân dân xã, phường và chủ rừng trong quản lý, bảo vệ, phát triển, sử dụng
+3|554.6|rừng, phòng cháy và chữa cháy rừng, giao đất, giao rừng ở địa phương, phối
+3|570.7|hợp và huy động lực lượng, phương tiện của các tổ chức, cá nhân trên địa bàn
+3|586.8|trong bảo vệ rừng, phòng cháy, chữa cháy rừng, quản lý lâm sản, bảo tồn tài
+3|602.9|nguyên và đa dạng sinh học trong các loại rừng.
+3|625.0|5. Về bảo tồn thiên nhiên và đa dạng sinh học
+3|647.1|a) Giúp Sở Nông nghiệp và Môi trường tham mưu cho Ủy ban nhân dân
+3|663.2|tỉnh tổ chức thực hiện quản lý nhà nước về đa dạng sinh học, bảo tồn và sử dụng
+3|679.3|bền vững các vùng đất ngập nước trên địa bàn; điều tra, thống kê, kiểm kê, đánh
+3|695.4|giá hiện trạng đa dạng sinh học, xác lập chế độ phát triển bền vững hệ sinh thái tự
+3|711.5|nhiên theo quy định; tổ chức điều tra để lập Danh mục loài ngoại lai xâm hại trên
+3|727.6|địa bàn; tổ chức kiểm tra, đánh giá khả năng xâm nhập của loài ngoại lai từ bên
+3|743.7|ngoài để có biện pháp phòng ngừa, kiểm soát; điều tra, xác định khu vực phân
+3|759.8|bố, lập kế hoạch cô lập và diệt trừ loài thuộc Danh mục loài ngoại lai xâm hại
+4|51.7|tại địa phương; công khai Danh mục loài ngoại lai xâm hại, thông tin về khu vực
+4|67.8|phân bố, mức độ xâm hại của loài ngoại lai xâm hại theo quy định;
+4|89.9|b) Tham mưu cho Sở Nông nghiệp và Môi trường trình Chủ tịch Ủy ban
+4|106.0|nhân dân tỉnh quyết định thành lập khu bảo tồn cấp quốc gia có toàn bộ diện
+4|122.1|tích thuộc địa bàn; công nhận di sản thiên nhiên cấp quốc gia có toàn bộ diện
+4|138.2|tích thuộc địa bàn;
+4|160.3|c) Tổ chức điều tra, đánh giá, lập danh mục, dự án thành lập các khu bảo
+4|176.4|tồn thiên nhiên cấp tỉnh, hành lang đa dạng sinh học, khu vực đa dạng sinh học
+4|192.5|cao, cảnh quan sinh thái quan trọng, cơ sở bảo tồn đa dạng sinh học theo quy
+4|208.6|hoạch đã được phê duyệt và theo quy định của pháp luật; bảo tồn loài nguy cấp,
+4|224.7|quý, hiếm được ưu tiên bảo vệ, bảo tồn nguồn gen các loài bản địa, loài có giá
+4|240.8|trị tại địa phương; quản lý, giám sát hoạt động tiếp cận nguồn gen và tri thức
+4|256.9|truyền thống gắn với nguồn gen theo quy định của pháp luật; kiểm soát các loài
+4|273.0|sinh vật ngoại lai xâm hại, sinh vật biến đổi gen và sản phẩm, hàng hóa có
+4|289.1|nguồn gốc từ sinh vật biến đổi gen; tổ chức thực hiện việc chi trả dịch vụ môi
+4|305.2|trường liên quan đến đa dạng sinh học cấp tỉnh; lập hồ sơ đề cử công nhận và
+4|321.3|thực hiện chế độ quản lý các danh hiệu quốc tế về bảo tồn (vườn di sản của
+4|337.4|ASEAN, khu Dự trữ sinh quyển thế giới); tổ chức kiểm kê, quan trắc, lập báo
+4|353.5|cáo đa dạng sinh học, xây dựng và vận hành cơ sở dữ liệu về đa dạng sinh học;
+4|375.6|d) Tổ chức điều tra, đánh giá hiện trạng đa dạng sinh học nơi dự kiến thành
+4|391.7|lập khu bảo tồn và lập dự án thành lập khu bảo tồn cấp quốc gia có toàn bộ diện
+4|407.8|tích thuộc địa bàn quản lý; lấy ý kiến cộng đồng dân cư sinh sống hợp pháp
+4|423.9|trong khu vực dự kiến thành lập khu bảo tồn hoặc tiếp giáp với khu bảo tồn;
+4|440.0|điều tra, đánh giá khu vực dự kiến xác lập di sản thiên nhiên khác; xây dựng dự
+4|456.1|án xác lập di sản thiên nhiên, tổ chức lấy ý kiến và tham vấn cộng đồng, hoàn
+4|472.2|thiện hồ sơ dự án xác lập di sản thiên nhiên.
+4|494.3|6. Thực hiện chuyển đổi số trong lĩnh vực lâm nghiệp theo quy định.
+4|516.4|7. Thực hiện nhiệm vụ quản lý đầu tư xây dựng chuyên ngành trong lâm
+4|532.5|nghiệp theo quy định của pháp luật; hướng dẫn, kiểm tra, giám sát, đánh giá
+4|548.6|việc thực hiện các dự án và xây dựng mô hình phát triển về lâm nghiệp trên địa
+4|564.7|bàn tỉnh; chịu trách nhiệm thực hiện các chương trình, dự án được giao.
+4|586.8|8. Thực hiện nhiệm vụ cơ quan thường trực về công tác bảo vệ và phát
+4|602.9|triển rừng; quản lý buôn bán các loài động vật, thực vật hoang dã, nguy cấp,
+4|619.0|quý hiếm; phòng, chống dịch bệnh trong lâm nghiệp trên địa bàn tỉnh theo phân
+4|635.1|công của cấp có thẩm quyền và quy định của pháp luật.
+4|657.2|9. Tổ chức thực hiện và chịu trách nhiệm về giám định, đăng ký, cấp, cấp
+4|673.3|lại, gia hạn, thu hồi giấy phép, giấy chứng nhận, xác nhận, quyết định công
+4|689.4|nhận, chứng chỉ hành nghề về lĩnh vực lâm nghiệp theo quy định của pháp luật
+4|705.5|và phân công, ủy quyền của cấp có thẩm quyền.
+4|727.6|10. Quản lý các doanh nghiệp, tổ chức kinh tế tập thể, kinh tế tư nhân, các hội
+4|743.7|và tổ chức phi chính phủ hoạt động trong lĩnh vực lâm nghiệp, bảo tồn thiên nhiên
+4|759.8|và đa dạng sinh học; Kiểm tra các tổ chức, cá nhân trong việc thực hiện các quy
+5|51.7|định của pháp luật về lâm nghiệp, bảo tồn thiên và đa dạng sinh học.
+5|73.8|11. Tham mưu Giám đốc Sở Nông nghiệp và Môi trường, giúp Ủy ban nhân
+5|89.9|dân tỉnh chỉ đạo, hướng dẫn, kiểm tra đối với các doanh nghiệp, tổ chức kinh tế
+5|106.0|tập thể, kinh tế tư nhân, các hội và các tổ chức phi chính phủ hoạt động trong
+5|122.1|lĩnh vực lâm nghiệp theo quy định của pháp luật.
+5|144.2|12. Quản lý các đơn vị sự nghiệp trong và ngoài công lập thuộc phạm vi
+5|160.3|lĩnh vực lâm nghiệp, kiểm lâm theo quy định của pháp luật
+5|182.4|13. Thực hiện hợp tác quốc tế về lĩnh vực lâm nghiệp theo phân công hoặc
+5|198.5|ủy quyền của cấp có thẩm quyền và quy định của pháp luật.
+5|220.6|14. Hướng dẫn chuyên môn, nghiệp vụ về lâm nghiệp đối với cơ quan
+5|236.7|chuyên môn thuộc UBND xã, phường và kiểm tra việc thực hiện quy chế quản
+5|252.8|lý, phối hợp công tác, chế độ thông tin báo cáo của tổ chức lâm nghiệp tỉnh đặt
+5|268.9|trên địa bàn cấp xã, phường với Ủy ban nhân dân cấp xã, phường.
+5|291.0|15. Tổ chức nghiên cứu, ứng dụng tiến bộ khoa học, kỹ thuật và công nghệ
+5|307.1|vào sản xuất trong lĩnh vực lâm nghiệp trên địa bàn tỉnh; tham mưu Giám đốc
+5|323.2|Sở Nông nghiệp và Môi trường trình Ủy ban nhân dân tỉnh đề xuất nhiệm vụ
+5|339.3|khoa học và công nghệ lĩnh vực lâm nghiệp thuộc phạm vi quản lý của Chi cục
+5|355.4|theo quy định của pháp luật.
+5|377.5|16. Xây dựng hệ thống thông tin, lưu trữ tư liệu về lâm nghiệp; tổ chức
+5|393.6|công tác thống kê diễn biến đất lâm nghiệp, diễn biến rừng và các hoạt động
+5|409.7|thông tin, lưu trữ, thống kê khác phục vụ yêu cầu quản lý về lâm nghiệp theo
+5|425.8|quy định.
+5|447.9|17. Hướng dẫn thực hiện cơ chế tự chủ đối với các đơn vị sự nghiệp công lập;
+5|464.0|quản lý hoạt động của các đơn vị sự nghiệp công lập trực thuộc Chi cục theo quy
+5|480.1|định pháp luật; chịu trách nhiệm về các dịch vụ công do Chi cục tổ chức thực hiện.
+5|502.2|18. Thực hiện công tác kiểm tra, tiếp công dân; giải quyết khiếu nại, tố cáo;
+5|518.3|phòng, chống tham nhũng, tiêu cực; thực hành tiết kiệm, chống lãng phí và xử
+5|534.4|lý vi phạm thuộc phạm vi quản lý của Chi cục theo quy định của pháp luật hoặc
+5|550.5|phân cấp, ủy quyền của cấp có thẩm quyền.
+5|572.6|19. Triển khai thực hiện chương trình cải cách hành chính trong lĩnh vực
+5|588.7|lâm nghiệp thuộc phạm vi quản lý của Chi cục theo quy định.
+5|610.8|20. Quản lý tổ chức bộ máy, biên chế công chức, cơ cấu ngạch công chức,
+5|626.9|vị trí việc làm và số lượng người làm việc của Chi cục; thực hiện rà soát chế độ
+5|643.0|tiền lương và chính sách, chế độ đãi ngộ, đào tạo, bồi dưỡng, khen thưởng, kỷ
+5|659.1|luật đối với công chức, người làm việc thuộc phạm vi quản lý theo quy định của
+5|675.2|pháp luật và theo phân cấp quản lý.
+5|697.3|21. Xây dựng dự thảo quy định chức năng, nhiệm vụ, quyền hạn của các
+5|713.4|phòng, đơn vị trực thuộc; đơn vị sự nghiệp công lập thuộc chi cục theo quy định.
+5|735.5|22. Quản lý và chịu trách nhiệm về tài chính, tài sản được giao theo quy
+5|751.6|định của pháp luật và phân công, phân cấp của Sở.
+6|51.7|23. Thực hiện công tác thông tin, báo cáo định kỳ hoặc đột xuất về tình hình
+6|67.8|thực hiện nhiệm vụ được giao theo quy định của Sở Nông nghiệp và Môi trường,
+6|83.9|Cục Lâm nghiệp và Kiểm lâm, Cục Bảo tồn thiên nhiên và Đa dạng sinh học.
+6|106.0|24. Chủ trì tham mưu Sở Nông nghiệp và Môi trường, trình Ủy ban nhân dân
+6|122.1|hoặc Chủ tịch Ủy ban nhân dân thực hiện việc phân cấp thẩm quyền, ủy quyền của
+6|138.2|Bộ trưởng Bộ Nông nghiệp và Môi trường với Ủy ban nhân dân, Chủ tịch Ủy ban
+6|154.3|nhân dân thuộc chuyên ngành, lĩnh vực lâm nghiệp.
+6|176.4|25. Thực hiện các nhiệm vụ khác do Giám đốc Sở Nông nghiệp và Môi
+6|192.5|trường giao và theo quy định của pháp luật.
+6|214.6|Điều 3. Cơ cấu tổ chức
+6|236.7|1. Lãnh đạo Chi cục Lâm nghiệp và Kiểm lâm có Chi cục trưởng và các
+6|252.8|Phó Chi cục trưởng.
+6|274.9|a) Chi cục trưởng là người đứng đầu Chi cục, chịu trách nhiệm trước
+6|291.0|Giám đốc Sở Nông nghiệp và Môi trường đồng thời chịu trách nhiệm trước Cục
+6|307.1|trưởng Cục Lâm nghiệp và Kiểm lâm, Cục trưởng Cục Bảo tồn thiên nhiên và
+6|323.2|Đa dạng sinh học và trước pháp luật về thực hiện chức năng, nhiệm vụ, quyền
+6|339.3|hạn của Chi cục.
+6|361.4|b) Phó Chi Cục trưởng là người giúp Chi Cục trưởng thực hiện một hoặc một
+6|377.5|số nhiệm vụ cụ thể do Chi cục trưởng phân công; chịu trách nhiệm trước Chi cục
+6|393.6|trưởng và trước pháp luật về việc thực hiện nhiệm vụ được phân công. Khi Chi
+6|409.7|cục trưởng vắng mặt, một Phó Chi cục trưởng được Chi cục trưởng ủy quyền thay
+6|425.8|Chi cục trưởng điều hành các hoạt động của Chi cục.
+6|447.9|c) Việc bổ nhiệm, bổ nhiệm lại, miễn nhiệm, điều động, luân chuyển, khen
+6|464.0|thưởng, kỷ luật, cho từ chức, cách chức, nghỉ hưu và thực hiện chế độ chính
+6|480.1|sách đối với Chi cục trưởng và Phó Chi cục trưởng thực hiện theo quy định của
+6|496.2|pháp luật và phân cấp của Ủy ban nhân dân tỉnh.
+6|514.3|2. Các phòng chuyên môn, nghiệp vụ thuộc Chi cục, gồm:
+6|532.4|- Phòng Hành chính tổng hợp;
+6|550.5|- Phòng Điều tra xử lý vi phạm về lâm nghiệp;
+6|568.6|- Phòng Quản lý bảo vệ rừng và Bảo tồn thiên nhiên;
+6|586.7|- Phòng Sử dụng và Phát triển rừng.
+6|604.8|3. Các đơn vị hành chính trực thuộc Chi cục, gồm:
+6|622.9|- Đội Kiểm lâm cơ động và phòng cháy chữa cháy rừng khu vực I;
+6|641.0|- Đội Kiểm lâm cơ động và phòng cháy chữa cháy rừng khu vực II;
+6|659.1|- Đội Kiểm lâm cơ động và phòng cháy chữa cháy rừng khu vực III;
+6|677.2|- Hạt Kiểm lâm Phong Châu;
+6|695.3|- Hạt Kiểm lâm Tam Thanh;
+6|713.4|- Hạt Kiểm lâm Tân Sơn;
+6|731.5|- Hạt Kiểm lâm Thanh Sơn;
+6|749.6|- Hạt Kiểm lâm Yên Lập;
+6|767.7|- Hạt Kiểm lâm Cẩm Khê;
+7|51.7|- Hạt Kiểm lâm Đoan Hùng;
+7|69.8|- Hạt Kiểm lâm Hạ Hoà;
+7|87.9|- Hạt Kiểm lâm Thanh Ba;
+7|106.0|- Hạt Kiểm lâm Vườn quốc gia Xuân Sơn;
+7|124.1|- Hạt Kiểm lâm Hòa Bình;
+7|142.2|- Hạt Kiểm lâm Lương Sơn;
+7|160.3|- Hạt Kiểm lâm Đà Bắc;
+7|178.4|- Hạt Kiểm lâm Cao Phong;
+7|196.5|- Hạt Kiểm lâm Tân Lạc;
+7|214.6|- Hạt Kiểm lâm Mai Châu;
+7|232.7|- Hạt Kiểm lâm Lạc Sơn;
+7|250.8|- Hạt Kiểm lâm Yên Thủy;
+7|268.9|- Hạt Kiểm lâm Lạc Thủy;
+7|287.0|- Hạt Kiểm lâm Kim Bôi;
+7|305.1|- Hạt Kiểm lâm Phúc Yên;
+7|323.2|- Hạt Kiểm lâm Sông Lô;
+7|341.3|- Hạt Kiểm lâm Tam Đảo - Tam Dương;
+7|359.4|- Hạt Kiểm lâm Bình Xuyên;
+7|377.5|- Hạt Kiểm lâm Lập Thạch.
+7|395.6|4. Các đơn vị sự nghiệp trực thuộc Chi cục, gồm:
+7|413.7|- Ban Quản lý khu bảo tồn thiên nhiên Phu Canh;
+7|431.8|- Ban Quản lý khu bảo tồn thiên nhiên Thượng Tiến;
+7|449.9|- Ban Quản lý khu bảo tồn thiên nhiên Hang Kia - Pà Cò;
+7|468.0|- Ban Quản lý khu bảo tồn thiên nhiên Ngọc Sơn - Ngổ Luông;
+7|486.1|- Ban Quản lý rừng phòng hộ sông Đà.
+7|508.2|5. Các đơn vị hành chính và các đơn vị sự nghiệp trực thuộc Chi cục có tư
+7|524.3|cách pháp nhân, có con dấu, tài khoản riêng, chịu sự chỉ đạo, quản lý của Chi cục
+7|540.4|Lâm nghiệp và Kiểm lâm theo quy định của pháp luật.
+7|562.5|6. Giám đốc Sở Nông nghiệp và Môi trường quy định chức năng, nhiệm vụ,
+7|578.6|quyền hạn của các phòng chuyên môn, nghiệp vụ và các đơn vị trực thuộc Chi
+7|594.7|cục theo đề nghị của Chi cục trưởng.
+7|616.8|Điều 4. Biên chế
+7|638.9|1. Biên chế của Chi cục Lâm nghiệp và Kiểm lâm được xác định trên cơ sở
+7|655.0|vị trí việc làm được cơ quan có thẩm quyền phê duyệt và nằm trong tổng số
+7|671.1|biên chế công chức, biên chế sự nghiệp trong các cơ quan hành chính, đơn vị sự
+7|687.2|nghiệp công lập của Sở Nông nghiệp và Môi trường được Uỷ ban nhân dân tỉnh
+7|703.3|giao hằng năm.
+7|725.4|2. Căn cứ chức năng nhiệm vụ, cơ cấu tổ chức và danh mục vị trí việc làm,
+7|741.5|cơ cấu ngạch công chức, hạng chức danh nghề nghiệp viên chức được cấp có
+7|757.6|thẩm quyền phê duyệt; hằng năm Chi cục rà soát, báo cáo biên chế công chức,
+8|51.7|số lượng người làm việc trình Sở Nông nghiệp và Môi trường xây dựng kế
+8|67.8|hoạch biên chế, số lượng người làm việc theo quy định.
+8|89.9|Điều 5. Điều khoản thi hành
+8|112.0|1. Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành. Quyết định
+8|128.1|số 26/2025/QĐ-UBND ngày 01 tháng 04 năm 2025 của Ủy ban nhân dân tỉnh
+8|144.2|Phú Thọ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Chi
+8|160.3|cục Kiểm lâm thuộc Sở Nông nghiệp và Môi trường tỉnh Phú Thọ; Quyết định
+8|176.4|số 642/QĐ-UBND ngày 01 tháng 4 năm 2025 của Ủy ban nhân dân tỉnh Hòa
+8|192.5|Bình quy định vị trí, chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Chi
+8|208.6|cục Lâm nghiệp - Kiểm lâm trực thuộc Sở Nông nghiệp và Môi trường tỉnh Hòa
+8|224.7|Bình; Quyết định số 24/2024/QĐ-UBND ngày 31 tháng 5 năm 2024 của Ủy ban
+8|240.8|nhân dân tỉnh Vĩnh Phúc quy định vị trí, chức năng, nhiệm vụ, quyền hạn và cơ
+8|256.9|cấu tổ chức của Chi cục Kiểm lâm tỉnh Vĩnh Phúc hết hiệu lực thi hành kể từ
+8|273.0|ngày Quyết định này có hiệu lực thi hành.
+8|295.1|2. Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc các Sở: Nội vụ,
+8|311.2|Nông nghiệp và Môi trường; Thủ trưởng các cơ quan, đơn vị có liên quan và
+8|327.3|Chi cục trưởng Chi cục Lâm nghiệp và Kiểm lâm chịu trách nhiệm thi hành
+8|343.4|Quyết định này./.
+8|381.3|Nơi nhận: TM. ỦY BAN NHÂN DÂN
+8|395.0|- Văn phòng Chính phủ; KT. CHỦ TỊCH
+8|407.6|- Website Chính phủ;
+8|411.4|PHÓ CHỦ TỊCH
+8|420.3|- Bộ Nông nghiệp và Môi trường;
+8|432.9|- Cục Kiểm tra văn bản và Xử lý vi phạm
+8|445.6|hành chính (Bộ Tư pháp);
+8|458.2|- Vụ pháp chế (Bộ Nội vụ);
+8|470.9|- TTTU, TTHĐND tỉnh;
+8|483.5|- Đoàn Đại biểu Quốc hội tỉnh;
+8|496.2|- CT, các PCT UBND tỉnh;
+8|508.8|- Các sở, ban, ngành;
+8|517.3|Đinh Công Sứ
+8|521.5|- CVP, các PCVP;
+8|534.1|- UBND các xã, phường;
+8|546.8|- Trung tâm Thông tin - Công báo;
+8|559.4|- Lưu: VT, VX3.

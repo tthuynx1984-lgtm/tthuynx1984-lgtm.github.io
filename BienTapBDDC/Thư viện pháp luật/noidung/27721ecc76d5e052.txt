@@ -1,0 +1,28 @@
+1|38.8|Phụ lục số 125
+1|48.6|BẢNG GIÁ ĐẤT Ở, ĐẤT THƯƠNG MẠI DỊCH VỤ, ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ ĐẠO TRÙ
+1|58.7|(Kèm theo Nghị quyết số: 85 /2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|67.5|ĐVT: 1.000 đồng/m²
+1|75.1|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+1|79.3|STT Tên đường, phố
+1|84.2|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số thửa Số tờ Số thửa Số tờ
+1|95.3|1 Đoạn từ cầu Bồ Lý đến giáp cây xăng xã Yên Dương (cũ) 930 650 510 6 50 4 60 4 10 4 20 3 60 3 10
+1|110.0|2 Đoạn từ giáp băng 1 đường Tây Thiên - Tam Sơn đi hồ Vân Trục đến hết Trạm y tế xã Yên Dương (cũ) 930 650 510 7 00 4 60 4 10 5 00 3 60 3 10
+1|124.6|3 Đoạn từ giáp Trạm y tế xã Yên Dương (cũ) đến hết Nhà văn hóa thôn Đồng Thành 930 650 510 6 50 4 60 4 10 4 20 3 60 3 10
+1|139.2|4 Đoạn từ cầu Phao đi cống bà Hạp đến tràn suối Lạnh (không bao gồm kku đất đấu giá Đồng Thành) 930 650 510 6 50 4 60 4 10 4 20 3 60 3 10
+1|153.9|5 Đoạn từ giáp Băng 1 ngã ba Quang Đạo đến tràn Vực Chuông 930 650 510 6 50 4 60 4 10 4 20 3 60 3 10
+1|169.6|6 Đoạn từ ngã ba thôn Tân Tiến xã Đạo Trù đến cầu Yên Dương - Hợp Lý (tuyến đường Tây Thiên - Tam Sơn đi hồ Vân Trục) địa phận Yên Dương (cũ) 930 650 510 6 50 4 60 4 10 4 20 3 60 3 10 thửa số 137, đến 139 tờ số 32, thửa số 823, tờ 38
+1|185.2|7 Đoạn từ cổng ông Tình đi Cầu Yên Dương- Hợp Lý 930 650 510 6 50 4 60 4 10 4 20 3 60 3 10 thửa 1018, tờ 27, thửa 457, tờ 27, thửa 480, tờ 27
+1|199.9|8 Đoạn từ nhà văn hóa thôn Đồng Thành Đến ngã tư quán Ông Môn khu đất dịch vụ, đấu gíá thôn Đồng Thành 1.240 770 510 8 70 5 40 4 10 5 60 4 20 3 10 thửa 1087, tờ 27, thửa 1088, tờ 27, thửa 876, tờ 20
+1|214.5|Từ giáp địa phận xã Đại Đình đến hết trụ sở UBND xã Đạo Trù 1.850 1.300 700 1 .300 9 10 3 40 9 00 7 20 2 60 Từ thửa 97, 98 tờ 127 đến thửa 190 tờ số 89
+1|229.1|9 Đất khu dân cư 2 bên đường 302 Từ giáp UBND xã Đạo Trù (cũ) đến chợ Đạo Trù (Giáp suối) 2.320 1.620 800 1 .700 1 .130 3 40 1 .300 8 90 2 60 Từ thửa 64 tờ số 89 đến thửa 187 tờ số 88
+1|243.8|Từ giáp suối đến hết địa phận xã Đạo Trù 1.850 1.300 700 1 .300 9 10 3 40 9 50 7 20 2 60 Từ thửa 233 tờ số 88 đến thửa 356, tờ số 88
+1|258.4|10 Đoạn từ giáp băng 1 ngã ba thôn Tân Tiến xã Đạo Trù đi UBND xã Yên Dương (cũ) thuộc thuộc địa phận xã Đạo Trù (cũ) 930 650 430 6 50 4 60 3 40 4 20 3 60 2 60
+1|273.1|11 Đoạn từ giáp băng 1 đường Tây Thiên - Tam Sơn đi hồ Vân Trục đến ngã 3 thôn Vĩnh Ninh (giáp suối) 1.110 780 500 7 80 5 50 3 40 6 00 4 30 2 60
+1|287.7|12 Đoạn từ ngã 3 thôn Vĩnh Ninh đến tràn Suối Lạnh (giáp xã Yên Dương cũ) 1.110 780 500 7 80 5 50 3 40 6 00 4 30 2 60 Từ thửa 331 tờ số 43 đến thửa 138 tờ số 39
+1|302.3|13 Đoạn từ ngã 3 thôn Đồng Quạ đến giáp Tuyên Quang 1.110 780 500 7 80 5 50 3 40 5 50 4 30 2 60 Từ thửa 284 tờ số 43 đến thửa 268 tờ số 42
+1|317.0|14 Đoạn từ giáp băng 1 Đường 302 (ngã 3 thôn Tân Lập) đi Nhà văn hóa thôn Đồng Giếng đến tràn Bến Tắm hết địa phận xã Đạo Trù 930 650 430 7 00 4 60 3 40 5 50 3 60 2 60
+1|331.6|15 Khu tái định cư phục vụ GPMB dự án Hồ chứa nước Đồng Mỏ (bên trái ĐT 302 theo hướng Đại Đình - Đạo Trù) 1.850 1.300 1.000 1 .300 9 10 8 20 9 00 7 20 6 20 Từ thửa 457 tờ số 91 đến thửa 302 tờ số 91
+1|346.3|16 Khu tái định cư phục vụ GPMB dự án Hồ chứa nước Đồng Mỏ (bên phải ĐT 302 theo hướng Đại Đình - Đạo Trù) 1.500 1.100 800
+1|360.9|17 Khu dân cư quy hoạch mới giáp đường 302 1.110 780 430 7 80 5 50 3 40 5 00 4 30 2 60
+1|375.6|18 Khu đất dịch vụ, tái định cư, giãn dân, đấu giá xã Đạo Trù (trừ Băng 1 đường 302) 1.500 1.100 800
+1|565.4|561 Bảng giá đất xã Đạo Trù

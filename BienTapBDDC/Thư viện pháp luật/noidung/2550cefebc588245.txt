@@ -1,0 +1,392 @@
+1|30.7|Phụ lục số 87
+1|43.8|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ MAI CHÂU
+1|57.2|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|70.0|ĐVT: 1.000 đồng/m²
+1|88.5|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|95.0|STT Tên đường phố
+1|102.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|114.7|Khách sạn Mai Châu
+1|121.2|1 Cầu trắng 19.800 11.000 4.840 14.520 8.070 3.560 10.890 7.060 3.130
+1|127.6|Lodge
+1|142.9|Cầu trắng (tổ dân phố Hết địa giới hành chính
+1|149.4|2 11.000 6.600 5.280 8.070 4.840 3.880 7.060 4.240 3.430
+1|155.8|Vãng) thị trấn Mai Châu cũ
+1|166.0|Đường Quốc lộ 15A
+1|173.1|Giáp địa giới hành chính Giáp đất nhà ông Lộc Văn
+1|179.6|3 1.160 870 690 780 590 470 690 530 410
+1|186.1|thị trấn Mai Châu cũ Tý
+1|203.4|Hết đất nhà ông Lộc Văn
+1|209.9|4 Ngã ba Tòng Đậu 2.880 1.440 1.160 1.950 980 780 1.700 860 690
+1|216.4|Tý
+1|233.6|Giáp địa giới hành chính Giáp địa giới hành chính
+1|240.1|5 550 440 330 370 300 230 330 270 200
+1|246.6|xã Mường Bi thị trấn Mai Châu cũ
+1|263.9|Hết địa giới hành chính Giáp địa giới hành chính
+1|270.4|6 1.000 550 400 450 400 300 400 300 200
+1|276.8|thị trấn Mai Châu cũ xã Tòng Đậu cũ
+1|294.1|Hết địa giới hành chính xã
+1|300.6|7 Giáp đất nhà bà Quy 1.000 550 400 450 400 300 400 300 200
+1|307.1|Tòng Đậu cũ
+1|322.2|8 Hết đất nhà bà Quy Ngã ba Tòng Đậu 2.880 1.440 1.160 1.950 980 780 1.700 860 690
+1|335.2|Giáp địa giới hành chính
+1|341.4|9 Đường Quốc lộ 6 Ngã ba Tòng Đậu 2.880 1.440 1.160 1.950 980 780 1.700 860 690
+1|348.1|xã Đồng Tân cũ
+1|361.2|Hết địa giới hành chính xã Ngã ba đường rẽ vào
+1|367.7|10 1.010 770 750 690 540 510 600 460 440
+1|374.2|Đồng Tân cũ UBND xã Đồng Tân cũ
+1|387.3|Hết nhà bà Hoa Thủy,
+1|393.7|Ngã ba đường rẽ vào
+1|400.2|11 xóm Tiểu Khu (của hàng 2.520 1.320 1.010 1.700 890 690 1.490 780 600
+1|406.7|UBND xã Đồng Tân cũ
+1|413.2|ăn)
+1|426.3|Giáp nhà bà Hoa Thủy,
+1|432.8|Hết địa giới hành chính
+1|439.2|12 xóm Tiểu Khu (của hàng 1.010 770 750 690 540 510 600 460 440
+1|445.7|xã Mai Châu
+1|452.2|ăn)
+1|465.3|Đỉnh dốc Bãi Sang, nhà
+1|471.8|13 Ngã ba Đồng Bảng 2.520 1.320 1.010 1.700 890 690 1.490 780 600
+1|478.2|ông Hà Đức Chung
+1|495.3|Đỉnh dốc Bãi Sang, nhà Ngã ba đường vào nhà
+1|501.8|14 700 560 420 480 380 290 430 330 260
+1|508.2|Đường Quốc lộ 6 cũ ông Hà Đức Chung văn hóa xóm Bâng
+1|526.3|Hết địa giới hành chính xã
+1|532.7|Ngã ba đường vào nhà
+1|539.2|15 Mai Châu, giáp xã Tân 460 390 290 330 270 210 280 240 180
+1|545.7|văn hóa xóm Bâng
+1|552.2|Mai
+1|571.7|379 Bảng giá đất xã Mai Châu
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.1|STT Tên đường phố
+2|44.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|56.8|Đầu ngã ba xóm Noong
+2|69.8|Cây xăng thị trấn Mai Luông (đường rẽ đi tổ dân
+2|76.3|16 480 390 290 330 270 210 290 230 180
+2|82.8|Châu cũ phố Văn, thị trấn Mai
+2|95.7|Châu)
+2|108.3|Đường tỉnh lộ 432B Đầu ngã ba xóm Noong
+2|121.8|Luông (đường rẽ đi tổ dân
+2|128.2|17 Ngã ba rẽ đi xóm Hiềng 550 440 330 370 300 230 330 270 200
+2|134.7|phố Văn, thị trấn Mai
+2|147.7|Châu)
+2|160.8|18 Ngã ba rẽ đi xóm Hiềng Cuối đường 480 390 290 330 270 210 290 230 180
+2|173.7|Ngã ba giao với đường
+2|186.7|19 Quốc lộ 15A sau nhà ông Hết nhà ông Tụy Phường 11.000 6.600 5.280 8.070 4.840 3.880 7.060 4.240 3.430
+2|199.7|Xuất
+2|212.8|Ngã ba Pom Kính nhà ông
+2|219.2|20 Hết nhà ông Tụy Phường 3.000 2.300 2.000 2.300 1.650 920 1.840 1.380 850
+2|225.7|Hà Văn Tính
+2|238.3|Đường ĐH63 Ngã ba Pom Kính nhà ông Hết đất nhà ông Hà Văn
+2|245.3|21 3.000 2.300 2.000 2.300 1.650 920 1.840 1.380 850
+2|251.8|Hà Văn Tính Hoàng xóm Nhót
+2|264.8|Giáp đất nhà ông Hà Văn Ngã ba Nà Mèo nhà ông
+2|271.3|22 820 650 500 560 450 340 490 390 300
+2|277.8|Hoàng xóm Nhót Vi Văn Thu
+2|290.9|Ngã ba Nà Mèo nhà ông Hết địa giới hành chính xã
+2|297.4|23 330 220 140 230 150 100 200 140 110
+2|303.9|Vi Văn Thu Mai Châu
+2|316.9|Đường liên xã (đường
+2|323.4|24 Cầu Bản Lác 2 Cầu Ta Xoắn (Lò gạch cũ) 5.000 1.770 1.010 2.970 1.650 1.200 2.570 1.230 890
+2|329.9|Bản Lác)
+2|343.0|Nhà số 19 (nhà ông Quách Hết nhà ông Châu Trang
+2|355.9|25 Công Minh) qua trường (cạnh ngõ vào sân vận 11.000 6.600 5.280 8.070 4.840 3.880 7.060 4.240 3.430
+2|368.9|THPT động Vãng);
+2|382.0|Chân núi Pù Toọc (đường
+2|388.5|26 Bưu điện Mai Châu 11.000 6.600 5.280 8.070 4.840 3.880 7.060 4.240 3.430
+2|394.9|mới)
+2|408.0|27 Nhà số 73 (ông Toàn) Hết nhà số 85 (ông Cửu) 11.000 6.600 5.280 8.070 4.840 3.880 7.060 4.240 3.430
+2|421.0|Sau nhà số 61 (ông Bình Hết khu dân cư mới (khu
+2|427.5|28 11.000 6.600 5.280 8.070 4.840 3.880 7.060 4.240 3.430
+2|434.0|Thoa) đấu giá) tổ dân phố Văn;
+2|446.7|Đường nội thị Hết nhà ông Nhiên (khu
+2|453.5|29 Sau nhà ông Chống đến 11.000 6.600 5.280 8.070 4.840 3.880 7.060 4.240 3.430
+2|460.0|bến xe cũ)
+2|479.7|Các tuyến 2, 3, 4 từ Quốc
+2|492.6|lộ 15 đến đường xương cá
+2|499.1|30 11.000 6.600 5.280 8.070 4.840 3.880 7.060 4.240 3.430
+2|505.6|thứ nhất (đường song song
+2|518.6|với QL15)
+2|538.3|Nhà số 83 (ông Thành Nhà nội trú Trường
+2|544.7|31 4.840 3.850 2.970 2.220 1.620 1.070 3.130 2.530 1.920
+2|551.2|Thu) DTNT Mai Châu
+2|571.7|380 Bảng giá đất xã Mai Châu
+3|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|37.1|STT Tên đường phố
+3|44.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|56.8|Hết nhà số 119 (nhà bà
+3|63.3|32 Sau Chi cục Thi Hành án 4.840 3.850 2.970 2.220 1.620 1.070 3.130 2.530 1.920
+3|69.8|Thắm Men)
+3|82.9|Sau phòng Tài chính - Kế
+3|89.4|33 Hết nhà số 168 (bà Hoa) 4.840 3.850 2.970 2.220 1.620 1.070 3.130 2.530 1.920
+3|95.8|hoạch
+3|108.9|Sau phòng Tài chính - Kế Hết nhà số 158 (bà Dung
+3|115.4|34 4.840 3.850 2.970 2.220 1.620 1.070 3.130 2.530 1.920
+3|121.9|hoạch Sinh)
+3|135.0|Sau nhà số 47 (ông Thịnh Hết nhà số 13 (ông Mạnh -
+3|141.4|35 4.840 3.850 2.970 2.220 1.620 1.070 3.130 2.530 1.920
+3|147.9|Mai) Giáo dục)
+3|161.0|Các tuyến 1, 5 từ Quốc lộ
+3|167.5|36 4.840 3.850 2.970 2.220 1.620 1.070 3.130 2.530 1.920
+3|174.0|15
+3|187.2|Các tuyến 2, 3, 4 từ hết
+3|200.2|đường xương cá thứ nhất
+3|213.1|37 đến đường xương cá cuối 4.840 3.850 2.970 2.220 1.620 1.070 3.130 2.530 1.920
+3|226.1|cùng (đường song song
+3|239.0|với QL15)
+3|252.2|Tuyến đường xuyên tâm
+3|265.2|38 từ đầu thị trấn đến cuối thị 4.840 3.850 2.970 2.220 1.620 1.070 3.130 2.530 1.920
+3|278.2|trấn cũ
+3|291.2|Các tuyến đường nội thị
+3|303.6|Đường nội thị MC14, MC15, MC20,
+3|310.7|39 4.840 3.850 2.970 2.220 1.620 1.070 3.130 2.530 1.920
+3|317.2|MC21, MC22, MC23,
+3|330.1|MC24, MC25
+3|343.2|Đường nội thị qua trụ sở
+3|356.2|40 các cơ quan mới của 4.840 3.850 2.970 2.220 1.620 1.070 3.130 2.530 1.920
+3|369.1|huyện Mai Châu
+3|382.2|Các trục đường rải nhựa
+3|395.2|41 trong tổ dân phố Pom 4.840 3.850 2.970 2.220 1.620 1.070 3.130 2.530 1.920
+3|408.1|Coọng
+3|421.2|Giáp nhà số 14 (ông
+3|427.7|42 Nhà số 122 (bà Liên) 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+3|434.2|Giang Phương)
+3|447.3|Giáp nhà số 163 (ông
+3|453.8|43 Nhà số 127 (nhà Duy Xa) 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+3|460.2|Quyển)
+3|473.3|Sau nhà số 85 (nhà ông Hết nhà số 95 (nhà ông
+3|479.8|44 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+3|486.3|Cửu) Quán Bể)
+3|499.4|Sau cửa hàng Vietel (giáp
+3|505.8|45 Nhà ông Giáp Quý 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+3|512.3|chợ)
+3|525.4|46 Nhà ông Đình Huệ Nhà ông Cơ Hằng 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+3|538.4|Sau nhà số 130 (ông Hà
+3|544.9|47 Nhà số 142 (ông Thấm) 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+3|551.3|Tuyết)
+3|571.7|381 Bảng giá đất xã Mai Châu
+4|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|37.1|STT Tên đường phố
+4|44.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|56.8|Sau nhà số 201 (ông Thọ Chân núi đường lên Hang
+4|63.3|48 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+4|69.8|Hạnh) Chiều
+4|82.9|Hết trường THCS Nguyễn
+4|89.4|49 Sau (nhà bà Tiều) 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+4|95.8|Tất Thành
+4|108.9|50 Sau nhà ông Chòng Chân núi Pù Chiều 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+4|121.9|51 Sau nhà bà Lan Soát Chân núi Pù Chiều 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+4|134.8|52 Sau nhà bà Huế Lùng Chân núi Pù Chiều 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+4|147.8|53 Sau nhà Oanh Đô Chân núi Pù Chiều 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+4|160.8|Nhà ông Sơn (cạnh điện
+4|167.2|54 Giáp nghĩa địa Chiềng Sại 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+4|173.7|máy Bình Dân)
+4|186.8|55 Sau nhà ông Minh Liên Nhà Hiếu Bích 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+4|199.8|56 Nhà Trưởng Hoài đến Nhà Thắng Hương 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+4|212.8|57 Sau nhà ông Đòa Khu ruộng Chiềng Sại 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+4|225.7|Các đường xương cá
+4|238.7|58 (song song với QL15) nối 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+4|251.6|từ tuyến 1 sang tuyến 5
+4|264.7|59 Nhà số 163 (ông Quyển) Hết nhà ông Quý Đào 1.650 1.210 880 1.210 890 660 1.110 780 570
+4|277.7|60 Nhà ông Đạt Quỳnh Nhà bà Thuộc 1.650 1.210 880 1.210 890 660 1.110 780 570
+4|290.6|Sau nhà số 13 (ông Mạnh -
+4|297.1|61 Hết nhà số 21 (ông Lân) 1.650 1.210 880 1.210 890 660 1.110 780 570
+4|303.5|Đường nội thị Giáo dục)
+4|316.9|Các đường xương cá có
+4|329.9|rải vật liệu cứng còn lại
+4|342.9|của Tiểu khu IV (bao gồm
+4|355.8|cả các tuyến đường ngang
+4|368.8|song song với QL15 khu
+4|375.3|62 1.650 1.210 880 1.210 890 660 1.110 780 570
+4|381.7|núi Pù Chiều, thuộc địa
+4|394.7|phận Tổ dân phố Chiềng
+4|407.7|Sại và Pom Coọng - bên
+4|420.6|trái QL15 hướng đi Thanh
+4|433.6|Hóa)
+4|446.9|Hết các hộ giáp Chi
+4|453.4|Đầu tổ dân phố Văn (nhà
+4|459.9|63 trường Mầm Non tổ dân 1.650 1.210 880 1.210 890 660 1.110 780 570
+4|466.4|ông Cươm)
+4|472.8|phố Văn
+4|486.0|Các trục đường rải vật liệu
+4|499.0|cứng (bê tông) còn lại
+4|512.0|trong tổ dân phố Pom
+4|518.4|64 1.650 1.210 880 1.210 890 660 1.110 780 570
+4|524.9|Coọng (không bao gồm
+4|537.9|khu dân cư gần hồ Mỏ
+4|550.9|Luông)
+4|571.7|382 Bảng giá đất xã Mai Châu
+5|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+5|37.1|STT Tên đường phố
+5|44.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+5|56.8|Các ngõ nhỏ rải vật liệu
+5|69.8|65 cứng còn lại trong Tổ dân 1.650 1.210 880 1.210 890 660 1.110 780 570
+5|82.8|phố Chiềng Sại.
+5|95.8|66 Sau nhà ông Trung Hà Nhà ông Đức Loan 1.200 840 600 810 570 410 710 500 360
+5|108.8|Nhà số 180 (ông Thuyết
+5|115.3|67 Giáp hồ Cạn 1.200 840 600 810 570 410 710 500 360
+5|121.8|Lan)
+5|134.8|Các đường ngang (02
+5|147.8|đường) sau Ngân hàng
+5|154.3|68 1.200 840 600 810 570 410 710 500 360
+5|160.8|Nông nghiệp song song
+5|173.7|với QL15
+5|186.8|Các ngõ nhỏ còn lại nối
+5|193.3|69 1.200 840 600 810 570 410 710 500 360
+5|199.8|vói Quốc lộ 15
+5|212.9|70 Nhà số 21 (nhà ông Lân) Hết nhà bà Át 1.200 840 600 810 570 410 710 500 360
+5|219.0|Đường nội thị
+5|226.0|Ngõ cạnh nhà thi đấu từ
+5|238.9|sau nhà ông Minh Thảo
+5|251.9|71 đến sau nhà ông Lai và 1.200 840 600 810 570 410 710 500 360
+5|264.8|các ngõ nhỏ còn lại nối
+5|277.8|với Quốc lộ 15
+5|291.0|Tổ dân phố Vãng: Đất hai
+5|304.0|72 bên đường rải vật liệu 1.200 840 600 810 570 410 710 500 360
+5|316.9|cứng tổ dân phố Vãng
+5|330.0|tuyến đường QL6 thuộc
+5|343.0|73 khu vực Thung Củm; Tổ 1.200 840 600 810 570 410 710 500 360
+5|355.9|dân phố Văn
+5|369.0|Các trục đường còn lại
+5|375.5|74 1.200 840 600 810 570 410 710 500 360
+5|382.0|trong Tổ dân phố Văn
+5|395.1|Ngã ba giao với đường
+5|401.5|Hết xóm Noong Luông -
+5|408.0|75 tỉnh 432B xóm Noong 600 450 340 430 330 260 380 300 220
+5|414.5|Pù Bin
+5|421.0|Luông
+5|434.1|Hết nhà ông Ngần Văn
+5|440.6|76 Ngã ba rẽ đi xóm Hiềng 480 390 290 330 270 210 290 230 180
+5|447.0|Dũng
+5|460.1|Giáp nhà ông Ngần Văn Hết nhà ông Hà Văn Giáp
+5|466.6|77 360 280 200 250 200 140 290 230 180
+5|471.6|Đường liên xóm Dũng xóm Hiềng
+5|488.9|Giáp nhà ông Ngần Văn
+5|495.4|78 Hết xóm Hợ Thành 280 180 140 200 130 110 180 110 100
+5|501.9|Dũng
+5|520.5|Ngã ba giao với đường
+5|533.5|79 tỉnh 432B xóm Noong Piềng Tồng xóm Bin 480 390 290 330 270 210 290 230 180
+5|546.4|Luông
+5|571.7|383 Bảng giá đất xã Mai Châu
+6|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+6|37.1|STT Tên đường phố
+6|44.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+6|56.8|Ngã ba giao với đường
+6|69.8|80 tỉnh 432B xóm Noong Xóm Chà Đáy 480 390 290 330 270 210 290 230 180
+6|82.8|Luông
+6|95.8|Trường tiểu học xóm Nà Nhà ông Hà Công Săng
+6|102.3|81 480 390 290 330 270 210 290 230 180
+6|108.8|Phặt xóm Nà Phặt
+6|121.9|82 Ngã ba xóm Nà Phặt Hết xóm Nà Lụt 360 280 200 250 200 140 290 230 180
+6|141.3|Ngã ba giao với đường
+6|147.8|83 Hết xóm Thung Đẹt 280 180 140 200 130 110 180 110 100
+6|154.3|tỉnh 432B xóm Thung Đẹt
+6|173.8|Ngã ba giao với Quốc lộ 6
+6|180.3|84 Hết xóm Thung Khê 280 180 140 200 130 110 180 110 100
+6|186.8|xóm Thung Khe
+6|199.9|Ngã ba giao với Quốc lộ 6
+6|206.4|Nhà văn hóa xóm Thung
+6|212.9|85 trang trại đông trùng hạ 360 280 200 250 200 140 290 230 180
+6|219.4|Khe
+6|225.8|thảo
+6|238.9|Ngã tư nội đồng xóm Nà
+6|245.4|86 Nhà bà Kha Thị Yến 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+6|251.9|Chiêng
+6|265.0|Ngã ba Pom Kính nhà ông
+6|271.4|87 Cầu Ta Xoắn (Lò gạch cũ) 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+6|277.9|Hà Văn Tính
+6|291.0|88 Nhà ông Hà Văn Hoàng Nhà ông Khà Văn Khoa 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+6|304.0|89 Đường liên xóm Nhà ông Lò Văn Kiến Nhà ông Khà Văn Khánh 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+6|316.9|Ngã ba nhà bà Hà Văn Ngã ba nhà ông Hà Văn
+6|323.4|90 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+6|329.9|Minh (xóm Nhót) Thuần (xóm Nà Chiêng)
+6|343.0|Ngã ba nhà ông Lò Văn Trường Mầm non xóm
+6|349.5|91 2.970 2.200 1.430 2.220 1.620 1.070 1.920 1.420 930
+6|355.9|Hoàn Nhót
+6|369.0|Ngã ba Nà Mèo nhà ông
+6|375.5|92 Nhà văn hóa xóm Xăm Pà 820 650 500 560 450 340 490 390 300
+6|382.0|Vi Văn Thu
+6|395.1|Ngã ba Nà Mèo nhà ông Cầu Cánh Doài xóm Nà
+6|401.5|93 360 280 200 250 200 140 290 230 180
+6|408.0|Vi Văn Thu Mò
+6|421.1|Các tuyến đường nội xóm
+6|434.1|94 Nà Piềng, xóm Nà Mèo và 360 280 200 250 200 140 290 230 180
+6|447.0|xóm Xăm Pà
+6|460.1|Các trục đường nội thôn
+6|466.6|95 360 280 200 250 200 140 290 230 180
+6|473.1|xóm Nà Mò
+6|486.2|Hết trường tiểu học xã
+6|492.6|96 Nhà bà Lò Thị Đoàn 810 650 500 550 440 340 480 390 300
+6|499.1|Tòng Đậu
+6|514.7|97 Từ nhà ông Hà Văn Dằn Nhà văn hóa xóm Chà 810 650 500 550 440 340 480 390 300
+6|534.8|Hết khu dân cư xóm Chà
+6|541.3|98 Nhà văn hóa xóm Chà 810 650 500 550 440 340 480 390 300
+6|547.7|Long
+6|571.7|384 Bảng giá đất xã Mai Châu
+7|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+7|37.1|STT Tên đường phố
+7|44.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+7|56.8|Giáp địa giới hành chính
+7|63.3|99 Nhà văn hóa xóm Chà 810 650 500 550 440 340 480 390 300
+7|69.8|thị trấn Mai Châu cũ
+7|82.9|Hết nhà ông Lò Văn Loan
+7|89.4|100 Nhà ông Lò Văn An 810 650 500 550 440 340 480 390 300
+7|95.8|xóm Tòng
+7|108.9|Nhà ông Hà Văn Ầu
+7|115.4|101 Sau nhà ông Êu 810 650 500 550 440 340 480 390 300
+7|121.9|(Dựng) xóm Cha
+7|135.0|Nhà ông Hà Văn Biên
+7|141.4|102 Sau nhà ông Hà Văn Tiến 810 650 500 550 440 340 480 390 300
+7|147.9|Xóm Cha
+7|161.0|Nhà ông Lò Văn Tâm
+7|167.5|103 Nhà ông Lò Văn Lảnh 810 650 500 550 440 340 480 390 300
+7|174.0|thuộc Nà Tăng, Xóm Đậu
+7|187.0|Đất ruộng (Dọc theo
+7|193.6|Nhà Ông Hà Văn Tám
+7|200.0|104 đường mới được xây 650 570 410 440 390 290 390 340 250
+7|206.5|(Anh)
+7|213.0|dựng)
+7|226.1|Sau cổng trào tổ liên gia Nhà ông Lò Văn Hưng
+7|232.6|105 810 650 500 550 440 340 480 390 300
+7|239.0|số 01 của xóm Cha Long
+7|252.1|Nhà ông Hà Văn Sen xóm
+7|258.6|106 Nhà bà Lò Thị Oanh 810 650 500 550 440 340 480 390 300
+7|265.1|Cha Long
+7|278.2|Sau nhà ông Hà Văn Nhà ông Lò Văn thương
+7|284.6|107 810 650 500 550 440 340 480 390 300
+7|291.1|Dũng xóm Cha Long
+7|303.6|Đường liên xóm Sau nhà văn hoá xóm
+7|310.7|108 Nhà ông Lò Văn Thưởng 810 650 500 550 440 340 480 390 300
+7|317.2|nhuối
+7|330.3|Nhà nhà ông Lò Văn Siu
+7|336.7|109 Nhà ông Lò Văn Nhầm 810 650 500 550 440 340 480 390 300
+7|343.2|xóm Nhuối
+7|356.3|Các trục đường còn lại
+7|369.3|110 của các xóm thuộc xã 810 650 500 550 440 340 480 390 300
+7|382.2|Tòng Đậu cũ
+7|395.3|Nhà ông Bùi Đức Nghiêm
+7|401.8|111 Nhà ông Vì Văn Nia 700 560 420 480 380 290 430 330 260
+7|408.3|vào
+7|421.4|112 Nhà ông Lò Văn Tuấn Nhà ông Hà Văn Eo 700 560 420 480 380 290 430 330 260
+7|434.3|113 Nhà ông Hậu Nhà ông Vì Văn Phơi 700 560 420 480 380 290 430 330 260
+7|447.3|114 Bưu điện Đồng Tâm Trạm y tế Đồng Tâm 700 560 420 480 380 290 430 330 260
+7|460.2|Nhà bà Vũ Thị Tương,
+7|466.7|115 Hết đường vào xóm Vắt 460 390 290 330 270 210 280 240 180
+7|473.2|ngã ba xóm Vắt
+7|486.4|Ngã ba đường vào nhà
+7|499.4|văn hóa xóm Bâng (đoạn
+7|512.3|đường giao với đường Hết nhà ông Lợi xóm
+7|518.8|116 290 220 150 210 150 110 180 140 100
+7|525.3|Đồng Tân - Sơn Thủy) Bâng
+7|538.3|qua nhà văn hóa xóm
+7|551.2|Bâng đến
+7|571.7|385 Bảng giá đất xã Mai Châu
+8|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+8|37.1|STT Tên đường phố
+8|44.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+8|56.8|Khu tái định cư Thị trấn
+8|63.3|117 4.840 3.850 2.970 2.220 1.620 1.070 3.130 2.530 1.920
+8|69.8|Mai Châu
+8|82.9|Các tuyến đường khác
+8|95.8|118 chưa có tên trong bảng 180 140 120
+8|108.8|giá
+8|571.7|386 Bảng giá đất xã Mai Châu

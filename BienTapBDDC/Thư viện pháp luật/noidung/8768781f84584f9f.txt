@@ -1,0 +1,123 @@
+1|32.2|Phụ lục số 68
+1|48.0|BẢNG GIÁ ĐẤT Ở, ĐẤT THƯƠNG MẠI DỊCH VỤ, ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ XUÂN VIÊN
+1|64.1|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|78.7|ĐVT: 1.000 đồng/m²
+1|97.8|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|104.4|STT Tên đường, phố
+1|111.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|127.6|Địa giới hành chính xã
+1|134.1|1 Đường rẽ khu An Thọ 5.000 2.800 2.000 2.000 1.100 800 1.500 800 600
+1|140.6|Sơn Lương
+1|160.9|2 Đường rẽ khu An Thọ Công an xã Xuân Viên 5.500 3.000 2.200 2.200 1.200 880 1.700 940 680
+1|182.0|3 Công an xã Xuân Viên Ngã ba Đặng 5.500 3.000 2.200 2.200 1.200 880 1.700 940 680
+1|203.2|4 Ngã ba Đặng Nhà văn hoá khu 7 4.500 2.500 1.800 1.800 1.000 700 1.400 700 500
+1|224.3|5 Nhà văn hoá khu 7 Tràn Sộp (Km53+100) 4.500 2.500 1.800 1.800 1.000 700 1.400 700 500
+1|244.1|Đường Quốc lộ 70B Nghĩa trang liệt sỹ xã
+1|250.6|6 Tràn Sộp (Km53+100) 6.500 3.600 2.600 2.600 1.400 1.000 2.000 1.100 800
+1|257.0|Xuân Viên
+1|275.9|Nghĩa trang liệt sỹ xã
+1|282.4|7 Cổng làng Liêm 4.500 2.500 1.800 1.800 1.000 700 1.400 700 500
+1|288.8|Xuân Viên
+1|309.6|8 Cổng làng Liêm Bưu điện 4.500 2.500 1.800 1.800 1.000 700 1.400 700 500
+1|332.1|9 Bưu điện Cổng làng Dâu 5.500 3.000 2.200 2.200 1.200 900 1.700 900 700
+1|351.9|Địa giới hành chính xã
+1|358.3|10 Cổng làng Dâu 4.500 2.500 1.800 1.800 1.000 700 1.400 700 500
+1|364.8|Yên Lập
+1|383.2|Đi xã Trung Sơn (Hết địa
+1|389.7|11 Đường tỉnh 321 Cầu Xuân An 3.000 1.700 1.200 1.200 700 500 900 500 400
+1|396.1|phận xã Xuân An cũ)
+1|412.8|Ngã ba nhà ông Lê Văn
+1|419.3|12 Giao QL70B 2.500 1.400 1.000 1.000 600 400 800 400 300
+1|425.8|Thích
+1|435.0|Đường JICA
+1|442.5|Ngã ba nhà ông Lê Văn Địa giới hành chính xã
+1|449.0|13 2.500 1.400 1.000 1.000 600 400 800 400 300
+1|455.4|Thích Sơn Lương
+1|476.7|Nhà ông Quế Huệ khu 2
+1|483.2|14 Nhà ông Diễn Nghĩa 1.400 800 600 600 310 240 420 230 170
+1|489.6|đi trạm y tế
+1|511.8|Các tuyến đường khác Ao Tham (nhà ông Sinh
+1|518.3|15 Hết nhà Bà Thực khu 1 1.100 600 400 400 250 200 300 200 100
+1|524.8|Tân)
+1|547.9|16 Nhà ông Ba Lan Nhà ông Tâm Vui 1.100 600 400 400 250 200 300 200 100
+1|571.7|306 Bảng giá đất xã Xuân Viên
+2|30.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.5|STT Tên đường, phố
+2|44.6|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|60.8|17 Cổng làng Dâu Ngã tư Hang Dơi 1.400 800 600 600 310 240 420 230 170
+2|77.8|Nhánh đi nhà ông Bắc
+2|90.8|Tiếp, nhánh nhà ông Lưu, Nhà ông Đồng Thanh,
+2|97.3|18 1.400 800 600 600 310 240 420 230 170
+2|103.8|bà Hiên, nhánh nhà ông khu 3
+2|116.7|Hồng Tân
+2|131.8|Quốc lộ 70B ngã ba nhà Ngã ba nhà ông Hưng
+2|138.3|19 1.400 800 600 600 310 240 420 230 170
+2|144.8|ông Dần Chiến khu 4 Ban khu 5
+2|160.3|Quốc lộ 70B nhà ông Hết đất nhà Bà Định khu
+2|166.8|20 1.400 800 600 600 310 240 420 230 170
+2|173.2|Giang Hồng 4
+2|189.4|Ngã ba nhà ông Hưng
+2|195.8|21 Cổng Làng Liêm 1.100 600 400 400 250 200 300 200 100
+2|202.3|Ban khu 5
+2|218.5|Quốc lộ 70B (đối diện Ngã ba Nhà văn hoá khu
+2|225.0|22 1.100 600 400 400 250 200 300 200 100
+2|231.5|Cổng Làng Liêm) 9
+2|247.8|Ngã ba khu 8 nhà ông
+2|250.9|Các tuyến đường khác
+2|254.3|23 Ngã ba Trạm y tế 1.200 700 500 500 280 200 360 200 140
+2|260.8|Hoàng An
+2|276.7|Ngã ba khu 8 nhà ông Ngã ba khu 9 đến nhà
+2|283.2|24 1.100 600 400 400 250 200 300 200 100
+2|289.7|Hoàng An ông Thịnh Nhâm
+2|305.2|Ngã ba nhà ông Chín Đi Ngã ba nhà ông
+2|311.7|25 1.200 700 500 500 280 200 360 200 140
+2|318.1|Xiêm khu 2 Khương Khoa khu 4
+2|337.8|26 Ngã ba trạm điện khu 4 Ngã ba Hang Dơi khu 3 1.100 600 400 400 250 200 300 200 120
+2|357.6|Đất hai bên đường trục các khu 1, 2, 3, 4, 5, 6, 7, 8
+2|364.6|27 700 390 280 280 150 110 210 120 100
+2|370.6|và chợ xã
+2|387.5|Vị trí dọc các tuyến đường thôn xóm thuộc khu
+2|394.5|28 2.400 1.300 1.000 1.000 500 400 700 400 300
+2|400.5|trung tâm xã và chợ xã
+2|420.0|29 Ngã 3 nhà bà Việt Hết Trường mầm non 5.500 3.000 2.200 2.200 1.200 880 1.700 940 680
+2|441.2|30 Ngã 3 chợ nhà bà Mai Nhà ông Hải 3.000 1.700 1.200 1.500 800 600 1.200 700 500
+2|458.4|Khu đấu giá, khu tái
+2|464.8|*
+2|471.4|định cư
+2|484.4|Khu Đấu giá khu 8, xã
+2|490.8|31 6.000 2.400 1.800
+2|497.3|Xuân Viên (cũ)
+2|510.8|32 Khu Đấu giá khu An Thọ 6.600 2.600 2.000
+2|524.1|33 Khu Đấu giá khu Vượng 6.500 2.600 2.000
+2|537.7|Khu Đấu giá khu An Lạc
+2|544.1|34 6.500 2.600 2.000
+2|550.6|1
+2|571.7|307 Bảng giá đất xã Xuân Viên
+3|30.9|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|37.5|STT Tên đường, phố
+3|44.6|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|57.9|Khu Đấu giá khu 7, xã
+3|64.4|35 7.000 2.800 2.100
+3|70.9|Xuân Viên (cũ)
+3|84.6|Khu tái định cư khu Dần
+3|91.0|36 2.500 1.000 800
+3|97.5|Thịnh, xã Xuân Viên
+3|111.2|Khu tái định cư khu 7, xã
+3|117.7|37 2.000 800 600
+3|124.2|Xuân Viên
+3|137.8|Khu tái định cư khu Liên
+3|144.3|38 2.000 800 600
+3|150.8|Hiệp, xã Xuân Viên
+3|164.5|Khu tái định cư Khu Hon
+3|171.0|39 3.000 1.200 900
+3|177.4|2, xã Xuân Viên
+3|191.2|Khu đất đấu giá thuộc
+3|197.6|40 800 400 300
+3|204.1|khu vực còn lại
+3|218.0|Đất tại các khu tái định
+3|231.0|41 cư đã xây dựng hạ tầng 600 240 180
+3|244.0|thuộc các xã
+3|258.1|Các tuyến đường khác
+3|271.1|42 chưa có tên trong bảng 500 200 150
+3|284.0|giá
+3|571.7|308 Bảng giá đất xã Xuân Viên

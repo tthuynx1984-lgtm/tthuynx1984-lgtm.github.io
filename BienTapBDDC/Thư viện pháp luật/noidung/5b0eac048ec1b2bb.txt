@@ -1,0 +1,252 @@
+1|31.8|Phụ lục số 50
+1|46.6|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ ĐÀO XÁ
+1|60.9|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|73.8|ĐVT: 1.000 đồng/m²
+1|86.3|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|92.9|STT Tên đường, phố
+1|99.2|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|112.4|Nhà ông Thật, xã Xuân Lộc
+1|125.0|1 Tiếp giáp xã Tam Nông cũ (đường rẽ đi vào UBND 5.000 2.800 2.000 2.500 1.400 1.000 2.000 1.100 800
+1|137.8|xã Xuân Lộc cũ)
+1|157.8|Ngã ba đường rẽ đi vào Giáp cây xăng Thạch Đồng
+1|164.1|2 6.300 3.500 2.500 3.200 1.700 1.300 2.500 1.400 1.000
+1|170.6|UBND xã Xuân Lộc cũ (hết địa phận xã Xuân Lộc cũ)
+1|190.4|Cống qua đê (đập Đầm Sen)
+1|196.7|3 Giáp xã Xuân Lộc cũ 4.200 2.300 1.700 2.100 1.200 800 1.700 900 700
+1|203.1|nhà ông Hội
+1|216.8|Cống qua đê (đập Đầm
+1|229.5|Sen) nhà ông Hội qua
+1|235.7|4 Cống qua đê nhà ông Xuyến 5.000 2.800 2.000 2.500 1.400 1.000 2.000 1.100 800
+1|242.2|cổng UBND xã Thạch
+1|248.3|Đường tỉnh 316
+1|254.9|Đồng cũ
+1|268.5|Cống qua đê nhà ông Hết đường rẽ đi bến Đồng
+1|274.9|5 4.200 2.300 1.700 2.100 1.200 800 1.700 900 700
+1|281.2|Xuyến xã Thạch Đồng cũ Ón (nhà ông Điểu)
+1|301.2|Giáp đường rẽ đi Bến Hết địa phận xã Thạch Đồng
+1|307.4|6 4.200 2.300 1.700 2.100 1.200 800 1.700 900 700
+1|313.9|Đồng Ón (nhà ông Điểu) cũ (giáp xã Tân Phương cũ)
+1|333.9|Ngã 3 Quán ông Chức
+1|346.5|7 Giáp xã Thạch Đồng cũ (đường rẽ đi Đập Sụ Tân 5.000 2.800 2.000 2.500 1.400 1.000 2.000 1.100 800
+1|359.4|Phương cũ)
+1|372.8|Nhà ông Tương Hằng (hết
+1|379.2|8 Quán ông Chức 5.000 2.800 2.000 2.500 1.400 1.000 2.000 1.100 800
+1|385.5|địa phận xã Tân Phương cũ)
+1|405.6|Chân dốc ngã 3 gặp đường
+1|418.2|9 tỉnh 316 (Bưu điện văn Cầu Dát 4.200 2.300 1.700 2.100 1.200 800 1.700 900 700
+1|431.0|hóa xã Tân Phương cũ)
+1|453.1|Giáp xã Đào Xá cũ (thuộc
+1|459.4|10 Cầu Dát xã Tân Phương cũ 4.000 2.300 1.600 2.000 1.100 800 1.600 900 600
+1|465.8|địa phận xã Tân Phương cũ)
+1|475.4|Đường tỉnh 316B
+1|485.4|Giáp xã Tân Phương cũ
+1|491.8|Ngã ba đường tỉnh 317G
+1|498.1|11 (hết địa phận xã Đào Xá 7.600 4.200 3.000 3.800 2.100 1.500 3.000 1.700 1.200
+1|504.5|(gần Vườn cây Bác Hồ)
+1|510.8|cũ)
+1|534.3|Ngã ba đường tỉnh 317G Đường rẽ vào Vườn cây Bác
+1|540.6|12 7.600 4.200 3.000 3.800 2.100 1.500 3.000 1.700 1.200
+1|547.0|(gần Vườn cây Bác Hồ) Hồ
+1|571.9|254 Bảng giá đất xã Đào Xá
+2|30.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|36.7|STT Tên đường, phố
+2|43.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|56.3|Ngã 3 Quán Đảng, xã Đào
+2|69.0|Đường rẽ vào Vườn cây Xá cũ (đất nhà ông Kiển, khu
+2|75.3|13 6.300 3.500 2.500 3.200 1.700 1.300 2.500 1.400 1.000
+2|81.8|Bác Hồ 2) (đường rẽ đi Thạch Đồng
+2|94.5|cũ)
+2|108.4|Ngã 3 Quán Đảng, xã Đào
+2|120.5|Đường tỉnh 316B Xá cũ (đất nhà ông Kiển, Đất nhà ông Vinh khu 4, xã
+2|127.4|14 7.600 4.200 3.000 3.800 2.100 1.500 3.000 1.700 1.200
+2|133.8|khu 2) (đường rẽ đi Thạch Đào Xá cũ
+2|146.6|Đồng cũ)
+2|160.4|Cầu Bờ Đìa (giáp thị trấn
+2|166.7|Đất nhà ông Vinh khu 4,
+2|173.0|15 Hưng Hóa, huyện Tam Nông 6.300 3.500 2.500 3.200 1.700 1.300 2.500 1.400 1.000
+2|179.4|xã Đào Xá cũ
+2|185.8|cũ)
+2|199.3|Giáp ranh xã Thượng Hết đất nhà văn hóa khu 8,
+2|205.6|16 4.200 2.300 1.700 2.100 1.200 800 1.700 900 700
+2|212.0|Nông cũ xã Xuân Lộc cũ
+2|225.5|Giáp đất nhà văn hóa khu
+2|238.1|17 8, xã Xuân Lộc cũ đi Đào Địa phận xã Xuân Lộc cũ 4.200 2.310 1.680 1.680 920 670 1.260 700 500
+2|251.0|Xá cũ
+2|264.4|Giáp đất NVH khu 15, xã
+2|270.8|18 Địa phận xã Xuân Lộc cũ 5.000 2.800 2.000 2.500 1.400 1.000 2.000 1.100 800
+2|277.1|Đào Xá cũ
+2|290.5|Giáp NVH khu 15, xã Đào Giáp đất nhà ông Khoan khu
+2|296.8|19 5.900 3.200 2.400 2.900 1.600 1.200 2.400 1.300 900
+2|303.2|Xá cũ 5, xã Đào Xá cũ
+2|316.8|Đất nhà ông Khoan đi qua
+2|329.4|20 Đình Đào Xá, đi qua Ngã 3 gặp đường tỉnh 316B 7.600 4.200 3.000 3.800 2.100 1.500 3.000 1.700 1.200
+2|342.2|UBND xã Đào Xá cũ
+2|355.6|Cầu Sào (ngã ba gặp Hết đất nhà ông Phương khu
+2|362.0|21 7.600 4.200 3.000 3.800 2.100 1.500 3.000 1.700 1.200
+2|368.4|đường tỉnh 316B) 18, xã Đào Xá cũ
+2|374.5|Đường tỉnh 316G
+2|388.3|Giáp nhà ông Phương khu Hết đất nhà ông Hồng Vượng
+2|394.5|22 6.300 3.500 2.500 3.200 1.700 1.300 2.500 1.400 1.000
+2|401.0|18 khu 17, xã Đào Xá cũ
+2|420.8|Giáp nhà ông Hồng Hết đất nhà ông Thức Thuỷ
+2|427.2|23 4.600 2.500 1.800 2.300 1.300 900 1.800 1.000 700
+2|433.6|Vượng khu 17 khu 17, xã Đào Xá cũ
+2|447.1|Giáp xã Giáp Lai, huyện
+2|453.5|Giáp nhà ông Thức Thuỷ
+2|459.7|24 Thanh Sơn cũ (hết địa phận 3.900 2.500 1.500 1.900 1.100 800 1.500 800 600
+2|466.2|khu 17, xã Đào Xá cũ
+2|472.6|xã Đào Xá cũ)
+2|486.0|Giáp ngã ba nhà văn hóa Giáp xã Thạch Đồng cũ (hết
+2|492.4|25 5.900 3.200 2.400 2.900 1.600 1.200 2.400 1.300 900
+2|498.7|khu 15 địa phận xã Đào Xá cũ)
+2|512.0|Hết đất nhà ông Khởi khu 16
+2|518.4|26 Ngã ba Quán Đảng 7.600 4.200 3.000 3.800 2.100 1.500 3.000 1.700 1.200
+2|524.8|(địa phận xã Đào Xá cũ)
+2|538.1|Giáp đất nhà ông Khởi khu Giáp xã Thạch Đồng cũ (hết
+2|544.5|27 5.900 3.200 2.400 2.900 1.600 1.200 2.400 1.300 900
+2|550.8|16 địa phận xã Đào Xá cũ)
+2|571.9|255 Bảng giá đất xã Đào Xá
+3|30.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|36.7|STT Tên đường, phố
+3|43.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|55.9|Cây xăng xã Đào Xá (ngã Đi xã Dị Nậu thuộc địa phận
+3|62.3|28 Đường tỉnh 316M 6.300 4.200 2.500 3.200 1.700 1.300 2.500 1.400 1.000
+3|68.7|ba gặp đường tỉnh 316B) xã Đào Xá cũ
+3|88.7|Dốc đường tỉnh 316 (nhà
+3|95.1|Cột mốc giới hết địa phận xã
+3|101.3|29 Đường tỉnh 317 bà Thục khu 8 xã Tân 4.200 2.300 1.700 2.100 1.200 800 1.700 900 700
+3|107.8|Tân Phương cũ (Ghành Dê)
+3|114.2|Phương) rẽ đường tỉnh 317
+3|134.1|Bờ đập Bờ Chùa thuộc địa
+3|140.4|30 Đất nhà bà Mơ, khu 2 9.200 5.100 3.700 4.600 2.500 1.800 3.700 2.000 1.500
+3|146.8|phận xã Đào Xá cũ
+3|160.1|Bờ đập Bờ Chùa thuộc địa Giáp xã Dậu Dương -
+3|166.5|31 9.200 5.100 3.700 4.600 2.500 1.800 3.700 2.000 1.500
+3|172.8|phận xã Đào Xá cũ Thượng Nông cũ
+3|186.2|Ngã ba đường tỉnh 316B
+3|192.5|32 Hết địa phận xã Đào Xá cũ 7.600 4.200 3.000 3.800 2.100 1.500 3.000 1.700 1.200
+3|198.7|Đường tỉnh 317G đi Tân Phương cũ
+3|212.2|Hết đất nhà bà Ý khu 4, xã
+3|218.6|33 Giáp xã Đào Xá cũ 4.200 2.300 1.700 2.100 1.200 800 1.700 900 700
+3|224.9|Tân Phương cũ
+3|244.9|Giáp nhà bà Ý khu 4, xã Giáp thị trấn Thanh Thủy cũ
+3|251.1|34 4.200 2.300 1.700 2.100 1.200 800 1.700 900 700
+3|257.6|Tân Phương cũ (hết địa phận xã Tân Phương)
+3|284.0|Giáp nhà văn hóa khu 8 đi Hết đất (Đền) Quán Xuân
+3|290.2|35 4.600 2.500 1.800 2.300 1.300 900 1.800 1.000 700
+3|296.7|qua ngã 3 đập Xuân Dương Dương
+3|302.8|Đường huyện
+3|316.5|Giáp đất (Đền) Quán Xuân Ngã 3 tiếp giáp đường tỉnh
+3|322.9|36 7.600 4.200 3.000 3.800 2.100 1.500 3.000 1.700 1.200
+3|329.2|Dương 316 xã Xuân Lộc cũ
+3|345.1|Đất nhà ông Thật khu 5, xã
+3|351.4|Vị trí tiếp giáp xã Hồng
+3|357.8|37 Xuân Lộc cũ (đường rẽ vào 3.400 1.800 1.300 1.700 900 700 1.300 700 500
+3|364.2|Đà cũ
+3|370.5|UBND xã Xuân Lộc cũ)
+3|383.7|Đường dân sinh chân
+3|393.0|Ngã ba đường rẽ đi vào Giáp cây xăng Thạch Đồng
+3|396.4|38 đê (ven đường tỉnh 3.850 2.120 1.540 1.540 850 620 1.150 640 460
+3|405.7|UBND xã Xuân Lộc cũ (hết địa phận xã Xuân Lộc cũ)
+3|409.2|316)
+3|425.8|Giáp đất nhà ông Vũ Ý
+3|432.1|Hết đất nhà ông Ái khu 1
+3|438.4|39 khu 1 (đối diện quán nhà 2.400 1.300 1.000 1.200 700 500 1.000 500 400
+3|444.8|(giáp xã Tân Phương cũ)
+3|451.2|ông Tuấn Dậu)
+3|464.9|Đường dân sinh chân Đất nhà ông Chất khu 2
+3|471.2|Đất nhà ông Phương Sáu
+3|477.5|40 đê (ven đường tỉnh (đường rẽ vào Trường Tiểu 3.500 1.930 1.400 1.400 770 560 1.050 580 420
+3|484.0|khu 2
+3|490.3|317) học Tân Phương)
+3|506.9|Ngã ba rẽ vào nhà văn hóa
+3|519.6|41 khu 5, xã Xuân Lộc cũ Khu công nghiệp Trung Hà 5.250 3.500 2.500 3.200 1.700 1.300 2.500 1.400 1.000
+3|525.6|Đường trục xã
+3|532.3|(đất nhà ông Điệp)
+3|548.5|42 Ngã 3 đường tỉnh 316 Hết nhà ông Chuyển, khu 3 2.900 1.600 1.200 1.500 800 600 1.200 600 500
+3|571.9|256 Bảng giá đất xã Đào Xá
+4|30.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|36.7|STT Tên đường, phố
+4|43.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|55.9|Ngã 3 nhà ông Chuyển rẽ Đi Đào Xá cũ - địa phận xã
+4|62.3|43 2.600 1.500 1.100 1.300 700 500 1.100 600 400
+4|68.7|đi khu 2 Thạch Đồng cũ
+4|74.9|Đường trục xã
+4|82.0|Rẽ đi khu 7 đi Đào Xá cũ, xã
+4|88.4|44 Ngã 3 nhà ông Chuyển 2.600 1.500 1.100 1.300 700 500 1.100 600 400
+4|94.7|Thạch Đồng cũ
+4|108.3|Giáp ranh xã Hồng Đà (vị
+4|120.9|45 trí bến phà Trung Hà cũ - Điểm nối vào đường tỉnh 316 3.500 1.930 1.400 1.400 770 560 1.050 580 420
+4|133.7|xã Xuân Lộc)
+4|147.4|Nhà bà Huệ Định khu 6
+4|160.0|46 qua nhà ông Dinh Tân khu Hết nhà ông Huệ, khu 6 2.600 1.430 1.040 1.040 570 420 780 430 310
+4|172.8|6
+4|185.7|Đường trục thôn Đường tỉnh 316 (từ nhà
+4|192.9|Hết nhà ông Vũ Văn Khanh,
+4|199.1|47 ông Tuấn khu 4) qua nhà 2.600 1.430 1.040 1.040 570 420 780 430 310
+4|205.6|khu 4
+4|212.0|ông Hùng - Huấn khu 4
+4|225.4|Giáp nhà ông Vũ Văn
+4|231.8|48 Nhà ông Trần Văn Huệ 2.600 1.430 1.040 1.040 570 420 780 430 310
+4|238.1|Khanh
+4|251.5|Đường tỉnh 316 (nhà ông Hết đất nhà ông Đức Tám,
+4|257.8|49 2.600 1.430 1.040 1.040 570 420 780 430 310
+4|264.2|Điểu khu 4) khu 4
+4|277.5|* Khu quy hoạch
+4|296.8|50 Đất thuộc khu quy Các trục đường rộng ≥ 5 m 4.200 1.680 1.260
+4|309.6|hoạch khu dân cư mới
+4|322.3|(khu vực đất bãi xã
+4|330.4|51 Các trục đường rộng dưới 5 m 3.400 1.360 1.020
+4|335.0|Xuân Lộc cũ)
+4|361.8|Đất thuộc khu quy
+4|366.2|52 Các trục đường rộng ≥ 5 m 2.600 1.040 780
+4|374.5|hoạch khu dân cư mới
+4|387.2|(khu vực đất đồi Xuân
+4|398.1|53 Lộc cũ) Các trục đường rộng dưới 5 m 2.400 960 720
+4|424.4|Đất thuộc khu quy
+4|429.8|54 Các trục đường rộng ≥ 5 m 2.600 1.040 780
+4|437.2|hoạch khu dân cư mới
+4|449.9|(khu vực đất bãi xã
+4|460.6|55 Thạch Đồng cũ) Các trục đường rộng dưới 5 m 2.400 960 720
+4|487.8|Đất thuộc khu quy hoạch khu dân cư mới (khu vực đất đồi
+4|494.8|56 Đất thuộc khu quy 2.200 880 660
+4|500.6|xã Thạch Đồng cũ) - Các trục đường rộng ≥ 5 m
+4|508.7|hoạch khu dân cư mới
+4|521.4|(khu vực đất đồi xã
+4|528.9|Đất thuộc khu quy hoạch khu dân cư mới (khu vực đất đồi
+4|534.1|57 Thạch Đồng cũ) 2.000 800 600
+4|541.6|xã Thạch Đồng cũ) - Các trục đường rộng dưới 5 m
+4|571.9|257 Bảng giá đất xã Đào Xá
+5|30.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+5|36.7|STT Tên đường, phố
+5|43.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+5|56.8|Đất thuộc khu quy hoạch khu dân cư mới (khu vực đất bãi
+5|60.0|Đất thuộc khu quy
+5|63.7|58 2.600 1.040 780
+5|69.6|hoạch khu dân cư mới Xã Tân Phương cũ) - Các trục đường rộng ≥ 5 m
+5|85.5|(khu vực đất bãi Xã Đất thuộc khu quy hoạch khu dân cư mới (khu vực đất bãi
+5|94.0|59 2.400 960 720
+5|98.2|Tân Phương cũ) Xã Tân Phương cũ) - Các trục đường rộng dưới 5 m
+5|116.0|Đất thuộc khu quy Đất thuộc khu quy hoạch khu dân cư mới (khu vực đất đồi
+5|122.9|60 2.200 880 660
+5|128.8|hoạch khu dân cư mới Xã Tân Phương cũ) - Các trục đường rộng ≥ 5 m
+5|142.0|(khu vực đất đồi Xã Đất thuộc khu quy hoạch khu dân cư mới (khu vực đất đồi
+5|149.2|61 2.000 800 600
+5|154.7|Tân Phương cũ) Xã Tân Phương cũ) - Các trục đường rộng dưới 5 m
+5|169.4|Đất thuộc khu quy
+5|181.6|hoạch khu dân cư mới Đất thuộc khu quy hoạch khu dân cư mới (khu vực đất
+5|188.3|62 4.600 1.840 1.380
+5|194.3|(khu vực đất đồi xã đồi)
+5|207.5|Đào Xá cũ)
+5|222.1|Các tuyến đường khác chưa có tên trong bảng giá (có
+5|228.8|63 3.000 1.200 900
+5|234.8|đường bê tông) chiều rộng đường ≥ 5 m
+5|244.5|Các tuyến đường khác
+5|250.9|Các tuyến đường khác chưa có tên trong bảng giá (có
+5|257.2|64 chưa có tên trong 2.000 800 600
+5|263.6|đường bê tông) chiều rộng đường dưới 5 m
+5|269.9|bảng giá
+5|279.7|Các tuyến đường khác chưa có tên trong bảng giá (chưa
+5|286.4|65 1.500 600 450
+5|292.4|có đường bê tông)
+5|571.9|258 Bảng giá đất xã Đào Xá

@@ -1,0 +1,3274 @@
+1|58.2|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|76.3|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|97.3|Số: 68/2026/QĐ-UBND Phú Thọ, ngày 14 tháng 10 năm 2026
+1|134.0|QUYẾT ĐỊNH
+1|150.2|Ban hành định mức kinh tế - kỹ thuật điều tra, đánh giá đất đai
+1|166.3|trên địa bàn tỉnh Phú Thọ
+1|207.8|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|228.8|Căn cứ Luật Đất đai số 31/2024/QH15 được sửa đổi, bổ sung bởi các
+1|246.8|Luật số 43/2024/QH15, Luật số 47/2024/QH15, Luật số 58/2024/QH15, Luật số
+1|264.8|71/2025/QH15, Luật số 84/2025/QH15, Luật số 93/2025/QH15, Luật số
+1|282.8|95/2025/QH15; Luật số 116/2025/QH15, Luật số 130/2025/QH15 và Luật số
+1|300.8|146/2025/QH15;
+1|321.8|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15
+1|339.8|được sửa đổi, bổ sung bởi Luật số 87/2025/QH15;
+1|360.8|Căn cứ Luật Ngân sách nhà nước số 89/2025/QH15;
+1|381.8|Căn cứ Nghị định số 32/2019/NĐ-CP ngày 10 tháng 4 năm 2019 của Chính
+1|399.8|phủ quy định giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ
+1|417.8|công sử dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên được sửa đổi,
+1|435.8|bổ sung bởi Nghị định số 349/2026/NĐ-CP ngày 09 tháng 9 năm 2026;
+1|456.8|Căn cứ Nghị định số 60/2021/NĐ-CP ngày 21 tháng 6 năm 2021 của Chính
+1|474.8|phủ quy định cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập, được sửa đổi bổ
+1|492.8|sung bởi Nghị định số 111/2025/NĐ-CP ngày 22 tháng năm năm 2025;
+1|513.8|Căn cứ Nghị định số 101/2024/NĐ-CP ngày 29 tháng 7 năm 2024 của
+1|531.8|Chính phủ quy định về điều tra cơ bản đất đai; đăng ký, cấp giấy chứng nhận
+1|549.8|quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất và hệ thống thông tin
+1|567.8|đất đai, được sửa đổi bổ sung bởi Nghị định số 151/2025/NĐ-CP ngày 12 tháng
+1|585.8|6 năm 2025; Nghị định số 226/2025/NĐ-CP ngày 15 tháng 8 năm 2025; Nghị
+1|603.8|định số 49/2026/NĐ-CP ngày 31 tháng 01 năm 2026;
+1|624.9|Căn cứ Nghị định 161/2026/NĐ-CP ngày 15 tháng 5 năm 2026 của
+1|642.9|Chính phủ quy định mức lương cơ sở và chế độ tiền thưởng đối với cán bộ, công
+1|660.9|chức, viên chức và lực lượng vũ trang;
+1|681.9|Căn cứ Thông tư số 16/2021/TT-BTNMT ngày 27 tháng 9 năm 2021 của
+1|699.9|Bộ trưởng Bộ Tài nguyên và Môi trường quy định xây dựng định mức kinh tế -
+1|717.9|kỹ thuật thuộc phạm vi quản lý nhà nước của Bộ Tài nguyên và Môi trường;
+1|738.8|Căn cứ Thông tư số 11/2024/TT-BTNMT ngày 31 tháng 7 năm 2024 của
+2|54.4|Bộ trưởng Bộ Tài nguyên và Môi trường quy định kỹ thuật điều tra, đánh giá
+2|72.4|đất đai; kỹ thuật bảo vệ, cải tạo, phục hồi đất;
+2|93.4|Căn cứ Thông tư số 50/2024/TT-BTNMT ngày 31 tháng 12 năm 2024 của
+2|111.4|Bộ trưởng Bộ Tài nguyên và Môi trường quy định định mức kinh tế - kỹ thuật
+2|129.4|điều tra, đánh giá đất đai cấp vùng và cả nước;
+2|150.4|Căn cứ Thông tư số 141/2025/TT-BTC ngày 31 tháng 12 năm 2025 của Bộ
+2|168.4|trưởng Bộ Tài chính hướng dẫn chế độ quản lý, tính hao mòn, khấu hao tài sản cố
+2|186.4|định tại cơ quan, tổ chức, đơn vị và tài sản cố định do Nhà nước giao cho Doanh
+2|204.4|nghiệp quản lý không tính thành phần vốn Nhà nước tại doanh nghiệp;
+2|225.4|Căn cứ Văn bản số 918/BNNMT-QLĐĐ ngày 27 tháng 01 năm 2026 của
+2|243.4|Bộ Nông nghiệp và Môi trường về việc thực hiện công tác điều tra, đánh giá đất
+2|261.4|đai ở địa phương giai đoạn 2026-2030;
+2|282.4|Theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường tại Tờ trình
+2|300.4|số 1280/TTr-SNNMT ngày 24 tháng 9 năm 2026.
+2|321.4|Ủy ban nhân dân ban hành Quyết định ban hành định mức kinh tế - kỹ
+2|339.4|thuật điều tra, đánh giá đất đai trên địa bàn tỉnh Phú Thọ.
+2|360.4|Điều 1. Ban hành kèm theo Quyết định này định mức kinh tế - kỹ thuật
+2|378.4|điều tra, đánh giá đất đai trên địa bàn tỉnh Phú Thọ.
+2|399.4|Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày 26 tháng 10 năm
+2|417.4|2026.
+2|438.5|Điều 3. Tổ chức thực hiện
+2|459.5|1. Sở Nông nghiệp và Môi trường có trách nhiệm công bố, công khai định
+2|477.5|mức kinh tế - kỹ thuật điều tra, đánh giá đất đai trên địa bàn tỉnh Phú Thọ; chủ
+2|495.5|trì, phối hợp với Sở Tài chính hướng dẫn, kiểm tra việc thực hiện Quyết định
+2|513.5|này theo đúng quy định.
+2|534.5|2. Trong quá trình tổ chức thực hiện, nếu có vấn đề phát sinh, khó khăn,
+2|552.5|vướng mắc, đề nghị phản ánh về Sở Nông nghiệp và Môi trường để tổng hợp,
+2|570.5|báo cáo Ủy ban nhân dân tỉnh xem xét việc sửa đổi, bổ sung cho phù hợp.
+2|591.5|3. Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc các Sở, Thủ trưởng
+2|609.5|các ban, ngành; Chủ tịch Ủy ban nhân dân các xã, phường; cơ quan, tổ chức
+2|627.5|được giao nhiệm vụ, đặt hàng hoặc lựa chọn thực hiện nhiệm vụ điều tra, đánh
+2|645.5|giá đất đai trên địa bàn tỉnh Phú Thọ và các tổ chức, cá nhân có liên quan chịu
+2|663.5|trách nhiệm thi hành Quyết định này./.
+2|683.1|TM. ỦY BAN NHÂN DÂN
+2|698.1|KT. CHỦ TỊCH
+2|713.1|PHÓ CHỦ TỊCH
+2|744.0|Phan Trọng Tấn
+3|58.2|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+3|76.3|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+3|119.0|ĐỊNH MỨC KINH TẾ - KỸ THUẬT
+3|135.2|Điều tra, đánh giá đất đai trên địa bàn tỉnh Phú Thọ
+3|151.0|(Ban hành kèm theo Quyết định số:68/2026/QĐ-UBND)
+3|192.8|Chương I
+3|210.8|QUY ĐỊNH CHUNG
+3|252.8|Điều 1. Phạm vi điều chỉnh
+3|273.8|1. Định mức kinh tế - kỹ thuật điều tra, đánh giá đất đai trên địa bàn tỉnh
+3|291.8|Phú Thọ áp dụng cho các công việc sau:
+3|312.8|a) Điều tra, đánh giá chất lượng đất, tiềm năng đất đai;
+3|333.8|b) Điều tra, đánh giá thoái hóa đất;
+3|354.8|c) Điều tra, đánh giá ô nhiễm đất.
+3|375.8|2. Định mức này làm căn cứ áp dụng để tính đơn giá, dự toán kinh phí
+3|393.8|thực hiện nhiệm vụ về điều tra, đánh giá đất đai trên địa bàn tỉnh Phú Thọ.
+3|414.8|Điều 2. Đối tượng áp dụng
+3|435.8|Định mức kinh tế - kỹ thuật này áp dụng đối với cơ quan nhà nước, đơn
+3|453.8|vị sự nghiệp công lập, tổ chức, cá nhân được giao nhiệm vụ, đặt hàng hoặc được
+3|471.8|lựa chọn để thực hiện nhiệm vụ điều tra, đánh giá đất đai trên địa bàn tỉnh Phú
+3|489.8|Thọ và các cơ quan, tổ chức, cá nhân khác có liên quan.
+3|510.8|Điều 3. Căn cứ và nguyên tắc xây dựng định mức
+3|531.8|1. Căn cứ xây dựng định mức
+3|552.8|a) Luật Đất đai số 31/2024/QH15 được sửa đổi, bổ sung bởi các Luật số
+3|570.8|43/2024/QH15, Luật số 47/2024/QH15, Luật số 58/2024/QH15, Luật
+3|588.8|số71/2025/QH15, Luật số 84/2025/QH15, Luật số 93/2025/QH15, Luật số
+3|606.8|95/2025/QH15; Luật số 116/2025/QH15, Luật số 130/2025/QH15 và Luật số
+3|624.9|146/2025/QH15;
+3|645.9|b) Nghị định số 32/2019/NĐ-CP ngày 10 tháng 4 năm 2019 của Chính
+3|663.9|phủ quy định giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch
+3|681.9|vụ công sử dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên;
+3|702.9|c) Nghị định số 60/2021/NĐ-CP ngày 21 tháng 6 năm 2021 của Chính
+3|720.9|phủ quy định cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập và Nghị
+4|54.4|định số 111/2025/NĐ-CP ngày 22 tháng 5 năm 2025 của Chính phủ sửa đổi, bổ
+4|72.4|sung một số điều của Nghị định số 60/2021/NĐ-CP;
+4|93.4|d) Nghị định số 101/2024/NĐ-CP ngày 29 tháng 7 năm 2024 của Chính
+4|111.4|phủ quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử
+4|129.4|dụng đất, quyền sở hữu tài sản gắn liền với đất và hệ thống thông tin đất đai;
+4|150.4|e) Thông tư số 33/2016/TT-BTNMT ngày 07 tháng 11 năm 2016 của Bộ
+4|168.4|Tài nguyên và Môi trường ban hành định mức kinh tế - kỹ thuật điều tra, đánh
+4|186.4|giá đất đai;
+4|207.4|f) Thông tư số 16/2021/TT-BTNMT ngày 27 tháng 9 năm 2021 của Bộ
+4|225.4|trưởng Bộ Tài nguyên và Môi trường quy định xây dựng định mức kinh tế - kỹ
+4|243.4|thuật thuộc phạm vi quản lý nhà nước của Bộ Tài nguyên và Môi trường;
+4|264.4|g) Thông tư số 12/2022/TT-BTNMT ngày 24 tháng 10 năm 2022 của Bộ
+4|282.4|trưởng Bộ Tài nguyên và Môi trường sửa đổi, bổ sung một số quy định về tiêu
+4|300.4|chuẩn chức danh nghề nghiệp viên chức ngành tài nguyên và môi trường;
+4|321.4|h) Thông tư số 23/2023/TT-BTC ngày 25 tháng 4 năm 2023 của Bộ
+4|339.4|trưởng Bộ Tài chính hướng dẫn chế độ quản lý, tính hao mòn, khấu hao tài sản
+4|357.4|cố định tại cơ quan, tổ chức, đơn vị và tài sản cố định do Nhà nước giao cho
+4|375.4|doanh nghiệp quản lý không tính thành phần vốn nhà nước tại doanh nghiệp;
+4|396.4|i) Thông tư số 11/2024/TT-BTNMT ngày 31 tháng 7 năm 2024 của Bộ
+4|414.4|trưởng Bộ Tài nguyên và Môi trường quy định kỹ thuật điều tra, đánh giá đất
+4|432.5|đai; kỹ thuật bảo vệ, cải tạo, phục hồi đất;
+4|453.5|j) Thông tư số 50/2024/TT-BTNMT ngày 31 tháng 12 năm 2024 của Bộ
+4|471.5|trưởng Bộ Tài nguyên và Môi trường quy định định mức kinh tế - kỹ thuật điều
+4|489.5|tra, đánh giá đất đai cấp vùng và cả nước;
+4|510.5|k) Các quy định của pháp luật khác có liên quan.
+4|531.5|2. Nguyên tắc xây dựng định mức
+4|552.5|Việc xây dựng định mức bảo đảm kế thừa định mức do cơ quan trung
+4|570.5|ương ban hành; tuân thủ quy định kỹ thuật điều tra, đánh giá đất đai; xác định
+4|588.5|theo phương pháp phù hợp với quy mô diện tích, điều kiện thực hiện và tình
+4|606.5|hình thực tế của tỉnh Phú Thọ.
+4|627.5|Điều 4. Quy định viết tắt
+4|648.5|ĐCV2 Địa chính viên hạng III bậc 2 và tương đương
+4|669.5|ĐCV3 Địa chính viên hạng III bậc 3 và tương đương
+4|690.5|ĐCV4 Địa chính viên hạng III bậc 4 và tương đương
+4|711.5|ĐCV6 Địa chính viên hạng III bậc 6 và tương đương
+4|732.5|ĐCVC2 Địa chính viên hạng II bậc 2 và tương đương
+4|753.5|LX4 Lái xe bậc 4
+5|54.4|CEC Dung tích hấp thu
+5|75.4|OM Chất hữu cơ tổng số
+5|96.4|K O (%) Kali tổng số
+5|101.9|2
+5|117.4|N (%) Nitơ tổng số
+5|138.4|P O (%) Phốt pho tổng số
+5|143.9|2 5
+5|159.4|pH Độ chua của đất
+5|164.9|KCl
+5|180.4|Pb Chì
+5|201.4|Cd Cadimi
+5|222.4|Cu Đồng
+5|243.4|As Asen
+5|264.4|Zn Kẽm
+5|285.4|Cr Crôm
+5|306.4|Hg Thuỷ ngân
+5|327.4|Ni Niken
+5|348.4|Điều 5. Quy định về sử dụng định mức
+5|369.4|1. Định mức này quy định mức hao phí cho hoạt động trực tiếp điều tra,
+5|387.4|đánh giá đất đai trên địa bàn tỉnh Phú Thọ. Các chi phí khác như: chi phí quản
+5|405.4|lý chung, chi phí lập nhiệm vụ, chi phí kiểm tra nghiệm thu và các chi phí khác
+5|423.4|có liên quan trực tiếp đến nhiệm vụ được tính theo quy định của pháp luật hiện
+5|441.5|hành.
+5|462.5|2. Định mức kinh tế - kỹ thuật điều tra, đánh giá đất đai trên địa bàn tỉnh
+5|480.5|Phú Thọ gồm các định mức thành phần như sau:
+5|501.5|2.1. Định mức lao động
+5|522.5|a) Định mức lao động điều tra, đánh giá đất đai là hao phí thời gian lao
+5|540.5|động cần thiết của người lao động trực tiếp sản xuất ra một sản phẩm (hoặc thực
+5|558.5|hiện một nội dung công việc cụ thể) và thời gian được hưởng nguyên lương
+5|576.5|theo quy định của pháp luật hiện hành.
+5|597.5|b) Lao động kỹ thuật quy định trong định mức này là người có trình độ
+5|615.5|chuyên môn phù hợp với từng nội dung công việc thuộc các chuyên ngành địa
+5|633.5|chính, quản lý đất đai, khoa học đất, môi trường, bản đồ, viễn thám, GIS và các
+5|651.5|chuyên ngành khác có liên quan.
+5|672.5|c) Thành phần định mức lao động, gồm:
+5|693.5|- Nội dung công việc: Liệt kê mô tả nội dung công việc, các thao tác cơ
+5|711.5|bản, các thao tác chính để thực hiện công việc.
+5|732.5|- Định biên: Xác định số lượng và cấp bậc lao động kỹ thuật cụ thể phù
+5|750.5|hợp với yêu cầu thực hiện từng nội dung công việc trong chu trình lao động đến
+6|54.4|khi hoàn thành sản phẩm. Trong định mức này, việc xác định cấp bậc kỹ thuật
+6|72.4|để thực hiện nội dung công việc theo quy định tại Thông tư liên tịch số
+6|90.4|52/2015/TTLT-BTNMT-BNV ngày 08 tháng 12 năm 2015 của Bộ trưởng Bộ
+6|108.4|Tài nguyên và Môi trường và Bộ trưởng Bộ Nội vụ quy định mã số và tiêu
+6|126.4|chuẩn chức danh nghề nghiệp viên chức chuyên ngành địa chính và Thông tư số
+6|144.4|12/2022/TT-BTNMT ngày 24 tháng 10 năm 2022 của Bộ trưởng Bộ Tài nguyên
+6|162.4|và Môi trường sửa đổi, bổ sung một số quy định về tiêu chuẩn chức danh nghề
+6|180.4|nghiệp viên chức ngành tài nguyên và môi trường và các quy định có liên quan.
+6|201.4|- Định mức: Quy định thời gian lao động trực tiếp cần thiết để hoàn thành
+6|219.4|một sản phẩm. Định mức lao động được xác định riêng cho hoạt động nội
+6|237.4|nghiệp và ngoại nghiệp; đơn vị tính là công hoặc công nhóm/đơn vị sản phẩm.
+6|258.4|2.2. Các định mức dụng cụ lao động; tiêu hao vật liệu; tiêu hao năng
+6|276.4|lượng; tiêu hao nhiên liệu; sử dụng máy móc, thiết bị
+6|297.4|a) Định mức dụng cụ lao động là thời gian sử dụng dụng cụ lao động cần
+6|315.4|thiết để sản xuất ra một đơn vị sản phẩm (thực hiện một bước công việc); thời
+6|333.4|hạn sử dụng dụng cụ lao động là tháng;
+6|354.4|b) Định mức tiêu hao vật liệu là số lượng vật liệu cần thiết để sản xuất ra
+6|372.4|một đơn vị sản phẩm (thực hiện một công việc); đơn vị tính theo đơn vị của
+6|390.4|từng loại vật liệu/đơn vị sản phẩm;
+6|411.4|c) Định mức sử dụng máy móc, thiết bị: là thời gian sử dụng máy móc,
+6|429.4|thiết bị cần thiết để sản xuất ra một đơn vị sản phẩm (thực hiện một bước công
+6|447.5|việc); thời hạn sử dụng dụng cụ và thiết bị tính là tháng;
+6|468.5|d) Định mức tiêu hao điện năng của dụng cụ, thiết bị dùng điện được xác
+6|486.5|định trên cơ sở công suất thiết bị, thời gian sử dụng thực tế và số ca sử dụng
+6|504.5|thiết bị; mức tiêu hao điện năng và được tính theo công thức:
+6|525.5|Định mức điện = (Công suất thiết bị/giờ x 08 giờ làm việc x số ca sử
+6|543.5|dụng thiết bị) + 5% hao hụt.
+6|564.5|đ) Định mức tiêu hao nhiên liệu là số lượng nhiên liệu cần thiết để thực
+6|582.5|hiện hạng mục công việc.
+6|603.5|3. Nguyên tắc áp dụng
+6|624.5|a) Định mức điều tra, đánh giá chất lượng đất, tiềm năng đất đai tỉnh Phú
+6|642.5|Thọ được tính theo công thức:
+6|663.5|M M + M + M
+6|669.0|= T pd pt
+6|684.5|Trong đó:
+6|705.5|- M là mức (lao động; dụng cụ lao động; tiêu hao vật liệu; tiêu hao năng
+6|723.5|lượng; tiêu hao nhiên liệu; sử dụng máy móc, thiết bị) điều tra, đánh giá chất
+6|741.5|lượng đất, tiềm năng đất đai trên địa bàn tỉnh.
+7|54.4|- M là mức (lao động; dụng cụ lao động; tiêu hao vật liệu; tiêu hao năng
+7|59.9|T
+7|72.4|lượng; tiêu hao nhiên liệu; sử dụng máy móc, thiết bị) điều tra, đánh giá chất
+7|90.4|lượng đất, tiềm năng đất đai của tỉnh (không tính các nội dung điều tra phẫu
+7|108.4|diện đất; phân tích mẫu đất).
+7|129.4|- M là mức (lao động; dụng cụ lao động; tiêu hao vật liệu; tiêu hao năng
+7|134.9|pd
+7|147.4|lượng; tiêu hao nhiên liệu; sử dụng máy móc, thiết bị) điều tra phẫu diện đất của
+7|165.4|tỉnh = định mức/01 phẫu diện đất x số lượng phẫu diện đất trên địa bàn tỉnh.
+7|186.4|- M là mức (lao động; dụng cụ lao động; tiêu hao vật liệu; tiêu hao năng
+7|191.9|pt
+7|204.4|lượng; tiêu hao nhiên liệu; sử dụng máy móc, thiết bị) phân tích mẫu đất = định
+7|222.4|mức/01 mẫu đất x số lượng mẫu đất phân tích của tỉnh (định mức của 01 mẫu
+7|240.4|đất bằng tổng định mức của các chỉ tiêu cần phân tích của mẫu đất).
+7|261.4|b) Định mức điều tra, đánh giá thoái hóa đất tỉnh Phú Thọ được tính theo
+7|279.4|công thức:
+7|300.4|M = M + M
+7|306.0|T đt
+7|321.4|Trong đó:
+7|342.4|- M là mức (lao động; dụng cụ lao động; tiêu hao vật liệu; tiêu hao năng
+7|360.4|lượng; sử dụng máy móc, thiết bị) điều tra, đánh giá thoái hóa đất trên địa bàn
+7|378.4|tỉnh.
+7|399.4|- M là mức (lao động; dụng cụ lao động; tiêu hao vật liệu; tiêu hao năng
+7|405.0|T
+7|417.4|lượng; sử dụng máy móc, thiết bị) điều tra, đánh giá thoái hóa đất của tỉnh
+7|435.5|(không tính nội dung điều tra các loại hình thoái hóa).
+7|456.5|- M là mức (lao động; dụng cụ lao động; tiêu hao vật liệu; tiêu hao năng
+7|462.0|đt
+7|474.5|lượng; sử dụng máy móc, thiết bị) điều tra các loại hình thoái hóa tính theo điểm
+7|492.5|điều tra của tỉnh = định mức/01 điểm điều tra x số lượng điểm điều tra trên địa
+7|510.5|bàn tỉnh.
+7|531.5|c) Định mức điều tra, đánh giá ô nhiễm đất tỉnh Phú Thọ được tính theo
+7|549.5|công thức:
+7|578.6|M = M + + M + M
+7|584.1|T đt pt
+7|607.7|Trong đó:
+7|628.7|- M là mức (lao động; dụng cụ lao động; tiêu hao vật liệu; tiêu hao năng
+7|646.7|lượng; tiêu hao nhiên liệu; sử dụng máy móc, thiết bị) điều tra, đánh giá ô
+7|664.7|nhiễm đất trên địa bàn tỉnh.
+7|685.7|- M là mức (lao động; dụng cụ lao động; tiêu hao vật liệu; tiêu hao năng
+7|691.2|T
+7|703.7|lượng; tiêu hao nhiên liệu; sử dụng máy móc, thiết bị) điều tra, đánh giá ô
+7|721.7|nhiễm đất của tỉnh (không tính nội dung điều tra lấy mẫu đất, phân tích mẫu
+7|739.7|đất), áp dụng cho bước 1, bước 5, bước 6.
+8|54.4|- n: số lượng khu vực bị ô nhiễm trên địa bàn tỉnh.
+8|75.4|- M là mức (lao động; dụng cụ lao động; tiêu hao vật liệu; tiêu hao
+8|80.9|kvi:
+8|93.4|năng lượng; sử dụng máy móc, thiết bị) điều tra, đánh giá ô nhiễm đất của một
+8|111.4|khu vực cụ thể, được tính bằng công thức:
+8|132.4|M = M x K x K
+8|137.9|kvi kvtb dtk đht.
+8|153.4|+ M là mức (lao động, dụng cụ, thiết bị, vật liệu) điều tra, đánh giá ô
+8|158.9|kvtb
+8|171.4|nhiễm đất của một khu vực trung bình (quy mô diện tích 300 ha, dạng địa hình
+8|189.4|đồng bằng) và không tính các nội dung lấy mẫu đất, phân tích mẫu đất.
+8|210.4|+ K là hệ số quy mô diện tích theo khu vực điều tra, được tính theo
+8|215.9|dtk
+8|228.4|phương pháp nội suy theo bảng sau:
+8|274.0|Diện tích điều tra (ha) K
+8|279.0|dtk
+8|298.5|< 50 0,89
+8|323.0|50 - < 300 0,90 - 0,99
+8|347.5|300 - < 600 1,00 - 1,09
+8|372.0|> 600 1,10
+8|396.4|+ K là hệ số mức độ khó khăn về địa hình được xác định tại bảng sau:
+8|402.0|đht
+8|483.8|Dạng địa hình K
+8|488.7|đht
+8|508.1|- Đối với diện tích khu vực đồng bằng 1,00
+8|532.3|- Đối với diện tích khu vực trung du, miền núi 1,10
+8|556.5|- M là mức (lao động; dụng cụ lao động; tiêu hao vật liệu; tiêu hao năng
+8|562.1|đt
+8|574.5|lượng; tiêu hao nhiên liệu; sử dụng máy móc, thiết bị) điều tra lấy mẫu đất của
+8|592.5|tỉnh = định mức/01 mẫu đất x số lượng mẫu đất trên địa bàn tỉnh.
+8|613.6|- M là mức (lao động; dụng cụ lao động; tiêu hao vật liệu; tiêu hao năng
+8|619.1|pt
+8|631.6|lượng; tiêu hao nhiên liệu; sử dụng máy móc, thiết bị) phân tích mẫu đất = định
+8|649.6|mức/01 mẫu đất x số lượng mẫu đất phân tích của tỉnh (định mức của 01 mẫu
+8|667.6|đất bằng tổng định mức của các chỉ tiêu cần phân tích của mẫu đất).
+9|54.6|Chương II
+9|72.6|ĐỊNH MỨC KINH TẾ - KỸ THUẬT
+9|114.7|Mục 1. ĐIỀU TRA, ĐÁNH GIÁ CHẤT LƯỢNG ĐẤT,
+9|132.7|TIỀM NĂNG ĐẤT ĐAI
+9|153.7|Điều 6. Định mức lao động
+9|174.7|1. Nội dung công việc
+9|195.7|Nội dung công việc điều tra, đánh giá chất lượng đất, tiềm năng đất đai
+9|213.7|được thực hiện theo quy định từ Điều 9 đến Điều 16 Chương II Thông tư số
+9|231.7|11/2024/TT-BTNMT ngày 31 tháng 7 năm 2024 của Bộ trưởng Bộ Tài nguyên
+9|249.7|và Môi trường quy định kỹ thuật điều tra, đánh giá đất đai; kỹ thuật bảo vệ, cải
+9|267.7|tạo phục hồi đất.
+9|288.7|2. Định mức
+9|309.7|a) Điều tra, đánh giá chất lượng đất, tiềm năng đất đai (không bao gồm
+9|327.7|nội dung điều tra phẫu diện đất; phân tích mẫu đất)
+9|348.7|Bảng số 01
+9|395.8|Định mức
+9|416.8|Định (công nhóm /tỉnh)
+9|427.6|STT Nội dung công việc
+9|436.6|biên
+9|441.3|Nội Ngoại
+9|459.3|nghiệp nghiệp
+9|483.9|Bước 1: Thu thập thông tin, tài liệu, số liệu, bản
+9|492.9|I
+9|501.9|đồ và khảo sát sơ bộ tại thực địa
+9|526.3|Thu thập thông tin, tài liệu, số liệu, bản đồ phục
+9|544.3|1 vụ điều tra, đánh giá chất lượng đất, tiềm năng
+9|562.3|đất đai
+9|586.8|Thu thập các thông tin, tài liệu, số liệu, bản đồ về
+9|604.8|kết quả điều tra, đánh giá chất lượng đất, tiềm Nhóm
+9|613.9|1.1 30 40
+9|622.9|năng đất đai; kết quả quan trắc chất lượng đất, 3ĐCV3
+9|640.9|thoái hóa đất, ô nhiễm đất đã thực hiện trên địa bàn
+9|665.3|Thu thập các thông tin, tài liệu, số liệu, bản đồ về
+9|683.3|điều kiện tự nhiên, tài nguyên thiên nhiên; kinh tế -
+9|701.3|1.2 xã hội và tình hình quản lý, sử dụng đất có liên
+9|719.3|quan đến chất lượng đất, tiềm năng đất đai trong
+9|737.3|vòng 5 năm trước thời điểm điều tra
+10|59.7|Định mức
+10|80.7|Định (công nhóm /tỉnh)
+10|91.5|STT Nội dung công việc
+10|100.5|biên
+10|105.2|Nội Ngoại
+10|123.2|nghiệp nghiệp
+10|147.8|Nhóm thông tin, tài liệu, số liệu, bản đồ về điều
+10|156.8|Nhóm
+10|165.8|1.2.1 kiện tự nhiên (địa hình, khí hậu, chế độ nước), tài 33 62
+10|174.8|3ĐCV3
+10|183.8|nguyên thiên nhiên
+10|208.3|Nhóm thông tin, tài liệu, số liệu về tình hình phát
+10|217.3|Nhóm
+10|226.3|1.2.2 triển kinh tế - xã hội; chiến lược, quy hoạch, kế 33 62
+10|235.3|3ĐCV3
+10|244.3|hoạch phát triển kinh tế - xã hội
+10|268.8|Nhóm thông tin, tài liệu, số liệu về hiện trạng sử
+10|286.8|dụng đất, biến động sử dụng đất và tình hình quản
+10|304.8|lý, sử dụng đất; tình hình chuyển đổi cơ cấu sử
+10|313.8|Nhóm
+10|322.8|1.2.3 dụng đất, các mô hình sử dụng đất nông nghiệp, 154 233
+10|331.8|3ĐCV3
+10|340.8|diễn biến năng suất, sản lượng, sản phẩm chính,
+10|358.8|phụ và kỹ thuật canh tác sử dụng đất theo từng loại
+10|376.8|hình sử dụng đất nông nghiệp
+10|401.3|Nhóm thông tin, tài liệu, số liệu về bảng giá đất, hệ
+10|410.3|Nhóm
+10|419.3|1.2.4 số điều chỉnh giá đất và các thông tin khác có liên 50 75
+10|428.3|3ĐCV3
+10|437.3|quan đến giá đất
+10|461.8|2 Khảo sát sơ bộ để xác định hướng tuyến điều tra
+10|486.3|Xác định tuyến điều tra trên bản đồ điều tra thực Nhóm
+10|495.3|2.1 7
+10|504.3|địa 3ĐCV3
+10|528.9|Khảo sát sơ bộ các tuyến điều tra theo đặc trưng về Nhóm
+10|537.9|2.2 30
+10|546.9|địa hình, thổ nhưỡng, hiện trạng sử dụng đất 3ĐCV3
+10|571.3|Nhóm
+10|580.3|2.3 Xây dựng báo cáo kết quả điều tra, khảo sát sơ bộ 7
+10|589.3|3ĐCV3
+10|613.9|Đánh giá, lựa chọn các thông tin, tài liệu, số liệu,
+10|622.9|3
+10|631.9|bản đồ đã thu thập
+10|656.3|Tổng hợp, phân tích, đánh giá tính chính xác,
+10|665.3|Nhóm
+10|674.3|3.1 khách quan, thời sự của thông tin, tài liệu, số liệu, 45
+10|683.3|4ĐCV3
+10|692.3|bản đồ đã thu thập
+10|716.8|Lựa chọn những thông tin, tài liệu, số liệu, bản đồ Nhóm
+10|725.8|3.2 25
+10|734.8|có thể sử dụng 4ĐCV3
+11|59.7|Định mức
+11|80.7|Định (công nhóm /tỉnh)
+11|91.5|STT Nội dung công việc
+11|100.5|biên
+11|105.2|Nội Ngoại
+11|123.2|nghiệp nghiệp
+11|147.8|Xây dựng báo cáo kết quả thu thập thông tin, tài Nhóm
+11|156.8|3.3 17
+11|165.8|liệu, số liệu, bản đồ 2ĐCV3
+11|190.3|Bước 2: Lập kế hoạch và điều tra, lấy mẫu đất
+11|199.3|II
+11|208.3|tại thực địa
+11|232.8|1 Xác định nội dung và kế hoạch điều tra thực địa
+11|257.3|1.1 Chuẩn bị bản đồ điều tra thực địa
+11|281.8|Biên tập, chuẩn hóa các yếu tố kế thừa từ bản đồ Nhóm
+11|290.8|1.1.1 15
+11|299.8|hiện trạng sử dụng đất 4ĐCV3
+11|324.2|Tạo lập lớp thông tin khoanh đất điều tra, lớp
+11|333.2|Nhóm
+11|342.2|1.1.2 thông tin điểm điều tra phẫu diện đất và các trường 18
+11|351.2|2ĐCV3
+11|360.2|thông tin dữ liệu thuộc tính
+11|384.8|Nhóm
+11|393.8|1.1.3 Xác định số lượng phẫu diện, khoanh đất điều tra 24
+11|402.8|3ĐCV3
+11|427.3|Xây dựng lớp thông tin khoanh đất điều tra:
+11|445.3|chuyển đổi, rà soát, chuẩn hóa và nhập thông tin
+11|463.3|thuộc tính về thổ nhưỡng, địa hình (độ dốc hoặc
+11|472.3|Nhóm
+11|481.3|1.1.4 địa hình tương đối), độ dày tầng đất vào lớp thông 115
+11|490.3|4ĐCV3
+11|499.3|tin đã tạo lập từ các thông tin, tài liệu, số liệu thu
+11|517.3|thập; xác định ranh giới khoanh đất và số thứ tự
+11|535.3|khoanh đất
+11|559.8|Xây dựng lớp thông tin điểm điều tra phẫu diện
+11|577.8|đất: xác định vị trí điểm điều tra phẫu diện đất; xây
+11|586.8|Nhóm
+11|595.8|1.1.5 dựng sơ đồ mạng lưới điểm điều tra phẫu diện đất 62
+11|604.8|4ĐCV3
+11|613.9|và nhập thông tin thuộc tính vào lớp thông tin đã
+11|631.9|tạo lập
+11|656.3|Xác định nội dung điều tra khoanh đất theo các Nhóm
+11|665.3|1.1.6 25
+11|674.3|tuyến điều tra thực địa 4ĐCV3
+11|698.8|Cập nhật thông tin thuộc tính của lớp điểm điều tra
+11|716.8|phẫu diện, kết quả điều tra, đánh giá chất lượng Nhóm
+11|725.8|1.1.7 30
+11|734.8|đất, tiềm năng đất đai kỳ trước (nếu có) vào lớp 4ĐCV3
+11|752.8|thông tin khoanh đất điều tra
+12|59.7|Định mức
+12|80.7|Định (công nhóm /tỉnh)
+12|91.5|STT Nội dung công việc
+12|100.5|biên
+12|105.2|Nội Ngoại
+12|123.2|nghiệp nghiệp
+12|147.8|Nhóm
+12|156.8|1.1.8 Biên tập và in bản đồ điều tra thực địa 12
+12|165.8|4ĐCV3
+12|190.3|Thống kê số lượng khoanh đất và đặc trưng của
+12|199.3|Nhóm
+12|208.3|1.2 khoanh đất điều tra; tạo lập bảng dữ liệu phục vụ 42
+12|217.3|4ĐCV3
+12|226.3|nhập thông tin kết quả điều tra thực địa
+12|250.8|Chuẩn bị bản mô tả khoanh đất điều tra, bản tả Nhóm
+12|259.8|1.3 15
+12|268.8|phẫu diện đất 2ĐCV3
+12|293.3|Nhóm
+12|302.3|1.4 Xây dựng báo cáo kế hoạch điều tra thực địa 50
+12|311.3|2ĐCV3
+12|335.8|Điều tra thực địa (không bao gồm điều tra phẫu
+12|344.8|2
+12|353.8|diện đất)
+12|378.2|Khoanh vùng, xác định vị trí khoanh đất điều tra;
+12|396.2|rà soát, chỉnh lý ranh giới khoanh đất điều tra theo
+12|405.2|Nhóm
+12|414.2|2.1 đặc điểm thổ nhưỡng và đặc điểm địa hình; điều 116
+12|423.2|4ĐCV3
+12|432.3|tra, mô tả thông tin khoanh đất theo bản mô tả đã
+12|450.3|chuẩn bị
+12|474.9|Xác định vị trí điểm điều tra phẫu diện tại thực địa,
+12|492.9|tọa độ điểm điều tra phẫu diện được xác định bằng
+12|510.9|thiết bị định vị; cập nhật bổ sung vị trí điểm điều Nhóm
+12|519.9|2.2 50
+12|528.9|tra phẫu diện lên bản đồ điều tra thực địa (nếu có 4ĐCV3
+12|546.9|sự thay đổi); thực hiện đo độ ẩm đất, pH đất bằng
+12|564.9|máy đo cầm tay
+12|589.3|Rà soát, cập nhật kết quả điều tra thực địa vào Nhóm
+12|598.3|2.3 87
+12|607.3|bảng dữ liệu điều tra đã tạo lập 4ĐCV3
+12|631.9|Xây dựng báo cáo kết quả điều tra, lấy mẫu đất tại Nhóm
+12|640.9|2.4 67
+12|649.9|thực địa 2ĐCV3
+12|674.3|Bước 3: Tổng hợp, xử lý thông tin nội nghiệp và
+12|683.3|III
+12|692.3|ngoại nghiệp
+12|716.8|1 Tổng hợp, xử lý kết quả điều tra
+12|741.3|1.1 Rà soát, đối chiếu, chỉnh lý, bổ sung thông tin đảm Nhóm 25
+13|59.7|Định mức
+13|80.7|Định (công nhóm /tỉnh)
+13|91.5|STT Nội dung công việc
+13|100.5|biên
+13|105.2|Nội Ngoại
+13|123.2|nghiệp nghiệp
+13|144.8|bảo tính chính xác thống nhất về kết quả điều tra 4ĐCV3
+13|162.8|giữa bản đồ điều tra thực địa với bản tả phẫu diện,
+13|180.8|ảnh điều tra, tiêu bản đất và bảng dữ liệu điều tra
+13|205.3|Lập bảng thống kê danh sách phẫu diện điều tra và
+13|223.3|mẫu đất; sắp xếp tiêu bản đất, mẫu đất và bản tả Nhóm
+13|232.3|1.2 25
+13|241.3|theo danh sách; lựa chọn mẫu đất phân tích; bàn 4ĐCV3
+13|259.3|giao mẫu đất cho đơn vị phân tích.
+13|283.8|Tổng hợp, xử lý thông tin phục vụ đánh giá chất
+13|292.8|2
+13|301.8|lượng đất
+13|326.3|Xác định và phân cấp chỉ tiêu đánh giá chất lượng Nhóm
+13|335.3|2.1 3
+13|344.3|đất 3ĐCV3
+13|368.8|Tổng hợp kết quả điều tra về thổ nhưỡng gồm loại Nhóm
+13|377.8|2.2 63
+13|386.8|thổ nhưỡng và độ dày tầng đất 2ĐCV3
+13|411.2|Tổng hợp kết quả điều tra về địa hình (độ dốc hoặc Nhóm
+13|420.2|2.3 37
+13|429.2|địa hình tương đối) 2ĐCV3
+13|453.9|Tổng hợp kết quả phân tích về tính chất vật lý -
+13|462.9|Nhóm
+13|471.9|2.4 hóa học - sinh học của đất theo loại thổ nhưỡng và 89
+13|480.9|2ĐCV3
+13|489.9|loại đất
+13|514.3|Tổng hợp kết quả điều tra khí hậu (lượng mưa, Nhóm
+13|523.3|2.5 63
+13|532.3|tổng tích ôn, số tháng khô hạn) 2ĐCV3
+13|556.8|Tổng hợp, xử lý thông tin phục vụ đánh giá tiềm
+13|574.8|3 năng đất đai cho các loại đất hiện trạng và định
+13|592.8|hướng sử dụng đất
+13|617.3|Nhóm
+13|626.3|3.1 Xác định và phân cấp đánh giá tiềm năng đất đai 3
+13|635.3|3ĐCV3
+13|659.8|Xác định diện tích của mỗi loại đất trong từng Nhóm
+13|668.8|3.2 32
+13|677.8|khoanh đất điều tra 4ĐCV3
+13|702.3|Tổng hợp kết quả điều tra về chế độ nước theo loại Nhóm
+13|711.3|3.3 25
+13|720.3|đất trong từng khoanh đất điều tra 4ĐCV3
+13|744.9|3.4 Tổng hợp kết quả đánh giá hiệu quả kinh tế cho Nhóm 42
+14|59.7|Định mức
+14|80.7|Định (công nhóm /tỉnh)
+14|91.5|STT Nội dung công việc
+14|100.5|biên
+14|105.2|Nội Ngoại
+14|123.2|nghiệp nghiệp
+14|144.8|từng khoanh đất và từng khu vực trên địa bàn điều 4ĐCV3
+14|162.8|tra
+14|187.3|Tổng hợp kết quả đánh giá hiệu quả xã hội cho
+14|196.3|Nhóm
+14|205.3|3.5 từng khoanh đất và từng khu vực trên địa bàn điều 42
+14|214.3|4ĐCV3
+14|223.3|tra
+14|247.8|Tổng hợp kết quả đánh giá hiệu quả môi trường
+14|256.8|Nhóm
+14|265.8|3.6 cho từng khoanh đất và từng khu vực trên địa bàn 42
+14|274.8|4ĐCV3
+14|283.8|điều tra
+14|308.3|Tổng hợp, xử lý thông tin phục vụ đánh giá tiềm
+14|317.3|Nhóm
+14|326.3|3.7 năng đất đai cho các loại đất phục vụ định hướng 46
+14|335.3|4ĐCV3
+14|344.3|sử dụng đất
+14|368.8|Xây dựng báo cáo kết quả tổng hợp, xử lý thông Nhóm
+14|377.8|4 62
+14|386.8|tin nội và ngoại nghiệp 2ĐCV3
+14|411.2|Bước 4: Xây dựng bản đồ chất lượng đất, tiềm
+14|420.2|IV
+14|429.2|năng đất đai
+14|453.9|Chuẩn hóa các yếu tố nền bản đồ chất lượng đất, Nhóm
+14|462.9|1 50
+14|471.9|bản đồ tiềm năng đất đai 2ĐCV3
+14|496.3|Tạo lập các lớp thông tin và trường thông tin dữ
+14|505.3|Nhóm
+14|514.3|2 liệu thuộc tính trong mỗi lớp thông tin chuyên đề 108
+14|523.3|2ĐCV3
+14|532.3|theo cấu trúc, kiểu thông tin được quy định
+14|556.8|3 Xây dựng lớp thông tin loại đất
+14|581.3|Chuyển đổi định dạng dữ liệu từ bản đồ hiện trạng
+14|599.3|3.1 sử dụng đất cùng cấp với bản đồ kết quả điều tra, 1ĐCV3 5
+14|617.3|đánh giá chất lượng đất, tiềm năng đất đai
+14|641.8|Rà soát chỉnh lý ranh giới khoanh đất theo kết quả Nhóm
+14|650.8|3.2 40
+14|659.8|điều tra thực địa 3ĐCV3
+14|684.3|Chuẩn hóa và nhập các thông tin loại đất vào lớp Nhóm
+14|693.3|3.3 45
+14|702.3|thông tin về loại đất đã tạo lập 3ĐCV3
+14|726.9|4 Xây dựng bản đồ chất lượng đất
+14|751.4|4.1 Rà soát, chỉnh lý ranh giới khoanh đất trong lớp Nhóm 137
+15|59.7|Định mức
+15|80.7|Định (công nhóm /tỉnh)
+15|91.5|STT Nội dung công việc
+15|100.5|biên
+15|105.2|Nội Ngoại
+15|123.2|nghiệp nghiệp
+15|144.8|thông tin khoanh đất điều tra của bản đồ điều tra 3ĐCV3
+15|162.8|thực địa theo kết quả tổng hợp xử lý thông tin
+15|187.3|Nhập kết quả phân tích mẫu đất vào lớp thông tin Nhóm
+15|196.3|4.2 37
+15|205.3|đã xây dựng theo kết quả tổng hợp xử lý thông tin 3ĐCV3
+15|229.8|Xây dựng các lớp thông tin chuyên đề về đặc điểm
+15|247.8|thổ nhưỡng, địa hình, tính chất vật lý - hóa học -
+15|256.8|Nhóm
+15|265.8|4.3 sinh học của đất, khí hậu: chuyển ranh giới và 168
+15|274.8|3ĐCV3
+15|283.8|nhập thông tin thuộc tính vào lớp thông tin tại mục
+15|301.8|2 Bước này
+15|326.3|Chồng xếp các lớp thông tin chuyên đề đã xây
+15|335.3|Nhóm
+15|344.3|4.4 dựng ở mục 4.3 Bước này để khoanh vùng, xây 60
+15|353.3|3ĐCV3
+15|362.3|dựng lớp thông tin phân mức chất lượng đất;
+15|386.8|Chồng xếp lớp thông tin phân mức chất lượng đất
+15|395.8|Nhóm
+15|404.8|4.5 với lớp thông tin loại đất để xác định chất lượng 82
+15|413.8|3ĐCV3
+15|422.8|đất theo loại đất
+15|447.3|4.6 Xuất dữ liệu phục vụ phân tích đánh giá chất lượng đất 1ĐCV3 5
+15|471.9|Biên tập, xây dựng báo cáo thuyết minh bản đồ và Nhóm
+15|480.9|4.7 20
+15|489.9|in bản đồ 3ĐCV3
+15|514.3|Khoanh vùng các khu vực đất cần bảo vệ, cải tạo
+15|523.3|5
+15|532.3|và phục hồi
+15|556.8|Xác định các khu vực đất cần bảo vệ, cải tạo và
+15|565.8|Nhóm
+15|574.8|5.1 phục hồi từ kết quả phân mức chất lượng đất tại 30
+15|583.8|4ĐCV3
+15|592.8|mục 4.4 Bước này
+15|617.3|Chuyển ranh giới và nhập các thông tin thuộc tính
+15|635.3|các khu vực đất cần bảo vệ, xử lý, cải tạo và phục Nhóm
+15|644.3|5.2 30
+15|653.3|hồi vào lớp thông tin khoanh vùng các khu vực đất 4ĐCV3
+15|671.3|cần bảo vệ, cải tạo và phục hồi
+15|695.8|6 Xây dựng bản đồ tiềm năng đất đai
+15|720.3|Nhập kết quả tổng hợp xử lý thông tin phục vụ Nhóm
+15|729.3|6.1 138
+15|738.3|đánh giá tiềm năng đất đai vào lớp thông tin đã 3ĐCV3
+16|59.7|Định mức
+16|80.7|Định (công nhóm /tỉnh)
+16|91.5|STT Nội dung công việc
+16|100.5|biên
+16|105.2|Nội Ngoại
+16|123.2|nghiệp nghiệp
+16|144.8|xây dựng tại khoản 3 Bước này
+16|169.3|Xây dựng các lớp thông tin chuyên đề về chế độ
+16|187.3|nước, hiệu quả kinh tế, hiệu quả xã hội, hiệu quả Nhóm
+16|196.3|6.2 174
+16|205.3|môi trường: chuyển ranh giới và nhập các thông 3ĐCV3
+16|223.3|tin thuộc tính vào các lớp thông tin
+16|247.8|Chồng xếp các lớp thông tin chuyên đề tại mục 6.2
+16|256.8|Nhóm
+16|265.8|6.3 và mục 4.4 Bước này để khoanh vùng, xây dựng 80
+16|274.8|3ĐCV3
+16|283.8|lớp thông tin phân mức đánh giá tiềm năng đất đai
+16|308.3|Xây dựng các lớp thông tin chuyên đề tiềm năng
+16|326.3|đất đai phục vụ định hướng sử dụng đất cho từng Nhóm
+16|335.3|6.4 82
+16|344.3|loại đất theo kết quả tổng hợp xử lý thông tin phục 3ĐCV3
+16|362.3|vụ đánh giá tiềm năng đất đai
+16|386.8|Xuất dữ liệu phục vụ phân tích đánh giá tiềm năng
+16|395.8|6.5 1ĐCV3 5
+16|404.8|đất đai, định hướng sử dụng đất
+16|429.2|Biên tập, xây dựng báo cáo thuyết minh bản đồ và Nhóm
+16|438.3|6.6 20
+16|447.3|in bản đồ 3ĐCV3
+16|471.9|Xây dựng dữ liệu về chất lượng đất, tiềm năng
+16|480.9|7
+16|489.9|đất đai
+16|514.3|Chuẩn hóa dữ liệu liên quan đến chất lượng đất,
+16|523.3|Nhóm
+16|532.3|7.1 tiềm năng đất đai theo quy định của pháp luật về 54
+16|541.3|3ĐCV3
+16|550.3|cơ sở dữ liệu quốc gia về đất đai
+16|574.8|Nhóm
+16|583.8|7.2 Quét các dữ liệu khác có liên quan 7
+16|592.8|2ĐCV3
+16|617.3|Cập nhật dữ liệu về chất lượng đất, tiềm năng đất
+16|635.3|đai vào cơ sở dữ liệu quốc gia về đất đai theo quy Nhóm
+16|644.3|8 11
+16|653.3|định của pháp luật về cơ sở dữ liệu quốc gia về 3ĐCV3
+16|671.3|đất đai
+16|695.8|Bước 5: Phân tích đánh giá chất lượng đất, tiềm
+16|713.8|V năng đất đai, đề xuất các giải pháp bảo vệ, cải
+16|731.8|tạo đất
+17|59.7|Định mức
+17|80.7|Định (công nhóm /tỉnh)
+17|91.5|STT Nội dung công việc
+17|100.5|biên
+17|105.2|Nội Ngoại
+17|123.2|nghiệp nghiệp
+17|147.8|1 Tổng hợp, phân tích, đánh giá chất lượng đất
+17|172.3|Tổng hợp hệ thống biểu kết quả điều tra, đánh giá Nhóm
+17|181.3|1.1 52
+17|190.3|chất lượng đất 2ĐCV3
+17|214.8|Nhóm
+17|223.8|Phân tích, đánh giá các quá trình hình thành, biến
+17|232.8|1.2 1ĐCV3, 32
+17|241.8|đổi chất lượng đất
+17|250.8|1ĐCVC2
+17|275.3|Phân tích, đánh giá ảnh hưởng của điều kiện tự Nhóm
+17|293.3|1.3 nhiên, kinh tế - xã hội, tình hình quản lý và sử 1ĐCV3, 48
+17|311.3|dụng đất đến chất lượng đất 1ĐCVC2
+17|335.8|Nhóm
+17|353.8|1.4 Phân tích, đánh giá chất lượng đất theo loại đất 1ĐCV3, 20
+17|371.8|1ĐCVC2
+17|396.2|Nhóm
+17|414.2|1.5 Tổng hợp đánh giá chất lượng đất 1ĐCV3, 38
+17|432.3|1ĐCVC2
+17|456.9|2 Tổng hợp, phân tích, đánh giá tiềm năng đất đai
+17|481.3|Nhóm
+17|490.3|Tổng hợp hệ thống biểu kết quả điều tra, đánh giá
+17|499.3|2.1 1ĐCV4, 54
+17|508.3|tiềm năng đất đai
+17|517.3|1ĐCV6
+17|541.8|Nhóm
+17|550.8|Phân tích, đánh giá ảnh hưởng của điều kiện tự
+17|559.8|2.2 1ĐCV3, 20
+17|568.8|nhiên đến tiềm năng đất đai
+17|577.8|1ĐCVC2
+17|602.3|Nhóm
+17|611.3|Phân tích, đánh giá ảnh hưởng của phát triển kinh
+17|620.3|2.3 1ĐCV3, 40
+17|629.3|tế - xã hội đến tiềm năng đất đai
+17|638.3|1ĐCVC2
+17|662.8|Nhóm
+17|671.8|Phân tích, đánh giá tình hình quản lý và sử dụng
+17|680.8|2.4 1ĐCV3, 48
+17|689.8|đất tác động đến tiềm năng đất đai
+17|698.8|1ĐCVC2
+17|723.3|Phân tích, đánh giá hiệu quả sử dụng đất (hiệu quả Nhóm
+17|732.3|2.5 36
+17|741.3|kinh tế, xã hội và môi trường) 1ĐCV3,
+18|59.7|Định mức
+18|80.7|Định (công nhóm /tỉnh)
+18|91.5|STT Nội dung công việc
+18|100.5|biên
+18|105.2|Nội Ngoại
+18|123.2|nghiệp nghiệp
+18|144.8|1ĐCVC2
+18|169.3|Nhóm
+18|178.3|Phân tích, đánh giá tiềm năng đất đai theo loại đất
+18|187.3|2.6 1ĐCV3, 103
+18|196.3|và định hướng sử dụng đất
+18|205.3|1ĐCVC2
+18|229.8|Phân tích, đánh giá xu thế biến đổi chất lượng
+18|247.8|đất, tiềm năng đất đai so với kỳ điều tra trước đối
+18|256.8|3
+18|265.8|với địa bàn đã thực hiện điều tra, đánh giá chất
+18|283.8|lượng đất, tiềm năng đất đai
+18|308.3|Nhóm
+18|317.3|Đánh giá sự thay đổi chất lượng đất so với kỳ điều
+18|326.3|3.1 1ĐCV3, 54
+18|335.3|tra trước
+18|344.3|1ĐCVC2
+18|368.8|Nhóm
+18|377.8|Đánh giá sự thay đổi tiềm năng đất đai so với kỳ
+18|386.8|3.2 1ĐCV3, 20
+18|395.8|điều tra trước
+18|404.8|1ĐCVC2
+18|429.2|Phân tích, đánh giá xu hướng và nguyên nhân sự Nhóm
+18|447.3|3.3 thay đổi về chất lượng và tiềm năng đất đai so với 1ĐCV3, 40
+18|465.3|kỳ điều tra trước 1ĐCVC2
+18|489.9|Nhóm
+18|507.9|4 Đề xuất các giải pháp bảo vệ, cải tạo đất 1ĐCV3, 45
+18|525.9|1ĐCVC2
+18|550.3|Nhóm
+18|559.3|Xây dựng báo cáo chuyên đề đánh giá chất lượng
+18|568.3|5 1ĐCV3, 55
+18|577.3|đất, tiềm năng đất đai
+18|586.3|1ĐCVC2
+18|610.9|Bước 6: Xây dựng báo cáo kết quả điều tra,
+18|619.9|VI
+18|628.9|đánh giá chất lượng đất, tiềm năng đất đai
+18|653.3|Nhóm
+18|662.3|Xây dựng các phụ lục, bản đồ thu nhỏ đính kèm
+18|671.3|1 1ĐCV4, 25
+18|680.3|báo cáo
+18|689.3|1ĐCV6
+18|713.8|Nhóm
+18|721.4|Biên soạn báo cáo tổng hợp kết quả điều tra, đánh
+18|730.4|2 1ĐCV4, 42
+18|739.4|giá chất lượng đất, tiềm năng đất đai
+18|749.8|1ĐCV6,
+19|59.7|Định mức
+19|80.7|Định (công nhóm /tỉnh)
+19|91.5|STT Nội dung công việc
+19|100.5|biên
+19|105.2|Nội Ngoại
+19|123.2|nghiệp nghiệp
+19|144.8|1ĐCVC2
+19|169.3|Nhóm
+19|178.3|Xây dựng báo cáo tóm tắt, báo cáo tổng kết nhiệm
+19|187.3|3 1ĐCV3, 15
+19|196.3|vụ
+19|205.3|1ĐCVC2
+19|228.2|b) Điều tra phẫu diện đất (bao gồm đào (khoan) phẫu diện chính, phẫu
+19|246.2|diện phụ và phẫu diện thăm dò; chụp ảnh mặt cắt phẫu diện đất, ảnh cảnh quan
+19|264.2|khu vực điều tra phẫu diện; mô tả phẫu diện đất; lấy mẫu đất, tiêu bản đất,
+19|282.2|đóng gói và bảo quản mẫu đất)
+19|303.2|Bảng số 02
+19|350.3|Định mức
+19|371.3|TT Nội dung công việc Định biên (công nhóm/phẫu diện)
+19|395.8|Chính Phụ Thăm dò
+19|420.2|Nhóm 3ĐCV3,
+19|429.2|1 Trường hợp đào phẫu diện đất 0,64 0,32 0,32
+19|438.3|1LX4
+19|462.9|Nhóm 3ĐCV3,
+19|471.9|2 Trường hợp khoan phẫu diện đất 0,32 0,16 0,16
+19|480.9|1LX4
+19|503.7|c) Phân tích mẫu đất
+19|524.7|Bảng số 03
+19|571.8|Định mức
+19|580.8|Mã hiệu Chỉ tiêu phân tích Định biên
+19|589.8|(công/chỉ tiêu)
+19|614.3|1Đ1 Dung trọng 1ĐCV3 0,15
+19|638.8|1Đ2 Tỷ trọng và độ xốp 1ĐCV3 0,15
+19|663.3|1Đ3 pH 1ĐCV3 0,26
+19|667.4|KCl
+19|687.9|1Đ4 Chất hữu cơ tổng số 1ĐCV3 0,29
+19|712.4|1Đ5 Thành phần cơ giới
+19|736.8|1Đ5a Cát, cát mịn 1ĐCV3 0,20
+20|59.7|1Đ5b Limon 1ĐCV3 0,20
+20|84.2|1Đ5c Sét 1ĐCV3 0,20
+20|108.8|1Đ6 CEC 1ĐCV3 0,26
+20|133.3|1Đ7 N tổng số 1ĐCV3 0,48
+20|157.8|1Đ8 P₂O₅ tổng số 1ĐCV3 0,48
+20|182.3|1Đ9 K₂O tổng số 1ĐCV3 0,48
+20|206.7|1Đ10 Vi sinh vật tổng số
+20|231.2|1Đ10a Tổng số vi khuẩn 1ĐCV3 0,32
+20|255.8|1Đ10b Tổng số nấm men 1ĐCV3 0,26
+20|280.3|1Đ10c Tổng số nấm mốc 1ĐCV3 0,26
+20|304.8|1Đ10d Tổng số xạ khuẩn 1ĐCV3 0,32
+20|327.7|Điều 7. Định mức dụng cụ lao động
+20|348.7|1. Điều tra, đánh giá về chất lượng đất, tiềm năng đất đai (không bao gồm
+20|366.7|nội dung điều tra phẫu diện đất; phân tích mẫu đất)
+20|387.7|Bảng số 04
+20|413.8|Định mức
+20|426.0|Thời Công
+20|431.8|(ca /tỉnh)
+20|435.0|Đơn
+20|444.0|STT Tên dụng cụ hạn suất
+20|453.0|vị tính
+20|456.3|Nội Ngoại
+20|462.0|(tháng) (Kw)
+20|474.3|nghiệp nghiệp
+20|498.9|1 Tủ đựng tài liệu Cái 96 1.764
+20|523.3|2 Bàn làm việc Cái 96 6.351
+20|547.8|3 Ghế tựa Cái 96 6.351
+20|572.3|4 Chuột máy tính Cái 60 6.351
+20|596.8|5 Máy tính Casio Cái 60 529
+20|621.3|6 Ổn áp dùng chung Cái 60 1.764
+20|645.9|7 Lưu điện cho máy tính Cái 60 5.293
+20|670.4|8 Máy hút bụi Cái 60 2 353
+20|694.9|9 Máy hút ẩm Cái 60 1,5 588
+20|719.3|10 Quạt trần Cái 60 0,1 882
+20|743.8|11 Đèn neon Bộ 36 0,04 1.764
+21|59.7|Định mức
+21|72.0|Thời Công
+21|77.7|(ca /tỉnh)
+21|81.0|Đơn
+21|90.0|STT Tên dụng cụ hạn suất
+21|99.0|vị tính
+21|102.2|Nội Ngoại
+21|108.0|(tháng) (Kw)
+21|120.2|nghiệp nghiệp
+21|144.8|12 Màn chiếu điện Cái 60 0,121 17
+21|169.3|13 Bút trình chiếu Cái 60 17
+21|193.8|14 Quần áo bảo hộ lao động Bộ 6 661
+21|218.3|15 Quần áo mưa Bộ 12 330
+21|242.7|16 Ba lô Cái 24 661
+21|267.2|17 Bình đựng nước uống Cái 36 661
+21|291.8|18 Máy ảnh kĩ thuật số Cái 60 51
+21|316.3|Pin máy ảnh kĩ thuật số và
+21|325.3|19 Cục 6 205
+21|334.3|máy định vị
+21|357.2|Cơ cấu định mức dụng cụ lao động tại bảng trên theo các nội dung công
+21|375.2|việc:
+21|401.3|Cơ cấu (%)
+21|424.1|STT Nội dung công việc Nội Ngoại
+21|446.8|nghiệp nghiệp
+21|471.3|Tổng số 100,00 100,00
+21|495.9|Bước 1: Thu thập thông tin, tài liệu, số liệu, bản đồ và
+21|504.9|1 12,12 69,53
+21|513.9|khảo sát sơ bộ tại thực địa
+21|538.3|Bước 2: Lập kế hoạch và điều tra, lấy mẫu đất tại thực
+21|547.3|2 18,55 30,47
+21|556.3|địa
+21|580.8|Bước 3: Tổng hợp, xử lý thông tin nội nghiệp và ngoại
+21|589.8|3 17,00
+21|598.8|nghiệp
+21|623.3|Bước 4: Xây dựng bản đồ chất lượng đất, tiềm năng đất
+21|632.3|4 36,80
+21|641.3|đai
+21|665.8|Bước 5: Phân tích đánh giá thực trạng chất lượng đất, tiềm
+21|674.8|5 13,54
+21|683.8|năng đất đai, đề xuất các giải pháp bảo vệ, cải tạo đất
+21|708.3|Bước 6: Xây dựng báo cáo kết quả điều tra, đánh giá chất
+21|717.3|6 1,99
+21|726.3|lượng đất, tiềm năng đất đai
+22|54.6|2. Điều tra phẫu diện đất
+22|75.7|Bảng số 05
+22|101.7|Định mức
+22|119.7|(ca/phẫu diện)
+22|135.2|Đơn Thời
+22|144.2|Trường hợp đào phẫu Trường hợp khoan
+22|153.2|STT Danh mục dụng cụ vị hạn
+22|162.2|diện phẫu diện
+22|171.2|tính (tháng)
+22|186.8|Thăm Thăm
+22|195.8|Chính Phụ Chính Phụ
+22|204.8|dò dò
+22|229.3|Quần áo bảo hộ lao
+22|238.3|1 Bộ 6 2,56 1,28 1,28 1,28 0,64 0,64
+22|247.3|động
+22|271.8|2 Ba lô Cái 24 2,56 1,28 1,28 1,28 0,64 0,64
+22|296.3|3 Quần áo mưa Bộ 12 1,28 0,64 0,64 0,64 0,32 0,32
+22|320.8|4 Bộ dụng cụ đào đất Cái 24 0,64 0,32 0,32
+22|345.2|5 Khoan lấy mẫu đất Bộ 24 0,32 0,16 0,16
+22|369.8|Dụng cụ so màu
+22|378.8|6 Cái 24 0,64 0,32 0,32 0,32 0,16 0,16
+22|387.8|(Munsell) đất
+22|412.3|Ống đựng dung trọng
+22|421.3|7 Ống 24 9,59 9,59 9,59 9,59
+22|430.3|đất
+22|454.8|Bộ đóng dung trọng
+22|463.8|8 Bộ 24 0,32 0,32 0,32 0,32
+22|472.8|đất
+22|497.3|9 Máy ảnh kỹ thuật số Cái 60 0,64 0,32 0,32 0,32 0,16 0,16
+22|521.8|10 Bình đựng nước uống Cái 36 0,64 0,32 0,32 0,32 0,16 0,16
+22|546.3|11 Mũ cứng Cái 12 2,56 1,28 1,28 1,28 0,64 0,64
+22|570.9|12 Ô che mưa che nắng Cái 12 1,28 0,64 0,64 0,64 0,32 0,32
+22|595.3|13 Giày bảo hộ Đôi 6 2,56 1,28 1,28 1,28 0,64 0,64
+22|619.9|Pin máy ảnh kỹ thuật
+22|628.9|14 Cục 6 0,32 0,16 0,16 0,16 0,08 0,08
+22|637.9|số và máy định vị
+22|662.3|15 Thước đo phẫu diện Cái 6 0,64 0,32 0,32 0,16
+23|54.6|3. Phân tích mẫu đất
+23|75.7|Bảng số 06
+23|101.7|Đơn Định mức
+23|110.7|Mã Thời hạn Công suất
+23|119.7|Tên dụng cụ vị (ca/chỉ
+23|128.7|hiệu (tháng) (Kw)
+23|137.7|tính tiêu)
+23|162.2|1Đ1 Dung trọng
+23|186.8|1 Cốc nhựa Cái 36 0,102
+23|211.3|2 Cốc thủy tinh Cái 12 0,102
+23|235.8|3 Đũa thủy tinh Cái 12 0,102
+23|260.3|4 Phễu lọc thủy tinh Cái 12 0,102
+23|284.8|5 Bình thủy tinh 250ml Cái 12 0,102
+23|309.2|6 Đĩa phơi mẫu Cái 12 0,102
+23|333.8|7 Áo blu Cái 12 0,256
+23|358.3|8 Dép xốp Đôi 6 0,511
+23|382.8|9 Găng tay y tế Hộp 0,3 0,006
+23|407.3|10 Khẩu trang y tế Hộp 0,3 0,006
+23|431.8|11 Đồng hồ treo tường Cái 60 0,038
+23|456.3|12 Tủ đựng tài liệu Cái 96 0,038
+23|480.9|13 Bàn làm việc Cái 96 0,153
+23|505.3|14 Ghế tựa Cái 96 0,153
+23|529.8|15 Quạt trần Cái 60 0,1 0,026
+23|554.3|16 Quạt thông gió Cái 60 0,04 0,026
+23|578.8|17 Máy hút bụi Cái 60 2 0,001
+23|603.3|18 Máy hút ẩm Cái 60 1,5 0,010
+23|627.9|19 Đèn neon Bộ 36 0,04 0,153
+23|652.4|1Đ2 Tỷ trọng và độ xốp Như 1Đ1
+23|676.9|1Đ3 pH
+23|680.4|KCl
+23|701.3|1 Cốc nhựa Cái 36 0,153
+23|725.8|2 Cốc thủy tinh Cái 12 0,153
+23|750.3|3 Bình thủy tinh 250ml Cái 12 0,153
+24|59.7|Đơn Định mức
+24|68.7|Mã Thời hạn Công suất
+24|77.7|Tên dụng cụ vị (ca/chỉ
+24|86.7|hiệu (tháng) (Kw)
+24|95.7|tính tiêu)
+24|120.2|4 Bình thủy tinh 1000ml Cái 12 0,153
+24|144.8|5 Đĩa phơi mẫu Cái 12 0,153
+24|169.3|6 Áo blu Cái 12 0,256
+24|193.8|7 Dép xốp Đôi 6 0,511
+24|218.3|8 Găng tay y tế Hộp 0,3 0,006
+24|242.7|9 Khẩu trang y tế Hộp 0,3 0,006
+24|267.2|10 Đồng hồ treo tường Cái 60 0,064
+24|291.8|11 Tủ đựng tài liệu Cái 96 0,064
+24|316.3|12 Bàn làm việc Cái 96 0,256
+24|340.8|13 Ghế tựa Cái 96 0,256
+24|365.3|14 Quạt trần Cái 60 0,1 0,043
+24|389.8|15 Quạt thông gió Cái 60 0,04 0,043
+24|414.2|16 Máy hút bụi Cái 60 2 0,002
+24|438.9|17 Máy hút ẩm Cái 60 1,5 0,016
+24|463.3|18 Đèn neon Bộ 36 0,04 0,256
+24|487.8|1Đ4 Chất hữu cơ tổng số
+24|512.3|1 Chai đựng hoá chất Cái 12 0,179
+24|536.8|2 Bao đựng mẫu Cái 1 0,179
+24|561.3|3 Đĩa phơi mẫu Cái 12 0,179
+24|585.9|4 Micropipet 10ml Cái 12 0,179
+24|610.4|5 Pipet 5ml Cái 12 0,179
+24|634.9|6 Bình định mức 50ml Cái 12 0,179
+24|659.3|7 Bình định mức 100ml Cái 12 0,179
+24|683.8|8 Bình định mức 25ml Cái 12 0,179
+24|708.3|9 Bình định mức 250ml Cái 12 0,179
+24|732.9|10 Đầu cone 5ml Cái 1 0,179
+25|59.7|Đơn Định mức
+25|68.7|Mã Thời hạn Công suất
+25|77.7|Tên dụng cụ vị (ca/chỉ
+25|86.7|hiệu (tháng) (Kw)
+25|95.7|tính tiêu)
+25|120.2|11 Cốc thủy tinh Cái 12 0,179
+25|144.8|12 Đèn Wimax = 200h Cái 24 0,179
+25|169.3|13 Đèn DI max = 500h Cái 24 0,179
+25|193.8|14 Cuvet 1cm Cái 12 0,179
+25|218.3|15 Bình nhựa 2 lít Cái 36 0,179
+25|242.7|16 Bình nhựa 5 lít Cái 36 0,179
+25|267.2|17 Chai nhựa 0,5 lít Cái 36 0,179
+25|291.8|18 Áo blu Cái 12 0,256
+25|316.3|19 Găng tay y tế Hộp 0,3 0,006
+25|340.8|20 Khẩu trang y tế Hộp 0,3 0,006
+25|365.3|21 Tủ đựng tài liệu Cái 96 0,064
+25|389.8|22 Bàn làm việc Cái 96 0,256
+25|414.2|23 Ghế tựa Cái 96 0,256
+25|438.9|24 Quạt trần Cái 60 0,1 0,043
+25|463.3|25 Quạt thông gió Cái 60 0,04 0,043
+25|487.8|26 Máy hút bụi Cái 60 2 0,002
+25|512.3|27 Máy hút ẩm Cái 60 1,5 0,016
+25|536.8|28 Đèn neon Bộ 36 0,04 0,256
+25|561.3|1Đ5 Thành phần cơ giới
+25|585.9|1Đ5a Cát, cát mịn
+25|610.4|1 Cốc nhựa Cái 36 0,102
+25|634.9|2 Cốc thủy tinh Cái 12 0,102
+25|659.3|3 Bình thủy tinh 250ml Cái 12 0,102
+25|683.8|4 Ống trụ 1000ml Cái 12 0,102
+25|708.3|5 Ống hút Robinson Cái 12 0,102
+25|732.9|6 Đĩa phơi mẫu Cái 12 0,102
+26|59.7|Đơn Định mức
+26|68.7|Mã Thời hạn Công suất
+26|77.7|Tên dụng cụ vị (ca/chỉ
+26|86.7|hiệu (tháng) (Kw)
+26|95.7|tính tiêu)
+26|120.2|7 Khay đựng mẫu sàng rây Cái 12 0,102
+26|144.8|8 Áo blu Cái 12 0,256
+26|169.3|9 Dép xốp Đôi 6 0,511
+26|193.8|10 Găng tay y tế Hộp 0,3 0,006
+26|218.3|11 Khẩu trang y tế Hộp 0,3 0,006
+26|242.7|12 Đồng hồ treo tường Cái 60 0,051
+26|267.2|13 Tủ đựng tài liệu Cái 96 0,051
+26|291.8|14 Bàn làm việc Cái 96 0,204
+26|316.3|15 Ghế tựa Cái 96 0,204
+26|340.8|16 Quạt trần Cái 60 0,1 0,034
+26|365.3|17 Quạt thông gió Cái 60 0,04 0,034
+26|389.8|18 Máy hút bụi Cái 60 2 0,002
+26|414.2|19 Máy hút ẩm Cái 60 1,5 0,013
+26|438.9|20 Đèn neon Bộ 36 0,04 0,204
+26|463.3|1Đ5b Limon Như 1Đ5a
+26|487.8|1Đ5c Sét Như 1Đ5a
+26|512.3|1Đ6 CEC
+26|536.8|1 Chai đựng hoá chất Cái 12 0,230
+26|561.3|2 Ống nghiệm 25*150 Ống 6 0,230
+26|585.9|3 Ống nghiệm không nắp Ống 6 0,230
+26|610.4|4 Ống nghiệm có nắp Ống 6 0,230
+26|634.9|5 Micropipet 1ml Cái 12 0,230
+26|659.3|6 Pipet 5ml Cái 12 0,230
+26|683.8|7 Đầu cone 1ml Cái 1 0,230
+26|708.3|8 Đầu cone 5ml Cái 1 0,230
+26|732.9|9 Bình tia Cái 36 0,230
+27|59.7|Đơn Định mức
+27|68.7|Mã Thời hạn Công suất
+27|77.7|Tên dụng cụ vị (ca/chỉ
+27|86.7|hiệu (tháng) (Kw)
+27|95.7|tính tiêu)
+27|120.2|10 Cốc thủy tinh 1000ml Cái 12 0,230
+27|144.8|11 Bình nhựa 2 lít Cái 36 0,230
+27|169.3|12 Bình nhựa 5 lít Cái 36 0,230
+27|193.8|13 Chai nhựa 0,5 lít Cái 36 0,230
+27|218.3|14 Áo blu Cái 12 0,256
+27|242.7|15 Dép xốp Đôi 6 0,511
+27|267.2|16 Găng tay y tế Hộp 0,3 0,006
+27|291.8|17 Khẩu trang y tế Hộp 0,3 0,006
+27|316.3|18 Đồng hồ treo tường Cái 60 0,128
+27|340.8|19 Tủ đựng tài liệu Cái 96 0,051
+27|365.3|20 Bàn làm việc Cái 96 0,511
+27|389.8|21 Ghế tựa Cái 96 0,511
+27|414.2|22 Quạt trần Cái 60 0,1 0,085
+27|438.9|23 Quạt thông gió Cái 60 0,04 0,085
+27|463.3|24 Máy hút bụi Cái 60 2 0,004
+27|487.8|25 Máy hút ẩm Cái 60 1,5 0,032
+27|512.3|26 Đèn neon Bộ 36 0,04 0,511
+27|536.8|1Đ7 N tổng số
+27|561.3|1 Chai đựng hoá chất Cái 12 0,447
+27|585.9|2 Micropipet 10ml Cái 12 0,447
+27|610.4|3 Pipet 5ml Cái 12 0,447
+27|634.9|4 Bình định mức 50ml Cái 12 0,447
+27|659.3|5 Bình định mức 100ml Cái 12 0,447
+27|683.8|6 Bình định mức 25ml Cái 12 0,447
+27|708.3|7 Bình định mức 250ml Cái 12 0,447
+27|732.9|8 Đầu cone 5ml Cái 1 0,447
+28|59.7|Đơn Định mức
+28|68.7|Mã Thời hạn Công suất
+28|77.7|Tên dụng cụ vị (ca/chỉ
+28|86.7|hiệu (tháng) (Kw)
+28|95.7|tính tiêu)
+28|120.2|9 Cốc thủy tinh Cái 12 0,447
+28|144.8|10 Đèn D2 Cái 24 0,447
+28|169.3|11 Đèn Tungsten Cái 24 0,447
+28|193.8|12 Cuvet 1cm Cái 12 0,447
+28|218.3|13 Bình nhựa 2 lít Cái 36 0,447
+28|242.7|14 Bình nhựa 5 lít Cái 36 0,447
+28|267.2|15 Chai nhựa 0,5 lít Cái 36 0,447
+28|291.8|16 Áo blu Cái 12 0,256
+28|316.3|17 Găng tay y tế Hộp 0,3 0,006
+28|340.8|18 Khẩu trang y tế Hộp 0,3 0,006
+28|365.3|19 Quạt trần Cái 60 0,1 0,043
+28|389.8|20 Quạt thông gió Cái 60 0,04 0,043
+28|414.2|21 Máy hút bụi Cái 60 2 0,002
+28|438.9|22 Máy hút ẩm Cái 60 1,5 0,016
+28|463.3|23 Đèn neon Bộ 36 0,04 0,256
+28|487.8|24 Tủ đựng tài liệu Cái 96 0,064
+28|512.3|25 Bàn làm việc Cái 96 0,256
+28|536.8|26 Ghế tựa Cái 96 0,256
+28|561.3|1Đ8 P O tổng số
+28|564.8|2 5
+28|585.9|1 Chai đựng hoá chất Cái 12 0,179
+28|610.4|2 Bình tam giác Cái 12 0,179
+28|634.9|3 Micropipet 10ml Cái 12 0,179
+28|659.3|4 Pipet 5ml Cái 12 0,179
+28|683.8|5 Bình định mức 50ml Cái 12 0,179
+28|708.3|6 Bình định mức 100ml Cái 12 0,179
+28|732.9|7 Bình định mức 25ml Cái 12 0,179
+29|59.7|Đơn Định mức
+29|68.7|Mã Thời hạn Công suất
+29|77.7|Tên dụng cụ vị (ca/chỉ
+29|86.7|hiệu (tháng) (Kw)
+29|95.7|tính tiêu)
+29|120.2|8 Đầu cone 5ml Cái 1 0,179
+29|144.8|9 Cốc thủy tinh Cái 12 0,179
+29|169.3|10 Đũa thủy tinh Cái 12 0,179
+29|193.8|11 Bình tia Cái 36 0,179
+29|218.3|12 Đèn Wimax = 200h Cái 24 0,179
+29|242.7|13 Đèn DI max = 500h Cái 24 0,179
+29|267.2|14 Cuvet 1cm Cái 12 0,179
+29|291.8|15 Bình nhựa 2 lít Cái 36 0,179
+29|316.3|16 Bình nhựa 5 lít Cái 36 0,179
+29|340.8|17 Chai nhựa 0,5 lít Cái 36 0,179
+29|365.3|18 Áo blu Cái 12 0,256
+29|389.8|19 Găng tay y tế Hộp 0,3 0,006
+29|414.2|20 Khẩu trang y tế Hộp 0,3 0,006
+29|438.9|21 Quạt trần Cái 60 0,1 0,036
+29|463.3|22 Quạt thông gió Cái 60 0,04 0,036
+29|487.8|23 Máy hút bụi Cái 60 2 0,002
+29|512.3|24 Máy hút ẩm Cái 60 1,5 0,016
+29|536.8|25 Đèn neon Bộ 36 0,04 0,256
+29|561.3|26 Tủ đựng tài liệu Cái 96 0,064
+29|585.9|27 Bàn làm việc Cái 96 0,256
+29|610.4|28 Ghế tựa Cái 96 0,256
+29|634.9|1Đ9 K O tổng số
+29|638.4|2
+29|659.3|1 Chai đựng hoá chất Cái 12 0,179
+29|683.8|2 Đĩa phơi mẫu Cái 12 0,179
+29|708.3|3 Bình tam giác Cái 12 0,179
+29|732.9|4 Micropipet 10ml Cái 12 0,179
+30|59.7|Đơn Định mức
+30|68.7|Mã Thời hạn Công suất
+30|77.7|Tên dụng cụ vị (ca/chỉ
+30|86.7|hiệu (tháng) (Kw)
+30|95.7|tính tiêu)
+30|120.2|5 Pipet 5ml Cái 12 0,179
+30|144.8|6 Bình định mức 100ml Cái 12 0,179
+30|169.3|7 Bình định mức 25ml Cái 12 0,179
+30|193.8|8 Bình định mức 250ml Cái 12 0,179
+30|218.3|9 Đầu cone 5ml Cái 1 0,179
+30|242.7|10 Cốc nhựa Cái 36 0,179
+30|267.2|11 Cốc thủy tinh Cái 12 0,179
+30|291.8|12 Bình tia Cái 36 0,179
+30|316.3|13 Đèn Wimax = 200h Cái 24 0,179
+30|340.8|14 Đèn DI max = 500h Cái 24 0,179
+30|365.3|15 Cuvet 1cm Cái 12 0,179
+30|389.8|16 Bình nhựa 2 lít Cái 36 0,179
+30|414.2|17 Bình nhựa 5 lít Cái 36 0,179
+30|438.9|18 Chai nhựa 0,5 lít Cái 36 0,179
+30|463.3|19 Áo blu Cái 12 0,256
+30|487.8|20 Găng tay y tế Hộp 0,3 0,006
+30|512.3|21 Khẩu trang y tế Hộp 0,3 0,006
+30|536.8|22 Quạt trần Cái 60 0,1 0,043
+30|561.3|23 Quạt thông gió Cái 60 0,04 0,043
+30|585.9|24 Máy hút bụi Cái 60 2 0,002
+30|610.4|25 Máy hút ẩm Cái 60 1,5 0,016
+30|634.9|26 Đèn neon Bộ 36 0,04 0,256
+30|659.3|27 Tủ đựng tài liệu Cái 96 0,064
+30|683.8|28 Bàn làm việc Cái 96 0,256
+30|708.3|29 Ghế tựa Cái 96 0,256
+30|732.9|1Đ10 Vi sinh vật tổng số
+31|59.7|Đơn Định mức
+31|68.7|Mã Thời hạn Công suất
+31|77.7|Tên dụng cụ vị (ca/chỉ
+31|86.7|hiệu (tháng) (Kw)
+31|95.7|tính tiêu)
+31|120.2|1Đ10a Tổng số vi khuẩn
+31|144.8|1 Áo blu Cái 12 0,383
+31|169.3|2 Găng tay y tế Hộp 0,3 0,383
+31|193.8|3 Khẩu trang y tế Hộp 0,3 0,383
+31|218.3|4 Ống efpendof 1ml Cái 1 0,383
+31|242.7|5 Đầu cone 0,2ml Cái 1 0,383
+31|267.2|6 Đầu cone 1ml Cái 1 0,383
+31|291.8|7 Ống đong 100ml Cái 12 0,383
+31|316.3|8 Ống đong 250ml Cái 12 0,383
+31|340.8|9 Ống đong 500ml Cái 12 0,383
+31|365.3|10 Ống đong 1000ml Cái 12 0,383
+31|389.8|11 Cốc thủy tinh 50ml Cái 12 0,383
+31|414.2|12 Cốc thủy tinh 1000ml Cái 12 0,383
+31|438.9|13 Đĩa petri Cái 12 0,383
+31|463.3|14 Bình tam giác 500ml Cái 12 0,383
+31|487.8|15 Micropipet 1ml Cái 12 0,383
+31|512.3|16 Micropipet 0,2ml Cái 12 0,383
+31|536.8|17 Đèn cồn Cái 12 0,383
+31|561.3|18 Quạt trần Cái 60 0,1 0,102
+31|585.9|19 Quạt thông gió Cái 60 0,04 0,102
+31|610.4|20 Máy hút bụi Cái 60 2 0,005
+31|634.9|21 Máy hút ẩm Cái 60 1,5 0,038
+31|659.3|22 Đèn neon Bộ 36 0,04 0,613
+31|683.8|1Đ10b Tổng số nấm men Như 1Đ10a
+31|708.3|1Đ10c Tổng số nấm mốc Như 1Đ10a
+31|732.9|1Đ10d Tổng số xạ khuẩn Như 1Đ10a
+32|54.6|Điều 8. Định mức tiêu hao vật liệu
+32|75.7|1. Điều tra, đánh giá về chất lượng đất, tiềm năng đất đai (không bao gồm
+32|93.7|nội dung điều tra phẫu diện; phân tích mẫu đất)
+32|114.7|Bảng số 07
+32|140.7|Định mức (tính cho tỉnh)
+32|144.0|Đơn vị
+32|153.0|STT Tên vật liệu
+32|162.0|tính
+32|165.2|Nội nghiệp Ngoại nghiệp
+32|189.8|1 USB (32G) Cái 1,0 1,0
+32|214.3|2 Mực in A3 Hộp 0,5
+32|238.8|3 Mực in A4 Hộp 16,4 1,5
+32|263.3|4 Mực in màu A4 Hộp 3,5
+32|287.8|5 Mực in Ploter (06 hộp) Bộ 5,0
+32|312.2|6 Mực phô tô Hộp 3,5
+32|336.8|7 Đầu phun màu A0 Chiếc 1,0
+32|361.3|8 Đầu phun màu A4 Chiếc 1,0
+32|385.8|9 Giấy A3 Gram 1,0
+32|410.3|10 Giấy A4 Gram 121,6 5,0
+32|434.8|11 Giấy in A0 Cuộn 4,0
+32|459.3|12 Thùng tôn đựng tài liệu Cái 7,5
+32|483.9|13 Sổ công tác Quyển 29,9 29,9
+32|508.3|14 Ổ cứng gắn ngoài (2TB) Cái 1,5
+32|531.2|Cơ cấu định mức vật liệu tại bảng trên theo các nội dung công việc:
+32|578.3|Cơ cấu (%)
+32|599.5|STT Nội dung công việc
+32|602.8|Nội Ngoại
+32|620.8|nghiệp nghiệp
+32|645.3|Tổng số 100,00 100,00
+32|669.9|Bước 1: Thu thập thông tin, tài liệu, số liệu, bản đồ và khảo sát
+32|678.9|1 7,12 69,53
+32|687.9|sơ bộ tại thực địa
+32|712.4|2 Bước 2: Lập kế hoạch và điều tra, lấy mẫu đất tại thực địa 18,55 30,47
+32|736.8|3 Bước 3: Tổng hợp, xử lý thông tin nội nghiệp và ngoại nghiệp 12,00
+33|59.7|4 Bước 4: Xây dựng bản đồ chất lượng đất, tiềm năng đất đai 16,80
+33|84.2|Bước 5: Phân tích đánh giá thực trạng chất lượng đất, tiềm
+33|93.2|5 23,54
+33|102.2|năng đất đai, đề xuất các giải pháp bảo vệ, cải tạo đất
+33|126.8|Bước 6: Xây dựng báo cáo kết quả điều tra, đánh giá chất
+33|135.8|6 21,99
+33|144.8|lượng đất, tiềm năng đất đai
+33|167.7|2. Điều tra phẫu diện đất
+33|188.7|Bảng số 08
+33|214.8|Định mức (tính cho 01 phẫu diện)
+33|239.3|Đơn Trường hợp đào phẫu Trường hợp khoan
+33|257.3|STT Danh mục vật liệu vị diện phẫu diện
+33|275.3|tính
+33|281.8|Thăm Thăm
+33|290.8|Chính Phụ Chính Phụ
+33|299.8|dò dò
+33|324.2|1 Hộp tiêu bản Hộp 0,64 0,64 0,64 0,64
+33|348.8|2 Túi PE (zipper) Cái 1,92 1,28 1,92 1,28
+33|373.3|3 Túi Zipper bạc Cái 1,92 1,28 1,92 1,28
+33|396.2|3. Phân tích mẫu đất
+33|417.2|Bảng số 09
+33|464.3|Định mức
+33|473.3|Đơn vị
+33|482.3|Mã hiệu Tên vật liệu (tính cho 01
+33|491.3|tính
+33|500.3|chỉ tiêu)
+33|524.8|1Đ1 Dung trọng
+33|549.3|1 Bao đựng mẫu Cái 0,639
+33|573.9|2 Nước rửa dụng cụ Lít 0,192
+33|598.3|3 Khăn lau 30 x 30 Cái 0,006
+33|622.9|1Đ2 Tỷ trọng và độ xốp Như 1Đ1
+33|647.3|1Đ3 pH
+33|650.9|KCl
+33|671.8|1 KCl Gram 2,556
+33|696.3|2 Bao đựng mẫu Cái 0,639
+33|720.9|3 Nước rửa dụng cụ Lít 0,192
+33|745.4|4 Khăn lau 30 x 30 Cái 0,006
+34|59.7|Định mức
+34|68.7|Đơn vị
+34|77.7|Mã hiệu Tên vật liệu (tính cho 01
+34|86.7|tính
+34|95.7|chỉ tiêu)
+34|120.2|1Đ4 Chất hữu cơ tổng số
+34|144.8|1 K Cr O Gram 8,308
+34|148.9|2 2 7
+34|169.3|2 H SO ml 7,988
+34|173.4|2 4
+34|193.8|3 FeSO (NH )2SO .H O Gram 15,656
+34|197.8|4 4 4 2
+34|218.3|4 C H N .H O Gram 0,256
+34|222.3|12 7 2 2
+34|242.7|5 H PO ml 15,976
+34|246.8|3 4
+34|267.2|6 Diphenylamin Gram 0,639
+34|291.8|7 Cồn ml 6,390
+34|316.3|8 Bao đựng mẫu Cái 0,639
+34|340.8|9 Giấy lọc băng xanh Hộp 0,064
+34|365.3|10 Khăn lau 30 x 30 Cái 0,006
+34|389.8|1Đ5 Thành phần cơ giới
+34|414.2|1Đ5a Cát, cát mịn
+34|438.9|1 (NaPO ) Gram 0,320
+34|442.9|3 6
+34|463.3|2 Na CO Gram 0,320
+34|467.4|2 3
+34|487.8|3 Bao đựng mẫu Cái 0,639
+34|512.3|4 Nước rửa dụng cụ Lít 0,192
+34|536.8|5 Khăn lau 30 x 30 Cái 0,006
+34|561.3|1Đ5b Limon Như 1Đ5a
+34|585.9|1Đ5c Sét Như 1Đ5a
+34|610.4|1Đ6 CEC
+34|634.9|1 CH COOH Gram 6,167
+34|638.9|3
+34|659.3|7 NH OH Gram 12,142
+34|663.4|4
+34|683.8|3 Etanol ml 15,976
+34|708.3|4 KCl Gram 7,988
+34|732.9|5 HCl ml 7,988
+35|59.7|Định mức
+35|68.7|Đơn vị
+35|77.7|Mã hiệu Tên vật liệu (tính cho 01
+35|86.7|tính
+35|95.7|chỉ tiêu)
+35|120.2|6 H BO Gram 3,195
+35|124.3|3 3
+35|144.8|7 NaOH Gram 3,195
+35|169.3|8 H SO tiêu chuẩn ml 7,988
+35|173.4|2 4
+35|193.8|9 Bromocresol xanh Gram 0,128
+35|218.3|10 Metyl đỏ Gram 0,128
+35|242.7|11 Cồn ml 6,390
+35|267.2|12 Màng lọc Cái 0,320
+35|291.8|13 Khăn lau 30 x 30 Cái 0,006
+35|316.3|1Đ7 N tổng số
+35|340.8|1 NaOH Gram 1,278
+35|365.3|2 H BO ml 0,128
+35|369.3|3 3
+35|389.8|3 K S O Gram 0,320
+35|393.8|2 2 8
+35|414.2|4 KNO Gram 0,383
+35|418.3|3
+35|438.9|5 Glyxin Gram 0,320
+35|463.3|6 NaC H NaO ml 0,320
+35|467.4|7 5 3
+35|487.8|7 K SO Gram 1,278
+35|491.9|2 4
+35|512.3|8 HCl ml 0,639
+35|536.8|9 H SO ml 6,390
+35|540.8|2 4
+35|561.3|10 Hợp kim Devarda Gram 0,128
+35|585.9|11 Cồn ml 6,390
+35|610.4|12 Giấy lọc Hộp 0,032
+35|634.9|13 Giấy lau Hộp 0,006
+35|659.3|14 Sổ công tác Cuốn 0,003
+35|683.8|1Đ8 P O tổng số
+35|687.4|2 5
+35|708.3|1 H SO ml 0,511
+35|712.4|2 4
+35|732.9|2 Phenolphtalein Gram 0,128
+36|59.7|Định mức
+36|68.7|Đơn vị
+36|77.7|Mã hiệu Tên vật liệu (tính cho 01
+36|86.7|tính
+36|95.7|chỉ tiêu)
+36|120.2|3 K S O Gram 0,128
+36|124.3|2 2 8
+36|144.8|4 (NH ) Mo O .4H O Gram 0,383
+36|148.9|4 6 7 24 2
+36|169.3|5 NaOH Gram 0,320
+36|193.8|6 Kali antimontatrat Gram 0,256
+36|218.3|7 Axit Ascorbic Gram 0,192
+36|242.7|8 Dung dịch chuẩn P-PO ml 0,320
+36|246.8|4
+36|267.2|9 Cồn ml 6,390
+36|291.8|10 Giấy lọc băng xanh Hộp 0,032
+36|316.3|11 Khăn lau 30 x 30 Hộp 0,006
+36|340.8|12 Sổ công tác Cuốn 0,003
+36|365.3|1Đ9 K O tổng số
+36|368.9|2
+36|389.8|1 HF ml 0,511
+36|414.2|2 HClO4 ml 0,256
+36|438.9|3 HCl ml 0,256
+36|463.3|4 Dung dịch chuẩn K ml 6,390
+36|487.8|5 CsCl Gram 0,256
+36|512.3|6 Al(NO ) Gram 0,320
+36|516.4|3 3
+36|536.8|7 Cồn ml 6,390
+36|561.3|8 Giấy lọc băng xanh Hộp 0,032
+36|585.9|9 Khăn lau 30 x 30 Hộp 0,006
+36|610.4|10 Sổ công tác Cuốn 0,003
+36|634.9|1Đ10 Vi sinh vật tổng số
+36|659.3|1Đ10a Tổng số vi khuẩn
+36|683.8|1 Môi trường PCA Gram 5,751
+36|708.3|2 Nước cất Lít 0,639
+36|732.9|3 Cồn Lít 0,064
+37|59.7|Định mức
+37|68.7|Đơn vị
+37|77.7|Mã hiệu Tên vật liệu (tính cho 01
+37|86.7|tính
+37|95.7|chỉ tiêu)
+37|120.2|4 Bông không thấm nước Gram 12,781
+37|144.8|1Đ10b Tổng số nấm men
+37|169.3|1 Môi trường DRBC Gram 5,112
+37|193.8|2 Sodium clorua Gram 1,086
+37|218.3|3 Nước cất Lít 0,639
+37|242.7|4 Cồn Lít 0,064
+37|267.2|5 Bông không thấm nước Gram 12,781
+37|291.8|6 Giấy đo pH Hộp 0,003
+37|316.3|1Đ10c Tổng số nấm mốc
+37|340.8|1 Môi trường DRBC Gram 5,112
+37|365.3|2 Sodium clorua Gram 1,086
+37|389.8|3 Nước cất Lít 0,639
+37|414.2|4 Cồn Lít 0,064
+37|438.9|5 Bông không thấm nước Gram 12,781
+37|463.3|6 Giấy đo pH Hộp 0,003
+37|487.8|1Đ10d Tổng số xạ khuẩn
+37|512.3|1 Tinh bột tan Gram 6,390
+37|536.8|2 K2HPO4 Gram 0,160
+37|561.3|3 Magie sunphat Gram 0,160
+37|585.9|4 KNO3 Gram 0,320
+37|610.4|5 Sodium clorua Gram 1,246
+37|634.9|6 Sắt sunphat Gram 0,003
+37|659.3|7 Thạch bột Gram 4,793
+37|683.8|8 Nước cất Lít 0,639
+37|708.3|9 NaOH Gram 0,639
+37|732.9|10 Cồn Lít 0,064
+38|59.7|Định mức
+38|68.7|Đơn vị
+38|77.7|Mã hiệu Tên vật liệu (tính cho 01
+38|86.7|tính
+38|95.7|chỉ tiêu)
+38|120.2|11 Bông không thấm nước Gram 12,781
+38|144.8|12 Giấy đo pH Hộp 0,003
+38|169.3|13 Giấy lọc băng xanh Hộp 0,013
+38|192.2|Điều 9. Định mức tiêu hao năng lượng
+38|213.2|1. Điều tra, đánh giá về chất lượng đất, tiềm năng đất đai (không gồm nội
+38|231.2|dung phân tích mẫu đất)
+38|252.2|Bảng số 10
+38|299.3|Đơn Định mức (tính cho tỉnh)
+38|317.3|STT Danh mục năng lượng vị
+38|329.5|Nội nghiệp Ngoại nghiệp
+38|335.3|tính
+38|359.8|1 Điện năng tiêu hao sử dụng dụng cụ lao động Kwh 15.657
+38|384.2|2 Điện năng tiêu hao sử dụng máy móc thiết bị Kwh 14.657
+38|407.2|Cơ cấu định mức tiêu hao năng lượng tại bảng trên theo các nội dung
+38|425.2|công việc:
+38|472.3|Cơ cấu (%)
+38|493.6|STT Nội dung công việc
+38|496.8|Nội Ngoại
+38|514.8|nghiệp nghiệp
+38|539.3|Tổng số 100% 0%
+38|563.8|Bước 1: Thu thập thông tin, tài liệu, số liệu, bản đồ và khảo
+38|572.8|1 12,12
+38|581.8|sát sơ bộ tại thực địa
+38|606.3|2 Bước 2: Lập kế hoạch và điều tra, lấy mẫu đất tại thực địa 18,55
+38|630.9|Bước 3: Tổng hợp, xử lý thông tin nội nghiệp và ngoại
+38|639.9|3 17,00
+38|648.9|nghiệp
+38|673.4|4 Bước 4: Xây dựng bản đồ chất lượng đất, tiềm năng đất đai 36,80
+38|699.3|Bước 5: Phân tích đánh giá thực trạng chất lượng đất, tiềm
+38|708.3|13,54
+38|717.3|5 năng đất đai, đề xuất các giải pháp bảo vệ, cải tạo đất
+38|743.3|6 Bước 6: Xây dựng báo cáo kết quả điều tra, đánh giá chất 1,99
+39|59.7|Cơ cấu (%)
+39|81.0|STT Nội dung công việc
+39|84.2|Nội Ngoại
+39|102.2|nghiệp nghiệp
+39|123.8|lượng đất, tiềm năng đất đai
+39|146.7|2. Phân tích mẫu đất
+39|167.7|Bảng số 11
+39|193.8|Đơn vị Định mức
+39|204.2|STT Danh mục năng lượng
+39|213.2|tính (tính cho 01 chỉ tiêu)
+39|239.3|Điện năng dùng cho dụng cụ phân tích
+39|248.3|1
+39|257.3|mẫu đất
+39|281.8|1.1 Dung trọng Kwh 0,224
+39|306.2|1.2 Tỷ trọng và độ xốp Kwh 0,224
+39|330.8|1.3 pH Kwh 0,370
+39|334.9|KCl
+39|355.3|1.4 Chất hữu cơ tổng số Kwh 0,369
+39|379.8|1.5 Thành phần cơ giới
+39|404.3|1.5a Cát, cát mịn Kwh 0,302
+39|428.8|1.5b Limon Kwh 0,302
+39|453.3|1.5c Sét Kwh 0,302
+39|477.9|1.6 CEC Kwh 0,739
+39|502.3|1.7 N tổng số Kwh 0,369
+39|526.8|1.8 P O tổng số Kwh 0,369
+39|530.9|2 5
+39|551.3|1.9 K O tổng số Kwh 0,369
+39|555.4|2
+39|575.8|1.10 Vi sinh vật tổng số
+39|600.3|1.10a Tổng số vi khuẩn Kwh 0,334
+39|624.9|1.10b Tổng số nấm men Kwh 0,334
+39|649.4|1.10c Tổng số nấm mốc Kwh 0,334
+39|673.9|1.10d Tổng số xạ khuẩn Kwh 0,334
+39|698.3|Điện năng dùng cho thiết bị phân tích
+39|707.3|2
+39|716.3|mẫu đất
+39|740.8|2.1 Dung trọng Kwh 1,764
+40|59.7|Đơn vị Định mức
+40|70.3|STT Danh mục năng lượng
+40|79.3|tính (tính cho 01 chỉ tiêu)
+40|105.2|2.2 Tỷ trọng Kwh 1,764
+40|129.8|2.3 pH Kwh 10,410
+40|133.9|KCl
+40|154.3|2.4 Chất hữu cơ tổng số Kwh 6,927
+40|178.8|2.5 Thành phần cơ giới
+40|203.3|2.5a Cát, cát mịn Kwh 5,093
+40|227.7|2.5b Limon Kwh 5,093
+40|252.2|2.5c Sét Kwh 5,093
+40|276.8|2.6 CEC Kwh 21,242
+40|301.3|2.7 N tổng số Kwh 6,704
+40|325.8|2.8 P O5 tổng số Kwh 6,704
+40|329.9|2
+40|350.3|2.9 K O tổng số Kwh 8,103
+40|354.3|2
+40|374.8|1.10 Vi sinh vật tổng số
+40|399.2|1.10a Tổng số vi khuẩn Kwh 4,167
+40|423.8|1.10b Tổng số nấm men Kwh 4,167
+40|448.3|1.10c Tổng số nấm mốc Kwh 4,167
+40|472.8|1.10d Tổng số xạ khuẩn Kwh 4,167
+40|495.7|Điều 10. Định mức tiêu hao nhiên liệu
+40|516.7|1. Điều tra, đánh giá về chất lượng đất, tiềm năng đất đai (không gồm nội
+40|534.7|dung điều tra phẫu diện đất)
+40|555.7|Bảng số 12
+40|581.8|Định mức
+40|594.0|Đơn vị
+40|599.8|(tính cho tỉnh)
+40|603.0|STT Danh mục nhiên liệu
+40|612.1|tính
+40|624.3|Nội nghiệp Ngoại nghiệp
+40|648.9|Xăng xe Lít 6.179
+40|671.8|Cơ cấu định mức tiêu hao nhiên liệu tại bảng trên theo các nội dung công
+40|689.8|việc:
+41|59.7|Cơ cấu (%)
+41|72.0|STT Nội dung công việc
+41|84.2|Nội nghiệp Ngoại nghiệp
+41|108.8|Tổng số 0 100,00
+41|133.3|Thu thập thông tin, tài liệu, số liệu, bản đồ và khảo sát
+41|142.3|1 100,00
+41|151.3|sơ bộ tại thực địa
+41|174.2|2. Điều tra phẫu diện đất
+41|195.2|Bảng số 13
+41|242.3|Đơn vị Định mức
+41|252.8|STT Danh mục nhiên liệu
+41|261.8|tính (tính cho 01 phẫu diện)
+41|287.8|1 Xăng xe điều tra phẫu diện đất Lít 5
+41|331.6|Điều 11. Định mức sử dụng máy móc, thiết bị
+41|352.6|1. Điều tra, đánh giá về chất lượng đất, tiềm năng đất đai (không bao gồm
+41|370.6|điều tra phẫu diện đất; phân tích mẫu đất)
+41|391.6|Bảng số 14
+41|417.8|Định mức
+41|431.5|Đơn Công Thời hạn
+41|438.9|(ca /tỉnh)
+41|449.5|STT Tên thiết bị vị suất sử dụng
+41|463.3|Nội Ngoại
+41|467.5|tính (Kw) (tháng)
+41|481.3|nghiệp nghiệp
+41|505.8|1 Máy vi tính Bộ 0,035 60 5.806
+41|530.3|2 Máy tính xách tay Cái 0,035 60 265
+41|554.8|3 Máy scan A4 Cái 0,4 60 10
+41|579.3|4 Máy in A3 Cái 0,5 60 5,0
+41|603.9|5 Máy in màu A4 Cái 0,35 60 20
+41|628.4|6 Máy in A4 Cái 0,35 60 15
+41|652.9|7 Máy in Plotter Cái 0,4 60 20
+41|677.3|8 Máy chiếu Projector Cái 0,5 60 7,5
+41|701.8|9 Máy phô tô Cái 1,5 96 119
+41|726.3|10 Máy điều hòa nhiệt độ Bộ 2,2 96 588
+41|750.9|11 Bộ máy tính cấu hình cao Bộ 0,035 60 545
+42|59.7|12 Máy định vị GPS cầm tay Cái 60 51
+42|84.2|13 Máy tính bảng Cái 0,035 60 51
+42|107.2|Cơ cấu định mức sử dụng máy móc, thiết bị tại bảng trên theo các nội dung
+42|125.2|công việc:
+42|151.3|Cơ cấu (%)
+42|163.5|STT Nội dung công việc
+42|175.8|Nội nghiệp Ngoại nghiệp
+42|200.3|Tổng số 100,00 100,00
+42|224.7|Bước 1: Thu thập thông tin, tài liệu, số liệu, bản đồ
+42|233.7|1 9,12 69,53
+42|242.7|và khảo sát sơ bộ tại thực địa
+42|267.2|Bước 2: Lập kế hoạch và điều tra, lấy mẫu đất tại
+42|276.2|2 14,55 30,47
+42|285.2|thực địa
+42|309.8|Bước 3: Tổng hợp, xử lý thông tin nội nghiệp và
+42|318.8|3 17,00
+42|327.8|ngoại nghiệp
+42|352.3|Bước 4: Xây dựng bản đồ chất lượng đất, tiềm năng
+42|361.3|4 43,80
+42|370.3|đất đai
+42|394.8|Bước 5: Phân tích đánh giá thực trạng chất lượng
+42|412.8|5 đất, tiềm năng đất đai, đề xuất các giải pháp bảo vệ, 13,54
+42|430.8|cải tạo đất
+42|455.3|Bước 6: Xây dựng báo cáo kết quả điều tra, đánh giá
+42|464.3|6 1,99
+42|473.3|chất lượng đất, tiềm năng đất đai
+43|54.6|2. Điều tra phẫu diện đất
+43|96.7|Bảng số 15
+43|122.7|Định mức
+43|143.7|(ca/phẫu diện)
+43|157.8|Đơn Thời Công
+43|166.8|Danh mục máy Trường hợp đào phẫu Trường hợp khoan
+43|175.8|STT vị hạn suất
+43|184.8|móc, thiết bị diện phẫu diện
+43|193.8|tính (tháng) (Kw)
+43|210.8|Thăm Thăm
+43|219.8|Chính Phụ Chính Phụ
+43|228.8|dò dò
+43|253.3|1 Máy tính bảng Cái 60 0,035 0,64 0,32 0,32 0,32 0,16 0,16
+43|277.8|Máy tính xách
+43|286.8|2 Cái 60 0,035 0,26 0,13 0,13 0,13 0,06 0,06
+43|295.8|tay
+43|320.3|Máy định vị
+43|329.3|3 Cái 60 0,64 0,32 0,32 0,32 0,16 0,16
+43|338.3|GPS cầm tay
+43|362.8|Máy đo độ ẩm
+43|380.8|4 đất và pH cầm Cái 60 0,04 0,04 0,04 0,04 0,04 0,04
+43|398.8|tay ngoài đồng
+43|423.2|Ô tô bán tải
+43|432.3|5 Cái 180 0,48 0,24 0,24 0,24 0,12 0,12
+43|441.3|(0,95 tấn)
+43|464.3|3. Phân tích mẫu đất
+43|485.3|Bảng số 16
+43|511.3|Đơn Thời hạn Công
+43|520.3|Mã Định mức
+43|529.3|Tên thiết bị vị sử dụng suất
+43|538.3|hiệu (ca/chỉ tiêu)
+43|547.3|tính (tháng) (Kw)
+43|571.8|1Đ1 Dung trọng
+43|596.3|1 Tủ sấy Cái 120 0,3 0,153
+43|620.8|2 Bình hút ẩm Cái 120 0,1 0,153
+43|645.3|3 Cân phân tích mẫu Cái 96 0,6 0,153
+43|669.9|4 Máy điều hòa nhiệt độ Cái 96 2,2 0,026
+43|694.4|1Đ2 Tỷ trọng và độ xốp Như 1Đ1
+43|718.9|1Đ3 pH
+43|722.4|KCl
+43|743.3|1 Tủ sấy Cái 120 0,3 0,256
+44|59.7|Đơn Thời hạn Công
+44|68.7|Mã Định mức
+44|77.7|Tên thiết bị vị sử dụng suất
+44|86.7|hiệu (ca/chỉ tiêu)
+44|95.7|tính (tháng) (Kw)
+44|120.2|2 Thiết bị phá mẫu Bộ 120 2,3 0,256
+44|144.8|3 Thiết bị lọc nước siêu sạch Bộ 120 0,17 0,256
+44|169.3|4 Máy khuấy từ Cái 120 1,1 0,256
+44|193.8|5 pH metter (thiết bị đo pH) Bộ 120 0,6 0,256
+44|218.3|6 Máy điều hòa nhiệt độ Cái 96 2,2 0,045
+44|242.7|1Đ4 Chất hữu cơ tổng số
+44|267.2|1 Tủ sấy Cái 120 0,3 0,128
+44|291.8|2 Tủ bảo quản mẫu Cái 120 0,16 0,179
+44|316.3|3 Tủ lưu hóa chất Cái 96 0,16 0,179
+44|340.8|4 Thiết bị phá mẫu Bộ 120 2,3 0,217
+44|365.3|5 Cân phân tích mẫu Cái 96 0,06 0,179
+44|389.8|6 Máy quang phổ UV-VIS Bộ 120 0,55 0,064
+44|414.2|7 Máy điều hòa nhiệt độ Cái 96 2,2 0,043
+44|438.9|1Đ5 Thành phần cơ giới
+44|463.3|1Đ5a Cát, cát mịn
+44|487.8|1 Tủ sấy Cái 120 0,3 0,204
+44|512.3|2 Cân phân tích mẫu Cái 96 0,6 0,204
+44|536.8|3 Bình hút ẩm Cái 120 1,1 0,204
+44|561.3|4 Bộ rây mẫu tiêu chuẩn Bộ 120 0,6 0,204
+44|585.9|5 Máy điều hòa nhiệt độ Cái 96 2,2 0,032
+44|610.4|1Đ5b Limon Như 1Đ5a
+44|634.9|1Đ5c Sét Như 1Đ5a
+44|659.3|1Đ6 CEC
+44|683.8|1 Tủ sấy Cái 120 0,3 0,511
+44|708.3|2 Thiết bị phá mẫu Bộ 120 2,3 0,511
+44|732.9|3 Thiết bị lọc nước siêu sạch Bộ 120 0,18 0,511
+45|59.7|Đơn Thời hạn Công
+45|68.7|Mã Định mức
+45|77.7|Tên thiết bị vị sử dụng suất
+45|86.7|hiệu (ca/chỉ tiêu)
+45|95.7|tính (tháng) (Kw)
+45|120.2|4 Thiết bị chưng cất Bộ 120 1,2 0,511
+45|144.8|5 Cân phân tích mẫu Cái 96 0,6 0,511
+45|169.3|6 Máy điều hòa nhiệt độ Cái 96 2,2 0,083
+45|193.8|1Đ7 N tổng số
+45|218.3|1 Tủ sấy Cái 120 0,3 0,128
+45|242.7|2 Tủ bảo quản mẫu Cái 96 0,16 0,179
+45|267.2|3 Tủ lưu hóa chất Cái 96 0,16 0,179
+45|291.8|4 Tủ lạnh lưu chất chuẩn Cái 96 0,16 0,128
+45|316.3|5 Thiết bị phá mẫu Bộ 120 2,3 0,217
+45|340.8|6 Máy cất Nitơ Bộ 120 0,2 0,256
+45|365.3|7 Cân phân tích mẫu Cái 96 0,06 0,179
+45|389.8|8 Thiết bị cất nước 2 lần Bộ 120 0,18 0,128
+45|414.2|9 Máy điều hòa nhiệt độ Cái 96 2,2 0,043
+45|438.9|1Đ8 P O tổng số Như 1Đ7
+45|442.4|2 5
+45|463.3|1Đ9 K O tổng số
+45|466.9|2
+45|487.8|1 Tủ sấy Cái 120 0,3 0,128
+45|512.3|2 Thiết bị phá mẫu Bộ 120 2,3 0,217
+45|536.8|3 Tủ bảo quản mẫu Cái 96 0,16 0,179
+45|561.3|4 Tủ lưu hóa chất Cái 96 0,16 0,179
+45|585.9|5 Cân phân tích mẫu Cái 96 0,06 0,179
+45|610.4|6 Máy quang phổ AAS Bộ 120 3 0,064
+45|634.9|7 Thiết bị cất nước 2 lần Bộ 120 0,18 0,128
+45|659.3|8 Máy điều hòa nhiệt độ Cái 96 2,2 0,043
+45|683.8|1Đ10 Vi sinh vật tổng số
+45|708.3|1Đ10a Tổng số vi khuẩn
+45|732.9|1 Tủ sấy Cái 120 0,3 0,200
+46|59.7|Đơn Thời hạn Công
+46|68.7|Mã Định mức
+46|77.7|Tên thiết bị vị sử dụng suất
+46|86.7|hiệu (ca/chỉ tiêu)
+46|95.7|tính (tháng) (Kw)
+46|120.2|2 Tủ ấm Cái 120 0,8 0,250
+46|144.8|3 Cân phân tích mẫu Cái 96 0,06 0,280
+46|169.3|4 Nồi cách thủy Cái 120 2,8 0,200
+46|193.8|5 pH metter (thiết bị đo pH) Cái 120 0,6 0,400
+46|218.3|6 Tủ bảo quản mẫu Cái 96 0,16 0,280
+46|242.7|7 Tủ lưu hóa chất Cái 96 0,16 0,280
+46|267.2|8 Máy điều hòa nhiệt độ Cái 96 2,2 0,067
+46|291.8|9 Thiết bị cất nước 2 lần Cái 120 0,18 0,200
+46|316.3|10 Máy điều hòa nhiệt độ Cái 96 2,2 0,067
+46|340.8|11 Thiết bị đếm khuẩn lạc Cái 120 0,02 0,100
+46|365.3|1Đ10b Tổng số nấm men Như 1Đ10a
+46|389.8|1Đ10c Tổng số nấm mốc Như 1Đ10a
+46|414.2|1Đ10d Tổng số xạ khuẩn Như 1Đ10a
+46|458.3|Mục 2. ĐIỀU TRA, ĐÁNH GIÁ THOÁI HÓA ĐẤT
+46|479.3|Điều 12. Định mức lao động
+46|500.3|1. Điều tra, đánh giá thoái hóa đất (không bao gồm điều tra các loại hình
+46|518.3|thoái hóa đất)
+46|539.3|Bảng số 17
+46|565.3|Định mức
+46|586.3|Định (công nhóm /tỉnh)
+46|597.0|STT Nội dung công việc
+46|606.0|biên
+46|610.9|Nội Ngoại
+46|628.9|nghiệp nghiệp
+46|653.3|Bước 1: Thu thập thông tin, tài liệu, số liệu, bản
+46|662.3|I
+46|671.3|đồ và khảo sát sơ bộ ngoài thực địa
+46|695.8|Thu thập thông tin, tài liệu, số liệu, bản đồ phục
+46|704.8|1
+46|713.8|vụ điều tra, đánh giá thoái hoá đất
+46|738.3|Thu thập các thông tin, tài liệu, số liệu, bản đồ về
+46|745.8|1.1 Nhóm 31 41
+46|756.3|kết quả điều tra, đánh giá chất lượng đất, tiềm
+47|59.7|Định mức
+47|80.7|Định (công nhóm /tỉnh)
+47|91.5|STT Nội dung công việc
+47|100.5|biên
+47|105.2|Nội Ngoại
+47|123.2|nghiệp nghiệp
+47|144.8|năng đất đai; kết quả quan trắc chất lượng đất, 3ĐCV3
+47|162.8|thoái hóa đất, ô nhiễm đất đã thực hiện trên địa
+47|180.8|bàn
+47|205.3|Thu thập nhóm các thông tin, tài liệu, số liệu, bản
+47|223.3|đồ về điều kiện tự nhiên, tài nguyên thiên nhiên;
+47|232.3|1.2
+47|241.3|kinh tế - xã hội và tình hình quản lý, sử dụng đất
+47|259.3|có liên quan đến thoái hóa đất
+47|283.8|Nhóm thông tin, tài liệu, số liệu, bản đồ về điều
+47|292.8|Nhóm
+47|301.8|1.2.1 kiện tự nhiên (địa hình, khí hậu, chế độ nước), tài 34 64
+47|310.8|3ĐCV3
+47|319.8|nguyên thiên nhiên
+47|344.3|Nhóm thông tin, tài liệu, số liệu về tình hình phát
+47|353.3|Nhóm
+47|362.3|1.2.2 triển kinh tế - xã hội; chiến lược, quy hoạch, kế 34 64
+47|371.3|3ĐCV3
+47|380.3|hoạch phát triển kinh tế - xã hội
+47|404.8|Nhóm thông tin, tài liệu, số liệu về hiện trạng sử
+47|422.8|dụng đất, biến động sử dụng đất và tình hình quản
+47|440.8|lý, sử dụng đất; tình hình chuyển đổi cơ cấu sử
+47|449.8|Nhóm
+47|458.8|1.2.3 dụng đất, các mô hình sử dụng đất nông nghiệp, 159 241
+47|467.8|3ĐCV3
+47|476.8|diễn biến năng suất, sản lượng, sản phẩm chính,
+47|494.8|phụ và kỹ thuật canh tác sử dụng đất theo từng loại
+47|512.8|hình sử dụng đất nông nghiệp
+47|537.3|2 Khảo sát sơ bộ tại thực địa
+47|561.9|Nhóm
+47|570.9|2.1 Khảo sát sơ bộ xác định hướng tuyến điều tra 8 31
+47|579.9|3ĐCV3
+47|604.3|Khảo sát sơ bộ các tuyến điều tra để xác định các
+47|622.4|khu vực có loại hình thoái hóa đặc trưng xuất hiện Nhóm
+47|631.4|2.2 20 37
+47|640.4|trên địa bàn theo kết quả điều tra, đánh giá thoái 3ĐCV3
+47|658.4|hóa đất đã có trên địa bàn
+47|682.9|Nhóm
+47|691.9|2.3 Xây dựng báo cáo kết quả khảo sát sơ bộ 8
+47|700.9|3ĐCV3
+47|725.3|Đánh giá, lựa chọn các thông tin, tài liệu, số
+47|734.3|3
+47|743.3|liệu, bản đồ đã thu thập
+48|59.7|Định mức
+48|80.7|Định (công nhóm /tỉnh)
+48|91.5|STT Nội dung công việc
+48|100.5|biên
+48|105.2|Nội Ngoại
+48|123.2|nghiệp nghiệp
+48|147.8|Tổng hợp, phân tích, đánh giá tính chính xác,
+48|156.8|Nhóm
+48|165.8|3.1 khách quan, thời sự của thông tin, tài liệu, số liệu, 45
+48|174.8|4ĐCV3
+48|183.8|bản đồ đã thu thập
+48|208.3|Lựa chọn những thông tin, tài liệu, số liệu, bản đồ Nhóm
+48|217.3|3.2 41
+48|226.3|có thể sử dụng 4ĐCV3
+48|250.8|Xây dựng báo cáo kết quả thu thập thông tin, tài Nhóm
+48|259.8|3.3 18
+48|268.8|liệu, số liệu, bản đồ 2ĐCV3
+48|293.3|II Bước 2: Lập kế hoạch và điều tra thực địa
+48|317.8|1 Xác định nội dung và kế hoạch điều tra thực địa
+48|342.2|1.1 Chuẩn bị bản đồ điều tra thực địa
+48|366.8|Biên tập, chuẩn hóa các yếu tố kế thừa từ bản đồ Nhóm
+48|375.8|1.1.1 15
+48|384.8|hiện trạng sử dụng đất 4ĐCV3
+48|409.3|Tạo lập lớp thông tin khoanh đất điều tra, lớp
+48|418.3|Nhóm
+48|427.3|1.1.2 thông tin điểm điều tra các loại hình thoái hóa và 18
+48|436.3|2ĐCV3
+48|445.3|các trường thông tin dữ liệu thuộc tính
+48|469.8|Nhóm
+48|478.8|1.1.3 Xác định số lượng khoanh đất, điểm điều tra 25
+48|487.8|3ĐCV3
+48|512.3|Xây dựng lớp thông tin khoanh đất điều tra:
+48|530.3|chuyển đổi, rà soát, chuẩn hóa và nhập thông tin
+48|548.3|thuộc tính về thổ nhưỡng, địa hình (độ dốc hoặc
+48|557.3|Nhóm
+48|566.3|1.1.4 địa hình tương đối), độ dày tầng đất vào lớp thông 80
+48|575.3|2ĐCV3
+48|584.3|tin đã tạo lập từ các thông tin, tài liệu, số liệu thu
+48|602.3|thập; xác định ranh giới khoanh đất và số thứ tự
+48|620.3|khoanh đất
+48|644.8|Xây dựng lớp thông tin điểm điều tra thoái hóa: vị
+48|662.8|trí điểm điều tra thoái hóa; xây dựng sơ đồ mạng
+48|680.8|lưới điểm điều tra thoái hóa (vị trí điểm điều tra Nhóm
+48|689.8|1.1.5 64
+48|698.8|thoái hóa đất trùng với vị trí điểm điều tra phẫu 4ĐCV3
+48|716.8|diện đất trong cùng khoanh đất) và nhập thông tin
+48|734.8|thuộc tính vào lớp thông tin đã tạo lập
+49|59.7|Định mức
+49|80.7|Định (công nhóm /tỉnh)
+49|91.5|STT Nội dung công việc
+49|100.5|biên
+49|105.2|Nội Ngoại
+49|123.2|nghiệp nghiệp
+49|147.8|Xác định nội dung điều tra khoanh đất theo các Nhóm
+49|156.8|1.1.6 64
+49|165.8|tuyến điều tra thực địa 4ĐCV3
+49|190.3|Cập nhật thông tin thuộc tính của lớp điểm điều tra
+49|208.3|các loại hình thoái hóa và kết quả điều tra, đánh Nhóm
+49|217.3|1.1.7 31
+49|226.3|giá thoái hóa đất kỳ trước (nếu có) vào lớp thông 4ĐCV3
+49|244.3|tin khoanh đất điều tra
+49|268.8|Nhóm
+49|277.8|1.1.8 Biên tập và in bản đồ điều tra thực địa 26
+49|286.8|3ĐCV3
+49|311.3|Thống kê số lượng khoanh đất và đặc trưng của
+49|320.3|Nhóm
+49|329.3|1.2 khoanh đất điều tra; tạo lập bảng dữ liệu phục vụ 43
+49|338.3|2ĐCV3
+49|347.3|nhập thông tin kết quả điều tra thực địa
+49|371.8|Chuẩn bị bản mô tả kết quả điều tra các loại hình Nhóm
+49|380.8|1.3 15
+49|389.8|thoái hóa 2ĐCV3
+49|414.2|Nhóm
+49|423.2|1.4 Xây dựng báo cáo kế hoạch điều tra thực địa 51
+49|432.3|2ĐCV3
+49|456.9|2 Điều tra thực địa
+49|481.3|Khoanh vùng, xác định vị trí khoanh đất điều tra;
+49|499.3|rà soát, chỉnh lý ranh giới khoanh đất điều tra theo
+49|517.3|các đặc điểm về thổ nhưỡng, địa hình, chế độ
+49|526.3|Nhóm
+49|535.3|2.1 nước, loại đất, loại hình sử dụng đất, tỷ lệ che phủ 32 59
+49|544.3|4ĐCV3
+49|553.3|đất, phương thức canh tác bảo vệ đất và các đặc
+49|571.3|trưng của các loại hình thoái hóa lên bản đồ điều
+49|589.3|tra thực địa
+49|613.9|Xác định vị trí điểm điều tra thoái hóa tại thực địa:
+49|622.9|Nhóm
+49|631.9|2.2 vị trí các điểm điều tra này trùng với vị trí điểm 23
+49|640.9|4ĐCV3
+49|649.9|điều tra phẫu diện
+49|674.3|Rà soát, cập nhật kết quả điều tra thực địa vào Nhóm
+49|683.3|2.3 90
+49|692.3|bảng dữ liệu điều tra đã tạo lập 4ĐCV3
+49|716.8|Nhóm
+49|725.8|2.4 Xây dựng báo cáo kết quả điều tra thực địa 69
+49|734.8|2ĐCV3
+50|59.7|Định mức
+50|80.7|Định (công nhóm /tỉnh)
+50|91.5|STT Nội dung công việc
+50|100.5|biên
+50|105.2|Nội Ngoại
+50|123.2|nghiệp nghiệp
+50|147.8|Bước 3: Tổng hợp, xử lý thông tin nội nghiệp
+50|156.8|III
+50|165.8|và ngoại nghiệp
+50|190.3|1 Tổng hợp, xử lý kết quả điều tra
+50|214.8|Rà soát, đối chiếu, chỉnh lý, bổ sung thông tin đảm
+50|232.8|bảo tính chính xác thống nhất về kết quả điều tra giữa Nhóm
+50|241.8|1.1 26
+50|250.8|bản đồ điều tra thực địa với bản mô tả các loại hình 3ĐCV3
+50|268.8|thoái hóa, ảnh điều tra và bảng dữ liệu điều tra
+50|293.3|Lựa chọn kết quả phân tích theo quy định của mẫu
+50|302.3|1.2 1ĐCV3 13
+50|311.3|đất tầng mặt các phẫu diện
+50|335.8|Tổng hợp, xử lý thông tin phục vụ đánh giá thoái
+50|344.8|2
+50|353.8|hoá đất
+50|378.2|Nhóm
+50|387.2|2.1 Xác định và phân cấp chỉ tiêu đánh giá thoái hóa đất 3
+50|396.2|3ĐCV3
+50|420.8|Tổng hợp kết quả điều tra về thổ nhưỡng gồm loại
+50|438.9|thổ nhưỡng và độ dày tầng đất; về địa hình (độ dốc
+50|456.9|hoặc địa hình tương đối); về tính chất vật lý - hoá
+50|465.9|Nhóm
+50|474.9|2.2 học - sinh học của đất theo loại thổ nhưỡng và loại 62
+50|483.9|2ĐCV3
+50|492.9|đất; về khí hậu (lượng mưa, tổng tích ôn, số tháng
+50|510.9|khô hạn); về chế độ nước theo loại đất trong từng
+50|528.9|khoanh đất điều tra
+50|553.3|Tổng hợp kết quả điều tra phục vụ đánh giá đất bị
+50|571.3|suy giảm độ phì; đất bị khô hạn, hoang mạc hóa, sa Nhóm
+50|580.3|2.3 72
+50|589.3|mạc hóa; đất bị xói mòn; đất bị kết von, đá ong hóa 2ĐCV3
+50|607.3|theo chỉ tiêu phân cấp quy định mục 2.1 Bước này
+50|631.9|Xây dựng báo cáo kết quả tổng hợp, xử lý thông Nhóm
+50|640.9|3 64
+50|649.9|tin nội và ngoại nghiệp 2ĐCV3
+50|674.3|IV Bước 4: Xây dựng bản đồ thoái hoá đất
+50|698.8|Nhóm
+50|707.8|1 Chuẩn hóa các yếu tố nền của bản đồ thoái hóa đất 51
+50|716.8|2ĐCV3
+50|741.3|2 Tạo lập các lớp thông tin và trường thông tin dữ Nhóm 92
+51|59.7|Định mức
+51|80.7|Định (công nhóm /tỉnh)
+51|91.5|STT Nội dung công việc
+51|100.5|biên
+51|105.2|Nội Ngoại
+51|123.2|nghiệp nghiệp
+51|144.8|liệu thuộc tính trong mỗi lớp thông tin chuyên đề 2ĐCV3
+51|162.8|theo cấu trúc, kiểu thông tin quy định
+51|187.3|3 Xây dựng lớp thông tin loại đất
+51|211.8|Chuyển đổi định dạng dữ liệu từ bản đồ hiện trạng
+51|229.8|3.1 sử dụng đất cùng cấp với bản đồ kết quả điều tra, 1ĐCV3 5
+51|247.8|đánh giá thoái hoá đất
+51|272.3|Rà soát chỉnh lý ranh giới khoanh đất theo kết quả Nhóm
+51|281.3|3.2 41
+51|290.3|điều tra thực địa 3ĐCV3
+51|314.8|Chuẩn hoá và nhập các thông tin loại đất vào lớp Nhóm
+51|323.8|3.3 46
+51|332.8|thông tin về loại đất 3ĐCV3
+51|357.2|Rà soát, chỉnh lý ranh giới khoanh đất điều tra
+51|366.2|Nhóm
+51|375.2|4 trong lớp thông tin khoanh đất của bản đồ điều tra 141
+51|384.2|3ĐCV3
+51|393.2|thực địa theo kết quả tổng hợp xử lý thông tin
+51|417.8|Nhóm
+51|426.8|5 Xây dựng bản đồ đất bị suy giảm độ phì 144
+51|435.9|3ĐCV3
+51|460.3|Nhóm
+51|469.3|6 Xây dựng bản đồ đất bị xói mòn 149
+51|478.3|3ĐCV3
+51|502.8|Xây dựng bản đồ đất bị khô hạn, hoang mạc hóa, Nhóm
+51|511.8|7 143
+51|520.8|sa mạc hóa 3ĐCV3
+51|545.3|Nhóm
+51|554.3|8 Xây dựng bản đồ đất bị kết von, đá ong hóa 139
+51|563.3|3ĐCV3
+51|587.8|Nhóm
+51|596.8|9 Xây dựng bản đồ thoái hóa đất 216
+51|605.8|3ĐCV3
+51|630.3|Khoanh vùng các khu vực đất bị thoái hóa cần xử Nhóm
+51|639.3|10 108
+51|648.3|lý, cải tạo và phục hồi 3ĐCV3
+51|672.9|11 Xây dựng dữ liệu thoái hóa đất
+51|697.4|Chuẩn hóa dữ liệu liên quan đến thoái hóa đất theo
+51|706.4|Nhóm
+51|715.4|11.1 quy định của pháp luật về cơ sở dữ liệu quốc gia 55
+51|724.4|3ĐCV3
+51|733.4|về đất đai
+52|59.7|Định mức
+52|80.7|Định (công nhóm /tỉnh)
+52|91.5|STT Nội dung công việc
+52|100.5|biên
+52|105.2|Nội Ngoại
+52|123.2|nghiệp nghiệp
+52|147.8|Nhóm
+52|156.8|11.2 Quét các dữ liệu khác có liên quan 8
+52|165.8|2ĐCV3
+52|190.3|Cập nhật dữ liệu thoái hóa đất vào cơ sở dữ liệu
+52|199.3|Nhóm
+52|208.3|12 quốc gia về đất đai theo quy định của pháp luật về 11
+52|217.3|3ĐCV3
+52|226.3|cơ sở dữ liệu quốc gia về đất đai
+52|250.8|Bước 5: Phân tích đánh giá thực trạng, nguyên
+52|268.8|V nhân thoái hóa đất, đề xuất giải pháp giảm
+52|286.8|thiểu thoái hóa đất
+52|311.3|Tổng hợp, phân tích, đánh giá thực trạng thoái hóa
+52|320.3|1
+52|329.3|đất
+52|353.8|Tổng hợp hệ thống biểu kết quả điều tra, đánh giá Nhóm
+52|362.8|1.1 56
+52|371.8|thoái hóa đất 2ĐCV3
+52|396.2|Phân tích, đánh giá ảnh hưởng của điều kiện tự Nhóm
+52|414.2|1.2 nhiên, kinh tế - xã hội, tình hình quản lý và sử 1ĐCV3, 39
+52|432.3|dụng đất đến thoái hóa đất 1ĐCVC2
+52|456.9|Nhóm
+52|465.9|Phân tích, đánh giá thoái hóa đất theo loại hình
+52|474.9|1.3 1ĐCV3, 128
+52|483.9|thoái hóa và loại đất
+52|492.9|1ĐCVC2
+52|517.3|Nhóm
+52|535.3|1.4 Tổng hợp đánh giá thoái hóa đất 1ĐCV3, 64
+52|553.3|1ĐCVC2
+52|577.8|Xác định xu hướng, nguyên nhân và dự báo nguy
+52|586.8|2
+52|595.8|cơ thoái hóa đất
+52|620.3|Nhóm
+52|629.3|So sánh kết quả đánh giá thoái hóa đất với kết quả
+52|638.3|2.1 1ĐCV3, 69
+52|647.3|kỳ trước (nếu có) theo loại hình thoái hóa và loại đất
+52|656.3|1ĐCVC2
+52|680.8|Nhóm
+52|698.8|2.2 Xác định nguyên nhân thoái hóa đất 1ĐCV3, 69
+52|716.8|1ĐCVC2
+52|741.3|2.3 Đánh giá kết quả thực hiện các biện pháp kỹ thuật, Nhóm 64
+53|59.7|Định mức
+53|80.7|Định (công nhóm /tỉnh)
+53|91.5|STT Nội dung công việc
+53|100.5|biên
+53|105.2|Nội Ngoại
+53|123.2|nghiệp nghiệp
+53|144.8|giải pháp kinh tế, xã hội trong xử lý, cải tạo và 1ĐCV3,
+53|162.8|phục hồi đất bị thoái hóa kỳ điều tra trước (nếu có) 1ĐCVC2
+53|187.3|Nhóm
+53|205.3|2.4 Dự báo nguy cơ thoái hóa đất 1ĐCV3, 80
+53|223.3|1ĐCVC2
+53|247.8|Nhóm
+53|256.8|Đề xuất các biện pháp, giải pháp giảm thiểu thoái
+53|265.8|3 1ĐCV3, 121
+53|274.8|hóa đất
+53|283.8|1ĐCVC2
+53|308.3|Nhóm
+53|317.3|Xây dựng báo cáo chuyên đề điều tra, đánh giá
+53|326.3|4 1ĐCV3, 49
+53|335.3|thoái hóa đất
+53|344.3|1ĐCVC2
+53|368.8|Bước 6: Xây dựng báo cáo kết quả điều tra,
+53|377.8|VI
+53|386.8|đánh giá thoái hóa đất
+53|411.2|Nhóm
+53|420.2|Xây dựng các phụ lục, bản đồ thu nhỏ đính kèm
+53|429.2|1 1ĐCV4, 26
+53|438.3|báo cáo
+53|447.3|1ĐCV6
+53|471.9|Nhóm
+53|489.9|Biên soạn báo cáo tổng hợp kết quả điều tra, đánh 1ĐCV4,
+53|498.9|2 44
+53|507.9|giá thoái hoá đất 1ĐCV6,
+53|525.9|1ĐCVC2
+53|550.3|Nhóm
+53|559.3|Xây dựng báo cáo tóm tắt, báo cáo tổng kết nhiệm
+53|568.3|3 1ĐCV3, 15
+53|577.3|vụ
+53|586.3|1ĐCVC2
+53|609.3|Ghi chú: Trường hợp thực hiện điều tra, đánh giá thoái hoá đất đồng
+53|627.3|thời với điều tra đánh giá chất lượng đất, tiềm năng đất đai (cùng kỳ) thì không
+53|645.3|tính mức tại Khoản 1, mục 2.1 Khoản 2, Khoản 3 Bước 1; Tiểu mục 1.1.1
+53|663.3|Khoản 1 Bước 2; mục 2.2 Khoản 2 Bước 3; Khoản 1, 3 Bước 4. Các nội dung
+53|681.3|công việc khác tính 100% mức theo quy định tại bảng trên.
+54|54.6|2. Điều tra các loại hình thoái hóa
+54|75.7|Bảng số 18
+54|122.7|Định mức
+54|143.7|(công nhóm/
+54|154.5|Định
+54|161.7|STT Nội dung công việc điểm điều tra)
+54|172.5|biên
+54|186.2|Nội Ngoại
+54|204.2|nghiệp nghiệp
+54|228.8|Điều tra các loại hình thoái hóa và mô tả kết quả điều tra Nhóm
+54|237.8|1 0,10 0,16
+54|246.8|vào bản mô tả đã chuẩn bị 4ĐCV3
+54|271.3|Đối với địa bàn đã thực hiện điều tra, đánh giá thoái hóa
+54|289.3|đất thì xác định sự thay đổi hiện trạng sử dụng đất và các
+54|307.3|khu vực thoái hóa theo từng loại hình thoái hóa: điều tra
+54|325.3|xác định khu vực thoái hóa đất mới, các loại hình thoái
+54|332.8|Nhóm
+54|343.3|2 hóa đã bị thay đổi mức độ thoái hóa gồm điều tra khoanh 0,01 0,03
+54|353.8|4ĐCV3
+54|361.3|vẽ tại thực địa nhằm chỉnh lý ranh giới các khoanh đất
+54|379.3|được xác định có sự thay đổi về mức độ thoái hóa lên bản
+54|397.3|đồ điều tra thực địa, mô tả thông tin điều tra các loại hình
+54|415.3|thoái hóa vào bản mô tả đã chuẩn bị
+54|439.8|Chụp ảnh minh họa cảnh quan khu vực, điểm điều tra; Nhóm
+54|448.8|3 0,01 0,03
+54|457.8|thực hiện đo độ ẩm đất, pH đất bằng máy đo cầm tay 4ĐCV3
+54|480.7|Điều 13. Định mức dụng cụ lao động
+54|501.7|1. Điều tra, đánh giá thoái hóa đất (không bao gồm điều tra các loại hình
+54|519.7|thoái hóa đất)
+54|540.7|Bảng số 19
+54|587.8|Định mức
+54|601.6|Đơn Thời Công
+54|608.8|(ca/tỉnh)
+54|619.6|STT Dụng cụ vị hạn suất
+54|633.3|Nội Ngoại
+54|637.6|tính (tháng) (Kw)
+54|651.3|nghiệp nghiệp
+54|675.9|1 Tủ đựng tài liệu Cái 96 1.406
+54|700.4|2 Bàn làm việc Cái 96 5.574
+54|724.9|3 Ghế tựa Cái 96 5.574
+54|749.3|4 Chuột máy tính Cái 60 5.574
+55|59.7|Định mức
+55|73.5|Đơn Thời Công
+55|80.7|(ca/tỉnh)
+55|91.5|STT Dụng cụ vị hạn suất
+55|105.2|Nội Ngoại
+55|109.5|tính (tháng) (Kw)
+55|123.2|nghiệp nghiệp
+55|147.8|5 Máy tính Casio Cái 60 929
+55|172.3|6 Ổn áp dùng chung Cái 60 1.406
+55|196.8|7 Lưu điện cho máy tính Cái 60 4.220
+55|221.3|8 Máy hút bụi Cái 60 2 310
+55|245.7|9 Máy hút ẩm Cái 60 1,5 469
+55|270.2|10 Quạt trần Cái 60 0,1 703
+55|294.8|11 Đèn neon Bộ 36 0,04 1.415
+55|319.3|12 Màn chiếu điện Cái 60 2
+55|343.8|13 Bút trình chiếu Cái 60 2
+55|368.3|14 Quần áo bảo hộ lao động Bộ 6 514
+55|392.8|15 Quần áo mưa Bộ 12 154
+55|417.2|16 Ba lô Cái 24 359
+55|441.9|17 Bình đựng nước uống Cái 36 514
+55|466.3|18 Máy ảnh kĩ thuật số Cái 60 66
+55|490.8|Pin máy ảnh kĩ thuật số và máy
+55|499.8|19 Cục 6 132
+55|508.8|định vị
+55|531.7|Cơ cấu định mức dụng cụ lao động tại bảng trên theo các nội dung công
+55|549.7|việc:
+55|596.8|Cơ cấu (%)
+55|609.0|STT Nội dung công việc
+55|621.3|Nội nghiệp Ngoại nghiệp
+55|645.9|Tổng số 100,00 100,00
+55|670.4|Bước 1: Thu thập thông tin, tài liệu, số liệu, bản đồ và
+55|679.4|1 13,14 81,52
+55|688.4|khảo sát sơ bộ tại thực địa
+55|712.9|2 Bước 2: Lập kế hoạch và điều tra thực địa 19,72 18,48
+55|737.3|3 Bước 3: Tổng hợp, xử lý thông tin nội nghiệp và ngoại 5,16
+56|59.7|Cơ cấu (%)
+56|72.0|STT Nội dung công việc
+56|84.2|Nội nghiệp Ngoại nghiệp
+56|105.8|nghiệp
+56|130.3|4 Bước 4: Xây dựng bản đồ thoái hoá đất 44,33
+56|154.8|Bước 5: Phân tích đánh giá thực trạng, nguyên nhân
+56|172.8|thoái hóa đất, đề xuất giải pháp giảm thiểu thoái hóa 15,43
+56|183.2|5
+56|190.8|đất
+56|215.3|Bước 6: Xây dựng báo cáo kết quả điều tra, đánh giá
+56|224.3|6 2,22
+56|233.3|thoái hóa đất
+56|256.2|2. Điều tra các loại hình thoái hóa đất
+56|277.2|Bảng số 20
+56|303.2|Định mức
+56|315.5|Đơn Thời
+56|321.2|(ca/ điểm điều tra)
+56|333.5|STT Tên dụng cụ vị hạn
+56|345.8|Nội Ngoại
+56|351.5|tính (tháng)
+56|363.8|nghiệp nghiệp
+56|388.3|1 Quần áo bảo hộ lao động Bộ 6 0,86
+56|412.8|2 Ba lô Cái 24 0,60
+56|437.3|3 Mũ cứng Cái 12 0,86
+56|461.8|4 Ô che mưa che nắng Cái 12 0,43
+56|486.3|5 Giầy bảo hộ Đôi 6 0,86
+56|510.9|6 Quần áo mưa Bộ 12 0,26
+56|535.3|7 Bình đựng nước uống Cái 36 0,86
+56|559.8|8 Máy ảnh kĩ thuật số Cái 60 0,22
+56|584.3|Pin máy ảnh kĩ thuật số và máy định
+56|593.3|9 Cục 6 5,14
+56|602.3|vị
+57|54.6|Điều 14. Định mức tiêu hao vật liệu
+57|75.7|1. Điều tra, đánh giá thoái hóa đất (không bao gồm điều tra các loại hình
+57|93.7|thoái hóa đất)
+57|114.7|Bảng số 21
+57|161.7|Định mức (tính cho tỉnh)
+57|165.0|Đơn vị
+57|174.0|STT Vật liệu
+57|183.0|tính
+57|186.2|Nội nghiệp Ngoại nghiệp
+57|210.8|1 USB (32G) Cái 1,5 1,0
+57|235.3|2 Mực in A3 Hộp 0,5
+57|259.8|3 Mực in A4 Hộp 13,4 1,0
+57|284.3|4 Mực in màu A4 Hộp 4,0
+57|308.8|5 Mực in Ploter (06 hộp) Bộ 1,5
+57|333.2|6 Mực phô tô Hộp 4,5
+57|357.8|7 Đầu phun màu A0 Chiếc 2,0
+57|382.3|8 Đầu phun màu A4 Chiếc 2,0
+57|406.8|9 Giấy A3 Gram 1,0 1,0
+57|431.3|10 Giấy A4 Gram 119,5 2,0
+57|455.8|11 Giấy in A0 Cuộn 4,0
+57|480.3|12 Thùng tôn đựng tài liệu Cái 2,0
+57|504.9|13 Sổ công tác Cái 14,9 14,9
+57|529.3|14 Ổ cứng gắn ngoài (2TB) Cái 1,5
+57|552.2|Cơ cấu định mức tiêu hao vật liệu tại bảng trên theo các nội dung công
+57|570.2|việc:
+57|596.3|Cơ cấu (%)
+57|608.5|STT Nội dung công việc
+57|620.8|Nội nghiệp Ngoại nghiệp
+57|645.3|Tổng số 100,00 100,00
+57|669.9|Thu thập thông tin, tài liệu, số liệu, bản đồ và khảo sát
+57|678.9|1 11,79 81,52
+57|687.9|sơ bộ tại thực địa
+57|712.4|2 Lập kế hoạch và điều tra thực địa 19,02 18,48
+57|736.8|3 Tổng hợp, xử lý thông tin nội nghiệp và ngoại nghiệp 6,51
+58|59.7|Cơ cấu (%)
+58|72.0|STT Nội dung công việc
+58|84.2|Nội nghiệp Ngoại nghiệp
+58|108.8|4 Xây dựng bản đồ thoái hoá đất 44,33
+58|133.3|Phân tích đánh giá thực trạng, nguyên nhân thoái hóa
+58|142.3|5 16,13
+58|151.3|đất, đề xuất giải pháp giảm thiểu thoái hóa đất
+58|175.8|Xây dựng báo cáo kết quả điều tra, đánh giá thoái hóa
+58|184.8|6 2,22
+58|193.8|đất
+58|216.7|Điều 15. Định mức tiêu hao năng lượng
+58|237.7|1. Điều tra, đánh giá thoái hóa đất (không bao gồm điều tra các loại hình
+58|255.7|thoái hóa đất)
+58|276.7|Bảng số 22
+58|323.8|Định mức
+58|337.6|Đơn vị
+58|344.8|STT Danh mục năng lượng (tính cho tỉnh)
+58|355.6|tính
+58|369.2|Nội nghiệp Ngoại nghiệp
+58|393.8|Điện năng tiêu hao sử dụng dụng cụ
+58|402.8|1 Kwh 12.174
+58|411.8|lao động
+58|436.3|Điện năng tiêu hao sử dụng máy móc
+58|445.3|2 Kwh 10.489
+58|454.3|thiết bị
+58|477.2|Cơ cấu định mức tiêu hao năng lượng tại bảng trên theo các nội dung công
+58|495.2|việc:
+58|542.3|Cơ cấu (%)
+58|565.1|STT Nội dung công việc Nội Ngoại
+58|587.8|nghiệp nghiệp
+58|612.3|Tổng số 100,00 0
+58|636.9|Bước 1: Thu thập thông tin, tài liệu, số liệu, bản đồ và khảo
+58|645.9|1 13,14
+58|654.9|sát sơ bộ tại thực địa
+58|679.4|2 Bước 2: Lập kế hoạch và điều tra thực địa 19,72
+58|703.9|Bước 3: Tổng hợp, xử lý thông tin nội nghiệp và ngoại
+58|712.9|3 5,16
+58|721.9|nghiệp
+58|746.3|4 Bước 4: Xây dựng bản đồ thoái hoá đất 44,33
+59|59.7|Cơ cấu (%)
+59|82.5|STT Nội dung công việc Nội Ngoại
+59|105.2|nghiệp nghiệp
+59|129.8|Bước 5: Phân tích đánh giá thực trạng, nguyên nhân thoái
+59|138.8|5 15,43
+59|147.8|hóa đất, đề xuất giải pháp giảm thiểu thoái hóa đất
+59|172.3|Bước 6: Xây dựng báo cáo kết quả điều tra, đánh giá thoái
+59|181.3|6 2,22
+59|190.3|hóa đất
+59|234.2|Điều 16. Định mức sử dụng máy móc, thiết bị
+59|255.2|1. Điều tra, đánh giá thoái hóa đất (không bao gồm điều tra các loại hình
+59|273.2|thoái hóa đất)
+59|294.2|Bảng số 23
+59|341.3|Định mức
+59|355.1|Đơn Công Thời hạn
+59|362.3|(ca/tỉnh)
+59|373.1|STT Tên thiết bị vị suất sử dụng
+59|386.8|Nội Ngoại
+59|391.1|tính (Kw/h) (tháng)
+59|404.8|nghiệp nghiệp
+59|429.2|1 Máy vi tính Bộ 0,035 60 1.759
+59|453.9|2 Máy tính xách tay Cái 0,035 60 683
+59|478.3|3 Máy scan A4 Cái 0,4 60 5
+59|502.8|4 Máy in A3 Cái 0,5 60 4
+59|527.3|5 Máy in màu A4 Cái 0,35 60 20
+59|551.8|6 Máy in A4 Cái 0,35 60 9
+59|576.3|7 Máy in Plotter Cái 0,4 60 24
+59|600.9|8 Máy chiếu Projector Cái 0,5 60 6
+59|625.4|9 Máy phô tô Cái 1,5 96 100
+59|649.9|10 Máy điều hòa nhiệt độ Bộ 2,2 96 451
+59|674.3|11 Bộ máy tính cấu hình cao Bộ 0,035 60 662
+59|698.8|12 Máy định vị GPS cầm tay Cái 60 79
+59|723.3|13 Máy tính bảng Cái 0,035 60 79
+59|746.3|Cơ cấu định mức sử dụng máy móc, thiết bị tại bảng trên theo các nội
+60|54.6|dung công việc:
+60|101.7|Cơ cấu (%)
+60|124.5|STT Nội dung công việc Nội Ngoại
+60|147.2|nghiệp nghiệp
+60|171.8|Tổng số 100,00 100,00
+60|196.3|Bước 1: Thu thập thông tin, tài liệu, số liệu, bản đồ và khảo sát
+60|205.3|1 9,14 81,52
+60|214.3|sơ bộ tại thực địa
+60|238.8|2 Bước 2: Lập kế hoạch và điều tra thực địa 11,72 18,48
+60|263.3|3 Bước 3: Tổng hợp, xử lý thông tin nội nghiệp và ngoại nghiệp 5,16
+60|287.8|4 Bước 4: Xây dựng bản đồ thoái hoá đất 56,33
+60|312.2|Bước 5: Phân tích đánh giá thực trạng, nguyên nhân thoái
+60|322.8|5 15,43
+60|333.2|hóa đất, đề xuất giải pháp giảm thiểu thoái hóa đất
+60|357.8|Bước 6: Xây dựng báo cáo kết quả điều tra, đánh giá thoái
+60|368.3|6 2,22
+60|378.8|hóa đất
+60|401.7|2. Điều tra các loại hình thoái hóa đất
+60|422.7|Bảng số 24
+60|469.8|Định mức
+60|482.1|Đơn Thời hạn Công
+60|487.8|(ca/ điểm điều tra)
+60|500.1|STT Tên thiết bị vị sử dụng suất
+60|512.3|Nội Ngoại
+60|518.1|tính (tháng) (Kw)
+60|530.3|nghiệp nghiệp
+60|554.8|1 Máy định vị GPS cầm tay Cái 60 0,22
+60|579.3|2 Máy tính bảng Cái 60 0,035 0,22
+60|603.9|3 Máy tính xách tay Cái 60 0,035 0,08
+60|628.4|Máy đo độ ẩm đất và pH cầm
+60|637.4|4 Cái 60 0,04
+60|646.4|tay ngoài đồng
+61|54.6|Mục 3. ĐIỀU TRA, ĐÁNH GIÁ Ô NHIỄM ĐẤT
+61|75.7|Điều 17. Định mức lao động
+61|96.7|1. Điều tra, đánh giá ô nhiễm đất (không bao gồm các nội dung điều tra, đánh
+61|114.7|giá ô nhiễm đất theo khu vực điều tra; điều tra, lấy mẫu đất; phân tích mẫu đất)
+61|135.7|Bảng số 25
+61|161.7|Định mức
+61|182.7|Định (công nhóm /tỉnh)
+61|193.5|STT Nội dung công việc
+61|202.5|biên
+61|207.2|Nội Ngoại
+61|225.2|nghiệp nghiệp
+61|249.8|Bước 1: Thu thập thông tin, tài liệu, số liệu, bản
+61|258.8|I
+61|267.8|đồ và khảo sát sơ bộ tại thực địa
+61|292.3|Thu thập thông tin, tài liệu, số liệu, bản đồ phục
+61|301.3|1
+61|310.3|vụ điều tra, đánh giá ô nhiễm đất
+61|334.8|Thu thập nhóm các thông tin, tài liệu, số liệu, bản
+61|352.8|đồ về điều kiện tự nhiên, tài nguyên thiên nhiên;
+61|361.8|1.1
+61|370.8|kinh tế - xã hội; tình hình quản lý và sử dụng đất có
+61|388.8|liên quan đến ô nhiễm đất
+61|413.3|Nhóm các thông tin, tài liệu, số liệu, bản đồ về điều
+61|422.3|Nhóm
+61|431.3|1.1.1 kiện tự nhiên (địa hình, khí hậu, chế độ nước), tài 11 20
+61|440.3|3ĐCV3
+61|449.3|nguyên thiên nhiên
+61|473.8|Nhóm thông tin, tài liệu, số liệu về tình hình phát
+61|482.8|Nhóm
+61|491.8|1.1.2 triển kinh tế - xã hội; chiến lược, quy hoạch, kế 11 20
+61|500.8|3ĐCV3
+61|509.8|hoạch phát triển kinh tế - xã hội
+61|534.3|Nhóm thông tin, tài liệu, số liệu về hiện trạng sử
+61|552.3|dụng đất, biến động sử dụng đất và tình hình quản
+61|570.3|lý, sử dụng đất; tình hình chuyển đổi cơ cấu sử
+61|579.3|Nhóm
+61|588.3|1.1.3 dụng đất, các mô hình sử dụng đất nông nghiệp, 43 77
+61|597.3|3ĐCV3
+61|606.3|diễn biến năng suất, sản lượng, sản phẩm chính,
+61|624.3|phụ và kỹ thuật canh tác sử dụng đất theo từng loại
+61|642.3|hình sử dụng đất nông nghiệp
+61|666.9|Thu thập nhóm thông tin, tài liệu, số liệu, bản đồ
+61|675.9|1.2
+61|684.9|liên quan đến ô nhiễm đất
+61|709.4|Nhóm thông tin, tài liệu, số liệu, bản đồ về kết quả
+61|716.8|Nhóm
+61|725.8|1.2.1 điều tra, đánh giá ô nhiễm đất (nếu có) gồm: kết 8 15
+61|734.8|3ĐCV3
+61|745.4|quả điều tra thực địa, dữ liệu trung gian, sản phẩm
+62|59.7|Định mức
+62|80.7|Định (công nhóm /tỉnh)
+62|91.5|STT Nội dung công việc
+62|100.5|biên
+62|105.2|Nội Ngoại
+62|123.2|nghiệp nghiệp
+62|144.8|chính và hồ sơ tài liệu khác
+62|169.3|Nhóm thông tin, tài liệu, số liệu, bản đồ về thực
+62|178.3|Nhóm
+62|187.3|1.2.2 trạng xử lý môi trường tại các khu vực có nguồn 6 11
+62|196.3|3ĐCV3
+62|205.3|gây ô nhiễm
+62|229.8|Nhóm thông tin, tài liệu, số liệu, bản đồ có liên
+62|247.8|quan đến thực trạng, mức độ ô nhiễm môi trường Nhóm
+62|256.8|1.2.3 2 4
+62|265.8|đất, nước theo quy định của pháp luật về bảo vệ 3ĐCV3
+62|283.8|môi trường bị ảnh hưởng từ các nguồn gây ô nhiễm
+62|308.3|2 Khảo sát sơ bộ để xác định hướng tuyến điều tra
+62|332.8|Khảo sát sơ bộ theo tuyến điều tra xác định khu vực
+62|350.8|có nguồn gây ô nhiễm, tác nhân gây ô nhiễm do Nhóm
+62|359.8|2.1 2 10
+62|368.8|nước thải, chất thải của các nguồn có nguy gây ô 3ĐCV3
+62|386.8|nhiễm
+62|411.2|Nhóm
+62|420.2|2.2 Xây dựng báo cáo kết quả điều tra, khảo sát sơ bộ 2
+62|429.2|3ĐCV3
+62|453.9|Đánh giá, lựa chọn các thông tin, tài liệu, số liệu,
+62|462.9|3
+62|471.9|bản đồ đã thu thập
+62|496.3|Tổng hợp, phân tích, đánh giá tính chính xác, khách
+62|505.3|Nhóm
+62|514.3|3.1 quan, thời sự của thông tin, tài liệu, số liệu, bản đồ 15
+62|523.3|4ĐCV3
+62|532.3|đã thu thập
+62|556.8|Lựa chọn những thông tin, tài liệu, số liệu, bản đồ Nhóm
+62|565.8|3.2 8
+62|574.8|có thể sử dụng 4ĐCV3
+62|599.3|Xây dựng báo cáo kết quả thu thập thông tin, tài Nhóm
+62|608.3|3.3 6
+62|617.3|liệu, số liệu, bản đồ 2ĐCV3
+62|641.8|Bước 5: Phân tích đánh giá thực trạng, nguyên
+62|659.8|II nhân ô nhiễm đất và giải pháp giảm thiểu ô
+62|677.8|nhiễm đất
+62|702.3|Tổng hợp, phân tích, đánh giá thực trạng, nguyên
+62|711.3|1
+62|720.3|nhân ô nhiễm đất
+62|744.9|1.1 Tổng hợp hệ thống biểu kết quả điều tra, đánh giá ô Nhóm 17
+63|59.7|Định mức
+63|80.7|Định (công nhóm /tỉnh)
+63|91.5|STT Nội dung công việc
+63|100.5|biên
+63|105.2|Nội Ngoại
+63|123.2|nghiệp nghiệp
+63|144.8|nhiễm đất 2ĐCV3
+63|169.3|Nhóm
+63|178.3|Phân tích, đánh giá thực trạng, nguyên nhân ô
+63|187.3|1.2 1ĐCV3, 33
+63|196.3|nhiễm đất theo loại đất
+63|205.3|1ĐCVC2
+63|229.8|Đánh giá kết quả thực hiện các biện pháp kỹ thuật, Nhóm
+63|247.8|1.3 giải pháp kinh tế, xã hội trong xử lý, cải tạo và 1ĐCV3, 8
+63|265.8|phục hồi đất bị ô nhiễm đã thực hiện (nếu có) 1ĐCVC2
+63|290.3|Nhóm
+63|308.3|2 Cảnh báo, dự báo nguy cơ ô nhiễm đất 1ĐCV3, 49
+63|326.3|1ĐCVC2
+63|350.8|Nhóm
+63|368.8|3 Đề xuất các giải pháp giảm thiểu ô nhiễm đất 1ĐCV3, 15
+63|386.8|1ĐCVC2
+63|411.2|Bước 6: Xây dựng báo cáo kết quả điều tra,
+63|420.2|III
+63|429.2|đánh giá ô nhiễm đất
+63|453.9|Nhóm
+63|462.9|Xây dựng các phụ lục, bản đồ thu nhỏ đính kèm
+63|471.9|1 1ĐCV4, 8
+63|480.9|báo cáo
+63|489.9|1ĐCV6
+63|514.3|Nhóm
+63|532.3|Biên soạn báo cáo tổng hợp kết quả điều tra, đánh 1ĐCV4,
+63|541.3|2 14
+63|550.3|giá ô nhiễm đất 1ĐCV6,
+63|568.3|1ĐCVC2
+63|592.8|Nhóm
+63|601.8|Xây dựng báo cáo tóm tắt, báo cáo tổng kết nhiệm
+63|610.9|3 1ĐCV3, 5
+63|619.9|vụ
+63|628.9|1ĐCVC2
+63|651.7|Ghi chú: Trường hợp điều tra, đánh giá ô nhiễm đất đồng thời với điều
+63|669.7|tra, đánh giá chất lượng đất, tiềm năng đất đai thì không tính mức tại mục 1.1
+63|687.7|khoản 1 Bước 1; Các nội dung còn lại được tính bằng 100% mức quy định nêu
+63|705.7|trên.
+63|726.7|2. Điều tra, đánh giá ô nhiễm đất theo khu vực điều tra (không bao gồm
+63|744.7|các nội dung điều tra, lấy mẫu đất; phân tích mẫu đất)
+64|54.6|Bảng số 26
+64|80.7|Định mức
+64|98.7|(công nhóm /1
+64|111.0|Định
+64|116.7|khu vực)
+64|120.0|STT Nội dung công việc
+64|129.0|biên
+64|141.2|Nội Ngoại
+64|159.2|nghiệp nghiệp
+64|183.8|Bước 2: Lập kế hoạch và điều tra lấy mẫu tại thực
+64|192.8|I
+64|201.8|địa
+64|226.3|1 Xác định nội dung và lập kế hoạch điều tra thực địa
+64|250.8|1.1 Chuẩn bị bản đồ điều tra thực địa
+64|275.3|Biên tập, chuẩn hóa các yếu tố kế thừa từ bản đồ hiện Nhóm
+64|284.3|1.1.1 2
+64|293.3|trạng sử dụng đất 4ĐCV3
+64|317.8|Tạo lập lớp thông tin khoanh đất điều tra ô nhiễm, lớp
+64|326.8|Nhóm
+64|335.8|1.1.2 thông tin điểm điều tra ô nhiễm và các trường thông 2
+64|344.8|2ĐCV3
+64|353.8|tin dữ liệu thuộc tính
+64|378.2|Xác định số lượng điểm điều tra, lấy mẫu đất; khoanh Nhóm
+64|387.2|1.1.3 3
+64|396.2|đất điều tra 3ĐCV3
+64|420.8|Xây dựng lớp thông tin khoanh đất điều tra: chuyển
+64|438.9|đổi, rà soát, chuẩn hóa và nhập thông tin thuộc tính về
+64|447.9|Nhóm
+64|456.9|1.1.4 nguồn ô nhiễm, loại đất vào lớp thông tin tại mục 14
+64|465.9|4ĐCV3
+64|474.9|1.1.2 Bước này; xác định ranh giới khoanh đất và số
+64|492.9|thứ tự khoanh đất
+64|517.3|Xây dựng lớp thông tin điểm điều tra: xác định vị trí
+64|526.3|Nhóm
+64|535.3|1.1.5 điểm điều tra; xây dựng sơ đồ mạng lưới điểm điều 8
+64|544.3|4ĐCV3
+64|553.3|tra và nhập thông tin thuộc tính vào lớp thông tin
+64|577.8|Xác định nội dung điều tra khoanh đất theo các tuyến Nhóm
+64|586.8|1.1.6 3
+64|595.8|điều tra thực địa 4ĐCV3
+64|620.3|Cập nhật thông tin thuộc tính của lớp điểm điều tra và
+64|629.3|Nhóm
+64|638.3|1.1.7 kết quả điều tra, đánh giá ô nhiễm đất kỳ trước (nếu 4
+64|647.3|4ĐCV3
+64|656.3|có) vào lớp thông tin khoanh đất điều tra
+64|680.8|Nhóm
+64|689.8|1.1.8 Biên tập và in bản đồ điều tra thực địa 1
+64|698.8|4ĐCV3
+64|723.3|Thống kê số lượng khoanh đất và đặc trưng của Nhóm
+64|732.3|1.2 5
+64|741.3|khoanh đất điều tra; tạo lập bảng cơ sở dữ liệu phục 4ĐCV3
+65|59.7|Định mức
+65|77.7|(công nhóm /1
+65|90.0|Định
+65|95.7|khu vực)
+65|99.0|STT Nội dung công việc
+65|108.0|biên
+65|120.2|Nội Ngoại
+65|138.2|nghiệp nghiệp
+65|159.8|vụ nhập thông tin kết quả điều tra thực địa
+65|184.3|Chuẩn bị bản mô tả kết quả điều tra, phiếu lấy mẫu Nhóm
+65|193.3|1.3 2
+65|202.3|đất 2ĐCV3
+65|226.8|Nhóm
+65|235.8|1.4 Xây dựng báo cáo kế hoạch điều tra thực địa 6
+65|244.8|2ĐCV3
+65|269.3|Điều tra thực địa (không bao gồm điều tra, lấy mẫu
+65|278.3|2
+65|287.3|đất)
+65|311.8|Điều tra xác định hướng lan toả ô nhiễm; điều tra, xác
+65|329.8|định các yếu tố địa hình, địa vật có khả năng ngăn cản
+65|347.8|hoặc chặn hướng lan toả ô nhiễm; khoanh vùng xác Nhóm
+65|356.8|2.1 10
+65|365.8|định và chỉnh lý ranh giới các khoanh đất theo các 2ĐCV3
+65|383.8|nguồn gây ô nhiễm đất, tác nhân gây ô nhiễm và mô
+65|401.8|tả kết quả điều tra vào bản mô tả đã chuẩn bị
+65|426.2|Xác định vị trí điểm lấy mẫu đất tại thực địa, tọa độ
+65|444.3|điểm lấy mẫu đất được xác định bằng thiết bị định vị; Nhóm
+65|453.3|2.2 4
+65|462.3|cập nhật bổ sung vị trí điểm lấy mẫu lên bản đồ điều 2ĐCV3
+65|480.3|tra thực địa (nếu có sự thay đổi)
+65|504.9|Rà soát, cập nhật kết quả điều tra thực địa vào bảng Nhóm
+65|513.9|2.3 10
+65|522.9|dữ liệu điều tra đã được tạo lập 2ĐCV3
+65|547.3|Xây dựng báo cáo kết quả điều tra, lấy mẫu đất tại Nhóm
+65|556.3|2.4 8
+65|565.3|thực địa 2ĐCV3
+65|589.8|Bước 3: Tổng hợp, xử lý thông tin nội nghiệp và
+65|598.8|II
+65|607.8|ngoại nghiệp
+65|632.3|1 Tổng hợp, xử lý sau điều tra thực địa
+65|656.8|Rà soát, đối chiếu, chỉnh lý, bổ sung thông tin đảm
+65|674.8|bảo tính chính xác, thống nhất về kết quả điều tra giữa Nhóm
+65|683.8|1.1 3
+65|692.8|bản đồ điều tra thực địa với phiếu lấy mẫu đất; ảnh 4ĐCV3
+65|710.8|điều tra và bảng dữ liệu điều tra
+65|735.3|Lập bảng thống kê danh sách mẫu đất, lựa chọn chỉ Nhóm
+65|744.3|1.2 3
+65|753.3|tiêu phân tích; bàn giao mẫu đất cho đơn vị phân tích 4ĐCV3
+66|59.7|Định mức
+66|77.7|(công nhóm /1
+66|90.0|Định
+66|95.7|khu vực)
+66|99.0|STT Nội dung công việc
+66|108.0|biên
+66|120.2|Nội Ngoại
+66|138.2|nghiệp nghiệp
+66|162.8|Tổng hợp, xử lý thông tin phục vụ đánh giá ô nhiễm
+66|171.8|2
+66|180.8|đất
+66|205.3|Nhóm
+66|214.3|2.1 Xác định và phân cấp chỉ tiêu đánh giá ô nhiễm đất 1
+66|223.3|3ĐCV3
+66|247.8|Tổng hợp, đánh giá kết quả phân tích mẫu đất theo Nhóm
+66|256.8|2.2 5
+66|265.8|khoanh đất, điểm điều tra 2ĐCV3
+66|290.3|Xây dựng báo cáo kết quả tổng hợp, xử lý thông tin Nhóm
+66|299.3|3 7
+66|308.3|nội và ngoại nghiệp 2ĐCV3
+66|332.8|III Bước 4: Xây dựng bản đồ đất bị ô nhiễm
+66|357.2|Nhóm
+66|366.2|1 Chuẩn hóa các yếu tố nền của bản đồ đất bị ô nhiễm 6
+66|375.2|2ĐCV3
+66|399.8|Tạo lập các lớp thông tin và trường thông tin dữ liệu
+66|408.8|Nhóm
+66|417.8|2 thuộc tính trong mỗi lớp thông tin chuyên đề theo cấu 2
+66|426.8|2ĐCV3
+66|435.9|trúc, kiểu thông tin quy định
+66|460.3|3 Xây dựng lớp thông tin loại đất
+66|484.8|Chuyển đổi định dạng dữ liệu từ bản đồ hiện trạng sử
+66|502.8|3.1 dụng đất cùng cấp với bản đồ kết quả điều tra, đánh 1ĐCV3 1
+66|520.8|giá ô nhiễm đất
+66|545.3|Rà soát chỉnh lý ranh giới khoanh đất theo kết quả Nhóm
+66|554.3|3.2 2
+66|563.3|điều tra thực địa 3ĐCV3
+66|587.8|Chuẩn hóa và nhập các thông tin loại đất vào lớp Nhóm
+66|596.8|3.3 5
+66|605.8|thông tin về loại đất đã tạo lập 3ĐCV3
+66|630.3|Rà soát, chỉnh lý ranh giới khoanh đất điều tra trong Nhóm
+66|639.3|4 7
+66|648.3|lớp thông tin khoanh đất của bản đồ điều tra thực địa 3ĐCV3
+66|672.9|5 Xây dựng bản đồ đất bị ô nhiễm
+66|697.4|Xây dựng lớp thông tin phân mức ô nhiễm theo chỉ Nhóm
+66|706.4|5.1 15
+66|715.4|tiêu 3ĐCV3
+66|739.8|5.2 Xuất dữ liệu phục vụ phân tích, đánh giá thực trạng 1ĐCV3 1
+67|59.7|Định mức
+67|77.7|(công nhóm /1
+67|90.0|Định
+67|95.7|khu vực)
+67|99.0|STT Nội dung công việc
+67|108.0|biên
+67|120.2|Nội Ngoại
+67|138.2|nghiệp nghiệp
+67|159.8|đất bị ô nhiễm
+67|184.3|Biên tập, xây dựng báo cáo thuyết minh bản đồ và in Nhóm
+67|193.3|5.3 2
+67|202.3|bản đồ đất bị ô nhiễm 3ĐCV3
+67|226.8|Khoanh vùng các khu vực đất bị ô nhiễm cần thực Nhóm
+67|235.8|6 4
+67|244.8|hiện xử lý, cải tạo và phục hồi 4ĐCV3
+67|269.3|7 Xây dựng dữ liệu ô nhiễm đất
+67|293.8|Chuẩn hóa dữ liệu liên quan đến ô nhiễm đất theo quy Nhóm
+67|302.8|7.1 6
+67|311.8|định của pháp luật về cơ sở dữ liệu quốc gia về đất đai 3ĐCV3
+67|336.2|Nhóm
+67|345.2|7.2 Quét các dữ liệu khác có liên quan 1
+67|354.2|2ĐCV3
+67|378.8|Cập nhật dữ liệu về ô nhiễm đất vào cơ sở dữ liệu
+67|387.8|Nhóm
+67|396.8|8 quốc gia về đất đai theo quy định của pháp luật về cơ 1
+67|405.8|3ĐCV3
+67|414.8|sở dữ liệu quốc gia về đất đai
+67|458.7|Ghi chú: Trường hợp điều tra, đánh giá ô nhiễm đất đồng thời với điều
+67|476.7|tra, đánh giá chất lượng đất, tiềm năng đất đai thì không tính mức tại tiểu mục
+67|494.7|1.1.1 mục 1.1 khoản 1 Bước 2; mục 3.1 khoản 3 Bước 4. Các nội dung còn lại
+67|512.7|được tính bằng 100% mức quy định nêu trên.
+68|75.7|3. Điều tra lấy mẫu đất (Lấy mẫu đất; chụp cảnh quan khu vực lấy mẫu
+68|93.7|đất, điểm lấy mẫu đất; viết phiếu lấy mẫu đất; đóng gói; bảo quản mẫu đất)
+68|114.7|a) Định biên: Nhóm 3 (2ĐCV3, 1LX4);
+68|135.7|b) Định mức: 0,64 công nhóm/1 mẫu đất.
+68|156.7|4. Phân tích mẫu đất
+68|177.7|Bảng số 27
+68|203.7|Định mức
+68|212.7|Mã hiệu Chỉ tiêu phân tích Định biên
+68|221.7|(công/ chỉ tiêu)
+68|246.2|1Đ1 Pb 1ĐCV2 0,29
+68|270.8|1Đ2 Cd 1ĐCV2 0,29
+68|295.3|1Đ3 As 1ĐCV2 0,54
+68|319.8|1Đ4 Cu 1ĐCV2 0,45
+68|344.3|1Đ5 Zn 1ĐCV2 0,45
+68|368.8|1Đ6 Cr 1ĐCV2 0,45
+68|393.2|1Đ7 Ni 1ĐCV3 0,54
+68|417.8|1Đ8 Hg 1ĐCV3 0,54
+68|440.7|Điều 18. Định mức dụng cụ lao động
+68|461.7|1. Điều tra, đánh giá ô nhiễm đất (không bao gồm các nội dung điều tra, đánh
+68|479.7|giá ô nhiễm đất theo khu vực điều tra; điều tra, lấy mẫu đất; phân tích mẫu đất)
+68|500.7|Bảng số 28
+68|526.8|Định mức (ca/tỉnh)
+68|530.1|Đơn Thời Công
+68|548.1|STT Tên dụng cụ vị hạn suất
+68|551.3|Nội Ngoại
+68|566.1|tính (tháng) (Kw)
+68|569.3|nghiệp nghiệp
+68|593.8|1 Tủ đựng tài liệu Cái 96 89
+68|618.3|2 Bàn làm việc Cái 96 321
+68|642.9|3 Ghế tựa Cái 96 321
+68|667.4|4 Chuột máy tính Cái 60 267
+68|691.9|5 Máy tính Casio Cái 60 53
+68|716.3|6 Ổn áp dùng chung Cái 60 113
+68|740.8|7 Lưu điện cho máy tính Cái 60 267
+69|59.7|Định mức (ca/tỉnh)
+69|63.0|Đơn Thời Công
+69|81.0|STT Tên dụng cụ vị hạn suất
+69|84.2|Nội Ngoại
+69|99.0|tính (tháng) (Kw)
+69|102.2|nghiệp nghiệp
+69|126.8|8 Máy hút bụi Cái 60 2 18
+69|151.3|9 Máy hút ẩm Cái 60 1,5 30
+69|175.8|10 Quạt trần Cái 60 0,1 1,9
+69|200.3|11 Đèn neon Bộ 36 0,04 89
+69|224.7|12 Màn chiếu điện Cái 60 0,7
+69|249.2|13 Bút trình chiếu Cái 60 0,7
+69|273.8|14 Quần áo bảo hộ lao động Bộ 6 55
+69|298.3|15 Quần áo mưa Bộ 12 55
+69|322.8|16 Ba lô Cái 24 55
+69|347.3|17 Bình đựng nước uống Cái 36 55
+69|371.8|18 Máy ảnh kĩ thuật số Cái 60 25
+69|396.2|Pin máy ảnh kĩ thuật số và
+69|405.2|19 Cục 6 99
+69|414.2|máy định vị
+69|437.3|Cơ cấu định mức dụng cụ lao động tại bảng trên theo các nội dung công
+69|455.3|việc:
+69|481.3|Cơ cấu (%)
+69|493.6|STT Nội dung công việc
+69|505.8|Nội nghiệp Ngoại nghiệp
+69|530.3|Tổng số 100,00 100,00
+69|554.8|Bước 1: Thu thập thông tin, tài liệu, số liệu, bản đồ
+69|563.8|1 51,28 100,00
+69|572.8|và khảo sát sơ bộ tại thực địa
+69|597.3|Bước 5: Phân tích đánh giá thực trạng, nguyên
+69|615.3|2 nhân ô nhiễm đất và giải pháp giảm thiểu ô nhiễm 23,08
+69|633.3|đất
+69|657.9|Bước 6: Xây dựng báo cáo kết quả điều tra, đánh
+69|666.9|3 25,64
+69|675.9|giá ô nhiễm đất
+69|698.8|2. Điều tra, đánh giá ô nhiễm đất theo khu vực điều tra (không bao gồm
+69|716.8|các nội dung điều tra, lấy mẫu đất; phân tích mẫu đất)
+69|737.8|Bảng số 29
+70|59.7|Định mức
+70|73.5|Đơn Công
+70|80.7|Thời hạn (ca/1 khu vực)
+70|91.5|STT Tên dụng cụ vị suất
+70|100.5|(tháng)
+70|105.2|Nội Ngoại
+70|109.5|tính (Kw)
+70|123.2|nghiệp nghiệp
+70|147.8|1 Tủ đựng tài liệu Cái 96 55
+70|172.3|2 Bàn làm việc Cái 96 198
+70|196.8|3 Ghế tựa Cái 96 198
+70|221.3|4 Chuột máy tính Cái 60 165
+70|245.7|5 Máy tính Casio Cái 60 33
+70|270.2|6 Ổn áp dùng chung Cái 60 70
+70|294.8|7 Lưu điện cho máy tính Cái 60 165
+70|319.3|8 Máy hút bụi Cái 60 2 11
+70|343.8|9 Máy hút ẩm Cái 60 1,5 18
+70|368.3|10 Quạt trần Cái 60 0,1 1,2
+70|392.8|11 Đèn neon Bộ 36 0,04 55
+70|417.2|12 Màn chiếu điện Cái 60 0,5
+70|441.9|13 Bút trình chiếu Cái 60 0,5
+70|466.3|14 Quần áo bảo hộ lao động Bộ 6 3,2
+70|490.8|15 Quần áo mưa Bộ 12 3,2
+70|515.3|16 Ba lô Cái 24 3,2
+70|539.8|17 Bình đựng nước uống Cái 36 3,2
+70|564.3|18 Máy ảnh kĩ thuật số Cái 60 1,5
+70|588.9|Pin máy ảnh kĩ thuật số và
+70|597.9|19 Cục 6 5,8
+70|606.9|máy định vị
+70|629.8|Cơ cấu định mức dụng cụ lao động tại bảng trên theo các nội dung công
+70|647.8|việc:
+70|673.9|Cơ cấu (%)
+70|686.1|STT Nội dung công việc
+70|698.3|Nội nghiệp Ngoại nghiệp
+70|722.8|Tổng số 100,00 100,00
+70|747.3|1 Bước 2: Lập kế hoạch và điều tra lấy mẫu tại thực 39,81 100,00
+71|59.7|Cơ cấu (%)
+71|72.0|STT Nội dung công việc
+71|84.2|Nội nghiệp Ngoại nghiệp
+71|105.8|địa
+71|130.3|Bước 3: Tổng hợp, xử lý thông tin nội nghiệp và
+71|139.3|2 32,41
+71|148.3|ngoại nghiệp
+71|172.8|3 Bước 4: Xây dựng bản đồ đất bị ô nhiễm 27,78
+71|195.7|3. Điều tra lấy mẫu đất
+71|216.7|Bảng số 30
+71|242.7|Đơn Thời Định mức (ca/ mẫu đất)
+71|260.8|STT Danh mục dụng cụ vị hạn
+71|273.0|Nội nghiệp Ngoại nghiệp
+71|278.8|tính (tháng)
+71|303.2|1 Quần áo bảo hộ lao động Bộ 6 0,16
+71|327.8|2 Ba lô Cái 24 0,16
+71|352.3|3 Quần áo mưa Bộ 12 0,08
+71|376.8|4 Bộ dụng cụ đào đất Cái 6 0,16
+71|401.3|5 Máy ảnh kỹ thuật số Cái 60 0,16
+71|425.8|6 Bình đựng nước uống Cái 36 0,16
+71|450.3|7 Mũ cứng Cái 12 0,16
+71|474.9|8 Ô che mưa che nắng Cái 12 0,16
+71|499.3|9 Giầy bảo hộ Cái 6 0,16
+71|523.8|10 Cân điện tử Cái 60 0,16
+71|548.3|Pin máy ảnh kỹ thuật số và máy định
+71|557.3|11 Cục 6 0,03
+71|566.3|vị
+71|590.8|12 Thùng đựng và bảo quản mẫu Cái 5 0,16
+71|613.7|4. Phân tích mẫu đất
+71|634.7|Bảng số 31
+71|660.9|Đơn Thời
+71|669.9|Mã Công suất Định mức
+71|678.9|Tên dụng cụ vị hạn
+71|687.9|hiệu (Kw) (ca/chỉ tiêu)
+71|696.9|tính (tháng)
+71|721.4|1Đ1 Pb
+71|745.8|1 Chai đựng hoá chất Cái 12 0,383
+72|59.7|Đơn Thời
+72|68.7|Mã Công suất Định mức
+72|77.7|Tên dụng cụ vị hạn
+72|86.7|hiệu (Kw) (ca/chỉ tiêu)
+72|95.7|tính (tháng)
+72|120.2|2 Pipet 10ml Cái 12 0,383
+72|144.8|3 Micropipet 1ml Cái 12 0,383
+72|169.3|4 Đầu cone 1ml Cái 1 0,383
+72|193.8|5 Bình tia Cái 36 0,383
+72|218.3|6 Bình định mức 25ml Cái 12 0,383
+72|242.7|7 Bình định mức 50ml Cái 12 0,383
+72|267.2|8 Bình định mức 1000ml Cái 12 0,383
+72|291.8|9 Cốc thủy tinh 250ml Cái 12 0,383
+72|316.3|10 Đũa thủy tinh Cái 12 0,383
+72|340.8|11 Bình tam giác 250ml Cái 12 0,383
+72|365.3|12 Cuvet Graphit Cái 6 0,383
+72|389.8|13 Bình nhựa 2 lít Cái 36 0,383
+72|414.2|14 Bình nhựa 5 lít Cái 36 0,383
+72|438.9|15 Bình nhựa 0,5 lít Cái 36 0,383
+72|463.3|16 Áo blu Cái 12 0,383
+72|487.8|17 Đèn D2 Cái 24 0,383
+72|512.3|18 Đèn Tungsten Cái 24 0,383
+72|536.8|19 Đèn EDL Cái 24 0,383
+72|561.3|20 Găng tay y tế Hộp 0,3 0,006
+72|585.9|21 Khẩu trang y tế Hộp 0,3 0,006
+72|610.4|22 Quạt trần Cái 60 0,1 0,085
+72|634.9|23 Quạt thông gió Cái 60 0,04 0,085
+72|659.3|24 Máy hút bụi Cái 60 2 0,004
+72|683.8|25 Máy hút ẩm Cái 60 1,5 0,032
+72|708.3|26 Đèn neon Bộ 36 0,04 0,383
+72|732.9|27 Tủ đựng tài liệu Cái 96 0,383
+73|59.7|Đơn Thời
+73|68.7|Mã Công suất Định mức
+73|77.7|Tên dụng cụ vị hạn
+73|86.7|hiệu (Kw) (ca/chỉ tiêu)
+73|95.7|tính (tháng)
+73|120.2|28 Bàn làm việc Cái 96 0,383
+73|144.8|29 Ghế tựa Cái 96 0,383
+73|169.3|1Đ2 Cd Như 1Đ1
+73|193.8|1Đ3 Cu Như 1Đ1
+73|218.3|1Đ4 Zn Như 1Đ1
+73|242.7|1Đ5 Cr Như 1Đ1
+73|267.2|1Đ6 Ni Như 1Đ1
+73|291.8|1Đ7 As
+73|316.3|1 Chai đựng hoá chất Cái 12 0,575
+73|340.8|2 Pipet 10ml Cái 12 0,575
+73|365.3|3 Micropipet 1ml Cái 12 0,575
+73|389.8|4 Đầu cone 1ml Cái 1 0,575
+73|414.2|5 Bình tia Cái 36 0,575
+73|438.9|6 Bình định mức 25ml Cái 12 0,575
+73|463.3|7 Bình định mức 50ml Cái 12 0,575
+73|487.8|8 Bình định mức 1000ml Cái 12 0,575
+73|512.3|9 Cốc thủy tinh 250ml Cái 12 0,575
+73|536.8|10 Đũa thủy tinh Cái 12 0,575
+73|561.3|11 Bình tam giác 250ml Cái 12 0,575
+73|585.9|12 Cuvet thạch anh cho FIAS Cái 12 0,320
+73|610.4|13 Đèn D2 Cái 24 0,320
+73|634.9|14 Màng lọc cho FIAS Cái 2 0,320
+73|659.3|15 Đèn Tungsten Cái 24 0,320
+73|683.8|16 Đèn EDL Cái 24 0,320
+73|708.3|17 Bình nhựa 2 lít Cái 36 0,575
+73|732.9|18 Bình nhựa 5 lít Cái 36 0,575
+74|59.7|Đơn Thời
+74|68.7|Mã Công suất Định mức
+74|77.7|Tên dụng cụ vị hạn
+74|86.7|hiệu (Kw) (ca/chỉ tiêu)
+74|95.7|tính (tháng)
+74|120.2|19 Bình nhựa 0,5 lít Cái 36 0,575
+74|144.8|20 Áo blu Cái 12 0,575
+74|169.3|21 Găng tay y tế Hộp 0,3 0,006
+74|193.8|22 Khẩu trang y tế Hộp 0,3 0,006
+74|218.3|23 Quạt trần Cái 60 0,1 0,102
+74|242.7|24 Quạt thông gió Cái 60 0,04 0,102
+74|267.2|25 Máy hút bụi Cái 60 2 0,005
+74|291.8|26 Máy hút ẩm Cái 60 1,5 0,038
+74|316.3|27 Đèn neon Bộ 36 0,04 0,613
+74|340.8|28 Tủ đựng tài liệu Cái 96 0,153
+74|365.3|29 Bàn làm việc Cái 96 0,613
+74|389.8|30 Ghế tựa Cái 96 0,613
+74|414.2|1Đ8 Hg
+74|438.9|1 Chai đựng hoá chất Cái 12 0,575
+74|463.3|2 Pipet 10ml Cái 12 0,575
+74|487.8|3 Micropipet 1ml Cái 12 0,575
+74|512.3|4 Đầu cone 1ml Cái 1 0,575
+74|536.8|5 Bình tia Cái 36 0,575
+74|561.3|6 Bình định mức 25ml Cái 12 0,575
+74|585.9|7 Bình định mức 50ml Cái 12 0,575
+74|610.4|8 Bình định mức 1000ml Cái 12 0,575
+74|634.9|9 Cốc thủy tinh 250ml Cái 12 0,575
+74|659.3|10 Đũa thủy tinh Cái 12 0,575
+74|683.8|11 Bình tam giác 250ml Cái 12 0,575
+74|708.3|12 Cuvet thạch anh cho FIAS Cái 12 0,224
+74|732.9|13 Đèn D2 Cái 24 0,320
+75|59.7|Đơn Thời
+75|68.7|Mã Công suất Định mức
+75|77.7|Tên dụng cụ vị hạn
+75|86.7|hiệu (Kw) (ca/chỉ tiêu)
+75|95.7|tính (tháng)
+75|120.2|14 Màng lọc cho FIAS Cái 2 0,320
+75|144.8|15 Đèn Tungsten Cái 24 0,320
+75|169.3|16 Đèn EDL Cái 24 0,320
+75|193.8|17 Bình nhựa 2 lít Cái 36 0,575
+75|218.3|18 Bình nhựa 5 lít Cái 36 0,575
+75|242.7|19 Bình nhựa 0,5 lít Cái 36 0,575
+75|267.2|20 Áo blu Cái 12 0,575
+75|291.8|21 Găng tay y tế Hộp 0,3 0,006
+75|316.3|22 Khẩu trang y tế Hộp 0,3 0,006
+75|340.8|23 Quạt trần Cái 60 0,1 0,102
+75|365.3|24 Quạt thông gió Cái 60 0,04 0,102
+75|389.8|25 Máy hút bụi Cái 60 2 0,005
+75|414.2|26 Máy hút ẩm Cái 60 1,5 0,038
+75|438.9|27 Đèn neon Bộ 36 0,04 0,613
+75|463.3|28 Tủ đựng tài liệu Cái 96 0,153
+75|487.8|29 Bàn làm việc Cái 96 0,613
+75|512.3|30 Ghế tựa Cái 96 0,613
+75|535.2|Điều 19. Định mức tiêu hao vật liệu
+75|556.2|1. Điều tra, đánh giá ô nhiễm đất (không bao gồm các nội dung điều tra, đánh
+75|574.2|giá ô nhiễm đất theo khu vực điều tra; điều tra, lấy mẫu đất; phân tích mẫu đất)
+75|595.2|Bảng số 32
+75|621.3|Định mức (tính cho tỉnh)
+75|624.5|Đơn vị
+75|633.5|STT Tên vật liệu
+75|642.5|tính
+75|645.9|Nội nghiệp Ngoại nghiệp
+75|670.4|1 USB (32G) Cái 0,13 0,28
+75|694.9|2 Mực in A3 Hộp 0,07
+75|719.3|3 Mực in A4 Hộp 1,28
+75|743.8|4 Mực in màu A4 Hộp 0,27
+76|59.2|5 Mực in Ploter (06 hộp) Bộ 0,07
+76|83.7|6 Mực phô tô Hộp 0,34
+76|108.2|9 Giấy A3 Gram 0,13
+76|132.8|10 Giấy A4 Gram 3,03
+76|157.3|11 Giấy in A0 Cuộn 0,20
+76|181.8|12 Đầu phun màu A0 Chiếc 0,07
+76|206.3|13 Đầu phun màu A4 Chiếc 0,13
+76|230.7|14 Sổ công tác Quyển 2,02 4,23
+76|255.2|15 Thùng tôn đựng tài liệu Cái 0,27
+76|279.8|16 Ổ cứng gắn ngoài (2TB) Cái 0,20
+76|302.7|Cơ cấu định mức tiêu hao vật liệu tại bảng trên theo các nội dung công
+76|320.7|việc:
+76|346.8|Cơ cấu (%)
+76|359.0|STT Nội dung công việc
+76|371.3|Nội nghiệp Ngoại nghiệp
+76|395.8|Tổng số 100,00 100,00
+76|420.2|Bước 1: Thu thập thông tin, tài liệu, số liệu, bản đồ và
+76|429.2|1 33,67 100
+76|438.3|khảo sát sơ bộ tại thực địa
+76|462.9|Bước 5: Phân tích đánh giá thực trạng, nguyên nhân ô
+76|471.9|2 23,08
+76|480.9|nhiễm đất và giải pháp giảm thiểu ô nhiễm đất
+76|505.3|Bước 6: Xây dựng báo cáo kết quả điều tra, đánh giá ô
+76|514.3|3 43,25
+76|523.3|nhiễm đất
+76|546.2|2. Điều tra, đánh giá ô nhiễm đất theo khu vực điều tra (không bao gồm
+76|564.2|các nội dung điều tra, lấy mẫu đất; phân tích mẫu đất)
+76|585.2|Bảng số 33
+76|611.3|Định mức
+76|625.1|Đơn vị
+76|632.3|STT Tên vật liệu (tính cho 1 khu vực)
+76|643.1|tính
+76|656.8|Nội nghiệp Ngoại nghiệp
+76|681.3|1 USB (32G) Cái 0,07
+76|705.9|2 Mực in A3 Hộp 0,04
+76|730.4|3 Mực in A4 Hộp 0,67
+77|59.7|Định mức
+77|73.5|Đơn vị
+77|80.7|STT Tên vật liệu (tính cho 1 khu vực)
+77|91.5|tính
+77|105.2|Nội nghiệp Ngoại nghiệp
+77|129.8|4 Mực in màu A4 Hộp 0,14
+77|154.3|5 Mực in Ploter (06 hộp) Bộ 0,04
+77|178.8|6 Mực phô tô Hộp 0,18
+77|203.3|9 Giấy A3 Gram 0,07
+77|227.7|10 Giấy A4 Gram 1,58
+77|252.2|11 Giấy in A0 Cuộn 0,11
+77|276.8|12 Đầu phun màu A0 Chiếc 0,04
+77|301.3|13 Đầu phun màu A4 Chiếc 0,07
+77|325.8|14 Sổ công tác Quyển 1,05 0,25
+77|350.3|15 Thùng tôn đựng tài liệu Cái 0,14
+77|374.8|16 Ổ cứng gắn ngoài (2TB) Cái 0,11
+77|397.6|Cơ cấu định mức tiêu hao vật liệu tại bảng trên theo các nội dung công
+77|415.6|việc:
+77|441.9|Cơ cấu (%)
+77|454.1|STT Nội dung công việc
+77|466.3|Nội nghiệp Ngoại nghiệp
+77|490.8|Tổng số 100,00 100,00
+77|515.3|1 Bước 2: Lập kế hoạch và điều tra lấy mẫu tại thực địa 39,81 100
+77|539.8|Bước 3: Tổng hợp, xử lý thông tin nội nghiệp và ngoại
+77|548.8|2 32,41
+77|557.8|nghiệp
+77|582.3|3 Bước 4: Xây dựng bản đồ đất bị ô nhiễm 27,78
+77|605.3|3. Điều tra lấy mẫu đất
+77|626.3|Bảng số 34
+77|652.4|Đơn vị Định mức
+77|661.4|STT Tên vật liệu
+77|670.4|tính (tính cho 01 mẫu đất)
+77|694.9|1 Sổ công tác Quyển 0,03
+77|719.3|2 Túi PE (zipper) Cái 0,64
+77|743.8|3 Túi Zipper bạc Cái 0,64
+78|54.6|4. Phân tích mẫu đất
+78|75.7|Bảng số 35
+78|101.7|Mã Đơn vị Định mức
+78|110.7|Tên vật liệu
+78|119.7|hiệu tính (tính cho 01 chỉ tiêu)
+78|144.2|1Đ1 Pb
+78|168.8|1 Dung dịch chuẩn gốc 1000ppm ml 0,639
+78|193.3|2 HNO ml 6,390
+78|197.4|3
+78|217.8|3 H O ml 6,390
+78|221.8|2 2
+78|242.3|4 NaOH gam 6,390
+78|266.8|5 NH NO gam 6,390
+78|270.8|4 3
+78|291.2|6 Bột Pd gam 0,001
+78|315.8|7 Cồn ml 6,390
+78|340.3|8 Giấy lọc Hộp 0,038
+78|364.8|9 Sổ công tác Cuốn 0,003
+78|389.3|10 Giấy lau Hộp 0,006
+78|413.8|11 Khí argon Bình 0,001
+78|438.3|1Đ2 Cd Như 1Đ1
+78|462.9|1Đ3 Cu Như 1Đ1
+78|487.3|1Đ4 Zn Như 1Đ1
+78|511.8|1Đ5 Cr Như 1Đ1
+78|536.3|1Đ6 Ni Như 1Đ1
+78|560.8|1Đ7 As
+78|585.3|1 Dung dịch chuẩn gốc 1000ppm ml 0,639
+78|609.9|2 H O ml 6,390
+78|614.0|2 2
+78|634.4|3 HNO ml 6,390
+78|638.4|3
+78|658.9|4 H SO ml 1,278
+78|662.9|2 4
+78|683.3|5 HCl ml 3,195
+78|707.8|6 KI gam 1,278
+78|732.3|7 NaOH gam 6,390
+79|59.7|Mã Đơn vị Định mức
+79|68.7|Tên vật liệu
+79|77.7|hiệu tính (tính cho 01 chỉ tiêu)
+79|102.2|8 NaBH gam 0,192
+79|106.3|4
+79|126.8|9 Cồn ml 6,390
+79|151.3|10 Sổ công tác Cuốn 0,003
+79|175.8|11 Giấy lau Hộp 0,006
+79|200.3|12 Khí argon Bình 0,001
+79|224.7|13 Khí axetylen Bình 0,001
+79|249.2|1Đ8 Hg
+79|273.8|1 Dung dịch chuẩn gốc 1000ppm ml 0,639
+79|298.3|2 H O ml 6,390
+79|302.4|2 2
+79|322.8|3 HNO ml 6,390
+79|326.9|3
+79|347.3|4 H SO ml 1,278
+79|351.3|2 4
+79|371.8|5 HCl ml 3,195
+79|396.2|6 KMnO gam 0,639
+79|400.3|4
+79|420.8|7 K S O gam 0,639
+79|424.9|2 2 8
+79|445.3|8 NH OCl gam 0,639
+79|449.4|4
+79|469.8|9 SnCl .2H O gam 0,320
+79|473.9|2 2
+79|494.3|10 Cồn ml 6,390
+79|518.8|11 Giấy lọc Hộp 0,032
+79|543.3|12 Sổ công tác Cuốn 0,003
+79|567.9|13 Giấy lau Hộp 0,006
+79|592.3|14 Khí argon Bình 0,001
+79|616.9|15 Khí axetylen Bình 0,001
+79|639.7|Điều 20. Định mức tiêu hao năng lượng
+79|660.7|1. Điều tra, đánh giá ô nhiễm đất (không bao gồm các nội dung điều tra, đánh
+79|678.7|giá ô nhiễm đất theo khu vực điều tra; phân tích mẫu đất)
+79|699.7|Bảng số 36
+79|725.8|Đơn Định mức
+79|736.4|STT Danh mục năng lượng
+79|745.4|vị tính (tính cho tỉnh)
+80|59.7|Nội Ngoại
+80|77.7|nghiệp nghiệp
+80|102.2|1 Điện năng tiêu hao sử dụng dụng cụ lao động Kwh 741
+80|126.8|2 Điện năng tiêu hao sử dụng máy móc thiết bị Kwh 897
+80|149.7|Cơ cấu định mức tiêu hao năng lượng tại bảng trên theo các nội dung công
+80|167.7|việc:
+80|193.8|Cơ cấu (%)
+80|206.0|STT Nội dung công việc
+80|218.3|Nội nghiệp Ngoại nghiệp
+80|242.7|Tổng số 100,00 0
+80|267.2|Bước 1: Thu thập thông tin, tài liệu, số liệu, bản đồ và
+80|276.2|1 51,28
+80|285.2|khảo sát sơ bộ tại thực địa
+80|309.8|Bước 5: Phân tích đánh giá thực trạng, nguyên nhân ô
+80|318.8|2 23,08
+80|327.8|nhiễm đất và giải pháp giảm thiểu ô nhiễm đất
+80|352.3|Bước 6: Xây dựng báo cáo kết quả điều tra, đánh giá ô
+80|361.3|3 25,64
+80|370.3|nhiễm đất
+80|393.2|2. Điều tra, đánh giá ô nhiễm đất theo khu vực điều tra (không bao gồm
+80|411.2|nội dung phân tích mẫu đất)
+80|432.2|Bảng số 37
+80|458.3|Định mức
+80|479.3|STT Danh mục năng lượng Đơn vị tính (tính cho 1 khu vực)
+80|503.8|Nội nghiệp Ngoại nghiệp
+80|528.3|Điện năng tiêu hao sử dụng dụng cụ
+80|537.3|1 Kwh 457
+80|546.3|lao động
+80|570.9|Điện năng tiêu hao sử dụng máy móc
+80|579.9|2 Kwh 553
+80|588.9|thiết bị
+80|611.8|Cơ cấu định mức tiêu hao năng lượng tại bảng trên theo các nội dung công
+80|629.8|việc:
+80|655.9|Cơ cấu (%)
+80|668.1|STT Nội dung công việc
+80|680.3|Nội nghiệp Ngoại nghiệp
+80|704.8|Tổng số 100,00 0
+80|729.3|1 Bước 2: Lập kế hoạch và điều tra lấy mẫu tại thực địa 39,81
+81|59.7|Cơ cấu (%)
+81|72.0|STT Nội dung công việc
+81|84.2|Nội nghiệp Ngoại nghiệp
+81|108.8|Bước 3: Tổng hợp, xử lý thông tin nội nghiệp và ngoại
+81|117.8|2 32,41
+81|126.8|nghiệp
+81|151.3|3 Bước 4: Xây dựng bản đồ đất bị ô nhiễm 27,78
+81|174.2|3. Phân tích mẫu đất
+81|195.2|Bảng số 38
+81|221.3|Định mức
+81|230.3|STT Danh mục năng lượng Đơn vị tính
+81|239.3|(tính cho 01 chỉ tiêu)
+81|263.8|1 Điện năng tiêu hao cho thông số Pb Kwh 17,78
+81|288.2|2 Điện năng tiêu hao cho thông số Cd Kwh 17,78
+81|312.8|3 Điện năng tiêu hao cho thông số As Kwh 26,83
+81|337.3|4 Điện năng tiêu hao cho thông số Cu Kwh 17,78
+81|361.8|5 Điện năng tiêu hao cho thông số Zn Kwh 17,78
+81|386.3|6 Điện năng tiêu hao cho thông số Cr Kwh 17,78
+81|410.8|7 Điện năng tiêu hao cho thông số Ni Kwh 17,78
+81|435.3|8 Điện năng tiêu hao cho thông số Hg Kwh 17,93
+81|458.3|Điều 21. Định mức tiêu hao nhiên liệu
+81|479.3|1. Điều tra, đánh giá ô nhiễm đất (không bao gồm các nội dung điều tra, đánh
+81|497.3|giá ô nhiễm đất theo khu vực điều tra; điều tra, lấy mẫu đất)
+81|518.3|Bảng số 39
+81|544.3|Định mức (tính cho tỉnh)
+81|547.6|Đơn vị
+81|556.6|STT Danh mục nhiên liệu
+81|565.6|tính
+81|568.8|Nội nghiệp Ngoại nghiệp
+81|593.3|Xăng xe Lít 3.090
+81|616.2|Cơ cấu định mức tiêu hao nhiên liệu tại bảng trên theo các nội dung công
+81|634.2|việc:
+81|660.3|Cơ cấu (%)
+81|672.5|STT Nội dung công việc
+81|684.9|Nội nghiệp Ngoại nghiệp
+81|709.4|Tổng số 0 100,00
+81|733.8|Bước 1: Thu thập thông tin, tài liệu, số liệu, bản đồ và
+81|742.8|1 100,00
+81|751.8|khảo sát sơ bộ tại thực địa
+82|59.7|Cơ cấu (%)
+82|72.0|STT Nội dung công việc
+82|84.2|Nội nghiệp Ngoại nghiệp
+82|108.8|Bước 5: Phân tích đánh giá thực trạng, nguyên nhân ô
+82|117.8|2
+82|126.8|nhiễm đất và giải pháp giảm thiểu ô nhiễm đất
+82|151.3|Bước 6: Xây dựng báo cáo kết quả điều tra, đánh giá ô
+82|160.3|3
+82|169.3|nhiễm đất
+82|192.2|2. Điều tra, lấy mẫu đất
+82|213.2|Bảng số 40
+82|239.3|Định mức
+82|248.3|STT Danh mục nhiên liệu Đơn vị tính
+82|257.3|(tính cho 01 mẫu đất)
+82|281.8|1 Xăng xe điều tra lấy mẫu đất Lít 3,2
+82|325.6|Điều 22. Định mức sử dụng máy móc, thiết bị
+82|346.6|1. Điều tra, đánh giá ô nhiễm đất (không bao gồm các nội dung điều tra, đánh
+82|364.6|giá ô nhiễm đất theo khu vực điều tra; điều tra, lấy mẫu đất; phân tích mẫu đất)
+82|385.6|Bảng số 41
+82|411.8|Định mức
+82|416.5|Thời
+82|425.5|Đơn Công
+82|432.9|hạn sử (ca/tỉnh)
+82|443.5|STT Tên thiết bị vị suất
+82|452.5|dụng
+82|457.3|Nội Ngoại
+82|461.5|tính (Kw/h)
+82|470.5|(tháng)
+82|475.3|nghiệp nghiệp
+82|499.8|1 Máy vi tính Bộ 60 0,035 367
+82|524.3|2 Máy điều hòa nhiệt độ Bộ 96 2,2 34
+82|548.8|3 Máy tính xách tay Cái 60 0,035 25
+82|573.3|4 Máy scan A4 Cái 60 0,4 0,5
+82|597.9|5 Máy in A3 Cái 60 0,5 0,3
+82|622.4|6 Máy in màu A4 Cái 60 0,35 0,2
+82|646.9|7 Máy in A4 Cái 60 0,35 0,7
+82|671.3|8 Máy in Plotter Cái 60 0,4 1,0
+82|695.8|9 Máy chiếu Projector Bộ 60 0,5 0,7
+82|720.3|10 Bộ máy tính cấu hình cao Cái 60 0,035 66
+82|744.9|11 Máy phô tô Cái 96 1,5 3,5
+83|59.7|12 Máy định vị GPS cầm tay Cái 60 25
+83|84.2|13 Máy tính bảng Cái 60 0,035 25
+83|107.2|Cơ cấu định mức sử dụng máy móc, thiết bị tại bảng trên theo các nội
+83|125.2|dung công việc:
+83|151.3|Cơ cấu (%)
+83|163.5|STT Nội dung công việc
+83|175.8|Nội nghiệp Ngoại nghiệp
+83|200.3|Tổng số 100,00 100,00
+83|224.7|Bước 1: Thu thập thông tin, tài liệu, số liệu, bản đồ và
+83|233.7|1 51,28 100,00
+83|242.7|khảo sát sơ bộ tại thực địa
+83|267.2|Bước 5: Phân tích đánh giá thực trạng, nguyên nhân ô
+83|276.2|2 23,08
+83|285.2|nhiễm đất và giải pháp giảm thiểu ô nhiễm đất
+83|309.8|Bước 6: Xây dựng báo cáo kết quả điều tra, đánh giá ô
+83|318.8|3 25,64
+83|327.8|nhiễm đất
+83|350.7|2. Điều tra, đánh giá ô nhiễm đất theo khu vực điều tra (không bao gồm
+83|368.7|các nội dung điều tra, lấy mẫu đất; phân tích mẫu đất)
+83|389.7|Bảng số 42
+83|415.8|Định mức
+83|429.5|Đơn Thời hạn Công
+83|436.8|(ca/1 khu vực)
+83|447.5|STT Tên thiết bị vị sử dụng suất
+83|461.3|Nội Ngoại
+83|465.5|tính (tháng) (Kw/h)
+83|479.3|nghiệp nghiệp
+83|503.8|1 Máy vi tính Bộ 60 0,035 264
+83|528.3|2 Máy điều hòa nhiệt độ Bộ 96 2,2 24
+83|552.9|3 Máy tính xách tay Cái 60 0,035 1,5
+83|577.3|4 Máy scan A4 Cái 60 0,4 0,4
+83|601.8|5 Máy in A3 Cái 60 0,5 0,2
+83|626.3|6 Máy in màu A4 Cái 60 0,35 0,1
+83|650.8|7 Máy in A4 Cái 60 0,35 0,5
+83|675.3|8 Máy in Plotter Cái 60 0,4 0,8
+83|699.9|9 Máy chiếu Projector Bộ 60 0,5 0,5
+83|724.4|10 Bộ máy tính cấu hình cao Cái 60 0,035 47
+83|748.8|11 Máy phô tô Cái 96 1,5 2,5
+84|59.7|Định mức
+84|73.5|Đơn Thời hạn Công
+84|80.7|(ca/1 khu vực)
+84|91.5|STT Tên thiết bị vị sử dụng suất
+84|105.2|Nội Ngoại
+84|109.5|tính (tháng) (Kw/h)
+84|123.2|nghiệp nghiệp
+84|147.8|12 Máy định vị GPS cầm tay Cái 60 1,5
+84|172.3|13 Máy tính bảng Cái 60 0,035 1,5
+84|216.2|Cơ cấu định mức sử dụng máy móc, thiết bị tại bảng trên theo các nội
+84|234.2|dung công việc:
+84|260.3|Cơ cấu (%)
+84|272.5|STT Nội dung công việc
+84|284.8|Nội nghiệp Ngoại nghiệp
+84|309.2|Tổng số 100,00 100,00
+84|333.8|1 Bước 2: Lập kế hoạch và điều tra lấy mẫu tại thực địa 39,81 100,00
+84|358.3|Bước 3: Tổng hợp, xử lý thông tin nội nghiệp và ngoại
+84|367.3|2 32,41
+84|376.3|nghiệp
+84|400.8|3 Bước 4: Xây dựng bản đồ đất bị ô nhiễm 27,78
+84|423.7|3. Điều tra, lấy mẫu đất
+84|444.7|Bảng số 43
+84|470.8|Đơn Thời hạn Công
+84|478.3|Định
+84|488.8|STT Tên thiết bị vị sử dụng suất
+84|499.3|(ca/ mẫu đất)
+84|506.8|tính (tháng) (Kw/h)
+84|531.3|1 Máy định vị GPS cầm tay Cái 60 0,16
+84|555.9|2 Máy tính bảng Cái 60 0,035 0,16
+84|580.3|3 Máy tính xách tay Cái 60 0,035 0,16
+84|604.8|4 Ô tô bán tải Cái 180 0,24
+84|627.7|4. Phân tích mẫu đất
+84|648.7|Bảng số 44
+84|674.8|Đơn vị Thời hạn Công suất Định mức
+84|683.8|Mã hiệu Danh mục máy móc, thiết bị
+84|692.8|tính (tháng) (Kw) (ca/chỉ tiêu)
+84|717.3|1Đ1 Pb
+84|741.9|1 Tủ hút Cái 96 0,1 0,128
+85|59.7|Đơn vị Thời hạn Công suất Định mức
+85|68.7|Mã hiệu Danh mục máy móc, thiết bị
+85|77.7|tính (tháng) (Kw) (ca/chỉ tiêu)
+85|99.2|2 Tủ sấy Cái 120 0,3 0,128
+85|117.8|3 Tủ bảo quản mẫu Cái 96 0,16 0,179
+85|136.3|4 Tủ lưu hóa chất Cái 96 0,16 0,179
+85|154.8|5 Lò vi sóng Cái 120 0,1 0,019
+85|173.3|6 Cân phân tích mẫu Cái 96 0,06 0,179
+85|194.7|7 Máy quang phổ AAS Bộ 120 3 0,064
+85|219.2|8 Thiết bị cất nước 2 lần Bộ 120 0,18 0,128
+85|243.8|9 Máy điều hòa nhiệt độ Cái 96 2.2 0,043
+85|268.3|1Đ2 Cd Như 1Đ1
+85|292.8|1Đ3 Cu Như 1Đ1
+85|317.3|1Đ4 Zn Như 1Đ1
+85|341.8|1Đ5 Cr Như 1Đ1
+85|366.2|1Đ6 Ni Như 1Đ1
+85|390.8|1Đ7 As
+85|415.3|1 Tủ hút Cái 96 0,1 0,128
+85|439.8|2 Tủ sấy Cái 120 0,3 0,128
+85|464.3|3 Tủ bảo quản mẫu Cái 96 0,16 0,179
+85|488.8|4 Tủ lưu hóa chất Cái 96 0,16 0,179
+85|513.3|5 Lò vi sóng Cái 120 0,1 0,019
+85|537.9|6 Cân phân tích mẫu Cái 96 0,06 0,179
+85|562.3|7 Máy quang phổ AAS Bộ 120 3 0,064
+85|586.8|8 Bộ phân tích thủy ngân và asen Bộ 120 0,6 0,383
+85|611.3|9 Thiết bị cất nước 2 lần Bộ 120 0,18 0,128
+85|635.8|10 Máy điều hòa nhiệt độ Cái 96 2,2 0,043
+85|660.3|1Đ8 Hg Như 1Đ7

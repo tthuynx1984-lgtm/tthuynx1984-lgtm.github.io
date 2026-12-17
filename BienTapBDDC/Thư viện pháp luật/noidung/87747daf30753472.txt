@@ -1,0 +1,332 @@
+1|30.7|Phụ lục số 81
+1|43.8|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ ĐÀ BẮC
+1|57.2|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|70.0|ĐVT: 1.000 đồng/m²
+1|88.5|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|95.0|STT Tên đường phố
+1|102.0|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|123.3|Đất vườn của ông Trần
+1|129.8|Nhà ông Chín Hương, tiểu
+1|136.3|Thành Chung (cũ) ngang
+1|142.8|1 khu Thạch Lý ngang sang 8.250 3.700 2.650 3.100 1.410 1.000 2.710 1.610 990
+1|149.2|sang nhà bà Nguyễn Thị
+1|155.7|Hạt giao thông
+1|162.2|Bàng, xóm Trúc Sơn
+1|183.9|Nhà ông Hiền Hậu tiểu khu
+1|190.4|Ngã ba Trung tâm y tế
+1|196.9|Liên Phương ngang sang
+1|203.4|2 ngang sang nhà ông Bảy 12.000 5.250 4.000 4.500 1.990 1.530 3.940 1.910 1.330
+1|209.9|BCH quân sự huyện Đà Bắc
+1|216.4|Hoan, tiểu khu Thạch Lý
+1|222.8|(cũ)
+1|238.6|Nhà ông Mai Nhâm tiểu khu
+1|245.0|Hết khuôn viên xưởng vật
+1|251.5|Liên Phương ngang sang
+1|258.0|3 Đường Tỉnh lộ 433 liệu Thắng Lý ngang sang 12.000 5.250 4.000 4.500 1.990 1.530 3.940 1.910 1.330
+1|264.5|BCH quân sự huyện Đà Bắc
+1|271.0|ngã ba rẽ vào hồ Mu Công
+1|277.4|(cũ)
+1|294.7|Giáp xưởng vật liệu Thắng
+1|301.2|Ngã ba đường rẽ đi mỏ đá
+1|307.7|4 Lý ngang sang ngã ba rẽ vào 4.700 2.350 1.580 1.770 890 610 1.560 790 530
+1|314.2|Tầy Măng
+1|320.7|hồ Ngu Công
+1|335.4|Nhà ông Nguyễn Văn Dĩ
+1|341.9|Hết địa giới hành chính xã
+1|348.4|5 ngang sang đất ông Nguyễn 3.500 1.890 1.540 2.340 1.290 1.060 2.050 1.110 910
+1|354.9|Đà Bắc (giáp xã Cao Sơn)
+1|361.3|Ngọc Quỳnh
+1|377.3|Hai bên đường tỉnh 433 từ
+1|390.3|6 giáp đất nhà bà Nguyễn Thị Giáp phường Tân Hoà 3.500 1.890 1.540 2.340 1.290 1.060 2.050 1.110 910
+1|403.2|Bàng
+1|419.1|Ngã ba nhà ông Phí Hoàng
+1|432.0|Nam, tiểu khu Đoàn Kết
+1|438.5|7 Ngã ba Trung tâm y tế xã 7.250 3.250 2.330 2.720 1.240 890 2.380 1.080 780
+1|445.0|(đối diện cổng Sân vận động
+1|458.0|mini xã)
+1|477.5|Ngã ba rẽ sân bóng Mó La
+1|483.5|Đường OxPam Nhà ông Đặng Xuân Hải,
+1|490.5|8 ngang sang nhà ông Ngô 5.250 2.630 1.770 1.980 990 670 1.740 880 590
+1|497.0|tiểu khu Đoàn Kết
+1|503.4|Thuỳ Châm, tiểu khu Mó La
+1|523.0|Nhà Phùng Thanh Mường
+1|529.5|Hết khuôn viên nhà ông
+1|536.0|9 (cũ) ngang sang nhà ông 3.500 1.890 1.540 2.340 1.290 1.060 2.050 1.110 910
+1|542.5|Phùng Quý Tận
+1|548.9|Đinh Văn Ngôn
+1|571.7|364 Bảng giá đất xã Đà Bắc
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.1|STT Tên đường phố
+2|44.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|56.8|Cầu Tình (trục đường
+2|69.8|OxPam) đi qua các xóm
+2|76.3|10 Ngã 3 Tân Lý 1.700 920 750 1.140 630 520 990 540 450
+2|82.8|Tràng, xóm Mè, xóm Mít,
+2|95.7|xóm Hào Tân
+2|115.5|Ngầm Riêng đến ngã ba
+2|128.5|xóm Tình đi theo trục đường
+2|141.4|nhựa hướng đi nhà máy giấy
+2|147.9|Ngã tư nhà bà Nguyễn Thị
+2|154.4|11 Thuận Phát qua các xóm 1.700 920 750 1.140 630 520 990 540 450
+2|160.9|Khuyên xóm Hào Phú
+2|167.4|Riêng, xóm Tình, xóm
+2|180.3|Tràng, xóm Tân Lý, xóm
+2|193.3|Quyết Chiến, xóm Hào Phú
+2|208.9|Đường OxPam
+2|213.0|Ngã 3 nhà Phượng Hằng
+2|219.5|Ngã ba nhà ông Nguyễn
+2|226.0|12 xóm Hào Tân qua nhà văn 1.700 920 750 1.140 630 520 990 540 450
+2|232.4|Thanh Huyên, xóm Hào Tân
+2|238.9|hoá xóm Hào Tân
+2|252.0|Nhà ông Đinh Công Huân,
+2|258.5|Ngã tư nhà bà Nguyễn Thị
+2|265.0|13 xóm Quyết Chiến đi qua 1.350 800 470 600 310 180 530 300 180
+2|271.4|Khuyên xóm Hào Phú
+2|277.9|Trường tiểu học Hào Lý cũ
+2|297.5|Ngã ba trường tiểu học Hào Ngã ba nhà ông Đinh Công
+2|304.0|14 730 720 600 450 260 210 400 220 180
+2|310.5|Lý đi qua Trạm y tế Hào Lý Mân, xóm Hào Phú
+2|333.0|Ngã ba nhà ông Nguyễn
+2|339.5|Ngã ba nhà bà Quách Thị
+2|346.0|15 Thanh Huyên, xóm Hào Tân 1.350 800 470 600 310 180 530 300 180
+2|352.5|Khen
+2|358.9|hướng đi xóm Hào Phú
+2|385.6|Đất hai bên đường liên xã
+2|398.5|(đường nhựa) thuộc địa phận
+2|411.5|16 xóm Doi và Đường xuống 1.700 920 750 1.140 630 520 990 540 450
+2|424.5|bến thuyền xóm Doi, xã
+2|437.4|Hiền Lương cũ
+2|456.5|Các trục đường liên
+2|461.1|Hết khuôn viên thửa đất của
+2|467.6|xã Nhà ông Đinh Hồng Mơ,
+2|474.0|17 Homestay Hữu Thảo, xóm 1.700 920 750 1.140 630 520 990 540 450
+2|480.5|xóm Ké
+2|487.0|Ké
+2|500.1|Ngã ba nhà bà Hoa Sơn, Khu bãi gỗ (cũ) xóm Tân
+2|506.6|18 1.050 570 470 710 390 320 620 340 280
+2|513.0|xóm Trúc Sơn Sơn
+2|526.1|Hết khuôn viên thửa đất nhà
+2|532.6|Điểm đầu nhà ông Triệu
+2|539.1|19 ông Nguyễn Văn Minh, xóm 1.700 920 750 1.140 630 520 990 540 450
+2|545.6|Văn Nông, xóm Mái
+2|552.1|Mái
+2|571.7|365 Bảng giá đất xã Đà Bắc
+3|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|37.1|STT Tên đường phố
+3|44.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|59.2|Ngã ba Mu Công hướng đi Địa phận thị trấn Đà Bắc
+3|65.7|20 4.250 2.130 1.430 1.600 810 540 1.410 710 470
+3|72.2|xóm Doi (cũ)
+3|94.0|21 Ngã ba trụ sở dự án 747 (cũ) Giáp xóm Riêng 4.250 2.130 1.430 1.600 810 540 1.410 710 470
+3|117.6|Ngã tư chợ Xép đi sân vận
+3|124.0|22 Đường Tỉnh lộ 433 2.700 1.490 1.080 1.220 680 490 980 540 400
+3|130.5|động
+3|147.6|Ngã ba nhà ông Tuấn tiểu
+3|154.0|23 Nhà ông Thắng Hà 2.700 1.490 1.080 1.220 680 490 980 540 400
+3|160.5|khu Đoàn Kết
+3|176.0|Ngã ba sân vận động trung Ngã tư sau Trung tâm văn
+3|182.5|24 1.700 920 750 1.140 630 520 990 540 450
+3|189.0|tâm xã hóa xã Đà Bắc
+3|208.2|Ngã ba nhà ông Hiển Thuý, Ngã ba nhà ông Khuất Duy
+3|221.2|25 tiểu khu Đoàn Kết hướng di Bộ (Tuyến), tiêu khu Đoàn 3.500 1.890 1.540 2.340 1.290 1.060 2.050 1.110 910
+3|234.1|Tài Choòng Kết
+3|257.9|Ngã 3 nhà ông Đinh Quốc Hết khuôn viên đất nhà ông
+3|270.8|26 Bản, tiểu khu Bờ nối từ Đinh Văn Thoại, tiểu khu 2.700 1.490 1.080 1.220 680 490 980 540 400
+3|283.8|đường 433 đi Tài Choòng Mó La
+3|304.6|Các trục đường chính
+3|308.5|Ngã tư chợ Xép đi qua
+3|315.0|27 Đường tỉnh 433 2.700 1.490 1.080 1.220 680 490 980 540 400
+3|321.5|trường tiểu học Kim Đồng
+3|343.6|28 Ngã ba nhà bà Thuý Sự Nhà bà Khanh Toàn (cũ) 2.700 1.490 1.080 1.220 680 490 980 540 400
+3|367.2|Ngã ba nhà Hơn Tỉnh đi qua Ngã ba nối với đường Trúc
+3|373.7|29 720 620 530 490 430 360 430 360 320
+3|380.2|Trường mầm non Trúc Sơn Sơn đi xóm Phủ
+3|408.0|Ngã ba đường đi vào UBND
+3|421.0|30 xã Toàn Sơn cũ qua lối rẽ Nhà ông Đinh Văn Tiện 720 620 530 490 430 360 430 360 320
+3|434.0|nhà ông Bàn Văn Sơn
+3|455.2|Ngã 3 nhà bà Cúc Chiêu
+3|461.7|31 Mỏ đá Trúc Sơn 1.700 920 750 1.140 630 520 990 540 450
+3|468.2|(cũ)
+3|484.5|32 Hai bên đường xóm Phủ Địa phận xóm Rãnh 720 620 530 490 430 360 430 360 320
+3|507.4|Hai bên đường trục chính từ
+3|513.9|33 Giáp phường Tân Hoà 720 620 530 490 430 360 430 360 320
+3|520.4|xóm Rãnh
+3|540.2|Nhà ông Bùi Văn Xông,
+3|546.7|34 Ngã 3 nghĩa địa xã Đà Bắc 720 620 530 490 430 360 430 360 320
+3|553.1|xóm Tân Sơn
+3|571.7|366 Bảng giá đất xã Đà Bắc
+4|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|37.1|STT Tên đường phố
+4|44.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|56.8|Ngã ba đường đi mỏ đá Tầy Ngã ba trường Tiểu học và
+4|63.3|35 1.350 800 470 600 310 180 530 300 180
+4|69.8|Măng trung học cơ sở Lê Lợi
+4|82.9|Ngã ba nghĩa địa TK Tầy
+4|89.4|Hết khuôn viên đất nhà ông
+4|95.8|36 Măng đi khu tái định cư Bưa 1.350 800 470 600 310 180 530 300 180
+4|102.3|Xa Đức Chí
+4|108.8|Trùng
+4|121.9|Ngã ba nhà ông Phí Đình Ngã 3 nối với đường tỉnh
+4|128.4|37 1.350 800 470 600 310 180 530 300 180
+4|134.8|Thọ 433
+4|147.9|Ngã ba nhà ông Bùi Văn
+4|154.4|Ngã 3 nối với đường tỉnh
+4|160.9|38 Chiến (cũ) đi tiểu khu Kim 1.350 800 470 600 310 180 530 300 180
+4|167.4|433
+4|173.8|Lý
+4|186.9|Ngã ba trường mầm non Nhà ông Tô Xuân Dũng,
+4|193.4|39 1.350 800 470 600 310 180 530 300 180
+4|199.9|Kim Lý tiểu khu Kim Lý
+4|213.0|Nhà ông Nguyễn Tuấn Châu
+4|219.5|Nhà ông Đinh Công Nhiên,
+4|226.0|40 (Kín), tiểu khu Hương Lý 1.350 800 470 600 310 180 530 300 180
+4|232.4|tiểu khu Hương Lý
+4|238.9|(nối đường 433)
+4|255.2|Nga ba nhà ông Đinh Xuân
+4|261.7|Nối với đường thị trấn Đà
+4|268.2|41 Hồng, xóm Mè hướng đi đập 680 580 500 450 400 350 400 350 300
+4|274.7|Bắc đi Thanh Sơn, Phú Thọ
+4|281.2|Toong
+4|296.2|Các trục đường liên Ngã ba Kim Lý (nhà bà Đào Ngã ba gần ông Hà Văn Nhẽ
+4|303.9|42 1.350 800 470 600 310 180 530 300 180
+4|309.1|thôn Thị Nhân) xóm Riêng
+4|323.4|Ngã ba nhà ông Phùng Văn
+4|336.4|43 Ngôn qua sân vận động Mó Ngã ba Tài Choòng 1.350 800 470 600 310 180 530 300 180
+4|349.3|La đi Tài Choòng
+4|362.4|Ngã ba nhà ông Như Côi
+4|368.9|44 Ngã ba nhà ông Tú Liêm 1.350 800 470 600 310 180 530 300 180
+4|375.4|(giao với đường tỉnh 433)
+4|388.5|Ngã ba nhà ông Sơn Sáu Ngã ba nhà ông Hà Văn Nhẽ
+4|394.9|45 1.350 800 470 600 310 180 530 300 180
+4|401.4|(cũ) tiểu khu Kim Lý xóm Riêng
+4|414.5|Ngã ba nhà Thủy Cường tiểu Nhà Thu Đường tiểu khu
+4|421.0|46 1.350 800 470 600 310 180 530 300 180
+4|427.5|khu Thạch Lý Thạch Lý
+4|440.6|Ngã ba nhà ông Lê Văn
+4|447.0|47 Nhà ông Lê Duy Tâm 1.350 800 470 600 310 180 530 300 180
+4|453.5|Đồng hướng đi xóm Dưng
+4|466.6|Ngã tư sau Trung tâm văn Ngã tư nhà Quyết Hậu tiểu
+4|473.1|48 1.350 800 470 600 310 180 530 300 180
+4|479.6|hoá xã khu Mu
+4|492.6|Ngã tư nhà ông Đinh Văn Ngã 3 đi nghĩa địa tiểu khu
+4|499.1|49 1.350 800 470 600 310 180 530 300 180
+4|505.6|Hải, tiểu khu Mó La Mu
+4|521.1|Ngã 4 nhà bà Phùng Thị Ngã 3 đối diện nhà ông
+4|534.1|50 Thuỳ, tiểu khu Mó La đi qua Phùng Quý Tận, tiểu khu 1.350 800 470 600 310 180 530 300 180
+4|547.0|xưởng may Mó La
+4|571.7|367 Bảng giá đất xã Đà Bắc
+5|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+5|37.1|STT Tên đường phố
+5|44.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+5|56.8|Ngã ba nghĩa địa xóm Hào
+5|69.8|51 Tân đi xóm Suối Thương Giáp xã Yên Sơn 720 620 530 490 430 360 430 360 320
+5|82.8|(trục đường chính)
+5|95.8|Ngã ba xóm Hào Tân (chỗ
+5|108.8|52 cổng chào) nhà ông Nguyễn Hết khu tái định cư xóm Kẻ 680 580 500 450 400 350 400 350 300
+5|121.8|Phi Hùng
+5|137.8|Ngã 3 xóm Tràng nhà ông
+5|150.8|Nguyễn Văn Khang đi qua Ngã ba nhà ông Đinh Văn
+5|157.3|53 680 580 500 450 400 350 400 350 300
+5|163.8|đường rẽ vào nhà văn hoá Quyết
+5|176.7|xóm Cháu
+5|192.7|Ngã ba UBND xã Tú Lý cũ Ngã ba nhà ông Chẳn, xóm
+5|199.2|54 680 580 500 450 400 350 400 350 300
+5|205.7|đi hồ Cháu Mạ
+5|218.8|Ngã ba nhà ông Chẳn, xóm Ngã ba nhà ông Triệu Sinh
+5|225.2|55 680 580 500 450 400 350 400 350 300
+5|231.7|Mạ Nghiệp, xóm Mạ
+5|252.2|Ngã ba từ trường THCS Tú
+5|258.7|Hết khuôn viên đất nhà ông
+5|265.2|Lý qua ngã ba sân vận động
+5|271.7|56 Dương Trung Hoà (Nhung) 680 580 500 450 400 350 400 350 300
+5|278.2|Tú Lý qua ngã ba nhà ông
+5|284.6|xóm Mạ
+5|291.1|Triệu Sinh Nghiệp
+5|298.9|Các trục đường liên
+5|311.9|thôn
+5|317.5|Ngã ba Tài Choòng qua ngã
+5|330.5|57 ba rẽ lên nhà ông Triệu Tiến 680 580 500 450 400 350 400 350 300
+5|343.5|Minh, xóm Mạ
+5|368.9|Ngã ba cạnh thửa đất nhà
+5|375.4|Ngã ba cổng chào xóm Tình
+5|381.9|58 ông Mai Hải, xón Tràng (đối 680 580 500 450 400 350 400 350 300
+5|388.3|(gần cầu Tình)
+5|394.8|diện sân vận động Tú Lý)
+5|417.8|Ngã ba nhà ông Đinh Văn
+5|424.2|59 Ngã ba mặt đập hồ Cót 680 580 500 450 400 350 400 350 300
+5|430.7|Tinh, xóm Tình đi hồ Cót
+5|451.2|Ngã ba xóm Riêng đia qua
+5|457.7|Đường đi Chòm Lũng đến
+5|464.2|60 ngã ba nhà ông Xa Kỳ 680 580 500 450 400 350 400 350 300
+5|470.7|nhà ông Nguyễn Văn Thuận.
+5|477.2|Thanh (hồ Riêng)
+5|498.6|Ngã ba mặt đập hồ Cót
+5|511.6|hướng đi xóm Riêng đi qua
+5|518.1|Ngã ba nhà ông Đinh Văn
+5|524.6|61 ngã ba nhà ông Hà Văn 680 580 500 450 400 350 400 350 300
+5|531.1|Tuấn (Thơm), xóm Riêng
+5|537.5|Thục (xóm Riêng), qua ngã
+5|550.5|ba nhà ông Hà Vă Quy
+5|571.7|368 Bảng giá đất xã Đà Bắc
+6|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+6|37.1|STT Tên đường phố
+6|44.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+6|63.4|Ngã ba nhà ông Đinh Văn Ngã ba nhà ông Nguyễn Văn
+6|76.4|Tuấn (Thơm), xóm Riêng Vươn, xóm Riêng (nối với
+6|82.9|62 680 580 500 450 400 350 400 350 300
+6|89.4|qua ngã ba giáp đất bà Xa trục chính đường thị trấn đi
+6|102.3|Thị Phượng (hồ xóm Riêng) Thanh Sơn)
+6|130.4|Ngã ba giáp đất bà Xa Thị Ngã 3 nhà ông Xa Kỳ Thanh
+6|136.9|63 680 580 500 450 400 350 400 350 300
+6|143.4|Phượng (hồ xóm Riêng) (hồ Riêng)
+6|173.2|Giáp nhà ông Triệu Văn Ngã ba nhà ông Nguyễn Văn
+6|179.7|64 870 830 760 610 570 530 530 490 450
+6|186.2|Nông, xóm Mái Mạnh, xóm Ngù
+6|216.1|Ngã ba nhà ông Nguyễn Văn Hết khuôn viên đất nhà ông
+6|222.6|65 720 620 530 490 430 360 430 360 320
+6|229.1|Mạnh, xóm Ngù Đặng Văn Thân, xóm Ngù
+6|241.7|Các trục đường liên
+6|254.6|thôn
+6|259.0|Nhà ông Bùi Đức Hoàng,
+6|265.4|66 Bến thuyền xóm Mơ 1.250 1.190 1.080 880 810 760 760 700 640
+6|271.9|xóm Mơ
+6|301.8|Ngã ba nhà ông Phạm Trung
+6|308.3|67 Homestay Xoan Retreat 1.250 1.190 1.080 880 810 760 760 700 640
+6|314.8|Kiên, xóm Mơ
+6|336.3|Hết khuôn viên đất nhà ông
+6|342.7|68 Nhà ông Xa Hồng Thân 1.250 1.190 1.080 880 810 760 760 700 640
+6|349.2|Ngọc Quang Lục
+6|362.3|Ngã ba nhà ông Xa Văn Chủ Hết đất nhà ông Nguyễn
+6|368.8|69 450 430 390 320 300 270 270 260 240
+6|375.3|hướng đi Bưa Rồng Bình Giang
+6|388.5|Hết đất nhà ông Nguyễn
+6|401.4|Văn Quyến và qua ngã ba
+6|407.9|Ngã ba nhà ông Xa Văn Chủ
+6|414.4|70 nhà ông Xa Trọng Tấn đến 450 430 390 320 300 270 270 260 240
+6|420.9|hướng đi thị trấn (cũ)
+6|427.4|hết khuôn viên đất nhà bà
+6|440.3|Xa Thị Nhu
+6|453.5|Khu dân cư thôn Mu cũ phía
+6|466.5|71 sau dãy khu nhà giáp đường 4.250 2.130 1.430 1.600 1.600 810 1.410 710 470
+6|479.4|tỉnh lộ 433
+6|492.0|Khu dân cư, tái định Khu dân cư thôn Mu mới
+6|499.0|72 4.250 2.130 1.430 1.600 1.600 810 1.410 710 470
+6|505.0|cư giai đoạn 1
+6|518.6|73 Khu tái định cư xóm Cháu 300 240 200
+6|531.5|Khu tái định cư Bưa Rồng,
+6|538.0|74 300 230 210 240 170 160 200 150 140
+6|544.5|xóm Dưng
+6|571.7|369 Bảng giá đất xã Đà Bắc
+7|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+7|37.1|STT Tên đường phố
+7|44.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+7|56.8|Khu tái đinh cư Bưa Trùng,
+7|63.3|75 300 230 210 240 170 160 200 150 140
+7|69.4|Khu dân cư, tái định xóm Ké
+7|82.4|cư Khu tái định cư Bưa Cốp,
+7|89.4|76 300 240 200
+7|95.8|xóm Dưng
+7|108.9|Các tuyến đường khác
+7|121.9|77 chưa có tên trong 300 240 200
+7|134.8|bảng giá
+7|571.7|370 Bảng giá đất xã Đà Bắc

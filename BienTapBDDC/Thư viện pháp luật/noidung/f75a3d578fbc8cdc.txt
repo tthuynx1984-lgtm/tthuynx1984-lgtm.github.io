@@ -1,0 +1,245 @@
+1|31.2|Phụ lục số 103
+1|44.6|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ NHÂN NGHĨA
+1|58.1|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|71.1|ĐVT: 1.000 đồng/m²
+1|84.3|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|90.9|STT Tên đường, phố
+1|97.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|110.7|Điểm giáp ranh với xã Yên
+1|117.0|1 Hết ngầm xóm Ấm 3.000 1.650 1.200 2.000 1.100 800 1.900 1.100 800
+1|123.4|Phú
+1|129.6|Đường tỉnh tuyến C
+1|136.7|Hết địa phận xã Nhân
+1|143.1|2 Ngầm xóm Ấm đi Kim Bôi 2.000 1.100 800 1.000 550 400 900 550 400
+1|149.4|Nghĩa
+1|163.1|Hết thửa đất số 205, tờ bản
+1|175.8|đồ số 28 (BĐĐC xã Nhân
+1|182.1|3 Ngã ba Bưng đi xóm Bưng 3.000 1.650 1.200 2.000 1.100 800 1.900 1.100 800
+1|188.6|Nghĩa cũ, gồm cả thửa đất
+1|201.3|Đường liên xã Nhân đối diện)
+1|214.1|Nghĩa - Thượng Cốc Thửa đất số 205, tờ bản đồ
+1|227.9|số 28 (BĐĐC xã Nhân Hết địa phận xã Nhân
+1|234.2|4 2.000 1.100 800 1.000 550 400 900 550 400
+1|240.7|Nghĩa cũ, gồm cả thửa đất Nghĩa
+1|253.4|đối diện)
+1|267.3|Hết thửa đất số 507, tờ bản
+1|280.0|Ngã ba Khị đi xã Mường đồ số 31 (BĐĐC xã Nhân
+1|286.3|5 3.000 1.650 1.200 2.000 1.100 800 1.900 1.100 800
+1|292.7|Vang Nghĩa cũ, gồm cả thửa đất
+1|303.2|Đường liên xã Nhân đối diện)
+1|315.9|Nghĩa - Mường Vang
+1|323.4|Thửa đất số 507, tờ bản đồ
+1|328.6|(nhánh 2)
+1|336.1|số 31 (BĐĐC xã Nhân Hết địa phận xã Nhân
+1|342.4|6 2.000 1.100 800 1.000 550 400 900 550 400
+1|348.8|Nghĩa cũ, gồm cả thửa đất Nghĩa
+1|361.5|đối diện)
+1|379.4|Đường Nhân Nghĩa đi Hết thửa đất nhà văn hóa
+1|392.0|7 Mường Vang từ ngã tư xóm Vó Trên (gồm cả 3.000 1.650 1.200 2.200 1.100 800 1.900 1.100 800
+1|398.5|Đường liên xã Nhân
+1|404.8|chợ Vó Km 0+700 thửa đất đối diện)
+1|411.2|Nghĩa - Mường Vang
+1|424.0|(nhánh 1) Nhà văn hóa xóm Vó Trên Hết địa phận xã Nhân
+1|431.2|8 2.000 1.100 800 1.000 550 400 900 550 400
+1|437.6|(gồm cả thửa đất đối diện) Nghĩa
+1|457.8|Hết thửa đất số 251, tờ bản
+1|470.5|đồ số 23 (BĐĐC xã Nhân
+1|476.8|9 Ngã tư chợ Vó đi Vó Dò 3.000 1.650 1.200 2.200 1.100 800 1.900 1.100 800
+1|483.2|Nghĩa cũ, gồm cả thửa đất
+1|496.0|Đường liên xã Nhân đối diện)
+1|508.8|Nghĩa - Yên Phú Hết thửa đất số 251, tờ bản
+1|522.6|đồ số 23 (BĐĐC xã Nhân Hết địa phận xã Nhân
+1|528.9|10 2.000 1.100 800 1.000 550 400 900 550 400
+1|535.3|Nghĩa cũ, gồm cả thửa đất Nghĩa
+1|548.1|đối diện)
+1|571.9|431 Bảng giá đất xã Nhân Nghĩa
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.3|STT Tên đường, phố
+2|44.2|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|57.1|Đường liên xã Nhân Ngã 3 đường tỉnh 12C,
+2|63.5|11 Ngã ba bãi rác, xóm Vó Dò 2.000 1.100 800 1.000 550 400 900 550 400
+2|69.9|Nghĩa - Yên Phú xóm Mới Nang
+2|83.6|Hết thửa đất số 01 tờ bản
+2|96.3|đồ số 48 (BĐĐC xã Văn
+2|102.5|12 Ngã ba UBND xã 2.000 1.100 800 1.000 550 400 900 550 400
+2|109.0|Nghĩa Cũ) (gồm cả thửa
+2|121.7|đất đối diện)
+2|134.8|Đường liên xã Nhân Thửa đất số 01 tờ bản đồ
+2|147.5|Nghĩa - Lạc Sỹ số 48 (BĐĐC xã Văn
+2|154.6|13 Đường vào nghĩa địa 1.000 700 600 850 600 500 750 600 450
+2|161.1|Nghĩa Cũ) (gồm cả thửa
+2|173.8|đất đối diện)
+2|187.4|Hết địa phận xã Nhân
+2|193.7|14 Đường vào nghĩa địa 300 250 120 220 200 180 200 180 160
+2|200.1|Nghĩa
+2|214.4|Ngã ba hồ Bưng đi thửa
+2|227.1|đất số 67, tờ 28 (xã Nhân
+2|239.8|Nghĩa cũ) đi thửa 232, tờ
+2|252.5|Đường liên xóm Bưng, 17 (xã Nhân Nghĩa cũ) đi
+2|258.9|15 Cổng chào xóm Khị 500 400 300 350 250 200 300 250 180
+2|265.3|xóm Dằm, xóm Khị thửa 364, tờ 7 (xã Nhân
+2|278.0|Nghĩa cũ) đi nhà văn hóa
+2|290.7|xóm Dằm đi nhà văn hóa
+2|303.4|xóm Khị
+2|324.3|Đường xóm Bui đi xóm
+2|330.7|16 500 400 300 350 250 200 300 250 180
+2|337.0|Vó Giữa (Bãi Duồng cũ)
+2|357.6|Ngã tư tiếp giáp thửa 332,
+2|370.3|tờ 23 (Nhân Nghĩa cũ) đi
+2|376.6|Đường liên xóm Vó
+2|383.0|ngã tư thửa 163, tờ 34 Xóm Tiền Phong tiếp giáp
+2|389.2|17 Giữa, Vó Dò, Tiền 1.200 660 480 890 460 330 780 410 300
+2|395.7|(Nhân Nghĩa cũ) đi ngã tư đường tỉnh 12C
+2|402.1|Phong
+2|408.4|thửa 397, tờ 24 (Nhân
+2|421.2|Nghĩa cũ)
+2|435.4|Trường THPT Cộng Hoà Tiếp giáp ngã ba đường
+2|441.7|Đường liên xóm Tiền
+2|448.0|18 đi thửa 12, tờ 36 (Nhân liên xã Nhân Nghĩa - Yên 1.200 660 480 890 460 330 780 410 300
+2|454.4|Phong, Vó Dò
+2|460.8|Nghĩa cũ) Phú
+2|474.5|Ngã thửa 416, tờ 38 (Văn
+2|480.8|Đường liên xóm Đổn,
+2|487.1|19 Nghĩa cũ) đi ngã ba thửa Trường mầm non xóm Ấm 1.200 660 480 890 460 330 780 410 300
+2|493.6|xóm Ấm
+2|499.9|467, tờ 31 (Văn Nghĩa cũ)
+2|513.4|Ngã ba Xóm Đồi đi xóm
+2|519.7|20 Ngã ba xóm Ấm 900 580 520 680 450 390 590 420 360
+2|526.0|Đường liên xóm Đồi, Pheo
+2|538.7|xóm Pheo Ngã ba Xóm Đồi đi xóm
+2|545.8|21 Ngầm đi xóm Pheo 500 400 300 350 250 200 300 250 180
+2|552.1|Pheo
+2|571.9|432 Bảng giá đất xã Nhân Nghĩa
+3|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|37.3|STT Tên đường, phố
+3|44.2|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|57.1|Đường liên xóm Đồi, Hết đường bê tông xóm
+3|63.5|22 Ngầm đường đi xóm Pheo 250 200 180 230 150 130 200 140 130
+3|69.9|xóm Pheo Pheo
+3|90.0|Ngã ba tiếp giáp thửa 180,
+3|102.8|Đường liên xóm Riệc, tờ 48 (Mỹ Thành cũ) đi Thửa 6, tờ 22 (Mỹ Thành
+3|109.1|23 900 580 520 680 450 390 590 420 360
+3|115.5|xóm Sỳ, xóm Đồi Cả thửa 319, tờ 43 (Mỹ Thành cũ) xóm Đồi Cả
+3|128.2|cũ) đi nhà văn hóa xóm Sỳ
+3|148.4|Ngã ba nhà văn hóa xóm Thửa 390, tờ 7 (xã Nhân
+3|154.7|24 500 400 300 350 250 200 300 250 180
+3|161.1|Bưng đi xóm Dằm Nghĩa cũ)
+3|173.8|Đường trục xóm Bưng Ngã ba thửa đất 454, tờ 27
+3|181.0|Thửa 144, tờ 39 (xã Nhân
+3|187.4|25 (xã Nhân Nghĩa cũ) đi qua 500 400 300 350 250 200 300 250 180
+3|193.7|Nghĩa cũ)
+3|200.1|nghĩa trang
+3|213.5|Ngã ba nhà văn hóa xóm Tiếp giáp đường liên xóm
+3|219.9|26 Đường trục xóm Dằm 500 400 300 350 250 200 300 250 180
+3|226.3|Dằm Làng cũ Bưng, xóm Dằm, xóm Khị
+3|239.9|Ngã ba thửa 581, tờ 30 (xã
+3|252.7|Nhân Nghĩa cũ) đi thửa Thửa 11, tờ 42 (xã Nhân
+3|258.9|27 1.200 660 480 890 460 330 780 410 300
+3|265.4|226, tờ 42 (xã Nhân Nghĩa Nghĩa cũ)
+3|278.1|cũ)
+3|284.6|Đường trục xóm Bui
+3|292.0|Ngã ba trường TH &
+3|304.8|THCS Nhân Nghĩa đi ngã Ngã ba tiếp giáp đường
+3|311.0|28 1.200 660 480 890 460 330 780 410 300
+3|317.5|tư thửa 278, tờ 32 (xã tỉnh 12C
+3|330.2|Nhân Nghĩa cũ)
+3|348.1|Ngã ba tiếp giáp thửa 461,
+3|354.4|Ngã ba tiếp giáp đường
+3|360.8|tờ 23 (Nhân Nghĩa cũ) đi
+3|367.2|29 liên xã Nhân Nghĩa - 1.200 660 480 890 460 330 780 410 300
+3|373.5|ngã tư thửa 66, tờ 12
+3|379.9|Mường Vang
+3|384.6|Đường trục xóm Vó (Nhân Nghĩa cũ)
+3|397.3|Trên
+3|408.7|Ngã tư nhà văn hoá xóm
+3|415.1|Hết địa phận xã Nhân
+3|421.4|30 Vó Trên đi thửa 76, tờ 13 1.200 660 480 890 460 330 780 410 300
+3|427.8|Nghĩa
+3|434.2|(Nhân Nghĩa cũ)
+3|456.4|Đường trục xóm Tiền Nhà văn hoá xóm Tiền
+3|462.6|31 Nghĩa địa 1.200 660 480 890 460 330 780 410 300
+3|469.1|Phong Phong
+3|486.4|Ngã ba tiếp giáp thửa 295, Đầu thửa 28, tờ 43 (Văn
+3|492.7|32 1.200 660 480 890 460 330 780 410 300
+3|499.1|tờ 43 (Văn Nghĩa cũ) Nghĩa cũ)
+3|511.9|Đường trục xóm Mới Ngã ba tiếp giáp thửa 5, tờ Ngã ba tiếp giáp thửa 21,
+3|518.8|33 900 580 520 680 450 390 590 420 360
+3|524.7|Nang 43 tờ 34 (Văn Nghĩa cũ)
+3|538.5|Ngã ba tiếp giáp thửa 20, Đầu thửa 2, tờ 26 (Văn
+3|544.8|34 500 400 300 350 250 200 300 250 180
+3|551.2|tờ 34 (Văn Nghĩa cũ) Nghĩa cũ)
+3|571.9|433 Bảng giá đất xã Nhân Nghĩa
+4|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|37.3|STT Tên đường, phố
+4|44.2|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|67.2|Tiếp giáp thửa 283, thửa
+4|73.6|Thửa 105, tờ 45 (Văn
+4|80.0|35 Đường trục xóm Đa 44 (Văn Nghĩa cũ) đi thửa 900 580 520 680 450 390 590 420 360
+4|86.3|Nghĩa cũ)
+4|92.7|43, tờ 53 (Văn Nghĩa cũ)
+4|123.2|Ngã ba đối diện UBND xã
+4|129.5|Thửa 87, tờ 29 (Văn
+4|135.9|36 Nhân Nghĩa đi thửa số 800 500 280 590 370 220 520 330 190
+4|142.2|Nghĩa cũ)
+4|148.6|294, tờ 29 (Văn Nghĩa cũ)
+4|159.6|Đường xóm Tre
+4|173.8|Ngã ba đối diện UBND xã
+4|180.2|Hết thửa 304, tờ 29 (Văn
+4|186.5|37 Nhân Nghĩa đi trường 800 500 280 590 370 220 520 330 190
+4|192.9|Nghĩa cũ)
+4|199.3|mầm non xóm Tre
+4|224.3|Thửa 467, tờ 38 (Văn
+4|230.7|Thửa 534, tờ 36 (Văn
+4|236.9|38 Đường trục xóm Đổn Nghĩa cũ) đi thửa 34, tờ 54 800 500 280 590 370 220 520 330 190
+4|243.4|Nghĩa cũ)
+4|249.8|(Văn Nghĩa cũ)
+4|275.2|Ngã ba thửa 257, tờ 24
+4|281.6|Thửa 2, tờ 84 (Văn Nghĩa
+4|287.9|39 Đường trục xóm Đồi (Văn Nghĩa cũ) đi thửa 500 400 300 350 250 200 300 250 180
+4|294.3|cũ)
+4|300.7|172, tờ 17 (Văn Nghĩa cũ)
+4|319.4|Thửa 110, tờ 37 (Mỹ
+4|325.8|Đường trục xóm Bùi Thửa 27, tờ 54 (Mỹ Thành
+4|332.0|40 Thành cũ) đi xóm Bùi 250 200 180 230 150 130 200 140 130
+4|338.5|Rường cũ)
+4|344.8|Rường
+4|362.0|41 Đường trục xóm Kén 500 400 300 350 250 200 300 250 180
+4|384.6|Ngã ba thửa 92, tờ 23 (Mỹ
+4|390.9|Ngã ba tiếp giáp đường
+4|397.3|42 Đường trục xóm Thành cũ) đi nhà văn hóa 300 250 120 220 200 90 200 180 160
+4|403.6|tỉnh 12C
+4|410.0|xóm Vó Cỏ
+4|432.8|Ngã ba đối diện công ty Hết địa phận xã Nhân
+4|439.1|43 Đường trục xóm Bây 250 200 180 230 150 130 200 140 130
+4|445.6|Phương Bắc đi xóm Bây Nghĩa
+4|462.8|Ngã ba thửa 623, tờ 15
+4|469.2|Thửa 239, tờ 3 (Mỹ Thành
+4|475.6|44 Đường trục xóm Chum (Mỹ Thành cũ) đi xóm 500 400 300 350 250 200 300 250 180
+4|481.9|cũ)
+4|488.3|Chum
+4|505.9|Thửa 176, tờ 16 (Mỹ
+4|518.6|Thành cũ) đi thửa 78, tờ 8 Hết thửa 199, tờ 4 (Mỹ
+4|525.0|45 Đường trục xóm Rậm 500 400 300 350 250 200 300 250 180
+4|531.4|(Mỹ Thành cũ) đi thửa Thành cũ)
+4|544.1|200, tờ 4
+4|571.9|434 Bảng giá đất xã Nhân Nghĩa
+5|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+5|37.3|STT Tên đường, phố
+5|44.2|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+5|57.1|Nhóm các lô đất ở liền kề
+5|63.5|46 3.680 1.480 1.110
+5|69.9|tiếp giáp đường QL 12C
+5|83.4|Nhóm các lô đất ở liền kề
+5|96.0|47 tiếp giáp đường quy hoạch 2.930 1.180 880
+5|102.2|Khu đấu giá xóm Đổn
+5|108.9|16,5 m
+5|122.6|Nhóm các lô đất ở liền kề
+5|135.2|48 tiếp giáp đường quy hoạch 2.730 1.100 820
+5|148.0|13,5 m
+5|161.4|Khu TĐC xóm Kén,
+5|167.8|49 250 230 200
+5|174.2|xóm Sào 1,3
+5|187.7|Các tuyến đường khác
+5|200.5|50 chưa có tên trong bảng 200 150 120
+5|213.2|giá
+5|571.9|435 Bảng giá đất xã Nhân Nghĩa

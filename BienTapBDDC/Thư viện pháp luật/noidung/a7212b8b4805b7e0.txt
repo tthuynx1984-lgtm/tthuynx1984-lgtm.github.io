@@ -1,0 +1,111 @@
+1|37.7|Phụ lục số 147
+1|46.3|BẢNG GIÁ ĐẤT Ở, ĐẤT THƯƠNG MẠI DỊCH VỤ, ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ XUÂN LÃNG
+1|55.1|(Kèm theo Nghị quyết số: 85 /NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|63.1|ĐVT: 1.000 đồng/m²
+1|70.4|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+1|74.5|STT Tên đường phố
+1|78.2|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số thửa Số tờ Số thửa Số tờ
+1|87.0|1 Đường Quốc lộ 2 (BOT) thuộc địa phận xã Xuân Lãng 15.000 9.000 2.000 10.900 6.500 1.400 7.600 4.600 1.000
+1|97.6|2 Đường QL 2A (cũ) đoạn từ ngã 3 Bệnh viện Đường Sông đến Cây xăng Hồng Quân. 12.000 7.000 2.000 9.500 5.200 1.400 6.700 3.600 1.000
+1|108.1|3 Đường từ QL2A đi Chùa Quán đến Dốc Vòng Mộ Đạo 3.300 2.000 1.000 2.300 1.400 700 1.600 1.000 500
+1|118.7|4 Đường từ QL2A đi đến nhà bà Tành (Thôn Trại) 2.400 1.400 900 1.700 1.000 800 1.200 700 600
+1|129.2|5 Đường từ QL2A đi đến nhà Huyền Chuẩn (Thôn Trại) 2.400 1.400 900 1.700 1.000 800 1.200 700 600
+1|139.8|6 Đường từ QL2A đi đến nhà Thủy An (Thôn Chùa) 2.400 1.400 900 1.700 1.000 800 1.200 700 600
+1|150.4|7 Đường từ QL2A qua NVH Đại Phúc đến Đảng ủy xã Xuân Lãng 3.300 2.000 1.000 2.300 1.400 700 1.600 1.000 500
+1|160.9|8 Đường từ QL2A đi qua Bệnh viện Đường Sông đến giáp đường 100 3.300 2.000 1.000 2.300 1.400 700 1.600 1.000 500
+1|171.5|9 Đường từ QL2A đi thôn đại Phúc đến Đình Đại Phúc 2.400 1.400 900 1.700 1.000 800 1.200 700 600
+1|182.4|Đường tỉnh lộ 303 từ địa phận giáp xã Bình Nguyên đi Đoạn từ địa phận xã Xuân Lãng giáp xã Bình Nguyên đi Ngân Hàng Agribank Xuân Lãng 7.500 3.000 1.500 4.500 1.800 900 3.000 1.200 800
+1|188.1|10
+1|191.9|hết địa phận xã Xuân Lãng giáp xã Nguyệt Đức Đoạn từ Ngân Hàng Agribank Xuân Lãng đi hết địa phận xã Xuân Lãng giáp xã Nguyệt Đức 10.000 6.000 2.000 6.000 3.600 1.200 4.000 2.400 1.000
+1|204.6|11 Đường từ Tỉnh lộ 303 giáp thôn Nam Nhân đến cây đa thôn Lý Nhân 4.400 2.500 1.100 3.100 1.800 1.100 2.200 1.300 800
+1|217.2|12 Đường Trục A từ Cầu Đầu Làng (nhà ông Duyên Sáu) đi qua ngã tư Đông Thú đến ngã 5 Cụm Công nghiệp Làng nghề Thanh Lãng (giáp Tỉnh lộ 303) 12.000 7.000 2.000 9.000 6.000 2.000 8.300 3.900 1.000
+1|229.7|13 Đường Vành đai 3 đoạn từ cầu sông Cánh (sông Phan) đi ngã 5 Cụm công nghiệp Làng nghề Thanh Lãng 9.300 5.600 1.500 6.500 3.900 1.100 4.600 2.700 800
+1|240.3|14 Đường Vành đai 4 Đoạn từ cổng KCN Bình Xuyên giáp đường quốc lộ 2 đi hết địa phận xã Xuân Lãng 10.200 6.100 4.100
+1|250.0|Đoạn từ Ngân Hàng Agribank Xuân Lãng đến UBND xã Xuân Lãng (trừ các ô đất Khu QH Đồng
+1|254.2|8.100 3.200 1.500 4.900 1.900 900 3.200 1.300 800
+1|257.5|Đống)
+1|264.3|15 Đường ĐH31 Đoạn từ UBND xã Xuân Lãng đến đường quốc lộ 2 5.500 2.800 1.200 3.300 1.700 700 2.200 1.100 600
+1|277.7|Đoạn từ quốc lộ 2 đi đến đường ĐH34C (cầu Thịnh Kỷ) 5.500 2.800 1.200 3.300 1.700 700 2.200 1.100 600
+1|288.3|Đoạn từ Tỉnh Lộ 303 vào đến Trường TH&THCS Tân Phong 5.200 2.800 1.200 3.600 2.200 800 2.500 1.500 600
+1|298.8|16 Đường ĐH31B Đoạn từ Tỉnh Lộ 303 đi trục chính thôn Thịnh Đức đến đường vành đai 4 3.300 2.000 1.000 1.800 1.100 800 1.300 800 600
+1|309.0|Đoạn từ ngã tư Đông Thú qua khu dân cư thôn Đồng Sáo qua trục chính thôn Tân An tiếp giáp vành
+1|313.4|4.800 2.500 1.100 3.600 2.000 800 2.500 1.400 600
+1|316.6|đai 3
+1|326.4|Từ tỉnh lộ 303 (từ nhà ông Tuấn Nguyệt thôn Mỹ Đô chạy qua vành đai 3 đến nhà ông Quý Bào thôn
+1|330.8|17 Đường ĐH31C 2.600 1.600 900 1.800 1.100 800 1.300 800 600
+1|334.0|Nam Bản)
+1|344.2|18 Đường ĐH31D Từ nhà ông Hương Sơn đến nhà ông Thành (Toan) thôn Mỹ Đô 4.400 2.500 1.100 3.600 2.200 800 2.500 1.500 600
+1|357.6|19 Đường ĐH31E Đoạn từ đường Vành đai 3 đi theo đê Sáu Vó đến hết địa phận xã Xuân Lãng giáp phường Vĩnh Yên 5.200 3.100 2.100
+1|374.0|20 Đường ĐH31F Từ tỉnh lộ 303 đi qua trục chính thôn Yên Định đến thôn Thịnh Đức kết nối với trục Đông Tây 2.600 1.600 900 1.800 1.100 800 1.300 800 600
+1|386.6|Đoạn nối từ trục Đông Tây qua thôn Tân An đi thôn Trường Thư (đi qua nhà ông Long Hải thôn
+1|390.8|21 Đường ĐH31G 2.600 1.600 900 1.800 1.100 800 1.300 800 600
+1|394.2|Trường Thư) kết nối với đường Vành đai 3
+1|403.8|22 Đường ĐH32 Từ UBND xã Xuân Lãng đi Dốc Hồ thôn Can Bi 6.300 2.800 1.300 4.400 2.700 900 3.100 1.900 600
+1|414.3|Đoạn từ cầu Ngòi Lý Hải đến thôn Kim Thái 4.400 2.500 1.100 3.500 2.000 900 2.500 1.500 700
+1|424.9|23 Đường ĐH32B Đoạn từ thôn Kim Thái đi qua nhà ông Huyến Sáu thôn Can Bi 2 đến đầu làng thôn Can Bi 1 4.400 2.500 1.100 3.100 1.800 1.100 2.200 1.300 800
+1|435.4|Đoạn từ đầu làng thôn Can Bi 1 đi Văn Tiến hết địa phận xã Xuân Lãng 8.100 3.200 1.500 3.800 2.200 1.300 2.700 1.600 1.000
+1|446.0|24 Đường ĐH32C Đường từ QL2A đi qua thôn Kiền Sơn đến cầu An Lão xã Bình Nguyên 3.300 2.000 1.000 2.300 1.400 700 1.600 1.000 500
+1|457.9|25 Đường dọc theo kênh Liễn Sơn (từ cầu đầu Làng đến cầu Đen) 6.700 3.000 1.300 4.700 2.800 900 3.300 2.000 600 30 256;148 42 842;54
+1|471.0|26 Đường từ ngã 4 chợ Láng qua ngã tư Yên Thần đến hết cầu Yên Thần 6.700 3.000 1.300 4.700 2.800 900 3.300 2.000 600 36 249;180 43 905;91
+1|483.9|Khu đất dịch vụ thuộc cụm công nghiệp – Làng nghề Các thửa đất tiếp giáp đường trục A (từ Cầu Đầu Đối với các ô 2 mặt tiền 6.600 4.100 3.000
+1|491.5|thuộc đường trục A (từ Cầu Đầu Làng (nhà ông Duyên Làng (nhà ông Duyên Sáu) đi qua ngã tư Đông
+1|495.2|27
+1|499.1|Sáu) đi qua ngã tư Đông Thú đến ngã 5 Cụm công Thú đến ngã 5 Cụm công Nghiệp Làng nghề Thanh
+1|504.6|Nghiệp Làng nghề Thanh Lãng) Lãng) Đối với các ô 1 mặt tiền 5.900 2.900 2.100
+1|518.3|28 Đường trục C: Từ nhà ông Luyến Tình (ngã 3 đường trục A) đến nhà ông Giao Hường (kênh Liễn Sơn) 5.700 2.800 1.200 4.000 2.400 800 2.800 1.700 600
+1|528.8|29 Đường trục B từ nhà ông Dương Việt Hồng đến nhà ông Quýnh (Chu) thôn Thống Nhất 4.900 2.500 1.100 3.400 2.000 800 2.400 1.400 600 31 304;327 42 581;655
+1|539.4|30 Đường trục chính thôn Đồng Sáo đoạn từ nhà ông Loan Bắc đến nhà bà Chiu 4.800 2.500 1.100
+1|549.9|31 Đường từ Đình Xuân Lãng đến nhà ông Tiến Nguyệt thôn Độc lập 4.100 2.500 1.100 2.900 1.800 1.000 2.100 1.300 700 30 432 37 1117;1066
+1|565.4|599 Bảng giá đất xã Xuân Lãng
+2|36.9|Đoạn đường Giá đất ở Giá đất thương mại dịch vụ Giá đất cơ sở sản xuất PNN Điểm đầu Điểm cuối
+2|41.0|STT Tên đường phố
+2|44.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3 Số thửa Số tờ Số thửa Số tờ
+2|53.5|32 Đường từ ngã tư Đông Thú đến hộ ông Tuấn Hường thôn Minh Lương 3.300 2.000 1.000 2.420 1.400 700 1.700 1.000 500 29 586;629 29 656;600
+2|64.1|33 Đường trục chính thôn Minh Lương từ nhà ông Tuấn Hường đến ngã tư chợ Láng 3.300 2.000 1.000 2.300 1.400 900 1.700 1.000 700 29 656;600 36 164;194
+2|74.6|34 Đường từ nhà ông Kha (Phận) đến nhà ông Tuấn (Thêm) thôn Hồng Hồ 3.300 2.000 1.000 2.300 1.400 700 1.600 1.000 500
+2|85.2|35 Đường từ nhà ông Kha (Phận) đến nhà ông Hùng (Thu) thôn Công Bình 3.300 2.000 1.000 2.300 1.400 700 1.600 1.000 500
+2|95.8|36 Đường từ quỹ tín dụng đến nhà bà Cư Tơ thôn Minh Lương 3.300 2.000 1.000 2.300 1.400 700 1.600 1.000 500
+2|106.3|37 Đường từ nhà ông Tục (Tường) qua nhà ông Thọ (Vũ) đến nhà ông Hát Sơn thôn Độc Lập 3.300 2.000 1.000 2.300 1.400 700 1.600 1.000 500
+2|116.9|38 Đường từ nhà Xuyên Canh đến nhà ông Miêu Cách thôn Đồng Lý 3.300 2.000 1.000 2.300 1.400 700 1.600 1.000 500
+2|127.4|39 Đường từ nhà ông Kỳ (Sáu) qua nhà ông Luân Thực đến nhà ông Thân Được thôn Thống Nhất 3.300 2.000 1.000 2.300 1.400 700 1.600 1.000 500 31 265;269 31 303
+2|138.0|40 Đường từ nhà ông Vân Ngọ đến nhà ông Quế Tuệ thôn Yên Thần 3.300 2.000 1.000 2.300 1.400 700 1.600 1.000 500 43 48 36 344
+2|148.6|41 Đường từ nhà bà Sinh Tố đến nhà ông Thái Thư thôn Yên Thần 3.300 2.000 1.000 2.300 1.400 700 1.600 1.000 500 36 296 36 411
+2|159.1|42 Đường từ nhà bà Thìn (Tẽo) đến nhà ông Hoạt (Yên) thôn Hồng Hồ 2.600 1.600 900 1.800 1.100 900 1.300 800 700 42 319 42 47
+2|169.7|43 Đường từ nhà ông Long (Thái) đến nhà ông Tám (Miết) thôn Hồng Hồ 2.600 1.600 900 1.800 1.100 900 1.300 800 700 42 316 42 14
+2|180.2|44 Đường từ nhà ông Tỉnh (Tình) đến nhà ông Tình (Hở) thôn Đoàn Kết 2.600 1.600 900 1.800 1.100 900 1.300 800 700 36 78 36 190
+2|190.8|45 Đường từ nhà ông Khanh (Tình) đến đất nhà ông Thêm Đồng thôn Đồng Lý 2.600 1.600 900 1.800 1.100 900 1.300 800 700 36 262 37 582
+2|201.4|46 Đường từ nhà ông Năm (Phép) đến nhà ông Tuấn (Lý) thôn Đồng Lý 2.600 1.600 900 1.800 1.100 900 1.300 800 700 37 543 37 367
+2|211.9|47 Đường từ nhà ông Nông qua nhà bà Tâm đến nhà bà Duyên (Hiển) thôn Hồng Bàng 2.600 1.600 900 1.800 1.100 900 1.300 800 700 29 915 29 881
+2|222.5|48 Đường từ nhà ông Tiến Mai đến nhà ông Cần thôn Yên Thần 2.600 1.600 900 1.800 1.100 900 1.300 800 700 43 81 43 221
+2|236.5|49 Đường từ nhà ông Lan (Thuận) qua nhà bà Bình (Hợi) đến nhà ông Hoàn Luyện thôn Nam Bản (bao gồm các thửa đất VT1 của khu TĐC tại thôn Nam Bản) 6.000 2.800 1.200 2.900 1.800 1.000 2.100 1.300 700
+2|250.5|50 Đường từ nhà ông Tĩnh (Yên) đến nhà bà Chữ thôn Nam Bản 2.700 1.600 900 1.900 1.100 800 1.400 800 600 18 765;766 17 402;409
+2|261.0|51 Đường trục chính thôn Trường Thư từ NVH thôn Trường Thư đến nhà ông Lợi 2.600 1.600 900 1.800 1.100 800 1.300 800 600
+2|271.6|52 Đường trục chính thôn Dương Cốc từ trạm y tế xã đến nhà ông Phạm Văn Công (Nga) 4.400 2.500 1.100 3.100 1.800 1.100 2.200 1.300 800 13 46;61 16 293;298
+2|282.1|53 Đường trục chính thôn Kim Thái từ nhà ông Hoàng Văn Thục (Lan) đến NVH thôn Kim Thái 4.400 2.500 1.100 3.100 1.800 1.100 2.200 20 332;68 20 15;42
+2|292.7|54 Đường sau làng thôn Can Bi từ nhà ông Lê Văn Thành (Chín) đến Trường Mầm non Phú Xuân B 4.400 2.500 1.100 3.100 1.800 1.100 2.200 30 560;561 31 192;145
+2|303.3|55 Đường từ nhà ông Nguyễn Văn Sự (Mai) thôn Can Bi 2 qua nhà ông Thính Dung thôn Kim Thái đến NVH thôn Kim Thái 4.400 2.500 1.100 3.100 1.800 1.100 2.200 32 347;395 27 3;88
+2|313.8|56 Đường 100 (đoạn trục đường Kếu đi đô thị mới Mê Linh) 10.900 6.500 2.000 8.400 4.600 1.400 5.900 3.200 1.000
+2|324.4|57 Đường từ đường 100 qua thôn Nhân Vực qua cổng Đảng ủy xã Xuân Lãng đến Dốc Vòng Mộ Đạo 3.300 2.000 1.000 1.400 800 700 1.000 600 500
+2|335.0|58 Khu đất đấu giá trạm y tế cũ tại thôn Minh Lương (không bao gồm các thửa đất tiếp giáp đường có tên) 4.100 3.300 2.300
+2|345.5|59 Khu đồng Thực phẩm (không bao gồm các ô tiếp giáp đường TL 303) 4.100 3.000 2.250
+2|356.1|60 Các thửa đất thuộc khu quy hoạch Vườn Quả Xuân Lãng, thôn Độc Lập (không bao gồm các thửa đất tiếp giáp đường có tên) 3.700 2.600 1.900
+2|366.6|61 Các ô còn lại khu đất quy hoạch Vườn Trên (không bao gồm các thửa đất tiếp giáp đường có tên) 3.300 2.300 1.700
+2|377.2|62 Các khu vực còn lại của khu đấu giá Đè Gạch thôn Hồng Hồ (không bao gồm các thửa đất tiếp giáp đường có tên) 3.300 2.300 1.700
+2|387.8|63 Các ô còn lại của khu đất đấu giá Ao Trâu thôn Đồng Lý (không bao gồm các thửa đất tiếp giáp đường có tên) 3.300 2.300 1.700
+2|398.4|64 Các thửa đất thuộc khu Trại Cá (không bao gồm các thửa đất tiếp giáp đường có tên) 6.000 4.200 2.900
+2|408.9|65 Các ô còn lại khu TĐC thôn Nam Bản (không bao gồm các thửa đất tiếp giáp đường có tên) 5.200 3.600 2.500
+2|419.5|66 Khu đất quy hoạch đồng Ngái thôn Can Bi 1 (không bao gồm các thửa đất tiếp giáp đường có tên) 4.000 1.800 1.300
+2|430.0|Khu đất giãn dân, dịch vụ, tái định cư và đấu giá QSDĐ Đối với các ô tiếp giáp đường ĐH31 10.000 5.000 3.600
+2|435.3|67
+2|439.2|Đồng Đống, thôn Lý Nhân Đối với các ô còn lại không tiếp giáp đường ĐH31 7.000 3.400 2.500
+2|451.2|68 Khu đất giãn dân Trũng È (không bao gồm các thửa đất tiếp giáp đường có tên) 5.000 1.700 1.200
+2|461.7|69 Khu đất quy hoạch Vườn Cam (không bao gồm các thửa đất tiếp giáp đường có tên) 3.300 2.000 1.300
+2|472.3|70 Các thửa đất thuộc khu vực Kho Lương Thực (không bao gồm các thửa đất tiếp giáp đường có tên) 3.300 2.300 1.700
+2|482.8|71 Các ô còn lại khu Ao Đình (không bao gồm các thửa đất tiếp giáp đường có tên) 3.300 2.300 1.700
+2|493.4|72 Khu Quy hoạch Đồng Bến Đò (không bao gồm các thửa đất tiếp giáp đường có tên) 3.300 2.300 1.700
+2|504.0|73 Khu đất dịch vụ, giãn dân khu vực sân vận động cũ thôn Thượng Đức (không bao gồm các thửa đất tiếp giáp đường có tên) 3.300 2.300 1.700
+2|514.5|Đường 24m 12.400 8.700 6.200
+2|519.8|74 Khu TĐC Logistics
+2|525.1|Đường 13,5m 10.300 7.200 5.200
+2|535.7|75 Các ô còn lại khu Quy hoạch Đồng Địch (không bao gồm các thửa đất tiếp giáp đường có tên) 3.300 2.300 1.700
+2|565.4|600 Bảng giá đất xã Xuân Lãng

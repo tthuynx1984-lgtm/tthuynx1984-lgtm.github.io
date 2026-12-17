@@ -1,0 +1,136 @@
+1|30.7|Phụ lục số 96
+1|44.4|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ NẬT SƠN
+1|58.2|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|71.8|ĐVT: 1.000 đồng/m²
+1|85.4|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|92.1|STT Tên đường, phố
+1|99.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|112.6|Điểm tiếp giáp xã Điểm tiếp giáp phường
+1|119.3|1 Đường Tỉnh lộ 448 3.990 3.360 2.520 2.620 2.400 2.220 2.620 1.830 1.280
+1|126.0|Mường Động Kỳ Sơn
+1|139.5|Điểm tiếp giáp xã Điểm tiếp giáp xã Đú
+1|146.2|2 5.290 3.250 2.590 3.470 2.430 1.700 3.470 2.430 1.700
+1|152.9|Mường Động Sáng cũ
+1|166.4|Điểm giáp xã Bình Sơn Điểm tiếp giáp xã
+1|173.1|3 4.140 3.100 2.300 2.620 1.870 1.310 2.520 1.780 1.220
+1|179.8|cũ (nay là xã Nật Sơn) Lương Sơn
+1|193.3|Hết khu dân cư xóm Láu
+1|199.5|4 Đường Trường Sơn A Ngã ba Khăm 2.600 1.600 1.100 750 700 660 660 610 560
+1|206.7|Ráy
+1|220.2|Điểm tiếp giáp xóm Láu Điểm tiếp giáp xã Cao
+1|226.9|5 1.100 850 750 660 560 470 560 520 460
+1|233.6|Ráy Dương
+1|247.0|Điểm tiếp giáp xã
+1|253.8|6 Ngã ba Trám 1.100 850 750 660 560 470 560 520 460
+1|260.5|Mường Động
+1|273.9|Tuyến X2: Ngã ba Chỉ Điểm tiếp giáp xã Hợp
+1|280.6|7 1.100 850 750 660 560 470 560 520 460
+1|287.4|Bái Kim
+1|300.8|Tuyến T (điểm tiếp giáp Ngã ba xóm Khoang
+1|314.3|8 Đường xã xóm Nội Sung, xã Kim (tiếp giáp với đường 1.100 850 750 660 560 470 560 520 460
+1|327.7|Bôi) Trường Sơn A)
+1|344.3|Tuyến Y: Ngã ba xóm Điểm tiếp giáp xóm
+1|351.0|9 1.100 850 750 660 560 470 560 520 460
+1|357.7|Lốc Cốc, xã Kim Bôi
+1|375.6|10 Xóm Sáng Trong Xóm Suối Chuộn 2.030 1.430 1.230 700 610 550 610 560 530
+1|391.7|11 Xóm Vó Mái Xóm Gò Bùi 1.100 960 750 660 560 470 560 520 460
+1|413.2|Điểm tiếp giáp xóm Kim
+1|419.9|12 Ngã ba sáng Mới 2.100 1.430 1.230 730 660 610 630 590 540
+1|426.6|Đức, xã Mường Động
+1|450.6|Ngầm Chập Chỡ, xóm Hết thửa đất nhà bà Bùi
+1|457.3|13 Đường liên thôn, xóm 900 800 700 610 540 460 520 470 440
+1|464.0|Hồi Trám Thị Hải, xóm Khả
+1|484.6|Tiếp giáp thửa đất nhà Hết thửa đất nhà ông
+1|498.0|14 bà Bùi Thị Hải, xóm Triệu Văn Phây, xóm 800 700 650 590 500 440 470 450 430
+1|511.4|Khả Đằng Long
+1|530.8|Ngầm Bai U (xóm Hồi Hết thửa đất nhà ông
+1|537.5|15 900 800 700 610 540 460 520 470 440
+1|544.2|Trám) Bùi Văn Quy
+1|571.3|411 Bảng giá đất xã Nật Sơn
+2|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|37.5|STT Tên đường, phố
+2|44.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|58.0|Thửa đất nhà bà Bùi Thị
+2|64.7|16 Hết Đình làng Khả 900 800 700 610 540 460 520 470 440
+2|71.4|Nghĩa, xóm Khả
+2|84.9|17 Nhà văn hóa xóm Cầu Hồ Cầu 900 800 700 610 540 460 520 470 440
+2|98.3|Hết thửa đất hộ nhà ông
+2|111.8|18 Hộ ông Bùi Văn Nguyên Bùi Tư Thế (xóm 900 800 700 610 540 460 520 470 440
+2|125.2|Khoang)
+2|138.2|Đường liên thôn, xóm Xóm Tre Thị tiếp giáp
+2|152.1|19 xóm Gò Chè, xã Hợp Hết xóm Bờ 1.100 850 750 660 560 470 560 520 460
+2|165.5|Kim
+2|179.0|20 Ngầm suối Kho Điểm hết xóm Suối Kho 700 600 500 470 450 430 450 430 420
+2|192.4|21 Ngã ba xóm Rộc Hết xóm Bưa Cầu 900 800 700 610 540 460 520 470 440
+2|205.9|Hết khu dân cư Suối
+2|212.6|22 Ngã ba xóm Mát 800 700 650 590 500 440 470 450 430
+2|219.3|Chuộn, xóm Mát
+2|236.6|Đường trục chính Sáng Hết thửa đất nhà ông
+2|243.3|23 1.380 850 750 660 560 470 560 520 460
+2|250.0|Trong - Suối Chuộn Bạch Công Biền
+2|253.4|Đường giao thông
+2|266.8|xóm Suối Chuộn
+2|271.2|Đường trục chính Sáng Nhà văn hóa xóm Suối
+2|277.9|24 2.030 1.430 1.230 700 610 550 610 560 530
+2|284.6|Trong - Suối Chuộn Chuộn
+2|307.2|Điểm tiếp giáp xóm
+2|320.6|Khăm đến điểm tiếp
+2|334.1|Đường từ trục chính giáp xóm Dạnh, xã Nhà ông Nguyễn Tiến
+2|340.8|25 2.100 1.430 1.230 730 660 610 630 590 540
+2|347.5|xóm Cuôi Mường Động; điểm tiếp Thu
+2|360.9|giáp xóm Láu Ráy đến
+2|374.4|đầu ngầm Cuôi
+2|393.2|Các tuyến đường giao
+2|406.7|26 thông trục chính của 1.500 1.230 800 730 660 610 630 590 540
+2|420.1|xóm Láu Ráy
+2|433.6|Các tuyến đường giao
+2|447.0|27 thông trục chính xóm 1.600 1.200 900 730 660 610 630 590 540
+2|460.4|Gó Tháu
+2|473.9|Các tuyến đường giao
+2|487.3|28 thông trục chính xóm 2.030 1.430 1.230 700 610 550 610 560 530
+2|500.8|Hợp Nhất
+2|516.6|Các tuyến đường giao
+2|530.1|29 thông trục chính xóm 2.670 1.670 1.000 730 660 610 630 590 540
+2|543.5|Khăm
+2|571.3|412 Bảng giá đất xã Nật Sơn
+3|30.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|37.5|STT Tên đường, phố
+3|44.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|58.1|Các tuyến đường giao
+3|71.5|thông trục chính các
+3|85.0|xóm: Nước Đúc, Hang
+3|98.4|Lờm, Ngheo, Đầm
+3|111.9|Sáng, Bờ Nè, Khớt,
+3|125.3|30 Bèo, Khoang, Nèo, 900 800 700 610 540 460 520 470 440
+3|138.8|Lốc, Bờ, Rường, Tre
+3|152.2|Thị, Khoai, Bưa Cầu,
+3|165.6|Rộc, Chỉ Bái, Chỉ
+3|179.1|Ngoài, Cầu, Hồi Trám,
+3|192.6|Khả
+3|206.2|Các tuyến đường giao
+3|219.7|thông còn lại của xóm
+3|226.4|31 600 550 480 450 430 420 440 430 420
+3|233.1|Bà Rà, Đằng Long, Ba
+3|246.6|Bị, Suối Kho
+3|260.2|Đoạn từ đường
+3|273.7|Trường Sơn A đi qua
+3|287.1|khu tái định cư xóm Tiếp giáp xóm Nước
+3|293.8|32 Đường Trường Sơn A 1.100 850 750 660 560 470 560 520 460
+3|300.6|Suối Thản đến điểm Đúc
+3|314.0|tiếp giáp xóm Nước
+3|327.5|Đúc
+3|341.0|Đoạn từ hộ nhà ông
+3|347.7|Hộ nhà ông Bùi Văn Hộ nhà ông Bùi Văn
+3|354.5|33 Bùi Văn Bích đến hộ 2.100 1.430 1.230 730 660 610 630 590 540
+3|361.2|Bích, xóm Láu Ráy Duy, xóm Cuôi
+3|367.9|nhà ông Bùi Văn Duy
+3|381.3|Các tuyến đường giao
+3|394.8|34 thông còn lại Khăm, 1.500 1.230 800 730 660 610 630 590 540
+3|408.2|Cuôi, Suối Thản
+3|421.7|Khu tái định cư xóm
+3|435.1|35 Các khu tái định cư Suối Thản thuộc dự án 1.100 660 560
+3|448.6|đường Liên kết vùng
+3|462.0|Các tuyến đường khác
+3|475.4|36 chưa có tên trong bảng 700 600 500 470 450 430 450 430 420
+3|488.9|giá
+3|571.3|413 Bảng giá đất xã Nật Sơn

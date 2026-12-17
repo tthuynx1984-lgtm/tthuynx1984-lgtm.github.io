@@ -1,0 +1,94 @@
+1|30.8|Phụ lục số 64
+1|44.3|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ LONG CỐC
+1|58.1|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|72.4|ĐVT: 1.000 đồng/m²
+1|87.0|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|94.2|STT Tên đường, phố
+1|101.3|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|115.1|Giáp địa giới hành chính Trường mầm non khu
+1|121.7|1 1.080 590 430 430 240 170 320 180 130
+1|128.4|xã Văn Miếu Dát Vảo
+1|141.7|Trường mầm non khu
+1|148.3|2 Cầu tràn Bến Dự 2.400 1.320 960 960 530 380 720 400 290
+1|155.1|Dát Vảo
+1|168.3|3 UBND xã Long Cốc Trạm kiểm lâm 1.560 860 650 650 360 260 520 290 210
+1|181.6|4 Trạm kiểm lâm Suối Cham 960 530 380 380 210 150 290 160 120
+1|194.6|Đường tỉnh 316D Hết nhà ông Lê Công
+1|201.7|5 Trạm kiểm lâm 1.800 990 720 720 400 290 540 300 220
+1|208.4|Thành
+1|221.7|Hết nhà ông Lê Công Giáp địa giới hành chính
+1|228.3|6 960 530 380 380 210 150 290 160 120
+1|235.0|Thành xã Khả Cửu
+1|248.3|Đường rẽ trường phổ
+1|261.5|7 thông dân tộc bán trú Suối Cham 360 280 230 230 120 110 120 110 100
+1|275.0|Tiểu Học và Trung Học
+1|288.3|Nhà văn hoá khu măng Giáp địa giới hành chính
+1|294.9|8 Đường tỉnh 316G 2.640 1.450 1.060 1.060 580 420 790 440 320
+1|301.6|1 xã Văn Miếu
+1|315.0|Nhà văn hoá khu măng Ngã ba xí nghiệp chè
+1|321.6|9 3.360 1.850 1.340 1.340 740 540 1.010 550 400
+1|328.3|1 Phú Long
+1|341.6|Giáp địa giới hành chính
+1|348.2|10 Ngã tư Măng 2 1.200 660 480 480 260 190 360 200 140
+1|354.9|xã Văn Miếu
+1|368.2|Ngã ba xí nghiệp chè Giáp địa giới hành chính
+1|374.8|11 2.640 1.450 1.060 1.060 580 420 790 440 320
+1|381.6|Phú Long xã Minh Đài
+1|394.9|Giáp địa giới hành chính
+1|401.5|12 Tràn Bến Dự 600 330 240 240 150 130 180 120 100
+1|408.2|xã Văn Miếu
+1|421.5|Trường Mầm non Tam Giáp địa giới hành chính
+1|428.1|13 720 400 290 290 160 120 220 150 110
+1|432.9|Đường liên xã Thanh xã Văn Miếu
+1|449.7|Đường rẽ trường phổ
+1|456.3|Giáp địa giới hành chính
+1|462.9|14 thông dân tộc bán trú 310 170 150 150 130 120 120 110 100
+1|469.7|xã Xuân Đài
+1|476.4|Tiểu học và Trung học
+1|493.2|Đường rẽ trường phổ
+1|499.8|Hết xưởng gỗ Lê Thanh
+1|506.4|15 thông dân tộc bán trú 360 200 170 170 150 140 140 120 100
+1|513.1|Phương
+1|519.8|Tiểu Học và Trung Học
+1|536.9|Hết xưởng gỗ Lê Thanh Giáp địa giới hành chính
+1|543.5|16 280 150 140 140 130 120 120 110 100
+1|550.2|Phương xã Khả Cửu
+1|571.4|294 Bảng giá đất xã Long Cốc
+2|30.8|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|38.0|STT Tên đường, phố
+2|45.1|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|58.9|Điểm trường tiểu học
+2|65.5|17 Ngã tư Măng 2 2.640 1.450 1.060 1.060 580 420 790 440 320
+2|72.2|điểm lẻ
+2|85.6|Ngã ba xí nghiệp chè
+2|92.2|18 Nhà văn hoá khu Đải 1.200 660 500 500 280 200 400 220 160
+2|98.9|Phú Long
+2|112.2|Đường vào Nhà văn hóa
+2|118.8|19 Nhà văn hoá khu Đải 1.020 560 430 430 230 170 340 190 140
+2|125.5|khu Cạn
+2|138.4|Đường trục chính Cầu Bến Dự, khu Dát Điểm trường tiểu học
+2|145.5|20 1.320 730 530 530 290 210 400 220 160
+2|152.2|Vảo điểm lẻ
+2|165.5|Giáp địa giới hành chính
+2|172.1|21 Nhà bà Nhung 540 300 230 230 200 190 190 150 110
+2|178.8|xã Văn Miếu
+2|192.2|Đường rẽ trường phổ
+2|205.4|22 thông dân tộc bán trú Nhà bà Thêm 310 170 150 150 140 130 120 110 100
+2|218.8|Tiểu Học và Trung Học
+2|232.0|23 Đường tránh lũ Ngã ba nhà ông Điểm Tràn chữ S 720 400 290 290 160 150 220 120 110
+2|248.3|24 Đất khu dân cư xóm Đải và khu dân cư xóm Nhội 1.080 590 430 430 240 170 320 180 130
+2|265.5|Nhà bà Trọng, khu Múc
+2|272.1|25 Nhà Hậu 540 300 230 230 200 190 190 150 110
+2|278.8|Thanh Phú
+2|288.3|Các tuyến đường
+2|292.1|Nhà ông Tính, khu Dát
+2|298.8|26 khác Nhà bà Giáp 540 300 230 230 200 190 190 150 110
+2|305.5|Vảo
+2|318.8|UBND xã Vinh Tiền
+2|325.4|27 Nhà bà Vịnh 360 240 220 220 150 130 130 110 100
+2|332.1|(cũ)
+2|345.3|28 Hộ nhà bà Vịnh Cầu tràn Mận Gạo 310 170 150 150 140 130 120 110 100
+2|358.8|Các tuyến đường
+2|372.0|29 khác chưa có tên 350 120 110
+2|385.4|trong bảng giá
+2|571.4|295 Bảng giá đất xã Long Cốc

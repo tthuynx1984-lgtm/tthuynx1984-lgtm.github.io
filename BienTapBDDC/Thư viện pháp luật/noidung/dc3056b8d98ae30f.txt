@@ -1,0 +1,399 @@
+1|65.6|UỶ BAN NHÂN DÂN CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|80.6|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|111.3|Số: 127/2025/QĐ-UBND Phú Thọ, ngày 16 tháng 12 năm 2025
+1|143.8|QUYẾT ĐỊNH
+1|159.9|Ban hành Bảng giá tính thuế tài nguyên trên địa bàn tỉnh Phú Thọ năm 2026
+1|199.5|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|220.5|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15;
+1|238.5|được sửa đổi, bổ sung bởi Luật số 87/2025/QH15;
+1|259.5|Căn cứ Luật Thuế tài nguyên số 45/2009/QH12;
+1|280.5|Căn cứ Luật Địa chất và Khoáng sản số 54/2024/QH15;
+1|301.5|Căn cứ Nghị định số 50/2010/NĐ-CP ngày 14 tháng 5 năm 2010 của
+1|319.5|Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế
+1|337.5|tài nguyên;
+1|358.5|Căn cứ Thông tư số 152/2015/TT-BTC ngày 02 tháng 10 năm 2015 của
+1|376.5|Bộ trưởng Bộ Tài chính hướng dẫn về thuế tài nguyên;
+1|397.5|Căn cứ Thông tư số 174/2016/TT-BTC ngày 28 tháng 10 năm 2016 của
+1|415.5|Bộ trưởng Bộ Tài chính sửa đổi, bổ sung Điểm a Khoản 4 Điều 6 Thông tư số
+1|433.5|152/2015/TT-BTC ngày 02 tháng 10 năm 2015 của Bộ trưởng Bộ Tài chính
+1|451.5|hướng dẫn về thuế tài nguyên;
+1|472.5|Căn cứ Thông tư số 44/2017/TT-BTC ngày 12 tháng 5 năm 2017 của Bộ
+1|490.5|trưởng Bộ Tài chính quy định về khung giá tính thuế tài nguyên đối với nhóm,
+1|508.5|loại tài nguyên có tính chất lý, hóa giống nhau;
+1|529.5|Căn cứ Thông tư số 05/2020/TT-BTC ngày 20 tháng 01 năm 2020 của Bộ
+1|547.5|trưởng Bộ Tài chính sửa đổi, bổ sung một số điều của Thông tư số 44/2017/TT-
+1|565.5|BTC ngày 12 tháng 5 năm 2017 của Bộ trưởng Bộ Tài chính quy định về khung giá
+1|583.5|tính thuế tài nguyên đối với nhóm, loại tài nguyên có tính chất lý, hóa giống nhau;
+1|604.5|Căn cứ Thông tư số 41/2024/TT-BTC ngày 20 tháng 5 năm 2024 của Bộ
+1|622.6|trưởng Bộ Tài chính sửa đổi, bổ sung một số điều của Thông tư số 44/2017/TT-
+1|640.6|BTC ngày 12 tháng 05 năm 2017 của Bộ trưởng Bộ Tài chính quy định Khung
+1|658.6|giá tính thuế tài nguyên đối với nhóm, loại tài nguyên có tính chất lý, hóa giống
+1|676.6|nhau và Thông tư số 152/2015/TT-BTC ngày 02 tháng 10 năm 2015 của Bộ
+1|694.6|trưởng Bộ Tài chính hướng dẫn về thuế tài nguyên;
+1|715.6|Theo đề nghị của Giám đốc Sở Tài chính tại Tờ trình số 482/TTr-STC
+1|733.6|ngày 12 tháng 12 năm 2025;
+2|60.0|Ủy ban nhân dân ban hành Quyết định Ban hành Bảng giá tính thuế tài
+2|78.1|nguyên trên địa bàn tỉnh Phú Thọ năm 2026.
+2|99.1|Điều 1. Ban hành kèm theo quyết định này Bảng giá tính thuế tài nguyên
+2|117.1|trên địa bàn tỉnh Phú Thọ năm 2026, gồm:
+2|138.1|1. Bảng giá tính thuế tài nguyên đối với Khoáng sản kim loại (Phụ lục I);
+2|159.1|2. Bảng giá tính thuế tài nguyên đối với Khoáng sản không kim loại (Phụ lục II);
+2|180.1|3. Bảng giá tính thuế tài nguyên đối với Nước thiên nhiên (Phụ lục III).
+2|201.1|4. Tỉ lệ quy đổi sản lượng sản phẩm tài nguyên ra sản lượng tài nguyên
+2|219.1|khai thác thực hiện theo quy định của Ủy ban nhân dân tỉnh Phú Thọ về tỉ lệ quy
+2|237.1|đổi từ khoáng sản thành phẩm ra khoáng sản nguyên khai làm căn cứ tính phí
+2|255.1|bảo vệ môi trường.
+2|276.1|5. Mức giá trên chưa bao gồm chi phí vận chuyển (đối với trường hợp sản
+2|294.1|phẩm tài nguyên được vận chuyển đi tiêu thụ) và thuế giá trị gia tăng.
+2|315.1|6. Các loại tài nguyên khác không có trong Bảng giá quy định tại Phụ lục
+2|333.1|kèm theo Quyết định này thì xác định mức giá trung bình của mức giá tối thiểu
+2|351.1|và tối đa được quy định trong Khung giá tính thuế tài nguyên do Bộ trưởng Bộ
+2|369.1|Tài chính ban hành làm cơ sở để các tổ chức, cá nhân khai thác tài nguyên thiên
+2|387.1|nhiên trên địa bàn tỉnh thực hiện việc đăng ký, kê khai, nộp thuế tài nguyên và là
+2|405.1|cơ sở để cơ quan thuế tính toán, xác định mức thu, quản lý thu thuế tài nguyên
+2|423.1|năm 2026.
+2|448.2|Điều 2. Hiệu lực thi hành
+2|469.3|1. Quyết định này có hiệu lực từ ngày 01 tháng 01 năm 2026.
+2|490.3|2. Quyết định này bãi bỏ các Quyết định sau:
+2|511.3|a) Quyết định số 30/2024/QĐ-UBND ngày 18/12/2024 của Ủy ban nhân
+2|529.3|dân tỉnh Phú Thọ cũ Ban hành Bảng giá tính thuế tài nguyên trên địa bàn tỉnh
+2|547.3|Phú Thọ năm 2025;
+2|568.3|b) Quyết định số 73/2024/QĐ-UBND ngày 30/12/2024 của Ủy ban nhân
+2|586.3|dân tỉnh Hòa Bình cũ Quy định Bảng giá tính thuế tài nguyên trên địa bàn tỉnh
+2|604.3|Hòa Bình năm 2025;
+2|625.3|c) Quyết định số 66/2024/QĐ-UBND ngày 31/12/2024 của Ủy ban nhân
+2|643.3|dân tỉnh Vĩnh Phúc cũ Ban hành Bảng giá tính thuế tài nguyên trên địa bàn tỉnh
+2|661.3|Vĩnh Phúc năm 2025.
+2|686.4|Điều 3. Tổ chức thực hiện
+2|711.6|1. Trách nhiệm của Sở Tài chính
+2|736.8|a) Chủ trì, phối hợp với cơ quan Thuế, Sở Nông nghiệp và Môi trường, Sở
+2|754.9|Xây dựng và các đơn vị có liên quan tổ chức triển khai Quyết định này;
+3|60.0|b) Gửi Bảng giá tính thuế tài nguyên năm 2026 do Ủy ban nhân dân tỉnh
+3|78.1|ban hành về Bộ Tài chính để cập nhật cơ sở dữ liệu giá tính thuế tài nguyên theo
+3|96.1|đúng quy định;
+3|121.1|c) Chủ trì, phối hợp với các cơ quan có liên quan tham mưu Ủy ban nhân
+3|139.3|dân tỉnh báo cáo Bộ Tài chính xem xét, điều chỉnh, bổ sung Khung giá tính
+3|157.3|thuế tài nguyên và ban hành Bảng giá tính thuế tài nguyên hoặc văn bản quy
+3|175.3|định điều chỉnh Bảng giá tính thuế tài nguyên trên địa bàn tỉnh theo quy định tại
+3|193.3|Điều 6 Thông tư số 44/2017/TT-BTC ngày 12 tháng 5 năm 2017 của Bộ trưởng
+3|211.3|Bộ Tài chính (được sửa đổi, bổ sung tại Điều 1 Thông tư số 41/2024/TT-BTC
+3|229.3|ngày 20/5/2024 của Bộ trưởng Bộ Tài chính).
+3|254.4|2. Trách nhiệm của Sở Nông nghiệp và Môi trường
+3|279.6|Thường xuyên theo dõi, rà soát các loại tài nguyên trên địa bàn tỉnh là đối
+3|297.7|tượng chịu thuế tài nguyên, kịp thời phối hợp với Sở Tài chính tham mưu giúp
+3|315.7|Ủy ban nhân dân tỉnh báo cáo Bộ Tài chính xem xét, điều chỉnh, bổ sung
+3|333.7|Khung giá tính thuế tài nguyên và ban hành Bảng giá tính thuế tài nguyên hoặc
+3|351.7|văn bản quy định điều chỉnh Bảng giá tính thuế tài nguyên trên địa bàn tỉnh theo
+3|369.7|quy định tại Điều 6 Thông tư số 44/2017/TT-BTC ngày 12 tháng 5 năm 2017
+3|387.7|của Bộ trưởng Bộ Tài chính (được sửa đổi, bổ sung tại Điều 1 Thông tư số
+3|405.7|41/2024/TT-BTC ngày 20/5/2024 của Bộ trưởng Bộ Tài chính).
+3|430.8|3. Trách nhiệm của Sở Xây dựng
+3|456.0|Thường xuyên theo dõi, rà soát các loại tài nguyên trên địa bàn tỉnh thuộc
+3|474.1|lĩnh vực, ngành quản lý là đối tượng chịu thuế tài nguyên, kịp thời phối hợp với
+3|492.1|Sở Tài chính tham mưu Ủy ban nhân dân tỉnh báo cáo Bộ Tài chính xem xét, điều
+3|510.1|chỉnh, bổ sung Khung giá tính thuế tài nguyên và ban hành Bảng giá tính thuế tài
+3|528.1|nguyên hoặc văn bản quy định điều chỉnh Bảng giá tính thuế tài nguyên trên địa
+3|546.1|bàn tỉnh theo quy định tại Điều 6 Thông tư số 44/2017/TT-BTC ngày 12 tháng 5
+3|564.1|năm 2017 của Bộ trưởng Bộ Tài chính (được sửa đổi, bổ sung tại Điều 1 Thông tư
+3|582.1|số 41/2024/TT-BTC ngày 20/5/2024 của Bộ trưởng Bộ Tài chính).
+3|607.2|4. Trách nhiệm của Thuế tỉnh Phú Thọ
+3|632.4|a) Hướng dẫn, chỉ đạo cơ quan thuế trực tiếp quản lý thu thuế tài nguyên,
+3|650.5|niêm yết công khai Bảng giá tính thuế tài nguyên tại trụ sở cơ quan thuế và thực
+3|668.5|hiện việc quản lý thuế tài nguyên theo quy định;
+3|693.6|b) Hướng dẫn các tổ chức, cá nhân khai thác tài nguyên trên địa bàn tỉnh
+3|711.7|thực hiện việc đăng ký, kê khai, tính và nộp thuế theo quy định;
+3|732.7|c) Phối hợp với Sở Tài chính tham mưu Ủy ban nhân dân tỉnh báo cáo Bộ
+3|750.7|Tài chính xem xét, điều chỉnh, bổ sung Khung giá tính thuế tài nguyên và ban
+3|768.7|hành Bảng giá tính thuế tài nguyên hoặc văn bản quy định điều chỉnh Bảng giá
+4|60.0|tính thuế tài nguyên trên địa bàn tỉnh theo quy định tại Điều 6 Thông tư số
+4|78.1|44/2017/TT-BTC ngày 12 tháng 5 năm 2017 của Bộ trưởng Bộ Tài chính (được
+4|96.1|sửa đổi, bổ sung tại Điều 1 Thông tư số 41/2024/TT-BTC ngày 20/5/2024 của
+4|114.1|Bộ trưởng Bộ Tài chính).
+4|139.1|5. Chánh Văn phòng UBND tỉnh; Thủ trưởng các cơ quan: Sở Tài chính,
+4|157.3|Sở Nông Nghiệp và Môi trường, Sở Xây dựng, Sở Công Thương; Trưởng Thuế
+4|175.3|tỉnh Phú Thọ; Chủ tịch UBND các xã, phường; các tổ chức và cá nhân có liên
+4|193.3|quan chịu trách nhiệm thi hành Quyết định này.
+4|238.0|TM. ỦY BAN NHÂN DÂN
+4|254.2|KT. CHỦ TỊCH
+4|270.3|PHÓ CHỦ TỊCH
+4|311.0|Phan Trọng Tấn
+5|65.6|PHỤ LỤC I
+5|80.6|BẢNG GIÁ TÍNH THUẾ TÀI NGUYÊN ĐỐI VỚI KHOÁNG SẢN KIM LOẠI
+5|94.9|(Ban hành kèm theo Quyết định số: 127/2025/QĐ-UBND ngày 16 tháng 12 năm 2025
+5|108.7|của Ủy ban nhân dân tỉnh Phú Thọ)
+5|144.0|Mã nhóm, loại tài nguyên
+5|147.4|Giá tính
+5|151.2|Đơn
+5|157.4|Tên nhóm, loại tài nguyên/ Sản thuế Ghi
+5|163.8|vị
+5|170.0|Cấp Cấp Cấp Cấp Cấp Cấp phẩm tài nguyên chú
+5|176.3|tính
+5|180.1|(đồng)
+5|184.6|1 2 3 4 5 6
+5|211.2|I Khoáng sản kim loại
+5|237.3|I1 Sắt
+5|263.1|I101 Sắt kim loại Tấn 8.000.000
+5|289.3|I102 Quặng Manhetit (có từ tính)
+5|315.3|Quặng Manhetit có hàm lượng
+5|321.3|I10201 Tấn 250.000
+5|327.4|Fe<30%
+5|353.5|Quặng Manhetit có hàm lượng
+5|359.5|I10202 Tấn 350.000
+5|365.5|30%≤Fe<40%
+5|391.6|Quặng Manhetit có hàm lượng
+5|397.6|I10203 Tấn 475.000
+5|403.6|40%≤Fe<50%
+5|429.8|Quặng Manhetit có hàm lượng
+5|435.8|I10204 Tấn 700.000
+5|441.8|50%≤Fe<60%
+5|468.0|Quặng Manhetit có hàm lượng
+5|474.0|I10205 Tấn 1.456.000
+5|480.0|Fe≥60%
+5|509.6|I103 Quặng Limonit (không từ tính)
+5|540.8|I10301 Quặng limonit có hàm lượng Fe≤30% Tấn 150.000
+5|568.5|Quặng limonit có hàm lượng
+5|574.5|I10302 Tấn 210.000
+5|580.5|30%<Fe≤40%
+5|606.7|Quặng limonit có hàm lượng
+5|612.7|I10303 Tấn 280.000
+5|618.7|40%<Fe≤50%
+5|644.9|Quặng limonit có hàm lượng
+5|650.9|I10304 Tấn 413.000
+5|656.9|50%<Fe≤60%
+5|683.0|I10305 Quặng limonit có hàm lượng Fe>60% Tấn 420.000
+5|709.9|I104 Quặng sắt Deluvi Tấn 591.000
+5|737.7|I105 Đất giàu sắt làm phụ gia xi măng Tấn 150.000
+6|65.6|PHỤ LỤC II
+6|80.6|BẢNG GIÁ TÍNH THUẾ TÀI NGUYÊN ĐỐI VỚI KHOÁNG SẢN KHÔNG KIM LOẠI
+6|94.9|(Ban hành kèm theo Quyết định số: 127/2025/QĐ-UBND ngày 16 tháng 12 năm 2025
+6|108.7|của Ủy ban nhân dân tỉnh Phú Thọ)
+6|141.1|Mã nhóm, loại tài nguyên
+6|147.1|Tên nhóm, loại tài Đơn Giá tính
+6|153.4|Ghi
+6|159.7|nguyên/ Sản phẩm tài vị thuế
+6|166.0|Cấp Cấp Cấp Cấp Cấp Cấp chú
+6|172.2|nguyên tính (đồng)
+6|179.3|1 2 3 4 5 6
+6|205.3|II Khoáng sản không kim loại
+6|232.7|Đất khai thác để san lấp,
+6|238.7|II1 m3 60.000
+6|245.2|xây dựng công trình
+6|272.4|II2 Đá, sỏi
+6|300.0|II201 Sỏi
+6|327.8|II20101 Sạn trắng m3 400.000
+6|355.6|II20102 Các loại cuội, sỏi, sạn khác
+6|383.4|II2010201 Sỏi Sông Lô, Sỏi Sông Chảy m3 240.000
+6|411.2|II2010202 Sỏi trên các địa bàn còn lại m3 180.000
+6|439.0|II2010203 Cuội sông Bứa m3 100.000
+6|466.9|II202 Đá
+6|494.2|Đá làm vật liệu xây dựng
+6|500.3|II20203
+6|506.7|thông thường
+6|533.5|Đá hỗn hợp sau nổ mìn, đá
+6|539.7|II2020301 m3 100.000
+6|545.9|xô bồ (khoáng sản khai thác)
+6|573.2|II2020302 Đá hộc m3 150.000
+6|601.0|II2020303 Đá cấp phối m3
+6|628.9|II202030301 Đá cấp phối loại 1 m3 150.000
+6|656.6|II202030302 Đá cấp phối loại 2 m3 130.000
+6|684.4|II2020304 Đá dăm các loại
+6|712.3|II202030401 Đá 0,5x1 m3 168.000
+6|740.0|II202030402 Đá 1x2 m3 197.000
+7|65.1|II202030403 Đá 2x4 m3 182.000
+7|93.0|II202030404 Đá 4x6 m3 170.000
+7|120.7|II2020305 Đá lô ca m3 140.000
+7|148.6|II2020306 Đá chẻ m3 280.000
+7|176.4|II2020307 Đá bụi, mạt đá m3 124.000
+7|203.8|Đá thải loại từ các mỏ đá, mỏ
+7|216.2|II2020308 quặng sắt và các mỏ khoáng m3 54.000
+7|228.8|sản không kim loại khác
+7|256.1|II20204 Đá bazan dạng cục, cột (trụ) m3 1.000.000
+7|283.7|Đá nung vôi và sản xuất xi
+7|290.0|II3
+7|296.3|măng
+7|323.1|Đá vôi sản xuất vôi công
+7|335.3|II301 nghiệp (khoáng sản khai m3 126.000
+7|348.2|thác)
+7|375.2|II302 Đá sản xuất xi măng
+7|402.5|Đá vôi sản xuất xi măng
+7|408.8|II30201 m3 100.000
+7|415.1|(khoáng sản khai thác)
+7|441.9|Đá sét, đất sét sản xuất xi
+7|448.0|II30202 m3 63.000
+7|454.4|măng (khoáng sản khai thác)
+7|481.1|Đá làm phụ gia sản xuất xi
+7|487.4|II30203
+7|493.7|măng
+7|520.5|Đá puzolan (khoáng sản khai
+7|526.6|II3020301 m3 100.000
+7|533.0|thác)
+7|559.7|Đá cát kết silic (khoáng sản
+7|566.0|II3020302 m3 60.000
+7|572.3|khai thác)
+7|599.1|Đá cát kết đen (khoáng sản
+7|605.2|II3020303 m3 70.000
+7|611.6|khai thác)
+7|638.4|Quặng laterit sắt (khoáng sản
+7|644.6|II3020304 Tấn 105.000
+7|650.8|khai thác)
+7|678.3|II5 Cát
+7|705.9|II501 Cát san lấp m3 80.000
+7|733.8|II502 Cát xây dựng
+7|761.5|II50201 Cát đen dùng trong xây dựng
+8|64.7|Cát đen dùng trong xây dựng
+8|77.4|khai thác tại địa bàn các xã,
+8|89.9|II5020101 phường Việt Trì, Thanh m3 133.000
+8|102.7|Miếu, Bản Nguyên, Phùng
+8|115.2|Nguyên, Lâm Thao
+8|142.0|Cát đen dùng trong xây dựng
+8|154.4|II5020102 khai thác tại các địa bàn còn m3 100.000
+8|167.2|lại
+8|193.9|Cát vàng dùng trong xây
+8|200.2|II50202
+8|206.4|dựng
+8|233.2|Cát vàng Sông Lô, Cát vàng
+8|239.4|II5020201 m3 350.000
+8|245.8|Sông Chảy
+8|272.6|Cát vàng tại các địa bàn còn
+8|278.8|II5020202 m3 280.000
+8|285.0|lại
+8|311.8|Cát vàng sản xuất công
+8|324.0|II503 nghiệp (khoáng sản khai m3 105.000
+8|337.0|thác)
+8|364.2|II6 Cát làm thuỷ tinh 245.000
+8|392.1|II7 Đất làm gạch, ngói m3
+8|419.4|Đất sét trầm tích làm gạch,
+8|425.6|II701 m3 100.000
+8|431.9|ngói
+8|459.2|II702 Đất sét đồi làm gạch m3 80.000
+8|486.5|Đất sét làm gạch, ngói thu
+8|499.1|hồi từ phần đất phủ, đất thải
+8|511.7|II703 của các mỏ khoáng sản cao m3 60.000
+8|524.5|lanh – felspat, sắt, khoáng
+8|536.9|chất công nghiệp khác…
+8|563.9|Dolomit (Dolomite),
+8|570.2|II10
+8|576.5|Quartzite
+8|603.5|II1001 Dolomit (Dolomite)
+8|630.9|Đá Dolomit (Dolomite) sau
+8|643.4|II100101 khai thác chưa phân loại màu m3 315.000
+8|656.0|sắc, chất lượng
+8|683.2|II1002 Quartzite
+8|711.1|II100201 Quặng Quartzite thường Tấn 250.000
+8|738.4|Quặng Quartzite (thạch anh
+8|744.6|II100202 Tấn 300.000
+8|750.9|tinh thể)
+9|64.9|Cao lanh (Kaolin/đất sét
+9|77.6|trắng/đất sét trầm tích;
+9|83.8|II11
+9|90.2|Quặng Felspat làm nguyên
+9|102.8|liệu gốm sứ)
+9|129.6|Cao lanh (khoáng sản khai
+9|135.5|II1101 Tấn 300.000
+9|142.1|thác, chưa rây)
+9|169.1|II1102 Cao lanh đã rây Tấn 738.000
+9|196.7|Quặng Felspat làm nguyên
+9|208.9|II1103 liệu gốm sứ (khoáng sản Tấn 282.000
+9|221.9|khai thác)
+9|248.6|Quặng phong hoá bán cao
+9|260.9|II1104 lanh – Felspat (Felspat Tấn 100.000
+9|273.8|phong hóa)
+9|301.2|Đất, đá thải mỏ cao lanh
+9|308.6|II1105
+9|315.0|– felspat
+9|343.8|Đất, đá thải mỏ cao lanh
+9|351.0|II110501 Tấn 85.000
+9|357.6|làm xương gạch men
+9|385.9|Đá thải mỏ cao lanh-
+9|399.7|II110502 felspat làm nguyên liệu cát m3 60.000
+9|413.5|nghiền
+9|441.9|II12 Mica, thạch anh kỹ thuật
+9|469.5|II1201 Mica Tấn 1.500.000
+9|497.3|II1202 Thạch anh kỹ thuật
+9|525.1|II120201 Thạch anh kỹ thuật Tấn 300.000
+9|552.9|II120202 Thạch anh bột Tấn 1.050.000
+9|580.7|II120203 Thạch anh hạt Tấn 1.500.000
+9|608.7|II16 Than antraxit hầm lò
+9|636.1|Than sạch trong than khai
+9|642.1|II1601 Tấn 1.620.000
+9|648.7|thác (cám 0-15, cục -15)
+9|676.3|II19 Than khác
+9|703.4|II1901 Than bùn Tấn 280.000
+9|731.2|II1902 Than bùn tuyển khác Tấn 136.000
+9|759.1|II1903 Than bã sàng Tấn 206.000
+10|65.1|II1904 Xít thải than Tấn 192.000
+10|86.9|Than cám trong than
+10|93.1|II1905 Tấn 1.523.000
+10|100.7|nguyên khai 0-15 mm
+10|114.9|Than cục trong than
+10|121.2|II1906 Tấn 2.302.000
+10|128.7|nguyên khai 15-100 mm
+10|149.4|II2405 Quặng Tacl (Tale)
+10|177.0|II240501 Quặng Tacl khai thác Tấn 630.000
+10|204.7|II240502 Bột Tacl Tấn 1.600.000
+10|232.6|II240503 Đất nhiễm tacl, dolomite Tấn 120.000
+10|260.7|II2412 Các loại đất khác
+10|287.8|Đất phù sa, đất bùn làm
+10|293.9|II241201 m3 60.000
+10|300.3|nguyên liệu phân bón
+11|65.6|PHỤ LỤC III
+11|80.6|BẢNG GIÁ TÍNH THUẾ TÀI NGUYÊN ĐỐI VỚI NƯỚC THIÊN NHIÊN
+11|94.9|(Ban hành kèm theo Quyết định số: 127/2025/QĐ-UBND ngày 16 tháng 12 năm 2025
+11|108.7|của Ủy ban nhân dân tỉnh Phú Thọ)
+11|141.1|Mã nhóm, loại tài nguyên
+11|156.2|Đơn Giá tính
+11|162.5|Tên nhóm, loại tài nguyên/ Sản Ghi
+11|168.8|vị thuế
+11|175.1|phẩm tài nguyên chú
+11|181.3|Cấp 1 Cấp 2 Cấp 3 Cấp 4 Cấp 5 Cấp 6 tính (đồng)
+11|223.0|V Nước thiên nhiên
+11|250.8|V1 Nước khoáng thiên nhiên, nước
+11|263.6|nóng thiên nhiên, nước thiên
+11|276.3|nhiên tinh lọc đóng chai, đóng
+11|288.8|hộp
+11|315.2|V101 Nước khoáng thiên nhiên, nước
+11|328.2|nóng thiên nhiên đóng chai,
+11|340.7|đóng hộp
+11|367.2|Nước khoáng thiên nhiên, nước
+11|380.0|nóng thiên nhiên dùng để đóng
+11|392.6|chai, đóng hộp chất lượng trung
+11|398.8|V10101 m3 200.000
+11|405.2|bình (so với tiêu chuẩn đóng chai
+11|417.9|phải lọc bỏ một số hợp chất để
+11|430.4|hợp quy với Bộ Y tế)
+11|457.1|Nước khoáng thiên nhiên, nước
+11|469.9|nóng thiên nhiên dùng để đóng
+11|482.3|V10102 chai, đóng hộp chất lượng cao m3 475.000
+11|495.2|(lọc, khử vi khuẩn, vi sinh, không
+11|507.7|phải lọc một số hợp chất vô cơ)
+11|534.4|Nước khoáng thiên nhiên, nước
+11|546.9|V10103 nóng thiên nhiên đóng chai, đóng m3 1.500.000
+11|559.6|hộp
+11|586.4|Nước khoáng thiên nhiên dùng để
+11|592.6|V10104 m3 29.000
+11|598.9|ngâm, tắm, trị bệnh, dịch vụ du lịch...
+11|625.5|V102 Nước thiên nhiên tinh lọc đóng
+11|638.5|chai, đóng hộp
+11|665.0|Nước thiên nhiên khai thác tinh
+11|671.2|V10201 m3 117.000
+11|677.5|lọc đóng chai, đóng hộp
+11|704.2|Nước thiên nhiên tinh lọc đóng
+11|710.5|V10202 m3 533.000
+11|716.8|chai, đóng hộp
+11|743.7|V2 Nước thiên nhiên dùng cho sản
+11|756.3|xuất kinh doanh nước sạch
+12|64.5|V201 Nước mặt m3 4.100
+12|92.4|V202 Nước dưới đất (nước ngầm) m3 6.300
+12|120.5|V3 Nước thiên nhiên dùng
+12|133.1|cho mục đích khác
+12|159.5|V301 Nước thiên nhiên dùng trong
+12|172.2|sản xuất rượu, bia, nước giải m3 47.000
+12|185.0|khát, nước đá
+12|211.4|V302 Nước thiên nhiên dùng cho khai
+12|217.8|m3 41.000
+12|224.0|khoáng
+12|250.8|V303 Nước thiên nhiên dùng mục đích
+12|263.6|khác như làm mát, vệ sinh công
+12|276.0|nghiệp, xây dựng
+12|302.7|V30301 Nước mặt m3 3.500
+12|330.5|V30302 Nước dưới đất (nước ngầm) m3 5.500

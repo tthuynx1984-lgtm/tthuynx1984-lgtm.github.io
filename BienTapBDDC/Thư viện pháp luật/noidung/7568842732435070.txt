@@ -1,0 +1,153 @@
+1|74.0|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|89.0|TỈNH PHÚ THỌ Độc lập - Tự do - Hạnh phúc
+1|119.7|Số: 109/2025/QĐ-UBND Phú Thọ, ngày 27 tháng 11 năm 2025
+1|151.0|QUYẾT ĐỊNH
+1|167.1|Quy định mức chi bảo đảm cho việc tổ chức thực hiện bồi thường, hỗ trợ,
+1|183.2|tái định cư khi Nhà nước thu hồi đất trên địa bàn tỉnh Phú Thọ
+1|221.5|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|244.4|Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15; Luật
+1|264.4|sửa đổi, bổ sung một số điều của Luật ban hành văn bản quy phạm pháp luật số
+1|284.5|87/2025/QH15;
+1|307.4|Căn cứ Luật Đất đai số 31/2024/QH15; Luật sửa đổi, bổ sung một số điều
+1|327.4|của Luật Đất đai, Luật Nhà ở, Luật Kinh doanh bất động sản và Luật các tổ chức tín
+1|347.5|dụng số 43/2024/QH15;
+1|370.4|Căn cứ Nghị định số 88/2024/NĐ-CP ngày 15 tháng 7 năm 2024 của Chính
+1|390.4|phủ Quy định về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất;
+1|413.5|Căn cứ Nghị định 151/2024/NĐ-CP ngày 16 tháng 6 năm 2025 của Chính
+1|433.4|Phủ Quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp,
+1|453.5|phân quyền, phân cấp trong lĩnh vực đất đai;
+1|476.5|Căn cứ Nghị định số 226/2025/NĐ-CP ngày 15 tháng 8 năm 2025 của
+1|496.4|Chính phủ sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết thi
+1|516.5|hành Luật Đất đai;
+1|539.5|Theo đề nghị của Giám đốc Sở Tài chính tại Tờ trình số 336/TTr-STC ngày
+1|559.4|30 tháng 10 năm 2025;
+1|582.5|Ủy ban nhân dân ban hành Quyết định quy định mức chi bảo đảm cho việc
+1|602.5|tổ chức thực hiện bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất trên
+1|622.5|địa bàn tỉnh Phú Thọ.
+1|645.5|Điều 1. Phạm vi điều chỉnh, đối tượng áp dụng
+1|668.5|1. Phạm vi điều chỉnh
+1|691.5|Quyết định này quy định mức chi bảo đảm cho việc tổ chức thực hiện bồi
+1|711.5|thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất trên địa bàn tỉnh Phú Thọ
+1|731.5|theo quy định tại khoản 8 Điều 27 Nghị định số 88/2024/NĐ-CP ngày 15 tháng
+2|77.0|7 năm 2024 của Chính phủ Quy định về bồi thường, hỗ trợ, tái định cư khi Nhà
+2|97.0|nước thu hồi đất.
+2|119.9|2. Đối tượng áp dụng
+2|143.0|a) Các đơn vị, tổ chức được cơ quan nhà nước có thẩm quyền giao thực
+2|163.0|hiện nhiệm vụ bồi thường, hỗ trợ, tái định cư theo quy định của pháp luật.
+2|185.9|b) Các cơ quan, tổ chức, cá nhân có liên quan tới việc lập, sử dụng và
+2|206.0|thanh quyết toán kinh phí tổ chức thực hiện bồi thường, hỗ trợ, tái định cư khi
+2|226.0|nhà nước thu hồi đất.
+2|248.9|Điều 2. Mức chi bảo đảm cho việc tổ chức thực hiện bồi thường, hỗ
+2|269.0|trợ, tái định cư
+2|292.0|1. Chi tổ chức họp với người có đất, chủ sở hữu tài sản trong khu vực thu
+2|312.0|hồi để phổ biến, tuyên truyền các chính sách, pháp luật về bồi thường, hỗ trợ, tái
+2|332.0|định cư khi Nhà nước thu hồi đất và tiếp nhận ý kiến, tổ chức vận động người
+2|352.0|có đất thu hồi, chủ sở hữu tài sản liên quan thực hiện quyết định thu hồi đất thực
+2|372.0|hiện dự án: 240.000 đồng/người/ngày.
+2|395.0|2. Chi điều tra, khảo sát, ghi nhận hiện trạng, đo đạc, kiểm đếm, thống kê,
+2|415.0|phân loại diện tích đất và xác định nguồn gốc đất và tài sản gắn liền với đất thu
+2|435.0|hồi gồm:
+2|458.0|a) Phát tờ khai, hướng dẫn người có đất, chủ sở hữu tài sản kê khai:
+2|478.1|240.000 đồng/người/ngày.
+2|501.0|b) Đo đạc xác định diện tích thực tế các thửa đất nằm trong ranh giới khu
+2|521.0|đất thu hồi để thực hiện dự án (nếu có) của từng người có đất thu hồi làm căn cứ
+2|541.1|thực hiện việc bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất trong
+2|561.0|trường hợp phải đo đạc lại: 240.000 đồng/người/ngày.
+2|584.0|c) Kiểm kê số lượng nhà, công trình, cây trồng, vật nuôi và tài sản khác bị
+2|604.1|thiệt hại khi Nhà nước thu hồi đất của từng chủ sở hữu tài sản: 240.000
+2|624.0|đồng/người/ngày.
+2|647.1|d) Kiểm tra, đối chiếu giữa tờ khai với kết quả kiểm kê, xác định mức độ
+2|667.1|thiệt hại với từng người có đất thu hồi, chủ sở hữu tài sản cụ thể: 240.000
+2|687.0|đồng/người/ngày.
+2|710.1|đ) Tính toán giá trị thiệt hại về đất, nhà, công trình, cây trồng, vật nuôi và
+2|730.1|tài sản khác: 200.000 đồng/người/ngày.
+3|77.0|3. Chi phí lập, thẩm định, phê duyệt, công khai phương án bồi thường, hỗ
+3|97.0|trợ, tái định cư từ khâu tính toán, xác định mức bồi thường, hỗ trợ đến khâu phê
+3|116.9|duyệt phương án, thông báo công khai phương án bồi thường, hỗ trợ, tái định
+3|137.0|cư:
+3|160.0|a) Chi phí lập phương án bồi thường, hỗ trợ, tái định cư: 200.000
+3|179.9|đồng/người/ngày.
+3|203.0|b) Chi phí thẩm định phương án bồi thường, hỗ trợ, tái định cư: 200.000
+3|223.0|đồng/người/ngày. Không quá 600.000 đồng/người/phương án bồi thường, hỗ
+3|242.9|trợ, tái định cư.
+3|266.0|c) Chi phí phê duyệt phương án bồi thường, hỗ trợ, tái định cư: 200.000
+3|286.0|đồng/lần phê duyệt.
+3|309.0|d) Chi công khai phương án bồi thường, hỗ trợ, tái định cư: 240.000
+3|329.0|đồng/người/ngày.
+3|352.0|4. Chi tổ chức chi trả tiền bồi thường, hỗ trợ, tái định cư theo phương án
+3|372.0|bồi thường, hỗ trợ, tái định cư đã được cơ quan nhà nước có thẩm quyền phê
+3|392.0|duyệt theo quy định: 240.000 đồng/người/ngày.
+3|415.0|5. Chi phục vụ việc hướng dẫn thực hiện, giải quyết những vướng mắc
+3|435.0|trong tổ chức thực hiện phương án bồi thường, hỗ trợ, tái định cư đã được cơ
+3|455.0|quan nhà nước có thẩm quyền phê duyệt theo quy định: 240.000
+3|475.1|đồng/người/ngày.
+3|498.0|6. Chi in ấn, phô tô tài liệu, văn phòng phẩm, thông tin liên lạc (bưu chính,
+3|518.0|điện thoại), xăng xe: mức chi theo nhu cầu thực tế của từng dự án và thực tế ở
+3|538.1|địa phương, bảo đảm tiết kiệm, hiệu quả, có hóa đơn chứng từ hợp pháp.
+3|561.0|7. Các nội dung chi khác có liên quan trực tiếp đến việc tổ chức thực hiện
+3|581.0|bồi thường, hỗ trợ, tái định cư: mức chi thực hiện theo nhu cầu thực tế phù hợp
+3|601.1|với đặc điểm của từng dự án và giá thị trường tại địa phương, phần việc phát
+3|621.0|sinh phải được lập dự toán theo quy định, bảo đảm tiết kiệm, hiệu quả, có hóa
+3|641.1|đơn chứng từ hợp pháp.
+3|664.1|8. Trường hợp thực hiện công việc bồi thường, hỗ trợ, tái định cư trong
+3|684.0|thời gian nửa ngày (½ ngày) thì mức chi bằng ½ mức chi quy định tại Điều này.
+3|707.1|9. Trường hợp một người trong cùng một thời gian thực hiện nhiều nội
+3|727.1|dung công việc khác nhau thì chỉ được nhận mức chi của công việc có mức chi
+3|747.0|cao nhất quy định tại Điều này.
+4|77.0|Điều 3. Mức chi tổ chức thực hiện cưỡng chế kiểm đếm, cưỡng chế thu
+4|97.0|hồi đất
+4|119.9|1. Chi thông báo, tuyên truyền vận động các đối tượng thực hiện quyết
+4|140.0|định cưỡng chế kiểm đếm, quyết định cưỡng chế thu hồi đất: 240.000
+4|160.0|đồng/người/ngày.
+4|182.9|2. Chi phục vụ công tác tổ chức thi hành quyết định cưỡng chế kiểm đếm,
+4|203.0|cưỡng chế thu hồi đất: 240.000 đồng/người/ngày.
+4|226.0|3. Các nội dung chi theo quy định tại điểm b, d, đ, e, g khoản 5 Điều 27
+4|245.9|Nghị định số 88/2024/NĐ-CP được thực hiện theo nhu cầu thực tế phù hợp với
+4|266.0|đặc điểm của từng dự án và giá thị trường tại địa phương, phần việc phát sinh
+4|286.0|phải được lập dự toán theo quy định, bảo đảm tiết kiệm, hiệu quả, có hóa đơn
+4|306.0|chứng từ hợp pháp.
+4|329.0|4. Trường hợp thực hiện công việc cưỡng chế kiểm đếm, cưỡng chế thu
+4|349.0|hồi đất trong thời gian nửa ngày (½ ngày) thì mức chi bằng ½ mức chi quy định
+4|369.0|tại Điều này.
+4|392.0|5. Trường hợp một người trong cùng một thời gian thực hiện nhiều nội
+4|412.0|dung công việc khác nhau thì chỉ được nhận mức chi của công việc có mức chi
+4|432.0|cao nhất quy định tại Điều này.
+4|455.0|Điều 4. Tổ chức thực hiện
+4|478.1|1. Đơn vị, tổ chức thực hiện nhiệm vụ bồi thường, hỗ trợ tái định cư có
+4|498.0|trách nhiệm lập dự toán chi phí bảo đảm cho việc tổ chức thực hiện bồi thường,
+4|518.0|hỗ trợ tái định cư của từng dự án trình cơ quan có thẩm quyền phê duyệt theo
+4|538.1|quy định của Quyết định này.
+4|561.0|2. Cơ quan, tổ chức có thẩm quyền phê duyệt phương án bồi thường, hỗ trợ
+4|581.0|tái định cư quyết định phê duyệt chi phí bảo đảm cho việc tổ chức thực hiện bồi
+4|601.1|thường, hỗ trợ tái định cư theo quy định tại Quyết định này.
+4|624.0|3. Việc lập, phê duyệt dự toán, sử dụng và thanh, quyết toán chi phí bảo
+4|644.1|đảm cho việc tổ chức thực hiện bồi thường, hỗ trợ tái định cư, cưỡng chế kiểm
+4|664.1|đếm, cưỡng chế thu hồi đất thực hiện theo quy định của pháp luật về ngân sách
+4|684.0|nhà nước và pháp luật về đầu tư công.
+4|707.1|4. Giao Sở Tài chính chủ trì, phối hợp với các cơ quan, đơn vị có liên quan
+4|727.1|tổ chức triển khai thực hiện Quyết định này.
+5|77.0|5. Trong quá trình thực hiện nếu có khó khăn, vướng mắc các cơ quan, tổ
+5|97.0|chức, cá nhân phản ánh kịp thời về Ủy ban nhân dân tỉnh (thông qua Sở Tài
+5|116.9|chính) để tổng hợp, tham mưu đề xuất Ủy ban nhân dân tỉnh xem xét, quyết
+5|137.0|định.
+5|160.0|Điều 5. Hiệu lực thi hành
+5|182.9|1. Quyết định này có hiệu lực thi hành kể từ ngày ký và thay thế các Quyết
+5|203.0|định sau:
+5|226.0|a) Quyết định số 04/2025/QĐ-UBND ngày 09/01/2025 của UBND tỉnh
+5|245.9|Phú Thọ cũ Ban hành quy định một số mức chi bảo đảm cho việc tổ chức
+5|266.0|thực hiện bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất trên đại
+5|286.0|bàn tỉnh Phú Thọ;
+5|309.0|b) Quyết định số 52/2024/QĐ-UBND ngày 07/11/2024 của UBND tỉnh
+5|329.0|Hòa Bình cũ Quy định mức chi bảo đảm cho việc tổ chức thực hiện bồi
+5|349.0|thường, hỗ trợ, tái định cư trên địa bàn tỉnh Hòa Bình;
+5|372.0|c) Quyết định số 18/2025/QĐ-UBND ngày 06/6/2025 của UBND tỉnh
+5|392.0|Vĩnh Phúc cũ Quy định mức chi bảo đảm cho việc tổ chức thực hiện bồi
+5|412.0|thường, hỗ trợ, tái định cư khi nhà nước thu hồi đất trên địa bàn tỉnh Vĩnh Phúc.
+5|435.0|2. Chánh Văn phòng Ủy ban nhân dân tỉnh, Thủ trưởng các sở, ban, ngành
+5|455.0|tỉnh; Thủ trưởng các đơn vị sự nghiệp công lập; Chủ tịch Ủy ban nhân dân các
+5|475.1|xã, phường và các tổ chức, đơn vị, cá nhân có liên quan chịu trách nhiệm thi
+5|495.0|hành Quyết định này./.
+5|538.1|TM. ỦY BAN NHÂN DÂN
+5|554.1|KT. CHỦ TỊCH
+5|570.2|PHÓ CHỦ TỊCH
+5|608.4|Phan Trọng Tấn

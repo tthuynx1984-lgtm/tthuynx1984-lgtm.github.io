@@ -1,0 +1,285 @@
+1|30.6|Phụ lục số 43
+1|43.8|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN XÃ TIÊN LƯƠNG
+1|57.0|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|71.1|ĐVT: 1.000 đồng/m²
+1|86.6|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|94.3|STT Tên đường, phố
+1|102.4|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+1|116.5|Giáp địa giới hành chính
+1|122.8|Giáp địa giới hành chính
+1|129.2|1 Đường Quốc lộ 32C xã Văn Lang (cầu Ngòi 8.700 4.800 3.500 3.500 1.900 1.400 2.600 1.400 1.000
+1|135.7|xã Cẩm Khê
+1|142.1|Giành) (xã Tuy Lộc cũ)
+1|155.0|Giáp địa giới hành chính
+1|161.3|Giáp địa giới hành chính
+1|167.7|2 Đường Tỉnh lộ 321C xã Sơn Lương (xã Phượng 6.000 3.300 2.400 2.400 1.300 1.000 1.800 1.000 700
+1|174.2|xã Vân Bán
+1|180.7|Vĩ cũ)
+1|193.5|Giáp địa giới hành chính Giáp địa giới hành chính
+1|199.8|3 Đường liên vùng 3.000 1.700 1.200 1.200 700 500 900 500 400
+1|206.4|xã Văn Lang xã Vân Bán
+1|219.2|Công ty cổ phần thương
+1|225.5|4 Giáp QL 32C 6.000 3.300 2.400 2.400 1.300 1.000 1.800 1.000 700
+1|232.1|mại Hiệp Hùng
+1|244.9|Công ty cổ phần thương Tiếp giáp đường liên vùng
+1|251.1|5 3.000 1.700 1.200 1.200 700 500 900 500 400
+1|257.7|mại Hiệp Hùng (xã Tiên Lương cũ)
+1|270.6|Đường liên vùng (xã Tiên Ngã 3 Tam Giao (giáp xã
+1|276.8|6 1.500 830 600 600 330 240 450 250 180
+1|283.4|Lương cũ) Sơn Lương)
+1|296.3|Đường liên vùng (xã Tiên Tiếp giáp ĐT 321C (xã
+1|302.5|7 2.000 1.100 800 800 400 300 600 300 200
+1|309.1|Lương cũ) Phượng Vĩ cũ)
+1|322.0|Ngã 3 Ngọn Đồng (xã
+1|328.2|8 Cuối cầu xây Tiên Lương 2.200 1.100 800 800 400 300 600 300 200
+1|334.8|Tiên Lương cũ)
+1|354.0|Cuối cầu xây Tiên Lương Ngã 3 Đền Ngô Quang
+1|360.4|9 1.000 600 400 400 250 200 300 200 100
+1|366.8|(xã Tiên Lương cũ) Bích
+1|385.6|Đường liên xã, trục xã Ngã 3, đường đi Tam
+1|392.5|Ngã 3 khu Cầu Tây (giáp
+1|398.9|10 Giao (Cây đa) (xã Tiên 700 390 280 280 150 110 210 120 100
+1|405.4|đất Toàn Lan)
+1|411.9|Lương cũ)
+1|424.7|Nhà văn hóa khu Bảy
+1|430.9|11 Ngã 3 Máy Cử 1.500 830 600 600 330 240 450 250 180
+1|437.5|Mươi (xã Tiên Lương cũ)
+1|450.4|Trường tiểu học Dư Ba
+1|456.6|12 Giáp QL32C 6.700 3.700 2.700 2.700 1.500 1.100 2.000 1.100 800
+1|463.2|(xã Tuy Lộc cũ)
+1|482.4|Ngã tư Tân An (giáp nhà
+1|488.8|13 Trường tiểu học Dư Ba 4.100 2.300 1.600 1.600 900 700 1.200 700 500
+1|495.3|ông Tiến) (xã Tuy Lộc cũ)
+1|514.6|Đầu Dốc Đỏ (xã Tuy Lộc
+1|520.8|14 Giáp QL32C 5.000 2.800 2.000 2.000 1.100 800 1.500 800 600
+1|527.4|cũ)
+1|540.3|Ngã tư Tân An (giáp nhà Ngã 3 cổng chùa Thanh
+1|546.5|15 6.000 3.300 2.400 2.400 1.300 1.000 1.800 1.000 700
+1|553.1|ông Tuấn Mai) Lương (xã Tuy Lộc cũ)
+1|571.8|225 Bảng giá đất xã Tiên Lương
+2|31.8|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|39.5|STT Tên đường, phố
+2|47.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+2|61.7|Cầu Máng (xã Tuy Lộc
+2|68.0|16 Cống làng Thủy Trầm 6.000 3.300 2.400 2.400 1.300 1.000 1.800 1.000 700
+2|74.6|cũ)
+2|93.8|Đường Khu An Lộc (nhà Ngã tư nhà văn hóa khu
+2|100.1|17 5.000 2.800 2.000 2.000 1.100 800 1.500 800 600
+2|106.6|ông Tuyến Hiền) Cộng Hòa (xã Tuy Lộc cũ)
+2|125.9|Giáp địa giới hành chính
+2|132.3|Ngã tư nhà văn hóa khu
+2|138.7|18 xã Cẩm Khê (Đồng Cam 2.500 1.400 1.000 1.000 600 400 800 400 300
+2|145.1|Cộng Hòa (xã Tuy Lộc cũ)
+2|151.6|cũ)
+2|164.5|Ngã 3 cổng chùa Thanh Giáp QL32C (xã Tuy Lộc
+2|170.7|19 2.200 1.200 900 900 500 400 700 400 300
+2|177.3|Lương cũ)
+2|190.2|Đền thờ Đức Mẹ (xã Tuy
+2|196.4|20 Trường THPT Phương Xá 5.000 2.800 2.000 2.000 1.100 800 1.500 800 600
+2|203.0|Lộc cũ)
+2|215.9|Đình Cả khu Xóm Ngoài
+2|222.1|21 Giáp xã Cẩm Khê 5.000 2.800 2.000 2.000 1.100 800 1.500 800 600
+2|228.7|(xã Thụy Liễu cũ)
+2|241.5|Giáp Đình Cả khu Xóm Giáp địa giới hành chính
+2|247.8|22 2.500 1.400 1.000 1.000 600 400 800 400 300
+2|254.4|Ngoài (xã Thụy Liễu cũ) xã Ngô Xá cũ
+2|269.6|Ngã ba giáp nhà ông Đường liên vùng (xã
+2|276.0|23 3.000 1.700 1.200 1.200 700 500 900 500 400
+2|282.5|Quân khu Xóm Giữa Thụy Liễu cũ)
+2|297.3|Đường liên xã, trục xã Đường liên vùng (xã Giáp ĐT321C (giáp nhà
+2|306.6|24 1.800 1.000 700 700 400 300 500 300 200
+2|313.1|Thụy Liễu cũ) ông Kiều Ánh)
+2|328.4|Ngã tư khu Xóm Trong Đường liên vùng (xã
+2|334.7|25 1.500 830 600 600 330 240 450 250 180
+2|341.3|(giáp nhà ông Lục) Thụy Liễu cũ)
+2|354.1|Giáp Đình Cả khu Xóm Giáp địa phận xã Tuy Lộc
+2|360.4|26 2.500 1.400 1.000 1.000 600 400 800 400 300
+2|367.0|Ngoài (xã Thụy Liễu cũ) cũ (Cầu Máng)
+2|379.8|Ngã tư Xóm Chừa (nhà
+2|386.2|Tiếp giáp đường liên vùng
+2|392.5|27 ông Quý Oanh) (xã Thụy 3.000 1.700 1.200 1.200 700 500 900 500 400
+2|399.0|(Tam Sơn cũ)
+2|405.5|Liễu cũ)
+2|418.3|Ngã 3 khu Xóm Chừa
+2|424.7|Ngã tư Xóm Chừa (nhà
+2|431.1|28 (Cổng ông Đô) (xã Thụy 1.500 830 600 600 330 240 450 250 180
+2|437.5|ông Quý Oanh)
+2|444.0|Liễu cũ)
+2|456.9|Ngã 3 Xóm Chừa (nhà
+2|463.2|Ngã 3 Xóm Chừa (giáp
+2|469.6|29 ông Quý Oanh) (xã Thụy 1.500 830 600 600 330 240 450 250 180
+2|476.1|nhà ông Vinh)
+2|482.5|Liễu cũ)
+2|495.4|Công ty cổ phần thương Tiếp giáp ĐT 321C (xã
+2|501.6|30 3.500 1.900 1.400 1.400 800 600 1.100 600 400
+2|508.2|mại Hiệp Hùng Phượng Vĩ cũ)
+2|521.1|Ngã 3 khu Xóm Giữa Tiếp giáp đường liên vùng
+2|527.3|31 3.000 1.700 1.200 1.200 700 500 900 500 400
+2|533.9|(giáp nhà ông Tích Điền) (xã Ngô Xá cũ)
+2|571.8|226 Bảng giá đất xã Tiên Lương
+3|31.8|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|39.5|STT Tên đường, phố
+3|47.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+3|61.7|Ngã 3 khu Xóm Giữa
+3|74.4|32 Nhà thờ Ngô Xá (giáp nhà ông Tích Điền) 6.800 3.700 2.700 2.700 1.500 1.100 2.000 1.100 800
+3|87.4|(xã Ngô Xá cũ)
+3|100.1|33 UBND xã Ngô Xá cũ Doanh Nghiệp Luận Chỉ 6.800 3.700 2.700 2.700 1.500 1.100 2.000 1.100 800
+3|113.1|Tiếp giáp đường liên vùng
+3|119.3|34 Doanh Nghiệp Luận Chỉ 3.000 1.700 1.200 1.200 700 500 900 500 400
+3|125.9|(xã Ngô Xá cũ)
+3|138.8|Ngã 3 khu Mỏ Sẻ (nhà
+3|145.1|Ngã 3 đường rẽ đi Sơn
+3|151.5|35 ông Trung Mùi) (xã 1.000 600 400 400 250 200 300 200 110
+3|158.0|Lương
+3|164.5|Phượng Vĩ cũ)
+3|177.3|Ngã tư khu Xóm Trong
+3|183.5|36 Đường liên xã, trục xã Đường liên vùng 1.500 830 600 600 330 240 450 250 180
+3|190.2|(giáp nhà ông Lục)
+3|203.0|Nhà ông Nguyên khu Mái
+3|215.7|37 Vở đi Nhà văn hóa khu Trạm y tế 1.200 700 500 500 300 200 400 200 120
+3|228.7|Gò Mới
+3|241.5|Nhà ông Quản khu Cầu Giáp đất nhà ông Cửu khu
+3|247.8|38 1.200 700 500 500 300 200 400 200 100
+3|254.4|Miếu Ngọn Đồng
+3|267.2|Nhà ông Ngọc khu
+3|273.5|39 Giáp đất xã Thụy Liễu cũ 3.000 1.700 1.200 1.200 700 500 900 500 400
+3|280.1|Thượng Thọ
+3|294.1|Đoạn từ Đình Cả khu Xóm Ngoài đi Gò Xoan khu
+3|301.0|40 3.600 2.000 1.400 1.400 800 600 1.100 600 400
+3|307.0|vực đấu giá đồng Mạ Trước Đình
+3|322.1|Đất hai bên đường nhựa, bê
+3|328.3|41 1.200 700 500 500 300 200 400 200 120
+3|334.9|tông rộng từ 3 m trở lên
+3|347.8|Đất hai bên đường nhựa, bê
+3|354.0|42 1.000 500 400 400 250 200 300 200 110
+3|360.6|tông rộng dưới 3 m
+3|373.4|Đất hai bên đường đất rộng
+3|379.7|43 700 390 280 280 150 110 210 120 100
+3|386.3|từ 3 m trở lên
+3|399.2|* Khu dân cư, khu đấu giá
+3|414.9|Xây dựng hạ tầng đấu giá
+3|419.5|44 Băng 1 5.000 4.000 3.200
+3|427.7|quyền sử dụng đất tại khu
+3|440.5|Xuân Trường, xã Phượng
+3|448.6|45 Băng 2, 3 3.500 2.800 2.200
+3|453.4|Vĩ cũ
+3|474.4|46 Xây dựng hạ tầng đấu giá Băng 1 5.000 4.000 3.200
+3|487.2|quyền sử dụng đất tại khu
+3|499.2|47 Cây Lụ, xã Phượng Vĩ Băng 2, 3 3.500 2.800 2.200
+3|522.3|Xây dựng hạ tầng đấu giá
+3|534.5|48 quyền sử dụng đất tại khu Băng 1 3.000 2.400 1.900
+3|548.0|An Đồng xã Tiên Lương
+3|571.8|227 Bảng giá đất xã Tiên Lương
+4|31.8|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|39.5|STT Tên đường, phố
+4|47.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+4|67.1|Xây dựng hạ tầng đấu giá
+4|80.0|quyền sử dụng đất tại khu
+4|85.9|49 Băng 1 5.000 4.000 3.200
+4|92.8|vực xứ Gò Danh khu Xóm
+4|105.7|Chừa, xã Thụy Liễu cũ
+4|126.4|Khu đấu giá khu vực Mạ
+4|138.7|50 Trước Đình khu Xóm Băng 1 3.000 2.400 1.900
+4|152.1|Ngoài, xã Thụy Liễu cũ
+4|171.3|Xây dựng hạ tầng đấu giá
+4|184.1|quyền sử dụng đất tại khu
+4|189.9|51 Băng 1 3.600 2.400 1.900
+4|197.0|vực xứ Dộc Đình khu Xóm
+4|209.9|Ngoài, xã Thụy Liễu cũ
+4|229.7|Xây dựng hạ tầng đấu giá
+4|234.2|52 Băng 1 5.000 4.000 3.200
+4|242.5|quyền sử dụng đất tại khu
+4|255.3|vực Láng Chiểu, xã Tuy
+4|263.4|53 Băng 2, 3 4.000 3.200 2.600
+4|268.2|Lộc cũ
+4|288.2|Xây dựng hạ tầng đấu giá
+4|292.7|54 Băng 1 5.000 4.000 3.200
+4|301.1|quyền sử dụng đất tại khu
+4|313.9|vực Đồng Sắn, Đồng Chùa
+4|322.1|55 Băng 2, 3 3.500 2.800 2.200
+4|326.8|khu Xóm Tri xã Ngô Xá cũ
+4|348.0|Xây dựng điểm dân cư khu
+4|354.4|56 6.000 2.400 1.800
+4|360.8|Thắng Lợi
+4|382.9|Xây dựng điểm dân cư
+4|389.3|57 3.000 1.200 900
+4|395.8|Đồng Dài khu Xóm Tri
+4|420.4|Xây dựng điểm dân cư Gò
+4|426.7|58 3.000 1.200 900
+4|433.2|Ông Kha khu Xóm Tri
+4|457.2|Xây dựng hạ tầng điểm dân
+4|469.9|59 cư nông thôn khu Mái Vở, 3.000 1.200 900
+4|482.9|xã Tiên Lương
+4|500.2|Điểm dân cư nông thôn tại
+4|513.0|khu Trại Cụ, xã Phượng
+4|525.8|60 Vỹ, huyện Cẩm Khê (nay là 5.000 2.000 1.500
+4|538.7|xã Tiên Lương, tỉnh Phú
+4|551.6|Thọ)
+4|571.8|228 Bảng giá đất xã Tiên Lương
+5|31.8|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+5|39.5|STT Tên đường, phố
+5|47.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+5|68.0|Điểm dân cư nông thôn tại
+5|80.8|khu vực Đầm Quản Cửu,
+5|93.5|61 khu Cây Lụ, xã Phượng Vĩ, 5.000 2.000 1.500
+5|106.5|huyện Cẩm Khê (nay là xã
+5|119.3|Tiên Lương, tỉnh Phú Thọ)
+5|141.8|Dự án bố trí ổn định dân cư
+5|154.6|vùng thiên tai khẩn cấp, cấp
+5|167.5|bách, xã Phượng Vĩ, huyện
+5|180.2|62 Cẩm Khê (Khu tái định cư 500 200 150
+5|193.2|tại xã Phượng Vĩ, huyện
+5|206.0|Cẩm Khê) (nay là xã Tiên
+5|218.9|Lương, tỉnh Phú Thọ)
+5|239.7|Điểm dân cư nông thôn
+5|252.5|63 phục vụ GPMB Cụm công 800 300 200
+5|265.4|nghiệp Tiên Lương
+5|286.1|Xây dựng hạ tầng đấu giá
+5|298.9|quyền sử dụng đất tại khu
+5|311.8|vực xứ Đồng Ngói - khu
+5|317.5|64 Băng 1 4.000 3.200 1.900
+5|324.6|Xóm Giữa, xã Thụy Liễu,
+5|337.4|huyện Cẩm Khê (nay là xã
+5|350.3|Tiên Lương, tỉnh Phú Thọ)
+5|368.4|Xây dựng hạ tầng đấu giá
+5|381.2|quyền sử dụng đất tại khu
+5|394.1|Thắng Lợi, xã Tuy Lộc,
+5|399.8|65 Băng 1 8.000 6.400 4.800
+5|406.9|huyện Cẩm Khê (nay là xã
+5|419.8|Tiên Lương, tỉnh Phú Thọ)
+5|432.6|(QL 32C)
+5|447.6|Xây dựng hạ tầng đấu giá
+5|460.5|quyền sử dụng đất tại khu
+5|466.2|66 Băng 1 3.000 2.400 1.900
+5|473.3|Tiên Sơn, xã Tiên Lương,
+5|486.1|huyện Cẩm Khê
+5|505.5|Điểm dân cư nông thôn xứ
+5|518.3|Đồng Bờ Nghiện, Khu Xóm
+5|524.1|67 Băng 1 3.000 2.400 1.900
+5|531.2|Chừa, xã Tiên Lương (xã
+5|544.0|Thụy Liễu cũ), tỉnh Phú Thọ
+5|571.8|229 Bảng giá đất xã Tiên Lương
+6|31.8|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+6|39.5|STT Tên đường, phố
+6|47.7|Từ Đến VT1 VT2 VT3 VT1 VT2 VT3 VT1 VT2 VT3
+6|61.7|Xây dựng hạ tầng điểm dân
+6|74.6|cư nông thôn Xứ Gò Mít,
+6|80.3|68 Băng 1 3.000 2.400 1.900
+6|87.4|Khu Xóm Tri, xã Tiên
+6|100.3|Lương
+6|113.1|Xây dựng hạ tầng điểm dân
+6|125.3|69 cư nông thôn khu Nhà Thờ, Băng 1 7.000 5.600 2.400
+6|138.8|xã Tiên Lương
+6|158.0|Xây dựng hạ tầng điểm dân
+6|170.2|70 cư nông thôn khu Xóm Băng 1 3.000 2.400 1.900
+6|183.7|Trong 2, xã Tiên Lương
+6|203.0|Xây dựng hạ tầng điểm dân
+6|215.3|71 cư nông thôn khu khu Bẩy Băng 1 3.000 2.400 1.900
+6|228.7|Mươi, xã Tiên Lương
+6|241.5|Xây dựng hạ tầng điểm dân
+6|253.8|72 cư nông thôn khu Đồn Băng 1 3.000 2.400 1.900
+6|267.2|Điền, xã Tiên Lương
+6|280.1|Các tuyến đường khác chưa
+6|286.3|73 500 200 150
+6|292.9|có tên trong bảng giá
+6|571.8|230 Bảng giá đất xã Tiên Lương

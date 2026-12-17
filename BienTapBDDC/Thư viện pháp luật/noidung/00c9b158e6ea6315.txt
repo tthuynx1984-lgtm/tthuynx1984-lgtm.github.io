@@ -1,0 +1,693 @@
+1|32.4|Phụ lục số 06
+1|46.9|BẢNG GIÁ ĐẤT Ở; ĐẤT THƯƠNG MẠI, DỊCH VỤ; ĐẤT CƠ SỞ SẢN XUẤT PHI NÔNG NGHIỆP THUỘC ĐỊA BÀN PHƯỜNG NÔNG TRANG
+1|61.2|(Kèm theo Nghị quyết số: 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của Hội đồng nhân dân tỉnh Phú Thọ)
+1|74.2|ĐVT: 1.000 đồng/m²
+1|89.7|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+1|98.3|STT Tên đường, phố
+1|107.6|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+1|123.5|Đường Nguyễn Du
+1|129.9|1 Đường Quang Trung 84.000 46.200 33.600 16.800 42.000 23.100 16.800 8.400 33.600 18.500 13.400 6.700
+1|136.2|(ngã tư dốc Dệt)
+1|150.8|Đường Nguyễn Du (ngã
+1|157.1|2 Công ty Licogi 14 63.000 34.700 25.300 12.600 31.500 17.300 12.600 6.300 25.200 13.900 10.100 5.000
+1|163.5|tư dốc Dệt)
+1|171.0|Đường Hùng Vương
+1|179.1|3 Công ty Licogi 14 Đường sắt cắt ngang 53.000 28.900 21.000 10.500 26.500 14.600 10.600 5.300 21.200 11.700 8.500 4.200
+1|194.7|Cầu Phú Năng (Giáp
+1|207.3|4 Đường sắt cắt ngang địa giới hành chính 32.000 17.400 12.600 6.300 16.000 8.800 6.400 3.200 12.800 7.000 5.100 2.600
+1|220.1|phường Vân Phú)
+1|233.3|5 Đường Quang Trung Đường Nguyễn Du 47.000 26.000 18.900 9.500 23.500 12.900 9.400 4.700 18.800 10.300 7.500 3.800
+1|246.2|Đường Nguyễn Tất
+1|253.1|Giáp địa giới hành
+1|258.9|6 Thành Đường Nguyễn Du 37.000 20.300 14.700 7.400 18.500 10.200 7.400 3.700 14.800 8.100 5.900 3.000
+1|265.9|chính phường Vân Phú
+1|286.0|Đường Nguyễn Tất
+1|292.4|7 Đường Hùng Vương 53.000 28.900 21.000 10.500 26.500 14.600 10.600 5.300 21.200 11.700 8.500 4.200
+1|298.8|Thành
+1|305.6|Đường Quang Trung
+1|313.2|Đường Nguyễn Tất Giáp địa giới phường
+1|319.4|8 42.000 23.200 16.800 8.400 21.000 11.600 8.400 4.200 16.800 9.200 6.700 3.400
+1|325.9|Thành Việt Trì
+1|339.8|Đường Nguyễn Tất
+1|346.2|9 Đường Hùng Vương 53.000 28.900 21.000 10.500 26.500 14.600 10.600 5.300 21.200 11.700 8.500 4.200
+1|352.5|Thành
+1|363.3|Đường Nguyễn Du
+1|370.5|Đường Nguyễn Tất Giáp địa giới hành
+1|376.8|10 42.000 23.200 16.800 8.400 21.000 11.600 8.400 4.200 16.800 9.200 6.700 3.400
+1|383.2|Thành chính phường Việt Trì
+1|404.4|Giáp địa giới phường
+1|410.6|11 Phố Lê Đồng Đường Hùng Vương 21.000 11.600 8.400 4.200 10.500 5.800 4.200 2.100 8.400 4.600 3.400 1.700
+1|417.1|Vân Phú
+1|435.2|Đường Hoàng Quốc Giáp địa giới phường
+1|441.5|12 Đường Nguyễn Du 20.000 11.000 8.000 4.000 10.000 5.500 4.000 2.000 8.000 4.400 3.200 1.600
+1|448.0|Việt Việt Trì
+1|467.3|Giáp địa giới phường
+1|473.6|13 Đường Trường Chinh Đường Lạc Long Quân 20.000 11.000 8.000 4.000 10.000 5.500 4.000 2.000 8.000 4.400 3.200 1.600
+1|480.0|Vân Phú
+1|498.6|Giáp địa giới phường Giáp địa giới phường
+1|505.0|14 Đường tránh QL32C 17.000 9.300 6.700 3.400 8.500 4.700 3.400 1.700 6.800 3.700 2.700 1.400
+1|511.3|Việt Trì Vân Phú
+1|527.4|Giáp địa giới phường
+1|533.8|15 Đường Tản Viên Đường Hùng Vương 20.000 11.000 8.000 4.000 10.000 5.500 4.000 2.000 8.000 4.400 3.200 1.600
+1|540.1|Vân Phú
+1|571.9|36 Bảng giá đất phường Nông Trang
+2|33.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+2|41.8|STT Tên đường, phố
+2|51.0|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+2|67.2|Giáp địa giới phường
+2|73.6|16 Đường Lê Lợi Đường Hùng Vương 15.000 8.300 6.000 3.000 7.500 4.100 3.000 1.500 6.000 3.300 2.400 1.200
+2|80.0|Vân Phú
+2|96.3|17 Đường Hùng Vương Đường Nguyệt Cư 50.000 27.500 20.000 10.000 25.000 13.800 10.000 5.000 20.000 11.000 8.000 4.000
+2|111.3|Cổng trường THCS
+2|117.5|18 Đường Nguyệt Cư 25.000 13.800 10.000 5.000 12.500 6.900 5.000 2.500 10.000 5.500 4.000 2.000
+2|124.0|Minh Phương
+2|137.9|Cổng trường THCS
+2|144.3|19 Đầu chợ Minh Phương 22.000 12.100 8.800 4.400 11.000 6.100 4.400 2.200 8.800 4.800 3.500 1.800
+2|150.6|Minh Phương
+2|165.4|20 Đường Đại Nải Chợ Minh Phương Đường Nguyễn Trãi 35.000 19.300 14.000 7.000 17.500 9.600 7.000 3.500 14.000 7.700 5.600 2.800
+2|183.3|Hết KĐT Minh
+2|189.5|21 Đường Nguyễn Trãi 30.000 16.500 12.000 6.000 15.000 8.300 6.000 3.000 12.000 6.600 4.800 2.400
+2|196.0|Phương
+2|210.7|Tiếp giáp khu đô thị
+2|223.3|22 Minh Phương (đường Sân bóng Sông Hồng 8.000 4.400 3.200 1.600 4.000 2.200 1.600 800 3.200 1.800 1.300 600
+2|236.1|Đại Nải quy hoạch)
+2|250.7|Giáp địa giới phường
+2|257.0|23 Phố Đốc Ngữ 25.000 13.800 10.000 5.000 12.500 6.900 5.000 2.500 10.000 5.500 4.000 2.000
+2|263.5|Việt Trì
+2|269.9|Đường Nguyệt Cư
+2|277.1|Ngã ba Vân Cơ Đường
+2|283.5|24 Phố Đốc Ngữ 32.000 17.400 12.600 6.300 16.000 8.800 6.400 3.200 12.800 7.000 5.100 2.600
+2|289.9|Hùng Vương
+2|304.4|Trường tiểu học Minh
+2|310.8|25 Đường Nguyễn Trãi Đường Hùng Vương 35.000 19.300 14.000 7.000 17.500 9.600 7.000 3.500 14.000 7.700 5.600 2.800
+2|317.1|Phương
+2|331.6|Đường Tôn Đức Giáp địa giới hành
+2|338.0|26 Đường QL32C 15.000 8.300 6.000 3.000 7.500 4.100 3.000 1.500 6.000 3.300 2.400 1.200
+2|344.4|Thắng chính xã Hy Cương
+2|359.7|Đường ven khu công Hết địa phận phường
+2|366.0|27 Đường Trường Chinh 11.000 5.800 4.200 2.100 5.500 3.000 2.200 1.100 4.400 2.400 1.800 900
+2|372.4|nghiệp Nông Trang
+2|389.4|Đường Hùng Vương Đầu ngõ giao cắt
+2|402.1|Đường Nguyễn Văn (ngõ 2190) qua NVH đường Hùng Vương
+2|408.3|28 12.000 6.600 4.800 2.400 6.000 3.300 2.400 1.200 4.800 2.600 1.900 1.000
+2|414.8|Trỗi khu 3 vòng lên cổng (ngân hàng
+2|427.6|công ty may Việt Nhật Vietinbank)
+2|443.2|Hết KĐT Minh
+2|449.5|29 Phố Cao Sơn Đường Nguyễn Trãi 30.000 16.500 12.000 6.000 15.000 8.300 6.000 3.000 12.000 6.600 4.800 2.400
+2|455.9|Phương
+2|469.9|Giáp địa giới phường
+2|476.3|30 Phố Nguyễn Tấn Phúc Đường Quang Trung 20.000 11.000 8.000 4.000 10.000 5.500 4.000 2.000 8.000 4.400 3.200 1.600
+2|482.6|Việt Trì
+2|496.7|Giáp địa giới phường
+2|503.0|31 Phố Hoàng Hoa Thám Đường Hùng Vương 20.000 11.000 8.000 4.000 10.000 5.500 4.000 2.000 8.000 4.400 3.200 1.600
+2|509.4|Việt Trì
+2|525.7|32 Phố Đinh Công Mộc Đường Hùng Vương Cuối đường 18.000 9.900 7.200 3.600 9.000 5.000 3.600 1.800 7.200 4.000 2.900 1.400
+2|544.3|33 Phố Đinh Tiên Hoàng Đường Hùng Vương Đình Nông Trang 15.000 8.300 6.000 3.000 7.500 4.100 3.000 1.500 6.000 3.300 2.400 1.200
+2|571.9|37 Bảng giá đất phường Nông Trang
+3|33.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+3|41.8|STT Tên đường, phố
+3|51.0|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+3|66.5|Đường Nguyễn Tất
+3|72.9|34 Phố Đào Duy Kỳ Đường Nguyễn Du 15.000 8.300 6.000 3.000 7.500 4.100 3.000 1.500 6.000 3.300 2.400 1.200
+3|79.2|Thành
+3|94.6|Đường sắt cắt ngang
+3|100.8|35 Đường Hùng Vương 16.000 8.700 6.300 3.200 8.000 4.400 3.200 1.600 6.400 3.500 2.600 1.300
+3|107.3|tiếp giáp phố Gò Mun
+3|121.7|Phố Đông Sơn Qua đường sắt cắt Cổng Sân bóng giáp
+3|136.7|36 ngang từ số nhà 36 dãy khu đấu giá tổ 3A, khu 9.000 5.000 3.600 1.800 4.500 2.500 1.800 900 3.600 2.000 1.400 700
+3|149.6|bên phải 1
+3|168.0|37 Đường Hùng Vương Ngõ 123, phố Gò Mun 16.000 8.700 6.300 3.200 8.000 4.400 3.200 1.600 6.400 3.500 2.600 1.300
+3|185.7|Ngã ba hết địa giới
+3|198.3|38 Ngõ 123, phố Gò Mun phường Vân Cơ cũ (lối 12.000 6.400 4.600 2.300 6.000 3.300 2.400 1.200 4.800 2.600 1.900 1.000
+3|208.7|Phố Gò Mun vào kho xăng)
+3|226.7|Ngã ba hết địa giới
+3|239.5|39 phường Vân Cơ cũ (lối Kho xăng dầu 8.000 4.400 3.200 1.600 4.000 2.200 1.600 800 3.200 1.800 1.300 600
+3|252.2|vào kho xăng)
+3|267.9|Đường Nguyễn Trãi
+3|280.5|40 Phố Đốc Ngữ Đường Nguyệt Cư (đường 36 m khu đô 13.000 7.200 5.200 2.600 6.500 3.600 2.600 1.300 5.200 2.900 2.100 1.000
+3|293.3|thị Minh Phương)
+3|309.1|41 Đường Nguyễn Du Ngõ 106, phố Vũ Duệ 35.000 19.300 14.000 7.000 17.500 9.600 7.000 3.500 14.000 7.700 5.600 2.800
+3|325.3|42 Phố Vũ Duệ Ngõ 106, phố Vũ Duệ Ngã tư (đồi Ông To) 26.000 14.500 10.500 5.300 13.000 7.200 5.200 2.600 10.400 5.700 4.200 2.100
+3|342.4|43 Ngã tư đồi ông To Đường sắt (trại giam) 25.000 13.800 10.000 5.000 12.500 6.900 5.000 2.500 10.000 5.500 4.000 2.000
+3|359.1|44 Phố Xuân Nương Đường Hùng Vương Hết đường 25.000 13.800 10.000 5.000 12.500 6.900 5.000 2.500 10.000 5.500 4.000 2.000
+3|375.0|Giáp địa giới phường
+3|381.3|45 Phố Từ Diên Đường Hùng Vương 14.000 7.800 5.700 2.800 7.000 3.900 2.800 1.400 5.600 3.100 2.200 1.100
+3|387.7|Vân Phú
+3|401.5|Nhà máy Việt Nhật
+3|407.7|46 Giáp nhà ông Hải 5.000 2.500 2.000
+3|413.9|Khu Vĩnh Phú AIA
+3|426.8|47 Giáp nhà ông Hải Nhà ông Hưng 5.000 2.500 2.000
+3|439.8|48 Nhà bà Nguyệt Hết nhà ông Dũng 7.000 3.500 2.800
+3|452.8|49 Giáp nhà bà Lợi Giáp nhà ông Hồng 4.000 2.000 1.600
+3|465.7|50 Giáp nhà ông Toán Giáp nhà ông Đoàn 4.000 2.000 1.600
+3|478.7|51 Nhà ông Tường Hết nhà ông Vĩnh 7.000 3.500 2.800
+3|493.0|52 Khu Phú Hậu Nhà ông Quang Giáp nhà ông Bình 5.000 2.500 2.000
+3|507.1|53 Nhà ông Kỷ Hết nhà ông Vân 5.000 2.500 2.000
+3|520.3|Đường Tôn Đức
+3|526.7|54 Nhà ông Chiến 4.000 2.000 1.600
+3|533.1|Thắng
+3|547.5|55 Nhà ông Minh Giáp nhà ông Chiến 4.000 2.000 1.600
+3|571.9|38 Bảng giá đất phường Nông Trang
+4|33.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+4|41.8|STT Tên đường, phố
+4|51.0|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+4|67.2|Tiếp giáp đường Tôn
+4|73.6|56 Khu Phú Hậu Nhà ông Châu 5.000 2.500 2.000
+4|80.0|Đức Thắng
+4|97.0|57 Giáp nhà bà Nhạn Giáp nhà bà Yến 6.000 3.000 2.400
+4|115.1|58 Trạm biến áp Nhà bà Thoa 13.000 6.500 5.200
+4|132.8|59 Giáp nhà bà Bình Nhà ông Sơn 5.000 2.500 2.000
+4|149.6|Giáp nhà ông Sơn qua
+4|155.9|60 Giáp nhà bà Bộp 5.000 2.500 2.000
+4|162.3|nhà ông Mạnh
+4|178.2|61 Nhà bà Bộp Nhà ông Đức 5.000 2.500 2.000
+4|194.3|62 Giáp nhà ông Mạnh Giáp nhà ông Đức 5.000 2.500 2.000
+4|210.4|63 Nhà ông Đăng Hết nhà ông Minh 4.000 2.000 1.600
+4|223.3|Khu Phú Thịnh
+4|226.5|64 Giáp nhà ông Hậu Giáp nhà ông Bình 4.000 2.000 1.600
+4|242.6|65 Giáp nhà ông Phương Hết nhà ông Tình 7.000 3.500 2.800
+4|258.7|66 Giáp nhà ông Thắng Giáp bà Thanh 4.000 2.000 1.600
+4|274.7|67 Giáp trạm biến áp Hết nhà bà Sự 6.000 3.000 2.400
+4|290.8|68 Giáp nhà bà Sự Giáp nhà ông Dũng 4.000 2.000 1.600
+4|306.9|69 Nhà ông Tường Hết nhà ông Chi 6.000 3.000 2.400
+4|323.0|70 Nhà ông Điển Hết nhà ông Hiển 5.000 2.500 2.000
+4|339.1|Tiếp giáp đường Tôn
+4|345.4|71 Ngã ba nhà ông Năm 5.000 2.500 2.000
+4|351.8|Đức Thắng
+4|366.2|72 Nhà bà Khuyên Ngã ba nhà ông Đình 7.000 3.500 2.800
+4|379.2|73 Ngã ba nhà ông Đình Ngã ba nhà ông Tiến 4.000 2.000 1.600
+4|392.1|74 Nhà bà Khuyên Ngã ba nhà ông Hồng 7.000 3.500 2.800
+4|407.7|75 Ngã ba nhà ông Hồng Nhà ông Út 6.000 3.000 2.400
+4|426.7|Giáp đường Trường Ngã ba nhà văn hóa
+4|433.0|76 5.000 2.500 2.000
+4|439.4|Chinh Xóm Nội
+4|455.8|Xóm Nội
+4|459.2|Giáp đường Trường
+4|465.6|77 Giáp nhà ông Vũ Đại 4.000 2.000 1.600
+4|472.0|Chinh
+4|493.6|78 Ngã ba nhà ông Tiến Giáp nhà ông Thính 4.000 2.000 1.600
+4|512.6|Giáp đường Trường
+4|519.0|79 Ngã ba nhà ông Quý 11.000 5.500 4.400
+4|525.4|Chinh
+4|542.8|80 Giáp nhà ông Quý Giáp nhà ông Sinh 8.000 4.000 3.200
+4|571.9|39 Bảng giá đất phường Nông Trang
+5|33.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+5|41.8|STT Tên đường, phố
+5|51.0|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+5|68.1|81 Nhà ông Thuật Giáp nhà bà Khuyên 11.000 5.500 4.400
+5|84.8|Tiếp giáp với đường
+5|91.1|82 Ngã ba nhà bà Nguyệt 4.000 2.000 1.600
+5|97.5|Tôn Đức Thắng
+5|113.4|Tiếp giáp với đường
+5|119.8|83 Ngã tư nhà ông An 4.000 2.000 1.600
+5|126.2|Tôn Đức Thắng
+5|143.2|84 Ngã ba nhà ông Hưng Ngã ba nhà bà Lan 4.000 2.000 1.600
+5|160.2|85 Xóm Ngoại Ngã tư ông Biên Ngã tư nhà ông An 5.000 2.500 2.000
+5|179.4|86 Ngã tư ông Dương Ngã ba nhà bà Chuyên 4.000 2.000 1.600
+5|195.5|Giáp đường Trường
+5|201.9|87 Ngã tư nhà ông Mạnh 11.000 5.500 4.400
+5|208.3|Chinh
+5|224.6|88 Nhà ông Hải Nhà ông Sinh 8.000 4.000 3.200
+5|241.6|Tiếp giáp đường Tôn
+5|248.0|89 Ngã ba nhà ông Năm 5.000 2.500 2.000
+5|254.3|Đức Thắng
+5|270.4|Trường cấp 1 Thống
+5|273.9|90 Giáp đê Trung ương Hết nhà ông Hùng 16.000 8.000 6.400
+5|283.1|Nhất
+5|286.6|(Khu vực Vườn
+5|299.4|91 Thánh) Nhà ông Hân Hết nhà ông Dũng 6.000 3.000 2.400
+5|320.6|92 Giáp nhà ông Hưng Hết nhà ông Dũng 4.000 2.000 1.600
+5|337.0|Nhà văn hóa thôn Nỗ
+5|343.4|93 Nhà ông Bảy 6.000 3.000 2.400
+5|349.8|Lực
+5|368.0|94 Nhà bà Vân Nhà ông Dũng 5.000 2.500 2.000
+5|387.0|95 Nhà ông Toàn Nhà ông Nhất 5.000 2.500 2.000
+5|390.9|Khu Nỗ Lực
+5|403.6|96 Nhà ông Hòa Giáp nhà ông Triển 4.000 2.000 1.600
+5|420.0|Nhà văn hóa khu Nỗ
+5|426.4|97 Nhà ông Dũng 5.000 2.500 2.000
+5|432.7|Lực
+5|449.5|Nhà ông Quang qua
+5|455.8|98 Nhà ông Thái 5.000 2.500 2.000
+5|462.2|nhà thờ Hợp Lực
+5|480.1|Tiếp giáp đường
+5|492.8|99 Trường Chinh qua thôn Hết địa phận phường 7.000 3.500 2.800
+5|505.6|Cẩm Đội
+5|515.0|Khu Cẩm Đội
+5|526.5|100 Tiếp giáp ông Dũng Nhà ông Bình 4.000 2.000 1.600
+5|549.3|101 Giáp nhà ông Thọ Nhà ông Hiến 4.000 2.000 1.600
+5|571.9|40 Bảng giá đất phường Nông Trang
+6|33.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+6|41.8|STT Tên đường, phố
+6|51.0|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+6|70.5|102 Nhà ông Tuấn Thửa đất nhà bà Thêm 11.000 5.500 4.400
+6|90.2|Giáp nhà bà Đỗ Thị Hết đất nhà Tạ Hồng
+6|96.5|103 8.000 4.000 3.200
+6|102.9|Phượng Hải
+6|119.2|104 Khu Cẩm Đội Nhà bà Phương Giáp nhà ông Bình 5.000 2.500 2.000
+6|134.8|105 Giáp nhà ông Bình Giáp nhà ông Cường 4.000 2.000 1.600
+6|153.2|106 Nhà ông Cường Hết nhà ông Thắng 5.000 2.500 2.000
+6|174.3|107 Nhà ông Công Hết nhà ông Đoàn 4.000 2.000 1.600
+6|195.9|Đường Hùng Vương
+6|202.3|Đường ngang sau rạp
+6|208.6|108 qua Bưu điện Nông 12.000 6.000 4.800
+6|215.0|Hoà Phong
+6|221.3|Trang vào khu 1A
+6|239.2|Đường Hùng Vương
+6|251.9|qua UBND phường Đường ngang sau rạp
+6|258.2|109 12.000 6.000 4.800
+6|264.7|Nông Trang vào khu Hoà Phong
+6|277.4|1A
+6|294.3|Đường Hùng Vương
+6|298.3|Khu phố 1A Đường ra đình Nông
+6|306.9|110 qua cổng Cty Ong vào 12.000 6.000 4.800
+6|313.4|Trang
+6|319.8|khu 1A
+6|341.2|111 Rạp Hoà Phong Dốc ngược 10.000 5.000 4.000
+6|363.9|A9 C9 qua nhà ông Điểm rẽ đình Nông
+6|370.3|112 10.000 5.000 4.000
+6|376.6|Thuật, nhà ông Chúc Trang
+6|400.2|113 Đường Quang Trung Hết nhà ông Thuyết 11.000 5.500 4.400
+6|421.6|Đường Hùng Vương
+6|434.3|114 qua cổng chợ Nông Phố Vũ Duệ 19.000 9.500 7.600
+6|447.0|Trang
+6|462.8|Đường Nguyễn Du vào
+6|475.4|115 ven tường Bệnh Viện Nhà ông Minh 12.000 6.000 4.800
+6|486.7|Khu phố 2A Mắt
+6|507.6|Đường vào cổng Tỉnh
+6|514.0|116 A10 - C10 11.000 5.500 4.400
+6|520.3|đội (qua cấp 2 Dệt)
+6|541.1|Đường sắt đi ra đường
+6|547.3|117 Ngõ 36, phố Vũ Duệ 16.000 8.000 6.400
+6|553.8|Nguyễn Du
+6|571.9|41 Bảng giá đất phường Nông Trang
+7|33.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+7|41.8|STT Tên đường, phố
+7|51.0|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+7|66.9|Đường Hùng Vương Nhà ông Minh (cả
+7|73.1|118 11.000 5.500 4.400
+7|79.6|(nhà ông Hải) đường trên và dưới)
+7|92.8|Khu phố 2A Nhà số 12 và 13 Đoạn
+7|107.0|119 Ngõ 29, phố Vũ Duệ còn lại đưa vào ngõ 6.000 3.000 2.400
+7|119.8|hẻm còn lại khu 2A
+7|134.7|Hết Chùa Nông Trang
+7|141.0|Đường Nguyễn Du qua
+7|147.3|120 giáp đường Đinh Tiên 10.000 5.000 4.000
+7|153.8|cổng sau Tỉnh đội
+7|160.1|Hoàng
+7|178.2|Chùa Nông Trang ra
+7|184.5|121 Đường Nguyễn Du 10.000 5.000 4.000
+7|191.0|đường sắt
+7|194.8|Khu phố 2B
+7|214.1|122 Phố Đinh Công Mộc Phố Đinh Tiên Hoàng 10.000 5.000 4.000
+7|238.7|Ngõ 136, đường
+7|245.1|123 Phố Đinh Tiên Hoàng 10.000 5.000 4.000
+7|251.5|Nguyễn Du
+7|274.1|Đường tiếp giáp phốVũ Hết Trạm y tế phường
+7|280.4|124 12.000 6.000 4.800
+7|286.9|Duệ Nông Trang
+7|304.2|Giáp Trạm y tế phường
+7|310.5|125 Đường rẽ khu 5 10.000 5.000 4.000
+7|316.9|Khu phố 3 ra đường sắt
+7|330.6|Đường sắt (khu 2A,
+7|343.3|khu 3). Trừ vị trí đất
+7|349.5|126 Ngõ 36, phố Vũ Duệ 21.000 10.500 8.400
+7|356.0|thuộc dự án Nguyễn
+7|368.7|Du
+7|382.5|Trạm y tế phường vòng
+7|395.1|127 sau nhà ông Long ra Tiếp giáp khu 3 10.000 5.000 4.000
+7|407.7|Khu phố 4 đường sắt
+7|421.4|Trạm y tế phường Nông
+7|427.8|128 Tiếp giáp khu 6B 8.000 4.000 3.200
+7|434.2|Trang
+7|447.7|Ngõ từ đường Nguyễn
+7|460.3|129 Tất Thành qua nhà ông Nhà bà Trọng 10.000 5.000 4.000
+7|473.2|Khu phố 5 Duyên trưởng khu
+7|487.9|Ngõ 572, đường
+7|494.3|130 Hết đường 10.000 5.000 4.000
+7|500.6|Nguyễn Tất Thành
+7|517.2|Ngõ 1968 đường Hùng
+7|529.8|131 Khu phố 6A Vương vòng sau cổng Phố Vũ Duệ 11.000 5.500 4.400
+7|542.7|chợ Nông Trang
+7|571.9|42 Bảng giá đất phường Nông Trang
+8|33.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+8|41.8|STT Tên đường, phố
+8|51.0|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+8|67.2|Tiếp giáp đường Hùng
+8|79.8|132 Vương qua nhà ông Nhà ông Trương Nga 10.000 5.000 4.000
+8|90.0|Khu phố 6A Tâm (trưởng khu cũ)
+8|110.4|133 Đường chia khu 6A, 6C 10.000 5.000 4.000
+8|128.4|Phố Vũ Duệ qua nhà
+8|134.8|134 Phố Xuân Nương 10.000 5.000 4.000
+8|141.2|ông Mống trưởng khu
+8|157.2|Khu phố 6B Tiếp giáp phố Vũ Duệ
+8|171.0|135 dọc theo Trường Đinh Hết nhà ông Cảnh 10.000 5.000 4.000
+8|183.9|Tiên Hoàng
+8|203.2|Đường Hùng Vương
+8|209.6|Khu nhà ở Nông Trang
+8|215.9|136 qua Trung tâm y tế 12.000 6.000 4.800
+8|222.3|(khu Ba Đình)
+8|228.7|Khu phố 6C thành phố
+8|246.2|Trung tâm y tế thành
+8|252.4|137 Số nhà 19 12.000 6.000 4.800
+8|258.9|phố
+8|275.0|Đường Hùng Vương qua HTX giấy nến Việt Hà
+8|281.7|138 13.000 6.500 5.200
+8|287.7|cũ ra đường Nguyệt Cư
+8|303.0|Ngõ 02 đường Đại Nải qua trường Mầm non
+8|315.7|139 Ánh Sao đến NVH Khu 7 ra đường Hùng 12.000 6.000 4.800
+8|328.4|Vương
+8|340.6|Khu phố 7
+8|345.3|140 Ngõ 42 đường Đại Nải 12.000 6.000 4.800
+8|365.1|141 Các ngõ 47, 59, 77, 95 đường Nguyệt Cư 10.000 5.000 4.000
+8|384.9|142 Các ngõ hẻm còn lại khu phố 7 6.000 3.000 2.400
+8|404.7|143 Ngõ 66 giấy nến đến trường Mầm non Ánh Sao 6.000 3.000 2.400
+8|428.5|Đường Hùng Vương
+8|434.9|144 Nhà bà Cải 12.000 6.000 4.800
+8|441.2|qua trạm biến áp
+8|467.2|Đường Hùng Vương
+8|479.8|145 (Cảnh sát PCCC) vòng NVH khu 8 12.000 6.000 4.800
+8|487.3|Khu phố 8
+8|492.6|ra
+8|520.1|Đường Hùng Vương
+8|532.7|146 (điểm đối diện Cty Đường ven ao cá Dệt 12.000 6.000 4.800
+8|545.5|Ong)
+8|571.9|43 Bảng giá đất phường Nông Trang
+9|33.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+9|41.8|STT Tên đường, phố
+9|51.0|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+9|66.1|Giáp đường Nguyệt Cư Giáp địa giới hành
+9|72.5|147 10.000 5.000 4.000
+9|78.9|Khu phố 8 qua nhà ông Đích chính phường Việt Trì
+9|92.4|148 Băng II tổ 90, khu 8 10.000 5.000 4.000
+9|113.7|Hết địa bàn phường,
+9|126.3|149 Nhà ông Thân Quốc Lễ Giáp địa giới hành 16.000 8.000 6.400
+9|139.1|chính phường Dữu Lâu
+9|159.3|Giáp đường Quang
+9|171.9|150 Trung qua nhà ông Nhà ông Quý tổ 9A 8.000 4.000 3.200
+9|184.5|Khu phố 9 Bình (tổ trưởng 9B)
+9|198.4|Tiếp giáp đường Quang
+9|211.0|151 Trung qua nhà ông Đường Đào Duy Kỳ 8.000 4.000 3.200
+9|223.9|Tuân (Thành đội)
+9|243.9|Nhà ông Tú qua trường
+9|250.1|152 NVH Khu 9 10.000 5.000 4.000
+9|256.6|Mầm non Ánh Sao
+9|275.8|153 Các ngõ hẻm đồi Mẻ Quàng của các tuyến 12.000 6.000 4.800
+9|289.6|Các ngõ hẻm đồi Mẻ Quàng của các tuyến
+9|296.3|154 Các ngõ hẻm đồi Mẻ 8.000 4.000 3.200
+9|302.4|đường rộng 7,5 m; 11 m
+9|309.6|Quàng
+9|317.5|Ngõ 500 đường Nguyễn
+9|323.7|155 Nhà bà Duyên 7.000 3.500 2.800
+9|330.2|Tất Thành
+9|343.9|156 Ngõ 198, phố Vũ Duệ Ngõ 198, phố Vũ Duệ Hết nhà bà Mậu 8.000 4.000 3.200
+9|357.4|Ngõ từ tường rào
+9|363.8|Ngõ từ tường rào
+9|370.2|Trường đào tạo Công
+9|376.4|157 Trường đào tạo Công Nhà bà Mậu 8.000 4.000 3.200
+9|382.9|nhân kỹ thuật xây
+9|389.2|nhân kỹ thuật xây dựng
+9|395.6|dựng
+9|409.2|Đầu ngõ 3129 đường
+9|415.6|158 Hết đường 10.000 5.000 4.000
+9|421.9|Hùng Vương
+9|435.5|Ngõ 3091 và ngõ 3067
+9|441.8|Đường sắt giao cắt ngõ
+9|448.1|159 đường Hùng Vương 10.000 5.000 4.000
+9|454.6|25, phố Đông Sơn
+9|460.9|đoạn từ đầu đường
+9|474.6|Ngõ 25, phố Đông Sơn
+9|480.2|Khu phố 1
+9|487.2|160 tiếp giáp đầu ngõ qua Tiếp giáp Ga Phủ Đức 10.000 5.000 4.000
+9|500.0|nhà văn hóa khu 1
+9|513.8|Ngã ba giao cắt phố
+9|526.6|Cổng công ty Shillim Đông Sơn (Trạm biến
+9|532.8|161 10.000 5.000 4.000
+9|539.3|Việt Nam áp Khu đấu giá tổ 3A,
+9|552.0|khu 1)
+9|571.9|44 Bảng giá đất phường Nông Trang
+10|33.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+10|41.8|STT Tên đường, phố
+10|51.0|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+10|71.4|Đầu ngõ 34, phố Đông Tiếp giáp đường Lê
+10|77.8|162 10.000 5.000 4.000
+10|84.2|Sơn Đồng
+10|112.2|Đầu Ngõ 191, phố Gò Ngã ba đối diện số nhà
+10|118.6|163 10.000 5.000 4.000
+10|125.0|Mun 38, phố Đông Sơn
+10|135.6|Khu phố 1
+10|149.3|Cổng Sân bóng giáp
+10|155.7|Số nhà 36, phố Đông
+10|162.0|164 khu đấu giá tổ 3A, khu 10.000 5.000 4.000
+10|168.4|Sơn dãy bên phải
+10|174.8|1
+10|191.1|Toàn bộ khu vực quy hoạch đấu giá tổ 3A, khu
+10|197.9|165 14.000 7.000 5.600
+10|203.8|1
+10|226.0|Băng 1, Đường 27 m:
+10|232.4|Tiếp giáp địa giới
+10|238.7|166 Đoạn từ đầu ngõ 2336, 16.000 8.000 6.400
+10|245.1|phường Vân Phú
+10|251.5|đường Hùng Vương
+10|277.1|Các tuyến đường nội bộ thuộc quy hoạch đất ở
+10|289.9|167 dân cư khu 2, phường Vân Cơ (Các băng quy 10.000 5.000 4.000
+10|302.6|hoạch phía sau băng 1, đường 27 m)
+10|329.7|Các tuyến ngõ 2444;
+10|342.4|ngách 02/2444, đường
+10|355.0|168 Hùng Vương; Ngõ 08, Hết đường 6.000 3.000 2.400
+10|367.9|phố Từ Diên: Đoạn từ
+10|380.6|đầu ngõ
+10|385.8|Khu phố 2
+10|404.5|Các ngõ quy hoạch tổ 8 và các ngõ quy hoạch tổ
+10|411.2|169 6.000 3.000 2.400
+10|417.2|9, khu 2
+10|440.6|Ngõ 2338, đường Hùng
+10|453.4|Vương: Đoạn từ tiếp
+10|459.6|170 Cổng Chi cục Dự trữ 12.000 6.000 4.800
+10|466.1|giáp đường Hùng
+10|478.8|Vương
+10|506.3|Ngõ 2336, đường Hùng
+10|512.6|Tiếp giáp tường rào
+10|519.0|Vương: Đoạn từ đầu
+10|525.3|171 nhà ông Đinh Quang 16.000 8.000 6.400
+10|531.7|ngõ qua công ty Vật tư
+10|538.1|Giang
+10|544.5|Vĩnh Phú
+10|571.9|45 Bảng giá đất phường Nông Trang
+11|33.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+11|41.8|STT Tên đường, phố
+11|51.0|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+11|67.7|Ngõ 2328, đường Hùng Hết NVH khu 2 và
+11|80.4|172 Vương: Đoạn từ đầu toàn bộ 33 ô quy hoạch 12.000 6.000 4.800
+11|93.2|ngõ Vật tư tiếp giáp
+11|108.9|Ngõ 2316, đường Hùng
+11|115.2|Ngã ba giao cắt ngõ
+11|121.5|173 Vương: Đoạn từ đầu 12.000 6.000 4.800
+11|128.0|Khu phố 2 03, đường Tản Viên
+11|134.3|ngõ
+11|151.1|Các ngõ 2466 và 2524, đường Hùng Vương và
+11|163.8|các tuyến ngõ quy hoạch còn lại tổ 5, khu 2 nằm
+11|170.7|174 6.000 3.000 2.400
+11|176.6|phía trong ngõ 2466 và 2524, đường Hùng
+11|189.3|Vương
+11|207.4|Tiếp giáp phố Vũ Duệ
+11|213.8|Cổng công ty May
+11|220.0|175 Ngõ 209, phố Vũ Duệ chạy song song đường 6.000 3.000 2.400
+11|226.5|Việt Nhật
+11|232.9|sắt
+11|251.0|Các ngõ 2160; 2188; 2190; 2194 đường Hùng
+11|263.7|Vương. Đoạn từ đầu ngõ đến điểm giao cắt với
+11|270.5|176 Khu phố 3 6.000 3.000 2.400
+11|276.4|các tuyến ngõ khác Ngõ 2160, đường Hùng
+11|289.1|Vương
+11|311.2|Ngõ 03 và ngõ 19, đường Tản Viên: Đoạn từ
+11|324.0|177 đầu ngõ đến cổng nhà trường (Tiểu học và 6.000 3.000 2.400
+11|336.7|THCS)
+11|361.4|Các ngõ 33A; 33B; 35 đường Tản Viên: Từ đầu
+11|374.1|ngõ đến hết đường (ngõ 33B gồm 02 tuyến, 01
+11|381.0|178 Khu phố 4 6.000 3.000 2.400
+11|386.8|nhánh đi về đầu ngõ 35 và 01 nhánh đi tiếp giáp
+11|399.6|địa giới phường Vân Phú)
+11|425.5|Ngõ 07, đường Tản Viên. Đoạn từ đầu ngõ đến
+11|438.2|179 điểm giao cắt ngõ 3, đường Tản Viên và ngõ từ 5.000 2.500 2.000
+11|451.0|cổng trường Tiểu học đến hết đường
+11|478.8|180 Ngõ 75, phố Gò Mun 6.000 3.000 2.400
+11|504.8|Các ngõ 33, 41,53 phố Gò Mun tính từ đầu ngõ
+11|511.7|181 Khu phố 5 6.000 3.000 2.400
+11|517.6|đến đường ngang giao cắt các ngõ còn lại
+11|537.7|Ngõ 2781, 2819 đường Hùng Vương: Đoạn từ
+11|544.5|182 6.000 3.000 2.400
+11|550.5|đầu ngõ đến hết đường
+11|571.9|46 Bảng giá đất phường Nông Trang
+12|33.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+12|41.8|STT Tên đường, phố
+12|51.0|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+12|67.9|Ngã ba giao cắt phố Gò
+12|80.7|Mun, đi ven tường rào
+12|87.0|Ngõ 183, đường Gò Tiếp giáp KĐT Minh
+12|93.3|183 công ty Hoàng Minh, 6.000 3.000 2.400
+12|99.8|Mun Phương
+12|106.1|qua cổng Công ty
+12|118.8|Quang Phúc
+12|134.9|Ngã ba cây xăng Minh
+12|141.3|184 Cổng chùa Linh Quang 7.000 3.500 2.800
+12|147.6|Phương
+12|162.4|185 Nhà bà Linh Nhà bà Na tổ 34 7.000 3.500 2.800
+12|176.6|186 Nhà bà Linh Nhà ông Thành tổ 34 5.000 2.500 2.000
+12|190.4|187 Khu Trung Phương Quy hoạch tổ 35 (khu Đăng kiểm) 4.000 2.000 1.600
+12|204.5|188 Quy hoạch tổ 31, tổ 29 4.000 2.000 1.600
+12|221.0|Cửa hàng giới thiệu sản
+12|233.7|189 phẩm Công ty Phát Đường QL32C 5.000 2.500 2.000
+12|246.4|triển nhà ở Phú Thọ
+12|263.9|190 Chùa Linh Quang Nhà ông Lãm 7.000 3.500 2.800
+12|281.2|191 Nhà ông Giang tổ 25 Nhà ông Hạnh tổ 28 6.000 3.000 2.400
+12|298.5|192 Nhà ông Hạnh Nhà ông Vỹ tổ 28 5.000 2.500 2.000
+12|315.8|193 Nhà ông Vỹ Nhà ông Hảo tổ 27 5.000 2.500 2.000
+12|333.1|194 Nhà bà Thu Nhà bà Loan tổ 25 6.000 3.000 2.400
+12|350.4|195 Nhà bà Loan Công an Phường 5.000 2.500 2.000
+12|366.1|Quy hoạch Trạm Y tế cũ từ nhà bà Tranh đến
+12|372.9|196 5.000 2.500 2.000
+12|378.8|nhà ông Đức
+12|394.4|197 Quy hoạch Trạm y tế cũ còn lại 4.000 2.000 1.600
+12|406.9|Khu Cao Đại
+12|410.5|198 Quy hoạch Đông Lạnh 5.000 2.500 2.000
+12|427.0|199 Nhà ông Xuân Ngải Công an Phường 5.000 2.500 2.000
+12|443.0|200 Nhà ông Xuân (thuế) Nhà ông Lãm 6.000 3.000 2.400
+12|459.1|201 Nhà bà Hạnh Tám Nhà ông Chuy 5.000 2.500 2.000
+12|475.2|202 Nhà ông Chuy Nhà ông Hưng 4.000 2.000 1.600
+12|491.0|203 Nhà ông Thái Nhà bà Vân 4.000 2.000 1.600
+12|506.6|204 Nhà ông Thường Nhà ông Thành 4.000 2.000 1.600
+12|522.3|205 Nhà ông Hợi Nhà ông Thuyên 4.000 2.000 1.600
+12|538.0|Khu vực tái định cư dự án Nam Minh Phương
+12|544.7|206 4.000 2.000 1.600
+12|550.7|(Đồng Láng Sủng)
+12|571.9|47 Bảng giá đất phường Nông Trang
+13|33.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+13|41.8|STT Tên đường, phố
+13|51.0|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+13|67.8|Ngõ 2757 đường Hùng
+13|74.1|207 Ngõ 20 phố Cao Sơn 7.000 3.500 2.800
+13|80.6|Vương
+13|98.1|208 Ngõ 20 phố Cao Sơn Nghĩa trang Rừng Lá 7.000 3.500 2.800
+13|107.3|Khu Vân Cơ
+13|117.2|209 Đường nội bộ Khu nhà ở xã hội thấp tầng NO2 7.000 3.500 2.800
+13|135.6|Ngõ 2781 đường Hùng
+13|142.0|210 KĐT Minh Phương 6.000 3.000 2.400
+13|148.4|Vương
+13|162.8|Ngõ 20 phố Đốc Ngữ
+13|169.1|211 Nhà bà Khánh tổ 45 5.000 2.500 2.000
+13|175.5|nhà ông Vũ Thành Sơn
+13|191.2|Ngõ 38 phố Đốc Ngữ
+13|197.5|212 Nhà ông Chiến tổ 46 4.000 2.000 1.600
+13|203.9|nhà ông Hưng
+13|220.4|Nhà ông Vinh (đường Công ty TNHH Hội
+13|228.2|Khu Liên Phương
+13|233.0|213 Đại Nải) qua trường Sen ra đường Nguyệt 5.000 2.500 2.000
+13|245.8|cấp 2 Cư
+13|261.2|Cổng trường Sao Mai
+13|267.5|214 Nhà bà Sáp 4.000 2.000 1.600
+13|273.9|(ông Dậu)
+13|291.4|215 Nhà ông Dậu Nhà Hoa Dương 5.000 2.500 2.000
+13|314.7|Nhà bà Lai - Dung qua
+13|321.1|216 Đường Nguyệt Cư 5.000 2.500 2.000
+13|327.4|Nhà văn hóa
+13|346.0|Khu Tân Phương
+13|351.8|Nhà Hà Linh qua nhà
+13|358.0|217 Đường Nguyệt Cư 5.000 2.500 2.000
+13|364.5|văn hóa
+13|383.0|218 Quy hoạch khu Dộc Hồ 4.000 2.000 1.600
+13|405.9|219 Nhà ông Vỹ Nhà ông Nghị 7.000 3.500 2.800
+13|429.8|Nhà ông Nghị qua chùa
+13|436.2|Nhà bà Phúc (tiếp giáp
+13|442.6|Thiên Phúc qua nhà
+13|448.8|220 đường Đại Nải quy 5.000 2.500 2.000
+13|455.3|Văn hóa, qua nhà ông
+13|461.6|hoạch)
+13|468.0|Độ
+13|472.3|Khu Liên Minh
+13|489.8|Tiếp giáp khu đô thị
+13|502.4|221 Minh Phương (đường Sân bóng Sông Hồng 6.000 3.000 2.400
+13|515.3|Đại Nải quy hoạch)
+13|540.1|222 Quy hoạch khu Vũng Đầm, Hóc Quẹt 4.000 2.000 1.600
+13|571.9|48 Bảng giá đất phường Nông Trang
+14|33.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+14|41.8|STT Tên đường, phố
+14|51.0|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+14|73.0|Tiếp giáp khu đô thị
+14|85.7|Minh Phương (đường
+14|92.1|223 Công ty Huyền Lĩnh 5.000 2.500 2.000
+14|98.4|Đại Nải quy hoạch) qua
+14|111.2|nhà ông Lê Văn Anh
+14|134.7|224 Nhà ông Oanh Nhà ông Hỹ (tổ 8) 5.000 2.500 2.000
+14|156.8|Nhà ông Tám qua nhà
+14|163.1|Tiếp giáp đường Thụy
+14|169.4|225 ông Mạn qua đình Phú 4.000 2.000 1.600
+14|175.8|Vân
+14|182.2|Hữu
+14|204.1|Nhà ông Tuất qua nhà
+14|210.4|Tiếp giáp đường Thụy
+14|216.7|226 ông Hòa qua nhà ông 4.000 2.000 1.600
+14|223.1|Vân
+14|229.5|Hiệp
+14|234.3|Khu Liên Minh
+14|248.7|227 Nhà bà Hòa Nhà ông Quyền 4.000 2.000 1.600
+14|265.0|Đường sắt cắt ngang
+14|271.4|228 Phố Cao Sơn 4.000 2.000 1.600
+14|277.7|(nhà ông Hải)
+14|294.2|Đường sắt cắt ngang
+14|300.6|229 Kho xăng dầu 4.000 2.000 1.600
+14|306.9|(nhà ông Hải)
+14|327.6|Đường Nguyệt Cư qua Trục đường Nguyễn
+14|340.3|UBND phường Minh Trãi (đường 36 m khu
+14|346.5|230 11.000 5.500 4.400
+14|353.0|Phương đi ngã ba đông đô thị Minh Phương)
+14|365.7|lạnh nối (phố Đốc Ngữ)
+14|387.1|Nhà ông Hoàng đến Đường 24,5 m khu đô
+14|393.4|231 21.000 10.500 8.400
+14|399.8|nhà bà Hợp thị Minh Phương
+14|416.6|Khu tái định cư, khu
+14|422.8|*
+14|429.4|đấu giá
+14|444.1|232 Đấu giá xóm Ngoại 15.000 7.500 6.000
+14|459.1|233 Khu tái định cư Thụy Giai đoạn 1 7.000 3.500 2.800
+14|471.8|234 Vân Giai đoạn 2 10.000 5.000 4.000
+14|485.8|Đấu giá và giao đất
+14|498.4|235 Đồng Chão (65 ô và 6.000 3.000 2.400
+14|511.2|34 ô)
+14|524.4|236 Chợ bãi cát Nỗ Lực 12.000 6.000 4.800
+14|537.6|Giao đất 119 ô kênh
+14|544.0|237 12.000 6.000 4.800
+14|550.3|cứng Nỗ Lực
+14|571.9|49 Bảng giá đất phường Nông Trang
+15|33.1|Đoạn đường Giá đất ở Giá đất thương mại, dịch vụ Giá đất cơ sở sản xuất PNN
+15|41.8|STT Tên đường, phố
+15|51.0|Từ Đến VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4 VT1 VT2 VT3 VT4
+15|68.1|Đất của các hộ dân
+15|80.8|còn lại khu 2, khu 4,
+15|93.5|phường Vân Cơ (cũ)
+15|106.2|thuộc phạm vi thu hồi
+15|119.0|thực hiện Dự án Hạ
+15|131.7|tầng kỹ thuật khu dân
+15|144.4|cư tại khu 2, khu 4,
+15|150.8|238 12.000 6.000 4.800
+15|157.1|phường Vân Cơ (cũ)
+15|169.8|và Dự án Đường nối
+15|182.6|từ đường Hùng Vương
+15|195.3|qua đường Nguyễn
+15|208.0|Tất Thành, đường Phù
+15|220.7|Đổng đến đường Âu
+15|233.5|Cơ
+15|248.3|239 Khu 1A, 1B, 6B 5.000 2.500 2.000
+15|261.5|Khu 2A, 2B, 3, 4, 5, 6,
+15|267.9|240 6.000 3.000 2.400
+15|274.3|6A, 6C
+15|287.6|Khu 9 Nông Trang;
+15|293.9|241 5.000 2.500 2.000
+15|300.3|Khu 1, 2, 4 Vân Cơ
+15|313.4|242 Khu 7 Nông Trang 6.000 3.000 2.400
+15|326.4|243 Khu 8 9.000 4.500 3.600
+15|339.3|244 Khu 3, 5 Vân Cơ 4.000 2.000 1.600
+15|352.8|Các tuyến đường khác
+15|365.5|245 chưa có tên trong bảng 4.000 2.000 1.600
+15|378.2|giá
+15|571.9|50 Bảng giá đất phường Nông Trang
