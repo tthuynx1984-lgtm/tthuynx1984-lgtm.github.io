@@ -1,0 +1,2310 @@
+1|64.7|CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|79.7|Độc lập - Tự do - Hạnh phúc
+1|94.7|______________________________________
+1|147.5|NGHỊ ĐỊNH
+1|163.6|Quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận
+1|179.7|quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất
+1|195.8|và Hệ thống thông tin đất đai
+1|210.9|_____________
+1|247.4|Nghị định số 101/2024/NĐ-CP ngày 29 tháng 7 năm 2024 của Chính phủ
+1|265.4|quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử
+1|283.4|dụng đất, quyền sở hữu tài sản gắn liền với đất và Hệ thống thông tin đất đai, có
+1|301.4|hiệu lực từ ngày 01 tháng 8 năm 2024, được sửa đổi, bổ sung bởi:
+1|329.4|Nghị định số 151/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của Chính phủ
+1|347.5|quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp, phân
+1|365.5|quyền, phân cấp trong lĩnh vực đất đai;
+1|393.4|Nghị định số 226/2025/NĐ-CP ngày 15 tháng 8 năm 2025 của Chính phủ
+1|411.4|sửa đổi, bổ sung một số điều của các nghị định quy định chi tiết thi hành Luật
+1|429.4|Đất đai;
+1|458.1|Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi,
+1|475.4|bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền
+1|492.6|địa phương ngày 22 tháng 11 năm 2019;
+1|521.9|Căn cứ Luật Đất đai ngày 18 tháng 01 năm 2024; Luật sửa đổi, bổ sung
+1|539.1|một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật
+1|556.3|Kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số
+1|573.6|32/2024/QH15 ngày 29 tháng 6 năm 2024;
+1|602.7|Theo đề nghị của Bộ trưởng Bộ Nông nghiệp nguyên và Môi trường;
+1|631.7|Chính phủ ban hành Nghị định quy định về điều tra cơ bản đất đai; đăng
+1|648.6|ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với
+1|664.4|đất và Hệ thống thông tin đất đai1.
+1|714.1|1 Nghị định số 151/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của Chính phủ quy định về phân định thẩm
+1|726.3|quyền của chính quyền địa phương 02 cấp, phân quyền, phân cấp trong lĩnh vực đất đai, có căn cứ ban hành như
+1|737.8|sau:
+1|749.4|Căn cứ Luật Tổ chức Chính phủ năm 2025;
+1|760.9|Căn cứ Luật Tổ chức chính quyền địa phương năm 2025;
+1|772.3|Căn cứ Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc hội quy định về xử lý một
+1|783.8|số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước;
+2|88.7|Chương I
+2|104.8|QUY ĐỊNH CHUNG
+2|139.1|Điều 1. Phạm vi điều chỉnh
+2|167.1|1. Nghị định này quy định chi tiết và hướng dẫn thi hành Luật Đất đai về
+2|185.2|điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền
+2|203.2|sở hữu tài sản gắn liền với đất và Hệ thống thông tin quốc gia về đất đai, gồm:
+2|221.2|khoản 4 Điều 50, khoản 1 Điều 55, khoản 5 Điều 131, khoản 7 Điều 135, khoản 10
+2|239.2|Điều 138, khoản 6 Điều 139, khoản 7 Điều 140, khoản 3 Điều 142, khoản 4
+2|257.2|Điều 170, khoản 2 Điều 181 và các điểm b, c, d, đ, i và k khoản 1 Điều 223 của
+2|275.2|Luật Đất đai.
+2|303.2|2. Việc đăng ký thế chấp quyền sử dụng đất, tài sản gắn liền với đất được
+2|321.2|thực hiện theo quy định của pháp luật về đăng ký biện pháp bảo đảm.
+2|347.8|Điều 2. Đối tượng áp dụng
+2|373.9|1. Cơ quan nhà nước được giao thực hiện quyền hạn và trách nhiệm đại
+2|390.1|diện chủ sở hữu toàn dân về đất đai, thực hiện nhiệm vụ thống nhất quản lý nhà
+2|406.2|nước về đất đai.
+2|432.2|2. Người sử dụng đất, người được giao quản lý đất theo quy định của Luật
+2|448.4|Đất đai.
+2|474.5|3. Các đối tượng khác có liên quan đến việc quản lý, sử dụng đất.
+2|576.8|Theo đề nghị của Bộ trưởng Bộ Nông nghiệp và Môi trường;
+2|588.3|Chính phủ ban hành Nghị định quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp,
+2|599.8|phân quyền, phân cấp trong lĩnh vực đất đai.
+2|611.3|Và Nghị định số 226/2025/NĐ-CP ngày 15 tháng 8 năm 2025 của Chính phủ sửa đổi, bổ sung một số
+2|622.9|điều của các nghị định quy định chi tiết thi hành Luật Đất đai, có căn cứ ban hành như sau:
+2|634.3|Căn cứ Luật Tổ chức Chính phủ số 63/2025/QH15;
+2|645.8|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+2|657.3|Căn cứ Luật Đất đai số 31/2024/QH15 được sửa đổi, bổ sung một số điều bởi các Luật số
+2|668.9|43/2024/QH15, số 47/2024/QH15, số 58/2024/QH15, Luật số 71/2025/QH15, số 84/2025/QH15, số
+2|680.4|93/2025/QH15 và số 95/2025/QH15;
+2|691.9|Căn cứ Nghị quyết số 190/2025/QH15 của Quốc hội quy định về xử lý một số vấn đề liên quan đến sắp
+2|703.3|xếp tổ chức bộ máy nhà nước;
+2|714.8|Căn cứ Nghị quyết số 198/2025/QH15 của Quốc hội quy định về một số cơ chế, chính sách đặc biệt
+2|726.3|phát triển kinh tế tư nhân;
+2|737.8|Căn cứ Nghị quyết số 206/2025/QH15 của Quốc hội về cơ chế đặc biệt xử lý khó khăn, vướng mắc do
+2|749.4|quy định của pháp luật;
+2|760.9|Theo đề nghị của Bộ trưởng Bộ Nông nghiệp và Môi trường;
+2|772.3|Chính phủ ban hành Nghị định sửa đổi, bổ sung một số điều của các nghị định quy định chi tiết thi
+2|783.8|hành Luật Đất đai.
+3|74.9|Chương II
+3|91.0|ĐIỀU TRA CƠ BẢN VỀ ĐẤT ĐAI
+3|122.1|Mục 1
+3|138.2|ĐO ĐẠC LẬP BẢN ĐỒ ĐỊA CHÍNH
+3|168.9|Điều 3. Nguyên tắc, mục đích đo đạc lập bản đồ địa chính
+3|194.9|1. Việc đo đạc lập bản đồ địa chính phải đảm bảo các nguyên tắc sau:
+3|221.1|a) Đảm bảo thống nhất trong hệ quy chiếu và hệ tọa độ quốc gia VN-2000;
+3|247.1|b) Phản ánh trung thực, khách quan hiện trạng sử dụng đất, hiện trạng quản
+3|263.3|lý đất và ghi nhận tình trạng pháp lý của thửa đất tại thời điểm đo đạc;
+3|289.4|c) Ưu tiên ứng dụng công nghệ mới đảm bảo hiệu quả kinh tế, phù hợp với
+3|305.5|khu vực đo đạc và quy định kỹ thuật về đo đạc lập bản đồ địa chính;
+3|331.5|d) Bản đồ địa chính sau khi được phê duyệt phải đưa vào sử dụng cho công
+3|347.7|tác quản lý đất đai.
+3|373.8|2. Bản đồ địa chính được lập để sử dụng cho các mục đích sau:
+3|399.8|a) Đăng ký đất đai, tài sản gắn liền với đất, cấp Giấy chứng nhận quyền sử
+3|416.0|dụng đất, quyền sở hữu tài sản gắn liền với đất, lập hồ sơ địa chính và xây dựng
+3|432.1|cơ sở dữ liệu đất đai;
+3|458.1|b) Thống kê, kiểm kê đất đai; lập quy hoạch, kế hoạch sử dụng đất; giao
+3|474.3|đất, cho thuê đất, chuyển mục đích sử dụng đất, thu hồi đất; trưng dụng đất; bồi
+3|490.4|thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất; điều tra, đánh giá đất đai;
+3|516.5|c) Thanh tra, kiểm tra, giám sát việc quản lý, sử dụng đất; xử lý vi phạm
+3|532.7|pháp luật đất đai và giải quyết khiếu nại, tố cáo, tranh chấp đất đai;
+3|558.7|d) Các mục đích quản lý đất đai khác theo quy định của pháp luật.
+3|584.7|Điều 4. Nội dung và hoạt động đo đạc lập bản đồ địa chính
+3|610.9|1. Nội dung chính của bản đồ địa chính gồm:
+3|637.8|a) Thửa đất: Ranh giới thửa đất, loại đất, số thứ tự thửa đất, diện tích thửa đất;
+3|664.7|b) Các yếu tố khác liên quan đến nội dung bản đồ địa chính bao gồm:
+3|681.6|Khung bản đồ; điểm khống chế tọa độ, độ cao; mốc địa giới và đường địa giới
+3|698.5|đơn vị hành chính các cấp; các đối tượng chiếm đất không tạo thành thửa đất;
+3|715.5|nhà ở và công trình xây dựng khác; địa vật, công trình có ý nghĩa định hướng
+3|732.4|cao; mốc giới quy hoạch; chỉ giới hành lang bảo vệ an toàn các công trình theo
+3|749.3|quy định của pháp luật; ghi chú thuyết minh; dáng đất hoặc điểm ghi chú độ cao
+3|766.2|(nếu có).
+4|74.9|2. Hoạt động đo đạc lập bản đồ địa chính gồm:
+4|101.8|a) Đo đạc lập mới bản đồ địa chính đối với khu vực chưa có bản đồ địa
+4|118.7|chính gắn với hệ quy chiếu và hệ tọa độ quốc gia;
+4|145.6|b) Đo đạc lập lại bản đồ địa chính đối với khu vực đã có bản đồ địa chính
+4|162.5|nhưng đã thay đổi ranh giới của 75% thửa đất trở lên khi thực hiện dồn điền, đổi
+4|179.5|thửa; khu vực chỉ có bản đồ địa chính dạng giấy đã rách nát, hư hỏng không thể
+4|196.4|khôi phục và không thể sử dụng để số hóa; khu vực đã có bản đồ địa chính được
+4|213.3|lập bằng phương pháp ảnh hàng không, phương pháp bàn đạc bằng máy kinh vĩ
+4|230.2|quang cơ có tỷ lệ bản đồ nhỏ hơn so với tỷ lệ bản đồ cần đo vẽ theo quy định;
+4|247.1|khu vực đã thực hiện quy hoạch sử dụng đất để hình thành các khu trung tâm
+4|263.9|hành chính, khu đô thị, khu dân cư, khu kinh tế, khu công nghệ cao, khu công
+4|280.9|nghiệp, khu chế xuất, cụm công nghiệp;
+4|307.8|c) Đo đạc bổ sung bản đồ địa chính thực hiện đối với khu vực đã có bản đồ
+4|324.7|địa chính nhưng chưa đo vẽ khép kín phạm vi đơn vị hành chính, bao gồm cả
+4|341.6|khu vực đã đo khoanh bao trên mảnh bản đồ địa chính trước đó nhưng chưa đo
+4|358.5|chi tiết đến từng thửa đất;
+4|385.4|d) Đo đạc chỉnh lý bản đồ địa chính thực hiện với khu vực đã có bản đồ địa
+4|402.3|chính khi có sự thay đổi một trong các yếu tố về hình dạng, kích thước, diện tích
+4|419.2|thửa đất và các yếu tố khác có liên quan đến nội dung bản đồ địa chính;
+4|446.1|đ) Số hóa, chuyển hệ tọa độ bản đồ địa chính thực hiện ở những khu vực
+4|463.1|chỉ có bản đồ địa chính giấy lập trong hệ quy chiếu và hệ tọa độ HN-72 nay
+4|480.0|chuyển thành bản đồ địa chính số trong hệ quy chiếu và hệ tọa độ quốc gia VN-
+4|496.9|2000 (sau đây gọi là hệ VN-2000);
+4|523.8|e) Trích đo bản đồ địa chính được thực hiện riêng đối với từng thửa đất
+4|539.9|hoặc nhiều thửa đất trong phạm vi một mảnh trích đo bản đồ địa chính theo tỷ lệ
+4|555.9|cần thành lập đối với nơi chưa có bản đồ địa chính.
+4|582.0|3. Điều kiện thực hiện đo đạc lập bản đồ địa chính quy định tại khoản 2
+4|598.2|Điều này như sau:
+4|624.8|a) Hoạt động đo đạc lập bản đồ địa chính quy định tại các điểm a, b, c và d
+4|641.9|khoản 2 Điều này thì lập thiết kế kỹ thuật - dự toán trình cấp có thẩm quyền phê
+4|658.8|duyệt trước khi triển khai, trừ trường hợp chỉnh lý bản đồ địa chính thực hiện
+4|675.9|thường xuyên theo kế hoạch thực hiện nhiệm vụ của Văn phòng đăng ký đất đai,
+4|692.9|Chi nhánh Văn phòng đăng ký đất đai;
+4|719.9|b) Hoạt động đo đạc lập bản đồ địa chính quy định tại điểm đ và điểm e
+4|736.8|khoản 2 Điều này thì lập phương án nhiệm vụ trình cấp có thẩm quyền phê
+4|753.8|duyệt trước khi triển khai, trừ hoạt động trích đo bản đồ địa chính thực hiện theo
+4|770.9|nhu cầu của người sử dụng đất mà không sử dụng ngân sách nhà nước thì theo
+5|75.5|hợp đồng dịch vụ;
+5|102.5|c) Trường hợp thực hiện đồng thời một trong các hoạt động đo đạc lập bản
+5|118.4|đồ địa chính quy định tại điểm a và điểm b khoản này2 thì lập thiết kế kỹ thuật -
+5|136.5|dự toán trình cấp có thẩm quyền phê duyệt trước khi triển khai.
+5|163.5|Điều 5. Thực hiện đo đạc lập bản đồ địa chính
+5|190.5|Đối với các hoạt động đo đạc lập bản đồ địa chính mà phải lập thiết kế kỹ
+5|207.5|thuật - dự toán, phương án nhiệm vụ thì thực hiện như sau:
+5|234.5|1. Rà soát, xác định khu vực cần lập bản đồ địa chính: Cơ quan có chức
+5|251.5|năng quản lý đất đai cấp tỉnh tổ chức rà soát sản phẩm đo đạc lập bản đồ địa
+5|268.5|chính trên địa bàn, xác định, tổng hợp nhu cầu thực hiện đo đạc lập bản đồ địa
+5|285.6|chính để báo cáo Ủy ban nhân dân cấp tỉnh quyết định khu vực, phạm vi cần lập
+5|302.5|bản đồ địa chính.
+5|329.5|Đối với khu vực thực hiện trích đo bản đồ địa chính thì cơ quan có chức năng
+5|346.5|quản lý đất đai chấp thuận, cho phép thực hiện đồng thời với quá trình thẩm định
+5|363.6|phương án nhiệm vụ do chủ đầu tư đề xuất quy định tại khoản 3 Điều này.
+5|390.6|2. Khảo sát, lập thiết kế kỹ thuật - dự toán, phương án nhiệm vụ: Cơ quan,
+5|407.5|đơn vị được giao nhiệm vụ hoặc cơ quan, đơn vị được giao làm chủ đầu tư (sau
+5|424.5|đây gọi là chủ đầu tư dự án, nhiệm vụ) có trách nhiệm tổ chức khảo sát khu vực
+5|441.6|đo đạc lập bản đồ địa chính, lập, trình phê duyệt thiết kế kỹ thuật - dự toán,
+5|458.5|phương án nhiệm vụ; chủ đầu tư dự án, nhiệm vụ được lựa chọn đơn vị tư vấn
+5|475.5|lập thiết kế kỹ thuật - dự toán, phương án nhiệm vụ để thực hiện theo quy định
+5|492.6|của pháp luật.
+5|519.6|3. Thẩm định thiết kế kỹ thuật - dự toán, phương án nhiệm vụ: Cơ quan có
+5|536.5|chức năng quản lý đất đai cấp tỉnh có trách nhiệm thẩm định nội dung thiết kế kỹ
+5|553.5|thuật trong thiết kế kỹ thuật - dự toán, phương án nhiệm vụ. Cơ quan thẩm định
+5|570.6|nội dung dự toán kinh phí trong thiết kế kỹ thuật - dự toán, phương án nhiệm vụ
+5|587.5|được thực hiện theo quy định của pháp luật về quản lý ngân sách nhà nước.
+5|614.5|4. Phê duyệt thiết kế kỹ thuật - dự toán, phương án nhiệm vụ và bố trí kinh
+5|631.5|phí thực hiện: Cơ quan có thẩm quyền có trách nhiệm phê duyệt thiết kế kỹ thuật
+5|648.6|- dự toán, phương án nhiệm vụ và bố trí kinh phí thực hiện theo quy định của
+5|665.5|pháp luật về quản lý ngân sách.
+5|691.9|5. Triển khai thiết kế kỹ thuật - dự toán, phương án nhiệm vụ sau khi được
+5|708.6|phê duyệt, gồm:
+5|771.5|2 Cụm từ “điểm a và điểm b Điều này” được thay thế bằng cụm từ “điểm a và điểm b khoản này” theo
+5|783.8|quy định tại điểm a khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu lực kể từ ngày 15 tháng 8 năm 2025.
+6|74.9|a) Lựa chọn đơn vị thực hiện. Chủ đầu tư dự án, nhiệm vụ được lựa chọn
+6|91.5|đơn vị tư vấn thi công, đơn vị tư vấn giám sát, kiểm tra để thực hiện thiết kế kỹ
+6|108.1|thuật - dự toán, phương án nhiệm vụ;
+6|134.6|b) Xây dựng kế hoạch triển khai thực hiện;
+6|161.2|c) Phổ biến, tuyên truyền kế hoạch triển khai thực hiện;
+6|187.7|d) Lập lưới địa chính, lưới khống chế đo vẽ (nếu có);
+6|214.3|đ) Thu thập thông tin, dữ liệu về thửa đất, người sử dụng đất, người được
+6|230.9|giao đất để quản lý;
+6|257.5|e) Xác định ranh giới thửa đất; lập bản mô tả ranh giới, mốc giới thửa đất;
+6|284.0|g) Đo vẽ ranh giới thửa đất và các đối tượng địa lý có liên quan;
+6|310.6|h) Biên tập bản đồ địa chính; lập phiếu xác nhận kết quả đo đạc hiện trạng
+6|327.2|thửa đất; công khai bản đồ địa chính;
+6|353.7|i) Lập sổ mục kê đất đai;
+6|380.4|k) Ký xác nhận, phê duyệt sản phẩm;
+6|406.9|l) Giao nộp sản phẩm.
+6|433.4|Điều 6. Chỉnh lý bản đồ địa chính
+6|460.1|1. Bản đồ địa chính được chỉnh lý khi thửa đất và các yếu tố khác liên quan
+6|476.6|đến nội dung bản đồ địa chính quy định tại khoản 1 Điều 4 của Nghị định này có
+6|493.2|thay đổi.
+6|519.7|2. Bản đồ địa chính được chỉnh lý dựa trên một trong các căn cứ sau:
+6|541.5|a) Giấy chứng nhận quyền sử dụng đất, Giấy chứng nhận quyền sở hữu nhà
+6|557.6|ở và quyền sử dụng đất ở, Giấy chứng nhận quyền sở hữu nhà ở, Giấy chứng
+6|573.7|nhận quyền sở hữu công trình xây dựng, Giấy chứng nhận quyền sử dụng đất,
+6|589.7|quyền sở hữu nhà ở và tài sản khác gắn liền với đất, Giấy chứng nhận quyền sử
+6|605.6|dụng đất, quyền sở hữu tài sản gắn liền với đất (sau đây gọi chung là Giấy
+6|621.7|chứng nhận); quyết định giao đất, cho thuê đất, chuyển mục đích sử dụng đất,
+6|637.7|công nhận kết quả trúng đấu giá quyền sử dụng đất, thu hồi đất của cơ quan nhà
+6|653.7|nước có thẩm quyền; quyết định hoặc bản án của Tòa án nhân dân, quyết định
+6|669.7|về thi hành án của cơ quan thi hành án đã có hiệu lực thi hành; kết quả giải
+6|685.7|quyết tranh chấp đất đai của cấp có thẩm quyền; các quyết định hành chính của
+6|701.7|cấp có thẩm quyền có liên quan đến thửa đất; quyết định của cấp có thẩm quyền
+6|717.7|về thay đổi địa giới hành chính, lập đơn vị hành chính mới mà hồ sơ địa giới
+6|733.7|hành chính đã được thiết lập;
+6|755.5|b) Văn bản của cơ quan có chức năng quản lý đất đai các cấp, Ủy ban nhân
+6|771.7|dân cấp xã khi phát hiện có sai sót của bản đồ địa chính hoặc phản ánh về ranh
+7|74.7|giới thửa đất bị thay đổi do sạt lở, sụt đất tự nhiên;
+7|96.5|c) Văn bản về thay đổi chỉ giới hành lang bảo vệ an toàn các công trình
+7|112.7|theo quy định của pháp luật;
+7|134.6|d) Văn bản, quyết định của cấp có thẩm quyền có nội dung dẫn đến thay
+7|150.7|đổi trong chia mảnh và thay đổi số thứ tự mảnh bản đồ địa chính;
+7|172.6|đ) Kết quả kiểm tra của Văn phòng đăng ký đất đai hoặc Chi nhánh Văn
+7|188.7|phòng đăng ký đất đai đối với trường hợp người sử dụng đất có văn bản phản
+7|204.7|ánh về các sai khác thông tin của thửa đất.
+7|226.6|3. Văn phòng đăng ký đất đai hoặc Chi nhánh Văn phòng đăng ký đất đai
+7|242.7|kiểm tra, đối chiếu, thực hiện chỉnh lý biến động bản đồ địa chính và sổ mục kê đất
+7|258.7|đai và thông báo việc cập nhật, chỉnh lý biến động cho Ủy ban nhân dân cấp xã.
+7|279.6|Điều 7. 3 (được bãi bỏ)
+7|307.0|Điều 8. Quản lý, sử dụng, khai thác sản phẩm đo đạc lập bản đồ địa chính
+7|334.6|1. Quản lý bản đồ địa chính như sau:
+7|362.2|a) Bộ Nông nghiệp và Môi trường quản lý bản đồ địa chính số;
+7|388.6|b) Cơ quan có chức năng quản lý đất đai cấp tỉnh4 và Ủy ban nhân dân cấp
+7|407.2|xã quản lý bản đồ địa chính số và giấy.
+7|435.0|Cơ quan có chức năng quản lý đất đai cấp tỉnh giao Văn phòng đăng ký đất
+7|452.4|đai quản lý, sử dụng tập trung, thống nhất và cập nhật, chỉnh lý biến động bản
+7|470.0|đồ địa chính;
+7|497.6|c) Bản đồ địa chính phải đưa vào lưu trữ theo pháp luật về lưu trữ.
+7|525.2|2. Sử dụng, khai thác bản đồ địa chính:
+7|552.8|a) Bản đồ địa chính, trích đo bản đồ địa chính được cấp có thẩm quyền phê
+7|570.3|duyệt phải được đưa vào sử dụng cho các mục đích quy định tại khoản 2 Điều 3
+7|587.9|của Nghị định này thay thế cho bản đồ địa chính, trích đo bản đồ địa chính đã
+7|605.5|lập trước đó.
+7|633.1|Bản đồ địa chính, trích đo bản đồ địa chính đã lập trước đó có giá trị sử
+7|650.7|dụng khi giải quyết các nội dung theo quy định tại điểm c khoản 2 Điều 3 của
+7|668.2|Nghị định này;
+7|695.9|b) Đối với những nơi đã có bản đồ địa chính, trích đo bản đồ địa chính khi
+7|748.6|3 Điều này được bãi bỏ theo quy định tại điểm c khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu
+7|760.9|lực kể từ ngày 15 tháng 8 năm 2025.
+7|771.5|4 Cụm từ “cơ quan có chức năng quản lý đất đai cấp huyện” được bãi bỏ theo quy định tại điểm c khoản
+7|783.8|3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu lực kể từ ngày 15 tháng 8 năm 2025.
+8|74.9|tổ chức, cá nhân có nhu cầu sử dụng thông tin liên quan đến thửa đất thì cơ quan
+8|92.6|quản lý bản đồ địa chính quy định tại điểm a và điểm b khoản 1 Điều này thực
+8|110.1|hiện trích lục bản đồ địa chính, trích lục trích đo bản đồ địa chính;
+8|137.7|c) Việc khai thác bản đồ địa chính được thực hiện theo quy định về khai
+8|155.2|thác hồ sơ địa chính và khai thác hệ thống thông tin đất đai.
+8|182.8|Điều 9. Trách nhiệm thực hiện việc đo đạc lập bản đồ địa chính
+8|208.9|1. Bộ Nông nghiệp và Môi trường thực hiện các nội dung sau:
+8|235.0|a) Thống nhất quản lý nhà nước đối với các hoạt động đo đạc lập bản đồ
+8|251.1|địa chính trên phạm vi cả nước;
+8|277.2|b) Quy định kỹ thuật về đo đạc lập bản đồ địa chính;
+8|303.3|c) Kiểm tra, thanh tra, xử lý vi phạm pháp luật về hoạt động đo đạc lập bản
+8|319.4|đồ địa chính trên phạm vi cả nước.
+8|345.2|2. Bộ, cơ quan ngang bộ có liên quan trong phạm vi nhiệm vụ, quyền hạn
+8|361.3|của mình có trách nhiệm phối hợp với Bộ Nông nghiệp và Môi trường và Ủy
+8|377.2|ban nhân dân cấp tỉnh trong việc đo đạc lập bản đồ địa chính.
+8|403.2|3. Ủy ban nhân dân cấp tỉnh thực hiện các nội dung sau:
+8|429.2|a) Thực hiện quy định tại khoản 3 Điều 50 của Luật Đất đai;
+8|455.3|b) Chỉ đạo thực hiện và tổ chức tuyên truyền, phổ biến pháp luật đo đạc lập
+8|471.3|bản đồ địa chính trên địa bàn;
+8|497.3|c) Kiểm tra, thanh tra, xử lý vi phạm pháp luật về đo đạc lập bản đồ địa
+8|513.3|chính trên địa bàn;
+8|539.3|d) Bố trí kinh phí cho các hoạt động đo đạc lập bản đồ địa chính của địa
+8|555.3|phương trong dự toán ngân sách địa phương hằng năm theo quy định của pháp
+8|571.3|luật về ngân sách.
+8|597.2|4. Cơ quan có chức năng quản lý đất đai cấp tỉnh thực hiện các nội dung sau:
+8|623.3|a) Giúp Ủy ban nhân dân cấp tỉnh tổ chức thực hiện các hoạt động đo đạc
+8|639.3|lập bản đồ địa chính; quản lý, sử dụng sản phẩm đo đạc lập bản đồ địa chính và
+8|655.3|thẩm định thiết kế kỹ thuật - dự toán, phương án nhiệm vụ đối với nội dung về
+8|671.3|kỹ thuật trước khi thực hiện;
+8|697.2|b) Thực hiện nhiệm vụ đo đạc lập bản đồ địa chính quy định tại các điểm a, b
+8|713.3|và c khoản 2 Điều 4 của Nghị định này;
+8|739.2|c) Kiểm tra, nghiệm thu và ký duyệt bản đồ địa chính; kiểm tra, ký duyệt
+8|755.3|mảnh trích đo bản đồ địa chính phục vụ công tác quản lý nhà nước về đất đai
+8|771.4|thuộc thẩm quyền của Ủy ban nhân dân cấp tỉnh, trừ trường hợp đăng ký, cấp
+9|74.7|Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất;
+9|100.6|d) Thực hiện việc quản lý bản đồ địa chính theo quy định tại điểm b khoản
+9|116.7|1 Điều 8 của Nghị định này; báo cáo định kỳ tình hình, kết quả đo đạc lập bản
+9|132.7|đồ địa chính; quản lý, sử dụng, chỉnh lý biến động bản đồ địa chính tại địa
+9|148.7|phương về Bộ Nông nghiệp và Môi trường trước ngày 31 tháng 12 hằng năm;
+9|174.7|đ) Hướng dẫn đối với các tổ chức, cá nhân trong các hoạt động đo đạc lập
+9|190.7|bản đồ địa chính và kiểm tra, thanh tra, xử lý vi phạm pháp luật trong hoạt động
+9|206.7|đo đạc lập bản đồ địa chính trên địa bàn.
+9|231.5|55.
+9|258.0|66. Ủy ban nhân dân cấp xã tổ chức thực hiện các nội dung sau:
+9|285.7|a) Báo cáo, đề xuất cơ quan có chức năng quản lý đất đai cấp tỉnh về việc
+9|302.1|đo đạc lập bản đồ địa chính và việc quản lý, sử dụng, chỉnh lý biến động, kiểm
+9|318.7|tra, nghiệm thu sản phẩm bản đồ địa chính tại địa phương;
+9|345.2|b) Phối hợp với cơ quan có chức năng quản lý đất đai cấp tỉnh trong việc
+9|361.6|thực hiện kiểm tra, giám sát việc đo đạc lập bản đồ địa chính và quản lý, sử
+9|378.2|dụng, chỉnh lý biến động bản đồ địa chính tại địa phương;
+9|403.5|c)7 Thực hiện trách nhiệm theo phân cấp trong việc đo đạc lập bản đồ địa
+9|421.2|chính; quản lý, sử dụng, chỉnh lý biến động, kiểm tra nghiệm thu sản phẩm bản
+9|437.6|đồ địa chính tại địa phương.
+9|463.1|78. Ủy ban nhân dân cấp xã phối hợp, hỗ trợ đơn vị đo đạc và đơn vị giám
+9|480.7|sát, kiểm tra, nghiệm thu trong quá trình thực hiện theo thiết kế kỹ thuật - dự
+9|497.1|toán hoặc phương án nhiệm vụ đo đạc lập bản đồ địa chính đã được cấp có
+9|513.7|thẩm quyền phê duyệt; báo cáo cơ quan có chức năng quản lý đất đai cấp tỉnh
+9|530.1|tình hình đo đạc lập bản đồ địa chính và việc quản lý, sử dụng, biến động bản
+9|546.7|đồ địa chính tại địa phương; quản lý, bảo vệ điểm địa chính trên địa bàn; ký xác
+9|563.1|nhận bản đồ địa chính, mảnh trích đo bản đồ địa chính theo quy định, trừ
+9|579.7|trường hợp mảnh trích đo bản đồ địa chính phục vụ đăng ký, cấp Giấy chứng
+9|596.1|nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất thuộc thẩm quyền
+9|612.7|của cấp xã thì do cơ quan có chức năng quản lý đất đai cấp xã ký xác nhận.
+9|679.6|5 Khoản này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+9|691.9|Nghị định 151/2025/NĐ-CP.
+9|702.5|6 Trách nhiệm thực hiện các nội dung quy định tại khoản này được phân định cho Ủy ban nhân dân cấp
+9|714.8|xã theo quy định tại điểm c khoản 2 Điều 14 Nghị định số 151/2025/NĐ-CP, có hiệu lực từ ngày 01 tháng 7 năm
+9|726.3|2025.
+9|737.1|7 Cụm từ “Chỉ đạo cơ quan có chức năng quản lý đất đai cấp huyện, Ủy ban nhân dân cấp xã” được bãi
+9|749.4|bỏ theo quy định tại điểm c khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu lực từ ngày 15 tháng 8 năm
+9|760.9|2025.
+9|771.5|8 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 3 Nghị định số 226/2025/NĐ-CP, có
+9|783.8|hiệu lực từ ngày 15 tháng 8 năm 2025.
+10|75.2|8. Chủ đầu tư dự án, nhiệm vụ, cơ quan cấp trên trực tiếp của chủ đầu tư dự
+10|91.6|án, nhiệm vụ thực hiện các nội dung sau:
+10|118.1|a) Tổ chức thẩm định dự toán kinh phí đối với thiết kế kỹ thuật - dự toán,
+10|134.6|phương án nhiệm vụ theo quy định về quản lý tài chính;
+10|161.1|b) Phê duyệt thiết kế kỹ thuật - dự toán, phương án nhiệm vụ theo quy định
+10|177.7|của pháp luật sau khi có ý kiến thẩm định bằng văn bản về chuyên môn kỹ thuật
+10|194.1|của cơ quan có chức năng quản lý đất đai cấp tỉnh và thẩm định dự toán kinh phí
+10|210.7|theo quy định;
+10|237.2|c) Tổ chức thực hiện thiết kế kỹ thuật - dự toán, phương án nhiệm vụ sau
+10|253.6|khi được phê duyệt và giao nộp, lưu trữ, sử dụng, khai thác sản phẩm đo đạc lập
+10|270.2|bản đồ địa chính theo đúng quy định.
+10|295.8|9. Đơn vị đo đạc; đơn vị giám sát, kiểm tra, thẩm định và nghiệm thu công
+10|311.2|trình, sản phẩm đo đạc lập bản đồ địa chính chịu trách nhiệm đối với chất lượng,
+10|326.7|khối lượng sản phẩm do đơn vị thực hiện và ký xác nhận.
+10|352.3|10. Người sử dụng đất, người sử dụng đất liền kề, người quản lý đất, người
+10|367.8|quản lý đất liền kề, người dẫn đạc có trách nhiệm phối hợp với đơn vị đo đạc,
+10|383.2|cung cấp hồ sơ về thửa đất; chỉ dẫn, xác định ranh giới, mốc giới thửa đất tại
+10|398.7|thực địa; ký xác nhận ranh giới, mốc giới, thông tin thửa đất và chịu trách nhiệm
+10|414.2|với việc chỉ dẫn, ký xác nhận của mình.
+10|438.7|119.
+10|470.7|Mục 2
+10|486.2|ĐIỀU TRA, ĐÁNH GIÁ ĐẤT ĐAI VÀ BẢO VỆ,
+10|501.8|CẢI TẠO, PHỤC HỒI ĐẤT
+10|542.7|Điều 10. Tổ chức thực hiện điều tra, đánh giá đất đai
+10|568.3|1. Xây dựng và phê duyệt nhiệm vụ điều tra, đánh giá đất đai
+10|593.7|a) Thu thập và xử lý thông tin, tài liệu phục vụ xây dựng nhiệm vụ điều tra,
+10|609.2|đánh giá đất đai;
+10|634.8|b) Xác định mục tiêu, nội dung, khối lượng điều tra, đánh giá đất đai;
+10|660.4|c) Xây dựng dự toán kinh phí theo nội dung khối lượng công việc;
+10|685.8|d) Trình cấp có thẩm quyền phê duyệt nhiệm vụ điều tra, đánh giá đất đai.
+10|711.4|2. Lựa chọn tổ chức tư vấn thực hiện, tổ chức tư vấn kiểm tra, giám sát.
+10|771.5|9 Khoản này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+10|783.8|Nghị định 151/2025/NĐ-CP.
+11|74.2|3. Thực hiện nhiệm vụ điều tra, đánh giá đất đai
+11|99.8|a) Thu thập thông tin, tài liệu, số liệu, bản đồ;
+11|125.2|b) Tổ chức điều tra thực địa và lấy mẫu;
+11|150.8|c) Tổng hợp, xử lý thông tin, tài liệu.
+11|176.2|4. Xây dựng bộ số liệu, bản đồ, báo cáo kết quả điều tra, đánh giá đất đai
+11|201.8|a) Xây dựng báo cáo kết quả điều tra, đánh giá chất lượng đất, tiềm năng
+11|217.3|đất đai, thoái hóa đất, ô nhiễm đất;
+11|242.7|b) Xây dựng bộ số liệu kết quả điều tra, đánh giá chất lượng đất, tiềm năng
+11|258.2|đất đai, thoái hóa đất, ô nhiễm đất;
+11|281.7|c) Xây dựng bản đồ kết quả điều tra, đánh giá đất đai, bao gồm: bộ bản đồ
+11|297.2|kết quả điều tra, đánh giá chất lượng đất, tiềm năng đất đai, thoái hóa đất, ô
+11|312.8|nhiễm đất cả nước, các vùng kinh tế - xã hội trên nền bản đồ hiện trạng sử dụng
+11|328.3|đất cùng kỳ theo tỷ lệ bản đồ 1/1.000.000 - 1/250.000; bộ bản đồ sản phẩm kết
+11|343.8|quả điều tra, đánh giá chất lượng đất, tiềm năng đất đai, thoái hóa đất, ô nhiễm
+11|359.2|đất cấp tỉnh trên nền bản đồ hiện trạng sử dụng đất cùng kỳ theo tỷ lệ bản đồ
+11|374.7|1/100.000 - 1/25.000;
+11|398.2|d) Hoàn thiện dữ liệu điều tra, đánh giá đất đai và cập nhật vào cơ sở dữ
+11|413.7|liệu quốc gia về đất đai.
+11|437.2|5. Lấy ý kiến kết quả điều tra, đánh giá đất đai
+11|460.8|a) Nhiệm vụ điều tra, đánh giá đất đai cả nước, các vùng kinh tế - xã hội:
+11|476.3|Cơ quan được giao nhiệm vụ lấy ý kiến của cơ quan có liên quan về kết quả điều
+11|491.7|tra, đánh giá đất đai;
+11|515.3|b) Nhiệm vụ điều tra, đánh giá đất đai cấp tỉnh: Cơ quan có chức năng quản
+11|530.7|lý đất đai cấp tỉnh lập hồ sơ gửi lấy ý kiến góp ý của Bộ Nông nghiệp và Môi
+11|545.1|trường10 về kết quả điều tra, đánh giá đất đai;
+11|569.7|c) Hồ sơ lấy ý kiến theo quy định tại khoản 1 Điều 14 của Nghị định này.
+11|593.3|Điều 11. Trình tự, thủ tục thẩm định, phê duyệt và công bố kết quả
+11|608.7|điều tra, đánh giá đất đai
+11|632.3|1. Trình tự, thủ tục thẩm định, phê duyệt và công bố kết quả điều tra, đánh
+11|647.8|giá đất đai cả nước, các vùng kinh tế - xã hội
+11|671.3|a) Cơ quan được giao nhiệm vụ thực hiện điều tra, đánh giá đất đai cả
+11|760.1|10 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+11|772.3|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+11|783.8|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+12|73.1|nước, các vùng kinh tế - xã hội trình Bộ Nông nghiệp và Môi trường11 thẩm định
+12|89.7|kết quả điều tra, đánh giá đất đai cả nước, các vùng kinh tế - xã hội; hồ sơ trình
+12|105.2|thẩm định theo quy định tại khoản 2 Điều 14 của Nghị định này;
+12|127.6|b) Bộ Nông nghiệp và Môi trường12 tổ chức thẩm định kết quả điều tra,
+12|144.2|đánh giá đất đai cả nước, các vùng kinh tế - xã hội;
+12|166.6|c) Cơ quan được giao nhiệm vụ trình Bộ Nông nghiệp và Môi trường13 phê
+12|183.2|duyệt kết quả điều tra, đánh giá đất đai cả nước, các vùng kinh tế - xã hội; hồ sơ
+12|198.8|trình phê duyệt theo quy định tại khoản 3 Điều 14 của Nghị định này;
+12|221.2|d) Bộ Nông nghiệp và Môi trường14 phê duyệt và công bố kết quả điều tra,
+12|237.8|đánh giá đất đai cả nước, các vùng kinh tế - xã hội; hồ sơ công bố theo quy định
+12|253.3|tại khoản 4 Điều 14 của Nghị định này.
+12|276.8|2. Trình tự, thủ tục thẩm định, phê duyệt và công bố kết quả điều tra, đánh
+12|292.3|giá đất đai cấp tỉnh
+12|316.2|a) Cơ quan có chức năng quản lý đất đai cấp tỉnh trình Chủ tịch Ủy ban
+12|331.2|nhân dân cấp tỉnh15 thẩm định kết quả điều tra, đánh giá đất đai cấp tỉnh; hồ sơ
+12|348.2|trình thẩm định theo quy định tại khoản 2 Điều 14 của Nghị định này;
+12|370.6|b) Chủ tịch Ủy ban nhân dân cấp tỉnh16 tổ chức thẩm định kết quả điều tra,
+12|387.2|đánh giá đất đai cấp tỉnh;
+12|410.7|c) Cơ quan có chức năng quản lý đất đai cấp tỉnh trình Chủ tịch Ủy ban
+12|425.1|nhân dân cấp tỉnh17 phê duyệt kết quả điều tra, đánh giá đất đai cấp tỉnh; hồ sơ
+12|484.1|11 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+12|496.4|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+12|507.8|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+12|518.5|12 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+12|530.8|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+12|542.3|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+12|553.1|13 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+12|565.3|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+12|576.8|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+12|587.5|14 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+12|599.8|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+12|611.3|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+12|622.1|15 Thẩm quyền của Ủy ban nhân dân cấp tỉnh theo quy định của Nghị định số 101/2024/NĐ-CP ngày 29
+12|634.3|tháng 7 năm 2024 của Chính phủ quy định về điều tra cơ bản đất đai; đăng ký, cấp giấy chứng nhận quyền sử
+12|645.8|dụng đất, quyền sở hữu tài sản gắn liền với đất và hệ thống thông tin đất đai do Chủ tịch Ủy ban nhân dân cấp
+12|657.3|tỉnh thực hiện (theo quy định tại khoản 3 Điều 9 Nghị định số 151/2025/NĐ-CP, có hiệu lực từ ngày 01 tháng 7
+12|668.9|năm 2025).
+12|679.6|16 Thẩm quyền của Ủy ban nhân dân cấp tỉnh theo quy định của Nghị định số 101/2024/NĐ-CP ngày 29
+12|691.9|tháng 7 năm 2024 của Chính phủ quy định về điều tra cơ bản đất đai; đăng ký, cấp giấy chứng nhận quyền sử
+12|703.3|dụng đất, quyền sở hữu tài sản gắn liền với đất và hệ thống thông tin đất đai do Chủ tịch Ủy ban nhân dân cấp
+12|714.8|tỉnh thực hiện (theo quy định tại khoản 3 Điều 9 Nghị định số 151/2025/NĐ-CP, có hiệu lực từ ngày 01 tháng 7
+12|726.3|năm 2025).
+12|737.1|17 Thẩm quyền của Ủy ban nhân dân cấp tỉnh theo quy định của Nghị định số 101/2024/NĐ-CP ngày 29
+12|749.4|tháng 7 năm 2024 của Chính phủ quy định về điều tra cơ bản đất đai; đăng ký, cấp giấy chứng nhận quyền sử
+12|760.9|dụng đất, quyền sở hữu tài sản gắn liền với đất và hệ thống thông tin đất đai do Chủ tịch Ủy ban nhân dân cấp
+12|772.3|tỉnh thực hiện (theo quy định tại khoản 3 Điều 9 Nghị định số 151/2025/NĐ-CP, có hiệu lực từ ngày 01 tháng 7
+12|783.8|năm 2025).
+13|74.2|trình phê duyệt theo quy định tại khoản 3 Điều 14 của Nghị định này;
+13|96.6|d) Chủ tịch Ủy ban nhân dân cấp tỉnh18 phê duyệt và công bố kết quả điều
+13|113.2|tra, đánh giá đất đai cấp tỉnh; hồ sơ công bố theo quy định tại khoản 4 Điều 14
+13|128.7|của Nghị định này.
+13|152.2|Điều 12. Tổ chức thực hiện bảo vệ, cải tạo, phục hồi đất
+13|175.7|1. Xây dựng và phê duyệt nhiệm vụ bảo vệ, cải tạo, phục hồi đất
+13|199.3|a) Thu thập và xử lý thông tin, tài liệu phục vụ xây dựng nhiệm vụ bảo vệ,
+13|214.7|cải tạo, phục hồi đất;
+13|238.3|b) Xác định mục tiêu, nội dung, khối lượng của việc bảo vệ, cải tạo, phục
+13|253.7|hồi đất;
+13|277.3|c) Xây dựng dự toán kinh phí theo nội dung khối lượng công việc;
+13|300.8|d) Trình cấp có thẩm quyền phê duyệt nhiệm vụ bảo vệ, cải tạo, phục hồi đất.
+13|324.3|2. Lựa chọn tổ chức thực hiện, tổ chức tư vấn kiểm tra, giám sát.
+13|347.7|3. Thực hiện các phương án bảo vệ, cải tạo, phục hồi đất theo nhiệm vụ đã
+13|363.2|được phê duyệt.
+13|386.7|4. Lập báo cáo và xây dựng bản đồ kết quả bảo vệ, cải tạo, phục hồi đất.
+13|410.2|5. Hoàn thiện dữ liệu bảo vệ, cải tạo, phục hồi đất và cập nhật vào cơ sở dữ
+13|425.7|liệu quốc gia về đất đai.
+13|449.2|Điều 13. Trình tự, thủ tục thẩm định, phê duyệt và công bố kết quả
+13|464.7|bảo vệ, cải tạo, phục hồi đất
+13|488.3|1. Trình tự, thủ tục thẩm định, phê duyệt và công bố kết quả bảo vệ, cải tạo,
+13|503.7|phục hồi đất đối với các khu vực đất bị thoái hóa nặng liên vùng, liên tỉnh.
+13|526.2|a) Cơ quan được giao nhiệm vụ trình Bộ Nông nghiệp và Môi trường19
+13|542.7|thẩm định kết quả bảo vệ, cải tạo, phục hồi đất đối với các khu vực đất bị thoái
+13|558.2|hóa nặng liên vùng, liên tỉnh; hồ sơ trình thẩm định theo quy định tại khoản 1
+13|573.8|Điều 16 của Nghị định này;
+13|596.3|b) Bộ Nông nghiệp và Môi trường20 tổ chức thẩm định kết quả bảo vệ, cải
+13|656.6|18 Thẩm quyền của Ủy ban nhân dân cấp tỉnh theo quy định của Nghị định số 101/2024/NĐ-CP ngày 29
+13|668.9|tháng 7 năm 2024 của Chính phủ quy định về điều tra cơ bản đất đai; đăng ký, cấp giấy chứng nhận quyền sử
+13|680.4|dụng đất, quyền sở hữu tài sản gắn liền với đất và hệ thống thông tin đất đai do Chủ tịch Ủy ban nhân dân cấp
+13|691.9|tỉnh thực hiện (theo quy định tại khoản 3 Điều 9 Nghị định số 151/2025/NĐ-CP, có hiệu lực từ ngày 01 tháng 7
+13|703.3|năm 2025).
+13|725.6|19 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+13|737.8|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+13|749.4|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+13|760.1|20 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+13|772.3|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+13|783.8|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+14|74.2|tạo, phục hồi đất đối với các khu vực đất bị thoái hóa nặng liên vùng, liên tỉnh;
+14|97.7|c) Sau khi hoàn thiện hồ sơ kết quả bảo vệ, cải tạo, phục hồi đất đối với các
+14|113.2|khu vực đất bị thoái hóa nặng liên vùng, liên tỉnh, cơ quan được giao nhiệm vụ
+14|127.6|trình Bộ Nông nghiệp và Môi trường21 phê duyệt; hồ sơ trình phê duyệt theo quy
+14|144.2|định tại khoản 2 Điều 16 của Nghị định này;
+14|169.4|d) Bộ Nông nghiệp và Môi trường22 phê duyệt và công bố kết quả bảo vệ,
+14|186.5|cải tạo, phục hồi đất đối với các khu vực đất bị thoái hóa nặng liên vùng, liên
+14|202.6|tỉnh; hồ sơ công bố theo quy định tại khoản 3 Điều 16 của Nghị định này.
+14|228.7|2. Trình tự, thủ tục thẩm định, phê duyệt kết quả bảo vệ, cải tạo, phục hồi
+14|244.9|đất đối với khu vực đất bị ô nhiễm đặc biệt nghiêm trọng thực hiện theo quy
+14|260.9|định của pháp luật môi trường.
+14|287.0|3. Trình tự, thủ tục thẩm định, phê duyệt và công bố kết quả bảo vệ, cải tạo,
+14|303.2|phục hồi đất cấp tỉnh.
+14|329.2|a) Cơ quan có chức năng quản lý đất đai cấp tỉnh trình Chủ tịch Ủy ban
+14|344.2|nhân dân cấp tỉnh23 thẩm định kết quả bảo vệ, cải tạo, phục hồi đất cấp tỉnh; hồ
+14|361.4|sơ trình thẩm định theo quy định tại khoản 1 Điều 16 của Nghị định này;
+14|386.5|b) Chủ tịch Ủy ban nhân dân cấp tỉnh24 tổ chức thẩm định kết quả bảo vệ,
+14|403.6|cải tạo, phục hồi đất cấp tỉnh;
+14|429.7|c) Sau khi hoàn thiện hồ sơ kết quả bảo vệ, cải tạo, phục hồi đất cấp tỉnh,
+14|445.9|cơ quan có chức năng quản lý đất đai cấp tỉnh trình Chủ tịch Ủy ban nhân dân
+14|460.9|cấp tỉnh25 phê duyệt; hồ sơ trình phê duyệt theo quy định tại khoản 2 Điều 16
+14|478.1|của Nghị định này;
+14|553.1|21 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+14|565.3|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+14|576.8|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+14|587.5|22 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+14|599.8|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+14|611.3|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+14|622.1|23 Thẩm quyền của Ủy ban nhân dân cấp tỉnh theo quy định của Nghị định số 101/2024/NĐ-CP ngày 29
+14|634.3|tháng 7 năm 2024 của Chính phủ quy định về điều tra cơ bản đất đai; đăng ký, cấp giấy chứng nhận quyền sử
+14|645.8|dụng đất, quyền sở hữu tài sản gắn liền với đất và hệ thống thông tin đất đai do Chủ tịch Ủy ban nhân dân cấp
+14|657.3|tỉnh thực hiện (theo quy định tại khoản 3 Điều 9 Nghị định số 151/2025/NĐ-CP, có hiệu lực từ ngày 01 tháng 7
+14|668.9|năm 2025).
+14|679.6|24 Thẩm quyền của Ủy ban nhân dân cấp tỉnh theo quy định của Nghị định số 101/2024/NĐ-CP ngày 29
+14|691.9|tháng 7 năm 2024 của Chính phủ quy định về điều tra cơ bản đất đai; đăng ký, cấp giấy chứng nhận quyền sử
+14|703.3|dụng đất, quyền sở hữu tài sản gắn liền với đất và hệ thống thông tin đất đai do Chủ tịch Ủy ban nhân dân cấp
+14|714.8|tỉnh thực hiện (theo quy định tại khoản 3 Điều 9 Nghị định số 151/2025/NĐ-CP, có hiệu lực từ ngày 01 tháng 7
+14|726.3|năm 2025).
+14|737.1|25 Thẩm quyền của Ủy ban nhân dân cấp tỉnh theo quy định của Nghị định số 101/2024/NĐ-CP ngày 29
+14|749.4|tháng 7 năm 2024 của Chính phủ quy định về điều tra cơ bản đất đai; đăng ký, cấp giấy chứng nhận quyền sử
+14|760.9|dụng đất, quyền sở hữu tài sản gắn liền với đất và hệ thống thông tin đất đai do Chủ tịch Ủy ban nhân dân cấp
+14|772.3|tỉnh thực hiện (theo quy định tại khoản 3 Điều 9 Nghị định số 151/2025/NĐ-CP, có hiệu lực từ ngày 01 tháng 7
+14|783.8|năm 2025).
+15|73.8|d) Chủ tịch Ủy ban nhân dân cấp tỉnh26 phê duyệt và công bố kết quả bảo
+15|91.9|vệ, cải tạo, phục hồi đất cấp tỉnh; hồ sơ công bố theo quy định tại khoản 3 Điều
+15|108.8|16 của Nghị định này.
+15|135.7|Điều 14. Hồ sơ lấy ý kiến, trình thẩm định, phê duyệt, công bố và lưu
+15|152.6|trữ kết quả điều tra, đánh giá đất đai
+15|179.5|1. Hồ sơ lấy ý kiến
+15|206.3|a) Văn bản đề nghị góp ý;
+15|233.2|b) Báo cáo tổng hợp và bản đồ kết quả điều tra, đánh giá đất đai;
+15|260.1|c) Dữ liệu kết quả điều tra, đánh giá đất đai.
+15|287.1|2. Hồ sơ trình thẩm định kết quả điều tra, đánh giá đất đai
+15|314.0|a) Tờ trình trình thẩm định kết quả điều tra, đánh giá đất đai;
+15|339.4|b) Báo cáo tổng hợp kết quả điều tra, đánh giá đất đai;
+15|364.4|c) Bản đồ kết quả điều tra, đánh giá đất đai;
+15|389.5|d) Dữ liệu kết quả điều tra, đánh giá đất đai;
+15|414.4|đ) Báo cáo tiếp thu, giải trình ý kiến góp ý kết quả điều tra, đánh giá đất đai.
+15|439.0|3. Hồ sơ trình phê duyệt
+15|463.5|a) Tờ trình trình phê duyệt kết quả điều tra, đánh giá đất đai;
+15|488.1|b) Báo cáo tổng hợp kết quả điều tra, đánh giá đất đai;
+15|512.6|c) Bản đồ kết quả điều tra, đánh giá đất đai;
+15|537.1|d) Dữ liệu kết quả điều tra, đánh giá đất đai;
+15|561.6|đ) Báo cáo tiếp thu, giải trình ý kiến thẩm định kết quả điều tra, đánh giá
+15|578.1|đất đai.
+15|602.6|4. Hồ sơ công bố kết quả điều tra, đánh giá đất đai
+15|627.1|a) Quyết định phê duyệt kết quả điều tra, đánh giá đất đai;
+15|651.6|b) Báo cáo tổng hợp kết quả điều tra, đánh giá đất đai;
+15|676.1|c) Bản đồ kết quả điều tra, đánh giá đất đai.
+15|725.6|26 Thẩm quyền của Ủy ban nhân dân cấp tỉnh theo quy định của Nghị định số 101/2024/NĐ-CP ngày 29
+15|737.8|tháng 7 năm 2024 của Chính phủ quy định về điều tra cơ bản đất đai; đăng ký, cấp giấy chứng nhận quyền sử
+15|749.4|dụng đất, quyền sở hữu tài sản gắn liền với đất và hệ thống thông tin đất đai do Chủ tịch Ủy ban nhân dân cấp
+15|760.9|tỉnh thực hiện (theo quy định tại khoản 3 Điều 9 Nghị định số 151/2025/NĐ-CP, có hiệu lực từ ngày 01 tháng 7
+15|772.3|năm 2025).
+16|75.0|5. Hồ sơ lưu trữ kết quả điều tra, đánh giá đất đai
+16|99.7|a) Hồ sơ lưu trữ kết quả điều tra, đánh giá đất đai của cả nước, các vùng
+16|116.1|kinh tế - xã hội quy định tại điểm d khoản 3 và khoản 4 Điều này được lưu trữ
+16|131.6|01 bộ tại Bộ Nông nghiệp và Môi trường27;
+16|157.1|b) Hồ sơ lưu trữ kết quả điều tra, đánh giá đất đai cấp tỉnh quy định tại
+16|173.6|điểm d khoản 3 và khoản 4 Điều này được lưu trữ 01 bộ tại Bộ Nông nghiệp và
+16|189.0|Môi trường28, 01 bộ tại Ủy ban nhân dân cấp tỉnh, 01 bộ tại cơ quan có chức
+16|206.6|năng quản lý đất đai cấp tỉnh.
+16|231.1|Điều 15. Nội dung góp ý kiến, thẩm định kết quả điều tra, đánh giá đất
+16|247.6|đai; bảo vệ, cải tạo, phục hồi đất
+16|272.1|1. Nội dung góp ý kiến, thẩm định kết quả điều tra, đánh giá đất đai.
+16|296.6|a) Mức độ đầy đủ của tài liệu, số liệu và tính pháp lý của hồ sơ điều tra,
+16|313.2|đánh giá đất đai quy định tại khoản 1, 2 Điều 14 của Nghị định này;
+16|337.6|b) Tính chính xác, thống nhất giữa báo cáo, hệ thống bản đồ, dữ liệu điều
+16|354.2|tra, đánh giá đất đai và thành phần hồ sơ quy định tại khoản 1, 2 Điều 14 của
+16|370.6|Nghị định này.
+16|395.1|2. Nội dung góp ý kiến, thẩm định kết quả bảo vệ, cải tạo, phục hồi đất.
+16|419.6|a) Mức độ đầy đủ của tài liệu, số liệu và tính pháp lý của hồ sơ bảo vệ, cải
+16|436.2|tạo, phục hồi đất quy định tại khoản 1 Điều 16 của Nghị định này;
+16|460.7|b) Tính chính xác, thống nhất giữa báo cáo, hệ thống bản đồ, dữ liệu bảo
+16|477.2|vệ, cải tạo, phục hồi đất và thành phần hồ sơ quy định tại khoản 1 Điều 16 của
+16|493.7|Nghị định này.
+16|519.7|Điều 16. Quy định về hồ sơ trình thẩm định, phê duyệt, công bố và lưu
+16|538.2|trữ kết quả bảo vệ, cải tạo, phục hồi đất
+16|564.7|1. Hồ sơ trình thẩm định kết quả bảo vệ, cải tạo, phục hồi đất:
+16|591.2|a) Tờ trình trình thẩm định kết quả bảo vệ, cải tạo, phục hồi đất;
+16|617.7|b) Báo cáo tổng hợp kết quả bảo vệ, cải tạo, phục hồi đất;
+16|644.2|c) Bản đồ kết quả bảo vệ, cải tạo, phục hồi đất;
+16|714.1|27 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+16|726.3|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+16|737.8|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+16|748.6|28 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+16|760.9|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+16|772.3|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+17|76.6|d) Dữ liệu kết quả bảo vệ, cải tạo, phục hồi đất;
+17|103.1|đ) Báo cáo tiếp thu, giải trình ý kiến góp ý kết quả bảo vệ, cải tạo, phục hồi
+17|121.6|đất.
+17|148.1|2. Hồ sơ trình phê duyệt:
+17|174.7|a) Tờ trình trình phê duyệt kết quả bảo vệ, cải tạo, phục hồi đất;
+17|201.2|b) Báo cáo tổng hợp kết quả bảo vệ, cải tạo, phục hồi đất;
+17|227.7|c) Bản đồ kết quả bảo vệ, cải tạo, phục hồi đất;
+17|254.1|d) Dữ liệu kết quả bảo vệ, cải tạo, phục hồi đất;
+17|280.6|đ) Báo cáo tiếp thu, giải trình ý kiến thẩm định kết quả bảo vệ, cải tạo,
+17|299.1|phục hồi đất.
+17|325.6|3. Hồ sơ công bố kết quả bảo vệ, cải tạo, phục hồi đất:
+17|352.2|a) Quyết định phê duyệt kết quả bảo vệ, cải tạo, phục hồi đất;
+17|378.7|b) Báo cáo tổng hợp kết quả bảo vệ, cải tạo, phục hồi đất;
+17|405.2|c) Bản đồ kết quả bảo vệ, cải tạo, phục hồi đất.
+17|431.7|4. Hồ sơ lưu trữ kết quả bảo vệ, cải tạo, phục hồi đất:
+17|458.1|a) Hồ sơ lưu trữ kết quả bảo vệ, cải tạo, phục hồi đất của các khu vực thoái
+17|476.6|hóa nặng liên vùng, liên tỉnh; các khu vực ô nhiễm đặc biệt nghiêm trọng quy
+17|495.2|định tại điểm d khoản 2 và khoản 3 Điều này được được lưu trữ 02 bộ tại Bộ
+17|512.6|Nông nghiệp và Môi trường29;
+17|539.1|b) Hồ sơ lưu trữ kết quả bảo vệ, cải tạo, phục hồi đất cấp tỉnh quy định tại
+17|557.6|điểm d khoản 2 và khoản 3 Điều này được lưu trữ 02 bộ tại Bộ Nông nghiệp và
+17|575.1|Môi trường30, 01 bộ tại Ủy ban nhân dân cấp tỉnh, 01 bộ tại cơ quan có chức năng
+17|594.7|quản lý đất đai cấp tỉnh.
+17|618.7|Điều 17. 31Điều kiện về năng lực của tổ chức dịch vụ tư vấn điều tra,
+17|637.8|đánh giá đất đai
+17|702.5|29 Cụm từ “được lưu trữ 01 bộ tại Bộ Tài nguyên và Môi trường, 01 bộ tại Bộ Nông nghiệp và Phát triển
+17|714.8|nông thôn” được thay thế bằng cụm từ “được lưu trữ 02 bộ tại Bộ Nông nghiệp và Môi trường” theo quy định tại
+17|726.3|điểm a khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu lực từ ngày 15 tháng 8 năm 2025.
+17|737.1|30 Cụm từ “được lưu trữ 01 bộ tại Bộ Tài nguyên và Môi trường, 01 bộ tại Bộ Nông nghiệp và Phát triển
+17|749.4|nông thôn” được thay thế bằng cụm từ “được lưu trữ 02 bộ tại Bộ Nông nghiệp và Môi trường” theo quy định tại
+17|760.9|điểm a khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu lực từ ngày 15 tháng 8 năm 2025.
+17|771.5|31 Điều này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 3 Nghị định số 226/2025/NĐ-CP, có
+17|783.8|hiệu lực từ ngày 15 tháng 8 năm 2025.
+18|74.9|1. Tổ chức dịch vụ tư vấn được thực hiện điều tra, đánh giá đất đai khi có
+18|91.0|một trong các điều kiện sau đây:
+18|119.1|a) Đơn vị sự nghiệp công lập có chức năng, nhiệm vụ thực hiện các hoạt động
+18|135.3|dịch vụ tư vấn điều tra, đánh giá đất đai; có ít nhất 01 chuyên gia tư vấn đáp ứng
+18|151.4|điều kiện quy định tại điểm a hoặc điểm b khoản 2 Điều này và ít nhất 01 chuyên
+18|167.5|gia tư vấn đáp ứng điều kiện quy định tại điểm c hoặc điểm d khoản 2 Điều này;
+18|183.5|được thuê phòng phân tích, thử nghiệm đủ điều kiện quy định tại khoản 3 Điều
+18|199.6|này;
+18|227.7|b) Doanh nghiệp có đăng ký kinh doanh dịch vụ tư vấn điều tra, đánh giá
+18|244.3|đất đai; có ít nhất 01 chuyên gia tư vấn đáp ứng điều kiện quy định tại điểm a
+18|260.8|hoặc điểm b khoản 2 Điều này và ít nhất 01 chuyên gia tư vấn đáp ứng điều kiện
+18|277.5|quy định tại điểm c hoặc điểm d khoản 2 Điều này; được thuê phòng phân tích,
+18|294.1|thử nghiệm đủ điều kiện quy định tại khoản 3 Điều này.
+18|322.6|2. Chuyên gia tư vấn chủ trì thực hiện điều tra, đánh giá đất đai cấp tỉnh
+18|339.2|phải có bằng đại học và có từ 24 tháng kinh nghiệm trở lên thuộc một trong các
+18|355.8|chuyên ngành về khoa học đất, nông hóa thổ nhưỡng, môi trường, quản lý đất
+18|372.3|đai và các chuyên ngành khác liên quan đến điều tra, đánh giá đất đai và đồng
+18|388.9|thời đáp ứng một trong các điều kiện sau đây:
+18|417.4|a) Đã chủ trì thực hiện ít nhất 01 dự án, nhiệm vụ thuộc một trong các hoạt
+18|434.0|động điều tra, đánh giá đất đai cả nước, các vùng kinh tế - xã hội;
+18|462.6|b) Đã chủ trì thực hiện ít nhất 01 dự án, nhiệm vụ thuộc một trong các hoạt
+18|479.1|động điều tra, đánh giá đất đai cấp tỉnh;
+18|507.7|c) Đã trực tiếp tham gia thực hiện ít nhất 01 dự án, nhiệm vụ thuộc một trong
+18|524.3|các hoạt động điều tra, đánh giá đất đai cả nước, các vùng kinh tế - xã hội;
+18|552.8|d) Đã trực tiếp tham gia thực hiện ít nhất 01 dự án, nhiệm vụ thuộc một
+18|569.4|trong các hoạt động điều tra, đánh giá đất đai cấp tỉnh.
+18|598.1|3. Đơn vị thực hiện phân tích mẫu đất, mẫu nước có phòng phân tích được
+18|614.6|cơ quan có thẩm quyền cấp phép hoạt động phân tích, thử nghiệm mẫu đất, mẫu
+18|631.2|nước (không bao gồm hoạt động lấy mẫu) theo quy định của pháp luật.
+18|656.1|4. Việc lựa chọn tổ chức tư vấn điều tra, đánh giá đất đai thực hiện theo
+18|674.1|quy định pháp luật về giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản
+18|692.1|phẩm dịch vụ công sử dụng từ nguồn vốn sự nghiệp bảo vệ môi trường và các
+18|710.1|nguồn vốn khác theo quy định của pháp luật.
+19|74.9|Chương III
+19|91.0|ĐĂNG KÝ ĐẤT ĐAI, TÀI SẢN GẮN LIỀN VỚI ĐẤT,
+19|107.1|CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT,
+19|123.3|QUYỀN SỞ HỮU TÀI SẢN GẮN LIỀN VỚI ĐẤT
+19|152.0|Mục 1
+19|168.1|QUY ĐỊNH CHI TIẾT VIỆC ĐĂNG KÝ ĐẤT ĐAI,
+19|184.1|TÀI SẢN GẮN LIỀN VỚI ĐẤT
+19|215.5|Điều 18. Một số quy định cụ thể về đăng ký đất đai, tài sản gắn liền với
+19|232.5|đất
+19|259.5|1. Nội dung đăng ký đất đai, tài sản gắn liền với đất lần đầu gồm:
+19|286.5|a) Thông tin về người sử dụng đất, chủ sở hữu tài sản gắn liền với đất,
+19|303.4|người được giao đất để quản lý gồm tên, giấy tờ nhân thân, pháp nhân, địa chỉ
+19|320.5|của người sử dụng đất, chủ sở hữu tài sản gắn liền với đất, người được giao đất
+19|337.5|để quản lý;
+19|364.5|b) Thông tin về thửa đất gồm số hiệu thửa đất (gồm số thửa đất, số tờ bản
+19|380.4|đồ)32, địa chỉ, diện tích, loại đất, hình thức sử dụng đất, nguồn gốc sử dụng đất
+19|398.5|và các thông tin khác về thửa đất; thông tin về tài sản gắn liền với đất gồm loại
+19|415.5|tài sản, địa chỉ, diện tích xây dựng, diện tích sàn, diện tích sử dụng, hình thức sở
+19|432.4|hữu, thời hạn sở hữu và các thông tin khác về tài sản gắn liền với đất;
+19|459.5|c) Yêu cầu về đăng ký quyền sử dụng đất, tài sản gắn liền với đất hoặc
+19|476.5|quyền quản lý đất hoặc cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu
+19|493.5|tài sản gắn liền với đất đối với thửa đất, tài sản gắn liền với đất;
+19|520.5|d) Các yêu cầu khác của người sử dụng đất, chủ sở hữu tài sản gắn liền với
+19|537.5|đất, người được giao đất để quản lý phù hợp với quy định của pháp luật về đất
+19|554.5|đai (nếu có).
+19|581.5|2. Nội dung đăng ký biến động đất đai, tài sản gắn liền với đất gồm:
+19|608.5|a) Thông tin về người sử dụng đất, chủ sở hữu tài sản gắn liền với đất,
+19|625.5|người được giao đất để quản lý gồm tên, giấy tờ nhân thân, pháp nhân, địa chỉ
+19|642.5|của người sử dụng đất, chủ sở hữu tài sản gắn liền với đất, người được giao đất
+19|659.5|để quản lý;
+19|686.5|b) Thông tin về thửa đất gồm số hiệu thửa đất (gồm số thửa đất, số tờ bản
+19|760.1|32 Cụm từ “số thửa đất, số tờ bản đồ” được thay thế bằng cụm từ “số hiệu thửa đất (gồm số thửa đất, số
+19|772.3|tờ bản đồ)” theo quy định tại điểm a khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu lực từ ngày 15 tháng 8
+19|783.8|năm 2025.
+20|74.4|đồ)33, địa chỉ, diện tích, loại đất, hình thức sử dụng đất, nguồn gốc sử dụng đất
+20|92.5|và các thông tin khác về thửa đất; thông tin về tài sản gắn liền với đất gồm loại
+20|109.5|tài sản, địa chỉ, diện tích xây dựng, diện tích sàn, diện tích sử dụng, hình thức sở
+20|126.5|hữu, thời hạn sở hữu và các thông tin khác về tài sản gắn liền với đất;
+20|151.0|c) Thông tin về nội dung biến động quy định tại khoản 1 Điều 133 của Luật
+20|167.1|Đất đai và lý do biến động;
+20|191.2|d) Các yêu cầu khác của người sử dụng đất, chủ sở hữu tài sản gắn liền với
+20|207.3|đất phù hợp với quy định của pháp luật về đất đai (nếu có).
+20|231.4|3. Hình thức đăng ký đất đai, tài sản gắn liền với đất.
+20|255.4|Người sử dụng đất, chủ sở hữu tài sản gắn liền với đất, người được giao đất
+20|271.5|để quản lý thực hiện việc đăng ký đất đai, tài sản gắn liền với đất theo hình thức
+20|287.7|đăng ký trên giấy hoặc bằng phương tiện điện tử.
+20|311.7|Trường hợp đăng ký theo hình thức trên giấy thì thực hiện theo quy định tại
+20|327.8|nội dung B và nội dung C Phần V Phụ lục I ban hành kèm theo Nghị định số
+20|342.9|151/2025/NĐ-CP34.
+20|368.1|Trường hợp đăng ký bằng phương tiện điện tử thì thực hiện theo quy định
+20|384.2|tại các Mục XVII, XVIII nội dung C Phần V Phụ lục I ban hành kèm theo Nghị
+20|399.2|định số 151/2025/NĐ-CP và Điều 50 Nghị định này35.
+20|424.4|4. Người sử dụng đất, chủ sở hữu tài sản gắn liền với đất, người được giao
+20|440.5|đất để quản lý, người nhận chuyển quyền sử dụng đất, quyền sở hữu tài sản gắn
+20|456.6|liền với đất theo quy định của pháp luật trực tiếp thực hiện việc đăng ký đất đai,
+20|472.7|tài sản gắn liền với đất hoặc thực hiện việc đăng ký thông qua người đại diện
+20|488.7|theo quy định của pháp luật (sau đây gọi chung là người yêu cầu đăng ký).
+20|512.9|5. Trường hợp cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài
+20|528.9|sản gắn liền với đất cho tổ chức đang sử dụng đất quy định tại khoản 1 và khoản
+20|545.0|2 Điều 142 của Luật Đất đai mà quyền sử dụng đất, tài sản gắn liền với đất là tài
+20|561.2|sản công theo quy định của pháp luật về quản lý, sử dụng tài sản công thì thực
+20|577.3|hiện việc cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền
+20|593.4|với đất theo quy định của pháp luật đất đai mà không chờ đến khi sắp xếp lại, xử lý
+20|609.5|xong tài sản công.
+20|633.6|6. Trường hợp người yêu cầu đăng ký có nhu cầu thực hiện đồng thời nhiều
+20|691.1|33 Cụm từ “số thửa đất, số tờ bản đồ” được thay thế bằng cụm từ “số hiệu thửa đất (gồm số thửa đất, số
+20|703.3|tờ bản đồ)” theo quy định tại điểm a khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu lực từ ngày 15 tháng 8
+20|714.8|năm 2025.
+20|725.6|34 Cụm từ “Mục 3 và Mục 4 Chương III của Nghị định này” được thay thế bằng cụm từ “nội dung B và
+20|737.8|nội dung C Phần V Phụ lục I ban hành kèm theo Nghị định số 151/2025/NĐ-CP” theo quy định tại điểm a khoản
+20|749.4|3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu lực từ ngày 15 tháng 8 năm 2025.
+20|760.1|35 Cụm từ “Mục 5 Chương III của Nghị định này” bằng cụm từ “các Mục XVII, XVIII nội dung C Phần
+20|772.3|V Phụ lục I ban hành kèm theo Nghị định số 151/2025/NĐ-CP và Điều 50 Nghị định này”Thay thế tại điểm a
+20|783.8|khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu lực từ ngày 15 tháng 8 năm 2025.
+21|74.9|thủ tục đăng ký đất đai, tài sản gắn liền với đất thì các cơ quan giải quyết thủ tục có
+21|91.0|trách nhiệm liên thông với các cơ quan có thẩm quyền để giải quyết.
+21|115.1|7. Trường hợp sử dụng đất để thực hiện dự án đầu tư thông qua việc thỏa
+21|131.2|thuận về nhận quyền sử dụng đất theo quy định tại Điều 127 của Luật Đất đai thì
+21|147.3|việc cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với
+21|163.5|đất cho chủ đầu tư được thực hiện sau khi chủ đầu tư hoàn thành thủ tục về đất đai
+21|179.6|để thực hiện dự án theo quy định của pháp luật.
+21|203.7|8. Đối với tài sản là nhà ở, công trình xây dựng gắn liền với đất đã được
+21|219.8|chứng nhận quyền sở hữu trên Giấy chứng nhận đã cấp thì khi giải quyết thủ tục
+21|235.9|đăng ký biến động, Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký
+21|251.9|đất đai thực hiện việc đăng ký trên cơ sở thông tin về tài sản trên Giấy chứng
+21|268.0|nhận đã cấp, trừ trường hợp chủ sở hữu tài sản có yêu cầu đăng ký thay đổi tài
+21|284.1|sản; chủ sở hữu tài sản chịu trách nhiệm trước pháp luật trong việc thực hiện
+21|300.2|giao dịch nếu tài sản đã có thay đổi so với Giấy chứng nhận đã cấp.
+21|326.4|9. Trường hợp đang trong quá trình giải quyết thủ tục đăng ký, cấp Giấy
+21|342.4|chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất mà người
+21|358.5|sử dụng đất, chủ sở hữu tài sản gắn liền với đất không tiếp tục thực hiện thì
+21|374.6|người có quyền và nghĩa vụ liên quan theo quy định của pháp luật dân sự nộp
+21|390.8|giấy tờ chứng minh để tiếp tục thực hiện thủ tục.
+21|416.8|Trường hợp chưa xác định được người tiếp tục thực hiện thủ tục hoặc
+21|432.9|người tiếp tục thực hiện thủ tục không thuộc đối tượng được cấp Giấy chứng
+21|449.0|nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất thì Văn phòng
+21|465.2|đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai có trách nhiệm cập nhật
+21|481.3|vào Sổ địa chính.
+21|507.3|10. Đối với thửa đất của cá nhân, hộ gia đình đang sử dụng khi cấp Giấy
+21|523.4|chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất lần đầu thì
+21|539.5|cơ quan có thẩm quyền quy định tại điểm b khoản 1 Điều 136 của Luật Đất đai
+21|555.7|quyết định diện tích đất ở được công nhận theo hạn mức giao đất ở cho cá nhân
+21|571.8|quy định tại khoản 2 Điều 195 và khoản 2 Điều 196 của Luật Đất đai hoặc hạn
+21|587.9|mức công nhận đất ở quy định tại khoản 5 Điều 141 của Luật Đất đai mà không
+21|603.9|phụ thuộc vào số thành viên trong hộ gia đình có chung quyền sử dụng đất.
+21|630.0|11. Quy định về ghi nợ tiền sử dụng đất khi cấp Giấy chứng nhận quyền sử
+21|646.9|dụng đất, quyền sở hữu tài sản gắn liền với đất được thực hiện như sau:
+21|672.7|a) 36 Đối tượng được ghi nợ tiền sử dụng đất khi cấp Giấy chứng nhận
+21|690.7|quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất lần đầu là cá nhân, hộ
+21|707.7|gia đình đang sử dụng đất có nhu cầu ghi nợ;
+21|771.5|36 Điểm này được sửa đổi, bổ sung theo quy định tại điểm a khoản 3 Điều 3 Nghị định số 226/2025/NĐ-CP, có
+21|783.8|hiệu lực từ ngày 15 tháng 8 năm 2025.
+22|74.9|b) Mức tiền sử dụng đất được ghi nợ đối với trường hợp quy định tại điểm
+22|91.9|a khoản này là toàn bộ số tiền sử dụng đất phải nộp tại thời điểm cấp Giấy
+22|108.8|chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất;
+22|134.6|c) 37 Trình tự, thủ tục ghi nợ, thanh toán, xóa nợ tiền sử dụng đất cho hộ
+22|152.6|gia đình, cá nhân được ghi nợ tiền sử dụng đất quy định tại khoản này được
+22|169.5|thực hiện theo quy định của pháp luật về thu tiền sử dụng đất, tiền thuê đất.
+22|196.4|Thời hạn nợ tiền sử dụng đất của đối tượng quy định tại điểm a khoản này
+22|213.3|được tính cho đến khi người sử dụng đất thực hiện quyền chuyển đổi, chuyển
+22|230.2|nhượng, tặng cho quyền sử dụng đất, thế chấp, góp vốn bằng quyền sử dụng đất
+22|247.1|và phải nộp đủ tiền sử dụng đất còn nợ trước khi thực hiện các quyền này;
+22|263.9|trường hợp tặng cho, thừa kế quyền sử dụng đất thì người nhận tặng cho thuộc
+22|280.9|hộ nghèo, hộ cận nghèo và người nhận thừa kế được tiếp tục ghi nợ;
+22|307.8|d) Trường hợp người được giao đất tái định cư thì việc ghi nợ tiền sử dụng
+22|324.7|đất thực hiện theo quy định tại Nghị định quy định về bồi thường, hỗ trợ, tái
+22|341.6|định cư khi Nhà nước thu hồi đất;
+22|368.5|đ) Việc ghi nợ tiền sử dụng đất cho đối tượng quy định tại điểm a khoản
+22|385.4|này được áp dụng trong thời hạn từ ngày 01 tháng 8 năm 2024 đến hết ngày 31
+22|402.3|tháng 7 năm 2029, việc thanh toán, xóa nợ tiền sử dụng đất được thực hiện theo
+22|419.2|quy định của pháp luật về thu tiền sử dụng đất, tiền thuê đất.
+22|445.0|1238. Khi thực hiện đăng ký biến động đất đai, tài sản gắn liền với đất đối với
+22|463.1|hộ gia đình, cá nhân mà đo đạc để xác định lại kích thước các cạnh, diện tích của
+22|480.0|thửa đất, tại thời điểm nhận đủ hồ sơ, cơ quan giải quyết thủ tục không nhận được
+22|496.9|văn bản của cơ quan có thẩm quyền về việc xử phạt vi phạm hành chính về hành vi
+22|513.8|lấn đất, chiếm đất, đồng thời người sử dụng đất cam kết không lấn đất, chiếm đất
+22|530.6|hoặc nhận chuyển quyền thêm diện tích đất thì được xác định là ranh giới thửa đất
+22|547.5|không thay đổi so với ranh giới thửa đất tại thời điểm cấp Giấy chứng nhận.
+22|572.5|Điều 19. Trách nhiệm của cơ quan tiếp nhận hồ sơ và giải quyết thủ
+22|589.4|tục đăng ký đất đai, tài sản gắn liền với đất
+22|613.3|1. 39 (hết hiệu lực)
+22|639.2|2. Cơ quan tiếp nhận hồ sơ, cơ quan giải quyết thủ tục không tiếp nhận hồ
+22|655.3|sơ hoặc dừng giải quyết thủ tục đăng ký đất đai, tài sản gắn liền với đất và trả hồ
+22|671.4|sơ cho người yêu cầu đăng ký, trừ trường hợp đăng ký đất đai lần đầu mà không
+22|725.6|37 Điểm này được sửa đổi, bổ sung theo quy định tại điểm a khoản 3 Điều 3 Nghị định số 226/2025/NĐ-CP, có
+22|737.8|hiệu lực từ ngày 15 tháng 8 năm 2025.
+22|748.6|38 Khoản này được bổ sung theo quy định tại điểm b khoản 3 Điều 3 Nghị định số 226/2025/NĐ-CP, có hiệu lực
+22|760.9|từ ngày 15 tháng 8 năm 2025.
+22|771.5|39 Khoản này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21 Nghị định
+22|783.8|151/2025/NĐ-CP.
+23|74.9|cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất,
+23|91.0|trong các trường hợp sau:
+23|115.1|a) Không thuộc thẩm quyền tiếp nhận hồ sơ hoặc hồ sơ không đầy đủ thành
+23|131.2|phần hoặc không đảm bảo tính thống nhất nội dung thông tin giữa các giấy tờ
+23|147.3|hoặc kê khai nội dung không đầy đủ thông tin theo quy định;
+23|171.4|b) Nhận được văn bản của cơ quan thi hành án dân sự hoặc cơ quan, người
+23|187.5|có thẩm quyền tố tụng yêu cầu tạm dừng hoặc dừng việc đăng ký, cấp Giấy
+23|203.7|chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất đối với tài
+23|219.8|sản là quyền sử dụng đất, tài sản gắn liền với đất của người sử dụng đất, chủ sở
+23|235.9|hữu tài sản gắn liền với đất thuộc đối tượng phải thi hành án theo quy định của
+23|251.9|pháp luật;
+23|276.1|c) Nhận được văn bản thông báo về việc kê biên tài sản thi hành án;
+23|300.2|d) Nhận được văn bản của Ủy ban nhân dân cấp xã hoặc của Ủy ban nhân
+23|315.2|dân cấp huyện lập trước ngày 01 tháng 7 năm 202540 hoặc của Ủy ban nhân dân
+23|332.4|cấp tỉnh hoặc của Bộ trưởng Bộ Tài nguyên và Môi trường về việc đã thụ lý đơn
+23|348.4|yêu cầu hòa giải tranh chấp đất đai hoặc đơn yêu cầu giải quyết tranh chấp đất
+23|364.5|đai, tài sản gắn liền với đất;
+23|388.6|đ) Nhận được văn bản của Tòa án nhân dân có thẩm quyền về việc đã thụ
+23|404.7|lý đơn đề nghị giải quyết tranh chấp đất đai, tài sản gắn liền với đất;
+23|428.8|e) Nhận được văn bản của Trọng tài Thương mại Việt Nam về việc thụ lý
+23|444.9|đơn giải quyết tranh chấp giữa các bên phát sinh từ hoạt động thương mại liên
+23|461.0|quan đến đất đai, tài sản gắn liền với đất;
+23|485.1|g) Nhận được văn bản yêu cầu dừng thực hiện thủ tục hành chính về đất đai
+23|501.2|để áp dụng biện pháp khẩn cấp tạm thời của cơ quan có thẩm quyền;
+23|523.3|h) Trường hợp đăng ký biến động đất đai do nhận chuyển nhượng, nhận
+23|539.5|tặng cho quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất mà quyền sử
+23|555.6|dụng đất, quyền sở hữu tài sản gắn liền với đất đang được thế chấp và đã đăng
+23|571.7|ký tại Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai nhưng
+23|587.7|hồ sơ đăng ký nhận chuyển nhượng, nhận tặng cho không có văn bản của bên
+23|603.8|nhận thế chấp về việc đồng ý cho bên thế chấp được chuyển nhượng, tặng cho
+23|619.9|quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất, trừ trường hợp chuyển
+23|636.1|nhượng quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất do bên nhận
+23|652.2|thế chấp hoặc người có thẩm quyền theo quy định của pháp luật thực hiện để xử
+23|667.2|lý tài sản thế chấp41;
+23|714.1|40 Cụm từ “của Ủy ban nhân dân cấp huyện” được thay thế bằng cụm từ “của Ủy ban nhân dân cấp
+23|726.3|huyện lập trước ngày 01 tháng 7 năm 2025” theo quy định tại điểm a khoản 3 Điều 7 Nghị định 226/2025/NĐ-
+23|737.8|CP, có hiệu lực từ ngày 15 tháng 8 năm 2025.
+23|748.6|41 Cụm từ “, trừ trường hợp chuyển nhượng quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất do
+23|760.9|bên nhận thế chấp hoặc người có thẩm quyền theo quy định của pháp luật thực hiện để xử lý tài sản thế chấp”
+23|772.3|được bổ sung theo quy định tại điểm b khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu lực từ ngày 15 tháng
+23|783.8|8 năm 2025.
+24|74.9|i) Trường hợp chủ đầu tư đã thế chấp và đăng ký thế chấp dự án đầu tư xây
+24|91.0|dựng nhà ở hoặc nhà ở hình thành trong tương lai, dự án đầu tư xây dựng công
+24|107.1|trình không phải là nhà ở, dự án đầu tư nông nghiệp, dự án phát triển rừng, dự án
+24|123.3|khác có sử dụng đất hoặc công trình xây dựng thuộc các dự án này tại Văn phòng
+24|139.4|đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai mà chủ đầu tư chuyển
+24|155.5|nhượng quyền sử dụng đất, bán tài sản gắn liền với đất nhưng chưa thực hiện thủ
+24|171.5|tục đăng ký thay đổi để rút bớt tài sản thế chấp là tài sản đã chuyển nhượng, đã
+24|187.6|bán, trừ trường hợp bên nhận thế chấp và bên mua tài sản có thỏa thuận về việc
+24|203.7|tiếp tục dùng tài sản này làm tài sản thế chấp và thực hiện đăng ký thay đổi bên
+24|219.8|bảo đảm theo quy định của pháp luật về đăng ký biện pháp bảo đảm.
+24|242.0|3. Đối với các trường hợp quy định tại các điểm b, c, d, đ, e và g khoản 2
+24|258.1|Điều này mà quá thời hạn giải quyết theo quy định của pháp luật hoặc nhận
+24|274.2|được văn bản của cơ quan có thẩm quyền về việc đã giải quyết xong tranh chấp
+24|290.2|đất đai hoặc văn bản hủy bỏ việc dừng, tạm dừng thủ tục đăng ký đất đai, tài sản
+24|306.3|gắn liền với đất, kê biên tài sản thì cơ quan tiếp nhận, cơ quan giải quyết thủ tục
+24|322.4|tiếp tục thực hiện việc đăng ký đất đai, tài sản gắn liền với đất theo quy định của
+24|338.6|pháp luật.
+24|360.7|4. Đối với trường hợp đăng ký, cấp Giấy chứng nhận quyền sử dụng đất,
+24|376.8|quyền sở hữu tài sản gắn liền với đất cho người nhận chuyển nhượng quyền sử
+24|392.8|dụng đất, quyền sở hữu nhà ở, công trình xây dựng trong dự án bất động sản thì
+24|408.9|Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất đai chịu trách
+24|425.0|nhiệm kiểm tra tính đầy đủ của thành phần hồ sơ quy định tại khoản 1 và khoản
+24|441.2|2 Mục X nội dung C Phần V Phụ lục I ban hành kèm theo Nghị định số
+24|456.2|151/2025/NĐ-CP42 và không chịu trách nhiệm về điều kiện chuyển quyền sử
+24|473.4|dụng đất, bán nhà ở, bán công trình, hạng mục công trình xây dựng theo quy
+24|489.5|định của pháp luật về nhà ở, pháp luật về xây dựng và pháp luật về kinh doanh
+24|505.5|bất động sản.
+24|527.6|Điều 20. Trách nhiệm của Ủy ban nhân dân các cấp trong việc tổ chức
+24|543.7|triển khai đăng ký đất đai, tài sản gắn liền với đất
+24|565.9|1. Ủy ban nhân dân cấp tỉnh có trách nhiệm sau đây:
+24|588.0|a) Chỉ đạo các cơ quan chuyên môn thực hiện việc tuyên truyền và tổ chức
+24|604.1|thực hiện đăng ký đất đai, tài sản gắn liền với đất, cấp Giấy chứng nhận quyền
+24|620.1|sử dụng đất, quyền sở hữu tài sản gắn liền với đất và lập, cập nhật, chỉnh lý và
+24|636.2|quản lý hồ sơ địa chính, cơ sở dữ liệu đất đai;
+24|658.3|b) Bố trí kinh phí để thực hiện việc đăng ký đất đai lần đầu.
+24|760.1|42 Cụm từ “Điều 41 của Nghị định này” được thay thế bằng cụm từ “Mục X nội dung C Phần V Phụ lục
+24|772.3|I ban hành kèm theo Nghị định số 151/2025/NĐ-CP” theo quy định tại điểm a khoản 3 Điều 7 Nghị định
+24|783.8|226/2025/NĐ-CP, có hiệu lực từ ngày 15 tháng 8 năm 2025.
+25|73.8|243. Ủy ban nhân dân cấp xã có trách nhiệm triển khai đăng ký đất đai;
+25|91.0|hằng năm chỉ đạo rà soát và tổ chức đăng ký đất đai đối với các trường hợp chưa
+25|107.1|thực hiện đăng ký trên địa bàn; chỉ đạo việc kiểm tra, xử lý các trường hợp
+25|123.3|không đăng ký đất đai theo quy định của pháp luật.
+25|148.2|3.44 (hết hiệu lực)
+25|174.3|Điều 21. 45 (hết hiệu lực)
+25|198.9|Điều 22. 46 (hết hiệu lực)
+25|232.3|Mục 2
+25|248.3|QUY ĐỊNH CHI TIẾT VIỆC CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ
+25|264.4|DỤNG ĐẤT, QUYỀN SỞ HỮU TÀI SẢN GẮN LIỀN VỚI ĐẤT
+25|296.0|Điều 23. Các trường hợp đăng ký biến động đất đai, tài sản gắn liền
+25|312.9|với đất phải cấp mới Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài
+25|329.8|sản gắn liền với đất
+25|358.6|1. Hợp thửa đất hoặc tách thửa đất.
+25|383.6|2. Người thuê, thuê lại quyền sử dụng đất của nhà đầu tư được Nhà nước
+25|400.5|giao đất, cho thuê đất để đầu tư xây dựng kinh doanh kết cấu hạ tầng.
+25|425.4|3. Dự án đầu tư có sử dụng đất mà điều chỉnh quy hoạch xây dựng chi tiết dự
+25|441.4|án theo quy định của pháp luật về xây dựng hoặc trường hợp chủ đầu tư dự án đã
+25|457.7|được cấp Giấy chứng nhận cho toàn bộ diện tích đất thực hiện dự án mà có nhu cầu
+25|473.7|cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất cho
+25|489.8|từng thửa đất theo quy hoạch xây dựng chi tiết đã được phê duyệt.
+25|513.9|4. Chứng nhận quyền sở hữu tài sản gắn liền với đất trên thửa đất đã được
+25|530.5|cấp Giấy chứng nhận.
+25|555.1|5. Thay đổi toàn bộ các thông tin thửa đất do đo đạc lập bản đồ địa chính;
+25|571.7|thay đổi diện tích đất ở do xác định lại diện tích đất ở theo quy định tại khoản 6
+25|588.2|Điều 141 của Luật Đất đai.
+25|612.8|6. Các trường hợp đăng ký biến động về quyền sử dụng đất, quyền sở hữu
+25|629.3|tài sản gắn liền với đất mà trên Giấy chứng nhận đã cấp không còn dòng trống
+25|646.0|để xác nhận thay đổi hoặc trường hợp người sử dụng đất, chủ sở hữu tài sản gắn
+25|691.1|43 Trách nhiệm thực hiện các nội dung quy định tại khoản này được phân định cho Ủy ban nhân dân cấp
+25|703.3|xã theo quy định tại điểm c khoản 2 Điều 14 Nghị định số 151/2025/NĐ-CP, có hiệu lực từ ngày 01 tháng 7 năm
+25|714.8|2025.
+25|725.6|44 Khoản này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+25|737.8|Nghị định 151/2025/NĐ-CP.
+25|748.6|45 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+25|760.9|Nghị định 151/2025/NĐ-CP.
+25|771.5|46 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+25|783.8|Nghị định 151/2025/NĐ-CP.
+26|74.9|liền với đất có nhu cầu cấp mới Giấy chứng nhận quyền sử dụng đất, quyền sở
+26|91.5|hữu tài sản gắn liền với đất.
+26|116.1|Điều 24. Xử lý việc cấp Giấy chứng nhận quyền sử dụng đất, quyền sở
+26|132.7|hữu tài sản gắn liền với đất đối với thửa đất có diện tích tăng thêm do thay
+26|149.2|đổi ranh giới so với giấy tờ về quyền sử dụng đất hoặc Giấy chứng nhận đã
+26|165.8|cấp
+26|190.4|1. Trường hợp thửa đất gốc (thửa đất chưa có diện tích tăng thêm) có giấy tờ
+26|206.9|về quyền sử dụng đất quy định tại Điều 137 của Luật Đất đai thì xử lý như sau:
+26|231.5|a) Trường hợp phần diện tích tăng thêm có một trong các loại giấy tờ về
+26|248.1|quyền sử dụng đất quy định tại Điều 137 của Luật Đất đai thì loại đất, diện tích
+26|264.7|để cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với
+26|281.2|đất được xác định đối với thửa đất gốc và phần diện tích tăng thêm theo quy
+26|297.8|định tại Điều 141 của Luật Đất đai;
+26|322.4|b) Trường hợp phần diện tích tăng thêm do nhận chuyển quyền sử dụng
+26|339.0|một phần thửa đất đã được cấp Giấy chứng nhận nhưng đến trước ngày Nghị
+26|355.5|định này có hiệu lực thi hành chưa thực hiện thủ tục chuyển quyền sử dụng đất
+26|372.1|theo quy định của pháp luật thì loại đất, diện tích để cấp Giấy chứng nhận quyền
+26|388.6|sử dụng đất, quyền sở hữu tài sản gắn liền với đất được xác định đối với thửa đất
+26|405.2|gốc theo quy định tại Điều 141 của Luật Đất đai và phần diện tích tăng thêm
+26|420.7|theo Giấy chứng nhận đã cấp; cơ quan có chức năng quản lý đất đai cấp xã47
+26|438.3|chuyển hồ sơ đến Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất
+26|454.9|đai (sau đây gọi chung là Văn phòng đăng ký đất đai) để thực hiện việc chỉnh lý
+26|471.5|Giấy chứng nhận của bên chuyển quyền theo quy định;
+26|496.1|c) Trường hợp phần diện tích tăng thêm không thuộc quy định tại điểm a và
+26|512.6|điểm b khoản này nếu đủ điều kiện cấp Giấy chứng nhận quyền sử dụng đất,
+26|529.2|quyền sở hữu tài sản gắn liền với đất theo quy định tại các điều 138, 139 và 140
+26|545.7|của Luật Đất đai thì loại đất, diện tích để cấp Giấy chứng nhận quyền sử dụng
+26|562.3|đất, quyền sở hữu tài sản gắn liền với đất được xác định đối với thửa đất gốc
+26|578.9|theo quy định tại Điều 141 của Luật Đất đai và phần diện tích tăng thêm được
+26|595.4|xác định theo quy định tại các điều 138, 139 và 140 của Luật Đất đai;
+26|620.0|d) Trình tự, thủ tục đăng ký, cấp Giấy chứng nhận quyền sử dụng đất,
+26|636.1|quyền sở hữu tài sản gắn liền với đất đối với toàn bộ diện tích đất đang sử dụng
+26|652.2|được thực hiện theo quy định tại khoản 1 Mục I nội dung B, Mục II và Mục V nội
+26|667.3|dung C Phần V Phụ lục I ban hành kèm theo Nghị định số 151/2025/NĐ-CP48.
+26|714.1|47 Các công việc do cơ quan có chức năng quản lý đất đai cấp huyện thực hiện quy định tại khoản này
+26|726.3|được phân định cho cơ quan có chức năng quản lý đất đai cấp xã theo quy định tại điểm c khoản 2 Điều 17 Nghị
+26|737.8|định số 151/2025/NĐ-CP, có hiệu lực từ ngày 01 tháng 7 năm 2025.
+26|748.6|48 Cụm từ “khoản 1 Điều 28, Điều 31 và Điều 36 của Nghị định này” được thay thế bằng cụm từ “khoản
+26|760.9|1 Mục I nội dung B, Mục II và Mục V nội dung C Phần V Phụ lục I ban hành kèm theo Nghị định số
+26|772.3|151/2025/NĐ-CP” theo quy định tại điểm a khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu lực từ ngày 15
+26|783.8|tháng 8 năm 2025.
+27|74.9|2. Trường hợp thửa đất gốc đã có Giấy chứng nhận thì xử lý như sau:
+27|99.1|a) Trường hợp phần diện tích tăng thêm do nhận chuyển quyền sử dụng
+27|115.1|một phần thửa đất đã được cấp Giấy chứng nhận nhưng đến trước ngày Nghị
+27|131.2|định này có hiệu lực thi hành chưa thực hiện thủ tục chuyển quyền sử dụng đất
+27|147.3|theo quy định của pháp luật thì thực hiện thủ tục cấp Giấy chứng nhận quyền sử
+27|163.5|dụng đất, quyền sở hữu tài sản gắn liền với đất cho toàn bộ diện tích của thửa
+27|179.6|đất đang sử dụng; Văn phòng đăng ký đất đai thực hiện việc chỉnh lý Giấy
+27|195.7|chứng nhận của bên chuyển quyền sử dụng đất theo quy định;
+27|219.8|b) Trường hợp phần diện tích tăng thêm có một trong các loại giấy tờ về
+27|235.9|quyền sử dụng đất quy định tại Điều 137 của Luật Đất đai thì loại đất, diện tích
+27|251.9|để cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với
+27|268.0|đất là toàn bộ thửa đất gốc và phần diện tích tăng thêm được xác định theo quy
+27|284.1|định tại Điều 141 của Luật Đất đai;
+27|308.2|c) Trường hợp phần diện tích tăng thêm không thuộc quy định tại điểm a và
+27|324.3|điểm b khoản này nếu đủ điều kiện cấp Giấy chứng nhận quyền sử dụng đất,
+27|340.4|quyền sở hữu tài sản gắn liền với đất theo quy định tại các điều 138, 139 và 140
+27|356.6|của Luật Đất đai thì thực hiện cấp Giấy chứng nhận quyền sử dụng đất, quyền
+27|372.7|sở hữu tài sản gắn liền với đất cho toàn bộ diện tích thửa đất đang sử dụng; loại
+27|388.8|đất, diện tích để cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản
+27|404.8|gắn liền với đất được xác định đối với thửa đất gốc theo Giấy chứng nhận đã cấp
+27|420.9|và phần diện tích tăng thêm được xác định theo quy định tại các điều 138, 139
+27|437.0|và 140 của Luật Đất đai;
+27|461.1|d) Trình tự, thủ tục đăng ký, cấp Giấy chứng nhận quyền sử dụng đất,
+27|477.2|quyền sở hữu tài sản gắn liền với đất đối với toàn bộ diện tích đất đang sử dụng
+27|493.3|được thực hiện theo quy định tại Mục VI nội dung C Phần V Phụ lục I ban hành
+27|508.4|kèm theo Nghị định số 151/2025/NĐ-CP49.
+27|533.6|3. Người đề nghị cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài
+27|549.7|sản gắn liền với đất trong trường hợp quy định tại khoản 1 và khoản 2 Điều này
+27|565.8|không phải thực hiện thủ tục chuyển quyền sử dụng đất theo quy định của pháp
+27|581.9|luật, chuyển mục đích sử dụng đất, hợp thửa đất đối với diện tích tăng thêm.
+27|606.0|Điều 25. Cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài
+27|622.1|sản gắn liền với đất đối với trường hợp hộ gia đình, cá nhân đang sử dụng
+27|638.1|đất quy định tại khoản 1 và khoản 3 Điều 139 của Luật Đất đai
+27|662.3|Người đang sử dụng đất, sở hữu tài sản gắn liền với đất do lấn đất, chiếm
+27|678.4|đất quy định tại khoản 9 và khoản 31 Điều 3 của Luật Đất đai, sử dụng đất
+27|694.5|không đúng mục đích được giao, cho thuê, công nhận quyền sử dụng đất trước
+27|710.5|ngày 01 tháng 7 năm 2014 thì thực hiện cấp Giấy chứng nhận quyền sử dụng
+27|760.1|49 Cụm từ “Điều 37 của Nghị định này” được thay thế bằng cụm từ “Mục VI nội dung C Phần V Phụ
+27|772.3|lục I ban hành kèm theo Nghị định số 151/2025/NĐ-CP” theo quy định tại điểm a khoản 3 Điều 7 Nghị định
+27|783.8|226/2025/NĐ-CP, có hiệu lực từ ngày 15 tháng 8 năm 2025.
+28|74.9|đất, quyền sở hữu tài sản gắn liền với đất như sau:
+28|99.1|1. Trường hợp đất đã được sử dụng trước ngày 15 tháng 10 năm 1993 mà tại
+28|115.1|thời điểm cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền
+28|131.2|với đất có nhà ở, nhà ở và công trình xây dựng phục vụ đời sống thì diện tích đất ở
+28|147.3|được công nhận là hạn mức công nhận đất ở từ ngày 18 tháng 12 năm 1980 đến
+28|163.5|trước ngày 15 tháng 10 năm 1993 theo quy định tại khoản 5 Điều 141 của Luật Đất
+28|179.6|đai nếu diện tích thửa đất bằng hoặc lớn hơn hạn mức công nhận đất ở.
+28|203.7|Trường hợp diện tích đất đã xây dựng nhà ở, nhà ở và các công trình phục
+28|219.8|vụ đời sống lớn hơn diện tích đất ở được công nhận quy định tại khoản này thì
+28|235.9|công nhận diện tích đất ở theo diện tích thực tế đã xây dựng.
+28|260.0|Trường hợp diện tích thửa đất nhỏ hơn hạn mức công nhận đất ở quy định
+28|276.1|tại khoản này thì diện tích đất ở được xác định là toàn bộ diện tích thửa đất.
+28|300.2|2. Trường hợp đất đã được sử dụng từ ngày 15 tháng 10 năm 1993 đến
+28|316.3|trước ngày 01 tháng 7 năm 2014 mà tại thời điểm cấp Giấy chứng nhận quyền
+28|332.4|sử dụng đất, quyền sở hữu tài sản gắn liền với đất có nhà ở, nhà ở và công trình
+28|348.4|xây dựng phục vụ đời sống nếu diện tích thửa đất bằng hoặc lớn hơn hạn mức
+28|364.5|giao đất ở quy định tại khoản 2 Điều 195 và khoản 2 Điều 196 của Luật Đất đai
+28|380.6|thì diện tích đất ở được xác định là hạn mức giao đất ở.
+28|404.7|Trường hợp diện tích đất đã xây dựng nhà ở, nhà ở và các công trình phục
+28|420.8|vụ đời sống lớn hơn hạn mức giao đất ở thì diện tích đất ở được xác định theo
+28|437.0|diện tích thực tế đã xây dựng.
+28|461.1|Trường hợp diện tích thửa đất nhỏ hơn hạn mức giao đất ở thì diện tích đất
+28|477.2|ở được xác định là toàn bộ diện tích thửa đất.
+28|501.2|3. Đối với phần diện tích đất còn lại (nếu có) sau khi đã được xác định theo
+28|517.3|quy định tại khoản 1 và khoản 2 Điều này thì được xác định theo hiện trạng
+28|533.5|đang sử dụng.
+28|557.6|Trường hợp hiện trạng sử dụng là đất nông nghiệp thì được công nhận theo
+28|573.7|hình thức Nhà nước giao đất không thu tiền sử dụng đất; nếu người sử dụng đất
+28|589.8|có nhu cầu công nhận vào mục đích đất phi nông nghiệp mà phù hợp với quy
+28|605.9|hoạch sử dụng đất cấp huyện hoặc quy hoạch sử dụng đất cấp xã hoặc một
+28|621.9|trong các quy hoạch theo quy định của pháp luật về quy hoạch đô thị và nông
+28|636.9|thôn50 thì được công nhận vào mục đích đó và phải nộp tiền sử dụng đất theo quy
+28|654.1|định của pháp luật.
+28|678.9|Trường hợp hiện trạng sử dụng là đất phi nông nghiệp không phải là đất ở
+28|737.1|50 Cụm từ “quy hoạch sử dụng đất cấp huyện hoặc quy hoạch chung hoặc quy hoạch phân khu hoặc quy
+28|749.4|hoạch xây dựng hoặc quy hoạch nông thôn” được thay thế bằng cụm từ “quy hoạch sử dụng đất cấp huyện hoặc
+28|760.9|quy hoạch sử dụng đất cấp xã hoặc một trong các quy hoạch theo quy định của pháp luật về quy hoạch đô thị và
+28|772.3|nông thôn” theo quy định tại điểm a khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu lực từ ngày 15 tháng 8
+28|783.8|năm 2025.
+29|75.5|thì được công nhận theo quy định tại khoản 4 Điều này.
+29|100.5|4. Trường hợp tại thời điểm cấp Giấy chứng nhận quyền sử dụng đất,
+29|117.5|quyền sở hữu tài sản gắn liền với đất mà thửa đất sử dụng vào mục đích sản
+29|134.5|xuất, kinh doanh phi nông nghiệp, thương mại, dịch vụ thì công nhận đất cơ sở
+29|151.5|sản xuất phi nông nghiệp, đất thương mại, dịch vụ theo diện tích thực tế đã sử
+29|168.5|dụng; hình thức sử dụng đất được công nhận như hình thức giao đất có thu tiền
+29|185.5|sử dụng đất, thời hạn sử dụng đất là ổn định lâu dài.
+29|210.4|5. Hộ gia đình, cá nhân đang sử dụng đất ổn định vào mục đích thuộc nhóm
+29|227.5|đất nông nghiệp có nguồn gốc lấn đất, chiếm đất, nay được Ủy ban nhân dân cấp
+29|244.5|xã nơi có đất xác nhận không có tranh chấp thì được cấp Giấy chứng nhận quyền
+29|261.5|sử dụng đất, quyền sở hữu tài sản gắn liền với đất theo hình thức Nhà nước giao
+29|278.5|đất không thu tiền sử dụng đất đối với diện tích đất đang sử dụng nhưng không
+29|295.5|vượt quá hạn mức giao đất nông nghiệp do Ủy ban nhân dân cấp tỉnh quy định
+29|312.6|theo quy định tại khoản 4 Điều 139 Luật Đất đai, nếu vượt hạn mức thì diện tích
+29|329.5|vượt hạn mức phải chuyển sang thuê đất của Nhà nước.
+29|354.4|6. Hộ gia đình, cá nhân đang sử dụng đất không đúng mục đích đã được
+29|371.5|Nhà nước giao đất, cho thuê đất, công nhận quyền sử dụng đất mà việc sử dụng
+29|388.5|đất phù hợp với quy hoạch sử dụng đất cấp huyện hoặc quy hoạch sử dụng đất
+29|405.6|cấp xã hoặc một trong các quy hoạch theo quy định của pháp luật về quy hoạch
+29|421.4|đô thị và nông thôn51 đã được cơ quan có thẩm quyền phê duyệt thì xử lý như
+29|439.5|sau:
+29|464.5|a) Trường hợp chưa được cấp Giấy chứng nhận thì thực hiện việc cấp Giấy
+29|481.5|chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất lần đầu theo
+29|498.6|quy định tại khoản 1 Mục I nội dung B, Mục II và Mục V nội dung C Phần V Phụ
+29|514.4|lục I ban hành kèm theo Nghị định số 151/2025/NĐ-CP52;
+29|540.5|b) Trường hợp đã được cấp Giấy chứng nhận thì thực hiện việc đăng ký
+29|557.5|biến động đất đai, tài sản gắn liền với đất theo quy định tại Mục II nội dung B, Mục
+29|574.5|VI nội dung C Phần V Phụ lục I ban hành kèm theo Nghị định số 151/2025/NĐ-
+29|590.5|CP53 ;
+29|656.6|51 Cụm từ “quy hoạch sử dụng đất cấp huyện hoặc quy hoạch chung hoặc quy hoạch phân khu hoặc quy
+29|668.9|hoạch xây dựng hoặc quy hoạch nông thôn” được thay thế bằng cụm từ “quy hoạch sử dụng đất cấp huyện hoặc
+29|680.4|quy hoạch sử dụng đất cấp xã hoặc một trong các quy hoạch theo quy định của pháp luật về quy hoạch đô thị và
+29|691.9|nông thôn” theo quy định tại điểm a khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu lực từ ngày 15 tháng 8
+29|703.3|năm 2025.
+29|714.1|52 Cụm từ “khoản 1 Điều 28, Điều 31 và Điều 36 của Nghị định này” được thay thế bằng cụm từ “khoản
+29|726.3|1 Mục I nội dung B, Mục II và Mục V nội dung C Phần V Phụ lục I ban hành kèm theo Nghị định số
+29|737.8|151/2025/NĐ-CP” theo quy định tại điểm a khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu lực từ ngày 15
+29|749.4|tháng 8 năm 2025.
+29|760.1|53 Cụm từ “Điều 29 và Điều 37 của Nghị định này” được thay thế bằng cụm từ “Mục II nội dung B,
+29|772.3|Mục VI nội dung C Phần V Phụ lục I ban hành kèm theo Nghị định số 151/2025/NĐ-CP” theo quy định tại
+29|783.8|điểm a khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu lực từ ngày 15 tháng 8 năm 2025.
+30|75.4|c) Người sử dụng đất phải thực hiện nghĩa vụ tài chính đối với phần diện
+30|92.5|tích đã tự ý chuyển mục đích sử dụng đất theo quy định của pháp luật tại thời
+30|109.5|điểm nộp hồ sơ đăng ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu
+30|126.5|tài sản gắn liền với đất.
+30|151.5|Điều 26. Cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài
+30|168.5|sản gắn liền với đất đối với hộ gia đình, cá nhân đang sử dụng đất có nguồn
+30|185.5|gốc nông, lâm trường
+30|210.4|Căn cứ vào phương án sử dụng đất đã được cấp có thẩm quyền phê duyệt,
+30|227.5|việc cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với
+30|244.5|đất đối với hộ gia đình, cá nhân được thực hiện như sau:
+30|269.1|1. Hộ gia đình, cá nhân đang sử dụng đất có giấy tờ về quyền sử dụng đất
+30|285.7|quy định tại khoản 2 Điều 137 của Luật Đất đai thì diện tích, mục đích sử dụng
+30|302.1|đất khi cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền
+30|318.7|với đất được thực hiện như sau:
+30|343.2|a) Trường hợp đất đã được sử dụng trước ngày 15 tháng 10 năm 1993 thì
+30|359.6|diện tích đất ở khi công nhận quyền sử dụng đất được xác định theo quy định tại
+30|376.2|Điều 141 của Luật Đất đai;
+30|400.6|b) Trường hợp đất đã được sử dụng từ ngày 15 tháng 10 năm 1993 đến
+30|417.2|trước ngày 01 tháng 7 năm 2004 mà trên giấy tờ về quyền sử dụng đất đã ghi rõ
+30|433.6|diện tích đất ở thì diện tích đất ở được xác định theo giấy tờ đó; trường hợp chưa
+30|450.2|ghi rõ diện tích đất ở thì diện tích đất ở được xác định bằng hạn mức giao đất ở
+30|466.7|quy định tại khoản 2 Điều 195 và khoản 2 Điều 196 của Luật Đất đai nếu diện
+30|483.2|tích thửa đất lớn hơn hoặc bằng hạn mức giao đất ở, được xác định là toàn bộ
+30|499.7|diện tích thửa đất nếu thửa đất có diện tích nhỏ hơn hạn mức giao đất ở.
+30|524.1|Trường hợp diện tích đất đã xây dựng nhà ở, nhà ở và công trình phục vụ
+30|540.7|đời sống lớn hơn hạn mức giao đất ở quy định tại điểm này thì diện tích đất ở
+30|557.1|được công nhận theo diện tích thực tế đã xây dựng nhà ở, nhà ở và công trình
+30|573.7|phục vụ đời sống đó; người sử dụng đất phải nộp tiền sử dụng đất đối với diện
+30|590.1|tích vượt hạn mức giao đất ở quy định tại điểm này;
+30|614.6|c) Đối với phần diện tích còn lại của thửa đất (nếu có) sau khi đã xác định
+30|631.2|diện tích đất ở theo quy định tại điểm a và điểm b khoản này thì được xác định
+30|647.7|theo hiện trạng sử dụng đất.
+30|672.1|Trường hợp hiện trạng sử dụng là đất nông nghiệp thì được công nhận theo
+30|688.7|hình thức Nhà nước giao đất không thu tiền sử dụng đất; nếu người sử dụng đất
+30|705.3|có nhu cầu công nhận vào mục đích đất phi nông nghiệp mà phù hợp với quy
+30|721.7|hoạch sử dụng đất cấp huyện hoặc quy hoạch sử dụng đất cấp xã hoặc một
+30|738.2|trong các quy hoạch theo quy định của pháp luật về quy hoạch đô thị và nông
+31|74.1|thôn54 thì được công nhận vào mục đích đó và phải nộp tiền sử dụng đất theo quy
+31|91.6|định của pháp luật.
+31|116.1|2. Hộ gia đình, cá nhân đang sử dụng đất theo quy định tại điểm c khoản 2
+31|132.7|Điều 139 của Luật Đất đai và người đang sử dụng đất có nguồn gốc được giao,
+31|149.1|giao khoán, khoán trắng, thuê đất, mượn đất của nông, lâm trường quy định tại
+31|165.7|điểm a khoản 2 Điều 181 của Luật Đất đai mà đã tự ý làm nhà ở thì diện tích,
+31|182.1|mục đích sử dụng đất khi cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài
+31|198.7|sản gắn liền với đất được thực hiện như sau:
+31|223.1|a) Đất đã được sử dụng trước ngày 15 tháng 10 năm 1993 mà tại thời điểm
+31|239.6|cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất
+31|256.1|có nhà ở, nhà ở và công trình xây dựng phục vụ đời sống thì diện tích đất ở được
+31|272.6|công nhận theo quy định tại khoản 5 Điều 141 của Luật Đất đai.
+31|297.4|Trường hợp diện tích đất đã xây dựng nhà ở, nhà ở và các công trình phục
+31|314.5|vụ đời sống lớn hơn diện tích đất ở được công nhận quy định tại điểm này thì
+31|331.5|công nhận diện tích đất ở theo diện tích thực tế đã xây dựng nhưng phải thực
+31|348.6|hiện nghĩa vụ tài chính đối với phần diện tích vượt hạn mức công nhận quy định
+31|365.5|tại điểm này;
+31|390.4|b) Đất đã được sử dụng từ ngày 15 tháng 10 năm 1993 đến trước ngày 01
+31|407.5|tháng 7 năm 2014 mà tại thời điểm cấp Giấy chứng nhận quyền sử dụng đất,
+31|424.5|quyền sở hữu tài sản gắn liền với đất có nhà ở, nhà ở và công trình xây dựng
+31|441.6|phục vụ đời sống thì diện tích đất ở được công nhận là hạn mức giao đất ở theo
+31|458.5|quy định tại khoản 2 Điều 195 và khoản 2 Điều 196 của Luật Đất đai.
+31|483.5|Trường hợp diện tích đất đã xây dựng nhà ở, nhà ở và các công trình phục
+31|500.5|vụ đời sống lớn hơn diện tích đất ở được công nhận quy định tại điểm này thì
+31|517.5|công nhận diện tích đất ở theo diện tích thực tế đã xây dựng nhưng phải thực
+31|534.6|hiện nghĩa vụ tài chính đối với phần diện tích vượt hạn mức giao đất ở quy định
+31|551.5|tại điểm này;
+31|576.5|c) Đối với phần diện tích đất còn lại (nếu có) sau khi đã được xác định theo
+31|593.5|quy định tại điểm a và điểm b khoản này thì được xác định theo hiện trạng đang
+31|610.5|sử dụng.
+31|635.5|Trường hợp hiện trạng sử dụng là đất nông nghiệp thì được công nhận theo
+31|652.6|hình thức Nhà nước giao đất không thu tiền sử dụng đất; nếu người sử dụng đất
+31|669.6|có nhu cầu công nhận vào mục đích đất phi nông nghiệp mà phù hợp với quy
+31|686.5|hoạch sử dụng đất cấp huyện hoặc quy hoạch sử dụng đất cấp xã hoặc một
+31|737.1|54 Cụm từ “quy hoạch sử dụng đất cấp huyện hoặc quy hoạch chung hoặc quy hoạch phân khu hoặc quy
+31|749.4|hoạch xây dựng hoặc quy hoạch nông thôn” được thay thế bằng cụm từ “quy hoạch sử dụng đất cấp huyện hoặc
+31|760.9|quy hoạch sử dụng đất cấp xã hoặc một trong các quy hoạch theo quy định của pháp luật về quy hoạch đô thị và
+31|772.3|nông thôn” theo quy định tại điểm a khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu lực từ ngày 15 tháng 8
+31|783.8|năm 2025.
+32|75.5|trong các quy hoạch theo quy định của pháp luật về quy hoạch đô thị và nông
+32|91.4|thôn55 thì được công nhận vào mục đích đó và phải nộp tiền sử dụng đất theo quy
+32|109.5|định của pháp luật.
+32|134.5|3. Hộ gia đình, cá nhân đang sử dụng đất quy định tại điểm a khoản 2 Điều
+32|151.5|139 của Luật Đất đai mà trong khu vực đất lấn, chiếm không có ban quản lý rừng
+32|168.5|thì người đang sử dụng đất được cấp Giấy chứng nhận quyền sử dụng đất, quyền
+32|185.5|sở hữu tài sản gắn liền với đất để sử dụng vào mục đích bảo vệ, phát triển rừng
+32|202.5|phòng hộ với hạn mức giao đất quy định tại điểm a khoản 3 Điều 176 của Luật
+32|219.5|Đất đai, theo hình thức giao đất không thu tiền sử dụng đất, thời hạn sử dụng đất
+32|236.5|theo quy định tại khoản 3 Điều 171 của Luật Đất đai; phần diện tích vượt hạn
+32|253.5|mức (nếu có) thì ưu tiên giao cho đối tượng theo quy định tại các điểm c, d và đ
+32|270.6|khoản 2 Điều 181 của Luật Đất đai.
+32|295.5|4. Trường hợp hộ gia đình, cá nhân đã sử dụng đất trước ngày giao đất,
+32|312.6|giao rừng cho các nông, lâm trường, ban quản lý rừng, khu bảo tồn, vườn quốc
+32|329.5|gia, công ty nông, lâm nghiệp thì người đang sử dụng đất được cấp Giấy chứng
+32|346.5|nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất theo quy định tại
+32|363.6|Điều 138 của Luật Đất đai.
+32|387.4|556. Đối với trường hợp đất có nguồn gốc nông, lâm trường mà nông, lâm
+32|405.6|trường hoặc các công ty nông, lâm nghiệp sử dụng đất trước đó đã giải thể hoặc
+32|422.5|phá sản không còn trực tiếp quản lý, sử dụng đất thì Ủy ban nhân dân cấp tỉnh
+32|439.5|chỉ đạo việc đo đạc, lập hồ sơ địa chính, đăng ký đất đai và cấp Giấy chứng
+32|456.6|nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất cho các đối
+32|473.5|tượng đủ điều kiện cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài
+32|490.5|sản gắn liền với đất theo quy định của Luật Đất đai năm 2024 và Nghị định này
+32|507.6|mà không phải lập phương án sử dụng đất theo quy định tại Điều 181 Luật Đất
+32|524.5|đai năm 2024 và Nghị định này.
+32|549.0|Điều 27. Quản lý mã Giấy chứng nhận quyền sử dụng đất, quyền sở
+32|565.1|hữu tài sản gắn liền với đất
+32|589.2|Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất
+32|605.3|được cấp theo quy định của Luật Đất đai và Nghị định này có mã Giấy chứng
+32|621.3|nhận do Bộ Nông nghiệp và Môi trường quản lý tập trung, thống nhất trên phạm
+32|637.5|vi cả nước và được cấp thông qua phần mềm ứng dụng của Hệ thống thông tin
+32|653.7|quốc gia về đất đai khi thực hiện việc cấp Giấy chứng nhận quyền sử dụng đất,
+32|669.7|quyền sở hữu tài sản gắn liền với đất.
+32|714.1|55 Cụm từ “quy hoạch sử dụng đất cấp huyện hoặc quy hoạch chung hoặc quy hoạch phân khu hoặc quy
+32|726.3|hoạch xây dựng hoặc quy hoạch nông thôn” được thay thế bằng cụm từ “quy hoạch sử dụng đất cấp huyện hoặc
+32|737.8|quy hoạch sử dụng đất cấp xã hoặc một trong các quy hoạch theo quy định của pháp luật về quy hoạch đô thị và
+32|749.4|nông thôn” theo quy định tại điểm a khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu lực từ ngày 15 tháng 8
+32|760.9|năm 2025.
+32|771.5|56 Khoản này được bổ sung theo quy định tại khoản 4 Điều 3 Nghị định số 226/2025/NĐ-CP, có hiệu
+32|783.8|lực từ ngày 15 tháng 8 năm 2025.
+33|85.3|Mục 3
+33|101.3|HỒ SƠ ĐĂNG KÝ ĐẤT ĐAI, TÀI SẢN GẮN LIỀN VỚI ĐẤT
+33|126.5|Điều 28. 57 (hết hiệu lực)
+33|154.2|Điều 29. 58 (hết hiệu lực)
+33|182.3|Điều 30. 59 (hết hiệu lực)
+33|212.3|Mục 4
+33|228.5|TRÌNH TỰ, THỦ TỤC ĐĂNG KÝ ĐẤT ĐAI,
+33|244.6|TÀI SẢN GẮN LIỀN VỚI ĐẤT
+33|272.2|Điều 31. 60 (hết hiệu lực)
+33|300.3|Điều 32. 61 (hết hiệu lực)
+33|325.4|Điều 33. 62 (hết hiệu lực)
+33|349.5|Điều 34. 63 (hết hiệu lực)
+33|374.6|Điều 35. 64 (hết hiệu lực)
+33|396.7|Điều 36. 65 (hết hiệu lực)
+33|424.9|Điều 37. 66 (hết hiệu lực)
+33|452.0|Điều 38. 67 (hết hiệu lực)
+33|480.2|Điều 39. 68 (hết hiệu lực)
+33|541.6|57 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+33|553.9|Nghị định 151/2025/NĐ-CP.
+33|564.5|58 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+33|576.8|Nghị định 151/2025/NĐ-CP.
+33|587.5|59 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+33|599.8|Nghị định 151/2025/NĐ-CP.
+33|610.6|60 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+33|622.9|Nghị định 151/2025/NĐ-CP.
+33|633.5|61 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+33|645.8|Nghị định 151/2025/NĐ-CP.
+33|656.6|62 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+33|668.9|Nghị định 151/2025/NĐ-CP.
+33|679.6|63 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+33|691.9|Nghị định 151/2025/NĐ-CP.
+33|702.5|64 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+33|714.8|Nghị định 151/2025/NĐ-CP.
+33|725.6|65 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+33|737.8|Nghị định 151/2025/NĐ-CP.
+33|748.6|66 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+33|760.9|Nghị định 151/2025/NĐ-CP.
+33|771.5|67 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+33|783.8|Nghị định 151/2025/NĐ-CP.
+34|73.8|Điều 40. 69 (hết hiệu lực)
+34|101.9|Điều 41. 70 (hết hiệu lực)
+34|130.0|Điều 42. 71 (hết hiệu lực)
+34|154.7|Điều 43. 72 (hết hiệu lực)
+34|181.1|Điều 44. 73 (hết hiệu lực)
+34|209.2|Điều 45. 74 (hết hiệu lực)
+34|237.4|Điều 46. 75 (hết hiệu lực)
+34|263.4|Điều 47. 76 (hết hiệu lực)
+34|312.8|Mục 5
+34|329.0|ĐĂNG KÝ ĐẤT ĐAI, TÀI SẢN GẮN LIỀN VỚI ĐẤT VÀ
+34|345.1|CẤP GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT, QUYỀN SỞ HỮU
+34|361.2|TÀI SẢN GẮN LIỀN VỚI ĐẤT BẰNG PHƯƠNG TIỆN ĐIỆN TỬ
+34|388.2|Điều 48. 77 (hết hiệu lực)
+34|412.3|Điều 49. 78 (hết hiệu lực)
+34|437.5|Điều 50. Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản
+34|453.6|gắn liền với đất điện tử
+34|477.7|1. Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với
+34|493.8|đất điện tử là văn bản điện tử được xác thực trong Hệ thống thông tin quốc gia
+34|541.6|68 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+34|553.9|Nghị định 151/2025/NĐ-CP.
+34|564.5|69 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+34|576.8|Nghị định 151/2025/NĐ-CP.
+34|587.5|70 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+34|599.8|Nghị định 151/2025/NĐ-CP.
+34|610.6|71 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+34|622.9|Nghị định 151/2025/NĐ-CP.
+34|633.5|72 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+34|645.8|Nghị định 151/2025/NĐ-CP.
+34|656.6|73 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+34|668.9|Nghị định 151/2025/NĐ-CP.
+34|679.6|74 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+34|691.9|Nghị định 151/2025/NĐ-CP..
+34|702.5|75 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+34|714.8|Nghị định 151/2025/NĐ-CP.
+34|725.6|76 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+34|737.8|Nghị định 151/2025/NĐ-CP.
+34|748.6|77 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+34|760.9|Nghị định 151/2025/NĐ-CP.
+34|771.5|78 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+34|783.8|Nghị định 151/2025/NĐ-CP.
+35|74.9|về đất đai có giá trị pháp lý như Giấy chứng nhận quyền sử dụng đất, quyền sở
+35|91.0|hữu tài sản gắn liền với đất dạng giấy.
+35|119.1|2. Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với
+35|135.3|đất điện tử được quản lý tập trung, thống nhất trong Hệ thống thông tin quốc gia
+35|151.4|về đất đai trên phạm vi cả nước.
+35|179.5|3. Ủy ban nhân dân cấp tỉnh tổ chức thực hiện việc cấp Giấy chứng nhận
+35|195.5|quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất điện tử khi đảm bảo các
+35|211.6|điều kiện về phần mềm, hạ tầng kỹ thuật công nghệ thông tin, an toàn thông tin
+35|227.7|và các điều kiện khác theo quy định pháp luật về giao dịch điện tử.
+35|256.5|Chương IV
+35|272.6|XÂY DỰNG, QUẢN LÝ, VẬN HÀNH VÀ KHAI THÁC
+35|288.7|HỆ THỐNG THÔNG TIN QUỐC GIA VỀ ĐẤT ĐAI
+35|319.2|Điều 51. Hoạt động xây dựng, quản lý, vận hành và khai thác Hệ thống
+35|335.2|thông tin quốc gia về đất đai
+35|363.3|1. Ban hành quy chế, cơ chế, quy định về xây dựng, quản lý, khai thác và
+35|379.4|sử dụng Hệ thống thông tin quốc gia về đất đai.
+35|407.5|2. Thiết lập, duy trì vận hành, bảo trì, nâng cấp hạ tầng kỹ thuật công nghệ
+35|423.6|thông tin của Hệ thống thông tin quốc gia về đất đai.
+35|451.6|3. Xây dựng, nâng cấp, duy trì phần mềm của Hệ thống thông tin quốc gia
+35|467.9|về đất đai.
+35|495.9|4. Xây dựng, cập nhật cơ sở dữ liệu quốc gia về đất đai; quản lý, quản trị,
+35|512.0|kết nối, chia sẻ cơ sở dữ liệu quốc gia về đất đai.
+35|540.1|5. Lưu trữ, bảo mật, bảo đảm an toàn thông tin, an ninh mạng cho Hệ thống
+35|556.2|thông tin quốc gia về đất đai.
+35|584.3|6. Thanh tra, kiểm tra, giám sát việc chấp hành các quy định của pháp luật
+35|600.5|về xây dựng, quản lý, vận hành, khai thác và sử dụng Hệ thống thông tin quốc
+35|616.5|gia về đất đai.
+35|644.7|7. Quản lý các hoạt động dịch vụ trong việc xây dựng, cung cấp dịch vụ hạ
+35|660.7|tầng kỹ thuật công nghệ thông tin, phần mềm, xây dựng cơ sở dữ liệu và cung
+35|676.8|cấp các sản phẩm, dịch vụ gia tăng sử dụng thông tin từ cơ sở dữ liệu, hệ thống
+35|692.9|thông tin đất đai.
+35|721.0|8. Hướng dẫn, triển khai việc cung cấp dịch vụ công trực tuyến và giao
+35|737.2|dịch điện tử về đất đai.
+35|765.2|9. Đào tạo, tập huấn, bồi dưỡng nâng cao năng lực xây dựng, quản lý, vận
+36|74.9|hành, khai thác và sử dụng Hệ thống thông tin quốc gia về đất đai.
+36|103.0|10. Các nội dung hoạt động khác theo quy định của pháp luật.
+36|131.1|Điều 52. Xây dựng, cập nhật và quản lý cơ sở dữ liệu quốc gia về đất đai
+36|159.3|1. Cơ sở dữ liệu quốc gia về đất đai theo quy định tại khoản 1 Điều 165 của
+36|176.1|Luật Đất đai được phân cấp quản lý gồm:
+36|205.0|a) Cơ sở dữ liệu do trung ương quản lý: Cơ sở dữ liệu đất đai do trung
+36|221.9|ương xây dựng và cơ sở dữ liệu đất đai của các tỉnh, thành phố trực thuộc trung
+36|238.9|ương được đồng bộ, tích hợp lên trung ương;
+36|267.8|b) Cơ sở dữ liệu do các tỉnh, thành phố trực thuộc trung ương quản lý: Cơ
+36|284.7|sở dữ liệu đất đai do địa phương xây dựng trong phạm vi tỉnh, thành phố trực
+36|301.6|thuộc trung ương.
+36|330.4|2. Cơ sở dữ liệu quốc gia về đất đai được xây dựng, kết nối, chia sẻ phù
+36|347.4|hợp với Khung kiến trúc tổng thể quốc gia số, đáp ứng về tiêu chuẩn, quy chuẩn
+36|364.3|kỹ thuật của cơ sở dữ liệu quốc gia về đất đai.
+36|393.2|3. Việc xây dựng cơ sở dữ liệu quốc gia về đất đai phải đảm bảo tính đầy
+36|410.1|đủ, chính xác, phù hợp với hồ sơ, tài liệu quản lý đất đai đã được các cơ quan có
+36|427.0|thẩm quyền phê duyệt, ký duyệt, xác nhận theo quy định của pháp luật.
+36|456.0|4. Cơ sở dữ liệu quốc gia về đất đai chứa dữ liệu phục vụ lưu trữ, chia sẻ
+36|472.8|theo quy định của Chính phủ về quản lý, kết nối và chia sẻ dữ liệu số của cơ
+36|489.7|quan nhà nước gồm dữ liệu chủ, dữ liệu mở, dữ liệu danh mục dùng chung, dữ
+36|506.6|liệu địa chỉ số của thửa đất, tài sản gắn liền với đất và dữ liệu kết nối, chia sẻ.
+36|535.5|a) Dữ liệu chủ là dữ liệu chứa thông tin cơ bản nhất về đất đai, làm cơ sở
+36|552.5|tham chiếu, đồng bộ dữ liệu đất đai với các cơ sở dữ liệu quốc gia khác, cơ sở
+36|569.4|dữ liệu của các bộ, ngành, địa phương;
+36|598.3|b) Dữ liệu mở là dữ liệu đất đai được công bố rộng rãi cho cơ quan, tổ
+36|615.2|chức, cá nhân tự do sử dụng, tái sử dụng, chia sẻ và miễn phí. Cơ quan, tổ chức,
+36|632.0|cá nhân được tự do truy cập sử dụng dữ liệu mở, không yêu cầu khai báo định
+36|649.0|danh khi khai thác, sử dụng dữ liệu mở;
+36|677.9|c) Dữ liệu danh mục dùng chung là dữ liệu về các danh mục, bảng mã phân
+36|694.8|loại thuộc lĩnh vực đất đai do cơ quan nhà nước có thẩm quyền ban hành, được
+36|711.7|sử dụng chung trong các hệ thống thông tin, cơ sở dữ liệu bảo đảm việc tích
+36|728.7|hợp, trao đổi, chia sẻ dữ liệu đồng bộ, thống nhất;
+36|757.6|d) Dữ liệu địa chỉ số của thửa đất, tài sản gắn liền với đất là tập hợp thông
+36|774.4|tin về vị trí, tọa độ và các thông tin liên quan khác của thửa đất hoặc tài sản gắn
+37|74.9|liền với đất để phục vụ việc xác định vị trí của thửa đất hoặc tài sản gắn liền với
+37|91.9|đất thông qua phương tiện điện tử;
+37|120.8|đ) Dữ liệu kết nối, chia sẻ là dữ liệu đất đai được chia sẻ với bộ, ngành, địa
+37|136.9|phương phục vụ hoạt động của các cơ quan nhà nước và giải quyết thủ tục hành
+37|152.9|chính, đơn giản hóa thủ tục hành chính cho người dân, doanh nghiệp.
+37|181.0|5. Đối với thành phần cơ sở dữ liệu về văn bản quy phạm pháp luật về đất
+37|197.1|đai theo quy định tại khoản 1 Điều 165 của Luật Đất đai được kết nối, chia sẻ từ
+37|213.3|cơ sở dữ liệu quốc gia về văn bản pháp luật để khai thác, sử dụng.
+37|241.4|6. Đối với thành phần cơ sở dữ liệu về thanh tra, kiểm tra, tiếp công dân,
+37|257.5|giải quyết tranh chấp, khiếu nại, tố cáo về đất đai theo quy định tại khoản 1 Điều
+37|273.6|165 của Luật Đất đai được kết nối, chia sẻ từ cơ sở dữ liệu về thanh tra, kiểm tra
+37|289.6|và cơ sở dữ liệu về khiếu nại, tố cáo để khai thác, sử dụng theo quy định.
+37|317.7|7. Việc cập nhật cơ sở dữ liệu quốc gia về đất đai phải được thực hiện
+37|333.9|thường xuyên, đảm bảo tính pháp lý, chính xác, tính duy nhất của đối tượng, đầy
+37|350.0|đủ, kịp thời trong quá trình giải quyết thủ tục hành chính về đất đai thông qua
+37|366.1|phần mềm của Hệ thống thông tin quốc gia về đất đai; đối với các trường hợp có
+37|382.2|thay đổi, biến động về thông tin, dữ liệu được cơ quan có thẩm quyền phê duyệt
+37|398.2|mà không gắn với việc thực hiện thủ tục hành chính về đất đai của người sử
+37|414.3|dụng đất, chủ sở hữu tài sản gắn liền với đất thì phải cập nhật, chỉnh lý, bổ sung
+37|430.4|vào cơ sở dữ liệu quốc gia về đất đai.
+37|457.5|8. Bộ trưởng Bộ Nông nghiệp và Môi trường79 quy định chi tiết quy trình
+37|474.7|kỹ thuật xây dựng cơ sở dữ liệu quốc gia về đất đai.
+37|502.8|Điều 53. Địa chỉ số của thửa đất, tài sản gắn liền với đất
+37|530.9|1. Dữ liệu địa chỉ số của thửa đất, tài sản gắn liền với đất bao gồm dữ liệu
+37|546.9|vị trí địa lý, dữ liệu thuộc tính được lưu trữ trong cơ sở dữ liệu quốc gia về đất
+37|563.0|đai để làm cơ sở tham chiếu, kết nối, chia sẻ dữ liệu đất đai với cơ sở dữ liệu của
+37|579.2|các bộ, ngành, địa phương.
+37|607.3|2. Nội dung thông tin địa chỉ số của thửa đất, tài sản gắn liền với đất
+37|635.4|a) Mã địa chỉ số: Tập hợp các ký tự số để xác định đối tượng (thửa đất, tài
+37|651.5|sản gắn liền với đất) được gán địa chỉ số duy nhất trên phạm vi cả nước;
+37|679.6|b) Tên hoặc dấu hiệu nhận biết đối tượng: Tên hoặc miêu tả đặc điểm, dấu
+37|695.7|hiệu nhận biết của đối tượng được gán địa chỉ số;
+37|748.6|79 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+37|760.9|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+37|772.3|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+38|74.9|c) Địa chỉ hành chính hoặc khu vực hành chính của đối tượng: Địa chỉ hành
+38|89.9|chính hoặc thông tin khu vực hành chính của đối tượng như thôn, xã,80 tỉnh;
+38|107.1|thông tin về số phòng, tên tầng, tên tòa nhà trong trường hợp là căn hộ chung cư;
+38|123.3|mã bưu chính của thửa đất, tài sản gắn liền với đất (nếu có);
+38|151.4|d) Vị trí địa lý: Tọa độ vị trí của đối tượng được gán địa chỉ số;
+38|179.5|đ) Các trường thông tin liên quan khác: Họ và tên, số định danh cá nhân, số
+38|195.5|điện thoại di động, địa chỉ thư điện tử... của người sử dụng đất, chủ sở hữu tài
+38|211.6|sản gắn liền với đất được gán địa chỉ số.
+38|238.6|3. Bộ Nông nghiệp và Môi trường81 xây dựng, cung cấp, chia sẻ dữ liệu địa
+38|255.8|chỉ số của thửa đất, tài sản gắn liền với đất cho Bộ Công an để xây dựng, cập
+38|272.0|nhật vào cơ sở dữ liệu tổng hợp quốc gia.
+38|300.1|Điều 54. Kết nối liên thông, chia sẻ cơ sở dữ liệu quốc gia về đất đai
+38|329.0|1. Cơ sở dữ liệu quốc gia về đất đai được đồng bộ, cập nhật về Trung tâm
+38|345.9|dữ liệu quốc gia và kết nối liên thông với các cơ sở dữ liệu quốc gia khác, cơ sở
+38|362.7|dữ liệu của các bộ, ngành, địa phương để chia sẻ thông tin, dữ liệu đất đai phục
+38|379.6|vụ hoạt động của các cơ quan nhà nước và giải quyết thủ tục hành chính, đơn
+38|396.6|giản hóa thủ tục hành chính cho người dân, doanh nghiệp theo quy định của pháp
+38|413.5|luật về quản lý, kết nối và chia sẻ dữ liệu số của cơ quan nhà nước.
+38|442.4|2. Việc chia sẻ thông tin, dữ liệu đất đai thực hiện thông qua các dịch vụ
+38|459.3|trên nền tảng tích hợp, chia sẻ dữ liệu quốc gia (NDXP), nền tảng tích hợp, chia
+38|475.2|sẻ dữ liệu của Bộ Nông nghiệp và Môi trường82, nền tảng tích hợp, chia sẻ dữ
+38|493.1|liệu cấp tỉnh (LGSP) được quy định về Khung kiến trúc tổng thể quốc gia số và
+38|510.0|các nền tảng chia sẻ khác theo quy định của pháp luật. Các tiêu chuẩn kỹ thuật
+38|526.9|dịch vụ chia sẻ thông tin, dữ liệu đất đai thực hiện theo quy định về kết nối của
+38|543.8|cơ sở dữ liệu quốc gia với các hệ thống thông tin cơ sở dữ liệu khác.
+38|572.7|3. Cơ sở dữ liệu quốc gia khác, cơ sở dữ liệu của bộ, ngành, địa phương
+38|589.7|được kết nối với cơ sở dữ liệu quốc gia về đất đai nếu đáp ứng đủ các điều kiện
+38|606.6|sau đây:
+38|702.5|80 Từ “huyện” được bãi bỏ theo quy định tại điểm c khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có
+38|714.8|hiệu lực từ ngày 15 tháng 8 năm 2025.
+38|725.6|81 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+38|737.8|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+38|749.4|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+38|760.1|82 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+38|772.3|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+38|783.8|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+39|74.9|a) Đáp ứng tiêu chuẩn kết nối và tuân thủ các quy định, hướng dẫn kỹ thuật
+39|91.9|về trao đổi dữ liệu, quy định quản lý, kết nối và chia sẻ dữ liệu số của cơ quan
+39|108.8|nhà nước;
+39|137.7|b) Đáp ứng các quy định về an toàn, bảo mật thông tin, các quy định về
+39|154.6|quyền sở hữu trí tuệ liên quan đến dữ liệu và quyền riêng tư của tổ chức, cá nhân.
+39|182.3|4. Bộ Nông nghiệp và Môi trường83 chủ trì thực hiện quản lý, kết nối, chia
+39|200.3|sẻ cơ sở dữ liệu quốc gia về đất đai với các cơ sở dữ liệu quốc gia khác, cơ sở dữ
+39|217.3|liệu của các bộ, ngành, địa phương theo quy định của Chính phủ về quản lý, kết
+39|234.2|nối và chia sẻ dữ liệu số của cơ quan nhà nước.
+39|263.1|5. Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương chủ trì thực
+39|280.0|hiện việc quản lý, kết nối, chia sẻ cơ sở dữ liệu đất đai của địa phương với các
+39|297.0|cơ sở dữ liệu của các sở, ban, ngành ở địa phương theo quy định của Chính phủ
+39|313.8|về quản lý, kết nối và chia sẻ dữ liệu số của cơ quan nhà nước.
+39|342.7|Điều 55. Dịch vụ công trực tuyến về đất đai
+39|370.8|1. Dịch vụ công trực tuyến về đất đai được thực hiện qua Cổng dịch vụ
+39|385.9|công Quốc gia, Cổng dịch vụ công Bộ Nông nghiệp và Môi trường84 và Cổng
+39|403.0|dịch vụ công của tỉnh.
+39|431.1|2. Cơ quan quản lý Cổng dịch vụ công xác định và công bố quy định về
+39|447.2|định danh và xác thực điện tử của chủ thể tham gia giao dịch dịch vụ công trực
+39|463.3|tuyến về đất đai trên cổng dịch vụ công và tuân thủ quy định của pháp luật về
+39|479.4|định danh và xác thực điện tử.
+39|506.5|3. Bộ Nông nghiệp và Môi trường85 công bố công khai danh mục dịch vụ
+39|523.7|công trực tuyến về đất đai, mức độ cung cấp dịch vụ công trực tuyến toàn trình
+39|539.7|hoặc một phần để cho các cơ quan, tổ chức, cá nhân được biết.
+39|567.8|4. Căn cứ điều kiện cụ thể về hạ tầng kỹ thuật công nghệ thông tin và cơ sở
+39|583.9|dữ liệu đất đai đang quản lý, cơ quan tiếp nhận hồ sơ và trả kết quả giải quyết
+39|600.0|thủ tục hành chính về đất đai có trách nhiệm tổ chức việc tiếp nhận hồ sơ và trả
+39|616.1|kết quả giải quyết thủ tục hành chính trên môi trường điện tử theo quy định của
+39|632.3|Chính phủ.
+39|679.6|83 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+39|691.9|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+39|703.3|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+39|714.1|84 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+39|726.3|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+39|737.8|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+39|748.6|85 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+39|760.9|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+39|772.3|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước
+40|74.9|5. Việc kết nối, chia sẻ dữ liệu, liên thông điện tử giữa các cơ quan để giải
+40|91.0|quyết thủ tục hành chính thực hiện theo quy định của pháp luật về thực hiện thủ
+40|107.1|tục hành chính trên môi trường điện tử và pháp luật về thực hiện cơ chế một cửa,
+40|123.3|một cửa liên thông.
+40|149.3|Điều 56. Giao dịch điện tử về đất đai
+40|175.4|1. Giao dịch điện tử về đất đai gồm các giao dịch về đất đai được thực hiện
+40|191.6|bằng phương tiện điện tử thông qua hệ thống thông tin phục vụ giao dịch điện
+40|207.7|tử. Giao dịch điện tử về đất đai được thực hiện khi đáp ứng các điều kiện cho
+40|223.7|phép các bên thực hiện các giao dịch theo quy định của pháp luật về giao dịch
+40|239.8|điện tử.
+40|265.9|2. Các cơ quan, tổ chức, cá nhân tham gia thực hiện các giao dịch điện tử
+40|282.1|về đất đai phải tuân thủ quy định của pháp luật về giao dịch điện tử, pháp luật về
+40|298.2|an toàn thông tin mạng, pháp luật về an ninh mạng và quy định khác của pháp
+40|314.2|luật.
+40|340.3|Điều 57. Bảo đảm an toàn và chế độ bảo mật thông tin, dữ liệu đất đai
+40|366.4|1. Hệ thống thông tin quốc gia về đất đai phải đáp ứng theo yêu cầu bảo
+40|382.5|đảm an toàn hệ thống thông tin theo quy định của pháp luật về bảo đảm an toàn
+40|398.6|hệ thống thông tin theo cấp độ được cấp có thẩm quyền phê duyệt và các pháp
+40|414.8|luật khác có liên quan.
+40|439.8|2. Bộ Nông nghiệp và Môi trường86 là cơ quan chủ quản Hệ thống thông tin
+40|456.9|quốc gia về đất đai, chịu trách nhiệm chỉ đạo, đôn đốc, tổ chức thực hiện bảo
+40|473.0|đảm an ninh thông tin và an toàn thông tin theo cấp độ; định kỳ hằng năm chỉ
+40|489.1|đạo thực hiện kiểm tra, đánh giá an toàn thông tin và diễn tập ứng cứu sự cố cho
+40|505.3|hệ thống; chỉ đạo tổ chức đào tạo, bồi dưỡng, tuyên truyền, phổ biến và nâng
+40|521.4|cao nhận thức về an toàn thông tin cho người sử dụng hệ thống.
+40|547.4|3. Đơn vị chuyên trách về công nghệ thông tin thuộc Bộ Nông nghiệp và
+40|562.4|Môi trường87 làm nhiệm vụ tham mưu, tổ chức thực thi, đôn đốc, kiểm tra, giám
+40|579.7|sát công tác bảo đảm an toàn thông tin theo cấp độ cho hệ thống.
+40|605.7|4. Đơn vị vận hành Hệ thống thông tin quốc gia về đất đai có trách nhiệm
+40|621.8|xác định cấp độ và thực hiện bảo đảm an toàn thông tin theo cấp độ; lập hồ sơ và
+40|637.9|thực hiện đăng ký Hệ thống thông tin quốc gia về đất đai vào Danh mục hệ
+40|654.1|thống thông tin quan trọng về an ninh quốc gia; định kỳ đánh giá hiệu quả của
+40|670.2|các biện pháp đảm bảo an toàn thông tin và đề xuất điều chỉnh kịp thời; phối
+40|725.6|86 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+40|737.8|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+40|749.4|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+40|760.1|87 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+40|772.3|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+40|783.8|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+41|74.9|hợp với các đơn vị và cơ quan chức năng thực hiện đánh giá, giám sát và ứng
+41|91.0|cứu sự cố theo quy định.
+41|117.1|5. Chế độ bảo mật thông tin, dữ liệu đất đai phải thực hiện theo quy định
+41|133.3|của pháp luật về bảo vệ bí mật nhà nước. Danh mục bí mật nhà nước về đất đai
+41|149.3|được quy định tại Quyết định của Thủ tướng Chính phủ về ban hành danh mục
+41|165.4|bí mật nhà nước lĩnh vực tài nguyên và môi trường.
+41|191.5|Điều 58. Công bố thông tin, dữ liệu đất đai
+41|217.6|1. Cổng thông tin quốc gia về đất đai là một bộ phận của Hệ thống thông
+41|233.7|tin quốc gia về đất đai, được sử dụng để công bố, chia sẻ, cung cấp các dịch vụ
+41|249.8|để khai thác và sử dụng thông tin, dữ liệu đất đai từ cơ sở dữ liệu quốc gia về đất
+41|264.9|đai. Cục Quản lý đất đai88, Bộ Nông nghiệp và Môi trường89 công bố trên Cổng
+41|282.1|thông tin quốc gia về đất đai các thông tin, dữ liệu:
+41|308.1|a) Danh mục các thông tin, dữ liệu thuộc cơ sở dữ liệu quốc gia về đất đai;
+41|334.2|b) Thông tin về quy hoạch, kế hoạch sử dụng đất; bảng giá đất đã được
+41|350.4|công bố; thông tin về các thủ tục hành chính trong lĩnh vực đất đai; các văn bản
+41|366.4|quy phạm pháp luật về đất đai;
+41|392.5|c) Dữ liệu mở của cơ sở dữ liệu quốc gia về đất đai.
+41|418.6|2. Ủy ban nhân dân cấp tỉnh có trách nhiệm công bố trên trang thông tin
+41|434.7|điện tử của Ủy ban nhân dân cấp tỉnh hoặc trang thông tin điện tử của Sở Nông
+41|449.7|nguyên và Môi trường90 các thông tin, dữ liệu:
+41|477.0|a) Danh mục các thông tin, dữ liệu thuộc phạm vi cơ sở dữ liệu đất đai ở
+41|493.1|tỉnh, thành phố trực thuộc trung ương;
+41|519.1|b) Thông tin về quy hoạch, kế hoạch sử dụng đất; bảng giá đất đã được
+41|535.3|công bố; thông tin về các thủ tục hành chính trong lĩnh vực đất đai; các văn bản
+41|551.4|quy phạm pháp luật về đất đai;
+41|577.4|c) Dữ liệu mở thuộc phạm vi cơ sở dữ liệu đất đai của tỉnh, thành phố trực
+41|594.3|thuộc trung ương.
+41|621.2|3. Việc công bố danh mục thông tin, dữ liệu đất đai phải tuân thủ theo các
+41|638.1|quy định về bảo vệ bí mật nhà nước trong lĩnh vực đất đai và theo quy định của
+41|655.1|pháp luật khác có liên quan.
+41|702.5|88 Cụm từ “Cục Đăng ký và Dữ liệu thông tin đất đai” được thay thế bằng cụm từ “Cục Quản lý đất đai”
+41|714.8|theo quy định tại điểm a khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu lực từ ngày 15 tháng 8 năm 2025.
+41|725.6|89 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+41|737.8|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+41|749.4|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+41|760.1|90 Cụm từ “Sở Tài nguyên và Môi trường” được thay thế bằng cụm từ “Sở Nông nghiệp và Môi trường”
+41|772.3|theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc hội quy
+41|783.8|định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+42|74.9|Điều 59. Các hình thức khai thác và sử dụng thông tin, dữ liệu đất đai
+42|101.8|Việc khai thác và sử dụng thông tin, dữ liệu đất đai được thực hiện theo các
+42|118.7|hình thức sau:
+42|145.6|1. Khai thác trực tuyến trên Cổng thông tin đất đai quốc gia, Cổng dịch vụ
+42|161.4|công quốc gia, Cổng dịch vụ công của Bộ Nông nghiệp và Môi trường91, Cổng
+42|179.5|dịch vụ công cấp tỉnh, qua dịch vụ tin nhắn SMS, qua dịch vụ web service và
+42|196.4|API; khai thác qua các tiện ích, ứng dụng tạo ra sản phẩm, giá trị gia tăng từ cơ
+42|213.3|sở dữ liệu quốc gia về đất đai theo quy định.
+42|240.2|2. Khai thác trực tiếp tại trụ sở cơ quan cung cấp dữ liệu đất đai hoặc Bộ
+42|257.1|phận Tiếp nhận và Trả kết quả giải quyết thủ tục hành chính.
+42|284.0|3. Khai thác qua các hình thức khác theo quy định của pháp luật.
+42|309.8|Điều 60. 92 (hết hiệu lực)
+42|337.8|Điều 61. Những trường hợp không cung cấp thông tin, dữ liệu đất đai
+42|363.9|1. Thông tin, dữ liệu đất đai thuộc bí mật nhà nước theo quy định của pháp
+42|380.0|luật. Khi thông tin thuộc bí mật nhà nước được giải mật thì công dân được tiếp
+42|396.1|cận theo quy định của pháp luật về tiếp cận thông tin và quy định của Nghị định
+42|412.2|này.
+42|438.2|2. Những thông tin, dữ liệu đất đai gây nguy hại đến lợi ích của Nhà nước,
+42|454.4|ảnh hưởng xấu đến quốc phòng, an ninh quốc gia, quan hệ quốc tế, trật tự, an
+42|470.5|toàn xã hội mà pháp luật quy định.
+42|496.5|3. Thông tin về người sử dụng đất, chủ sở hữu tài sản gắn liền với đất mà
+42|512.7|chưa được sự đồng ý của người sử dụng đất, chủ sở hữu tài sản gắn liền với đất
+42|528.8|đó, trừ trường hợp phục vụ hoạt động điều tra, thi hành án dân sự, xác minh xử
+42|544.9|lý hành vi vi phạm pháp luật và phục vụ công tác quản lý nhà nước của cơ quan
+42|561.0|có thẩm quyền.
+42|587.0|4. Văn bản, phiếu yêu cầu cung cấp thông tin, dữ liệu không hợp lệ theo
+42|603.2|quy định.
+42|629.3|5. Tổ chức, cá nhân yêu cầu cung cấp thông tin, dữ liệu đất đai nhưng
+42|645.5|không thực hiện nộp phí khai thác, sử dụng tài liệu đất đai hoặc giá sản phẩm,
+42|661.6|dịch vụ gia tăng sử dụng thông tin từ cơ sở dữ liệu, Hệ thống thông tin quốc gia
+42|677.7|về đất đai theo quy định.
+42|725.6|91 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+42|737.8|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+42|749.4|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+42|771.5|92 Điều này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+42|783.8|Nghị định 151/2025/NĐ-CP.
+43|74.9|Điều 62. Phí khai thác và sử dụng tài liệu đất đai và giá cung cấp dịch
+43|91.0|vụ thông tin, dữ liệu đất đai từ Hệ thống thông tin quốc gia về đất đai
+43|117.1|1. Phí khai thác và sử dụng tài liệu đất đai từ Hệ thống thông tin quốc gia
+43|133.3|về đất đai được thực hiện theo quy định về mức thu, chế độ thu, nộp, quản lý, sử
+43|149.3|dụng phí khai thác và sử dụng tài liệu đất đai từ Hệ thống thông tin quốc gia về
+43|165.4|đất đai do Bộ Tài chính ban hành.
+43|191.5|Trường hợp khai thác và sử dụng tài liệu đất đai chưa có trong Hệ thống
+43|207.7|thông tin quốc gia về đất đai thì phí khai thác và sử dụng tài liệu đất đai thực
+43|223.7|hiện theo quy định của pháp luật về phí và lệ phí.
+43|249.8|2. Giá cung cấp dịch vụ thông tin, dữ liệu đất đai từ Hệ thống thông tin
+43|266.0|quốc gia về đất đai được thực hiện theo quy định về giá sản phẩm, dịch vụ gia
+43|282.1|tăng sử dụng thông tin từ cơ sở dữ liệu, Hệ thống thông tin quốc gia về đất đai
+43|297.1|do Bộ Nông nghiệp và Môi trường93 ban hành.
+43|324.2|3. Việc khai thác và sử dụng thông tin, dữ liệu đất đai được công bố theo
+43|340.3|quy định tại Nghị định này thì không phải trả phí khai thác và sử dụng tài liệu
+43|356.5|đất đai.
+43|382.5|4. Việc miễn, giảm phí khi khai thác và sử dụng tài liệu đất đai từ Hệ thống
+43|399.8|thông tin quốc gia về đất đai được thực hiện theo quy định pháp luật về phí và lệ
+43|417.0|phí.
+43|444.2|Trường hợp phục vụ cho mục đích quốc phòng, an ninh, phòng, chống
+43|461.5|thiên tai thì được miễn, giảm theo quy định của pháp luật; miễn phí cho các bộ,
+43|478.8|ngành, địa phương khi kết nối, chia sẻ cơ sở dữ liệu quốc gia về đất đai với các
+43|495.9|cơ sở dữ liệu quốc gia khác, cơ sở dữ liệu của các bộ, ngành, địa phương để chia
+43|513.2|sẻ thông tin, dữ liệu đất đai phục vụ hoạt động của các cơ quan nhà nước và giải
+43|530.5|quyết thủ tục hành chính, đơn giản hóa thủ tục hành chính cho người dân, doanh
+43|547.7|nghiệp theo quy định của Chính phủ về quản lý, kết nối và chia sẻ dữ liệu số của
+43|564.9|cơ quan nhà nước.
+43|592.2|5. Việc khai thác và sử dụng tài liệu đất đai theo yêu cầu thì phải trả phí
+43|609.5|khai thác và sử dụng tài liệu đất đai hoặc phải trả giá cung cấp sản phẩm, dịch
+43|626.6|vụ gia tăng sử dụng thông tin từ cơ sở dữ liệu, Hệ thống thông tin quốc gia về
+43|643.9|đất đai. Việc miễn, giảm phí, lệ phí khai thác và sử dụng tài liệu đất đai được
+43|661.2|thực hiện theo quy định tại khoản 4 Điều này.
+43|688.3|Điều 63. Trách nhiệm của cơ quan, tổ chức, cá nhân trong việc cung
+43|748.6|93 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+43|760.9|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+43|772.3|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+44|74.9|cấp và khai thác, sử dụng thông tin, dữ liệu đất đai
+44|102.2|1. Trách nhiệm của cơ quan, tổ chức, cá nhân trong việc cung cấp thông tin,
+44|119.5|dữ liệu đất đai:
+44|146.6|a) Thực hiện đầy đủ các trách nhiệm theo quy định của pháp luật về tiếp
+44|163.9|cận thông tin và quy định của pháp luật về bảo vệ bí mật nhà nước;
+44|191.1|b) Bảo đảm cho tổ chức, cá nhân truy cập thuận tiện; có công cụ tìm kiếm
+44|208.4|dữ liệu thường xuyên được nâng cấp, cải tiến theo hướng thân thiện với người
+44|225.7|dùng, dễ sử dụng và chính xác;
+44|252.8|c) Bảo đảm khuôn dạng dữ liệu theo quy định kỹ thuật để dễ dàng tải
+44|270.1|xuống, hiển thị nhanh chóng và in ấn bằng các phương tiện điện tử phổ biến;
+44|297.3|d) Hỗ trợ tổ chức, cá nhân truy cập Hệ thống thông tin quốc gia về đất đai;
+44|324.6|đ) Bảo đảm tính chính xác, thống nhất về nội dung, cập nhật thường xuyên
+44|341.8|và kịp thời của dữ liệu trong Hệ thống thông tin quốc gia về đất đai;
+44|369.1|e) Trường hợp tạm ngừng cung cấp dữ liệu, dịch vụ có liên quan trên môi
+44|386.4|trường mạng thì phải có trách nhiệm thông báo công khai trước 07 ngày làm
+44|403.5|việc, trừ trường hợp bất khả kháng;
+44|430.8|g) Người cung cấp thông tin có một trong các hành vi quy định tại Điều 11
+44|446.8|Luật Tiếp cận thông tin mà gây thiệt hại thì cơ quan cung cấp dữ liệu đất đai
+44|463.1|phải bồi thường thiệt hại, cá nhân có hành vi vi phạm có trách nhiệm hoàn trả
+44|479.1|theo quy định của pháp luật về trách nhiệm bồi thường của Nhà nước.
+44|505.2|2. Trách nhiệm của cơ quan, tổ chức, cá nhân trong việc khai thác và sử
+44|522.1|dụng thông tin, dữ liệu đất đai:
+44|549.0|a) Không được cung cấp cho bên thứ ba dữ liệu do cơ quan nhà nước có
+44|565.9|thẩm quyền cung cấp cho mình để khai thác, sử dụng đối với các thông tin, dữ
+44|582.8|liệu mật, hạn chế tiếp cận theo quy định của pháp luật;
+44|609.7|b) Thông báo kịp thời cho cơ quan cung cấp dữ liệu đất đai về những sai
+44|626.6|sót của thông tin, dữ liệu đã cung cấp;
+44|653.5|c) Truy cập đúng địa chỉ, mã khoá; không được làm lộ địa chỉ, mã khoá
+44|670.5|truy cập đã được cấp, khi bị mất quyền truy cập cần báo ngay cho cơ quan quản
+44|687.4|lý hệ thống thông tin đất đai kịp thời xử lý;
+44|714.3|d) Khai thác dữ liệu trong phạm vi được cấp, sử dụng dữ liệu đúng mục
+44|731.2|đích, không xâm nhập trái phép cơ sở dữ liệu đất đai;
+44|758.0|đ) Không được thay đổi, xóa, huỷ, sao chép, tiết lộ, hiển thị, di chuyển trái
+44|775.0|phép một phần hoặc toàn bộ dữ liệu; không được tạo ra hoặc phát tán chương
+45|74.9|trình phần mềm làm rối loạn, thay đổi, phá hoại hệ thống thông tin quốc gia về
+45|91.9|đất đai.
+45|120.8|Điều 64. Trách nhiệm quản lý nhà nước về Hệ thống thông tin quốc gia
+45|137.7|về đất đai
+45|165.5|1. Bộ Nông nghiệp và Môi trường94 có trách nhiệm sau đây:
+45|195.4|a) Cơ quan chủ quản của Hệ thống thông tin quốc gia về đất đai, chịu trách
+45|212.3|nhiệm trước Chính phủ thực hiện chức năng quản lý nhà nước đối với Hệ thống
+45|229.3|thông tin quốc gia về đất đai để quản lý tập trung và phân cấp, phân quyền thống
+45|246.2|nhất từ trung ương đến địa phương;
+45|275.1|b) Quản lý tập trung, thống nhất cơ sở dữ liệu quốc gia về đất đai, phân
+45|292.0|quyền quản lý cho Ủy ban nhân dân các tỉnh quản lý cơ sở dữ liệu đất đai trong
+45|309.0|phạm vi địa phương;
+45|337.8|c) Chủ trì, phối hợp với các cơ quan có liên quan trình, ban hành các văn
+45|354.7|bản quy phạm pháp luật, cơ chế, chính sách về xây dựng, quản lý, khai thác, sử
+45|371.6|dụng Hệ thống thông tin quốc gia về đất đai;
+45|400.5|d) Tổ chức xây dựng cơ sở dữ liệu đất đai do trung ương xây dựng; tích
+45|416.6|hợp cơ sở dữ liệu đất đai thuộc phạm vi của địa phương vào cơ sở dữ liệu quốc
+45|432.7|gia về đất đai; quản lý cơ sở dữ liệu đất đai do trung ương xây dựng và cơ sở dữ
+45|447.7|liệu đất đai của các tỉnh, thành phố 95đã được tích hợp lên trung ương; cập nhật
+45|465.0|kết quả điều tra cơ bản và các dữ liệu, thông tin có liên quan đến đất đai của các
+45|481.1|bộ, ngành, cơ quan có liên quan vào cơ sở dữ liệu quốc gia về đất đai;
+45|509.1|đ) Tổ chức xây dựng, quản lý, vận hành, bảo trì, nâng cấp hạ tầng kỹ thuật
+45|525.2|công nghệ thông tin tại trung ương và phần mềm của Hệ thống thông tin quốc
+45|541.3|gia về đất đai bảo đảm quản trị, vận hành hệ thống cơ sở dữ liệu quốc gia về đất
+45|557.4|đai tập trung, thống nhất, đến năm 2025 đưa Hệ thống thông tin quốc gia về đất
+45|573.6|đai vào vận hành, khai thác;
+45|601.7|e) Chịu trách nhiệm bảo đảm an toàn và bảo mật thông tin của Hệ thống
+45|617.7|thông tin quốc gia về đất đai, có các biện pháp tổ chức, quản lý vận hành, nghiệp
+45|633.8|vụ và kỹ thuật nhằm bảo đảm an toàn, bảo mật dữ liệu, an toàn thông tin mạng;
+45|649.9|thực hiện kiểm tra, đánh giá an toàn thông tin, quản lý rủi ro và các biện pháp
+45|666.0|phù hợp để bảo đảm an toàn thông tin;
+45|737.1|94 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+45|749.4|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+45|760.9|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+45|771.5|95 Cụm từ “63 tỉnh, thành phố” được thay thế bằng cụm từ “các tỉnh, thành phố” theo quy định tại điểm
+45|783.8|a khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có hiệu lực từ ngày 15 tháng 8 năm 2025.
+46|74.9|g) Kết nối, chia sẻ thông tin từ cơ sở dữ liệu quốc gia về đất đai với Cổng
+46|91.0|dịch vụ công quốc gia, các hệ thống thông tin, cơ sở dữ liệu các bộ, ngành, địa
+46|107.1|phương và cung cấp thông tin đất đai cho các tổ chức, cá nhân theo quy định của
+46|123.3|pháp luật;
+46|151.4|h) Tổ chức, thực hiện dịch vụ công trực tuyến, giao dịch điện tử trong lĩnh
+46|167.5|vực đất đai theo quy định của pháp luật;
+46|195.5|i) Thanh tra, kiểm tra việc xây dựng, quản lý, vận hành, khai thác và sử
+46|211.6|dụng Hệ thống thông tin quốc gia về đất đai;
+46|239.7|k) Xây dựng các báo cáo tổng hợp, định kỳ công bố các thông tin cơ bản
+46|255.8|trong cơ sở dữ liệu quốc gia về đất đai theo quy định;
+46|284.0|l) Xây dựng, đào tạo, bồi dưỡng, nâng cao năng lực, trình độ cán bộ, công
+46|300.1|chức, viên chức và người lao động đáp ứng yêu cầu xây dựng, quản lý, vận
+46|316.2|hành, khai thác và sử dụng Hệ thống thông tin quốc gia về đất đai;
+46|344.2|m) Hướng dẫn, hỗ trợ kỹ thuật cho các địa phương sử dụng Hệ thống thông
+46|360.3|tin quốc gia về đất đai để quản lý cơ sở dữ liệu đất đai thuộc phạm vi của địa
+46|376.4|phương;
+46|403.5|n) Bộ Nông nghiệp và Môi trường96 có trách nhiệm bảo đảm nhân lực,
+46|420.7|được thuê các tổ chức, chuyên gia theo quy định của pháp luật để thực hiện các
+46|436.8|hoạt động xây dựng, quản lý, vận hành và khai thác Hệ thống thông tin quốc gia
+46|452.8|về đất đai.
+46|480.9|2. Các bộ, ngành, cơ quan có liên quan có trách nhiệm cung cấp kết quả
+46|497.0|điều tra cơ bản và các dữ liệu, thông tin có liên quan đến đất đai cho Bộ Nông
+46|512.1|nghiệp và Môi trường97 trong thời hạn không quá 30 ngày kể từ ngày được cơ
+46|529.3|quan có thẩm quyền nghiệm thu hoặc các nội dung biến động so với kết quả đã
+46|545.4|nghiệm thu để cập nhật vào cơ sở dữ liệu quốc gia về đất đai.
+46|573.5|3. Các bộ, ngành theo chức năng nhiệm vụ được giao và theo quy định của
+46|589.5|pháp luật chuyên ngành có liên quan thực hiện kết nối, chia sẻ dữ liệu từ các cơ
+46|605.6|sở dữ liệu quốc gia và các cơ sở dữ liệu chuyên ngành do cơ quan làm chủ quản
+46|621.7|với cơ sở dữ liệu quốc gia về đất đai, cụ thể như sau:
+46|649.9|a) Bộ Tư pháp kết nối, chia sẻ dữ liệu từ cơ sở dữ liệu quốc gia về văn bản
+46|666.0|pháp luật và cơ sở dữ liệu về công chứng, chứng thực;
+46|725.6|96 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp và Môi
+46|737.8|trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc
+46|749.4|hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+46|760.1|97 Cụm từ “Bộ Kế hoạch và Đầu tư” được thay thế bằng cụm từ “Bộ Tài chính” theo quy định tại khoản
+46|772.3|1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc hội quy định về xử lý một số vấn
+46|783.8|đề liên quan đến sắp xếp tổ chức bộ máy nhà nước
+47|73.8|b) Bộ Tài chính98 kết nối, chia sẻ dữ liệu từ cơ sở dữ liệu về quy hoạch và
+47|91.0|cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp;
+47|119.1|c) Bộ Tài chính kết nối, chia sẻ dữ liệu từ cơ sở dữ liệu về thuế, phí và dữ
+47|135.3|liệu tài chính khác liên quan đến đất đai;
+47|163.4|d) Bộ Công an kết nối, chia sẻ dữ liệu từ cơ sở dữ liệu quốc gia về dân cư;
+47|191.5|đ) Bộ Xây dựng kết nối, chia sẻ dữ liệu từ cơ sở dữ liệu về nhà ở và thị
+47|207.5|trường bất động sản;
+47|234.5|e) Bộ Nông nghiệp và Môi trường99 kết nối, chia sẻ dữ liệu từ cơ sở dữ liệu
+47|251.7|về nông nghiệp, lâm nghiệp;
+47|279.8|g) Thanh tra Chính phủ kết nối, chia sẻ dữ liệu từ cơ sở dữ liệu về thanh tra
+47|296.0|và cơ sở dữ liệu quốc gia về công tác tiếp công dân, xử lý đơn, giải quyết khiếu
+47|312.1|nại, tố cáo, kiến nghị, phản ánh;
+47|340.2|h) Các bộ, ngành khác theo chức năng, nhiệm vụ được giao kết nối, chia sẻ
+47|356.2|dữ liệu từ cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành do cơ quan làm
+47|372.3|chủ quản với cơ sở dữ liệu quốc gia về đất đai.
+47|400.4|4. Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương có trách
+47|416.6|nhiệm sau đây:
+47|444.7|a) Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương trong phạm
+47|460.8|vi nhiệm vụ, quyền hạn được giao có trách nhiệm quản lý nhà nước về Hệ thống
+47|476.9|thông tin quốc gia về đất đai tại địa phương theo thẩm quyền;
+47|504.9|b) Tổ chức xây dựng, cập nhật, quản lý, khai thác cơ sở dữ liệu đất đai
+47|521.0|trong phạm vi địa phương, bảo đảm đến năm 2025 kết nối, tích hợp với cơ sở dữ
+47|537.2|liệu quốc gia về đất đai;
+47|565.3|c) Chỉ đạo thực hiện và kiểm tra việc quản lý, vận hành, khai thác, sử dụng
+47|581.4|hệ thống thông tin quốc gia đất đai ở địa phương;
+47|607.4|d) Tổ chức quản lý, vận hành, bảo trì, nâng cấp, bổ sung tiện ích, bảo đảm
+47|623.5|hạ tầng kỹ thuật công nghệ thông tin và phần mềm trong phạm vi tỉnh, đường
+47|639.7|truyền kết nối từ địa phương với trung ương, các trang thiết bị đầu cuối phục vụ
+47|655.8|xây dựng, vận hành, cập nhật cơ sở dữ liệu đất đai ở địa phương;
+47|714.1|98 Cụm từ “Bộ Kế hoạch và Đầu tư” được thay thế bằng cụm từ “Bộ Tài chính” theo quy định tại khoản
+47|726.3|1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc hội quy định về xử lý một số vấn
+47|737.8|đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+47|748.6|99 Cụm từ “Bộ Nông nghiệp và Phát triển nông thôn” được thay thế bằng cụm từ “Bộ Nông nghiệp và
+47|760.9|Môi trường” theo quy định tại khoản 1 Điều 3 Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của
+47|772.3|Quốc hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước.
+48|74.9|đ) Tổ chức thực hiện việc quản lý, kết nối, chia sẻ cơ sở dữ liệu đất đai của
+48|91.0|địa phương với các cơ sở dữ liệu của các sở, ban, ngành ở địa phương và cung
+48|107.1|cấp thông tin đất đai cho các tổ chức, cá nhân theo quy định của pháp luật;
+48|133.3|e) Tổ chức, thực hiện dịch vụ công trực tuyến, giao dịch điện tử trong lĩnh
+48|149.3|vực đất đai theo quy định của pháp luật;
+48|175.4|g) Đảm bảo an toàn hệ thống thông tin cho cơ sở dữ liệu quốc gia về đất đai
+48|191.6|trong phạm vi địa phương theo quy định của pháp luật về bảo đảm an toàn hệ
+48|207.7|thống thông tin theo cấp độ;
+48|233.7|h) Xây dựng, đào tạo, bồi dưỡng, nâng cao năng lực, trình độ cán bộ, công
+48|249.8|chức, viên chức và người lao động của tỉnh, thành phố trực thuộc trung ương
+48|266.0|đáp ứng yêu cầu xây dựng, quản lý, vận hành, khai thác và sử dụng Hệ thống
+48|282.1|thông tin quốc gia về đất đai.
+48|307.4|Chương V
+48|323.5|ĐIỀU KHOẢN THI HÀNH
+48|351.2|Điều 65. Điều khoản chuyển tiếp
+48|379.2|1. Đối với các dự án, công trình đo đạc bản đồ địa chính đã được duyệt,
+48|395.4|thực hiện trước ngày Nghị định này có hiệu lực thi hành mà có hạng mục công
+48|411.3|việc đã thực hiện và sản phẩm đã được nghiệm thu cấp đơn vị thi công thì tiếp
+48|427.3|tục thực hiện nội dung công việc đó theo Dự án, thiết kế kỹ thuật - dự toán công
+48|443.4|trình, phương án thi công đã được phê duyệt mà không phải điều chỉnh lại theo
+48|459.3|quy định tại Nghị định này; thẩm quyền ký duyệt bản đồ địa chính, mảnh trích
+48|474.2|đo bản đồ địa chính thực hiện theo quy định tại Nghị định này100.
+48|503.3|2. Đối với trường hợp Giấy chứng nhận đã cấp có nội dung chứng nhận
+48|519.3|quyền sở hữu rừng sản xuất là rừng trồng, quyền sở hữu cây lâu năm trên Giấy
+48|535.3|chứng nhận đã cấp mà người sử dụng đất thực hiện thủ tục đăng ký biến động
+48|551.4|đất đai, tài sản gắn liền với đất và cấp mới Giấy chứng nhận quyền sử dụng đất,
+48|567.3|quyền sở hữu tài sản gắn liền với đất hoặc cấp đổi, cấp lại Giấy chứng nhận
+48|583.3|quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất thì cơ quan có thẩm
+48|599.4|quyền quy định tại khoản 2 Điều 136 của Luật Đất đai thực hiện theo quy định tại
+48|615.3|khoản 21 Điều 3 của Luật Đất đai.
+48|643.2|3. Đối với trường hợp đăng ký, cấp Giấy chứng nhận quyền sử dụng đất,
+48|659.4|quyền sở hữu tài sản gắn liền với đất cho người nhận chuyển nhượng quyền sử
+48|675.4|dụng đất, quyền sở hữu nhà ở, công trình xây dựng, hạng mục công trình xây
+48|691.3|dựng trong dự án bất động sản quy định tại Mục X nội dung C Phần V Phụ lục I
+48|760.1|100 Cụm từ “; thẩm quyền ký duyệt bản đồ địa chính, mảnh trích đo bản đồ địa chính thực hiện theo quy
+48|772.3|định tại Nghị định này” được bổ sung theo quy định tại điểm b khoản 3 Điều 7 Nghị định 226/2025/NĐ-CP, có
+48|783.8|hiệu lực từ ngày 15 tháng 8 năm 2025.
+49|73.6|ban hành kèm theo Nghị định số 151/2025/NĐ-CP101 mà chủ đầu tư đã nộp giấy
+49|90.7|tờ để thực hiện thủ tục đăng ký, cấp Giấy chứng nhận theo quy định trước ngày
+49|106.7|Nghị định này có hiệu lực thi hành và Sở Tài nguyên và Môi trường đã gửi
+49|122.7|thông báo cho Văn phòng đăng ký đất đai để làm thủ tục đăng ký nhà, đất cho
+49|138.7|bên mua thì chủ đầu tư không phải nộp giấy tờ quy định tại các điểm a, b và e
+49|154.7|khoản 1 Mục X nội dung C Phần V Phụ lục I ban hành kèm theo Nghị định số
+49|169.6|151/2025/NĐ-CP102.
+49|196.6|4. Đối với trường hợp đã có quyết định giao đất để quản lý trước ngày Nghị
+49|212.7|định này có hiệu lực thi hành thì cơ quan có chức năng quản lý đất đai có trách
+49|228.7|nhiệm chuyển hồ sơ giao đất để quản lý đến Văn phòng đăng ký đất đai để thực
+49|244.7|hiện các công việc quy định tại khoản 2 Mục IV nội dung C Phần V Phụ lục I ban
+49|259.6|hành kèm theo Nghị định số 151/2025/NĐ-CP103.
+49|286.6|5. Đối với các dự án điều tra, đánh giá đất đai đã được duyệt, thực hiện
+49|302.7|trước ngày Nghị định này có hiệu lực thi hành mà có hạng mục công việc đã
+49|318.7|thực hiện và sản phẩm đã được nghiệm thu cấp đơn vị thi công thì tiếp tục thực
+49|334.8|hiện nội dung công việc đó theo Dự án, thiết kế kỹ thuật - dự toán đã được phê
+49|350.7|duyệt mà không phải điều chỉnh lại theo quy định tại Nghị định này. Trường hợp
+49|366.7|sản phẩm chưa được nghiệm thu phải điều chỉnh, phê duyệt lại theo Nghị định
+49|382.8|này và các văn bản hướng dẫn Luật Đất đai 2024.
+49|408.7|6. Việc cấp mã Giấy chứng nhận theo quy định tại Điều 27 của Nghị định
+49|424.8|này được thực hiện khi Hệ thống thông tin quốc gia về đất đai được đưa vào vận
+49|440.7|hành, khai thác chính thức.
+49|466.7|Điều 66. Đảm bảo kinh phí hoạt động điều tra cơ bản đất đai, đăng ký
+49|482.7|đất đai, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn
+49|498.7|liền với đất và hệ thống thông tin, cơ sở dữ liệu quốc gia về đất đai
+49|524.6|1. Kinh phí hoạt động điều tra cơ bản đất đai, đăng ký đất đai, cấp Giấy
+49|540.7|chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất và hệ
+49|556.8|thống thông tin, cơ sở dữ liệu quốc gia về đất đai do ngân sách nhà nước bảo
+49|572.7|đảm và các nguồn kinh phí hợp pháp khác theo quy định của pháp luật.
+49|598.7|2. Kinh phí hoạt động đo đạc lập bản đồ địa chính do ngân sách địa phương
+49|614.7|đảm bảo và các nguồn kinh phí hợp pháp khác theo quy định của pháp luật.
+49|640.7|3. Kinh phí hoạt động điều tra, đánh giá đất đai; bảo vệ, cải tạo, phục hồi đất
+49|691.1|101 Cụm từ “Điều 41 của Nghị định này” được thay thế bằng cụm từ “Mục X nội dung C Phần V Phụ
+49|703.3|lục I ban hành kèm theo Nghị định số 151/2025/NĐ-CP” theo quy định tại điểm a khoản 3 Điều 7 Nghị định
+49|714.8|226/2025/NĐ-CP
+49|725.6|102 Cụm từ “Điều 41 của Nghị định này” được thay thế bằng cụm từ “Mục X nội dung C Phần V Phụ
+49|737.8|lục I ban hành kèm theo Nghị định số 151/2025/NĐ-CP” theo quy định tại điểm a khoản 3 Điều 7 Nghị định
+49|749.4|226/2025/NĐ-CP, có hiệu lực từ ngày 15 tháng 8 năm 2025.
+49|760.1|103 Cụm từ “Điều 35 của Nghị định này” được thay thế bằng cụm từ “Mục IV nội dung C Phần V Phụ
+49|772.3|lục I ban hành kèm theo Nghị định số 151/2025/NĐ-CP” theo quy định tại điểm a khoản 3 Điều 7 Nghị định
+49|783.8|226/2025/NĐ-CP, có hiệu lực từ ngày 15 tháng 8 năm 2025.
+50|74.6|a) Các hoạt động khảo sát, lập, điều chỉnh, thẩm định thiết kế kỹ thuật dự
+50|90.7|toán và triển khai điều tra, đánh giá đất đai; bảo vệ, cải tạo, phục hồi đất cả
+50|106.7|nước, các vùng kinh tế - xã hội do ngân sách trung ương bảo đảm từ kinh phí chi
+50|122.7|thường xuyên nguồn sự nghiệp bảo vệ môi trường và các hoạt động kinh tế;
+50|148.6|b) Các hoạt động điều tra, đánh giá đất đai; bảo vệ, cải tạo, phục hồi đất
+50|164.7|cấp tỉnh do ngân sách địa phương đảm bảo từ kinh phí chi thường xuyên nguồn
+50|180.7|sự nghiệp bảo vệ môi trường và các hoạt động kinh tế.
+50|208.6|4. Kinh phí cho việc xây dựng, quản lý, vận hành, bảo trì, nâng cấp Hệ
+50|224.7|thống thông tin quốc gia về đất đai và cơ sở dữ liệu quốc gia về đất đai được
+50|240.7|thực hiện từ nguồn chi đầu tư phát triển, kinh phí thường xuyên của ngân sách
+50|256.7|nhà nước theo phân cấp ngân sách; từ nguồn thu phí khai thác và sử dụng tài
+50|272.7|liệu về đất đai theo quy định của Luật Phí và lệ phí; từ nguồn thu giá sản phẩm,
+50|288.7|dịch vụ gia tăng sử dụng thông tin từ cơ sở dữ liệu, Hệ thống thông tin quốc gia
+50|304.8|về đất đai theo quy định của pháp luật về giá và các nguồn kinh phí khác theo
+50|320.7|quy định của pháp luật. Việc bố trí từ nguồn ngân sách nhà nước được thực hiện
+50|336.7|theo quy định của Luật Ngân sách nhà nước và Luật Đầu tư công.
+50|364.6|Điều 67. Hiệu lực thi hành
+50|392.6|1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 8 năm 2024.
+50|420.6|2. Các nghị định sau đây hết hiệu lực kể từ ngày Nghị định này có hiệu lực
+50|436.8|thi hành:
+50|464.6|a) Nghị định số 43/2014/NĐ-CP ngày 15 tháng 5 năm 2014 của Chính phủ
+50|480.7|quy định chi tiết thi hành một số điều của Luật Đất đai;
+50|508.7|b) Nghị định số 01/2017/NĐ-CP ngày 06 tháng 01 năm 2017 của Chính
+50|524.7|phủ sửa đổi, bổ sung một số nghị định quy định chi tiết thi hành Luật Đất đai;
+50|552.6|c) Nghị định số 148/2020/NĐ-CP ngày 18 tháng 12 năm 2020 của Chính
+50|568.8|phủ sửa đổi, bổ sung một số nghị định quy định chi tiết thi hành Luật Đất đai;
+50|596.6|d) Nghị định số 10/2023/NĐ-CP ngày 03 tháng 4 năm 2023 của Chính phủ
+50|612.7|sửa đổi, bổ sung một số nghị định quy định chi tiết thi hành Luật Đất đai.
+50|640.7|3. Bãi bỏ một số điều, khoản của các Nghị định sau đây:
+50|668.7|a) Khoản 1 và 2 Điều 1 Nghị định số 136/2018/NĐ-CP ngày 05 tháng 10
+50|684.7|năm 2018 của Chính phủ sửa đổi một số điều của các Nghị định liên quan đến
+50|700.8|điều kiện đầu tư kinh doanh thuộc lĩnh vực tài nguyên và môi trường;
+50|728.7|b) Điều 11 Nghị định số 104/2022/NĐ-CP ngày 21 tháng 12 năm 2022 của
+50|744.7|Chính phủ sửa đổi, bổ sung một số điều của các Nghị định liên quan đến việc
+50|760.8|nộp, xuất trình sổ hộ khẩu, sổ tạm trú giấy khi thực hiện thủ tục hành chính,
+50|776.8|cung cấp dịch vụ công.
+51|74.6|Điều 68. Trách nhiệm thi hành
+51|102.5|1. Các bộ, Ủy ban nhân dân cấp tỉnh có trách nhiệm hướng dẫn thi hành các
+51|118.7|điều, khoản được giao trong Nghị định này và rà soát các văn bản đã ban hành để
+51|134.7|sửa đổi, bổ sung hoặc thay thế cho phù hợp với quy định tại Nghị định này.
+51|162.9|2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc
+51|179.1|Chính phủ, Chủ tịch Ủy ban nhân dân các cấp và tổ chức, cá nhân khác có liên
+51|195.2|quan chịu trách nhiệm thi hành Nghị định này.
+51|247.5|BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG XÁC THỰC VĂN BẢN HỢP NHẤT
+51|271.2|Số: /VBHN-BNNMT Hà Nội, ngày tháng năm 2025
+51|293.5|Nơi nhận: KT. BỘ TRƯỞNG
+51|307.1|- Văn phòng Chính phủ (để đăng Công báo); THỨ TRƯỞNG
+51|319.8|- Bộ trưởng (để báo cáo);
+51|332.4|- UBND các tỉnh, thành phố;
+51|345.0|- Sở NN&MT các tỉnh, thành phố;
+51|357.8|- Cổng thông tin điện tử Bộ NN&MT (để đăng tải);
+51|370.4|- Các đơn vị thuộc Bộ NN&MT;
+51|383.1|- Lưu: VT, PC, QLĐĐ.
+51|413.5|Nguyễn Thị Phương Hoa
+52|74.9|Phụ lục
+52|91.0|(Kèm theo Nghị định số 101/2024/NĐ-CP
+52|107.1|ngày 29 tháng 7 năm 2024 của Chính phủ)
+52|122.2|____________
+52|159.9|STT Ký hiệu Tên mẫu
+52|179.0|1 Mẫu số 01/ĐK104 (hết hiệu lực) Đơn đề nghị tách thửa đất, hợp thửa đất
+52|199.5|2 Mẫu số 02/ĐK105 (hết hiệu lực) Bản vẽ tách thửa đất, hợp thửa đất
+52|221.5|Thông báo xác nhận kết quả đăng ký đất
+52|228.4|3 Mẫu số 03/ĐK106 (hết hiệu lực)
+52|238.5|đai
+52|258.9|Đơn đăng ký đất đai, tài sản gắn liền với
+52|276.0|đất
+52|293.0|4 Mẫu số 04/ĐK107 (hết hiệu lực) (đối với hộ gia đình, cá nhân, cộng
+52|312.9|đồng dân cư, người gốc Việt Nam định
+52|330.0|cư ở nước ngoài)
+52|350.5|Danh sách những người sử dụng chung
+52|366.0|5 Mẫu số 04a/ĐK108 (hết hiệu lực) thửa đất, sở hữu chung tài sản gắn liền
+52|384.4|với đất
+52|405.0|Danh sách các thửa đất của một hộ gia
+52|411.9|6 Mẫu số 04b/ĐK109 (hết hiệu lực)
+52|422.0|đình, cá nhân, cộng đồng dân cư
+52|442.5|Danh sách tài sản gắn liền với đất trên
+52|449.5|7 Mẫu số 04c/ĐK110 (hết hiệu lực)
+52|459.5|cùng một thửa đất
+52|480.0|Đơn đăng ký đất đai, tài sản gắn liền với
+52|486.9|8 Mẫu số 05/ĐK111 (hết hiệu lực)
+52|497.0|đất (đối với tổ chức)
+52|517.5|Báo cáo kết quả rà soát hiện trạng sử
+52|524.5|9 Mẫu số 05a/ĐK112 (hết hiệu lực)
+52|534.5|dụng đất của tổ chức, tổ chức tôn giáo,
+52|587.5|104 Mẫu này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+52|599.8|Nghị định 151/2025/NĐ-CP.
+52|610.6|105 Mẫu này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+52|622.9|Nghị định 151/2025/NĐ-CP.
+52|633.5|106 Mẫu này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+52|645.8|Nghị định 151/2025/NĐ-CP.
+52|656.6|107 Mẫu này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+52|668.9|Nghị định 151/2025/NĐ-CP.
+52|679.6|108 Mẫu này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+52|691.9|Nghị định 151/2025/NĐ-CP.
+52|702.5|109 Mẫu này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+52|714.8|Nghị định 151/2025/NĐ-CP.
+52|725.6|110 Mẫu này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+52|737.8|Nghị định 151/2025/NĐ-CP.
+52|748.6|111 Mẫu này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+52|760.9|Nghị định 151/2025/NĐ-CP.
+52|771.5|112 Mẫu này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+52|783.8|Nghị định 151/2025/NĐ-CP.
+53|76.0|tổ chức tôn giáo trực thuộc
+53|96.5|Báo cáo kết quả rà soát hiện trạng sử
+53|112.0|10 Mẫu số 05b/ĐK113 (hết hiệu lực) dụng đất của người được giao quản lý
+53|130.5|đất/người được quản lý đất
+53|151.0|Danh sách công khai kết quả kiểm tra
+53|158.0|11 Mẫu số 06/ĐK114 (hết hiệu lực)
+53|168.1|hồ sơ đăng ký, cấp Giấy chứng nhận
+53|188.5|Biên bản của Hội đồng đăng ký đất đai
+53|195.5|12 Mẫu số 07/ĐK115 (hết hiệu lực)
+53|205.5|lần đầu
+53|226.0|Tờ trình về việc đăng ký đất đai, tài sản
+53|241.5|13 Mẫu số 08/ĐK116 (hết hiệu lực) gắn liền với đất (của Ủy ban nhân dân
+53|260.0|cấp xã)
+53|280.5|Tờ trình về việc cấp Giấy chứng nhận
+53|297.6|quyền sử dụng đất, quyền sở hữu tài sản
+53|304.5|14 Mẫu số 09/ĐK117 (hết hiệu lực)
+53|314.5|gắn liền với đất (của cơ quan có chức
+53|331.5|năng quản lý đất đai cấp huyện)
+53|352.0|Tờ trình về việc đăng ký đất đai, tài sản
+53|367.5|15 Mẫu số 10/ĐK118 (hết hiệu lực) gắn liền với đất (của cơ quan có chức
+53|386.0|năng quản lý đất đai cấp tỉnh)
+53|406.5|Đơn đăng ký biến động đất đai, tài sản
+53|413.5|16 Mẫu số 11/ĐK119 (hết hiệu lực)
+53|423.6|gắn liền với đất
+53|444.1|Phiếu chuyển thông tin để xác định nghĩa
+53|451.0|17 Mẫu số 12/ĐK120 (hết hiệu lực)
+53|461.0|vụ tài chính về đất đai
+53|481.5|Phiếu yêu cầu cung cấp thông tin, dữ
+53|488.5|18 Mẫu số 13/ĐK
+53|498.6|liệu đất đai
+53|521.0|Thông tin, dữ liệu chi tiết về bản đồ địa
+53|527.0|19 Mẫu số 13a/ĐK
+53|538.1|chính
+53|558.1|20 Mẫu số 13b/ĐK Thông tin, dữ liệu chi tiết về thống kê,
+53|610.6|113 Mẫu này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+53|622.9|Nghị định 151/2025/NĐ-CP.
+53|633.5|114 Mẫu này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+53|645.8|Nghị định 151/2025/NĐ-CP.
+53|656.6|115 Mẫu này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+53|668.9|Nghị định 151/2025/NĐ-CP.
+53|679.6|116 Mẫu này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+53|691.9|Nghị định 151/2025/NĐ-CP.
+53|702.5|117 Mẫu này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+53|714.8|Nghị định 151/2025/NĐ-CP.
+53|725.6|118 Mẫu này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+53|737.8|Nghị định 151/2025/NĐ-CP.
+53|748.6|119 Mẫu này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+53|760.9|Nghị định 151/2025/NĐ-CP.
+53|771.5|120 Mẫu này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+53|783.8|Nghị định 151/2025/NĐ-CP.
+54|76.0|kiểm kê đất đai
+54|98.5|Mẫu số 13c/ĐK Thông tin, dữ liệu chi tiết về quy hoạch,
+54|104.5|21
+54|115.5|kế hoạch sử dụng đất
+54|135.5|22 Mẫu số 13d/ĐK Thông tin, dữ liệu chi tiết về giá đất
+54|160.5|Mẫu số 13đ/ĐK Thông tin, dữ liệu chi tiết về điều tra,
+54|166.5|23
+54|177.5|đánh giá, bảo vệ, cải tạo, phục hồi đất
+54|199.7|24 Mẫu số 14/ĐK121 (hết hiệu lực) Quyết định về hình thức sử dụng đất
+54|771.5|121 Mẫu này hết hiệu lực kể từ ngày 01 tháng 7 năm 2025 theo quy định tại điểm b khoản 4 Điều 21
+54|783.8|Nghị định 151/2025/NĐ-CP.
+55|100.6|Mẫu số 13/ĐK
+55|115.6|CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+55|130.6|Độc lập - Tự do - Hạnh phúc
+55|145.6|_____________________________________
+55|162.8|…., ngày ….. tháng ….. năm ………
+55|200.8|PHIẾU YÊU CẦU CUNG CẤP THÔNG TIN, DỮ LIỆU ĐẤT ĐAI
+55|239.0|Kính gửi: ………………..
+55|275.0|1. Tên tổ chức, cá nhân yêu cầu cung cấp dữ liệu:...................................................
+55|295.9|Đại diện là ông (bà) ……………………. Số CCCD/CC/Hộ chiếu ........................
+55|316.9|cấp ngày …../…../……. tại…………….…………; Quốc tịch ........................................
+55|337.8|2. Địa chỉ liên hệ: ...............................................................................................
+55|358.8|3. Số điện thoại ………………………; E-mail: .....................................................
+55|379.6|4. Đối tượng được miễn, giảm phí, giấy tờ kèm theo (nếu có):........................……
+55|400.6|5. Nội dung thông tin, dữ liệu cần cung cấp: (Đánh dấu "X" vào nội dung cần
+55|415.6|cung cấp thông tin)
+55|435.6|5.1. Thông tin, dữ liệu của thửa đất:…………………….
+55|455.5|a) Thông tin, dữ liệu cần cung cấp:
+55|472.7|□ Trích lục bản đồ
+55|476.5|□ Thông tin về thửa đất
+55|490.7|□ Giá đất
+55|497.4|□ Lịch sử biến động
+55|508.7|□ Quy hoạch sử dụng đất
+55|518.4|□ Giao dịch đảm bảo
+55|526.7|□ Thông tin, dữ liệu khác :……………
+55|539.3|□ Bản sao GCN
+55|559.2|b) Hình thức khai thác, sử dụng : □ Bản giấy :….. bản □ Bản điện tử
+55|580.2|5.2. Thông tin, dữ liệu về bản đồ địa chính □
+55|601.2|(Thông tin chi tiết theo Mẫu số 13a/ĐK)
+55|622.1|5.3. Thông tin, dữ liệu về thống kê, kiểm kê đất đai □
+55|643.1|(Thông tin chi tiết theo Mẫu số 13b/ĐK)
+55|664.1|5.4. Thông tin, dữ liệu về quy hoạch, kế hoạch sử dụng đất □
+55|685.0|(Thông tin chi tiết theo Mẫu số 13c/ĐK)
+55|706.0|5.5. Thông tin, dữ liệu về giá đất □
+55|726.9|(Thông tin chi tiết theo Mẫu số 13d/ĐK)
+55|747.9|5.6. Thông tin, dữ liệu về điều tra, đánh giá, bảo vệ, cải tạo, phục hồi đất □
+55|768.7|(Thông tin chi tiết theo Mẫu số 13đ/ĐK)
+55|789.8|5.7. Thông tin, dữ liệu liên quan đến đất đai khác: ………………………………
+56|67.0|6. Mục đích sử dụng thông tin, dữ liệu: ...................................................................
+56|86.9|7. Phương thức nhận kết quả
+56|101.9|□ Qua dịch vụ bưu chính □ Nhận tại nơi cung cấp □ Qua Email
+56|122.9|8. Cam kết sử dụng dữ liệu: Tôi cam đoan không sử dụng dữ liệu được cung cấp
+56|137.9|trái với quy định của pháp luật và không cung cấp cho bất kỳ bên thứ ba nào khác.
+56|191.7|NGƯỜI YÊU CẦU
+56|206.6|(Ký, ghi rõ họ tên
+56|221.6|và đóng dấu nếu là cơ quan, tổ chức)
+57|67.0|Mẫu số 13a/ĐK
+57|95.8|THÔNG TIN, DỮ LIỆU CHI TIẾT
+57|110.7|VỀ BẢN ĐỒ ĐỊA CHÍNH
+57|125.7|(Kèm theo Phiếu yêu cầu cung cấp thông tin, dữ liệu đất đai)
+57|139.6|______________
+57|172.9|STT Danh mục thông tin, dữ liệu Số lượng
+57|189.5|1 Bản đồ địa chính  …………
+57|210.4|- Tờ bản đồ số:…………….…………………………………………………………
+57|223.9|- Địa chỉ hành chính: xã:………………, huyện:………….., tỉnh:………………….
+57|236.7| 
+57|241.6|Loại bản đồ dạng số (Vector) Loại bản đồ dạng ảnh (Raster)
+57|256.5|2 Dữ liệu không gian đất đai nền  …………
+57|277.4|- Đơn vị hành chính: xã:……………, huyện:………………, tỉnh:………………….
+57|290.1|
+57|295.0|- Lớp dữ liệu điểm khống chế đo đạc
+57|309.4|
+57|314.3|- Lớp dữ liệu biên giới, địa giới
+57|328.7|
+57|333.6|- Lớp dữ liệu thủy hệ
+57|348.1|
+57|353.0|- Lớp dữ liệu giao thông
+57|367.4|
+57|372.3|- Lớp dữ liệu địa danh, ghi chú
+57|387.3|3 Dữ liệu không gian địa chính  …………
+57|407.1| 
+57|412.0|- Toàn bộ đơn vị hành chính cấp xã, Tờ bản đồ số:………………………..
+57|427.4|- Đơn vị hành chính: xã:………….……, huyện:………..…., tỉnh:………………….
+57|440.6|4 Thông tin, dữ liệu khác:………..……………………………………………  …………
+58|67.0|Mẫu số 13b/ĐK
+58|95.9|THÔNG TIN, DỮ LIỆU CHI TIẾT
+58|110.9|VỀ THỐNG KÊ, KIỂM KÊ ĐẤT ĐAI
+58|125.9|(Kèm theo Phiếu yêu cầu cung cấp thông tin, dữ liệu đất đai)
+58|139.7|____________
+58|180.0|Tên đơn vị hành chính
+58|187.1|Cung
+58|193.8|STT Loại tài liệu Năm Xã/Huyện/ Cả Số lượng
+58|200.6|cấp Vùng
+58|209.9|Tỉnh nước
+58|227.8|I Thông tin, dữ liệu về thống kê đất đai
+58|245.5|Bộ tài liệu kết quả thống kê đất đai ……………………………… ……
+58|248.7|
+58|252.4|1 ……
+58|259.2|(dạng file PDF) …
+58|273.4|……………………………… ……
+58|276.4|
+58|280.2|2 Bộ số liệu kết quả thống kê đất đai ……
+58|287.1|…
+58|304.8|II Thông tin, dữ liệu về kiểm kê đất đai
+58|322.6|  ……
+58|326.4|1 Bản đồ hiện trạng sử dụng đất …… ………… ……
+58|344.2|Dữ liệu không gian hiện trạng sử ……
+58|347.2| 
+58|351.0|2 …… ………… ……
+58|357.9|dụng đất
+58|372.0|……………………………… ……
+58|375.1|
+58|378.9|3 Bản đồ kiểm kê đất đai ……
+58|385.7|…
+58|399.8|……………………………… ……
+58|402.9|
+58|406.6|4 Dữ liệu không gian kiểm kê đất đai ……
+58|413.4|…
+58|427.6|Bộ tài liệu kết quả kiểm kê đất đai ……
+58|430.6| 
+58|434.5|5 …… ………… ……
+58|441.3|(dạng file PDF)
+58|455.4|  ……
+58|459.1|6 Bộ số liệu kết quả kiểm kê đất đai …… ………… ……
+58|480.7|III Thông tin, dữ liệu về kiểm kê chuyên đề
+58|498.4|Bản đồ kiểm kê đất đai chuyên
+58|501.4| 
+58|505.3|1 …… ………… …… ……
+58|512.1|đề:……. ………………………
+58|526.3|Dữ liệu không gian kiểm kê theo chuyên ………………………………
+58|529.3|
+58|533.1|2 …… ……
+58|539.9|đề:….……….. …
+58|554.0|Bộ tài liệu kết quả kiểm kê đất đai theo
+58|557.1| 
+58|560.8|3 …… ………… …… ……
+58|567.7|chuyên đề (dạng file PDF):…………
+58|581.8|Bộ số liệu kết quả kiểm kê đất đai theo
+58|584.8| 
+58|588.7|4 …… ………… …… ……
+58|595.5|chuyên đề:…………………
+58|609.6|
+58|613.3|IV Thông tin, dữ liệu khác:……………………………………………………………. ……
+59|67.0|Mẫu số 13c/ĐK
+59|95.9|THÔNG TIN, DỮ LIỆU CHI TIẾT
+59|110.9|VỀ QUY HOẠCH, KẾ HOẠCH SỬ DỤNG DẤT
+59|125.9|(Kèm theo Phiếu yêu cầu cung cấp thông tin, dữ liệu đất đai)
+59|139.7|____________
+59|183.2|Năm Cấp đơn vị hành chính
+59|190.3|Cung
+59|197.2|STT Loại tài liệu hoặc Số lượng
+59|204.0|cấp Cả
+59|210.8|kỳ Huyện/Tỉnh Vùng
+59|218.9|nước
+59|235.2|I Thông tin, dữ liệu về quy hoạch sử dụng đất
+59|251.5| 
+59|255.3|1 Bản đồ quy hoạch sử dụng đất ….. …………… ….. ……
+59|273.0|Dữ liệu không gian quy hoạch sử
+59|276.1|2  ….. …………… …..  ……
+59|286.7|dụng đất
+59|300.9|Bộ tài liệu quy hoạch sử dụng đất
+59|303.9|3  ….. …………… …..  ……
+59|314.6|(dạng file PDF)
+59|328.5| 
+59|332.3|4 Bộ số liệu quy hoạch sử dụng đất ….. …………… ….. ……
+59|350.2|Bản đồ điều chỉnh quy hoạch sử dụng
+59|353.2|5  ….. …………… …..  ……
+59|363.8|đất
+59|377.9|Dữ liệu không gian điều chỉnh quy hoạch
+59|381.1|6  ….. …………… …..  ……
+59|391.6|sử dụng đất
+59|405.8|Bộ tài liệu điều chỉnh quy hoạch sử dụng
+59|408.8|7  ….. …………… …..  ……
+59|419.4|đất (dạng file PDF)
+59|433.6|Bộ số liệu điều chỉnh quy hoạch sử dụng
+59|436.6|8  ….. …………… …..  ……
+59|447.2|đất
+59|465.1|II Thông tin, dữ liệu về kế hoạch sử dụng đất
+59|486.5|1 Bản đồ kế hoạch sử dụng đất
+59|482.7|
+59|488.5|….. ……………… …..
+59|482.7|
+59|487.0|……
+59|504.4|Dữ liệu không gian kế hoạch sử dụng
+59|507.4|2  ….. ……………… …..  ……
+59|518.0|đất
+59|532.1|Bộ tài liệu kế hoạch sử dụng đất
+59|535.3|3  ….. ……………… …..  ……
+59|545.8|(dạng file PDF)
+59|563.7|4 Bộ số liệu kế hoạch sử dụng đất
+59|559.9|
+59|565.6|….. ……………… …..
+59|559.9|
+59|564.1|……
+59|581.4|
+59|585.2|III Thông tin, dữ liệu khác:……………………………….…………………………. ……
+60|67.0|Mẫu số 13d/ĐK
+60|95.9|THÔNG TIN, DỮ LIỆU CHI TIẾT VỀ GIÁ DẤT
+60|110.9|(Kèm theo Phiếu yêu cầu cung cấp thông tin, dữ liệu đất đai)
+60|124.9|____________
+60|155.9|STT Danh mục thông tin, dữ liệu Số lượng
+60|172.5|Bảng giá đất của tỉnh (dạng file PDF):…………………………………………….  …………
+60|185.0|1
+60|194.9|- Năm hoặc kỳ:…………………….
+60|209.8|Lớp dữ liệu giá đất theo bảng giá đất đến từng thửa đất  …………
+60|227.5|2
+60|230.6|- Đơn vị hành chính: xã:……………, huyện:………………, tỉnh:………………
+60|244.2|- Năm hoặc kỳ:…………………….
+60|257.5|Giá đất của các thửa đất, tờ bản đồ (1):……………………………………………  …………
+60|270.0|3
+60|280.0|- Đơn vị hành chính: xã:………….……, huyện:………..…., tỉnh:……………...
+60|294.9|4 Thông tin, dữ liệu khác :………..……………………………………………  …………
+60|326.3|(1) Ghi đầy đủ các số thứ tự thửa đất, số hiệu tờ bản đồ cần khai thác thông tin, dữ liệu.
+61|73.1|Mẫu số 13đ/ĐK
+61|88.1|THÔNG TIN, DỮ LIỆU CHI TIẾT VỀ ĐIỀU TRA, ĐÁNH GIÁ,
+61|103.1|BẢO VỆ, CẢI TẠO, PHỤC HỒI ĐẤT
+61|118.0|(Kèm theo Phiếu yêu cầu cung cấp thông tin, dữ liệu đất đai)
+61|131.9|_____________
+61|160.4|Năm Cấp đơn vị hành chính
+61|167.4|Cung
+61|174.2|STT Loại tài liệu hoặc (tỉnh/vùng, cả nước)
+61|181.2|cấp
+61|188.0|kỳ hoặc chuyên đề
+61|204.1|………………………………
+61|207.2|
+61|211.0|1 Lớp thông tin lưu trữ dữ liệu điều tra
+61|217.8|………………………………
+61|232.9|Bản đồ kết quả đánh giá chất lượng đất: ………………………………
+61|236.3|
+61|240.1|2
+61|247.0| dữ liệu  bản đồ số  bản đồ quét ………………………………
+61|263.4|Bản đồ kết quả đánh giá tiềm năng đất đai: ………………………………
+61|266.8|
+61|270.6|3
+61|277.5| dữ liệu  bản đồ số  bản đồ quét ………………………………
+61|293.9|Bản đồ vị trí điểm lấy mẫu đất: ………………………………
+61|297.3|
+61|301.1|4
+61|308.0| dữ liệu  bản đồ số  bản đồ quét ………………………………
+61|324.4|Bản đồ nguồn, tác nhân gây ô nhiễm, ranh giới vùng đất: ………………………………
+61|327.9|
+61|331.6|5
+61|338.4| dữ liệu  bản đồ số  bản đồ quét ………………………………
+61|354.8|Bản đồ kết quả phân tích trong đánh giá ô nhiễm đất:
+61|364.1|………………………………
+61|369.8|- Mẫu đất:
+61|377.8|………………………………
+61|380.8|
+61|384.6|6  dữ liệu  bản đồ số  bản đồ quét
+61|391.5|………………………………
+61|399.8|- Nước:
+61|405.2|………………………………
+61|414.7| dữ liệu  bản đồ số  bản đồ quét
+61|430.4|Bản đồ kết quả đánh giá ô nhiễm đất: ………………………………
+61|433.9|
+61|437.7|7
+61|444.5| dữ liệu  bản đồ số  bản đồ quét ………………………………
+61|460.9|Bản đồ thoái hóa đất: ………………………………
+61|464.4|
+61|468.2|8
+61|475.0| dữ liệu  bản đồ số  bản đồ quét ………………………………
+61|491.4|Bản đồ khu vực đất đã thực hiện bảo vệ, cải tạo phục hồi
+61|499.4|………………………………
+61|502.4|
+61|506.1|9 đất:
+61|512.9|………………………………
+61|521.3| dữ liệu  bản đồ số  bản đồ quét
+61|537.7|- Ký hiệu phẫu diện:…
+61|541.4|
+61|545.1|10 Thông tin phẫu diện đất
+61|553.7|- Địa chỉ lấy mẫu:……
+61|573.0|- Ký hiệu phẫu diện:…
+61|576.7|
+61|580.4|11 Thông tin mẫu nước theo Phiếu lấy mẫu nước
+61|589.0|- Địa chỉ lấy mẫu:……
+61|611.8|Phiếu điều tra tình hình sử dụng đất và tiềm năng đất - Ký hiệu phẫu diện:…
+61|615.3|
+61|619.1|12
+61|626.9|nông nghiệp: - Địa chỉ lấy mẫu:……
+61|651.3|- Mã phiếu:………….
+61|655.0|
+61|658.6|13 Phiếu điều tra tiềm năng đất phi nông nghiệp
+61|667.3|- Địa chỉ lấy mẫu:……
+61|686.5|Báo cáo điều tra, đánh giá đất đai
+61|695.7|………………………………
+61|701.3| Cấp cả nước
+61|709.4|………………………………
+61|712.4|
+61|716.1|14  Cấp vùng
+61|723.0|………………………………
+61|731.3| Cấp tỉnh
+61|736.6|………………………………
+61|746.3| Chuyên đề:……………........................
+62|78.4|Báo cáo tổng hợp kết quả điều tra, đánh giá về chất
+62|88.4|………………………………
+62|93.5|lượng đất, tiềm năng đất đai
+62|102.0|………………………………
+62|108.3| Cấp cả nước
+62|111.9|
+62|115.7|15 ………………………………
+62|123.3| Cấp vùng
+62|129.4|………………………………
+62|138.3| Cấp tỉnh
+62|143.0|………………………………
+62|153.3| Chuyên đề:……………........................
+62|168.9|Báo cáo tổng hợp kết quả điều tra, đánh giá về đánh giá
+62|178.9|………………………………
+62|183.9|thoái hóa đất, ô nhiễm đất
+62|192.6|………………………………
+62|198.8| Cấp cả nước
+62|202.5|
+62|206.2|16 ………………………………
+62|213.8| Cấp vùng
+62|219.8|………………………………
+62|228.8| Cấp tỉnh
+62|233.5|………………………………
+62|243.8| Chuyên đề:……………........................
+62|259.4|Báo cáo tổng hợp kết quả khu vực đất đã thực hiện bảo
+62|269.4|………………………………
+62|274.4|vệ, cải tạo phục hồi đất
+62|283.1|………………………………
+62|289.3| Cấp cả nước
+62|293.0|
+62|296.8|17 ………………………………
+62|304.3| Cấp vùng
+62|310.4|………………………………
+62|319.3| Cấp tỉnh
+62|324.0|………………………………
+62|334.3| Chuyên đề:……………........................
+62|350.0|Báo cáo tổng hợp kết quả điều tra, đánh giá về kết quả
+62|359.9|………………………………
+62|365.0|quan trắc giám sát tài nguyên đất
+62|373.6|………………………………
+62|379.9| Cấp cả nước
+62|383.5|
+62|387.3|18 ………………………………
+62|394.9| Cấp vùng
+62|400.8|………………………………
+62|409.9| Cấp tỉnh
+62|414.5|………………………………
+62|424.9| Chuyên đề:……………........................

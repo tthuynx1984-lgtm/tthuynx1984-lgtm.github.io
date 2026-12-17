@@ -1,0 +1,2074 @@
+1|3.6|Người ký: CỔNG THÔNG TIN ĐIỆN TỬ CHÍNH PHỦ
+1|12.6|Email: thongtinchinhphu(@)chinhphu.vn
+1|19.8|Cơ quan: VĂN PHÒNG CHÍNH PHỦ
+1|25.6|+ CHINHPHII VNThời gian ký: 16.07.2025 14:34:16 +07:00
+1|33.5|“ˆ
+1|37.8|“
+1|50.0|t
+1|55.1|QUÓC HỘI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|76.0|Độc lập - Tự do - Hạnh phúc
+1|93.2|Luật số: 93/2025/QH15 —————————
+1|101.2|CỔNG THÔNG TTN ĐIỆN TỪ CHÍNH PHÙ
+1|115.2|h =. đế „ GH...... ma.
+1|121.3|VĂN PHÒNG CHÍNH PHỦ / ĐEN tay đÊi đ¿Q¿,.......
+1|145.8|CÔNG VĂN ĐẾN luật KHOA HỌC, CÔNG NGHỆ VÀ ĐÔI MỚI SÁNG TẠO
+1|171.7|Giờ......... Ngày ` 1/7...
+1|193.0|Kính chuyển..
+1|203.8|đổi, bổ sung một số điều theo “Nơh quyết số 12032020015, $5;
+1|240.1|Quốc hội ban hành Luật Khoa học, công nghệ và đổi mới sáng lạo.
+1|284.0|Chương I
+1|304.2|NHỮNG QUY ĐỊNH CHUNG
+1|325.8|Điều 1. Phạm vi điều chỉnh
+1|345.6|Luật này quy định về hoạt động khoa học, công nghệ và đổi mới sáng tạo
+1|361.8|của cơ quan, tô chức, cá nhân; chính sách, biện pháp bảo đảm phát triển khoa học,
+1|379.8|công nghệ và thúc đây đổi mới sáng tạo.
+1|399.2|Điều 2. Đối tượng áp dụng
+1|409.0|Luật này áp dụng đối với cơ quan, tô chức, cá nhân trực tiếp tham gia hoặc
+1|432.4|có liên quan đến hoạt động khoa học, công nghệ và đổi mới sáng tạo tại Việt Nam
+1|448.2|hoặc ngoài lãnh thô Việt Nam nhưng có quyên và nghĩa vụ theo quy định của
+1|465.1|pháp luật Việt Nam, điều ước quốc tê mà nước Cộng hòa xã hội chủ nghĩa Việt
+1|484.9|Nam là thành viên.
+1|501.1|Điều 3. Giải thích từ ngữ
+1|518.0|Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
+1|535.3|1. Khoa học là hệ thống trì thức về bản chất, quy luật tồn tại và phát triển
+1|555.8|của sự vật, hiện tượng tự nhiên, xã hội và tư duy.
+1|570.6|2. Công nghệ là tập hợp các giải pháp kỹ thuật, quy trình, công cụ, bao gồm
+1|586.4|cả bí quyết, được tạo ra bởi ứng dụng tri thức khoa học, kinh nghiệm đề biến đổi
+1|604.8|nguồn lực thành sản phẩm.
+1|615.6|3. Đổi mới sáng tạo là hoạt động tạo ra sản phẩm. mới, dịch vụ mới, quy
+1|637.6|trình mới, mô hình kinh doanh mới hoặc cải tiến đáng kể so với sản phẩm, dịch
+1|658.1|vụ, quy trình, mô hình kinh doanh đã có.
+1|672.8|4. Hoạt động khoa học, công nghệ và đổi mới sáng tạo bao gồm:
+1|697.0|a) Nghiên cứu cơ bản;
+1|715.0|b) Nghiên ‹ cứu ứng dụng;
+1|729.4|c) Phát triển công nghệ; phát triển giải pháp xã x hội;
+1|752.0|đ) Sản xuất thử nghiệm;
+1|770.8|đ) Ứng dụng, chuyển giao công nghệ;
+2|27.0|2 `
+2|58.7|©) Đôi mới sáng tạo dựa trên đổi mới công nghệ, sáng tạo công nghệ, nâng
+2|76.0|cao hiệu suất công nghệ;
+2|97.6|ˆ 7." Khởi nghiệp sáng tạo;
+2|113.4|h) Cung cấp dịch vụ khoa học, công nghệ và đổi mới sáng tạo;
+2|131.8|i;Hoạt động sáng kiến, cải tiến kỹ thuật, sáng tạo tri thức và hoạt động liên
+2|150.8|'quan khác.
+2|167.4|5. Nhiệm vụ khoa học, công "nghệ và đối mới sáng tạo là hình thức tổ chức
+2|183.2|công, việc để giải quyết các vân đề .về khoa học, công nghệ và đổi mới sáng tạo
+2|197.6|đáp ứng yêu cầu thực tiễn phát triển kinh tế - xã hội, bảo đảm quốc phòng, an
+2|214.6|ninh, phát triển khoa học, công nghệ và đổi mới sáng tạo.
+2|234.7|6. Nghiên cứu cơ bản là hoạt động nghiên cứu nhằm khám phá bản chất,
+2|252.4|quy luật của sự vật, hiện tượng tự nhiên, xã hội và tư duy.
+2|271.1|7. Nghiên cứu ứng đụng là hoạt động nghiên cứu khoa học sử dụng trị thức
+2|285.5|khoa học đề tạo ra giải pháp phục vụ nhu câu thực tiễn trong sản xuất, kinh doanh,
+2|299.9|đời sống kinh tế - xã hội.
+2|319.3|§. Phát triển công nghệ là quá trình vận dụng kết quả nghiên cứu khoa học
+2|335.5|và kinh nghiệm để thiết kế, thử nghiệm, hoàn thiện và chuẩn hóa quy trình kỹ
+2|351.7|thuật nhằm tạo ra công nghệ mới hoặc cải tiến công nghệ, phù hợp với điều kiện
+2|369.0|ứng dụng thực tiễn.
+2|387.7|9. Phát triển giải pháp xã hội là việc phát triển, triển khai sáng kiến hoặc
+2|403.9|giải pháp mới nhằm giải quyết hiệu quả và bên vững vấn đề xã hội, cộng đồng và
+2|420.1|môi trường góp phần tạo ra giá trị xã hội.
+2|439.6|10. Sản xuất thứ nghiệm là việc sản xuất thử sản phẩm mới trong điều kiện
+2|456.1|sản xuất thực tế nhằm kiểm tra chất lượng, chi phí và khả năng thương mại hóa
+2|472.7|trước khi triển khai sản xuất thương mại.
+2|493.6|11. Khởi nghiệp sáng tạo là quá trình hình thành, phát triển mô hình kinh
+2|510.8|doanh sáng tạo dựa trên công nghệ, ý tưởng đột phá hoặc mô hình kinh doanh
+2|525.2|mới, do cá nhân, nhóm cá nhân hoặc tô chức thực hiện, nhằm tạo ra giá trị mới,
+2|541.1|giải quyết vấn đề thị trường hoặc kinh tế - xã hội.
+2|561.2|12. Dịch vụ khoa học, công nghệ và đổi mới sáng tạo là hoạt động phục vụ,
+2|577.1|hỗ trợ kỹ thuật cho hoạt động khoa học và công nghệ, hoạt động đổi mới sáng tạo,
+2|595.8|hoạt động khởi nghiệp sáng tạo.
+2|612.4|13. Hỗ trợ đổi mới sáng tạo là hoạt động cung cấp nguồn lực, dịch vụ cho
+2|627.5|đôi mới sáng tạo, bao gồm: sở hữu trí tuệ, tiêu chuẩn, đo lường, chất lượng, hạ
+2|644.8|tầng kỹ thuật, không gian làm việc, pháp lý, thông tin thị trường, tài chính, thương
+2|661.7|mại, truyền thông, kết nối đầu tư và hỗ trợ cần thiết khác.
+2|680.8|14. Hỗ trợ khởi nghiệp sáng tạo là hoạt động quy định tại khoản 13 Điều
+2|697.0|này đề cung cấp nguồn lực, dịch vụ cho khởi nghiệp sáng tạo.
+2|716.0|15. Tổ chức khoa học và công nghệ là tỗ chức được thành lập theo quy định
+2|732.6|của pháp luật đề thực hiện nghiên cứu khoa học, phát triển công nghệ hoặc cung
+2|748.8|cấp dịch vụ khoa học, công nghệ và đôi mới sáng tạo.
+2|769.3|16. Trung tâm nghiên cứu và phát triển là tổ chức chuyên thực hiện hoạt
+3|38.9|n
+3|56.5|động nghiên cứu khoa học và phát triển công nghệ, được công nhận theo tiêu chí
+3|75.2|năng lực và kết quả hoạt động.
+3|92.5|17. Trung tâm đổi mới sáng tạo là tổ chức thực hiện, hỗ trợ hoạt động đôi
+3|109.1|mới sáng tạo, khởi nghiệp sáng tạo, được công nhận theo tiêu chí năng lực và kết
+3|130.7|quả hoạt động.
+3|145.8|18. Doanh nghiệp khởi nghiệp sáng tạo là doanh nghiệp triển khai mô hình
+3|164.9|kinh doanh sáng tạo, có khả năng tăng trưởng nhanh và mở rộng quy mô thị trường
+3|181.4|dựa trên khai thác hiệu quả công nghệ, quyên sở hữu trí tuệ, ý tưởng đột phá hoặc
+3|199.4|mô hình kinh doanh mới.
+3|214.2|19. Nên tảng số quản lý khoa học, công nghệ và đổi mới sáng tạo quốc gia
+3|230.8|là hệ thống số hóa phục vụ quản lý nhà nước, theo dõi tiến độ, đánh giá kết quả
+3|247.7|và hiệu quả triển khai hoạt động khoa học, công nghệ và đổi mới sáng tạo trên
+3|266.0|phạm vi toàn quốc.
+3|278.6|20. Hệ thống thông tin quốc gia về khoa học, công nghệ và đổi mới sảng
+3|300.6|tạo là hạ tầng số phục vụ lưu trữ, chia sẻ, phố biến, khai thác và sử dụng công
+3|315.7|khai kết quả hoạt động khoa học, công nghệ và đổi mới sáng tạo cho tổ chức, cá
+3|337.7|nhân trong xã hội.
+3|351.4|21. Hệ thống đổi mới sáng tạo là tổng thể các chủ thể và mối liên kết giữa
+3|369.4|doanh nghiệp, cơ sở giáo dục, cơ sở nghiên cứu, tổ chức trung gian, cơ quan nhà
+3|384.5|nước, cộng đồng và hệ thống thiết chế để thúc đây việc tạo ra hoặc cải tiến sản
+3|401.8|phẩm, dịch vụ, mô hình kinh doanh nhằm nâng cao hiệu suất, giá trị gia tăng, hiệu
+3|417.6|quả kinh tế - xã hội và chất lượng cuộc sông.
+3|437.4|Điều 4. Áp dụng Luật Khoa học, công nghệ và đổi mới sáng tạo
+3|456.1|Trường hợp Luật này có quy định khác với luật, nghị quyết khác của Quốc
+3|474.8|hội về khoa học, công nghệ và đổi mới sáng tạo thì áp dụng quy định của Luật
+3|489.2|này, trừ trường hợp luật, nghị quyết khác của Quốc hội có quy định cơ chế, chính
+3|506.2|sách ưu tiên, ưu đãi hoặc thuận lợi hơn thì Chính phủ quyết định việc áp dụng cơ
+3|525.2|chế, chính sách đó.
+3|541.1|Điều 5. Nguyên tắc trong hoạt động khoa học, công nghệ và đổi mới
+3|564.1|sáng tạo
+3|577.1|1. Xuất phát từ yêu cầu thực tiễn và dự báo xu hướng phát triển; phục vụ
+3|593.3|phát triển kinh tế - xã hội, bảo đảm quốc. phòng, an ninh, nâng cao chất lượng
+3|610.6|cuộc sống, bảo vệ môi trường và phát triển bền vững; lấy con người làm trung
+3|628.9|tâm, tôn trọng quyền con người.
+3|646.9|2. Nghiên cứu trong lĩnh vực y tế, công nghệ sinh học, trí tuệ nhân tạo và
+3|664.2|lĩnh vực khác liên quan trực tiếp đến con người phải bảo đảm tuân thủ quy định
+3|679.0|của Luật này, quy định khác của pháp luật có liên quan và bảo đảm việc phát triển,
+3|697.3|ứng dụng công nghệ luôn đặt dưới sự giám sát, kiểm soát của con người.
+3|716.0|3. Bảo đảm quyền tự do nghiên cứu và sáng tạo; để cao, tuân thủ đạo đức
+3|731.9|nghề nghiệp, yêu cầu chuyên môn, tính trung thực, khách quan và tỉnh thần trách
+3|749.9|nhiệm trong hoạt động khoa học, công nghệ và đổi mới sáng tạo.
+3|771.5|4. Phát triển hệ thống tiêu chuẩn làm nền tảng thiết lập chuẩn mực trình độ
+4|61.2|công nghệ, định hướng nghiên cửu, phát triển, ứng dụng công nghệ, tạo cơ sở cho
+4|78.1|việc ngăn chặn, loại bỏ công nghệ lạc hậu, công nghệ ảnh hưởng xấu đến kinh tế -
+4|94.0|xã hội, quốc phòng, an ninh, môi trường, sức khỏe con người; hỗ trợ đăng ký, bảo
+4|110.5|hộ, quản lý, khai thác quyền sở hữu trí tuệ; thúc đây hoạt động đổi mới sáng tạo.
+4|133.6|5. Nhà nước quản lý hoạt động khoa học, công nghệ và đổi mới sáng tạo
+4|149.4|chủ yếu theo nguyên tắc hậu kiểm, tập trung đánh giá kết quả thực hiện, không
+4|168.5|can thiệp vào phương pháp, quy trình thực hiện; bảo đảm quyên tự chủ và trách
+4|182.2|nhiệm giải trình của tổ chức, doanh nghiệp, cá nhân. Trường hợp cần thiết, được
+4|198.4|áp dụng nguyên tắc tiền kiểm nhưng bảo đảm không gây cản trở hoạt động khoa
+4|214.9|học, công nghệ và đổi mới sáng tạo.
+4|236.9|Điều 6. Định hướng chiến lược và chính sách phát triển khoa học, công
+4|253.4|nghệ và đôi mới sáng tạo
+4|272.9|1. Định hướng chiến lược phát triển khoa học, công nghệ và đổi mới sáng
+4|289.1|tạo bao gồm:
+4|308.9|a) Hoạt động khoa học, công nghệ và đôi mới sáng tạo phải gắn với mục
+4|323.3|tiêu phát triển kinh tế - xã hội, thúc đây tăng trưởng kinh tế, nâng cao năng suất
+4|340.9|lao động, phát triển bền vững và bao trùm; ưu tiên giải pháp khoa học và công
+4|357.5|nghệ góp phần bảo vệ môi trường, phát triển kinh tế tuần hoàn, chuyển đổi xanh,
+4|373.7|thích ứng với biến đổi khí hậu; bảo đảm công bằng trong tiếp cận công nghệ;
+4|392.8|b) Gắn kết hoạt động khoa học, công nghệ và đổi mới sáng tạo với nhu cầu
+4|410.4|của thị trường; xác định doanh nghiệp là trung tâm của hệ thống đổi mới sáng tạo;
+4|425.5|nâng cao năng lực tiếp nhận, làm chủ và thương mại hóa công nghệ trong nước;
+4|442.1|thúc đây ứng dụng kết quả nghiên cứu, khuyến khích tăng tỷ trọng đầu tư của khu
+4|460.8|vực tư nhân, đặc biệt từ doanh nghiệp cho nghiên cứu khoa học, phát triển công
+4|474.8|nghệ và đổi mới sáng tạo;
+4|494.3|©) Nhà nước kiến tạo phát triển, xây dựng thể chế, thúc đây đầu tư, phát
+4|510.1|triển đồng bộ, hiện đại hạ tầng khoa học, công nghệ và đổi mới sáng tạo; thúc đây
+4|526.7|hệ thống đổi mới sáng tạo mở, minh bạch, hiệu quả;
+4|546.5|d) Tập trung. nguồn lực cho các lĩnh vực công nghệ có tiềm năng tạo đột
+4|563.0|phá, công nghệ chiến lược trên cơ sở bám sát xu thế công nghệ toàn câu, năng lực
+4|579.2|nội tại và lợi thế cạnh tranh của quốc gia; phát triển đội ngũ nhân lực khoa học,
+4|595.8|công nghệ và đổi mới sáng tạo chất lượng cao; thu hút, trọng dụng nhân tải trong
+4|614.5|nước, nước ngoài;
+4|629.6|đ) Khuyến khích hoạt động mạo hiểm trong nghiên cứu khoa học, phát triển
+4|647.6|công nghệ và đổi mới sáng tạo thông qua cơ chế thử nghiệm có kiểm soát, chính
+4|664.2|sách chia sẻ rủi ro, đầu tư mạo hiểm và các cơ chế tài chính đặc thù khác;
+4|683.6|e) Khơi dậy và kết nối mọi nguồn lực trong xã hội cho đổi mới sáng tạo;
+4|700.2|bảo đảm các nguôn lực được sử dụng để phát huy tối đa năng lực sáng tạo, khả
+4|715.7|năng kiến tạo giá trị, phát triển nội lực và phối hợp hiệu quả; mở rộng hợp tác
+4|731.9|quốc tế và chủ động tham gia chuỗi giá trị công nghệ toàn câu.
+4|751.7|2. Đề cụ thể hóa các định hướng chiến lược quy định tại khoản 1 Điều này,
+4|771.1|Nhà nước thực hiện các chính sách sau đây:
+5|53.6|a) Phát triển hệ thống đổi mới sáng tạo quốc gia hiện đại, đồng bộ, gắn với
+5|73.8|xây dựng văn hóa đổi mới sáng tạo trong toàn xã hội; phát huy vai trò trung tâm
+5|90.4|của doanh nghiệp và người dân, vai trò trì thức của cơ sở giáo dục đại học và viện
+5|104.4|nghiên cứu, vai trò kiến tạo và dẫn dắt của Nhà nước; phát triển đồng bộ các lĩnh
+5|123.5|vực khoa học tự nhiên, khoa học kỹ thuật và công nghệ, khoa học lý luận chính
+5|142.9|trị, khoa học xã hội và nhân văn;
+5|157.7|b) Tăng cường đầu tư cho khoa học, công nghệ và đổi mới sáng tạo; thực
+5|173.5|hiện cơ chế tài chính linh hoạt; áp dụng chính sách ưu đãi thuế và hỗ trợ lãi suất
+5|188.6|vay đối với doanh nghiệp đầu tư vào nghiên cứu khoa học, phát triển công nghệ
+5|209.2|và đổi mới sáng tạo; thành lập các quỹ chuyên biệt có sự tham gia góp vôn của
+5|228.6|Nhà nước;
+5|241.9|c) Phát triển và hoàn thiện thị trường khoa học và công nghệ; khuyến. khích
+5|258.5|thương mại hóa kết quả nghiên cứu khoa học, phát triển công nghệ và đổi mới
+5|276.8|sáng tạo; khuyến khích và hỗ trợ chuyển giao công nghệ;
+5|295.6|d) Áp dụng cơ chế ưu đãi và cơ chế đặc thù để thu hút, trọng dụng nhân tài,
+5|311.0|chuyên gia, nhà khoa học trong nước, nước ngoài; đào tạo, phát triển và trọng
+5|328.0|dụng nhân lực khoa học, công nghệ chất lượng cao để thực hiện các nhiệm vụ
+5|344.2|chiến lược và mục tiêu nâng cao tiềm lực khoa học và công nghệ quốc BÌA;
+5|363.2|đ) Ưu tiên đầu tư phát triển hạ tầng nghiên cứu khoa học, phát triển công
+5|379.8|nghệ và đổi mới sáng tạo; xây dựng các phòng thí nghiệm trọng điểm quốc gia;
+5|398.5|phát triển kết nối hạ tầng giữa viện nghiên cứu, cơ sở giáo dục đại học và doanh
+5|415.1|nghiệp; đầu tư phát triển cơ sở giáo dục đại học thành các trung tâm nghiên cứu
+5|430.6|khoa học, phát triển công nghệ và đỗi mới sáng tạo; từng bước hình thành các
+5|446.0|trung tâm nghiên cứu trình độ cao gắn với đào tạo nhân lực chất lượng cao, bảo
+5|465.1|đảm phối hợp hiệu quả với mạng lưới viện nghiên cứu chuyên ngành;
+5|481.3|©) Tăng cường hễ trợ nghiên cửu cơ bản và nghiên cứu ứng dụng; thúc đây
+5|498.2|phát triển công nghệ, chuyển giao và ứng dụng kết quả nghiên cứu vào thực tiễn;
+5|514.4|hỗ trợ doanh nghiệp đổi mới, làm chủ và sáng tạo công nghệ; gắn kết chặt chế
+5|530.6|giữa nghiên cứu, đào tạo và ứng dụng, phát huy tiềm năng nội sinh kết hợp với
+5|547.2|tiếp thu có chọn lọc các thành tựu khoa học, công nghệ tiên tiến; nâng cao năng
+5|563.4|lực cạnh tranh công nghệ quốc gia trong các lĩnh vực có tiềm năng, lợi thế;
+5|582.8|8) Mở rộng hội nhập quốc tế trong lĩnh vực khoa học, công nghệ và đổi mới
+5|599.4|sáng tạo; tiếp thu có chọn lọc các thành tựu khoa học, công nghệ tiên tiễn phù hợp
+5|618.8|với điều kiện Việt Nam;
+5|635.8|h) Ưu tiên phát triển hoạt động khoa học, công nghệ và đổi mới sáng tạo tại
+5|652.3|vùng sâu, vùng xa, miền núi, hải đảo và vùng có điều kiện kinh tế - xã hội đặc biệt
+5|668.9|khó khăn thông qua đầu tư hạ tầng, phát triển nguồn nhân lực và chuyên giao công
+5|684.0|nghệ phù hợp với điều kiện địa phương; khuyến khích mô hình đổi mới sáng tạo
+5|702.0|gắn với phát triển nông nghiệp, bảo tồn trí thức bản địa và phát triển bền vững;
+5|721.4|ï) Tăng cường sự tham gia của Mặt trận Tổ quốc Việt Nam, các tổ chức
+5|738.4|thành viên của Mặt trận, các tổ chức xã hội khác và cộng đồng trong công tác
+5|756.4|tuyên truyền, tư vấn, phản biện xã hội đối với chính sách khoa học, công nghệ và
+5|771.8|đôi mới sáng tạo; đây mạnh kết nối khoa học, công nghệ và đôi mới sáng tạo với
+6|58.3|hoạt động sản xuất, kinh doanh, giáo dục, đào tạo và phát triển cộng đồng.
+6|78.1|Điều 7. Ngày Khoa học, Công nghệ và Đỗi mới sáng tạo Việt Nam
+6|97.6|Ngày 18 tháng 5 hằng năm là ngày Khoa học, Công nghệ và Đổi mới sáng
+6|116.3|tạo Việt Nam.
+6|132.8|Điều 8. Liêm chính khoa học, đạo đức nghề nghiệp trong nghiên cứu
+6|149.0|khoa học, phát triển công nghệ
+6|167.8|1. Cơ quan, tổ chức, cá nhân có trách nhiệm bảo đảm tuân thủ liêm chính
+6|183.2|khoa học và đạo đức nghề nghiệp trong nghiên cứu khoa học, phát triển công nghệ.
+6|199.4|Hành vi ngụy tạo dữ liệu, đạo văn, che giấu xung đột lợi ích hoặc hành vi làm sai
+6|215.3|lệch bản chất nghiên cứu là hành vi vị phạm nghiêm trọng liêm chính khoa học.
+6|234.0|2. Cơ quan quản lý nhà nước về khoa học, công nghệ và đổi mới sáng tạo
+6|250.6|có trách nhiệm hướng dẫn áp dụng việc tuân thủ liêm chính khoa học vả đạo đức
+6|265.7|nghề nghiệp trong phạm vì quản lý.
+6|284.8|3. Tổ chức khoa học và công nghệ có trách nhiệm xây dựng, ban hành quy
+6|300.2|tắc về liêm chính khoa học và đạo đức nghề nghiệp phù hợp với hướng dẫn của
+6|316.1|cơ quan quản lý nhà nước có thâm quyền.
+6|335.2|4. Chính phủ quy định chỉ tiết Điều này; quy định trường hợp cập nhật
+6|351.0|thông tin về hành vi vi phạm liêm chính khoa học và đạo đức nghề nghiệp trên
+6|366.8|Nền táng số quản lý khoa học, công nghệ và đổi mới sáng tạo quốc gia.
+6|385.6|Điều 9. Chấp nhận rủi ro trong hoạt động khoa học, công nghệ và đổi
+6|404.3|mới sáng tạo
+6|420.1|1. Rủi ro trong hoạt động khoa học, công nghệ và đổi mới sáng tạo được chấp
+6|438.8|nhận theo quy định của Luật này và quy định khác của pháp luật có liên quan; bảo
+6|455.4|đảm có biện pháp quản trị rủi ro phù hợp.
+6|472.3|2. Rủi ro trong hoạt động khoa học, công nghệ và đôi mới sáng tạo bao gồm:
+6|491.0|a) Rủi ro trong nghiên cứu khoa học, phát triển công nghệ và đổi mới sáng tạo
+6|506.9|thực hiện theo quy định tại khoản 3 Điều này;
+6|526.0|b) Rủi ro trong thử nghiệm có kiểm soát thực hiện theo quy định tại Điều
+6|545.0|22 của Luật này;
+6|561.2|©) Rủi ro trong đầu tư mạo hiểm thực hiện theo quy định tại Điều 40 của
+6|581.0|Luật này;
+6|599.4|đ) Rủi ro khác theo quy định của Chính phủ.
+6|615.6|3. Việc chấp nhận rủi ro trong nghiên cứu khoa học, phát triển công nghệ
+6|631.8|và đổi mới sáng tạo được quy định như sau:
+6|651.2|a) Tổ chức, cá nhân thực hiện nghiên cứu khoa học, phát triển công nghệ
+6|667.4|và đổi mới sáng tạo được loại trừ trách nhiệm hành chính, miễn trách nhiệm dân
+6|683.3|sự đối với thiệt hại gây ra cho Nhà nước nếu đã tuân thủ đầy đủ quy trình, quy
+6|699.5|định trong quá trình triển khai thực hiện nghiên cứu khoa học, phát triển công
+6|715.7|nghệ và đôi mới sáng tạo và không có hành vi gian lận, cố ý vi phạm pháp luật,
+6|734.4|không sử dụng sai mục tiêu, phạm vi kinh phí;
+6|751.0|b) Tổ chức thực hiện nhiệm vụ khoa học, công nghệ và đối mới sáng tạo sử
+6|770.4|dụng ngân sách nhà nước, kinh phí hợp pháp khác của đơn vị sự nghiệp công lập,
+7|58.7|kinh phí của doanh nghiệp nhà nước không phải hoàn trả kinh phí đã sử dụng
+7|73.8|đúng mục tiêu, phạm vi nếu đã tuân thủ đầy đủ quy định quản lý nhiệm vụ, quy
+7|88.2|trình thực hiện, nội dung nghiên cứu, biện pháp phòng ngừa rủi ro nhưng kết quả
+7|106.6|của nhiệm vụ không đạt được mục tiêu đề ra;
+7|126.7|©) Tổ chức, cá nhân phê duyệt và quản lý nhiệm vụ khoa học, công nghệ và
+7|142.9|đổi mới sáng tạo sử dụng ngân sách nhà nước, kinh phí hợp pháp khác của đơn vị
+7|159.5|sự nghiệp công lập hoặc kinh phí của doanh nghiệp nhà nước được loại trừ trách
+7|173.9|nhiệm hành chính, miễn trách nhiệm dân sự nêu đã tuân thủ đầy đủ quy định, quy
+7|191.9|trình về phê duyệt, quản lý nhiệm vụ và không có hành vi vi phạm pháp luật nhưng
+7|207.0|kết quả của nhiệm vụ không đạt được mục tiêu đề ra;
+7|224.6|đ) Loại trừ trách nhiệm hình sự theo quy định của Bộ luật Hình sự đối với rủi
+7|243.0|ro trong nghiên cứu, thử nghiệm, áp dụng tiên bộ khoa học, kỹ thuật và công nghệ.
+7|262.4|4. Chính phủ quy định chỉ tiết Điều này; quy định tiêu chí xác định rủi ro
+7|279.0|được chấp nhận, quy trình đánh giá việc tuân thủ quy trình, quy định trong phê
+7|292.3|duyệt, quản lý, thực hiện nghiên cứu khoa học, phát triển công nghệ và đổi mới
+7|316.4|sáng tạo.
+7|330.8|Điều 10. Trách nhiệm phổ biến, lan tỏa tri thức khoa học, công nghệ và
+7|349.6|đổi mới sáng tạo ¬
+7|364.0|1. Tổ chức, cá nhân thực hiện hoạt động khoa học, công nghệ và đổi mới
+7|381.2|sáng tạo sử dụng ngân sách nhà nước hoặc được hưởng ưu đãi, hỗ trợ, tài trợ từ
+7|397.1|Nhà nước có trách nhiệm phổ biến, lan tỏa tri thức, công bố kết quả hoạt động
+7|412.2|khoa học, công nghệ và đôi mới sáng tạo bằng hình thức phù hợp, bao gồm cả
+7|429.8|việc cập nhật thông tin trên Hệ thông thông tin quốc gia về khoa học, công nghệ
+7|450.4|và đôi mới sáng tạo.
+7|467.6|2. Nhà nước khuyến khích tổ chức, cá nhân khác không thuộc trường hợp
+7|481.7|quy định tại khoản l Điều này phô biến, lan tỏa trỉ thức, công bố thông tin hoạt
+7|497.2|động khoa học, công nghệ và đổi mới sáng tạo trên Hệ thống thông tin quốc gia -
+7|515.9|về khoa học, công nghệ và đổi mới sáng tạo, trên các phương tiện thông tin đại
+7|533.2|chúng hoặc theo các hình thức khác phù hợp với quy định của pháp luật.
+7|549.4|3. Nội dung thuộc phạm vi bí mật nhà nước hoặc ảnh hưởng đến khả năng
+7|565.2|bảo hộ quyền sở hữu trí tuệ của kết quả hoạt động khoa học, công nghệ và đổi
+7|582.1|mới sáng tạo không thuộc phạm vi phô biến, cập nhật quy định tại Điều này.
+7|603.7|Điều 11. Khuyến khích sáng kiến, cải tiến kỹ thuật, hợp lý hóa sản xuất
+7|621.0|và truyền thông, phố biến tri thức khoa học, công nghệ và đổi mới sáng tạo
+7|643.3|1. Nhà nước hỗ trợ tài chính cho hoạt động sáng kiến, cải tiến kỹ thuật, hợp
+7|659.2|lý hóa sản xuất, truyền thông khoa học, công nghệ và đôi mới sáng tạo, phổ biển
+7|677.2|tri thức thông qua việc tài trợ, hỗ trợ hoạt động theo cơ chế phù hợp.
+7|699.1|2. Kinh phí doanh nghiệp chỉ cho hoạt động sáng kiến, cải tiễn kỹ thuật, hợp
+7|714.6|lý hóa sản xuất, truyền thông khoa học, công nghệ và đôi mới sáng tạo, phổ biến
+7|734.0|trị thức được hạch toán vào chỉ phí sản xuất, kinh doanh theo quy định của pháp
+7|751.3|luật về thuế và pháp luật về kế toán. ï
+7|773.3|3. Chính phủ quy định chỉ tiết Điều này; quy định tiêu chí, hình thức, trình
+8|32.0|§
+8|61.9|tự, thủ tục và mức tài trợ, hỗ trợ cho hoạt động quy định tại khoản Điều này.
+8|83.5|Điều 12. Tạp chí khoa học
+8|105.8|1. Tổ chức nghiên cứu khoa học, tổ chức nghiên cứu khoa học và phát triển
+8|124.9|công nghệ được hình thành một hoặc một sô tạp chí khoa học. Tô chức nghiên
+8|138.6|cứu khoa học, tổ chức nghiên cứu khoa học và phát triển công nghệ thành lập hội
+8|154.4|đồng biên tập tạp chí khoa học cho mỗi tạp chí khoa học. Hội đồng biên tập tạp
+8|171.0|chí khoa học bao gồm Chủ tịch hội đồng biên tập tạp chí khoa học và các thành
+8|190.1|viên là các chuyên gia, nhà khoa học hoạt động chuyên trách hoặc kiêm nhiệm.
+8|203.4|Hội đồng biên tập tạp chí khoa học có trách nhiệm xét chọn các bài báo khoa học
+8|221.4|đăng trên tạp chí khoa học, hình thành nội dung tạp chí khoa học bảo đảm chất
+8|238.7|lượng khoa học.
+8|258.5|2. Việc xuất bản tạp chí khoa học được thực hiện thông qua cơ quan tạp chí
+8|275.0|khoa học theo quy định của pháp luật về báo chí.
+8|297.0|3. Chính phủ quy định chỉ tiết Điều này; quy định tiêu chí khoa học đối với
+8|312.8|tạp chí khoa học, hội đồng biên tập tạp chí khoa học, quy trình xét chọn bài báo
+8|329.4|khoa học, xếp loại tạp chí khoa học.
+8|351.7|Điều 13. Trách nhiệm quản lý nhà nước về khoa học, công nghệ và đỗi
+8|370.8|mới sáng tạo
+8|392.8|1. Trách nhiệm của Chính phủ được quy định như sau:
+8|412.2|a) Chính phủ thống nhất quản lý nhà nước về khoa học, công nghệ và đổi
+8|430.9|mới sáng tạo trong phạm vi cả nước;
+8|450.7|b) Hằng năm, Chính phủ báo cáo Quốc hội về việc thực hiện chính sách,
+8|466.9|biện pháp để phát triển khoa học, công nghệ và đổi mới sáng tạo; việc sử dụng
+8|483.5|ngân sách nhà nước đầu tư cho khoa học, công nghệ và đổi mới sáng tạo; kết quả
+8|500.0|hoạt động khoa học, công nghệ và đôi mới sáng tạo.
+8|524.9|2. Bộ Khoa học và Công nghệ chịu trách nhiệm trước Chính phủ trong việc
+8|538.9|thực hiện quản lý nhà nước về khoa học, công nghệ và đổi mới sáng tạo trên phạm
+8|556.9|Vị cả nước.
+8|578.5|3. Bộ, cơ quan ngang Bộ, trong phạm vi chức năng, nhiệm vụ, quyền hạn
+8|595.8|của mình, có trách nhiệm thực hiện quản lý nhà nước về khoa học, công nghệ và
+8|609.1|đổi mới sáng tạo trong ngành, lĩnh vực được phân công phụ trách.
+8|631.1|4. Ủy ban nhân dân cấp tỉnh, trong phạm vị chức năng, nhiệm vụ, quyền
+8|650.2|hạn của mình, có trách nhiệm thực hiện quản lý nhà nước về khoa học, công nghệ
+8|663.8|và đổi mới sáng tạo tại địa phương.
+8|685.4|Điều 14. Các hành vi bị nghiêm cấm
+8|709.2|1. Cán trở, gây khó khăn cho hoạt động khoa học, công nghệ và đổi mới
+8|723.2|sáng tạo của tô chức, cá nhân.
+8|745.6|2. Lợi dụng chức vụ, quyền hạn để can thiệp trái pháp luật vào việc đặt
+8|761.8|hàng, tài trợ, hỗ trợ, đánh giá hoạt động khoa học, công nghệ và đổi mới Sáng tạo
+9|60.1|hoặc hành vi khác can thiệp trái pháp luật vào hoạt động khoa học, công nghệ và
+9|76.0|đỗi mới sáng tạo của tô chức, cá nhân.
+9|95.4|3. Lợi dụng hoạt động khoa học, công nghệ và đổi mới sáng tạo để thực
+9|116.6|hiện một trong các hành vi sau đây:
+9|133.9|a) Xâm phạm lợi ích của Nhà nước, quyền và lợi ích hợp pháp của tổ chức,
+9|156.6|cá nhân;
+9|173.5|b) Truyền bá thông tin sai sự thật, xuyên tạc kết quả nghiên cứu khoa học,
+9|190.8|phát triển công nghệ và đổi mới sáng tạo;
+9|210.2|c) Chiếm đoạt, sử dụng trái phép kết quả nghiên cứu khoa học, phát triển
+9|229.3|công nghệ và đổi mới sáng tạo của tô chức, cá nhân khác hoặc hành vị khác xâm -
+9|248.4|phạm quyền sở hữu trí tuệ.
+9|267.5|4. Cô ý không tuân thủ quy định trong hoạt động nghiên cứu khoa học, phát
+9|283.3|triển công nghệ và đổi mới sáng tạo hoặc cô ý che giầu rủi ro khi thực hiện nghiên
+9|297.0|cứu, thử nghiệm, ứng dụng công nghệ gây thiệt hại nghiêm trọng đến tài nguyên,
+9|314.3|môi trường, đa dạng sinh học, sức khỏe cộng đồng.
+9|337.3|5. Tiết lộ hoặc sử dụng trái phép dữ liệu nhạy cảm thu thập trong quá trình
+9|352.1|nghiên cứu và phát triển, gây ảnh hưởng, đến quyền về đời sống riêng tư, bí mật
+9|371.5|cá nhân, bí mật gia đình hoặc an ninh quôc g1a.
+9|393.8|Chương II
+9|412.2|BIỆN PHÁP QUẢN LÝ CỦA NHÀ NƯỚC TRONG
+9|427.0|HOẠT ĐỘNG KHOA HỌC, CÔNG NGHỆ VÀ ĐỎI MỚI SÁNG TẠO
+9|451.1|Mục I
+9|468.4|CHIẾN LƯỢC, KÉ HOẠCH, NHIỆM VỤ VÀ CHƯƠNG TRÌNH
+9|489.6|Điều 15. Chiến lược phát triển khoa học, công nghệ và đổi mới sáng
+9|508.0|tạo; kế hoạch về khoa học, công nghệ và đổi mới sáng tạo
+9|528.8|1. Thủ tướng Chính phủ phê duyệt. Chiến lược phát triển khoa học, công
+9|542.9|nghệ và đổi mới sáng tạo phù hợp với chiến lược phát triển kinh tế - xã hội.
+9|566.3|2. Cơ quan quản lý nhà nước về khoa học, công nghệ và đổi mới sáng tạo
+9|582.8|ở trung ương xây dựng, ban hành kế hoạch tổng thể vệ khoa học, công nghệ và
+9|595.8|đổi mới sáng tạo 05 năm phù hợp với chiến lược, kế hoạch phát. triển kinh tế - xã
+9|613.8|hội, trong đó xác định cơ câu chỉ ngân sách nhà nước về chỉ đầu tư, chỉ thường
+9|629.6|xuyên cho khoa học, công nghệ và đổi mới sáng tạo; tổ chức kiểm tra, đánh giá
+9|648.4|hằng năm việc thực hiện kế hoạch của Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính
+9|661.3|phủ, cơ quan khác ở trung ương và Ủy ban nhân dân cấp tỉnh. Kế hoạch tổng thể
+9|677.5|về khoa học, công nghệ và đổi mới sáng tạo 05 năm là một trong các căn cứ để
+9|696.2|hình thành nội dụng đầu tư phát triển khoa học, công nghệ và đôi mới sáng tạo
+9|713.5|trong kế hoạch đầu tư công trung hạn.
+9|732.6|3. Căn cứ kế hoạch tổng thể về khoa học, công nghệ và đổi mới sáng tạo 05
+9|739.8|năm, Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung ương
+9|766.1|và Ủy ban nhân dân cấp tỉnh xây dựng, ban hành kế hoạch về khoa học, công nghệ
+10|62.6|và đối mới sáng tạo thuộc phạm vi quản lý của mình; quản lý và sử dụng ngân
+10|77.4|sách hiệu quả, đóng góp vào phát triên kinh tế - xã hội, bảo đảm quốc phòng, an
+10|94.7|ninh; chịu trách nhiệm giải trình về hiệu quả thực hiện.
+10|116.6|4. Chính phủ quy định chi tiết Điều này.
+10|139.3|Điều 16. Nhiệm vụ khoa học, công nghệ và đỗi mới sáng tạo sử dụng
+10|158.0|ngân sách nhà nước
+10|177.5|1. Nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo sử dụng ngân sách
+10|193.3|nhà nước bao gồm:
+10|215.6|a) Nhiệm vụ khoa học, công nghệ và đôi mới sáng tạo do tổ chức, doanh
+10|231.1|nghiệp đề xuất theo định hướng ưu tiên hoặc yêu cầu cụ thể của Nhà nước để được
+10|247.3|xem xét tài trợ toàn bộ hoặc một phần kinh phí;
+10|269.6|b) Nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo thực hiện theo đặt
+10|288.4|hàng của Nhà nước do Nhà nước cập toàn bộ hoặc một phân kinh phí cho tô chức,
+10|304.2|doanh nghiệp thực hiện;
+10|323.6|c) Nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo cơ sở do tô chức
+10|340.2|khoa học và công nghệ công lập chủ động xây dựng, thực hiện từ nguồn kinh phí
+10|355.3|được giao theo quy định tại điểm d khoản I Điều 62 của Luật này hoặc nguồn
+10|374.0|kinh phí tự chủ khác.
+10|392.4|2. Nhiệm vụ khoa học, công nghệ và đôi mới sáng tạo do Nhà nước đặt
+10|409.3|hàng được tuyển chọn hoặc giao trực tiếp cho tô chức, doanh nghiệp thực hiện. Cơ
+10|424.8|quan có thẩm quyền phê duyệt nhiệm vụ quyết định việc giao trực tiếp thực hiện
+10|443.5|nhiệm vụ trong các trường hợp sau đây:
+10|463.0|a) Triển khai nhiệm vụ cần bảo đảm yêu cầu bí mật nhà nước;
+10|484.9|b) Triển khai nhiệm vụ cấp bách để phục vụ mục tiêu bảo vệ chủ quyển, an
+10|500.8|ninh quốc gia; khắc phục hoặc xử lý kịp thời hậu quả gây ra do thiên tai, thảm
+10|513.7|họa, dịch bệnh, hỏa hoạn, tai nạn bất ngờ, sự cổ hoặc sự kiện bất khả kháng khác;
+10|532.8|phòng, chống thiên tai, thảm họa, dịch bệnh; bảo vệ tính mạng của người dân; bảo
+10|549.0|vệ lợi ích của Nhà nước hoặc lợi ích của cộng đồng;
+10|571.0|c) Nhiệm vụ chỉ có 01 tổ chức, doanh nghiệp có đủ điều kiện về nhân lực,
+10|586.8|chuyên môn, trang thiết bị để thực hiện nhiệm vụ đó;
+10|608.8|d) Tổ chức, doanh nghiệp thực hiện nhiệm vụ huy động được nhân tài hoặc
+10|625.0|có cơ sở vật chất, hạ tầng đặc biệt phù hợp với lĩnh vực nghiên cứu.
+10|647.3|3. Nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo được xét tài trợ,
+10|662.4|tuyên chọn, giao trực tiếp theo từng nhiệm vụ, cụm nhiệm vụ, chuỗi nhiệm vụ.
+10|679.0|Việc xét tài trợ, tuyển chọn, giao trực tiếp nhiệm vụ khoa học, công nghệ và đỗi
+10|694.1|mới sáng tạo được thực hiện định kỳ, đột xuất hoặc trong khuôn khổ chương trình
+10|710.3|khoa học, công nghệ và đôi mới sáng tạo quốc gia, chương trình khoa học, công
+10|726.1|nghệ và đôi mới sáng tạo quốc gia đặc biệt, chương trình khoa học, công nghệ và
+10|744.5|đôi mới sáng tạo của Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan
+10|756.4|khác ở trung ương và Ủy ban nhân dân cấp tỉnh.
+10|780.1|4. Chính phủ quy định chỉ tiết Điều này.
+11|27.7|H1
+11|53.6|Điều 17. Chương trình khoa học, công nghệ và đổi mới sáng tạo quốc gia
+11|76.3|1. Chương trình khoa học, công nghệ và đổi mới sáng tạo quốc gia là tập
+11|93.6|hợp các hoạt động khoa học, công nghệ và đôi mới sáng tạo có mục tiêu chung đề
+11|110.9|giải quyết các vấn để có tỉnh liên ngành, liên vùng, phục vụ phát triên kinh tế - xã
+11|130.7|hội trung hạn hoặc dải hạn.
+11|146.9|ˆ_% Việc xây dựng chương trình khoa học, công nghệ và đổi mới sáng tạo
+11|168.1|quốc gia đáp ứng các yêu cầu sau đây:
+11|184.0|a) Phù hợp với Chiến lược phát triển khoa học, công nghệ và đổi mới sáng
+11|205.9|tạo trong từng giai đoạn cụ thê;
+11|225.0|b) Tập trung, trọng điểm, không trùng lặp giữa các chương trình;
+11|245.9|c) Dự kiến được tổng mức kinh phí và nguồn kinh phí thực hiện.
+11|268.2|3. Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung
+11|284.0|ương xây dựng, ban hành hoặc trình cập có thâm quyên ban hành chương trình
+11|297.4|khoa học, công nghệ và đôi mới sáng tạo quốc gia sau khi có ý kiên thâm định
+11|315.7|của cơ quan có thâm quyên, tô chức thực hiện chương trình khoa học, công nghệ
+11|335.5|và đôi mới sáng tạo quốc gia.
+11|353.9|4. Chính phủ quy định chỉ tiết Điều này.
+11|374.8|Điều 18. Nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo đặc biệt;
+11|389.9|chương trình khoa học, công nghệ và đỗi mới sáng tạo quốc gia đặc biệt
+11|412.9|1. Nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo đặc biệt và chương
+11|429.5|trình khoa học, công nghệ và đôi mới sáng tạo quôc gia đặc biệt là nhiệm vụ,
+11|445.3|chương trình có quy mô lớn do Thủ tướng Chính phủ quyết định nhằm thực hiện
+11|465.5|một trong các mục tiêu sau đây: ` .
+11|482.8|a) Phục vụ phát triển công nghệ chiến lược;
+11|504.7|b) Phục vụ nghiên cứu chiến lược, chính sách mang lại giá trị to lớn trong
+11|524.2|khoa học lý luận chính trị, xã hội và nhân văn;
+11|542.2|c) Phục vụ dự án trọng điểm, quan trọng quốc gia;
+11|564.1|đ) Tạo tác động mạnh đến năng suất, chất lượng và sức cạnh tranh của sản
+11|584.3|phẩm, dịch vụ, hàng hóa trong nước; :
+11|603.7|đ) Phục vụ quốc phòng, an ninh.
+11|623.9|2. Nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo đặc biệt và chương
+11|641.2|trình khoa học, công nghệ và đổi mới sáng tạo quốc gia đặc biệt được áp dụng cơ
+11|657.7|chế đầu tư, tài chính và quản lý đặc thù theo quy định của Chính phủ.
+11|679.0|3. Chính phủ quy định chỉ tiết Điều này.
+11|699.5|Điều 19. Đánh giá hoạt động khoa học, công nghệ và đổi mới sáng tạo
+11|723.6|1. Việc đánh giá kết quả, hiệu quả, tác động của hoạt động khoa học, công
+11|741.6|nghệ và đôi mới sáng tạo bao gôm các nội dung sau đây:
+11|758.9|a) Đánh giá kết quả, hiệu quả, tác động của triển khai Chiến lược phát triển
+12|59.8|khoa học, công nghệ và đổi mới sáng tạo, kế hoạch tông thể về khoa học, công
+12|75.2|nghệ và đổi mới sáng tạo 05 năm, kế hoạch về khoa học, công nghệ và đôi mới
+12|94.0|sáng tạo; :
+12|113.0|b) Đánh giá kết quả, hiệu quả, tác động của việc thực hiện chương trình
+12|127.8|khoa học, công nghệ và đổi mới sáng tạo quốc gia; chương trình khoa học, công
+12|145.1|nghệ và đổi mới sáng tạo quốc gia đặc biệt; nhiệm vụ khoa học, công nghệ và đổi
+12|162.4|mới sáng tạo đặc biệt; nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo sử dụng
+12|179.3|ngân sách nhà nước;
+12|195.5|c) Đánh giá kết quả, hiệu quả hoạt động của tô chức có hoạt động trong lĩnh
+12|211.7|vực khoa học, công nghệ và đổi mới sáng tạo;
+12|230.8|đ) Đánh giá hiệu quá, tác động triển khai chính sách ưu đãi, khuyến khích tổ
+12|247.7|chức, doanh nghiệp chi cho hoạt động khoa học, công nghệ và đôi mới sáng tạo.
+12|267.1|2. Việc đánh giá chương trình, nhiệm vụ khoa học, công nghệ và đổi mới
+12|281.9|sáng tạo sử dụng ngân sách nhà nước bao gồm các nội dung sau đây:
+12|300.6|a) Mức độ hoàn thành mục tiêu, kết quả đã được phê duyệt hoặc được cam
+12|315.4|kết trong hợp đồng. Việc đánh giá mức độ hoàn thành mục tiêu có tính đến trường
+12|331.2|hợp kết quả không thành công nhưng có giá trị học thuật, đữ liệu nền hoặc cơ sở
+12|349.9|cho nghiên cứu tiếp theo;
+12|366.1|b) Tiến độ thực hiện so với kế hoạch, việc theo dõi thực hiện nhiệm vụ theo
+12|383.8|các mộc thời gian, báo cáo định kỳ và khả năng hoàn thành đúng tiến độ, cho phép
+12|397.8|điều chỉnh linh hoạt nếu có lý do chính đáng và được cơ quan quản lý chấp thuận;
+12|416.5|c) Hiệu quả đầu ra của chương trình, nhiệm vụ khoa học, công nghệ và đỗi
+12|433.8|mới sáng tạo thông qua việc xác định mức độ tương xứng giữa kết quả đạt được
+12|448.6|với nguồn lực ngân sách đã sử dụng, số lượng sản phẩm, giá trị khoa học, khả
+12|464.8|năng ứng dụng thực tiễn và đóng góp cho đôi mới sáng tạo;
+12|483.1|đ) Tác động của kết quả thực hiện nhiệm vụ phát triển công nghệ, đổi mới
+12|497.2|sáng tạo đối với phát triển kinh tế - xã hội sau một khoảng thời gian nhất định kể
+12|514.4|từ thời điểm kết thúc chương trình, nhiệm vụ.
+12|533.5|3. Việc đánh giá kết quả, hiệu quả, tác động của hoạt động khoa học, công
+12|549.4|nghệ và đổi mới sáng tạo thực hiện theo nguyên tắc độc lập, trung thực, khách
+12|565.9|quan, công khai, minh bạch, đúng pháp luật và được triển khai trên cơ sở sau đây:
+12|584.3|a) Bộ tiêu chí thống kê, đo lường, đánh giá kết quả, hiệu quả và mức độ
+12|600.8|đóng góp của hoạt động khoa học, công nghệ và đổi mới sáng tạo cho phát triển
+12|616.0|kinh tế - xã hội, năng suất lao động, bảo đảm quốc phòng, an ninh;
+12|634.3|b) Dữ liệu thống kê, báo cáo, tông hợp, đặc biệt là thông tin, dữ liệu trên
+12|650.2|môi trường số thông qua Nền tảng số quản lý khoa học, công nghệ và đổi mới
+12|666.0|sáng tạo quốc gia và Hệ thông thông tin quốc gia về khoa học, công nghệ và đổi
+12|684.7|mới sáng tạo;
+12|700.9|c) Tiêu chí riêng đối với chương trình, nhiệm vụ thuộc Danh mục bí mật
+12|719.3|nhà nước.
+12|738.4|4. Kết quả đánh giá hoạt động khoa học, công nghệ và đổi mới sáng tạo là
+12|754.6|căn cứ để điều chỉnh kế hoạch, nội dung, phương án phân bỏ và bố trí ngân sách
+12|773.3|nhà nước cho Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở
+13|54.7|trung ương và địa phương, tổ chức liên quan để thực hiện chiến lược, kế hoạch,
+13|73.1|chương trình, nhiệm vụ; điều chỉnh sô lượng người làm việc, sắp xếp đơn vị sự
+13|88.9|nghiệp công lập trong lĩnh vực khoa học, công nghệ và đôi mới sáng tạo; điều
+13|106.2|chỉnh chính sách ưu đãi về khoa học, công nghệ và đôi mới sáng tạo.
+13|126.7|5. Kính phí thực hiện đánh giá được bồ trí trong dự toán ngân sách nhà
+13|144.4|nước cho hoạt động quản lý khoa học, công nghệ và đôi mới sáng tạo.
+13|164.9|6. Chính phủ quy định chỉ tiết Điều này.
+13|184.0|Điều 20. Chuyển đỗi số trong hoạt động khoa học, công nghệ và đỗi
+13|208.4|mới sáng tạo
+13|224.6|1. Nhà nước thúc đây chuyển đổi số toàn diện trong lĩnh vực khoa học, công
+13|240.8|nghệ và đôi mới sáng tạo thông qua việc phát triển đồng bộ hạ tầng số, cung cập
+13|256.7|dịch vụ công trực tuyên, số hóa dữ liệu và tự động hóa quy trình nghiệp vụ nhắm
+13|276.1|nâng cao hiệu quả, tính minh bạch.
+13|291.6|2. Nhà nước khuyến khích ứng dụng đữ liệu lớn và trí tuệ nhân tạo để nâng
+13|310.0|cao hiệu quả của hoạt động khoa học, công nghệ và đôi mới sáng tạo; sử dụng trí
+13|326.5|tuệ nhân tạo trong việc đôi mới lực lượng khoa học, công nghệ và đôi mới sáng tạo.
+13|346.0|3. Nhà nước đầu tư xây dựng, vận hành và duy trì Nền tảng số quản lý khoa
+13|364.0|học, công nghệ và đôi mới sáng tạo quôc gia tập trung, thông nhất, kết nỗi các cơ
+13|379.8|quan, tô chức trên môi trường mạng để quản lý các nội dung sau đây:
+13|398.5|a) Quá trình hình thành, thực hiện hoạt động khoa học, công nghệ và đổi
+13|418.3|mới sáng tạo sử dụng ngân sách nhà nước, trừ trường hợp thuộc Danh mục bí mật
+13|440.6|nhà nước;
+13|456.8|b) Việc đánh giá kết quả và hiệu quả triển khai hoạt động khoa học, công
+13|478.8|nghệ và đôi mới sáng tạo;
+13|495.7|c) Việc khai thác và sử dụng cơ sở vật chất dùng chung cho khoa học, công
+13|517.3|nghệ và đôi mới sáng tạo.
+13|531.7|4. Nhà nước đầu tư xây dựng, vận hành và duy trì Hệ thống thông tin quốc
+13|551.2|gia về khoa học, công nghệ và đôi mới sáng tạo tập trung, thông nhật; bảo đảm
+13|568.4|yêu cầu bảo mật, kết nôi các cơ quan, tô chức, doanh nghiệp trên môi trường mạng
+13|583.6|để lưu trữ, chia sẻ, phô biến công khai kết quả hoạt động khoa học, công nghệ và
+13|600.1|đổi mới sáng tạo cho tô chức, cá nhân khai thác và sử dụng; bảo đảm kết nỗi Hệ
+13|615.2|thống thông tin quốc gia về khoa học, công nghệ và đôi mới sáng tạo với Nên tảng
+13|633.2|số quản lý khoa học, công nghệ và đôi mới sáng tạo quốc gia để cung cập dữ liệu
+13|654.1|đầu vào chính xác, thông nhất.
+13|670.0|5. Cơ quan nhà nước, tổ chức, doanh nghiệp, cá nhân, bao gồm cả tổ chức
+13|689.4|khoa học và công nghệ, trung tâm đôi mới sáng tạo, trung tâm hồ trợ khởi nghiệp
+13|706.0|sáng tạo và doanh nghiệp khoa học và công nghệ sử dụng ngân sách nhà nước,
+13|722.2|thụ hưởng chính sách ưu đãi, hỗ trợ trong hoạt động khoa học, công nghệ và đôi
+13|739.4|mới sáng tạo có trách nhiệm cung cập thông tin phục vụ quản lý nhà nước về khoa
+13|756.0|học, công nghệ và đổi mới sáng tạo trên Nên tảng số quản lý khoả học, công nghệ
+13|776.5|và đôi mới sáng tạo quốc gia.
+14|61.6|6. Nhà nước khuyến khích tổ chức, cá nhân cung cấp thông tin và công khai
+14|76.7|kết quả nghiên cứu khoa học, phát triển công nghệ và đôi mới sáng tạo không sử
+14|94.3|dụng ngân sách nhà nước trên Hệ thống thông tin quốc gia về khoa học, công nghệ
+14|111.2|và đôi mới sáng tạo.
+14|132.8|7. Chính phủ quy định chỉ tiết Điều này.
+14|158.8|Mục 2
+14|171.7|THỦ NGHIỆM CÓ KIÊM SOÁT CÔNG NGHỆ,
+14|186.5|QUY TRÌNH, GIẢI PHÁP, SẢN PHẨM, DỊCH VỤ, MÔ HÌNH KINH DOANH MỚI
+14|210.6|Điều 21. Yêu cầu chung đối với thử nghiệm có kiểm soát công nghệ,
+14|226.8|quy trình, giải pháp, sản phẩm, dịch vụ, mô hình kinh doanh mới
+14|249.5|1. Thử nghiệm có kiểm soát là việc cơ quan nhà nước có thâm quyền cho
+14|265.3|phép tô chức, doanh nghiệp triển khai thử nghiệm đối với công nghệ, quy trình,
+14|281.9|giải pháp, sản phẩm, dịch vụ, mô hình kinh doanh mới mà pháp luật chưa có quy
+14|298.8|định hoặc khác với quy định của pháp luật hiện hành, trong điều kiện thực tế có
+14|314.3|giới hạn về phạm vi, thời gian, không gian.
+14|336.6|2. Việc cho phép thử nghiệm có kiểm soát phải bảo đảm các nguyên tắc sau đây:
+14|358.9|a) Công khai, minh bạch về tiêu chí, điều kiện, quy trình đánh giá lựa chọn;
+14|381.2|b) Bình đẳng giữa các tô chức, doanh nghiệp trong việc để xuất, đăng kỷ và
+14|398.5|thực hiện quyên, trách nhiệm trong quá trình thử nghiệm có kiểm soát;
+14|419.8|c) Đáp ứng các yêu cầu về quốc phòng, an ninh, trật tự, an toàn xã hội, lợi
+14|438.8|ích công cộng, bảo vệ quyên lợi người tham gia thử nghiệm;
+14|458.6|d) Lựa chọn phạm vi, thời gian, không gian để hạn chế nguy cơ ảnh hưởng
+14|474.8|tiêu cực đến đời sống kinh tế - xã hội.
+14|497.5|3. Nội dung thử nghiệm có kiểm soát bao gồm:
+14|519.5|a) Mục tiêu của thử nghiệm có kiểm soát;
+14|540.0|b) Đối tượng tham gia thử nghiệm có kiểm soát;
+14|563.8|c) Điều kiện, tiêu chí đối với công nghệ, quy trình, giải pháp, sản phẩm,
+14|582.8|dịch vụ, mô hình kinh doanh mới thử nghiệm có kiêm soát;
+14|602.6|đ) Cơ quan có thâm quyền cho phép thử nghiệm có kiểm soát;
+14|625.0|đ) Nguyên tắc xét duyệt tổ chức, doanh nghiệp đăng ký thử nghiệm có kiểm soát;
+14|646.9|e) Trình tự, thủ tục cho phép, điều chỉnh, gia hạn, tạm dừng, kết thúc thử
+14|666.0|nghiệm có kiêm soát;
+14|685.8|ø) Thời gian, không gian, phạm vi thử nghiệm có kiểm soát;
+14|708.1|h) Việc kiểm soát quá trình thử ' nghiệm có kiểm soát bao gồm: cơ chế giám
+14|724.3|sát, yêu cầu báo cáo định kỳ, cơ chế ghi nhận phản hồi từ người tham gia thử
+14|740.5|nghiệm có kiểm soát và phương pháp đánh giá kết quả thử nghiệm có kiểm soát;
+14|763.2|¡) Quyền và trách nhiệm của cơ quan, tổ chức, doanh nghiệp, cá nhân trong
+15|58.7|quá trình thử nghiệm có kiểm soát;
+15|78.1|k) Biện pháp bảo vệ quyền lợi người tham gia thử nghiệm có kiểm soát;
+15|103.3|Yêu cầu, hướng dẫn khác cần tuân thủ trong quá trình thử nghiệm có
+15|125.6|kiêm soát.
+15|139.7|4. Thời hạn cho phép thử nghiệm có kiểm soát được xác định trên cơ sở đề
+15|157.7|xuất của tổ chức, doanh nghiệp nhưng không quá 03 năm và có thể được gia hạn
+15|178.9|01 lần không quá 03 năm.
+15|196.2|5. Việc thực hiện thử nghiệm có kiểm soát phải được sơ kết, tổng kết đề
+15|213.1|cấp có thâm quyển xem xét, quyết định việc tiếp tục áp dụng thử nghiệm có kiểm
+15|231.8|soát hoặc ban hành văn bản quy phạm pháp luật để áp dụng chính thức.
+15|255.2|6. Căn cứ vào yêu cầu quản lý thực tiễn của từng ngành, lĩnh vực, Chính
+15|271.1|phủ được ban hành văn bản quy định chỉ tiết khoản 3 Điều này và các nội dung
+15|286.2|cần thiết để xử lý các vấn đề phát sinh khác với luật, nghị quyết của Quốc hội,
+15|303.5|pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội, báo cáo Ủy ban Thường
+15|320.4|vụ Quốc hội, Quốc hội tại phiên họp, kỳ họp gần nhất.
+15|345.6|Điều 22. Miễn, loại trừ trách nhiệm trong hoạt động thử nghiệm có
+15|367.6|kiếm soát
+15|384.8|Trong quá trình thử nghiệm có kiểm soát, trường hợp xảy ra thiệt hại, rủi
+15|399.6|ro, việc miền, loại trừ trách nhiệm trong hoạt động thử nghiệm có kiểm soát được
+15|419.8|thực hiện theo nguyên tắc sau đây:
+15|439.2|1. Cơ quan có thâm quyền cho phép thử nghiệm có kiểm soát; tổ chức, cá
+15|455.4|nhân trực tiếp, tham gia thâm định, cấp phép, đánh giá thử nghiệm có kiểm soát
+15|473.0|được miễn, loại trừ các trách nhiệm khi đã thực hiện đúng, đầy đủ các quy định
+15|489.2|về thử nghiệm có kiểm soát tại Luật này và quy định của pháp luật về thử nghiệm
+15|505.8|có kiểm soát, có động cơ trong sáng, vì lợi ích chung, trừ trường hợp đã biết hoặc
+15|522.7|buộc phải biết về nguy CƠ rủi ro đối với quá trình thử nghiệm có kiểm soát nhưng
+15|540.0|không áp dụng đầy đủ biện pháp phủ hợp để ngăn ngừa, hạn chế mức độ thiệt hại
+15|555.5|có thê xảy ra. Các trách nhiệm được miễn, loại trừ bao gồm:
+15|578.2|a) Miễn trách nhiệm dân sự đối với thiệt hại gây ra cho Nhà nước, tô chức,
+15|596.2|cá nhân khác trong quá trình thẩm định, cấp phép, kiểm soát, đánh giá thử nghiệm
+15|616.0|có kiểm soát;
+15|636.5|b) Loại trừ trách nhiệm hành chính đối với các hành vi vi phạm pháp luật
+15|657.4|về xử lý vi phạm hành chính;
+15|674.3|c) Loại trừ trách nhiệm hình sự theo quy định của Bộ luật Hình sự đối với rủi
+15|692.6|ro trong nghiên cứu, thử nghiệm, áp dụng tiễn bộ khoa học, kỹ thuật và công nghệ;
+15|713.2|2. Tổ chức, doanh nghiệp được cấp phép tiến hành thử nghiệm có kiểm
+15|732.2|soát, cá nhân thực hiện thử nghiệm có kiểm soát được miễn, loại trừ trách nhiệm
+15|750.2|khi đã thực hiện đúng, đầy đủ các quy định của Luật này và quy định khác của
+15|764.6|pháp luật có liên quan, trừ trường hợp đã biết hoặc buộc phải biết về nguy cơ rủi
+16|31.0|16 ⁄
+16|63.0|ro nhưng không kịp thời thông tin, báo cáo cơ quan nhà nước có thẩm quyền về
+16|79.9|nguy cơ rủi ro phát sinh trong quá trình thử nghiệm có kiểm soát và thực hiện các
+16|95.0|biện pháp phòng ngừa, hạn chế mức độ thiệt hại có thể xảy ra. Các trách nhiệm
+16|111.6|được miễn, loại trừ bao gồm:
+16|134.3|a) Miễn trách nhiệm dân sự đối với thiệt hại gây ra cho Nhà nước nhưng
+16|151.6|phải chịu trách nhiệm dân sự đối với thiệt hại gây ra cho tổ chức, cá nhân khác
+16|168.5|trong quá trình thử nghiệm có kiểm soát;
+16|191.9|b) Loại trừ trách nhiệm hành chính đối với các hành vi vi phạm pháp luật
+16|206.6|về xử lý vi phạm hành chính;
+16|232.6|c€) Loại trừ trách nhiệm hình sự theo quy định của Bộ luật Hình sự đổi với rủi
+16|247.3|T0 trong nghiên cứu, thử nghiệm, áp dụng tiền bộ khoa học, kỹ thuật và công nghệ.
+16|268.9|Điều 23. Báo vệ người tham gia thử nghiệm có kiểm soát
+16|292.0|Đề bảo vệ quyền, lợi ích hợp pháp của người tham gia trong quá trình thử
+16|308.9|nghiệm có kiểm soát và sau khi kết thúc thử nghiệm có kiểm soát, tô chức, doanh
+16|325.4|nghiệp được cấp phép thử nghiệm có kiểm soát có trách nhiệm sau đây:
+16|348.1|1. Khuyến cáo rủi ro khi tham gia thử nghiệm có kiểm soát trong thời gian
+16|365.0|thử nghiệm có kiểm soát; bảo đảm cung cấp thông tin chính xác, đầy đủ, trung
+16|382.3|thực về công nghệ, quy trình, giải pháp, sản phẩm, dịch vụ, mô hình kinh doanh
+16|398.5|mới, chỉ phí sử dụng sản phẩm, dịch vụ, chỉ phí khác (nếu có), quyền, nghĩa vụ
+16|415.4|của người tham gia thử nghiệm có kiểm soát;
+16|437.0|2. Có cơ chế quản lý đữ liệu thử nghiệm có kiểm soát; xây dựng và bảo đảm
+16|454.3|tuân thủ quy trình nội bộ, biện pháp kiểm soát rủi ro của việc truy cập hoặc sử
+16|471.6|dụng trái phép dữ liệu cá nhân, gian lận và đánh cắp thông tin cá nhân của người
+16|487.4|tham gia thử nghiệm có kiểm soát;
+16|512.6|3. Định kỳ đánh giá rủi ro, bảo đảm thực hiện biện pháp phòng ngừa rủi ro,
+16|526.3|khắc phục hậu quả trong quá trình thử nghiệm có kiểm soát và sau khi kết thúc
+16|543.2|thử nghiệm có kiểm soát; kịp thời thông báo. cho người tham gia thử nghiệm có
+16|559.4|kiểm soát trong trường hợp có sự thay đổi về mức độ rủi ro của công nghệ, quy
+16|576.7|trình, giải pháp, sản phâm, dịch vụ, mô hình kinh doanh mới;
+16|599.8|4. Công bố đầu mối giải quyết khiếu nại của người tham gia thử nghiệm có
+16|615.6|kiểm soát. Trường hợp phát sinh tranh chấp, khiếu nại, tổ chức, doanh nghiệp được
+16|632.5|cấp phép thử nghiệm có kiểm soát có trách nhiệm tiếp nhận và có biện pháp xử ly
+16|648.4|mọi yêu cầu tra soát, khiếu nại của người tham gia thử nghiệm có kiểm soát. Thời
+16|666.4|gian thực hiện giải quyết yêu câu tra soát, khiếu nại thực hiện theo phương án tại
+16|682.2|hồ sơ đề nghị thử nghiệm có kiểm soát đã được cơ quan có thâm quyền phê duyệt;
+16|705.2|5. Thực hiện bồi thường thiệt hại và thực hiện nghĩa vụ dân sự khác theo
+16|723.6|quy định của pháp luật về dân sự trong quá trình thử nghiệm có kiểm soát và sau
+16|738.0|khi kết thúc thử nghiệm có kiểm soát, trừ các trường hợp được miễn, loại trừ trách
+16|755.3|nhiệm quy định tại khoản 2 Điều 22 của Luật này;
+16|780.5|6. Trách nhiệm khác theo quy định của pháp luật.
+17|60.8|Mục 3
+17|77.4|XỬ LÝ TÀI SẢN, QUẦN LÝ VÀ THƯƠNG MẠI HÓA KÉT QUÁ
+17|97.2|NHIỆM VỤ KHOA HỌC, CÔNG NGHỆ VÀ ĐỜI MỚI SÁNG TẠO
+17|117.0|Điều 24. Xử lý tài sản trang bị thực hiện nhiệm vụ khoa học, công nghệ
+17|136.4|và đỗi mới sáng tạo
+17|155.2|1. Đối với tài sản trang bị từ nguồn ngân sách nhà nước, Nhà nước giao tự
+17|171.0|động quyền quản lý, sử dụng, quyên sở hữu tài sản trang bị cho tô chức chủ trì
+17|187.2|nhiệm vụ ngay sau khi trang bị tài sản; không phải thực hiện thủ tục giao quyên
+17|203.4|quản lý, sử dụng, giao quyền sở hữu; không phải bôi hoàn giá trị tài sản; không
+17|221.8|ghi tăng vốn đầu tư của Nhà nước vào doanh nghiệp.
+17|238.3|2. Tổ chức chủ trì nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo thực
+17|257.0|hiện quản lý, theo dõi riêng tài sản quy định tại khoản 1 Điều này theo quy định
+17|272.9|của pháp luật tương ứng với loại hình hoạt động của tô chức ngay khi hình thành
+17|289.4|tài sản; có trách nhiệm sử dụng hiệu quả tài sản để thực hiện nhiệm vụ khoa học,
+17|305.3|công nghệ và đôi mới sáng tạo. Đôi với tài sản sau khi đã hoàn thành mục đích sử
+17|321.1|dụng trong nhiệm vụ khoa học, công nghệ và đôi mới sáng tạo, tô chức chủ trì
+17|338.8|được tự chủ, tự chịu trách nhiệm trong các hoạt động sau đây:
+17|359.6|a) Quản lý, sử dụng tài sản bảo đảm hiệu quả, công khai, minh bạch;
+17|381.2|b) Xử lý tài sản trong trường hợp tài sản hư hỏng, lạc hậu, không còn nhu
+17|397.4|cầu sử dụng theo hình thức bán, thanh lý, tiêu hủy hoặc hình thức khác theo quy
+17|418.0|định của pháp luật;
+17|435.6|c) Tự quyết định việc quản lý, sử dụng, xử lý nguyên vật liệu, vật tiêu hao
+17|454.7|chưa sử dụng hết khi kết thúc nhiệm vụ;
+17|471.2|d) Quản lý, sử dụng số tiền thu được từ việc xử lý tài sản (nếu có).
+17|495.0|3. Việc xử lý tài sản trang bị từ nguồn kinh phí ngoài ngân sách nhà nước
+17|511.6|được thực hiện theo thỏa thuận của các bên đóng góp nguôn kinh phí khi thực
+17|532.1|hiện nhiệm vụ.
+17|549.0|4. Chính phủ quy định chi tiết Điều này.
+17|569.2|Điều 25. Quyền quản lý, sử dụng, quyền sở hữu kết quả nghiên cứu
+17|586.8|khoa học, phát triỀn công nghệ và đổi mới sáng tạo
+17|607.7|1. Tổ chức, cá nhân đóng góp tài sản, tài chính để thực hiện nghiên cứu khoa
+17|625.0|học, phát triên công nghệ và đôi mới sáng tạo là chủ sở hữu kết quả nghiên cứu
+17|641.2|khoa học, phát triển công nghệ và đôi mới sáng tạo tương ứng với tỷ lệ đóng góp
+17|657.4|theo thỏa thuận, trừ trường hợp các bên có thỏa thuận khác hoặc kết quả thuộc
+17|675.7|phạm vi bảo hộ quyên sở hữu trí tuệ của người khác.
+17|693.0|2. Tổ chức chủ trì thực hiện nhiệm vụ khoa học, công nghệ và đổi mới sáng
+17|711.4|tạo được Nhà nước tự động giao quyền quản lý, sử dụng, quyên sở hữu phân kết
+17|727.6|quả nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo tương ứng với kinh phí từ
+17|744.1|ngân sách nhà nước, không phải thực hiện thủ tục giao quyên quản lý, sử dụng,
+17|760.3|quyền sở hữu và không phải bôi hoàn chỉ phí cho Nhà nước, trừ các trường hợp
+17|781.2|sau đây:
+18|29.5|18 l
+18|60.5|a) Nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo trong lĩnh vực quốc
+18|75.6|phòng, an ninh mà tổ chức chủ trì không phải là cơ quan, đơn vị, doanh nghiệp
+18|91.1|thuộc Bộ Quốc phòng, Bộ Công an;
+18|114.5|b) Nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo mà tổ chức chủ trì
+18|129.6|là pháp nhân nước ngoài, tổ chức có nhà đầu tư nước ngoài nắm giữ trên 50% vốn
+18|145.1|điều lệ hoặc phần vốn góp hoặc tổ chức có trụ sở chính đặt ở nước ngoài;
+18|168.5|c) Nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo do Nhà nước đặt
+18|184.3|hàng và khi đặt hàng nhiệm vụ đã nêu rõ yêu cầu Nhà nước sẽ năm giữ quyền
+18|199.8|quản lý, sử dụng, quyền sở hữu kết quả nhiệm vụ để phục vụ lợi ích của Nhà nước,
+18|214.6|phô biến rộng rãi phục vụ cộng đồng, phòng bệnh, chữa bệnh, bảo đảm dinh dưỡng
+18|231.8|cho Nhân dân hoặc đáp ứng nhu câu cập thiết khác của xã hội. Cơ quan đặt hàng
+18|247.0|nhiệm vụ có trách nhiệm tiếp nhận, quyết định việc quản lý, sử dụng kết quả của
+18|263.2|nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo.
+18|284.8|3. Đối với kết quả của nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo
+18|301.0|sử dụng toàn bộ hoặc một phần ngân sách nhà nước có kêt quả là tài sản gắn liền
+18|316.1|với đất thuộc quyền sử dụng hoặc gắn liền với tài sản thuộc quyền sở hữu của tô
+18|334.1|chức, cá nhân tham gia nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo, Nhà
+18|347.8|nước giao quyền quản lý, sử dụng, quyền sở hữu tài sản tương ứng với phân ngân
+18|364.0|sách nhà nước gắn liền với đất hoặc găn liền với tài sản của tô chức, cá nhân cho
+18|379.4|tổ chức, cá nhân có quyền sử dụng đất, sở hữu tài sản một cách tự động, không
+18|397.1|phải thực hiện thủ tục giao quyền và không phải bồi hoàn chỉ phí cho Nhà nước.
+18|418.3|Trường hợp không nhận quyền quản lý, sử dụng, quyền Sở hữu tài sản quy
+18|434.2|định tại khoản này thì tổ chức, cá nhân có quyền sử dụng đất hoặc quyền sở hữu
+18|449.6|tài sản gắn liền với kết quả đó có trách nhiệm phối hợp với tổ chức chủ trì thực
+18|465.5|hiện nhiệm vụ để xử lý.
+18|487.4|4. Tổ chức được giao. quyền quản lý, sử dụng, quyền sở hữu kết quả nhiệm
+18|503.6|vụ khoa học, công nghệ và đôi mới sáng tạo theo dõi riêng kết quả, không phải hạch
+18|520.2|toán chung vào tài sản, giá trị tài sản và vốn nhà nước tại tổ chức; không phải xác
+18|536.0|định nguyên giá, giá trị còn lại, khấu hao, hao mòn tài sản; được tự quyết định tiếp
+18|550.8|tục đầu tư nghiên cứu, phát. triển, triển khai ứng dụng, thương mại hóa kết quả
+18|569.5|nghiên cứu và thực hiện quyên, trách nhiệm khác theo quy định của Chính phủ.
+18|589.0|Đối với kết quả nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo SỬ dụng
+18|605.5|ngân sách nhà nước là vật mẫu, sản phẩm mẫu, tổ chức chủ trì được tự quyết định
+18|623.2|việc theo dõi riêng, bán, hủy hoặc tái sử dụng.
+18|643.0|5. Nhà nước thu hồi kết quả hoặc cho phép tô chức, cá nhân khác sử dụng
+18|658.1|kết quả nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo sử dụng toàn bộ ngân
+18|677.2|sách nhà nước trong các trường hợp sau đây:
+18|696.2|a) Trường hợp cần thiết để phổ biến rộng rãi phục vụ cộng đồng, phòng
+18|714.6|bệnh, chữa bệnh, bảo đảm dinh dưỡng cho Nhân dân hoặc đáp ứng nhu câu cấp
+18|727.6|thiết khác của xã hội;
+18|750.2|b) Trường hợp sau 03 năm kế từ ngày kết thúc nhiệm vụ khoa học, công nghệ
+18|765.7|và đổi mới sáng tạo, tô chức chủ trì không thực hiện triển khai ứng dụng kết quả
+19|58.0|nhiệm vụ mà có tô chức, cá nhân khác có nhu câu để tiếp tục phát triển, ứng dụng.
+19|81.4|6. Kết quả nhiệm vụ khoa học, công nghệ và đỗi mới sáng tạo mà có lưu
+19|99.0|trữ, xử lý dữ liệu cốt lõi, đữ liệu quan trọng, dữ liệu chuyên xuyên biên giới thực
+19|117.7|hiện theo quy định của Luật Dữ liệu.
+19|136.8|7. Chính phủ quy định chỉ tiết Điều này.
+19|158.8|Điều 26. Kiểm soát chuyền giao kết quả nhiệm vụ khoa học, công nghệ và
+19|173.5|đổi mới sáng tạo sử dụng ngân sách nhà nước cho tổ chức, cá nhân nước ngoài
+19|194.0|1. Tổ chức, cá nhân được giao quyền quản lý, sử dụng, quyền sở hữu kết
+19|210.6|quả nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo có quyên chuyên giao
+19|228.6|quyền sở hữu hoặc quyền quản lý, sử dụng kết quả đó theo quy định của pháp
+19|242.3|luật. Đối với việc chuyển giao kết quả nhiệm vụ khoa học, công nghệ và đổi mới
+19|261.0|sáng tạo cho tổ chức, cá nhân nước ngoài còn phải tuân thủ quy định của pháp
+19|278.6|luật về chuyển giao công nghệ. l
+19|297.7|2. Kết quả nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo sử dụng ngân
+19|312.1|sách nhà nước thuộc Danh mục công nghệ cao được ưu tiên đầu tư phát triển theo
+19|328.0|quy định của pháp luật về công nghệ cao phải được công bố công khai trên Nền
+19|343.8|tảng số quản lý khoa học, công nghệ và đổi mới sáng tạo quốc gia và dành quyền
+19|360.4|tiếp cận ưu tiên cho tổ chức, cá nhân trong nước trong thời hạn tối thiểu 12 tháng
+19|381.2|trước khi chuyển giao ra nước ngoài.
+19|398.2|3. Việc chuyên giao kết quả nhiệm vụ khoa học, công nghệ và đổi mới sáng
+19|414.0|tạo mà có lưu trữ, xử lý đữ liệu cốt lõi, dữ liệu quan trọng, dữ liệu chuyển xuyên
+19|434.9|biên giới thực hiện theo quy định của Luật Dữ liệu.
+19|454.3|4. Tổ chức, cá nhân thực hiện chuyển giao có trách nhiệm thực hiện nghĩa
+19|472.3|vụ tài chính đối với Nhà nước theo quy định của pháp luật.
+19|489.6|Điều 27. Thương mại hóa kết quả nghiên cứu khoa học, phát triển công
+19|510.8|nghệ và đỗi mới sáng tạo
+19|527.4|1. Chủ sở hữu kết quả nghiên cứu khoa học, phát triển công nghệ và đổi
+19|545.4|mới sáng tạo tự quyết định việc thương mại hóa kết quả.
+19|567.0|2. Tổ chức được giao quyền quản lý, sử dụng kết quá nghiên cứu khoa học,
+19|582.1|phát triển công nghệ và đổi mới sáng tạo được tự chủ, tự quyết định lựa chọn hình
+19|596.2|thức, phương án, giá, phân chia lợi nhuận thu được trong việc thương mại hóa kết
+19|614.9|quả nghiên cứu khoa học, phát triển công nghệ và đổi mới sáng tạo. Các hình thức
+19|628.9|thương mại hóa kết quả nghiên cứu khoa học, phát triển công nghệ và đổi mới
+19|645.5|sáng tạo bao gồm: cho thuê, bán, chuyên nhượng, chuyển giao quyền sử dụng;
+19|663.8|kinh doanh dịch vụ; hợp tác, liên doanh, liên kết, thành lập doanh nghiệp; tự khai
+19|685.8|thác, sử dụng.
+19|701.6|Trường hợp có hoạt động góp vốn bằng kết quả nghiên cứu khoa học, phát
+19|715.7|triển công nghệ và đôi mới sáng tạo thì được tự quyết định phương án góp vốn, xác
+19|734.4|định giá để góp vốn và tỷ lệ vốn góp, phân chia kêt quả từ hoạt động hợp tác, liên
+19|753.5|doanh, liên kết.
+19|770.4|3. Trường hợp kết quả của nhiệm vụ khoa học, công nghệ và đổi mới sáng
+20|61.9|tạo sử dụng một phần ngân sách nhà nước, tô chức chủ trì thực hiện nhiệm vụ
+20|78.1|được giao quyền quản lý, sử dụng, quyển sở hữu phần tương ứng với kinh phí sử
+20|94.7|dụng ngân sách nhà nước được tự chủ, tự quyết định trong việc thỏa thuận thống
+20|109.8|nhất với các chủ sở bữu khác để thực hiện tổ chức thương mại hóa theo quy định
+20|126.0|tại khoản 1 và khoản 2 Điều này.
+20|148.0|4. Tổ chức chủ trì thực hiện nhiệm vụ khoa học, công nghệ và đôi mới sáng
+20|162.7|tạo chịu trách nhiệm áp dụng các biện pháp để phòng, chống thất thoát, lãng phí,
+20|181.1|tiêu cực; công khai, minh bạch thông tin thương mại hóa kết quả nhiệm vụ khoa
+20|195.8|học, công nghệ và đôi mới sáng tạo; báo cáo kết quả, hiệu quả thương mại hóa kết
+20|212.0|quả theo yêu cầu của cơ quan có thẩm quyền.
+20|234.0|5. Cơ quan chủ quản của tổ chức chủ trì thực hiện nhiệm vụ khoa học, công
+20|249.5|nghệ và đổi mới sáng tạo có trách nhiệm kiểm tra, giám sát tổ chức chủ trì trong
+20|265.3|việc sử dụng kết quả nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo sử dụng
+20|281.5|ngân sách nhà nước nhằm phòng, chống thất thoát, lãng phí, tiêu cực.
+20|304.2|6. Chính phủ quy định chỉ tiết Điều này.
+20|325.1|Điều 28. Phân chia lợi nhuận từ thương mại hóa kết quả nghiên cứu
+20|341.3|khoa học, phát triển công nghệ và đổi mới sáng tạo
+20|362.9|1. Tổ chức trung gian, môi giới được hưởng một phần lợi nhuận thu được
+20|379.1|từ hoạt động thương mại hóa kết quả nghiên cửu khoa học, phát triển công nghệ
+20|394.2|và đỗi mới sáng tạo dựa trên giá trị của hợp đồng thương mại hóa hoặc theo thỏa
+20|412.9|thuận của các bên.
+20|424.1|2. Đối với ¡phần lợi nhuận thu được tương ứng với kết quả nghiên cứu khoa
+20|448.9|học, phát triển công nghệ và đổi mới sáng tạo không sử dụng ngân sách nhà nước
+20|465.8|trong quá trình thương mại hóa, chủ sở hữu kết quả được tự quyết định việc xử lý
+20|482.4|lợi nhuận, bao gôm thưởng cho tác giả của kết quả nghiên cứu khoa học, phát
+20|496.1|triển công nghệ và đôi mới sáng tạo (nếu có).
+20|518.8|3. Đối với phần lợi nhuận thu được tương ứng với phần kết quả nhiệm vụ
+20|535.3|khoa học, công nghệ và, đổi mới sáng tạo sử dụng ngân sách nhà nước trong quá
+20|550.8|trình thương mại hóa, tổ chức chủ trì nhiệm vụ sử dụng lợi nhuận sau thuê cho
+20|568.8|các mục đích sau đây:
+20|589.0|a) Thưởng cho tác giả kết quả nhiệm vụ khoa học, công nghệ và đổi mới
+20|603.0|sáng tạo tối thiểu 30% lợi nhuận thu được từ việc cho thuê, bán, chuyên nhượng,
+20|619.9|chuyển giao quyền sử dụng, tự khai thác, sử dụng kết quả; tối thiểu 30% giá trị của
+20|635.8|kết quả nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo được xác định khi góp
+20|651.6|vốn, hợp tác, liên doanh, liên kết, kinh doanh dịch vụ hoặc thành lập doanh nghiệp;
+20|675.4|b) Thưởng cho cá nhân có đóng góp trực tiếp vào hoạt động tổ chức thương
+20|691.9|mại hóa;
+20|711.4|c) Tái đầu tư cho hoạt động khoa học, công nghệ và đối mới sáng tạo;
+20|735.8|đ) Mục đích khác.
+20|755.6|4. Trường hợp kết quả nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo
+20|772.2|sử dụng ngân sách nhà nước là sáng ché, thiết kế bố trí, kiểu đáng công nghiệp và
+21|56.5|giống cây trồng được bảo hộ theo quy định của Luật Sở hữu trí tuệ, tác giả được
+21|72.7|hưởng các quyền lợi theo quy định tại khoản 3 Điều này và còn được hưởng các
+21|91.8|quyên lợi khác theo quy định của Luật Sở hữu trí tuệ.
+21|110.5|5. Tác giả của kết quả nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo
+21|126.0|là người trực tiếp tạo ra kết quả; trường hợp có 02 người trở lên cùng trực tiếp tạo
+21|142.6|ra kết quả thì là đồng tác giả. Trường hợp có đồng tác giả, phần lợi nhuận thưởng
+21|159.1|cho tác giả là mức dành cho các đồng tác giả. Các đồng tác giả tự thỏa thuận việc
+21|177.1|phân chia số lợi nhuận nhận được.
+21|198.4|6. Chính phủ quy định chỉ tiết Điều này.
+21|223.6|Chương HII
+21|241.2|NGHIÊN CỨU KHOA HỌC VÀ PHÁT TRIÊỂN CÔNG NGHỆ
+21|265.7|Điều 29. Nghiên cứu khoa học
+21|284.8|1. Chính sách của Nhà nước về thúc đây hoạt động nghiên cứu cơ bản bao gồm:
+21|301.3|a) Nhà nước đầu tư cho nghiên cứu cơ bản nhằm xây dựng nền tảng cho hệ
+21|317.2|thống khoa học và công nghệ quốc gia, giữ Vai trò dẫn dắt cho phát triển tri thức,
+21|333.4|tạo cơ sở cho nghiên cứu ứng dụng, phát triển công nghệ và đổi mới sáng tạo,
+21|349.9|nâng cao. tiềm lực, vị thế khoa học quốc gia và góp phần nâng cao năng lực cạnh
+21|368.3|tranh quốc gia trong dài hạn;
+21|389.5|b) Nhà nước phát triển nghiên cứu cơ bản theo định hướng có trọng tâm,
+21|403.2|trọng điểm, ưu tiên tập trung cho một số lĩnh vực khoa học có thế mạnh để đạt
+21|419.4|trình độ khu vực và quôc tế hoặc lĩnh vực công ích có tầm quan trọng chiến lược;
+21|435.6|thúc đây nghiên cứu cơ bản hình thành từ nhu câu trong quá trình triển khai nghiên
+21|451.8|cứu ứng dụng và phát triển công nghệ, đặc biệt là công nghệ chiến lược;
+21|475.6|c) Nhà nước phân bổ nguồn lực cho nghiên. cứu cơ bản tại viện nghiên cứu,
+21|489.6|cơ Sở giáo dục đại học theo nguyên tắc phù hợp với chức năng, thế mạnh của từng
+21|508.3|tổ chức và dựa trên kết quả đánh giá hiệu quả hoạt động.
+21|526.7|Ngân sách nhà nước hỗ trợ đầu tư xây dựng cơ sở vật chất, hạ tầng kỹ thuật,
+21|544.0|trang thiết bị phục vụ ¡nghiên cứu, đảo tạo nguồn nhân lực chất lượng cao, thu hút
+21|562.0|nhân tài, hợp tác quốc tế, bảo đảm kinh phí cho hoạt động nghiên cứu và hoạt
+21|577.1|động hỗ trợ nâng cao tiềm lực khác. Nhà nước hỗ trợ từ ngân sách nhà nước cho
+21|591.8|hoạt động nghiên cứu, đảo tạo, tập huấn, thực tập, trao đôi học thuật, tài trợ hoạt
+21|607.3|động nghiên cứu, hỗ trợ tham gia hội nghị, công bế khoa học, phát triển tạp chí
+21|627.8|khoa học và các hoạt động liên quan khác.
+21|645.1|2. Chính sách của Nhà nước đối với hoạt động nghiên cứu ứng dụng bao gồm:
+21|668.5|a) Nhà nước ưu tiên bố trí nguồn lực để thúc đây hoạt động nghiên cứu ứng
+21|682.2|dụng nhằm giải quyết \ vấn đề thực tiễn, góp phần phát triển kinh tế - xã hội, nâng
+21|702.0|cao chất lượng cuộc sống và bảo đảm quốc phòng, an ninh;
+21|724.0|b) Nhà nước tập trung đầu tư cho nhiệm vụ nghiên cứu ứng dụng trong lĩnh
+21|736.9|vực có nhu cầu cấp thiết, tiêm năng phát triển và khả năng áp dụng vào sản xuất,
+21|757.4|đời sống:
+21|776.5|c) Nhà nước khuyến khích viện nghiên cứu, cơ sở giáo dục đại học, tổ chức
+22|59.4|khoa học và công nghệ khác phối hợp với doanh nghiệp trong việc đề xuất, triển
+22|75.2|khai, ứng dụng kết quả nghiên cứu ứng dụng vào thực tiễn.
+22|97.9|3. Chính sách của Nhà nước đối với nghiên cứu trong lĩnh vực khoa học lý
+22|115.9|luận chính trị, khoa học xã hội và nhân văn bao gỗm:
+22|135.7|a) Nhà nước chú trọng phát triển nghiên cứu trong lĩnh vực khoa học lý
+22|153.4|luận chính trị, khoa học xã hội và nhân văn, đặc biệt là nghiên cứu cung cấp luận
+22|168.1|cứ khoa học cho việc xây dựng đường lối của Đảng, chính sách, pháp luật của
+22|186.8|Nhà nước; nghiên cứu bảo tôn, phát huy giá trị văn hóa dân tộc, con người và xã
+22|200.2|hội Việt Nam; góp phần tạo nền tảng phát triển kinh tế, văn hóa, con người;
+22|222.1|b) Nhà nước thúc đây kết nối khoa học lý luận chính trị, khoa học xã hội và
+22|238.3|nhân văn với lĩnh vực khác; ưu tiên cấp kinh phí ngân sách nhà nước cho nhiệm
+22|254.2|vụ khoa học, công nghệ và đổi mới sáng tạo có nội dung liên ngành, kết hợp giữa
+22|272.5|khoa học tự nhiên, khoa học kỹ thuật với khoa học xã hội và nhân văn, đặc biệt
+22|288.7|trong lĩnh vực công nghệ mới;
+22|307.8|c) Nhà nước khuyến khích, tạo điều kiện để tổ chức, cá nhân thực hiện
+22|324.0|nghiên cứu khoa học, phát triển công nghệ tích hợp khoa học lý luận chính trị,
+22|339.8|khoa học xã hội và nhân văn nhằm đánh giá tác động xã hội, đạo đức, văn hóa và
+22|355.7|tâm lý của công nghệ mới đối với con người, cộng đồng;
+22|377.6|đ) Nhà nước khuyến khích thực hiện nghiên cứu ứng dụng, nghiên cửu thử
+22|395.3|nghiệm trong khoa học lý luận chính trị, khoa học xã hội và nhân văn nhằm đánh
+22|410.8|giá hiệu quả, tính khả thi và tác động thực tiễn của mô hình, giải pháp, chính sách
+22|428.4|trước khi áp dụng trên diện rộng:
+22|447.5|đ) Nhà nước ưu tiên bố trí kinh phí và hỗ trợ kỹ thuật cho dự án nghiên cứu
+22|466.2|ứng dụng trong lĩnh vực khoa học lý luận chính trị, khoa học xã hội và nhân văn
+22|479.2|có định hướng giải quyết các vấn đề xã hội.
+22|501.8|4. Chính phủ quy định chỉ tiết Điều này.
+22|523.4|Điều 30. Phát triển công nghệ
+22|545.8|1. Nhà nước xác định phát triển công nghệ là cầu nối giữa nghiên cứu khoa
+22|561.2|học và đổi mới sáng tạo, đóng vai trò trung tâm trong việc chuyên hóa tri thức
+22|576.0|thành sản phẩm, dịch vụ, giá trị kinh tế - xã hội.
+22|598.0|2. Nhà nước khuyến khích, hỗ trợ phát triển công nghệ từ kết quả nghiên
+22|615.6|cứu khoa học, sáng chế, sáng kiến, giải pháp hữu ích và nguồn tri thức khác nhằm
+22|631.4|tạo ra, cải tiến, hoàn thiện, làm chủ công nghệ; nâng cao năng lực công nghệ nội
+22|648.0|sinh, nâng cao tỷ lệ nội địa hóa của sản phẩm, hàng hóa trong nước và khả năng
+22|663.5|ứng dụng trong sản xuất, đời sống.
+22|685.4|3. Nhà nước ưu tiên hỗ trợ phát triển công nghệ trong các lĩnh vực công
+22|700.9|nghệ cao, công nghệ chiến lược, công nghệ tạo ra sản phẩm lưỡng dụng, công
+22|716.8|nghệ có khả năng tạo đột phá về năng suất, chất lượng, hiệu quả kinh tế - xã hội,
+22|733.0|bảo đảm quốc phòng, an ninh.
+22|754.9|4. Nhà nước hỗ trợ phát triển công nghệ thông qua hình thức sau đây:
+22|778.0|a) Tài trợ, đặt hàng thực hiện nhiệm vụ nghiên cứu và phát triển công nghệ;
+23|57.2|b) Hỗ trợ đầu tư xây dựng cơ sở hạ tầng nghiên cứu và phát triển công nghệ,
+23|74.2|phòng thí nghiệm trọng điểm, trung tâm nghiên cứu và phát triển công nghệ trong
+23|91.8|một số lĩnh vực trọng điểm.
+23|113.4|5. Chính phủ quy định chỉ tiết Điều này.
+23|134.3|Điều 31. Cơ chế đặc biệt trong giải mã công nghệ, mua bí quyết công nghệ
+23|157.0|1. Trường hợp sử dụng ngân sách nhà nước triển khai nhiệm vụ khoa học,
+23|172.4|công nghệ và đôi mới sáng tạo cho mục tiêu giải mã công nghệ đê phát triển công
+23|189.4|nghệ chiến lược, mua bí quyết công nghệ, tô chức chủ trì nhiệm vụ khoa học, công
+23|205.6|nghệ và đổi mới sáng tạo được áp dụng cơ chế đặc biệt sau đây:
+23|227.5|a) Sử dụng kinh phí cấp cho nhiệm vụ để chỉ định việc thuê chuyên gia
+23|245.9|trong nước, nước ngoài và chỉ trả theo mức kinh phí thỏa thuận;
+23|265.0|b) Sử dụng kinh phí cấp cho nhiệm vụ để mua trực tiếp công nghệ, sản
+23|281.5|phẩm, thiết bị nước ngoài cần thiết cho việc giải mã với giá thỏa thuận; mua trực
+23|299.2|tiếp bí quyết công nghệ với giá thỏa thuận;
+23|320.8|c) Sản phẩm, thiết bị sau khi giải mã được coi là vật tư tiêu hao và không
+23|336.6|tính trong giá trị tài sản của tổ chức chủ trì nhiệm vụ;
+23|359.3|d) Cơ chế đặc biệt khác.
+23|379.1|2. Doanh nghiệp được sử dụng kinh phí từ quỹ phát triển khoa học và cồng
+23|394.9|nghệ hoặc chi trực tiệp ngoài quỹ phát triên khoa học và công nghệ để giải mã
+23|413.3|công nghệ, mua bí quyết công nghệ.
+23|433.4|Đối với dự án trọng điểm, dự án phát triển công nghệ chiến lược, doanh
+23|450.7|nghiệp nhà nước được áp dụng cơ chế đặc biệt, bao gồm:
+23|474.1|a) Chỉ định việc thuê chuyên gia trong nước, nước ngoài và chỉ trả theo
+23|492.1|mức kinh phí thỏa thuận;
+23|510.1|b) Được thực hiện chỉ định nhà cung cấp và áp dụng hình thức đàm phán
+23|524.2|giá để thực hiện các việc sau: mua trực tiếp công nghệ, sản phẩm, thiết bị nước
+23|541.1|ngoài nhằm giải mã công nghệ, phát triển công nghệ chiến lược; mua trực tiếp bí
+23|558.7|quyết công nghệ. Sản phẩm, thiết bị sau khi giải mã được coi là vật tư tiêu hao và
+23|576.4|không tỉnh trong giá trị tài sản của doanh nghiệp;
+23|594.4|c) Triển khai nhiệm vụ, dự án hợp tác nghiên cứu với nước ngoài để tiếp
+23|615.6|cận, làm chủ công nghệ;
+23|636.1|d) Mua lại doanh nghiệp, phòng thí nghiệm, trung tâm nghiên cứu và phát
+23|650.2|triển; sáp nhập doanh nghiệp để sở hữu bí quyết công nghệ;
+23|671.0|đ) Chỉ phí cần thiết khác : phục vụ nghiên cứu, tiếp cận, mua bí quyết công
+23|688.7|nghệ, giải mã công nghệ tiên tiến của nước ngoài.
+23|710.3|3. Chính phủ quy định chỉ tiết Điều này.
+23|733.3|Điều 32. Thúc đây hợp tác, chia sẻ trong nghiên cứu khoa học
+23|754.2|1. Nhà nước khuyến khích chia sẻ dữ liệu, phương pháp, kết quả nghiên
+23|770.8|cứu khoa học, bao gôm cả việc sử dụng và phát triển công nghệ nguồn mở, bảo
+24|59.8|đảm minh bạch, dễ tiếp cận, đồng thời bảo đảm quyền sở hữu trí tuệ, bảo vệ dữ
+24|76.7|liệu cá nhân. Nhà nước xây dựng hạ tầng, yêu câu kỹ thuật để chia sẻ dữ liệu,
+24|91.8|công bồ kết quả nghiên cứu khoa học, bảo đảm bảo mật thông tin, khả năng tương
+24|111.2|tắc và tái sử dụng.
+24|130.7|2. Doanh nghiệp, cộng đồng được khuyến khích tham gia sử dụng, đóng
+24|146.5|góp dữ liệu, kết quả nghiên cứu khoa học và phát triển công nghệ nguôn mở.
+24|168.1|Điều 33. Ứng dụng khoa học và công nghệ trong dự án đầu tư, chương
+24|184.3|trình phát triển kinh tế - xã hội
+24|207.0|1. Nhà nước ưu tiên hỗ trợ kinh phí triển khai nội dung nghiên cứu khoa
+24|222.5|học, phát triển công nghệ để phục vụ xây dựng căn cứ trong giai đoạn chuẩn bị
+24|238.3|đầu tư, thực hiện đầu tư và giải quyết vấn đề phát sinh trong quá trình thực hiện
+24|253.4|đối với dự án đầu tư, chương trình phát triển kinh tế - xã hội sử dụng ngân sách
+24|273.2|nhà nước.
+24|293.0|2. Nhà nước ưu tiên hỗ trợ kinh phí triển khai nội dung nghiên cứu, phát
+24|308.5|triển khoa học lý luận chính trị, khoa học xã hội và nhân văn đê phục vụ xây dựng
+24|324.4|luận cứ và giải quyết vấn đề phát sinh trong quá trình thực hiện đối với dự án đầu
+24|340.2|tư xây dựng thể chế, phát triển văn hóa, xã hội và con người.
+24|365.4|Chương IV
+24|384.1|THÚC ĐÂY ĐỐI MỚI SÁNG TẠO
+24|403.6|TRONG DOANH NGHIỆP VÀ NÈN KINH TẾ
+24|425.2|Điều 34. Thúc đấy phát triển hệ thống đổi mới sáng tạo lấy doanh
+24|443.9|nghiệp làm trung tâm
+24|463.3|1. Nhà nước thúc đây phát triển toàn diện hệ thống đổi mới sáng tạo lấy
+24|479.5|doanh nghiệp làm trung tâm, bảo đảm kết nối hiệu quả giữa doanh nghiệp, cơ sở
+24|495.4|giáo dục, cơ sở nghiên cứu, tổ chức trung gian, cơ quan nhà nước và cộng đồng.
+24|511.6|Nhà nước thực hiện vai trò kiến tạo, định hướng thông qua việc hoàn thiện thể
+24|527.0|chế, thiết lập cơ chế tài chính phù hợp, bảo đảm môi trường thực thi thuận lợi.
+24|546.5|2. Nhà nước thúc đây, phát triển hệ thống đổi mới sáng tạo ở quy mô quốc
+24|564.8|gia, ngành, địa phương.
+24|581.0|3. Nhà nước khuyến khích và thúc đây vai trò trung tâm của doanh nghiệp
+24|596.9|trong hệ thông đôi mới sáng tạo thông qua biện pháp sau đây:
+24|616.3|a) Tài trợ nhiệm vụ tập trung vào triển khai hoạt động đổi mới sáng tạo,
+24|632.2|khởi nghiệp sáng tạo và thương mại hóa kết quả nghiên cứu;
+24|650.9|b) Tài trợ nhiệm vụ cung cấp dịch vụ, hỗ trợ cho hoạt động nghiên cứu khoa
+24|667.1|học, phát triển công nghệ và đổi mới sáng tạo của doanh nghiệp;
+24|685.8|c) Tải trợ nhiệm vụ nhằm hỗ trợ doanh nghiệp tiếp nhận và làm chủ công
+24|701.3|nghệ, đặc biệt là công nghệ có nguồn gốc từ nước ngoài;
+24|720.4|đ) Có chính sách ưu đãi về tài chính, thuế, đất đai, đấu thầu và tín dụng để
+24|735.8|tạo điều kiện thuận lợi cho doanh nghiệp thực hiện nghiên cứu khoa học, phát
+24|750.6|triển công nghệ và đổi mới sáng tạo nhằm nâng cao trình độ công nghệ, năng suất,
+24|767.9|chất lượng và khả năng cạnh tranh của sản phẩm, hàng hóa;
+25|59.4|đ) Khuyến khích tổ chức, doanh nghiệp đầu tư, tài trợ cho nghiên cứu khoa
+25|75.2|học, phát triển công nghệ và đổi mới sáng tạo; tổ chức, cá nhân nhận đầu tư, tài
+25|95.0|trợ được chỉ tiêu theo định mức của nhà đâu tư, nhà tài trợ;
+25|110.5|e) Phát triển mô hình đầu tư theo phương thức đối tác công tư trong đầu tư
+25|128.5|xây dựng hạ tâng, cung cấp dịch vụ, đặc biệt trong lĩnh vực ưu tiên, lĩnh vực mới
+25|151.2|Và CÓ rủi ro cao.
+25|161.6|4. Chính phủ quy định chỉ tiết Điều này; quy định về hoạt động đổi mới
+25|183.2|sáng tạo trong doanh nghiệp.
+25|196.9|Điều 35. Khuyến khích hoạt động nghiên cứu khoa học, phát triển công
+25|216.0|nghệ và đổi mới sáng tạo trong doanh nghiệp
+25|233.3|1. Nhà nước khuyến khích và hỗ trợ doanh nghiệp thực hiện hoạt động
+25|247.7|nghiên cứu khoa học, phát triển công nghệ và đổi mới sáng tạo; đầu tư, nâng cấp
+25|267.5|trang thiết bị phục vụ cho các hoạt động này.
+25|281.2|2. Chi phí của doanh nghiệp tài trợ cho nghiên cứu khoa học, phát triển
+25|298.8|công nghệ và đổi mới sáng tạo, khoản chi cho nghiên cứu khoa học, phát triển
+25|317.9|công nghệ và đổi mới sáng tạo được tính vào chỉ phí được trừ khi xác định thu
+25|332.6|nhập chịu thuế theo quy định của pháp luật về thuế thu nhập doanh nghiệp.
+25|350.3|3. Chỉ phí khi xác định thu nhập chịu thuế của doanh nghiệp đối với hoạt
+25|367.6|động nghiên cứu và phát triển được trừ theo tỷ lệ phần trăm tính trên chỉ phí thực
+25|383.4|tế của hoạt động này theo quy định của pháp luật về thuế thu nhập doanh nghiệp.
+25|403.6|4. Chính phủ quy định chỉ tiết Điều này.
+25|420.8|Điều 36. Hỗ trợ doanh nghiệp đầu tư phát triển công nghệ chiến lược
+25|441.4|1. Nhà nước thực hiện chính sách hỗ trợ, đầu tư, hợp tác và giao nhiệm vụ
+25|456.8|cho doanh nghiệp Việt Nam để phát triển công nghệ chiến lược thông qua các
+25|478.4|phương thức sau đây:
+25|492.8|a) Đầu tư xây dựng cơ sở hạ tầng, dịch vụ hỗ trợ chuyên biệt trong khu
+25|508.0|công nghiệp, khu công nghệ cao để thu hút doanh nghiệp đầu tư xây dựng cơ sở
+25|528.8|thí nghiệm, nghiên cứu dùng chung;
+25|544.0|bỳ Đầu tư xây dựng cơ sở vật chất, thiết bị cho cơ sở thí nghiệm, nghiên
+25|560.5|cứu dùng chung để thu hút doanh nghiệp cùng tham gia khai thác, vận hành;
+25|577.4|c) Đầu tư thực hiện dự án phát triển công nghệ chiến lược;
+25|597.2|đ) Tài trợ, đặt hàng doanh nghiệp để thực hiện nhiệm vụ khoa học, công
+25|612.4|nghệ và đổi mới sáng tạo phục vụ phát triển công nghệ chiến lược.
+25|631.1|2. Các dự án quy định tại các điểm a, b và c khoản 1 Điều này nếu thực hiện
+25|649.8|theo phương thức đôi tác công tư thì thực hiện theo quy định của pháp luật về đâu
+25|666.0|tư theo phương thức đối tác công tư.
+25|684.0|3. Chính phủ quy định chỉ tiết Điều này.
+25|704.9|Điều 37. Bảo đảm quyền và cơ chế hỗ trợ đối với tổ chức ngoài công
+25|721.8|lập trong hoạt động khoa học, công nghệ và đổi mới sáng tạo
+25|742.7|1. Tổ chức có hoạt động trong lĩnh vực khoa học, công nghệ và đổi mới
+25|761.8|sáng tạo ngoài công lập, bao gồm doanh nghiệp ngoài nhà nước, viện nghiên cứu
+25|778.0|tư nhân, tổ chức khoa học và công nghệ tư nhân, tô chức phi lợi nhuận tư nhân và
+26|62.3|các tô chức ngoài công lập khác (sau đây gọi chung là tổ chức ngoài công lập)
+26|78.8|được bảo đảm quyền tiếp cận bình đẳng với các chính sách, chương trình, nguồn
+26|96.1|lực hỗ trợ của Nhà nước theo quy định của Luật này.
+26|117.0|2. Tổ chức ngoài công lập có quyền sau đây:
+26|139.0|a) Tham gia xét chọn, tuyển chọn, đặt hàng hoặc đấu thầu thực hiện nhiệm
+26|155.5|vụ khoa học, công nghệ và đôi mới sáng tạo sử dụng ngân sách nhà nước;
+26|177.1|b) Được giao quyền sở hữu hoặc quyền sử dụng kết quả nghiên cứu được
+26|193.3|tạo ra từ nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo sử dụng ngân sách
+26|209.2|nhà nước do tổ chức thực hiện theo cơ chế được quy định tại Luật này;
+26|231.5|c) Tiếp cận, thuê, sử dụng hạ tầng kỹ thuật, cơ sở vật chất, thiết bị khoa học
+26|247.3|công lập và tài sản công trong lĩnh vực khoa học, công nghệ và đổi mới sáng tạo
+26|263.2|theo nguyên tắc công khai, minh bạch, bình đẳng;
+26|285.1|d) Hưởng chính sách ưu đãi về thuế, tín dụng, đất đai, đầu tư mạo hiểm,
+26|301.3|tiếp cận sàn giao dịch công nghệ và ưu đãi khác như đối với tổ chức công lập.
+26|323.6|3. Tổ chức ngoài công lập được tham gia hợp tác với tổ chức công lập trong
+26|339.5|nghiên cứu khoa học, phát triển công nghệ và thương mại hóa kết quả nghiên cứu.
+26|355.3|Việc hợp tác được thực hiện trên nguyên tắc tự nguyện, tôn trọng quyên sở hữu
+26|374.0|trí tuệ, phân chia lợi ích và rủi ro phù hợp với mức độ đóng góp của các bên.
+26|393.5|Điều 38. Thúc đây văn hóa đồi mới sáng tạo, khởi nghiệp sáng tạo
+26|415.8|1. Văn hóa đỗi mới sáng tạo, khởi nghiệp sáng tạo là hệ thống khuôn mẫu,
+26|431.3|chuẩn mực hành vi, quy tắc, niễm tin, thói quen, nhận thức, phương pháp tiếp cận
+26|447.5|có ảnh hưởng đến hành động của tô chức, cá nhân và cộng đồng trong hoạt động
+26|463.7|đổi mới sáng tạo, khởi nghiệp sáng tạo.
+26|485.6|2. Nhà nước thúc đây, phổ biến, lan tỏa văn hóa đổi mới sáng tạo, khởi
+26|502.9|nghiệp sáng tạo thông qua chính sách, chương trình, nhiệm vụ, hoạt động hỗ trợ
+26|517.7|đôi mới sáng tạo, khởi nghiệp sáng tạo, tổ chức sự kiện, trình diễn, giải thưởng về
+26|533.5|đổi mới sáng tạo, khởi nghiệp sáng tạo.
+26|555.8|3. Chính phủ quy định chỉ tiết Điều này.
+26|577.4|Điều 39. Doanh nghiệp khoa học và công nghệ
+26|602.3|1. Doanh nghiệp khoa học và công nghệ là doanh nghiệp thực hiện hoạt
+26|615.2|động nghiên cứu, phát triển, chuyển giao, đổi mới công nghệ, có năng lực hấp thụ,
+26|631.8|làm chủ công nghệ và mang lại hiệu quả về kinh tế, xã hội, môi trường. :
+26|654.5|2. Doanh nghiệp khoa học và công nghệ được ưu tiên thuê đất, cơ sở hạ
+26|669.2|tầng tại khu công nghiệp, khu chế xuất, khu kinh tế, khu công nghệ cao, khu nông
+26|685.4|nghiệp ứng dụng công nghệ cao, khu công nghệ số tập trung; ưu tiên sử dụng
+26|700.9|trang thiết bị nghiên cứu, phát triển tại phòng thí nghiệm dùng chung, cơ sở ươm
+26|716.8|tạo, trung tâm đổi mới sáng tạo; được hỗ trợ thông tin, truyền thông, xúc tiến
+26|735.5|thương mại.
+26|755.6|3. Doanh nghiệp khoa học và công nghệ có trách nhiệm cung cấp thông tin
+26|770.8|về tình hình hoạt động và kết quả thụ hưởng chính sách hỗ trợ phục vụ quản lý
+27|63.7|nhà nước.
+27|79.9|4. Chính phủ quy định chỉ tiết Điều này; quy định điều kiện, trình tự, thủ
+27|98.6|tục, thầm quyền chứng nhận doanh nghiệp khoa học và công nghệ.
+27|117.0|Điều 40. Quỹ đầu tư mạo hiểm quốc gia và quỹ đầu tư mạo hiểm của
+27|140.8|địa phương
+27|155.2|1. Quỹ đầu tư mạo hiểm quốc gia được thành lập để đầu tư, cùng đầu tư cho
+27|173.2|doanh nghiệp khởi nghiệp sáng tạo, đầu tư vào quỹ khác cho khởi nghiệp sáng
+27|187.6|tạo, hỗ trợ hệ sinh thái khởi nghiệp sáng tạo quốc gia. Quỹ đầu tư mạo hiểm quốc
+27|204.1|gia được cấp vốn điều lệ từ ngân sách nhà nước và được quyền nhận tài trợ, viện
+27|220.0|trợ và nguồn vốn hợp pháp khác mà không làm tăng vốn điều lệ của Quỹ.
+27|241.2|2. Ủy ban nhân dân cấp tỉnh căn cử điều kiện về nguồn lực, nhu cầu thực
+27|257.4|tiễn, quyết định việc thành lập quỹ đầu tư mạo hiểm của địa phương để đầu tư cho
+27|275.8|khởi nghiệp sáng tạo, hỗ trợ hệ sinh thái khởi nghiệp sáng tạo địa phương. Quỹ
+27|290.9|đầu tư mạo hiểm của địa phương được cấp vốn điều lệ từ ngân sách nhà nước và
+27|307.4|được quyền nhận tài trợ, viện trợ và nguôn vốn hợp pháp khác mà không làm tăng
+27|325.8|vốn điều lệ của quỹ.
+27|343.8|3. Quỹ hoạt động theo nguyên tÈ tắc thị trường, minh bạch, chấp nhận rủi ro
+27|359.6|có kiểm soát, trong đó tông mức tổn thất phát sinh từ hoạt động đầu tư không vượt
+27|374.8|quá ngưỡng rủi ro đã được xác định trong chiến lược đầu tư hoặc kế hoạch đầu
+27|392.0|tư, trên cơ sở tổng thể danh mục đầu tư và trong một chu kỳ đầu tư xác định được
+27|410.0|cấp có thâm quyên phê duyệt theo quy định của Chính phủ. Quỹ không áp dụng
+27|422.6|yêu cầu báo toản vốn theo từng năm tài chính, theo từng dự án, nhiệm vụ cụ thể.
+27|445.7|4. Quỹ đầu tư mạo hiểm quốc gia, quỹ đầu tư mạo hiểm của địa phương
+27|461.5|được hợp tác, thuê tổ chức, cá nhân chuyên nghiệp quản lý, điều hành; có cơ chế
+27|479.5|hợp tác, phối hợp sử dụng hiệu quả nguôn lực, chuyên gia của quỹ trong nước,
+27|492.8|nước ngoài; có cơ chế giám sát và đánh giá độc lập vệ rủi ro, hiệu quả đầu tư, tác
+27|509.0|động xã hội, hiệu quả thu hút đầu tư từ khu vực tư nhân; có nghĩa vụ công bố báo
+27|527.8|cáo định kỹ, giải trình, cung cấp thông tin phục vụ quản lý nhà nước.
+27|547.2|5. Tổ chức, cá nhân quản lý, điều hành Quỹ đầu tư mạo hiểm quốc gia, quỹ
+27|564.8|đầu tư mạo hiểm của địa phương . được miễn trách nhiệm dân sự, loại trừ trách
+27|579.2|nhiệm hành chính liên quan. đến tổn thất đầu tư, nếu tôn thất phát sinh do rủi ro
+27|595.8|khách quan và đã tuân thủ đầy đủ nguyên tác đầu tư, quy định nội bộ của quỹ và
+27|611.3|nghĩa vụ minh bạch, trung thực trong quá trình ra quyêt định đầu tư.
+27|632.2|6. Chính phủ quy định chỉ tiết Điều này; quy định việc thành lập, cơ cầu tô
+27|650.9|chức, hoạt động, quản lý, cơ cầu tỷ lệ phần vốn từ ngân sách nhà nước, sử dụng
+27|664.6|vốn, cơ chế giám sát đối với Quỹ đầu tư mạo hiểm quốc gia, quỹ đầu tư mạo hiểm
+27|687.6|của địa phương.
+27|705.6|Điều 41. Tổ chức thị trường giao dịch chứng khoán chuyên biệt cho
+27|725.0|doanh nghiệp khởi nghiệp sáng tạo
+27|741.6|1. Sở giao dịch chứng khoán Việt Nam và công ty con được tổ chức thị
+27|760.7|trường giao dịch chứng khoán chuyên biệt cho doanh nghiệp khởi nghiệp sáng tạo
+27|774.0|thông qua một phân bảng chuyên biệt giao dịch, niêm yết cổ phiếu của doanh
+28|63.7|nghiệp khởi nghiệp sáng tạo.
+28|83.2|2. Đối tượng tham gia thị trường giao dịch chứng khoán chuyên biệt cho
+28|100.4|doanh nghiệp khởi nghiệp sáng tạo bao gôm nhà đầu tư chứng khoán chuyên
+28|115.9|nghiệp theo quy định của pháp luật về chứng khoán, Quỹ đầu tư mạo hiểm quôc
+28|131.4|gia, quỹ đầu tư mạo. hiểm của địa phương, quỹ phát triển khoa học và công nghệ
+28|147.6|của doanh nghiệp, ' tổ chức tài chính và quỹ đầu tư cho khởi nghiệp sáng tạo trong
+28|163.4|nước và quốc tế, tổ chức hỗ trợ khởi nghiệp sáng tạo, doanh nghiệp khởi nghiệp
+28|179.3|sáng tạo, nhà đầu tư cá nhân cho khởi nghiệp sáng tạo được cơ quan có thẩm
+28|195.5|quyền công nhận và đối tượng khác theo quy định của Chính phủ.
+28|217.8|3. Chính phủ quy định chỉ tiết Điều này; quy định điều kiện đặc thù cho
+28|233.6|đăng ký giao dịch, niêm yết cỗ phiếu của doanh nghiệp khởi nghiệp sáng tạo. `
+28|258.8|Chương V
+28|277.2|XÂY DỰNG TIỀM LỤC
+28|293.0|KHOA HỌC, CÔNG NGHỆ VÀ ĐỎI MỚI SÁNG TẠO
+28|318.6|Mục 1
+28|337.0|TỎ CHỨC có HOẠT ĐỘNG TRONG LĨNH VỰC
+28|352.8|KHOA HỌC, CÔNG NGHỆ VÀ ĐỎI MỚI SÁNG TẠO
+28|374.4|Điều 42. Phát triển tô chức có hoạt động trong lĩnh vực khoa học, công
+28|390.6|nghệ và đối mới sáng tạo
+28|412.9|1. Nhà nước thúc đây phát triển tổ chức có hoạt động trong lĩnh vực khoả
+28|428.4|học, công nghệ và đôi mới sáng tạo, không phân biệt công lập hay ngoài công lập;
+28|443.2|ưu tiên nguồn lực hình thành, phát triển một số tô chức có vai trò, nhiệm vụ dẫn
+28|460.1|dắt trong nghiên cứu khoa học, phát triển công nghệ và đổi mới sáng tạo.
+28|482.4|2. Chính phủ quy định về loại hình tổ chức có hoạt động trong lĩnh vực
+28|498.2|khoa học, công nghệ và đôi mới sáng tạo.
+28|519.8|Điều 43. Tổ chức khoa học và công nghệ
+28|542.2|1. Hình thức của tổ chức khoa học và công nghệ được quy định như sau:
+28|563.8|a) Tổ chức nghiên cứu khoa học, tổ chức nghiên cứu khoa học và phát triển
+28|580.0|công nghệ được tổ chức dưới hình thức viện hàn lâm, viện, trung tâm và hình thức
+28|598.3|khác do Chính phủ quy định;
+28|618.8|b) Cơ sở giáo dục đại học được thành lập theo quy định của pháp luật về
+28|636.5|giáo dục đại học; bệnh viện được thành lập theo quy định của pháp luật vê khám
+28|652.3|bệnh, chữa bệnh;
+28|671.4|c) Tổ chức dịch vụ khoa học và công nghệ được tổ chức dưới hình thức
+28|689.8|trung tâm, văn phòng và hình thức khác do Chính phủ quy định.
+28|708.8|2. Tổ chức khoa học và công nghệ được thành lập khi có đủ các điều kiện
+28|727.6|sau đây:
+28|746.6|a) Có điều lệ tổ chức và hoạt động, mục tiêu, phương hướng hoạt động phủ
+28|765.4|hợp với quy định của pháp luật;
+29|58.7|b) Có nhân lực khoa học và công nghệ, cơ sở vật chất - kỹ thuật đáp ứng
+29|77.4|yêu câu thực hiện mục tiêu, phương hướng và điêu lệ tổ chức và hoạt động;
+29|98.6|©) Đối với tổ chức có vôn nước ngoài, có mục đích, nội dung, lĩnh vực hoạt
+29|115.6|động phù hợp với quy định của pháp luật, bảo đảm quốc phòng, an ninh, yêu câu
+29|131.8|phát triển của Việt Nam và được cho phép đặt trụ sở làm việc tại Việt Nam.
+29|151.2|3. Tổ chức, cá nhân được thành lập, góp vốn thành lập tổ chức khoa học và
+29|169.6|công nghệ theo quy định của pháp luật. Thủ tướng Chính phủ quy định lĩnh vực
+29|186.1|cá nhân được thành lập, góp vốn thành lập tô chức khoa học và công nghệ.
+29|205.2|bÖò_ 4. Tổ chức được thành lập đáp ứng các quy định tại khoản 2 Điều này được
+29|223.6|cấp Giấy chứng nhận đăng ký tô chức khoa học và công nghệ sau khi tiên hành
+29|241.9|đăng ký tại cơ quan nhà nước có thâm quyên.
+29|261.4|5. Cơ sở giáo dục đại học, bệnh viện được thành lập theo quy định của pháp
+29|277.6|luật về giáo dục đại học, pháp luật về khám bệnh, chữa bệnh, trong chức năng,
+29|293.8|nhiệm vụ quy định bởi cấp có thâm quyên có chức năng nghiên cứu khoa học,
+29|310.0|phát triển công nghệ hoặc cung cập dịch vụ khoa học, công nghệ và đôi mới sáng
+29|324.4|tạo được cấp Giấy chứng nhận đăng ký tô chức khoa học và công nghệ.
+29|346.3|6. Tổ chức khoa học và công nghệ có quyền sau đây:
+29|366.1|a) Tự chủ, tự chịu trách nhiệm trong hoạt động khoa học, công nghệ và đổi
+29|385.2|mới sáng tạo theo phạm vi được cấp giây chứng nhận; được phép đăng ky kinh
+29|401.8|doanh, được hoạt động trong lĩnh vực khác theo quy định của pháp luật có liên quan;
+29|424.1|b) Thành lập tổ chức khoa học và công nghệ, doanh nghiệp trực thuộc, văn
+29|439.6|phòng đại diện và chỉ nhánh trong nước, nước ngoài có phạm vi hoạt động phù
+29|456.5|hợp với lĩnh vực đã đăng ký tại Việt Nam theo quy định của pháp luật;
+29|475.2|c) Hợp tác, liên doanh, nhận tài trợ, góp vốn bằng tiền, tài sản, quyền SỞ
+29|493.9|hữu trí tuệ để hoạt động khoa học, công nghệ và đôi mới sáng tạo và sản xuất,
+29|512.6|kinh doanh theo quy định của pháp luật;
+29|532.8|d) Chuyên đổi thành doanh nghiệp theo quy định của pháp luật;
+29|550.8|đ) Là đối tượng ưu tiên hưởng ưu đãi theo quy định của pháp luật về thuế
+29|569.5|thu nhập doanh nghiệp, thuê giá trị gia tăng, thuê xuất khâu, thuê nhập khẩu;
+29|589.0|e) Được hỗ trợ sử dụng hạ tầng khoa học và công nghệ được đầu tư từ ngân
+29|611.6|sách nhà nước.
+29|630.7|7. Tổ chức khoa học và công nghệ có nghĩa vụ sau đây:
+29|650.2|a) Thực hiện hoạt động khoa học, công nghệ và đổi mới sáng tạo theo đúng
+29|665.6|lĩnh vực đã được quy định trong Giây chứng nhận đăng ký tổ chức khoa học và
+29|688.3|công nghệ;
+29|704.2|b) Bảo đảm duy trì đáp ứng các điều kiện của tổ chức khoa học và công
+29|725.0|nghệ trong suôt quả trình hoạt động;
+29|741.6|c) Thực hiện yêu cầu về quản lý nhà nước về khoa học, công nghệ và đổi
+29|765.4|mới sáng tạo;
+30|61.2|d) Thực hiện trách nhiệm phổ biến tri thức, thúc đây phát triển khoa học,
+30|81.0|công nghệ và đôi mới sáng tạo;
+30|99.7|đ) Cập nhật thông tin tỉnh hình, kết quả hoạt động hằng năm trên Nền tảng
+30|115.9|số quản lý khoa học, công nghệ và đổi mới sáng tạo quốc gia.
+30|137.9|8. Chính phủ quy định chỉ tiết Điều nảy; quy, định về thẩm quyền, trình tự, thủ
+30|153.7|tục thành lập, hợp nhất, sáp nhập, chia, tách, giải thê tổ chức khoa học và công nghệ.
+30|175.7|Điều 44. Trách nhiệm của cơ quan chủ quần của tổ chức khoa học và
+30|195.1|công nghệ
+30|213.8|1, Kiểm tra, giám sát để bảo đảm tổ chức khoa học và công nghệ tuân thủ
+30|232.6|đây đủ các điêu kiện thành lập và hoạt động theo đúng lĩnh vực đã được quy định
+30|248.4|trong Giây chứng nhận đăng ký tô chức khoa học và công nghệ.
+30|267.8|2. Đánh giá hiệu quả hoạt động của tổ chức khoa học và công nghệ làm cơ
+30|283.7|sở xác định mức hỗ trợ kinh phí từ ngân sách nhà nước, điều chỉnh, đình chỉ hoặc
+30|299.9|chấm dứt hoạt động của tô chức khoa học và công nghệ.
+30|321.8|3. Chịu trách nhiệm thực hiện việc hợp nhất, sáp nhập, chia, tách, giải thể
+30|338.0|tô chức khoa học và công nghệ theo quy định của pháp luật.
+30|359.6|Điều 45. Tổ chức khoa học và công nghệ công lập
+30|381.6|1. Tổ chức khoa học và công nghệ công lập là tổ chức khoa học và công
+30|396.0|nghệ do cơ quan nhà nước có thắm quyền, tổ chức chính trị, tổ chức chính trị - xã
+30|416.2|hội thành lập và quản lý.
+30|435.2|2. Nhà nước đầu tư cơ SỞ vật chất, hỗ trợ kinh phí hoạt động, giao quyền tự
+30|451.1|chủ, tự chịu trách nhiệm cho tô chức khoa học và công nghệ công lập về tô chức
+30|466.9|bộ máy, nhân sự, tài chính, hợp tác quốc tế, liên doanh, liên kết.
+30|489.2|3. Tổ chức khoa học và công nghệ công lập, trừ cơ sở giáo dục đại học,
+30|504.7|được quyền có nhân sự đồng cơ hữu với cơ sở giáo dục đại học.
+30|527.0|4. Tổ chức khoa học và công nghệ công lập được thành lập, tham gia thành
+30|542.9|lập hoặc tham gia góp. vốn vào doanh nghiệp ' để thương mại hóa kết quả nghiên
+30|559.1|cứu khoa học, phát triển công nghệ và đôi mới sáng tạo; được cử viên chức tham
+30|574.9|gia điều hành doanh nghiệp, làm việc định kỳ tại doanh nghiệp.
+30|595.1|5. Tổ chức khoa học và công nghệ công lập được cử viên chức sang làm
+30|610.9|việc tại doanh nghiệp, tổ chức khoa học và công nghệ khác trong thời gian nhất
+30|626.8|định để trao đôi học thuật, nâng cao năng lực, nắm bắt nhu cầu công nghệ; có
+30|642.6|trách nhiệm giữ nguyên chế độ lương, quy hoạch, bổ nhiệm, thi đua, khen thưởng
+30|658.4|và các chế độ, chính sách khác đối với viên chức được cử.
+30|678.2|6. Chính phủ quy định chỉ tiết Điều này.
+30|700.2|Điều 46. Tổ chức khoa học và công nghệ công lập đặc thù
+30|722.2|1. Tổ chức khoa học và công nghệ công lập đặc thù là tổ chức khoa học và
+30|737.6|công nghệ công lập được áp dụng cơ chế đặc thủ riêng về tài chính, tổ chức bộ
+30|754.2|máy, biên chế và nhân sự theo quy định của Chính phủ.
+30|776.2|2. Tổ chức khoa học và công lập đặc thù quy định tại khoản 1 Điều này bao gồm:
+31|59.4|D8) Tổ chức do cơ quan có thâm quyền thành lập trên cơ sở văn bản hợp tác
+31|77.0|với tô chức quốc tê, quôc gia để trực tiếp thực hiện hoặc hỗ trợ nghiên cứu khoa
+31|93.2|học, phát triển công nghệ, đổi mới sáng tạo trong lĩnh vực Việt Nam ưu tiên đầu tư;
+31|113.0|b) Trung tâm, viện nghiên cứu xuất sắc được thành lập để tập hợp chuyên
+31|131.0|gia, nhà khoa học trong nước, nhà khoa học là người Việt Nam định cư ở nước
+31|147.2|ngoài và nhà khoa học nước ngoài đên làm việc kiêm nhiệm hoặc biệt phái.
+31|168.5|3. Chính phủ quy định chỉ tiết Điều này.
+31|188.6|Điều 47. Trung tâm nghiên cứu và phát triển, trung tâm đỗi mới sáng
+31|209.5|tạo, trung tâm hỗ trợ khởi nghiệp sáng tạo
+31|225.7|1. Trung tâm nghiên cứu và phát triển, trung tâm đối mới sáng tạo, trung
+31|244.8|tâm đôi mới sáng tạo cấp tỉnh, trung tâm đôi mới sáng tạo cấp quôc gia, trung tâm
+31|260.6|hỗ trợ khởi nghiệp sáng tạo, trung tâm hỗ trợ khởi nghiệp sáng tạo cập tỉnh, trung
+31|276.5|tâm hô trợ khởi nghiệp sáng tạo cấp quốc gia được xác định dựa trên tiêu chí về
+31|293.0|hạ tầng kỹ thuật, nguôn lực, năng lực thực hiện, mục tiêu, kết quả hoạt động.
+31|311.8|2. Các loại hình tổ chức có hoạt động nghiên cứu và phát triển, đỗi mới
+31|330.5|sáng tạo, khởi nghiệp sáng tạo, hỗ trợ đôi mới sáng tạo, hỗ trợ khởi nghiệp sảng
+31|346.0|tạo đáp ứng tiêu chí quy định tại khoản 1 Điều này có thể yêu cầu cơ quan có thâm
+31|361.8|quyền công nhận để làm căn cứ áp dụng chính sách ưu đãi, hỗ trợ theo quy định
+31|383.4|của pháp luật.
+31|397.1|3. Tổ chức quy định tại khoản 1 và khoản 2 Điều này được ưu tiên thuê đất,
+31|416.5|cơ sở hạ tầng tại khu công nghiệp, khu chê xuất, khu kinh tế, khu công nghệ cao,
+31|432.0|khu nông nghiệp ứng dụng công nghệ cao, khu công nghệ sô tập trung; ưu tiên sử
+31|447.8|dụng trang thiệt bị nghiên cứu, phát triên tại phòng thí nghiệm dùng chung, cơ sở
+31|463.7|ươm tạo, trung tâm đổi mới sáng tạo; được hô trợ thông tin, truyền thông, xúc tiên
+31|479.5|thương mại; được hưởng ưu đãi, hỗ trợ theo quy định của pháp luật; có trách
+31|495.7|nhiệm cung cập thông tin về tình hình hoạt động và kết quả thụ hưởng chính sách
+31|515.2|ưu đãi, hỗ trợ phục vụ quản lý nhà nước.
+31|533.9|4. Chính phủ quy định chi tiết Điều này.
+31|555.1|Điều 48. Đơn vị sự nghiệp công lập trong lĩnh vực khoa học, công nghệ
+31|573.8|và đối mới sáng tạo
+31|590.4|Đơn vị sự nghiệp công lập trong lĩnh vực khoa học, công nghệ và đôi mới
+31|614.5|sáng tạo bao gôm:
+31|631.4|1. Tổ chức khoa học và công nghệ công lập, trừ cơ sở giáo dục đại học,
+31|645.8|bệnh viện và các tô chức khoa học và công nghệ trực thuộc cơ sở giáo dục đại
+31|668.2|học, bệnh viện này;
+31|687.2|2. Trung tâm đổi mới sáng tạo công lập;
+31|709.9|3. Trung tâm hỗ trợ khởi nghiệp sáng tạo công lập;
+31|727.9|D4, Tổ chức khác do cơ quan nhà nước có thẩm quyên thành lập để cung
+31|746.6|cập dịch vụ công, phục vụ quản lý nhà nước trong lĩnh vực khoa học, công nghệ
+31|767.5|và đôi mới sáng tạo.
+32|64.4|Mục 2
+32|83.2|PHÁT TRIÊN NGUÒN NHÂN LỰC
+32|98.6|KHOA HỌC, CÔNG NGHỆ VÀ ĐỎI MỚI SÁNG TẠO
+32|120.6|Điều 49. Nhân lực hoạt động khoa học, công nghệ và đỗi mới sáng tạo
+32|143.6|Nhân lực hoạt động khoa học, công nghệ và đổi mới sáng tạo bao gồm: cá
+32|158.4|nhân quản lý, trực tiếp thực hiện hoặc hỗ trợ hoạt động khoa học, công nghệ và đổi
+32|176.8|mới sáng tạo.
+32|196.2|Điều 50. Chức danh khoa học, chức danh công nghệ
+32|220.0|1, Chức danh khoa học, chức danh công nghệ là tên gọi thể hiện trình độ và
+32|236.9|năng lực chuyên môn, nghiệp vụ, kỹ năng của cá nhân hoạt động trong lĩnh vực
+32|252.7|khoa học, công nghệ và đôi mới sáng tạo.
+32|273.2|2. Cá nhân hoạt động khoa học, công nghệ và đổi mới sáng, tạo tham gia
+32|290.2|giảng dạy, đào tạo đại học, sau đại học được xét công nhận và bô nhiệm chức
+32|306.4|danh giáo sư, phó giáo sư theo quy định của pháp luật về giáo dục đại học.
+32|325.8|3. Người có học vị tiến sĩ hoặc có công trình xuất sắc, giải thưởng cao về
+32|341.6|khoa học, công nghệ, đổi mới sáng tạo được xét công nhận, bô nhiệm vào chức
+32|359.6|danh khoa học, chức danh công nghệ cao hơn không phụ thuộc vào năm công tác.
+32|379.4|4. Chính phủ quy định chỉ tiết Điều này.
+32|400.7|Điều 51. Quyền của cá nhân hoạt động khoa học, công nghệ và đỗi mới
+32|419.4|sáng tạo
+32|437.8|1. Tự do sáng tạo, bình đẳng trong hoạt động khoa học, công nghệ và đổi
+32|457.2|mới sáng tạo.
+32|476.6|2. Được cơ quan, tô chức, đơn vị công tác giao nhiệm vụ, trang bị phương
+32|492.1|tiện và tạo điều kiện làm việc phù hợp.
+32|514.4|3. Được tham gia tư vấn, đề xuất ý kiến về chính sách, pháp luật, Chiến
+32|529.9|lược phát triển khoa học, công nghệ và đổi mới sáng tạo, kế hoạch về khoa học,
+32|546.1|công nghệ và đỗi mới sáng tạo.
+32|568.1|4. Hợp tác với tổ chức, cá nhân khác để hoạt động khoa học, công nghệ và
+32|583.2|đổi mới sáng tạo, ký kết hợp đồng khoa học, công nghệ và đổi mới sáng tạo.
+32|605.5|5. Được tiếp cận thông tin, cơ sở dữ liệu về khoa học, công nghệ và đổi mới
+32|621.0|sáng tạo để hoạt động khoa học, công nghệ và đổi mới sáng tạo.
+32|643.3|6. Được tham gia tổ chức có hoạt động trong lĩnh vực khoa học, công nghệ
+32|658.8|và đôi mới sáng tạo; được tham gia hội, hiệp hội khoa học, công nghệ và đổi mới
+32|677.2|sáng tạo.
+32|697.7|7. Được tham gia hoạt động đào tạo, tư vấn, hội nghị, hội thảo khoa học,
+32|712.1|công nghệ và đỗi mới sáng tạo; tham gia hoạt động hợp tác quốc tế về khoa học,
+32|728.3|công nghệ và đổi mới sáng tạo.
+32|751.0|8. Được xét công nhận, bỗ nhiệm vào chức đanh khoa học, chức danh công
+32|769.0|nghệ theo quy định của Luật này.
+33|54.7|9. Được khen thưởng, hưởng quyền lợi, quyền ưu đãi, hễ trợ theo quy định
+33|74.9|của Luật này và quy định khác của pháp luật có liên quan.
+33|89.3|Điều 52. Nghĩa vụ của cá nhân hoạt động khoa học, công nghệ và đỗi
+33|116.3|mới sáng tạo
+33|129.2|1. Đồng góp trí tuệ, tài năng vào sự nghiệp phát triển khoa học, công nghệ
+33|148.0|và đổi mới sáng tạo, phát triển kinh tê - xã hội, bảo đảm quốc phòng, an ninh.
+33|169.2|2. Tuân thủ liêm chính khoa học, đạo đức nghề nghiệp trong hoạt động
+33|190.4|khoa học, công nghệ và đôi mới sáng tạo.
+33|205.9|3. Thực hiện trách nhiệm truyền thông, phô biến trỉ thức, kết quả, thành
+33|225.7|tựu khoa học, công nghệ và đôi mới sáng tạo cho cộng đồng.
+33|243.0|4. Tuân thủ quy định của tổ chức nơi làm việc, thỏa thuận của tổ chức
+33|262.1|đầu tư, tài trợ khi cung cấp, công bố kết quả nghiên cứu, đăng kỹ quyên sở hữu
+33|277.9|trí tuệ, chuyên giao công nghệ được tạo ra từ kết quả nghiên cứu khoa học, phát
+33|296.6|triển công nghệ và đổi mới sáng tạo của tô chức đó.
+33|315.7|5. Thực hiện nghĩa vụ khác theo quy định của Luật này và quy định khác
+33|337.0|của pháp luật có liên quan.
+33|351.7|Điều 53. Tổng công trình sư về khoa học, công nghệ và đỗi mới sáng tạo
+33|373.0|1. Trong trường hợp cần thiết, cơ quan nhà nước có thấm quyền quyết định
+33|391.3|việc giao tổng công trình sư là người có uy tín, kinh nghiệm, năng lực vượt trội
+33|410.4|để chủ trì thực hiện chương trình, nhiệm vụ sau đây:
+33|427.3|a) Chương trình, nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo đặc biệt;
+33|448.6|b) Chương trình khoa học và công nghệ phát triển công nghệ chiến lược;
+33|471.6|c) Chương trình, nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo khác
+33|489.2|có quy mô lớn, ý nghĩa đặc biệt, có tính liên ngành, quan trọng, đôi với phát triền
+33|508.3|kinh tế - xã hội theo quy định của Chính phủ.
+33|524.5|2. Trong quá trình thực hiện chương trình, nhiệm vụ được giao, tổng công
+33|546.1|trình sư có nhiệm vụ và quyên hạn sau đây:
+33|562.0|a) Xây dựng, trình duyệt và chịu trách nhiệm về kiến trúc tổng thể, lộ trình
+33|586.8|công nghệ;
+33|599.8|b) Quyết định vẫn đề kỹ thuật, công nghệ chiến lược, giải quyết vướng mắc
+33|625.0|kỹ thuật phức tạp;
+33|641.5|c) Phê duyệt thay đổi thiết kế lớn;
+33|660.6|đ) Chỉ đạo, hướng dẫn chuyên môn cho người đứng đầu chương trình,
+33|681.8|nhiệm vụ, hợp phân (nêu có) và đơn vị liên quan;
+33|700.9|đ) Quyền tiếp cận thông tin đầy đủ, yêu cầu giải trình;
+33|718.9|e) Quyền bảo lưu ý kiến chuyên môn vả báo cáo trực tiếp lên cấp cao nhất
+33|744.5|khi có khác biệt trọng yêu;
+33|761.0|ø) Tham gia thẩm định, đánh giá các đề xuất, dự án liên quan;
+34|61.2|h) Chịu trách nhiệm cá nhân toàn diện trước cơ quan có thẩm quyền về kết
+34|77.4|quả kỹ thuật, công nghệ của chương trình, nhiệm vụ.
+34|96.8|3. Thẩm quyển và quy trình lựa chọn tông công trình sư do Chính phủ quy định.
+34|121.7|4. Ngoài được hưởng ưu đãi theo quy định tại khoản I Điều 25 của Luật
+34|137.2|này, trong quá trình thực hiện chương trình, nhiệm vụ được giao, tổng công trình
+34|153.0|sư còn được hướng các ưu đãi sau đây:
+34|173.2|a) Hưởng lương, phụ cấp ưu đãi đặc biệt theo thỏa thuận; được ngân sách
+34|187.2|nhà nước bảo đảm để bỗ trí nhà ở công vụ theo quy định của pháp luật về nhà ở;
+34|204.1|được bố trí phương tiện đi lại công vụ trong thời gian thực hiện nhiệm vụ; bảo
+34|221.0|đảm an sinh xã hội cho tổng công trình sư và gia đình;
+34|241.2|b) Được đề xuất cơ quan có thâm quyên điều động nhân lực hoạt động khoa
+34|258.5|học và công nghệ, tổ chức khoa học và công nghệ tham gia thực hiện nhiệm vụ;
+34|274.3|được chủ động lựa chọn, điều động, sử dụng nhân lực trong phạm vi chương trình,
+34|292.3|nhiệm vụ; thuê chuyên gia trong nước, nước ngoài và chỉ trả theo mức kinh phí
+34|308.2|thỏa thuận;
+34|328.3|c) Chủ động quyết định sử dụng kinh phí, nguồn lực được giao, bao gồm cả
+34|343.8|kinh phí để mua trực tiếp công nghệ, sản phẩm, thiết bị nước ngoài cần thiết cho
+34|361.4|việc giải mã với giá thỏa thuận, mua trực tiếp bí quyết công nghệ với giá thỏa thuận;
+34|381.6|d) Được tạo điều kiện và hỗ trợ kinh phí khảo sát, trao đỗi khoa học với nhà
+34|397.4|khoa học nước ngoài để cập nhật công nghệ mới.
+34|420.1|5. Trong lĩnh vực công nghiệp quốc phòng, an ninh và động viên công
+34|436.0|nghiệp, việc xét công nhận tổng công trình sư thực hiện theo quy định của pháp
+34|451.4|luật về công nghiệp quốc phòng, an ninh và động viên công nghiệp. Tông công
+34|467.6|trình sư trong lĩnh vực công nghiệp quốc phòng, an ninh và động viên công nghiệp
+34|485.3|được hưởng ưu đãi theo quy định của Luật này và Luật Công nghiệp quốc phòng,
+34|501.1|an ninh và động viên công nghiệp.
+34|521.3|6. Chính phủ quy định chỉ tiết Điều này.
+34|542.5|Điều 54. Thu hút, trọng dụng nhân tài về khoa học, công nghệ và đổi
+34|561.2|mới sáng tạo
+34|582.5|1. Nhân tải trong lĩnh vực khoa học, công nghệ và đôi mới sáng tạo là cá
+34|597.2|nhân có năng lực đặc biệt, có đóng góp đột phá hoặc có tầm ảnh hưởng đến sự
+34|611.6|phát triển của ngành, lĩnh vực trên phạm vi quốc gia hoặc quốc tế, đáp ứng một
+34|630.7|trong các tiêu chí sau đây:
+34|650.2|a) Đạt giải thưởng về khoa học, công nghệ uy tín trong nước hoặc quốc tế;
+34|665.6|có kết quả nghiên cứu được công bố trên tạp chí khoa học quốc tế hàng đầu hoặc
+34|681.8|trong các hội nghị quốc tế chuyên ngành;
+34|703.4|b) Là tác giả sáng chế hoặc giống cây trồng được bảo hộ; Có sản phẩm, mô
+34|721.1|hình, giải pháp hoặc dịch vụ mới, đột phá được ú ứng dụng thực tiễn, mang lại giá
+34|735.1|trị lớn cho phát triển kinh tế, xã hội hoặc bảo vệ môi trường;
+34|758.2|c) Đã được giao chủ trì dự án trọng điểm quốc gia, quốc tế hoặc dự án khởi
+34|775.8|nghiệp sáng tạo đột phá.
+35|58.3|2. Nhà nước có chính sách thu hút, trọng dụng nhân tài về khoa học, công
+35|79.6|nghệ và đôi mới sáng tạo sau đây:
+35|98.3|a) Nhà nước ưu tiên giao trực tiếp thực hiện nhiệm vụ khoa học, công nghệ và
+35|114.1|đôi mới sáng tạo, đặc biệt là nhiệm vụ phục vụ phát triên công nghệ cao, công nghệ
+35|130.3|chiến lược cho tô chức, doanh nghiệp thu hút được nhân tài tham gia thực hiện;
+35|150.8|b) Ngoài chính sách ưu đãi quy định tại khoản Ï Điều 55 của Luật này, Nhà
+35|168.5|nước có chính sách đãi ngộ đặc biệt đôi với nhân tài trong lĩnh vực khoa học, công
+35|184.3|nghệ và đối mới sáng tạo thông qua ưu đãi tài chính, ưu đãi phi tài chính, ưu đãi về
+35|199.8|điều kiện làm việc, bồ trí nhà ở. Nhà nước tạo cơ hội phát triển sự nghiệp lâu dải,
+35|215.6|thu hút nhân tài từ nước ngoài; bảo đảm an sinh xã hội cho nhân tài và gia đình;
+35|235.8|©) Nhà nước thúc đây phát triển nguồn nhân lực, nhân tài về khoa học, công
+35|252.0|nghệ và đôi mới sáng tạo thông qua việc tô chức đào tạo, bôi dưỡng, tập huân
+35|269.6|nâng cao trình độ chuyên môn, nghiệp vụ, kết hợp với xây dựng cơ sở vật chât
+35|287.6|hiện đại, tạo cơ hội nghiên cứu và ứng dụng thực tiến.
+35|303.1|3. Việc xác định nhân tài trong lĩnh vực khoa học, công nghệ và đổi mới
+35|322.9|sáng tạo được thực hiện thông qua tiêu chí và minh chứng cụ thê, không cần thủ
+35|338.8|tục công nhận danh hiệu chính thức. Trên cơ sở tiêu chí quy định tại khoản 1 Điều
+35|354.6|nảy, cơ quan có thâm quyên giao thực hiện nhiệm vụ quyết định việc áp dụng
+35|374.4|chính sách thu hút, đãi ngộ nhân tài.
+35|393.5|4. Chính phủ quy định chỉ tiết Điều này. .
+35|411.8|Điều 55. Ưu đãi đối với cá nhân hoạt động khoa học, công nghệ và đãi
+35|436.7|mới sáng tạo
+35|450.4|1, Cá nhân hoạt động khoa học, công nghệ và đổi mới sáng tạo được hỗ trợ
+35|468.7|đào tạo, bôi dưỡng, nghiên cứu khoa học, phát triên công nghệ; được ưu tiên trong
+35|484.6|bỗ nhiệm, tuyên dụng, bô trí vị trí việc làm, thu nhập, thuê thu nhập cá nhân, lao
+35|501.8|động, nhà ở, xuất cảnh, nhập cảnh, cư trú và cập giầy phép lao động.
+35|520.2|2. Tổng công trình sư được ưu đãi theo quy định tại khoản 4 Điều 53 của
+35|544.0|Luật này.
+35|558.4|3. Nhân tài được ưu đãi theo quy định tại khoản 2 Điều 54 của Luật này.
+35|582.1|4. Nghiên cứu viên sau tiến sĩ, nghiên cứu sinh của chương trình đào tạo
+35|598.3|tiến sĩ, học viên của chương trình đào tạo thạc sĩ được xem xét tài trợ hoạt động
+35|618.1|nghiên cứu từ ngân sách nhà nước.
+35|634.3|5. Nhà khoa học trẻ tài năng, kỹ sư trẻ tài năng được ưu tiên hỗ trợ nâng
+35|652.3|cao trình độ ở nước ngoài, chủ trì nhiệm vụ khoa học, công nghệ và đôi mới sáng
+35|668.5|tạo và giao kinh phí hỗ trợ nhỏm nghiên cứu mạnh trong lĩnh vực chuyên môn.
+35|690.1|6. Nhà khoa học xuất sắc có thành tích nỗi bật trong nghiên cứu khoa học và
+35|706.7|phát triển công nghệ được xem xét tài trợ kinh phí để chủ động thực hiện ý tưởng
+35|722.9|nghiên cứu khoa học và phát triên công nghệ có tính đột phá, tiềm năng ứng dụng
+35|739.4|cao, đóng góp cho phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh.
+35|761.4|7. Chuyên gia, nhà khoa học trong nước, người Việt Nam định cư ở nước
+35|777.6|ngoài, chuyên gia, nhà khoa học nước ngoài được hưởng các ưu đãi sau đây:
+36|61.9|a) Được khuyến khích tham gia hoạt động khoa học, công nghệ và đổi mới
+36|80.6|sáng tạo tại Việt Nam;
+36|102.6|b) Chuyên gia, nhà khoa học là người Việt Nam định cư ở nước ngoài,
+36|118.4|chuyên gia, nhà khoa học nước ngoài trong thời gian làm việc tại Việt Nam có
+36|131.8|quyên, nghĩa vụ quy định tại Điều 51 và Điều 52 của Luật này và được hưởng ưu
+36|147.2|đãi về thu nhập, điều kiện làm việc, về xuất cảnh, nhập cảnh, cư trú, nhà ở và ưu
+36|166.0|đãi khác theo quy định của pháp luật.
+36|185.8|8. Chính phủ quy định chỉ tiết Điều này.
+36|206.6|Điều 56. Danh hiệu vinh dự Nhà nước, khen thưởng và giải thưởng về
+36|223.2|khoa học, công nghệ và đỗi mới sáng tạo
+36|242.6|1. Tổ chức, cá nhân có thành tích trong khoa học, công nghệ và đổi mới
+36|261.0|sáng tạo được phong, tặng danh hiệu vinh dự Nhà nước, giải thưởng và các hình
+36|276.8|thức khen thưởng khác theo quy định của pháp luật về thi đua, khen thưởng.
+36|293.8|2. Tổ chức, cá nhân trong nước, người Việt Nam định cư ở nước ngoài, tổ
+36|312.1|chức, cá nhân nước ngoài được đặt, tặng giải thưởng nhăm khuyến khích phát
+36|328.0|triên khoa học, công nghệ và đổi mới sáng tạo tại Việt Nam theo quy định của
+36|344.2|pháp luật.
+36|361.4|3. Tổ chức, cá nhân được nhận danh hiệu, giải thưởng về khoa học, công
+36|379.4|nghệ và đôi mới sáng tạo của tô chức, cá nhân trong nước, người Việt Nam định
+36|395.6|cư ở nước ngoài, tô chức, cá nhân nước ngoài phù hợp với quy định của pháp luật
+36|411.1|Việt Nam.
+36|431.3|4. Bộ, cơ quan ngang Bộ, cơ quan khác ở trung ương, Ủy ban nhân dân cấp
+36|447.1|tỉnh căn cứ tình hình và nhu câu động viên, khen thưởng trong phạm vi, lĩnh vực
+36|461.5|quản lý của mình đề xét, tặng giải thưởng về khoa học, công nghệ và đổi mới sáng
+36|477.7|tạo cho tập thê, cá nhân có kết quả nghiên cứu khoa học, phát triển công nghệ và
+36|494.3|đôi mới sáng tạo xuất sắc.
+36|513.0|5. Chính phủ quy định chỉ tiết Điều này.
+36|531.4|Điều 57. Cá nhân, nhóm cá nhân, doanh nghiệp khởi nghiệp sáng tạo,
+36|547.2|nhà đầu tư, chuyên gia hỗ trợ đỗi mới sáng tạo, khởi nghiệp sáng tạo
+36|570.2|1, Cá nhân, nhóm cá nhân, doanh nghiệp khởi nghiệp sáng tạo, chuyên gia
+36|585.4|hỗ trợ, nhà đầu tư cá nhân cho khởi nghiệp sáng tạo có thể yêu cầu cơ quan có
+36|601.2|thâm quyên công nhận là đôi tượng được hướng chính sách ưu đãi theo quy định
+36|617.0|của pháp luật và chính sách hỗ trợ của chương trình, để án hỗ trợ đôi mới sáng
+36|633.2|tạo, khởi nghiệp sáng tạo.
+36|653.4|2. Cá nhân, nhóm cá nhân, doanh nghiệp khởi nghiệp sáng tạo được ưu tiên
+36|668.9|thuê đất, cơ sở hạ tâng tại khu công nghiệp, khu chế xuất, khu kinh tê, khu công
+36|684.4|nghệ cao, khu nông nghiệp ứng dụng công nghệ cao, khu công nghệ sô tập trung;
+36|699.8|ưu tiên sử dụng trang thiết bị nghiên cứu, phát triên tại các phòng thí nghiệm dùng
+36|716.0|chung, cơ sở ươm tạo, trung tâm đổi mới sáng tạo; được hỗ trợ thông tin, truyền
+36|731.9|thông, xúc tiễn thương mại.
+36|752.4|3. Cá nhân, nhóm cá nhân, doanh nghiệp quy định tại khoản 1 Điều này có
+36|768.2|trách nhiệm cung cấp thông tin về tình hình hoạt động và kết quả thụ hưởng chính
+37|59.8|sách hỗ trợ phục vụ quản lý nhà nước.
+37|74.5|4. Chính phủ quy định chi tiết Điều này; quy định trình tự, thủ tục, điều
+37|91.4|kiện, thâm quyền công nhận đối tượng quy định tại khoản 1 Điều này.
+37|110.9|Điều 58. Viên chức tham gia góp vốn, làm việc, quần lý, điều hành tại
+37|130.3|doanh nghiệp để thương mại hóa kết quả nghiên cứu
+37|148.3|1. Viên chức, viên chức quản lý làm việc tại tổ chức khoa học và công nghệ
+37|164.2|công lập được tham gia góp vốn, tham gia quản lý, điều hành doanh nghiệp, làm
+37|179.3|việc tại doanh nghiệp do tô chức thành lập hoặc tham gia thành lập để thương mại
+37|195.5|hóa kết quả nghiên cứu do tổ chức đó tạo ra khi được sự đồng ý của người đứng
+37|214.9|đầu tổ chức.
+37|231.1|2. Trường hợp viên chức quản lý là người đứng đầu tổ chức khoa học và
+37|246.6|công nghệ công lập thì phải được sự đồng ý của cấp trên quản lý trực tiếp.
+37|279.7|Mục 3
+37|290.5|HẠ TÀẢNG CHO KHOA HỌC, CÔNG NGHỆ, VÀ ĐỎI MỚI SÁNG TẠO
+37|313.9|Điều 59. Xây dựng, „phát triển hạ tầng phục vụ nghiên cứu khoa học,
+37|330.8|phát triển công nghệ và đổi mới sáng tạo
+37|351.0|1. Nhà nước đầu tư xây dựng, Cải tạo, nâng cấp, sửa chữa, duy trì và vận
+37|367.6|hành cơ sở vật chất, hạ tầng kỹ thuật, trang thiết bị phục vụ nghiên cứu khoa học,
+37|382.0|phát triển công nghệ và đôi mới sáng tạo, trong đó tập trung phát triển các thư
+37|398.5|viện chuyên ngành, bảo tàng chuyên ngành, trung tâm nghiên cứu, trung tâm thử
+37|414.0|nghiệm, phòng thí nghiệm trọng điểm quốc gia, đặc biệt là hạ tầng kỹ thuật phục
+37|430.9|vụ cho việc nghiên cứu, phát triển công nghệ chiến lược.
+37|451.8|Phương thức đầu tư hạ tầng phát triển công nghệ chiến lược thực hiện theo
+37|469.4|quy định tại các điểm a, b và c khoản 1 Điều 36 của Luật này.
+37|489.2|2. Nhà nước đầu tư xây dựng cơ sở vật chất, hạ tầng kỹ thuật, trang thiết bị
+37|508.0|dùng chung trong một số lĩnh vực đề phục vụ đảo tạo, nghiên cứu khoa học, phát
+37|524.5|triển công nghệ và đổi mới sáng tạo.
+37|543.2|3. Tổ chức quản lý cơ sở vật chất, hạ tầng kỹ thuật, trang thiết bị đùng chung
+37|562.0|quy định tại khoản 2 Điều này có trách nhiệm sau đây:
+37|583.2|a) Tạo điều kiện cho tổ chức, cá nhân sử dụng chung;
+37|601.9|b) Công khai danh mục thiết bị, tư liệu và tô chức sử dụng trên Nền tảng số
+37|619.9|quản lý khoa học, công nghệ và đổi mới sáng tạo quốc gia;
+37|641.5|c) Công khai chỉ phí liên quan, bảo cáo định kỳ về hiệu quả sử dụng.
+37|663.1|4. Tổ chức quản lý cơ sở vật chất, hạ tầng kỹ thuật, trang thiết bị dùng chung
+37|681.5|quy định tại khoản 2 Điều này có thê thu chi phí địch vụ dựa trên chỉ phí thực tế,
+37|697.3|bao gôm bảo trì, sửa chữa, vận hành và khấu hao, theo định mức kinh tế - kỹ thuật
+37|715.3|được công bố công khai.
+37|733.3|5. Nhà nước khuyến khích phát triển các cụm, khu nghiên cứu và phát triển,
+37|752.0|đổi mới sáng tạo tập trung, bao gồm cả khu công nghệ cao, công viên khoa học,
+37|770.0|cụm đổi mới sáng tạo.
+38|58.0|6. Nhà nước đầu tư xây dựng, phát triển, tham gia khai thác hạ tầng, mạng
+38|74.5|lưới, hệ sinh thái hỗ trợ khởi nghiệp sáng tạo trong nước, nước ngoài để kết nỗi
+38|90.7|hệ sinh thái khởi nghiệp sáng tạo quốc gia với quốc tế.
+38|112.0|7. Chính phủ quy định chỉ tiết Điều này.
+38|133.6|Điều 60. Xây dựng hạ tầng thông tin, thống kê khoa học, công nghệ và
+38|149.0|đổi mới sáng tạo
+38|171.0|1. Nhà nước ưu tiên đầu tư hạ tầng thông tin, nguồn. tin, thống kê khoa
+38|186.8|học, công nghệ và đổi mới sáng tạo, bao gồm cả Nền táng số quản lý khoa học,
+38|203.0|công nghệ và đôi mới sáng tạo quốc gia và Hệ thống thông tin quốc gia về khoa
+38|218.9|học, công nghệ và đổi mới sáng tạo để phục vụ nghiên cứu, quản lý, hoạch định
+38|234.7|chính sách, phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh.
+38|256.7|2. Nhà nước đầu tư, hỗ trợ tổ chức có hoạt động trong lĩnh vực khoa học,
+38|272.5|công nghệ và đổi mới sáng tạo trong thu thập, xử lý, quản lý và phô biến thông
+38|288.7|tin, tri thức khoa học, công nghệ và đổi mới sáng tạo; xây dựng cơ sở dữ liệu mở
+38|303.8|phục vụ cộng đồng.
+38|325.8|3. Khuyến khích tổ chức, cá nhân tài trợ và tham gia các hoạt động quy
+38|342.0|định khoản 1 và khoản 2 Điều này.
+38|367.2|Mục 4
+38|384.8|TÀI CHÍNH CHO KHOA HỌC, CÔNG NGHỆ VÀ ĐỎI MỚI SÁNG TẠO
+38|406.8|Điều 61. Ngân sách nhà nước cho khoa học, công nghệ, đôi mới sáng tạo
+38|428.8|1. Nhà nước bảo đảm chi cho khoa học, công nghệ và đôi mới sáng tạo hằng
+38|444.6|năm tối thiểu 2% tông chỉ ngân sách nhà nước trong nguồn tổng chỉ tối thiểu 3%
+38|459.7|ngân : sách nhà nước cho phát triển khoa học, công nghệ, đôi mới sáng tạo và chuyển
+38|476.3|đổi số và tăng dần theo yêu cầu phát triển để thực hiện chủ trương, chính sách của
+38|495.0|Đảng, Nhà nước trong từng thời kỳ.
+38|515.5|2. Ngân sách nhà nước chi cho khoa học, công nghệ và đổi mới sáng tạo
+38|530.6|phải được sử dụng có trọng tâm, trọng điểm, gắn với kết quả, hiệu quả thực hiện
+38|546.1|nhiệm vụ, theo nguyên tắc đề cao trách nhiệm của các cơ quan ở trung ương và
+38|564.5|địa phương.
+38|584.6|3. Nhà nước có chính sách hỗ trợ ngân sách nhà nước nhằm khuyến khích
+38|599.0|tổ chức, doanh nghiệp đầu tư cho khoa học, công nghệ và đổi mới sáng tạo.
+38|622.1|4. Chính phủ quy định chỉ tiết Điều này.
+38|643.7|Điều 62. Nội dung chỉ ngân sách nhà nước cho khoa học, công nghệ và
+38|660.2|đỗi mới sáng tạo
+38|684.0|1. Ngân sách nhà nước cho khoa học, công nghệ và đối mới sáng tạo được
+38|701.6|sử dụng cho nội dung sau đây:
+38|721.1|a) Chỉ đầu tư phát triển hạ tầng khoa học, công nghệ và đỗi mới sáng tạo;
+38|744.5|b) Chỉ thực hiện nhiệm .vụ khoa học, công nghệ và đôi mới sáng tạo do Nhà
+38|760.3|nước tuyển chọn, giao trực tiếp, tài trợ thực hiện;
+39|57.2|c) Chi cho hoạt động hỗ trợ nghiên cứu khoa học, phát triển công nghệ, ứng
+39|77.8|dụng công nghệ, chuyên giao công nghệ, đôi mới sáng tạo, khởi nghiệp sáng tạo;
+39|94.0|nghiên cứu, xây dựng tiêu chuân quốc gia, quy chuân kỹ thuật; đăng ký, bảo hộ,
+39|113.4|quản lý, khai thác quyên sở hữu trí tuệ;
+39|132.1|d) Chỉ hỗ trợ hoạt động thường xuyên của tổ chức khoa học và công nghệ
+39|154.4|công lập;
+39|170.6|đ) Chi thực hiện nhiệm vụ do cấp có thẩm quyền giao cho tổ chức khoa học
+39|189.0|và công nghệ công lập ngoài phạm vi dự toán thường xuyên quy định tại điểm d
+39|210.2|khoản này;
+39|226.4|e) Chi hoạt động quản lý khoa học, công nghệ và đổi mới sáng tạo;
+39|250.9|gø) Chi thực hiện chính sách hỗ trợ thu hút, sử dụng, đãi ngộ cá nhân hoạt
+39|270.4|động khoa học, công nghệ và đôi mới sáng tạo;
+39|288.4|h) Chi cấp vốn điều lệ cho các quỹ đầu tư mạo hiểm; chỉ quản lý và hoạt
+39|306.4|động theo chức năng của Quỹ phát triên khoa học và công nghệ quôc gia, Quỹ đôi
+39|322.9|mới công nghệ quốc gia, quỹ phát triên khoa học và công nghệ và đôi mới sáng
+39|339.5|tạo của Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung
+39|359.6|ương, Ủy ban nhân dân cấp tỉnh;
+39|378.7|¡) Chi cho hoạt động hợp tắc quốc tế trong lĩnh vực khoa học, công nghệ và
+39|400.7|đôi mới sáng tạo;
+39|421.9|k) Nội dung chi khác.
+39|440.3|2. Chính phủ quy định chỉ tiết Điều này.
+39|461.2|Điều 63. Lập dự toán, phân bố, quần lý, sử dụng, quyết toán ngân sách
+39|479.5|nhà nước cho khoa học, công nghệ và đổi mới sáng tạo
+39|499.7|1. Việc lập nội dung đầu tư phát triển khoa học, công nghệ và đôi mới sáng
+39|518.8|tạo trong kế hoạch tài chính 05 năm và kê hoạch đầu tư công trung hạn thực hiện
+39|535.0|theo quy định của Luật Ngân sách nhà nước, Luật Đâu tư công, bảo đảm phù hợp
+39|551.2|với Chiên lược phát triển khoa học, công nghệ và đôi mới sáng tạo và mục tiêu
+39|568.4|phát triển khoa học, công nghệ và đôi mới sáng tạo của từng giai đoạn.
+39|589.3|2. Việc lập dự toán chi ngân sách nhà nước hằng năm cho khoa học, công
+39|609.1|nghệ và đổi mới sáng tạo phải được thực hiện như sau:
+39|628.6|a) Bao gồm dự toán chỉ đầu tư phát triển, dự toán chỉ thường xuyên sự
+39|645.5|nghiệp khoa học, công nghệ, đôi mới sáng tạo cho ngân sách trung ương và ngân
+39|667.1|sách địa phương;
+39|682.9|b) Được lập theo các nội dung chỉ quy định tại khoản Ì Điều 62 của Luật
+39|701.6|này theo hướng dẫn của cơ quan quản lý nhà nước ở trung ương về khoa học, công
+39|723.2|nghệ và đối mới sáng tạo;
+39|738.7|c) Căn cứ kế hoạch đầu tư công trung hạn, kế hoạch tông thể về khoa học,
+39|757.4|công nghệ và đôi mới sáng tạo 05 năm, kế hoạch về khoa học, công nghệ và đôi
+39|774.4|mới sáng tạo của Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác
+40|60.5|ở trung ương và Ủy ban nhân dân cấp tỉnh;
+40|83.5|d) Dự toán kinh phí hằng năm từ ngân sách nhà nước để triển khai các
+40|100.4|nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo do Nhà nước tài trợ, đặt hàng
+40|115.9|thực hiện gồm dự toán kinh phí cho nhiệm vụ chuyển tiếp và dự toán kinh phí cho
+40|133.9|nhiệm vụ mở mới trên cơ sở số nhiệm vụ dự kiến và kinh phí trung bình theo năm
+40|152.3|của các nhiệm vụ trong các năm trước được xác định theo từng loại hình nhiệm
+40|166.7|vụ, tăng thêm khi có thay đổi chính sách, chế độ có liên quan và điều chỉnh do
+40|185.4|lạm phát, giảm phát;
+40|206.3|đ) Lập dự toán kinh phí hỗ trợ hoạt động thường xuyên cho tổ chức khoa
+40|222.5|học và công nghệ công lập được thực hiện hằng năm, trên cơ sở khối lượng nội
+40|238.3|dung hoạt động dự kiến do cơ quan chủ quản xác định và dự trù kinh phí cần thiết
+40|254.5|để thực hiện, có tính đến điều kiện năng lực nhân lực, cơ sở vật chất và lĩnh vực
+40|271.4|chuyên môn của tô chức. Việc lập dự toán giai đoạn tiếp theo được xác định trên
+40|287.6|cơ sở đánh giá kết quả hoạt động của tổ chức trong giai đoạn trước liền kề. Dự
+40|303.8|toán kinh phí hằng năm từ ngân sách nhà nước để triển khai các nhiệm vụ khoa
+40|320.4|học, công nghệ và đổi mới sáng tạo cho tổ chức khoa học và công nghệ công lập
+40|336.6|gồm dự toán kinh phí cho nhiệm vụ chuyển tiếp và dự toán kinh phí cho nhiệm
+40|353.9|vụ mở mới trên cơ sở số nhiệm vụ dự kiến và kinh phí trung bình theo năm của
+40|371.9|các nhiệm vụ trong các năm trước, tăng thêm khi có thay đổi chính sách, chế độ
+40|386.6|có liên quan và điều chỉnh do lạm phát, giảm phát;
+40|409.3|e) Dự toán kinh phí hằng năm từ nguồn kinh phí đầu tư phát triển khác được
+40|425.5|lập trên cơ sở căn cứ vào quyết định phê duyệt nhiệm vụ, tiến độ giải ngân và kết
+40|442.4|quả hạng mục công việc đã được kiểm tra, đánh giá; Bộ, cơ quan ngang Bộ, cơ
+40|460.1|quan khác ở trung ương và địa phương có trách nhiệm tổng hợp kế hoạch chỉ đầu
+40|474.8|tư phát triển khác hằng năm, bao gôm danh mục, mức vôn bố trí chi từng chương
+40|491.8|trình, nhiệm vụ, dự án gửi về cơ quan quản lý nhà nước về khoa học, công nghệ
+40|507.2|và đổi mới sáng tạo ở trung ương đề tông hợp.
+40|530.6|3. Việc phân bổ ngân sách nhà nước chỉ cho khoa học, công nghệ và đổi
+40|547.9|mới sáng tạo được thực hiện theo các nguyên tắc sau đây:
+40|568.8|a) Phù hợp với chiến lược phát triển kinh tế - xã hội, quốc phòng, an ninh
+40|585.7|và Chiến lược phát triển khoa học, công nghệ và đổi mới sáng tạo; găn với kế
+40|602.3|hoạch tông thể về khoa học, công nghệ và đổi mới sáng tạo 05 năm, kế hoạch về
+40|619.2|khoa học, công nghệ và đổi mới sáng tạo, định hướng công nghệ ưu tiên và chương
+40|635.8|trình khoa học, công nghệ và đổi mới sáng tạo đã được phê duyệt;
+40|658.1|b) Ưu tiên bố trí ngân sách nhà nước cho nhiệm vụ, chương trình có quy
+40|676.8|mô lớn, tính liên ngành, liên vùng, có sự tham gia của doanh nghiệp và tạo hiệu
+40|692.3|ứng lan tỏa công nghệ, đặc biệt trong lĩnh vực công nghệ. chiến lược, công nghệ
+40|706.7|mới nỗi có ý nghĩa quyết định đến năng lực cạnh tranh quốc gia;
+40|729.0|c) Phân bổ ngân sách nhà nước được thực hiện trên cơ sở đánh giá kết quả
+40|747.7|thực hiện các nhiệm vụ, hiệu quả sử r dụng ngân sách nhà nước trong các giai đoạn
+40|762.5|trước và khả năng đóng góp thực tế của nhiệm vụ, chương trình, dự án vào mục
+40|778.7|tiêu phát triên khoa học, công nghệ và đổi mới sáng tạo. Việc đánh giá gắn với
+41|63.7|trách nhiệm giải trình của Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ
+41|81.7|quan khác ở trung ương và địa phương;
+41|104.0|đ8) Bảo đảm công khai, minh bạch;
+41|122.0|đ) Kinh phí tài trợ, đặt hàng nhiệm vụ khoa học, công nghệ và đổi mới sáng
+41|140.0|tạo; kinh phí hỗ trợ lãi suất vay, hỗ trợ triển khai hoạt động khoa học, công nghệ
+41|155.5|và đổi mới sáng tạo giao về các quỹ quy định tại Điều 64 và Điều 65 của Luật này
+41|173.9|được cấp bằng lệnh chỉ tiền vào tài khoản của các quỹ tại Kho bạc Nhà nước;
+41|191.9|e) Phân ngân sách nhà nước không phân bỗ qua quỹ được giao dự toán trực
+41|210.2|tiếp cho đơn vị sử dụng ngân sách nhà nước theo quy định của pháp luật.
+41|229.7|4. Việc quản lý và sử dụng ngân sách nhà nước được thực hiện như sau:
+41|248.8|a) Ngân sách nhà nước phải được sử dụng với mục tiêu bảo đảm hiệu quả
+41|263.5|tổng thê, tiền độ giải ngân, gắn với trách nhiệm trực tiếp, toàn diện của đơn vị sử
+41|280.4|dụng ngân sách nhà nước, có sự giám sát, kiểm tra, đánh giá thường xuyên của cơ
+41|298.4|quan có thẩm quyên; .
+41|317.2|b) Thủ trưởng cơ quan, đơn vị sử dụng ngân sách nhà nước có trách nhiệm
+41|330.5|quản lý, sử dụng ngân sách nhà nước, đánh giá và báo cáo tình hình thực hiện, kết
+41|348.1|quả, hiệu quả sử dụng ngân sách nhà nước trên Nền tảng số quản lý khoa học,
+41|365.4|công nghệ và đổi mới sáng tạo quốc gia; lưu trữ đẩy đủ chứng từ và giải trình khi
+41|386.3|cơ quan chức năng yêu câu;
+41|400.0|c) Kinh phí thực hiện nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo
+41|417.6|được chỉ theo ủy nhiệm chỉ của tổ chức chủ trì; quyết toán sau khi hoàn thành hợp
+41|433.1|đồng, không phụ thuộc vào năm tài chính; thực hiện quyết toán ngân sách nhà
+41|450.4|nước hằng năm theo niên độ ngân sách đối với số kinh phí thực chỉ đã được Kho
+41|468.7|bạc Nhà nước nơi tổ chức chủ trì mở tài khoản giao dịch xác nhận;
+41|484.9|đ) Thủ trưởng cơ quan, đơn vị sử dụng ngân sách nhà nước có quyển tự
+41|501.5|chủ, tự chịu trách nhiệm sử dụng kinh phí hễ trợ hoạt động thường xuyên của tổ
+41|518.0|chức khoa học và công nghệ công lập để bảo đảm hoàn thành các kết quả đầu ra
+41|535.3|cam kết theo dự toán ngân sách nhà nước được giao hằng năm.
+41|554.8|5. Nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo áp dụng khoán chỉ
+41|571.3|đến sản phẩm cuối cùng hoặc khoán chi từng phần theo nội dung nghiên cứu thực
+41|592.9|hiện như sau:
+41|606.2|a) Việc khoán chi đến sản phẩm cuối cùng được áp dụng khi tổ chức chủ
+41|623.9|trì có cam kết đạt được các sản phẩm là kết quả cuối cùng của nhiệm vụ. Khi áp
+41|639.0|dụng khoán chi đến sản phẩm cuốỗi cùng, tổ chức chủ trì được tự chủ, tự quyết
+41|657.7|định việc sử dụng kinh phí, được điều chỉnh giữa các khoản mục chỉ, nội dung
+41|675.0|chỉ, quyết toán tổng số kinh phí thực hiện nhiệm vụ theo mục chỉ khoán khoa học,
+41|690.5|công nghệ, đổi mới sáng tạo và chuyển đổi số;
+41|709.2|b) Việc khoán chỉ từng phần theo nội dung nghiên cứu, tổ chức chủ trì được
+41|725.4|tự chủ sử dụng kinh phí khoán, trừ kinh phí chỉ mua tài sản trang bị để triển khai
+41|742.7|thực hiện nhiệm vụ, thuê dịch vụ thuê ngoài chưa có tiêu chuẩn, định mức và đoàn
+41|760.0|đi công tác nước ngoài. Tổ chức chủ trì được quyền điều chỉnh các nội dung chỉ
+41|780.8|trong cùng loại hình chỉ;
+42|61.2|c) Tổ chức chủ trì được sử dụng kinh phí từ công lao động để thuê chuyên
+42|80.3|gia trong nước, nước ngoài theo thỏa thuận; chịu trách nhiệm sử dụng kinh phí
+42|94.7|đúng mục đích, lưu trữ chứng từ và giải trình khi được yêu cầu. Kinh phí chỉ cho
+42|110.5|công lao động phải nhập vào nguồn thu của tô chức chủ trì để trả cho cá nhân trực
+42|126.4|tiếp tham gia nhiệm vụ, hỗ trợ nhiệm vụ và những nội dung thuê khoán chuyên
+42|143.6|môn khác, trừ khoản chỉ cho cá nhân không thuộc tổ chức chủ trì.
+42|162.4|6. Quyết toán ngân sách nhà nước cho khoa học, công nghệ và đổi mới sáng
+42|178.9|tạo thực hiện theo quy định của pháp luật về ngân sách nhà nước, pháp luật về
+42|194.8|đầu tư công.
+42|214.9|7. Chính phủ quy định chi tiết Điều này.
+42|232.9|Điều 64. Quỹ phát triển khoa học và công nghệ quốc gia, Quỹ đổi mới
+42|250.2|công nghệ quốc gia
+42|269.6|1. Quỹ phát triển khoa học và công nghệ quốc gia được hình thành từ nguồn
+42|285.8|kinh phí được cấp hằng năm từ ngân sách nhà nước, các khoản đóng góp tự
+42|302.0|nguyện, hiến, tặng cho hợp pháp của tổ chức, cá nhân. Quỹ thực hiện chức năng
+42|320.4|tài trợ, đặt hàng thực hiện chương trình, nhiệm vụ khoa học, công nghệ và đổi mới
+42|334.8|sáng tạo để nghiên cứu khoa học và phát triển công nghệ; hỗ trợ hoạt động nâng
+42|353.9|cao năng lực khoa học và công nghệ quôc gia.
+42|373.7|2. Quỹ đổi mới công nghệ quốc gia được hình thành từ nguồn kinh phí được
+42|389.5|cấp hằng năm từ ngân sách nhà nước, các khoản đóng góp tự nguyện, hiến, tặng
+42|406.1|cho hợp pháp của tô chức, cá nhân. Quỹ thực hiện chức năng tài trợ, đặt hàng thực
+42|423.7|hiện chương trình, nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo, hỗ trợ lãi
+42|438.5|suất vay, hỗ trợ kinh phí để ứng dụng công nghệ, chuyên giao công nghệ, đôi mới
+42|455.4|công nghệ, đổi mới sáng tạo; hỗ trợ hoạt động phát triển hệ thống đổi mới sáng
+42|472.7|tạo, hệ sinh thái khởi nghiệp sáng tạo, thúc đây văn hóa đổi mới sáng tạo, khởi
+42|490.7|nghiệp sáng tạo.
+42|510.5|3. Việc lập kế hoạch và xác định tổng ngân sách nhà nước cấp hằng năm
+42|527.8|cho các quỹ quy định tại khoản I và khoản 2 Điều này không tính đến khoản đóng
+42|543.2|góp tự nguyện, hiến, tặng cho của tổ chức, cá nhân. Tại thời điểm kết thúc năm
+42|560.2|ngân sách, khoản đóng góp tự nguyện, hiến, tặng cho không sử dụng hết được giữ
+42|575.6|lại quỹ để sử dụng, không phải nộp lại ngân sách nhà nước.
+42|598.3|4. Quỹ phát triển khoa học và công nghệ quốc gia, Quỹ đổi mới công nghệ
+42|613.8|quốc gia không phải là quỹ tài chính nhà nước ngoài ngân sách.
+42|637.2|5. Chính phủ quy định chỉ tiết Điều này.
+42|658.8|Điều 65. Quỹ phát triển khoa học, công nghệ và đổi mới sáng tạo của
+42|676.4|Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung ương,
+42|691.6|Ủy ban nhân dân cấp tỉnh
+42|716.4|1. Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung
+42|730.1|ương, Ủy ban nhân dân cấp tỉnh tùy theo tình hình thực tế thành lập quỹ phát triển
+42|747.0|khoa học, công nghệ và đổi mới sáng tạo để đặt hàng, tài trợ cho chương trình,
+42|763.9|nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo; hỗ trợ kinh phí, hễ trợ lãi suất
+43|57.2|vay để ứng dụng công nghệ, chuyên giao công nghệ, đổi mới công nghệ, đổi mới
+43|74.5|sáng tạo; hỗ trợ hoạt động nâng cao năng lực khoa học và công nghệ; hỗ trợ hoạt
+43|92.2|động phát triển hệ thống đổi mới sáng tạo, hệ sinh thái khởi nghiệp sáng tạo, thúc
+43|109.1|đây văn hóa đổi mới sáng tạo, khởi nghiệp sắng tạo.
+43|130.7|2. Nguồn kinh phí của quỹ được cấp hằng năm từ ngân sách nhà nước, các
+43|146.9|khoản đóng góp tự nguyện, hiến, tặng cho hợp pháp của tô chức, cá nhân.
+43|168.8|3. Việc lập kế hoạch và xác định tổng ngân sách nhà nước cấp hằng năm
+43|185.0|cho quỹ không tính đến khoản đóng góp tự nguyện, hiến, tặng cho của tô chức, cá
+43|201.2|nhân. Tại thời điểm kết thúc năm ngân sách, khoản đóng góp tự nguyện, hiến,
+43|218.5|tặng cho không sử dụng hết được giữ lại quỹ để sử dụng, không phải nộp lại ngân
+43|239.8|sách nhà nước.
+43|259.6|4. Kết quả hoạt động của quỹ phải được định kỳ đánh giá dựa trên hiệu quả
+43|274.0|phục vụ các mục tiêu chiến lược, kế hoạch tổng thể về khoa học, công nghệ và
+43|289.8|đổi mới sáng tạo 05 năm, kế hoạch về khoa học, công nghệ và. đổi mới sáng tạo,
+43|304.9|khả năng đóng góp cho phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh,
+43|324.7|phát triển các ngành, lĩnh vực.
+43|346.3|5. Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung
+43|361.1|ương, Ủy ban nhân dân cấp tỉnh giao cơ quan, đơn vị hiện có trong hệ thông tô
+43|377.6|chức của mình để thực hiện nhiệm vụ điều hành quỹ, chịu trách nhiệm kiểm tra,
+43|395.6|giám sát hoạt động của đơn vị điều hành quỹ, bảo đảm việc giải ngân và sử dụng
+43|412.2|ngân sách nhà nước đã cấp đúng tiến độ và có hiệu quả.
+43|434.5|6. Chính phủ quy định chi tiết Điều này.
+43|455.0|Điều 66. Quỹ phát triển khoa học và công nghệ của doanh nghiệp, tỗ
+43|477.0|chức, đơn vị sự nghiệp
+43|496.4|1. Doanh nghiệp, tổ chức, đơn vị sự nghiệp được phép trích lập quỹ phát
+43|511.2|triển khoa học và công nghệ theo quy định của pháp luật về thuế thu nhập doanh
+43|528.1|nghiệp. Quỹ được nhận khoản đóng góp tự nguyện, hiến, tặng cho hợp pháp của
+43|545.8|tổ chức, cá nhân để thực hiện các nhiệm vụ của quỹ.
+43|564.1|2. Doanh nghiệp, tô chức, đơn vị sự nghiệp được sử dụng quỹ phát triển
+43|586.1|khoa học và công nghệ đề thực hiện các hoạt động sau đây:
+43|607.3|a) Trực tiếp thực hiện, đặt hàng hoặc thuê thực hiện nghiên cứu khoa học,
+43|623.2|phát triển công nghệ và đổi mới sáng tạo;.
+43|643.7|b) Hễ trợ hoạt động nghiên cứu khoa học, phát triển công nghệ và đổi mới
+43|661.3|sáng tạo; nghiên cứu, xây đựng, áp dụng tiêu chuẩn cơ sở; đăng ký, bảo hộ, quản
+43|679.7|lý, khai thác quyền sở hữu trí tuệ;
+43|702.4|c) Tổ chức nghiên cứu, thuê nghiên cứu tại nước ngoài không phải thông
+43|722.2|qua dự án đâu tư;
+43|740.2|đ) Thực hiện mua, sáp nhập, đầu tư hoặc cùng đầu tư vào dự án á khởi nghiệp
+43|756.4|sáng tạo, doanh nghiệp khởi nghiệp sáng tạo. Doanh nghiệp, tổ chức, đơn vị sự
+43|773.6|nghiệp chỉ được sử dụng tối đa 5% thu nhập tính thuế hằng năm cho nội dung quy
+44|60.1|định tại điểm này;
+44|85.0|đ) Thực hiện nhiệm vụ khác theo quy định của Luật này.
+44|105.5|3. Ngoài nội dung quy định tại khoản 2 Điều này, doanh nghiệp nhà nước
+44|121.3|được sử dụng quỹ phát triển khoa học và công nghệ để thực hiện dự án trọng điểm,
+44|137.9|dự án phát triển công nghệ chiến lược theo cơ chế đặc biệt quy định tại Điều 3]
+44|157.0|của Luật này.
+44|176.8|4. Doanh nghiệp, tổ chức, đơn vị sự nghiệp có quyền tự chủ, tự chịu trách
+44|195.5|nhiệm trong quản lý, sử dụng quỹ phát triển khoa học và công nghệ.
+44|215.3|3. Việc sử dụng quỹ phát triển khoa học và công nghệ của doanh nghiệp
+44|231.5|nhà nước, tổ chức khoa học và công nghệ công lập, đơn vị sự nghiệp công lập đề
+44|248.0|thực hiện mua, sáp nhập, đầu tư, cùng đầu tư vào doanh nghiệp khởi nghiệp sáng
+44|264.6|tạo phải đáp ứng các yêu cầu sau đây:
+44|286.9|a) Bảo đảm nguyên tắc công khai, minh bạch, quản lý rủi ro tài chính, phòng
+44|305.6|ngừa xung đột lợi ích;
+44|325.4|b) Hiệu quả đầu tư được xem xét trên cơ sở đánh giá tổng thể, trong dài
+44|341.6|hạn, không áp dụng yêu cầu bảo toàn vốn hằng năm và không áp dụng đánh giá
+44|358.2|theo từng dự án, nhiệm vụ cụ thê;
+44|380.5|c) Tổng mức đầu tư vào doanh nghiệp khởi nghiệp sáng tạo không vượt quá
+44|397.1|ngưỡng rủi ro đã được phê duyệt trong kế hoạch đầu tư của quỹ, được xác định
+44|413.3|trên cơ sở tông thể danh mục đầu tư hoặc trong một chu kỳ đầu tư xác định;
+44|435.2|d) Có cơ chế theo dõi, đánh giá định kỳ kết quả đầu tư, kịp thời xử lý rủi
+44|451.4|ro, tôn thất nếu có phát sinh.
+44|474.1|6. Doanh nghiệp, tổ chức, đơn vị sự nghiệp, cá nhân quản lý, sử dụng quỹ
+44|490.7|được miễn trách nhiệm dân sự, loại trừ trách nhiệm hành chính liên quan đến tôn
+44|506.2|thất đầu tư khi thực hiện hoạt động đầu tư quy định tại khoản 5 Điều này trong
+44|523.1|trường hợp phát sinh tốn thất mặc dù đã thực hiện đầy đủ các quy trình, quy định
+44|539.6|liên quan trong quá trình thực hiện đầu tư và công khai, minh bạch, trung thực
+44|555.8|trong quá trình ra quyết định đầu tư.
+44|578.5|7. Chính phủ quy định chỉ tiết Điều này.
+44|600.5|Điều 67. Ưu đãi trong mua sắm sử dụng ngân sách nhà nước đối với
+44|616.7|sản phẩm, hàng hóa của (ỗ chức, doanh nghiệp có hoạt động trong lĩnh vực
+44|633.2|khoa học, công nghệ và đổi mới sáng tạo
+44|655.9|1. Sản phẩm công nghệ cao thuộc Danh mục sản phẩm công nghệ cao được
+44|671.8|khuyến khích phát triển được sản xuất bởi doanh nghiệp công nghệ cao hoặc
+44|688.3|doanh nghiệp thành lập mới từ dự án đầu tư sản xuất sản phẩm công nghệ cao
+44|704.9|được công nhận theo quy định của pháp luật về công nghệ cao; sản phẩm, hàng
+44|720.4|hóa từ kết quả của nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo đặc biệt;
+44|736.9|sản phẩm, hàng hóa từ kết quả của nhiệm vụ khoa học, công nghệ và đối mới sáng
+44|754.6|tạo trong nước được ưu đãi theo quy định của pháp luật về đấu thầu.
+45|56.5|2. Nhà nước xem xét tài trợ chi phí thử nghiệm, kiểm định, đánh giá chất
+45|76.0|lượng sản phẩm tham gia trong mua sắm sử dụng ngân sách nhà nước trong các
+45|96.1|trường hợp sau đây:
+45|113.4|a) Sản phẩm của doanh nghiệp khởi nghiệp sáng tạo, tổ chức khoa học và
+45|132.5|công nghệ, doanh nghiệp khoa học và công nghệ, doanh nghiệp công nghệ cao,
+45|148.0|doanh nghiệp sản xuất sản phẩm công nghệ chiến lược;
+45|169.2|b) Sản phẩm của tổ chức, doanh nghiệp là kết quả tạo ra từ kết quả nghiên
+45|187.6|cứu khoa học, phát triển công nghệ và đổi mới sáng tạo trong nước.
+45|209.2|3. Chính phủ quy định chi tiết Điều này.
+45|255.2|CHƯƠNG VỊ
+45|274.7|HỘI NHẬP VÀ HỢP TÁC QUỐC TẾ
+45|289.8|VẺ KHOA HỌC, CÔNG NGHỆ VÀ ĐỎI MỚI SÁNG TẠO
+45|312.8|Điều 68. Nguyên tắc hội nhập, hợp tác quốc tế về khoa học, công nghệ
+45|332.3|và đỗi mới sáng tạo
+45|350.3|1. Tích cực, chủ động hội nhập trên cơ sở bảo đảm độc lập, chủ quyền, an
+45|366.8|ninh quốc gia, bình đẳng và cùng có lợi; tham gia giải quyết các vấn đề khoa
+45|390.2|học, công nghệ toàn cầu.
+45|407.9|2. Đa dạng hóa, đa phương hóa hợp tác, đầu tư với nước ngoài; bảo đảm
+45|425.2|ngân sách, cơ chế tài chính phù hợp để tham gia các hoạt động hội nhập.
+45|445.3|3. Phát triển khoa học, công nghệ và đổi mới sáng tạo theo chuẩn mực quốc
+45|462.2|tế gắn với nhu cầu phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh.
+45|485.6|4. Tiếp thu có chọn lọc kinh nghiệm quốc tế, nhất là các quốc gia có hệ
+45|501.5|sinh thái khoa học, công nghệ và đổi mới sáng tạo phát triển; tận dụng nguồn
+45|518.8|lực quốc tế để nâng cao năng lực nghiên cứu khoa học, phát triển công nghệ và
+45|535.3|đổi mới sáng tạo, đặc biệt là đối với công nghệ cao, công nghệ chiến lược.
+45|556.9|5. Bảo đảm quyền sở hữu trí tuệ của các bên tham gia hợp tác quốc tế
+45|576.4|được bảo vệ thông qua điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa
+45|596.5|Việt Nam là thành viên.
+45|613.8|Điều 69. Hoạt động hội nhập, hợp tác quốc tế í về khoa học, công nghệ
+45|634.0|và đôi mới sáng tạo
+45|653.0|1. Tham gia xây dựng, định hình các cơ chế hợp tác khoa học, công nghệ
+45|671.8|và đổi mới sáng tạo khu vực và quốc tế.
+45|693.0|2. Tham gia các tô chức, hiệp hội khu vực và quốc tế trong lĩnh vực khoa
+45|714.6|học, công nghệ và đôi mới sáng tạo.
+45|731.2|3. Tham gia với các tổ chức nước ngoài, quốc tế trong việc thành lập tô
+45|749.9|chức, triển khai hoạt động khoa học, công nghệ và đổi mới sáng tạo chung.
+45|774.0|4. Thu hút, thuê chuyên gia, nhà khoa học là người Việt Nam định cư ở
+46|64.1|nước ngoài, chuyên gia, nhà khoa học nước ngoài.
+46|84.2|5. Tìm kiếm, chuyển giao công nghệ tiên tiến của nước ngoài; quảng bá kết
+46|100.8|quả nghiên cứu khoa học, phát triển công nghệ và đổi mới sáng tạo ra nước ngoài.
+46|123.5|6. Phát triển mạng lưới đại diện khoa học và công nghệ ở nước ngoài.
+46|146.2|Điều 70. Thúc đây hội nhập, hợp tác quốc tế về khoa học, công nghệ và
+46|162.7|đỗi mới sáng tạo
+46|186.5|1. Nhà nước tài trợ nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo
+46|204.8|theo hình thức hợp tác song phương, đa phương, chuyền giao công nghệ.
+46|225.7|2. Kinh phí tài trợ, đặt hàng nghiên cứu khoa học, phát triển công nghệ và đổi
+46|241.6|mới sáng tạo trong các hoạt động hợp tác quốc tế được sử dụng theo quy định của
+46|257.8|tô chức cấp kinh phí, đồng thời bảo đảm không vi phạm pháp luật Việt Nam.
+46|281.9|3. Nhà nước đóng góp vào quỹ nghiên cứu chung với quốc gia, tổ chức
+46|296.6|quốc tế theo điều ước quốc tế, thỏa thuận quốc tế đã ký kết.
+46|319.7|4. Nhà nước hỗ trợ pháp lý và tư vấn cho tổ chức, cá nhân tham gia hợp
+46|335.9|tác quốc tế để bảo vệ quyền sở hữu trí tuệ và giải quyết tranh chấp liên quan đến
+46|352.4|chuyển giao công nghệ.
+46|375.1|5. Chính phủ quy định chỉ tiết Điều này.
+46|400.0|Chương VII
+46|418.3|ĐIỀU KHOẢN THỊ HÀNH
+46|441.0|Điều 71. Sửa đỗi, bễ sung, bãi bỏ một số điều, khoản của các luật, nghị
+46|457.6|quyết có liên quan
+46|480.2|1. Bố sung Điều 6a vào sau Điều 6 của Luật Công nghệ cao số
+46|495.7|21/2008/QH12 đã được sửa đôi, bô sung một số điều theo Luật số 32/2013/QH13,
+46|513.4|Luật số 67/2014/QH13 và Luật số 71/2025/QH15 như sau:
+46|536.0|“Điều 6a. Công nghệ chiến lược
+46|558.7|1. Công nghệ chiến lược là công nghệ cao được ưu tiên đầu tư phát triển và
+46|575.3|đáp ứng một trong các điều kiện hoặc tạo ra sự phát triển đột phá, phát triển chất
+46|591.8|lượng cao về kinh tế - xã hội hoặc đóng vai trò nền tảng cho các ngành công
+46|608.8|nghiệp, dịch vụ hoặc có tầm quan trọng chiến lược đối với quốc phòng, an ninh.
+46|631.1|2. Sản phẩm công nghệ chiến lược là sản phẩm công nghệ cao được khuyến
+46|647.3|khích phát triển, được hình thành từ công nghệ chiến lược. Sản phẩm công nghệ
+46|663.8|chiến lược đáp ứng một trong các điều kiện sau đây:
+46|686.9|a) Có tỷ lệ nội địa hóa cao trong cơ cấu giá trị sản phẩm;
+46|709.2|b) Đóng góp đáng kể vào tăng trưởng kinh tế dựa trên các yếu tố về vốn,
+46|725.0|lao động và năng suất tổng hợp;
+46|748.1|c) Có tác động lan tỏa, tích cực đối với phát triển kinh tế - xã hội hoặc quốc
+46|767.2|phòng, an ninh.
+47|55.8|3, Thủ tướng Chính phủ ban hành Danh mục công nghệ chiến lược và sản
+47|78.8|phẩm công nghệ chiên lược.
+47|97.6|4. Nhà nước dành một tỷ lệ ngân sách nhà nước bảo đảm chỉ cho các hoạt
+47|114.1|động công nghệ chiến lược, bao gồm cả chương trình khoa học và công nghệ phát
+47|132.5|triển công nghệ chiến lược.”.
+47|150.8|2. Sửa đổi, bổ sung một số điều của Luật Chuyển giao công nghệ số
+47|169.6|07/2017/QH14 đã được sửa đổi, bỗ sung một số điều theo Luật số 16/2023/QH15
+47|193.0|như Sau:
+47|209.9|a) Bồ sung Điều 21a vào sau Điều 21 trong Chương II như sau:
+47|232.2|“Điều 21a. Thẩm định, chuyển giao công nghệ trong trường hợp đặc thù
+47|252.4|1. Thâm định công nghệ trong trường hợp tổ chức, cá nhân có nhu cầu thắm
+47|268.9|định công nghệ do mình nghiên cứu tạo ra hoặc công nghệ do mình đầu tư nhằm
+47|289.8|ứng dụng trong sản xuất, kinh doanh.
+47|309.6|2. Trong gói thầu được tổ chức đầu thầu quốc tế để thực hiện dự án quan
+47|322.9|trọng quôc gia, hỗ sơ mời thầu phải có điều kiện cam kết của tông thầu, nhà thầu
+47|341.6|nước ngoài về việc chuyển giao công nghệ, đảo tạo nguồn nhân lực cho tổ chức,
+47|361.1|đoanh nghiệp Việt Nam. Việc chuyên giao công nghệ thực hiện theo quy định của
+47|383.4|Luật này.
+47|394.9|3. Chính phủ quy định chỉ tiết Điều này.”;
+47|423.7|b) Sửa đổi, bỗ sung Điều 38 như sau:
+47|445.3|“Điều 38. Quỹ đỗi mới công nghệ quốc gia
+47|468.7|Quỹ đổi mới công nghệ quốc gia thực hiện theo quy định của Luật Khoa
+47|487.1|học, công nghệ và đổi mới sáng tạo.”;
+47|508.0|c) Sửa đôi, bổ sung khoản 3 Điều 39 như sau:
+47|530.3|Tổ chức, cá nhân nhận chuyên giao công nghệ từ nước ngoài vào Việt
+47|544.3|Nam; tổ chức, cá nhân chuyến giao công nghệ từ Việt Nam ra nước ngoài; tô chức,
+47|560.5|cá nhân thực hiện hoạt động nghiên cứu khoa học và phát triển công nghệ, chuyển
+47|580.3|giao công nghệ, giải mã công nghệ, đổi mới sáng tạo tại doanh nghiệp;”;
+47|600.1|d) Bỏ cụm từ “Quỹ phát triển khoa học và công nghệ, Quỹ đổi mới công
+47|619.9|nghệ quốc gia,” tại khoản 3 Điều 35;
+47|639.7|đ) Bỏ cụm từ “Quỹ đổi mới công nghệ quốc gia,” tại khoản 5 Điều 35.
+47|662.0|3. Bỗ sung các khoản 18, 19, 20 vào sau khoản 17 Điều 4 của Luật Thuế
+47|679.0|thu nhập cá nhân số 04/2007/QH12 đã được sửa đôi, bố sung một số điều theo
+47|695.5|Luật số 26/2012/QH13, Luật số 71/2014/QH13, Luật số 31/2024/QH15, Luật số
+47|712.1|43/2024/QH15, Luật số 48/2024/QH15, Luật số 56/2024/QH15 và Luật số
+47|736.2|71/2025/QH15 như sau:
+47|754.6|“18, Thu nhập từ tiền lương, tiền công từ thực hiện nhiệm vụ khoa học,
+47|775.8|công nghệ và đôi mới sáng tạo.
+48|60.5|19. Thu nhập từ quyền tác giả của nhiệm vụ khoa học, công nghệ và đổi
+48|77.0|mới sáng tạo khi kết quả nhiệm vụ được thương mại hóa theo quy định của pháp
+48|94.0|luật về khoa học, công nghệ và đổi mới sáng tạo, pháp luật về sở hữu trí tuệ.
+48|116.6|20. Thu nhập của nhà đầu tư cá nhân, chuyên gia làm việc cho dự án khởi
+48|135.7|nghiệp sáng tạo, sáng lập viên doanh nghiệp khởi nghiệp sáng tạo, nhà đầu tư cá
+48|150.1|nhân góp vốn vào quỹ đầu tư mạo hiểm.”.
+48|172.4|4. Bố sung điểm m vào sau điểm Ì khoản 1 Điều 157 của Luật Đất đai số
+48|189.4|31/2024/QH15 đã được sửa đổi, bổ sung một số điều theo Luật số 43/2024/QH15,
+48|205.9|Luật sô 47/2024/QH15, Luật số 58/2024/QH15, Luật số 71/2025/QH15 và Luật
+48|221.8|số 84/2025/QHI5 như sau:
+48|244.8|“m) Sử dụng đất để xây dựng phòng thí nghiệm, đất xây dựng CƠ Sở ươm
+48|263.5|tạo công nghệ và ươm tạo doanh nghiệp khoa học và công nghệ, đất xây dựng cơ
+48|277.9|SỞ thực nghiệm, đất xây dựng cơ sở sản xuất thử nghiệm, đất xây dựng cơ sở vật
+48|294.5|chất, hạ tầng dùng chung để hỗ trợ nghiên cứu khoa học, phát. triển công nghệ và
+48|310.7|đổi mới sáng tạo của doanh nghiệp khoa học và công nghệ; tổ chức khoa học và
+48|328.7|công nghệ; trung tâm . nghiên cứu và phát triển; trung tâm đổi mới sáng tạo cấp
+48|344.9|quốc gia, trung tâm hỗ trợ khởi nghiệp sáng tạo cập quốc gia, trung tâm đổi mới
+48|361.8|sáng tạo cấp tỉnh, trung tâm hỗ trợ khởi nghiệp sáng tạo cấp tỉnh.”
+48|383.4|5. Sửa đổi, bổ sung một số điều của Luật Báo chí số 103/2016/QH13 đã
+48|400.0|được sửa đổi, bỗ sung một số điều theo Luật số 35/2018/QH14 như sau:
+48|422.6|a) Sửa đôi, bỗ sung khoản 2 Điều 14 như sau:
+48|447.8|“2. Cơ sở giáo dục đại học theo quy định của Luật Giáo dục đại học; tổ
+48|462.2|chức nghiên cứu khoa học, tô chức nghiên cứu khoa học và phát triển công nghệ
+48|478.4|được tô chức dưới hình thức viện hàn lâm, viện theo quy định của Luật Khoa học,
+48|495.0|công nghệ và đổi mới sáng tạo; bệnh viện cấp tỉnh hoặc tương đương trở lên được
+48|514.1|thành lập cơ quan tạp chí khoa học.
+48|534.6|Cơ quan tạp chí khoa học được xuất bản nhiều tạp chí khoa học.”;
+48|556.6|b) Sửa đổi, bổ sung khoản 1 Điều 21 như sau:
+48|582.1|#1, Cơ quan báo chí hoạt động theo loại hình đơn vị sự nghiệp có thu.
+48|604.8|Cơ quan tạp chí khoa học hoạt động phù hợp với loại hình của cơ quan chủ
+48|619.9|quản.”; ,
+48|641.2|c) Sửa đối, bố sung điểm c khoản 2 Điều 23 như sau:
+48|664.6|“c) Có thẻ nhà báo còn hiệu lực. Người đứng đầu cơ quan báo chí thuộc tô
+48|682.9|chức tôn giáo, cơ quan tạp chí khoa học không áp dụng tiêu chuẩn này;”;
+48|702.7|d) Sửa đổi, bố sung điểm c khoản 1 Điều 27 như sau:
+48|725.0|“e) Đối với trường hợp cấp thẻ lần đầu, phải có thời gian công tác liên tục
+48|742.0|tại cơ quan báo chí đề nghị cấp thẻ từ 02 năm trở lên tính đến thời điểm xét cấp
+48|758.5|thẻ, trừ tông biên tập của cơ quan tạp chí khoa học và trường hợp khác theo quy
+48|778.3|định của pháp luật;”.
+49|55.1|6. Sửa đổi, bổ sung điểm b khoản 2 Điều 83a của Luật Xây dựng số
+49|73.1|50/2014/QH13 đã được sửa đỗi, bổ sung một số điều theo Luật số 03/2016/QH14,
+49|90.7|Luật số 35/2018/QH14, Luật số 40/2019/QH14, Luật số 62/2020/QH14, Luật sô
+49|108.0|45/2024/QH15, Luật số 47/2024/QHI5, Luật sế 55/2024/QH15, Luật
+49|127.1|số 61/2024/QH15 và Luật số 84/2025/QH15 như sau:
+49|148.0|“b) Sự phủ hợp của thiết kế xây dựng với thiết kế cơ sở đã được cơ quan
+49|164.9|chuyên môn về xây dựng thâm định, trừ trường hợp thiết kế xây dựng có giải pháp
+49|180.4|thiết kế, công nghệ là kết quả nghiên cứu khoa học, phát triển công nghệ và đối
+49|199.1|mới sáng tạo và phải bảo đảm không làm thay đổi về công năng sử dụng công
+49|217.8|trình và mục tiêu đầu tư của dự án;”.
+49|237.2|7. Sửa đổi, bỗ sung, bãi bỏ một số điều của Luật SỞ hữu trí tuệ số
+49|254.9|50/2005/QHI 1 đã được sửa đổi, bô sung một số điều theo Luật số 36/2009/QH12,
+49|273.2|Luật số 42/2019/QH14 và Luật số 07/2022/QH15 như sau:
+49|295.6|a) Sửa đổi, bố sung điểm b khoản 1 Điều 86 như sau:
+49|317.5|“b) Tổ chức, cá nhân đầu. tư kinh phí, phương tiện vật chất cho tác giả dưới
+49|334.1|hình thức giao việc, thuê việc, tổ chức, cá nhân được giao quản lý nguồn gen cung
+49|351.0|cấp nguồn gen, tri thức truyền thống về nguồn gen theo hợp đồng tiếp cận nguồn
+49|370.8|gen và chia sẻ lợi ích, trừ trường hợp các bên có thỏa thuận khác.”;
+49|392.0|b) Sửa đối, bỗ sung khoản 1 Điều 135 như sau:
+49|413.3|“1, Chủ sở hữu sáng chế, kiểu dáng công nghiệp, thiết kế bố trí có nghĩa vụ
+49|432.0|trả thù lao cho tác giả theo thỏa thuận; trường hợp không có thỏa thuận thì mức
+49|451.8|thù lao trả cho tác giả quy định như sau:
+49|470.5|3) Trường hợp chủ sở hữu tự mình sử dụng đối tượng này trong hoạt động
+49|487.4|sản xuất, kinh doanh, 10% lợi nhuận trước thuế thu được tương ứng với giá trị mà
+49|502.6|sáng chế, kiểu dáng công nghiệp, thiết kế bố trí đóng Đóp vào sản phẩm, dịch vụ
+49|520.2|hoặc hoạt động sản xuất, kinh doanh sử dụng sáng chế, kiểu đáng công nghiệp,
+49|540.0|thiết kế bố trí đó;
+49|559.4|b) Trường hợp chủ sở hữu chuyển giao quyền sử dụng các đối tượng này,
+49|576.4|15% tổng số tiền mà chủ sở hữu nhận được trong mỗi lần nhận tiền thanh toán từ
+49|595.1|việc chuyển giao trước khi nộp thuế theo quy định.”;
+49|617.8|c) Sửa đổi, bỗ sung khoản 3 Điều 135 như sau:
+49|638.3|“3, Trong trường hợp sáng chế, kiểu dáng công nghiệp, thiết kế bố trí có
+49|657.0|đồng tác giả, mức thù lao theo quy định tại khoản I Điều này là mức dành cho các
+49|673.2|đồng tác giả. Các đồng tác giả tự thỏa thuận việc phân chia số tiền thủ lao đo chủ
+49|696.6|sở hữu chỉ trả.”
+49|704.5|d) Sửa đồi, bể sung điểm b khoản 2 Điều 164 như sau:
+49|738.4|“b) Tổ chức, cá nhân đầu tư cho tác giả chọn tạo hoặc phát hiện và phát
+49|755.3|triển giống cây trồng dưới hình thức giao việc, thuê việc, trừ trường hợp các bên
+49|776.5|có thỏa thuận khác;”
+50|61.2|đ) Sửa đổi, bỗ sung câu mở đầu và điểm a khoản 1 Điều 191 như sau:
+50|84.2|“1. Chủ Bằng bảo hộ giống cây trồng có nghĩa vụ trả thù lao cho tác giả
+50|100.8|giống cây trồng theo thỏa thuận; trường hợp không có thỏa thuận thì mức thù lao
+50|120.2|trả cho tác giá quy định như sau:
+50|139.0|a) 10% lợi nhuận trước thuế mà chủ Bằng bảo hộ giống cây trồng thu đ được
+50|158.0|do tự mình sử ng giống cây trồng được bảo hộ để sản xuất, kinh doanh giống
+50|174.2|cây trồng đó;”
+50|197.6|e) Sửa đổi, bỗ sung khoản 3 Điều 191 như sau:
+50|220.7|“3. Trong trường hợp giống cây trồng có đồng tác giả, mức thù lao quy định
+50|237.2|tại khoản 1 Điều này là mức dành cho các đồng tác giả; các đồng tác giả tự thỏa
+50|254.5|thuận việc phân chia số tiền thù lao do chủ Bằng bảo hộ giống cây trồng chỉ trả.”;
+50|277.2|ø) Bỏ cụm từ “, Điều 86a” tại khoản 3 Điều 60, khoản 4 Điều 65 và khoản
+50|293.8|2 Điều 71;
+50|316.4|h) Bãi bỏ Điều 86a, Điều 133a, khoản 2 Điều 135, Điều 136a, khoản 6 Điều
+50|335.2|139, khoản 3 và khoản 4 Điều 164, khoản 2 Điều 191, Điều 191a, Điều 19Ib,
+50|350.3|khoản 4 Điều 194.
+50|373.3|8. Sửa đối, bỗ sung điểm e khoản 1 Điều 45 của Luật Nhà ở số 27/2023/QH15
+50|389.9|đã được sửa đổi, bổ sung một số điều theo Luật số 43/2024/QH15, Luật số
+50|406.8|47/2024/QH15, Luật số 84/2025/QH15 và Luật số 90/2025/QH15 như sau:
+50|429.5|“e) Tổng công trình sư theo quy định của pháp luật về khoa học, công nghệ
+50|446.4|và đối mới sáng tạo; nhân tài có đóng góp quan trọng cho quốc gia được cấp có
+50|463.3|thẩm quyền công nhận theo quy định khác của pháp luật có liên quan;”,
+50|486.4|9. Bãi bỏ các điều 3, 4, 5, 6, 7, 8 và 9 của Nghị quyết số 19/2025/QH15
+50|502.9|về thí điểm một số cơ chế, chính sách đặc biệt tạo đột phá phát triển khoa học,
+50|519.8|công nghệ, đôi mới sáng tạo và chuyên đối số quốc gia.
+50|542.2|Điều 72. Hiệu lực thi hành
+50|567.7|1. Luật này có hiệu lực thi hành từ ngày 01 tháng 10 năm 2025, trừ trường
+50|582.1|hợp quy định tại khoản 2 Điều này.
+50|604.4|2. Các điều 15, 61, 62, 63, 64, 65 và 66 của Luật này có hiệu lực thi hành
+50|623.9|từ ngày 01 tháng 7 năm 2025.
+50|644.4|3. Luật Khoa học và công nghệ số 29/2013/QH13 đã được sửa đổi, bổ
+50|660.6|sung một số điều theo Luật số 28/2018/QH14 và Luật số 07/2022/QH15 (sau
+50|678.2|đây gọi chung là Luật Khoa học và Công nghệ số 29/2013/QH13) hết hiệu lực
+50|694.1|kể từ ngày Luật nảy có hiệu lực thi hành, trừ trường hợp quy định tại các khoản
+50|711.0|1, 2, 3, 6, 8 và 9 Điều 73 của Luật này.
+50|733.3|Điều 73. Quy định chuyển tiếp
+50|755.6|1. Đối với đề xuất nhiệm vụ khoa học và công nghệ, đề xuất đặt hàng nhiệm
+50|775.1|vụ khoa học và công nghệ đã nộp cho cơ quan nhà nước có thâm quyên nhưng
+51|56.2|đến ngày 01 tháng 10 năm 2025 chưa được cơ quan nhà nước có thâm quyền phê
+51|71.3|duyệt giao chủ trì thực hiện nhiệm vụ thì trình tự, thủ tục xác định, tuyển chọn,
+51|90.0|giao trực tiếp, phê duyệt nhiệm vụ khoa học và công nghệ được tiếp tục thực hiện
+51|108.0|theo quy định của Luật Khoa học và công nghệ số 29/2013/QH13 và văn bản quy
+51|123.5|định chỉ tiết, hướng dẫn thi hành Luật Khoa học và công nghệ số 29/2013/QH13.
+51|148.3|2. Đối với hồ sơ đăng ký thực hiện nhiệm vụ khoa học và công nghệ được
+51|163.8|gửi tới Quỹ phát triển khoa học và công nghệ quốc gia trước ngày 01 tháng 10
+51|181.1|năm 2025 thì qúy trình, thủ tục đánh giá để tài trợ thực hiện nhiệm vụ khoa học
+51|198.0|và công nghệ được tiếp tục thực hiện theo quy định của Luật Khoa học và công
+51|213.1|nghệ số 29/2013/QH13 và văn bản quy định chỉ tiết, hướng dẫn thi hành Luật
+51|232.2|Khoa học và công nghệ số.29/2013/QH] 3,
+51|249.8|3. Đối với nhiệm vụ khoa học và công nghệ đã được cơ quan có thầm quyền
+51|270.4|phê duyệt giao chủ trì thực hiện nhiệm vụ trước ngày 01 tháng 10 năm 2025 thì
+51|284.0|tiếp tục thực hiện theo quy định của Luật Khoa học và công nghệ số
+51|300.6|29/2013/QH13, Nghị quyết số 193/2025/QH15 và văn bản quy định chỉ tiết và
+51|319.7|hướng dẫn thi hành có hiệu lực tại thời điểm phê duyệt nhiệm vụ.
+51|342.7|4. Đếi với nhiệm vụ khoa học và công nghệ sử dụng ngân sách nhà nước
+51|359.6|đã được cơ quan có thầm quyền phê duyệt giao chủ trì thực hiện trước ngày 0Ì
+51|373.7|tháng 10 năm 2025 mà chưa được cấp có thẩm quyền ban hành quyết định xử lý
+51|390.6|tài sản trang bị thực hiện nhiệm vụ khoa học và công nghệ và kết quả của nhiệm
+51|407.5|vụ khoa học và công nghệ theo quy định của pháp luật về quản lý, sử dụng tài sản
+51|425.5|công thì việc xử lý tài sản trang bị thực hiện nhiệm vụ khoa học và công nghệ và
+51|442.4|kết quả của nhiệm vụ khoa học và công nghệ thực hiện theo quy định tại Luật này.
+51|462.6|5. Chính phủ quy định chuyến tiếp về hoạt động của Quỹ đổi mới công
+51|483.5|nghệ quốc gia.
+51|504.4|6. Đếi với hề sơ đề nghị chứng nhận doanh nghiệp khoa học và công nghệ
+51|519.8|đã được gửi đến cơ quan nhà nước có thẩm quyền trước ngày 01 tháng 10 năm
+51|537.1|2025 thì trình tự, thủ tục cấp Giấy chứng nhận doanh nghiệp khoa học và công
+51|550.8|nghệ được tiếp tục thực hiện theo quy định của Luật Khoa học và công nghệ số
+51|569.2|29/2013/QH13 và văn bản quy định chỉ tiết và hướng dẫn thi hành Luật Khoa học
+51|587.9|và công nghệ số 29/2013/QH13.
+51|606.6|7. Quy định về phân chia lợi nhuận từ thương mại hóa kết quả nghiên cứu
+51|623.9|theo quy định tại Điều 28 của Luật này được áp dụng đối với lợi nhuận chưa được
+51|639.0|phân chia từ việc thương mại hóa sáng chế, kiểu dáng công nghiệp, thiết kế bố trí,
+51|657.0|giống cây trồng là kết quả nghiên cứu khoa học và phát triển công nghệ của các
+51|674.3|nhiệm vụ được giao từ ngày 01 tháng 01 năm 2023 đến trước ngày 01 tháng 10
+51|689.4|năm 2025 được cơ quan quản lý nhà nước có thấm quyền về sở hữu trí tuệ cấp
+51|711.0|văn bằng bảo hộ.
+51|731.5|8. Giấy chứng nhận đăng ký hoạt động khoa học và công nghệ đã được cơ
+51|745.9|quan có thâm quyền cấp trước ngày Luật này có hiệu lực thi hành thì vẫn còn hiệu
+51|762.5|lực. Trường hợp đề nghị thay đổi, bổ sung thông tin hoặc cấp lại Giấy chứng nhận
+51|781.9|đăng ký hoạt động khoa học và công nghệ thì thực hiện theo quy định của Luật này.
+52|31.0|52 Tự
+52|64.4|9. Văn phòng đại diện, chi nhánh của tổ chức khoa học và công nghệ nước
+52|80.3|ngoài tại Việt Nam đã được cấp Giấy phép thành lập văn phòng đại điện, chỉ nhánh
+52|96.1|tại Việt Nam thì tiếp tục được hoạt động đến khi Giấy phép thành lập văn phòng ˆ
+52|112.7|đại diện, chỉ nhánh hết hiệu lực.
+52|141.1|Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV,
+52|158.0|Kỹ họp thứ 9 thông qua ngày 27 tháng 6 năm 2025.
+52|171.0|D1, ÊN
+52|279.4|"Trân Thanh Mẫn

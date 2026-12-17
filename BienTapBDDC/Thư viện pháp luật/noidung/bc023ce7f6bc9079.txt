@@ -1,0 +1,625 @@
+1|4.7|Người ký: CÔNG THÔNG TIN ĐIỆN TỬ CHÍNH PHỦ
+1|13.7|Email: thongtinchinhphu(ochinhphu.vn
+1|20.9|Cơ quan: VĂN PHÒNG CHÍNH PHÙ.
+1|24.8|*
+1|28.4|CHINHPHU. V NThời gian ký: 12.01.2026 16:08:42 +07:00
+1|30.6|len ban gái đảng Cắng ¿ao
+1|67.0|QUỐC HỘI CỌNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|87.5|Độc lập - Tự do - Hạnh phúc
+1|101.2|Luật số: 147/2025/QH15
+1|144.0|LUẬT
+1|164.5|SỬA ĐÔI, BỎ SUNG MỘT SÓ ĐIÊU -
+1|181.8|CỦA LUẬT ĐỊA CHÁT VÀ KHOÁNG SẢN
+1|217.4|Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được sửa
+1|234.7|đổi, bỗ sung một số điều theo Nghị quyết số 203/2025/QH15,
+1|259.6|Quốc hội ban hành Luật sửa đổi, bồ Sung một số điễu của Luật Địa chất và
+1|277.6|khoáng sản số 54/2024/QH15.
+1|312.1|Điều 1. Sửa đổi, bỗ sung một số điều của Luật Địa chất và khoáng sản
+1|334.8|1. Sửa đôi, bỗ sung khoản 23 Điều 2 như sau:
+1|360.7|“23. Khai thác khoáng sản là hoạt động nhằm đưa khoáng sản ra khỏi nơi
+1|376.6|thành tạo tự nhiên, bao gồm: xây dựng cơ bản mỏ, khai đào, bơm hút, lọc tách,
+1|394.9|phân loại và các hoạt động khác có liên quan theo dự án đầu tư khai thác khoáng
+1|412.2|sản hoặc phương án khai thác khoáng sản. Sản phẩm của hoạt động khai thác
+1|429.1|khoáng sản là khoáng sản nguyên khai.”.
+1|450.0|2. Sửa đổi, bỗ sung một số khoản của Điều 3 như sau:
+1|472.3|a) Sửa đối, bỗ sung khoản 7 như sau:
+1|494.6|“7. Nhà nước khuyến khích hợp tác và hỗ trợ quốc tế cho công tác quản lý
+1|509.4|nhà nước, đảo tạo nguồn nhân lực về địa chất, khoáng sản; chia sẻ, sử dụng dữ
+1|526.3|liệu địa chất, khoáng sản; đầu tư thăm dò khoáng sản và khai thác khoáng sản;
+1|541.8|khuyến khích tổ chức, cá nhân đầu tư nghiên cứu, chuyển giao, ứng dụng khoa
+1|558.7|học, công nghệ tiên tiến trong quản lý, bảo vệ, thăm dò, khai thác, thu hồi khoáng
+1|574.9|sản. Nhà nước cho phép tổ chức, cá nhân lấy mẫu khoáng sản để nghiên cứu thử
+1|590.8|nghiệm công nghệ chế biến khoáng sản theo quy định của Chính phủ.”;
+1|612.0|b) Bồ sung khoản 9 vào sau khoản § như sau:
+1|635.0|“9. Hoạt động điều tra, đánh giá, thăm dò, khai thác đất hiểm được thực
+1|652.7|hiện theo quy định đôi với khoáng sản nhóm I và quy định tại Chương V]la của
+1|669.2|Luật này.”.
+1|689.4|3. Sửa đổi, bỗ sung một số khoản, điểm của Điều 4 như sau:
+1|711.4|a) Sửa đổi, bổ sung điểm a và điểm b khoản 2 như sau:
+1|734.4|a) Phù hợp với chiến lược, quy hoạch, kế hoạch có liên quan đến hoạt động
+1|752.4|khoáng sản, trừ trường hợp khai thác khoáng sản đi kèm và các trường hợp quy
+1|768.6|định tại các điêm đ, đI và đ2 khoản này, khoản la Điêu 55, điểm c khoản 2 Điều
+2|62.3|67, điểm c khoản 2 Điều 73, điểm b khoản 1 Điều 108 của Luật này; bảo đảm các
+2|78.5|yêu cầu về bảo vệ môi trường, cảnh quan thiên nhiên, di tích lịch sử - văn hóa,
+2|95.0|danh lam thắng cảnh và các tài nguyên thiên nhiên khác; bảo đảm quốc phòng, an
+2|113.0|ninh, trật tự, an toàn xã hội và phòng, chống thiên tai;
+2|136.1|b) Được người có thâm quyền cấp giấy phép hoặc chấp thuận bằng văn bản
+2|154.4|theo quy định của Luật này, trừ trường hợp quy định tại điểm đi khoản này;”;
+2|175.3|b) Sửa đôi, bố sung điểm đ khoản 2 như sau:
+2|198.0|“đ) Ưu tiên tổ chức, cá nhân đang khai thác khoáng sản hợp pháp được
+2|213.5|thăm dò xuống sâu, mở rộng mà không phải đấu giá quyền khai thác khoáng sản
+2|229.0|đề đánh giá đầy đủ, khống chế hết thân khoáng sản đối với loại khoáng sản đã
+2|245.2|được cấp giấy phép khai thác và không phải căn cứ vào quy hoạch khoáng sản
+2|262.8|hoặc phương án quản lý về địa chất, khoáng sản. Cơ quan quản lý quy hoạch
+2|279.4|khoáng sản, phương án quản lý về địa chất, khoáng sản có trách nhiệm cập nhật
+2|294.8|thông tin, dữ liệu về khu vực thăm đò xuống sâu, mở rộng vào trong quy hoạch
+2|312.1|khoáng sản, phương án quản lý về địa chất, khoáng sản tại kỳ điều chỉnh quy
+2|325.1|hoạch gần nhất;”;
+2|348.8|c) Bổ sung điểm đi và điểm đ2 vào sau điểm đ khoản 2 như sau:
+2|372.2|“đ1) Việc khai thác, thu hồi, sử dụng khoáng sản nhóm III, khoáng sản
+2|387.4|nhóm IV để ứng phó với tình trạng khẩn cấp hoặc tình huống khẩn cấp theo quy
+2|404.3|định của pháp luật về tình trạng khẩn cấp, pháp luật về phòng, chống thiên tai,
+2|420.1|pháp luật về phòng bệnh không phải thực hiện thủ tục cấp giấy phép thăm dò
+2|437.4|khoáng sản, thủ tục công nhận kết quả thăm dò khoáng sản, thủ tục cấp giấy phép
+2|453.2|khai thác khoáng sản, thủ tục cấp giấy xác nhận đăng ký thu hồi khoáng sản;
+2|475.6|đ2) Trường hợp gia hạn, cấp lại, điều chỉnh giấy phép thăm dò khoáng sản,
+2|492.5|giây phép khai thác khoáng sản thì thời hạn của giấy phép không phụ thuộc vào
+2|508.7|thời kỳ của quy hoạch khoáng sản, quy hoạch tỉnh đã được phê duyệt;”;
+2|529.2|d) Sửa đổi, bổ sung khoản 3 như sau:
+2|551.9|“3. Chính phủ quy định điều kiện, tiêu chí xác định khu vực thăm dò xuống
+2|567.4|sâu, mở rộng quy định tại điểm đ khoản 2 Điều này; quy định chỉ tiết điểm đi
+2|582.1|khoản 2 Điều này: quy định việc áp dụng các nguyên tắc điều tra cơ bản địa chất,
+2|597.6|điều tra địa chất về khoáng sản và hoạt động khoáng sản quy định tại khoản 1 và
+2|614.5|khoản 2 Điều này đối với đất hiếm.”.
+2|637.2|4. Sửa đổi, bỗ sung điểm a và điểm b khoản 1 Điều 6 như sau:
+2|660.6|a) Khoáng sản nhóm 1 bao gồm: khoáng sản kim loại; khoáng sản năng
+2|677.2|lượng; đá quý, đá bán quý; khoáng chất công nghiệp không thuộc khoáng sản
+2|693.4|nhóm II quy định tại điểm b khoản này;
+2|715.3|b) Khoáng sản nhóm II bao gồm: khoáng sản làm vật liệu trong ngành công
+2|731.5|nghiệp xây dựng phục vụ sản xuất xi măng, gạch ấp lát, sứ vệ sinh, kính xây dựng,
+2|745.9|đá ốp lát, đá mỹ nghệ, vôi công nghiệp, vật liệu chịu lửa; khoáng chất công nghiệp
+2|762.5|có thê sử dụng làm vật liệu xây dựng theo quy định của Chính phủ;”.
+3|63.0|5. Sửa đối, bô sung điểm c khoản 2 Điều 20 như sau:
+3|87.5|“c) Bộ trưởng Bộ Nông nghiệp và Môi trường phê duyệt danh mục đề án
+3|100.8|điều tra địa chất về khoáng sân khuyên khích tổ chức, cá nhân tham gia điều tra;”
+3|123.5|6. Sửa đôi, bỗ sung khoản 3 và khoản 4 Điều 26 như sau:
+3|145.8|“4. Trường hợp cần thăm dò, khai thác khoáng sản ở khu vực cấm hoạt
+3|162.4|động khoáng sản, khu vực tạm thời cắm hoạt động khoáng sản, người có thẩm
+3|177.8|quyền cấp giấy phép quy định tại Điều 108 của Luật này chủ trì, lấy ý kiến các
+3|195.5|Bộ, cơ quan ngang Bộ có liên quan trước khi xem xét, chấp thuận.
+3|216.4|4. Chủ tịch Ủy ban nhân dân cấp tỉnh tổ chức khoanh định, phê duyệt, điều
+3|234.7|chỉnh khu vực cầm hoạt động khoáng sản, khu vực tạm thời câm hoạt động
+3|250.6|khoáng sản."
+3|259.6|7. Sửa đi, bỗ sung khoản 1 Điều 27 như sau:
+3|295.2|1, Khu vực có khoáng sản phân tán, nhỏ lẻ là khu vực có khoáng sản nhóm ]
+3|311.0|và chỉ phù hợp với hình thức khai thác quy mô nhỏ được xác định trên cơ sở sau đây:
+3|330.5|a) Kết quả đánh giá tiềm năng khoáng sản trong giai đoạn điều tra địa chất
+3|346.3|về khoáng sản;
+3|368.6|b) Kết quả thăm dò khoáng sản được cơ quan nhà nước có thâm quyền
+3|387.7|công nhận;
+3|407.2|c) Phần trữ lượng khoáng sản còn lại của mỏ đã có quyết định đóng cửa mỏ
+3|425.9|khoáng sản nhưng quy mô tải nguyên, trữ lượng khoáng sản chỉ phù hợp với quy
+3|442.1|mô phân tán, nhỏ lẻ.”.
+3|461.5|8. Sửa đối, bỗ sung khoản 1 Điều 29 như sau:
+3|484.9|#1. Bộ trưởng Bộ Nông nghiệp và Môi trường tô chức khoanh định, nhề
+3|501.1|duyệt khu vực dự trữ khoáng sản quốc gia quy định tại Điều 28 của Luật này.”
+3|521.6|9. Sửa đôi, bỗ sung khoản 2 Điều 31 như sau:
+3|545.0|“2. Bộ trưởng Bộ Nông nghiệp và Môi trường quyết định thời gian dự trữ
+3|560.5|khoáng sản, gia hạn thời gian dự trữ khoáng sản cho từng khu vực dự trữ khoáng
+3|577.8|sản quốc gia.”.
+3|595.8|10. Sửa đổi, bổ sung một số khoản, điểm của Điều 33 như sau:
+3|619.6|a) Sửa đôi, bổ sung điểm b khoản 1 như sau:
+3|643.0|b) Dự án xây dựng công trình hạ ¡ tằng kỹ thuật phục vụ lợi ích quốc gia,
+3|659.2|công cộng theo quy định của pháp luật về đất đai có thời hạn sử dụng đất ôn định
+3|676.4|lâu dài hoặc có thời gian hoạt động dài hơn thời gian dự trữ khoáng sản còn lại và
+3|692.6|được Bộ trưởng Bộ Nông nghiệp và Môi trường cho phép thực hiện tại khu vực
+3|708.8|dự trữ khoáng sản quốc g1a;”;
+3|718.6|,
+3|729.4|b) Sửa đổi, bổ sung khoản 7 như sau:
+3|751.7|“7, Chủ tịch Ủy ban nhân dân cấp tỉnh nơi có dự án đầu tư quy định tại
+3|767.5|khoản 2 Điều này xem xét cấp giấy xác nhận đăng ký thu hồi khoáng sản. Đối với
+4|63.4|khoáng sản thuộc thâm quyền cấp giấy phép của Bộ trưởng Bộ Nông nghiệp và
+4|79.9|Môi trường, Chủ tịch Ủy ban nhân dân cấp tỉnh xem xét cấp giấy xác nhận đăng
+4|95.8|ký thu hồi A DỆ sản sau khi được Bộ Nông nghiệp và Môi trường chấp thuận
+4|111.2|bằng văn bản.”
+4|133.9|11. Sửa đổi, bố sung Điều 34 như sau:
+4|155.9|“Điều 34. Bồi thường thiệt hại khi dự án đầu tư bị chấm dứt hoạt động
+4|172.8|tại khu vực đự trữ khoáng sản quốc gia
+4|195.8|1. Trường hợp Bộ trưởng Bộ Nông nghiệp và Môi trường quyết định giảm
+4|212.8|điện tích khu vực dự trữ khoáng sản quôc gia, giảm thời gian dự trữ khoáng sản
+4|225.7|quốc gia để phục vụ cho mục đích quôc phòng, an ninh hoặc dự án trọng điểm,
+4|242.6|quan trọng quốc gia dẫn đến phải thu hồi một phần hoặc toàn bộ đất dự án đầu tư
+4|258.1|thì chủ đầu tư dự án tại khu vực dự trữ khoáng sản quốc gia được bồi thường, hỗ
+4|275.0|trợ theo quy định của pháp luật về đất đai.
+4|296.3|2. Nhà nước không chịu trách nhiệm bồi thường thiệt hại cho chủ đầu tư dự
+4|313.6|án tại khu vực dự trữ khoáng sản quốc gia khi đã hết thời gian dự trữ khoáng sản
+4|328.7|theo quyết định của Bộ trưởng Bộ Nông nghiệp và Môi trường.”.
+4|351.0|12. Sửa đỗi, bỗ sung điểm d khoản 1 Điều 41 như sau:
+4|374.0|d) Không quá 200 kilômét vuông (km?) đối với khoáng sản ở vùng biển,
+4|390.2|trừ khoáng sản nhóm III. Trường hợp đặc biệt cần diện tích lớn hơn, Bộ trưởng
+4|406.1|Bộ Nông nghiệp và Môi trường quyết định;”.
+4|427.0|13. Sửa đổi, bổ sung, bãi bỏ một số điểm của khoản 1 Điều 43 như sau:
+4|448.9|a) Sửa đôi, bỗ sung điểm b và điểm c như sau:
+4|470.9|“b) Giấy phép thăm dò khoáng sản do Bộ trưởng Bộ Nông nghiệp và Môi
+4|489.6|trường cấp ở khu vực bảo đảm phù hợp với quy hoạch khoáng sản nhóm I, trừ
+4|503.6|trường hợp quy định tại điểm đ và điểm đ2 khoản 2 Điều 4, điểm b khoản 1 Điều
+4|522.0|108 của Luật này;
+4|540.7|c) Giấy phép thăm dò khoáng sản do Chủ tịch Ủy ban nhân dân cấp tỉnh cấp
+4|559.4|ở khu vực phù hợp với quy hoạch khoáng sản nhóm II hoặc quy hoạch tỉnh, trừ
+4|573.1|trường hợp quy định tại điềm đ và điểm đ2 khoản 2 Điều 4, khoản 1a Điều 55 của
+4|591.5|Luật này;”;
+4|611.3|b) Bãi bỏ điểm h.
+4|633.2|14. Sửa đôi, bỗ sung khoản 1 Điều 48 như sau:
+4|655.2|“1, Tổ chức, cá nhân thăm đò khoáng sản được ưu tiên nộp hỗ sơ đề nghị cấp
+4|671.0|giấy phép khai thác khoáng sản đối với tài ¡ nguyên, trữ lượng khoáng sản đã được
+4|688.7|cơ quan nhà nước hoặc người có thẩm quyền công nhận trong thời hạn như sau:
+4|710.3|a) 36 tháng kể từ ngày được công nhận kết quả thăm dò đối với khoáng sản
+4|729.0|nhóm Ï, nhóm II;
+4|748.8|b) 18 tháng kể từ ngày được công nhận kết quả thăm dò đối với khoáng sản
+4|767.2|nhóm IIL.”.
+5|63.4|15. Sửa đổi, bố sung khoản 1 và khoản 2 Điều 49 như sau:
+5|86.0|“1. Nhà nước sử dụng vốn ngân sách để tổ chức thực hiện thăm dò khoáng
+5|100.8|sản đối với một. số khu vực có khoáng sản chiến lược, quan trọng và khoáng sản
+5|117.7|có giá trị kinh tế cao, nhu cầu sử dụng lớn.
+5|141.8|2. Bộ trưởng Bộ Nông nghiệp và Môi trường quyết định danh mục các khu
+5|157.3|vực thăm dò Tờ sản quy định tại khoản 1 Điều này thuộc thẩm quyền cấp giấy
+5|174.2|phép của mình.”
+5|194.0|16. Bồ sung khoản 1a vào sau khoản 1 Điều 53 như sau:
+5|216.4|“1a. Nhà thầu thi công, nhà đầu tư, chủ đầu tư thực hiện các công trình, đự án
+5|232.6|quy định tại các điểm a, b, c, đ và đ khoản la Điều 55 của Luật này.”.
+5|254.5|17. Sửa đôi, bễ sung một số khoản, điểm của Điều 55 như sau:
+5|276.5|a) Sửa đôi, bỗ sung điểm b và điểm c khoản 1 như sau:
+5|298.4|“) Giấy phép khai thác khoáng sản do Bộ trưởng Bộ Nông nghiệp và Môi
+5|317.2|trường câp ở khu vực phù hợp với quy hoạch khoáng sản nhóm I, trừ các trường hợp
+5|331.2|không phải phù hợp với chiến lược, quy hoạch, kế hoạch quy định tại điểm a khoản
+5|346.7|2 Điều 4 của Luật này;
+5|369.0|c) Giấy phép khai thác khoáng sản do Chủ tịch Ủy ban nhân dân cấp tỉnh
+5|383.4|cấp ở khu vực phù hợp với quy hoạch khoáng sản nhóm II hoặc quy hoạch tỉnh, trừ
+5|401.8|các trường hợp không phải phù hợp với chiến lược, quy hoạch, kế hoạch quy định
+5|416.5|tại điểm a khoản 2 Điều 4 của Luật này;”;
+5|438.8|b) Bỗ sung các khoản 1a, 1b và Ic vào sau khoản 1 như sau:
+5|460.8|“1a. Việc cấp giấy phép khai thác khoáng sản nhóm III làm vật liệu xây
+5|476.6|dựng cho các tổ chức, cá nhân quy định tại khoản 1 và khoản 2 Điều 53 của Luật
+5|492.5|này để cung cấp vật liệu cho công trình, dự án sau đây không phải căn cứ phương
+5|509.0|án quản lý về địa chất, khoáng sản quy định tại khoản 2 Điều 12 của Luật này:
+5|531.0|a) Dự án đầu tư công theo quy định của pháp luật về đầu tư công;
+5|553.7|b) Dự án đầu tư thực hiện theo phương thức đối tác công tư theo quy định
+5|570.6|của pháp luật về đầu tư theo phương thức đối tác công tư;
+5|594.0|c) Công trình, dự án trọng điểm, quan trọng quốc gia;
+5|617.4|d) Công trình, dự án phát triển kinh tế - xã hội thuộc thâm quyển chấp thuận
+5|633.2|hoặc quyết định chủ trương đầu tư của chính quyền địa phương hoặc người có thâm
+5|650.2|quyền theo quy định của pháp luật về đầu tư, đầu tư công, đầu tư theo phương thức
+5|667.4|đối tác công tư và được Chủ tịch Ủy ban nhân dân cấp tỉnh xem xét, quyết định cho
+5|686.2|phép không phải căn cứ phương án quản lý về địa chất, khoáng sản;
+5|707.0|đ) Dự án, công trình xây dựng khẩn cấp, cấp bách theo quy định của pháp
+5|723.6|luật về xây dựng; dự án, công trình phòng, chồng thiên tai theo quy định của pháp
+5|739.8|luật về phòng, chống thiên tai.
+6|65.5|1b. Trường hợp khai thác khoáng sản nhóm III làm vật liệu xây dựng phục vụ
+6|80.6|công trình, dự án quy định tại các điểm a, b, c, d và đ khoản la Điều này, giấy
+6|96.8|phép khai thác khoáng sản được cấp trực tiếp cho tổ chức, cá nhân quy định tại
+6|112.0|khoản la Điều 53 của Luật này. Trường hợp nhà thầu thi công, nhà đầu tư, chủ đầu
+6|128.2|tư không đề nghị cấp giấy phép thì giây phép khai thác được cấp cho tổ chức, cá
+6|145.1|nhân khác đáp ứng điều kiện quy định tại khoản 1 Điều 53 của Luật này và khoáng
+6|161.6|sản khai thác được chỉ để cung cấp vật liệu phục vụ cho các công trình, dự án quy
+6|177.1|định tại các điểm a, b, c, d và đ khoản 1a Điều này.
+6|199.4|lc. Việc cấp giấy phép khai thác khoáng sản nhóm HII làm vật liệu xây dựng
+6|215.3|để cung cấp. vật liệu cho công trình, dự án quy định tại các điểm a, b, c, d và đ
+6|231.8|khoản 1a Điều này được thực hiện như sau:
+6|256.7|a) Không phải thực hiện thủ tục trình cơ quan nhà nước hoặc người có thâm
+6|270.4|quyên chấp thuận hoặc quyết định chủ trương đầu tư theo quy định của pháp luật
+6|286.6|về đầu tư, đầu tư công, đầu tư theo phương thức đối tác công tư;
+6|308.9|b) Không phải thực hiện thủ tục thâm định và phê duyệt kết quả thâm định
+6|327.6|báo cáo đánh giá tác động môi trường, cấp giấy phép môi trường, đăng ký môi
+6|343.8|trường. Hồ sơ dự án đầu tư khai thác khoáng sản phải có nội dung về kỹ thuật an
+6|362.2|toàn, bảo vệ môi trường, ký quỹ cải tạo, phục hồi môi trường trong khai thác
+6|380.5|khoáng sản.”.
+6|400.7|18. Sửa đổi, bổ sung một số khoản, điểm của Điều 56 như sau:
+6|422.6|a) Sửa đỗi, bỗ sung điểm b khoản 4 như sau:
+6|446.4|“b) Trường hợp thời hạn khai thác khoáng sản đã hết hoặc đã được gia hạn
+6|461.5|nhưng giầy phép đã hết hiệu lực mà khu vực được phép khai thác còn trữ lượng,
+6|479.2|việc cập lại giây phép khai thác khoáng sản được thực hiện theo đề nghị của tổ
+6|493.9|chức, cá nhân đã được cấp giấy phép khai thác khoáng sản, trừ trường hợp quy
+6|509.8|định tại khoản 3 Điều 87 của Luật này.”;
+6|520.2|b) Bỗ sung khoản 6 vào sau khoản 5 như sau:
+6|554.8|“6. Chính phủ quy định chỉ tiết khoản 4 Điều này.”.
+6|576.4|19. Sửa đổi, bổ sung một số khoản của Điều 57 như sau:
+6|598.0|3) Bố sung khoản 1a vào sau khoản I như sau:
+6|620.6|“la. Việc gia hạn (nếu còn trữ lượng theo giấy phép) hoặc điều chỉnh nâng
+6|636.1|công suất khai thác (không tăng trữ lượng đã cấp phép) đối với giấy phép khai
+6|653.4|thác khoáng sản nhóm TH làm vật liệu xây dựng còn hiệu lực để cung cấp vật liệu
+6|670.3|cho các công trình, dự án quy định tại các điểm a, b, c, d và đ khoản 1a Điều 55
+6|687.6|của Luật này không phải thực hiện thủ tục trình cơ quan nhà nước hoặc người có
+6|700.6|thâm quyền chấp thuận hoặc quyết định điều chỉnh chủ trương đầu tư, thủ tục
+6|716.8|thâm định và phê duyệt kết quả thâm định báo cáo đánh giá tác động môi trường,
+6|733.7|thủ tục cấp giấy phép môi trường, đăng ký môi trường. Tổ chức, cá nhân được
+6|749.5|cấp giấy phép khai thác khoáng sản có trách nhiệm lập dự án điều chỉnh nâng
+7|45.7|?
+7|64.1|công suất và phải bảo đảm các yêu cầu về kỹ thuật an toàn, bảo vệ môi trường, ký
+7|80.6|quỹ cải tạo, phục hồi môi trường trong khai thác khoáng sản.”;
+7|102.6|b) Sửa đổi, bổ sung khoản 2 như sau:
+7|126.0|“2. Chính phủ quy định chỉ tiết khoản Ï và khoản la Điều nảy; quy định
+7|141.8|các trường hợp gia hạn, cấp lại, điều chỉnh, trả lại giấy phép khai thác khoáng sản;
+7|155.5|quy định cơ quan thấm định; quy định hồ sơ, trình tự, thủ tục cấp, gia hạn, cấp lại,
+7|172.4|điều chỉnh, trả lại giấy phép khai thác khoáng sản.”
+7|195.1|20. Bỏ sung điểm đ vào sau điểm d khoản 2 Điều 67 như sau:
+7|220.7|“đ) Không phải thực hiện hoạt động thăm dò khoáng sản ở khu vực khai
+7|237.2|thác tận thu khoáng sản.”.
+7|257.4|21. Sửa đổi, bỗ sung khoản 2 Điều 72 như sau:
+7|279.0|“2, Tổ chức được cơ quan nhà nước hoặc người có thầm quyền chấp thuận, lựa
+7|295.2|chọn là nhà thầu thi công, nhà đầu tư, chủ đầu tư thực hiện các công trình, dự án
+7|311.4|quy định tại các điểm a, b, c, d và đ khoản 1a Điều 55 của Luật này. Trường hợp
+7|326.9|nhà thầu thi công, nhà đầu tư, chủ đầu tư không đề nghị cấp giấy phép thì giây
+7|343.8|phép khai thác được cấp cho tô chức, cá nhân đáp ứng điều kiện quy định tại khoản I
+7|358.9|Điều 53 của Luật này và khoáng sản khai thác được chỉ để cung cấp vật liệu phục
+7|376.9|vụ cho các công trình, dự án quy định tại các điểm a, b, c, đ và đ khoản la Điều
+7|394.2|35 của Luật này.”
+7|402.8|22. Sửa đỗi, bỗ sung một số khoản, điểm của Điều 73 như sau:
+7|435.6|a) Sửa đổi, bỗ sung điểm d khoản 2 như sau:
+7|459.0|“d) Việc khai thác khoáng sản nhóm IV để phục vụ cho các dự án, công
+7|473.8|trình quy định tại các điểm a, b, c, d và đ khoản 1a Điều 55 của Luật này không
+7|491.4|phải thực hiện thủ tục trình cơ quan nhà nước hoặc người có thâm quyên. chấp
+7|505.4|thuận hoặc quyết định chủ trương đầu tư theo quy định của pháp luật về đầu tư,
+7|520.9|đầu tư công, đầu tư theo phương thức đối tác công tư; không phải thực hiện thủ
+7|537.1|tục thẩm định và ,phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi
+7|553.7|trường, thủ tục cấp giấy phép môi trường, đăng ký môi trường nhưng phải lập
+7|570.2|phương á án khai thác khoáng sản nhóm IV, trình người có thẩm quyền để xem xét,
+7|587.5|cấp giây phép khai thác khoáng sản theo quy định của Luật này. Phương án khai
+7|601.9|thác khoáng sản nhóm IV phải thể hiện các nội dung về kỹ thuật an toàn, bảo vệ
+7|618.5|môi trường, ký quỹ cải tạo, phục hồi môi trường trong khai thác khoáng sản.”;
+7|639.4|b) Bồ sung khoản 2a vào sau khoản 2 như sau:
+7|661.7|“2a. Tô chức, cá nhân thăm dò khoáng sản nhóm IV, khảo sát, đánh giá
+7|678.2|thông tin chung về khoáng sản nhóm IV thực biện quyền ưu tiên nộp hồ sơ đề
+7|693.7|nghị cấp giấy phép khai thác khoáng sản nhóm IV như sau:
+7|716.8|a) 18 tháng kế từ ngày được công nhận kết quả thăm dò khoáng sản (đối
+7|734.4|với khu vực đã được thăm dò) hoặc xác nhận kết quả khảo sát, đánh giá thông tin
+7|748.8|chung về khoáng sản dự kiến khai thác (đối với khu vực chưa được thăm đò), trừ
+7|766.1|trường hợp quy định tại điểm b và điểm c khoản này;
+8|46.1|§
+8|65.9|b) 45 ngày kế từ ngày hết thời hạn khảo sát, đánh giá thông tin chung về
+8|82.4|khoáng sản dự kiến khai thác đối với trường hợp khai thác khoáng sản nhóm IV
+8|98.3|để cung cấp cho các công trình, dự án quy định tại các điểm a, b, c, d và đ khoản
+8|114.5|la Điều 55 của Luật này;
+8|136.8|c) Hết thời hạn quy định tại điểm a và điểm b khoản này, tổ chức, cá nhân
+8|153.0|không gửi đủ hồ sơ đề nghị cấp giấy phép khai thác khoáng sản nhóm IV thì mất
+8|169.2|quyên ưu tiên đề nghị cấp giấy phép khai thác khoáng sản nhóm IV, trừ trường
+8|185.0|hợp bất khả kháng hoặc khi có sự thay đôi về chính sách của Nhà nước dẫn đến
+8|201.2|không thể thực hiện. Trường hợp người có thấm quyền cấp giấy phép khai thác
+8|217.8|khoáng sản nhóm IV cho tô chức, cá nhân khác theo quy định của Luật này thì tổ
+8|233.6|chức, cá nhân được cấp giấy phép khai thác khoáng sản nhóm IV phải hoàn trả
+8|249.8|chỉ phí thăm dò khoáng sản cho tổ chức, cá nhân thăm dò khoáng sản theo quy
+8|265.7|định của Luật này (nếu có).”;
+8|288.0|c) Sửa đổi, bỗ sung khoản 5 và khoản 6 như sau:
+8|310.7|“5. Chính phủ quy định chỉ tiết nội dung phương án khai thác khoáng sản
+8|326.2|nhóm IV, việc xử lý đối với phần khoáng sản đôi dư quy định tại điểm d khoản 2
+8|341.6|Điều này; quy định chỉ tiết điểm c khoản 2a Điều này.
+8|365.8|6. Bộ trưởng Bộ Nông nghiệp và Môi trường quy định chỉ tiết điểm a khoản
+8|379.8|1 và điểm h khoản 4 Điều này.”
+8|402.5|23. Sửa đôi, bỗ sung một số khoản, điểm của Điều 75 như sau:
+8|424.8|a) Sửa đôi, bố sung điểm b và điểm c khoản 1 như sau:
+8|446.8|“b) Chủ đầu tư, nhà đầu tư kết hợp thu hồi khoáng sản ở khu vực thi công
+8|463.3|các hạng mục công trình của dự án đầu tư được quyết. định, phê duyệt hoặc chấp
+8|479.5|thuận theo quy định của pháp luật, kể cả khoáng sản năm trong khu vực cấm hoạt
+8|495.7|động khoáng sản, khu vực tạm thời cám. hoạt động khoáng sản, khu vực dự trữ
+8|511.2|khoáng sản quốc gia. “Trường hợp chủ đầu tư, nhà đầu tư không có nhu cầu thu
+8|526.7|hồi khoáng sản thì giấy xác nhận đăng ký thu hồi khoáng sản được cấp cho nhà
+8|542.5|thầu thi công các hạng mục công trình của dự án đầu tư trên cơ sở chấp thuận của
+8|558.4|chủ đầu tư, nhà đầu tư;
+8|580.7|c) Chủ đầu tư, nhà đầu tư thực hiện hoạt động nạo vét kết hợp thu hồi sản
+8|596.2|phẩm là khoáng sản trong vùng nước cảng biển, cảng cá, khu neo đậu tránh trú
+8|613.8|bão, vùng nước đường thủy nội địa, lòng sông, lòng hồ hoặc tại các vùng nước,
+8|628.6|đất ngập nước khác theo dự án, kế hoạch được quyết định, phê duyệt hoặc chấp
+8|646.6|thuận theo quy định của pháp luật. . Trường hợp chủ đầu tư, nhà đầu tư không có
+8|661.0|nhu cầu thu hồi khoáng sản thì giấy xác nhận đăng ký thu hồi khoáng sản được
+8|676.8|cấp cho nhà thầu thi công hoạt động nạo vét trên cơ sở chấp thuận của chủ đầu tư,
+8|693.4|nhà đầu tư;”;
+8|716.0|b) Sửa đổi, bỗ sung khoản 5 như sau:
+8|738.4|Tổ chức, cá nhân thu hồi khoáng sản phải đăng ký hoạt động thu hồi
+8|756.0|khoáng sản với cơ quan quản lý nhà nước có thâm quyền vẻ khoáng sản, trừ trường
+8|771.1|hợp quy định tại điểm a khoản 4 Điều này.”
+9|64.8|24. Bố sung Chương VIa vào sau Chương VỊI như sau:
+9|90.7|“Chương VHa
+9|103.3|QUẢN LÝ NHÀ NƯỚC VẺ ĐỊA CHÁT, KHOÁNG SẢN
+9|118.8|ĐÓI VỚI ĐÁT HIẾM
+9|155.9|Điều 85a. Chính sách chung của Nhà nước đối với đất hiếm
+9|179.6|1. Đất hiểm là khoáng sản chiến lược đặc biệt. Hoạt động điều tra, đánh giá,
+9|196.9|thăm dò, khai thác, chế biến và sử dụng đất hiếm phải tuân thủ chiến lược quốc gia
+9|213.1|về đất hiếm, quy hoạch về đất hiểm. Đất hiếm phải được bảo vệ, khai thác, sử
+9|230.8|dụng hợp lý, tiết kiệm, hiệu quả gắn với yêu cầu phát triển bền vững kinh tế - xã
+9|247.7|hội, bảo đảm quốc phòng, an ninh của đất nước.
+9|272.2|2. Nhà nước ưu tiên đầu tư và tổ chức thực hiện điều tra địa chất, đánh giá,
+9|288.7|thăm dò đất hiếm.
+9|313.2|3. Việc thăm dò, khai thác, chế biến đất hiếm phải được kiểm soát chặt chẽ;
+9|329.4|không xuất khẩu thô khoáng sản đất hiếm; chỉ các doanh nghiệp, tổ chức được
+9|347.4|Nhà nước chỉ định hoặc cho phép mới được quyền thăm dò, khai thác, chế biến
+9|363.6|và sử dụng đất hiếm. Hoạt động chế biến sâu đất hiếm phải gắn với xây dựng hệ
+9|381.2|sinh thái công nghiệp hiện đại để nâng cao chuỗi giá trị trong nước, bảo đảm tự
+9|397.8|chủ trong thực hiện chiến lược quốc gia về đất hiếm.
+9|422.3|4. Thông tin, dữ liệu địa chất, khoáng sản đất hiếm phải được xây dựng
+9|438.1|đồng bộ, quản lý tập trung, thống nhất và được khai thác, sử dụng có hiệu quả.
+9|462.6|5. Nhà nước khuyến khích hợp tác quốc tế trong nghiên cứu, chuyển giao,
+9|479.2|phát triển công nghệ khai thác, tuyên, tách, chế biến sâu đất hiểm phục vụ phát
+9|496.1|triển ngành công nghiệp đất hiểm trong nước; hỗ trợ đào tạo nguồn nhân lực chất
+9|514.1|lượng cao, đáp ứng yêu cầu về chuyên môn, kỹ thuật và công nghệ trong chuỗi
+9|529.9|hoạt động điều tra địa chất, đánh giá, thăm đò, khai thác, chế biến sâu đất hiểm,
+9|546.8|ứng dụng và quản lý đất hiếm.
+9|572.0|6. Nhà nước có chính sách dự trữ và bảo vệ khoáng sản đất hiểm, điều tiết
+9|587.5|hoạt động xuất khẩu, nhập. khẩu đất hiếm trong từng thời kỳ phù hợp với mục tiêu
+9|604.4|phát triển bền vững kinh tế - xã hội và bảo đảm an ninh tài nguyên.
+9|629.3|7. Chính phủ quy định chỉ tiết Điều này.
+9|646.9|Điều 85b. Quy hoạch khoáng sản, chiến lược quốc gia về đất hiếm
+9|668.2|1. Quy hoạch khoáng sản đất hiếm là một nội dung của quy hoạch khoáng
+9|686.5|sản nhóm I. Việc lập, phê duyệt, điều chỉnh quy hoạch khoáng sản đất hiếm được
+9|704.2|thực hiện theo quy định của Luật này và pháp luật về quy hoạch.
+9|726.5|2. Bộ Nông nghiệp và Môi trường chủ trì, phối hợp với các Bộ, ngành, Ủy
+9|743.4|ban nhân dân cấp tỉnh có liên quan lập, trình Thủ tướng Chính phủ phê duyệt
+9|761.0|chiến lược quốc gia về đất hiếm.
+10|65.2|3. Chính phủ quy định chỉ tiết Điều này.
+10|83.9|Điều 85c. Dự trữ, bảo vệ khoáng sản đất hiếm
+10|105.5|1. Khu vực dự trữ khoáng sản đất hiếm là khu vực có khoáng sản đất hiếm
+10|122.8|nhưng chưa khai thác, cần được bảo vệ và xác định căn cứ vào kết quả điều tra
+10|140.4|địa chất về khoáng sản, kết quả thăm đò khoáng sản đất hiểm.
+10|162.4|2. Chính phủ quy định chỉ tiết Điều này.
+10|181.1|Điều 85d. Thăm dò, khai thác khoáng sản đất hiếm
+10|202.7|1. Bộ Nông nghiệp và Môi trường tổ chức thực hiện thăm dò khoáng
+10|218.9|sản đối với một số khu vực có khoáng sản đất hiếm bằng nguồn vốn ngân sách
+10|239.8|nhà nước.
+10|259.6|2. Bộ trưởng Bộ Nông nghiệp và Môi trường cấp giấy phép thăm dò khoáng
+10|275.8|sản đất hiểm sau khi được Thủ tướng Chính phủ chấp thuận, trừ trường hợp quy
+10|294.1|định tại khoản I Điều này.
+10|316.4|3. Bộ trưởng Bộ Nông nghiệp và Môi trường cấp giấy phép khai thác
+10|335.2|khoáng sản đât hiệm sau khi được Thủ tướng Chính phủ chấp thuận.
+10|354.6|4. Chính phủ quy định chỉ tiết Điều này.”.
+10|376.6|25. Sửa đổi, bỗ sung điểm b và điểm c khoản 1 Điều 96 như sau:
+10|399.2|“b) Các trường hợp do Ủy ban nhân dân cấp tỉnh đầu tư đánh giá tiềm năng
+10|415.1|khoáng sản, thăm dò khoáng sản đối với khoáng sản nhóm III làm vật liệu xây
+10|430.6|dựng thông thường phục vụ đấu giá quyền khai thác khoáng sản;
+10|454.7|c) Các trường hợp khai thác khoáng sản nhóm II, nước khoáng thiên nhiên,
+10|470.9|nước nóng thiên nhiên.”.
+10|490.3|26. Sửa đôi, bỗ sung các khoản 2, 3 và 4 Điều 100 như sau:
+10|513.4|“2. Khu vực không đầu giá quyền khai thác khoáng sản được khoanh định
+10|532.1|trong các trường hợp sau đây:
+10|551.9|a) Để bảo đảm an ninh năng lượng, quốc phòng, an ninh, sử dụng hiệu quả
+10|569.2|khoáng sản chiến lược, quan trọng:
+10|594.4|b) Bảo đảm nguyên liệu, vật liệu cho các công trình, dự án quy định tại các
+10|608.4|điểm a, b, c, d và đ khoản 1a Điều 55 của Luật này;
+10|633.6|c) Khu vực khoáng sản đá vôi, sét làm nguyên liệu sản xuất xi măng và
+10|649.4|khoáng sản là phụ gia điều chỉnh làm xi măng đã xác định trong quy hoạch khoáng
+10|668.5|sản nhóm II; khu vực khoáng sản xác định trong quy hoạch khoáng sản hoặc quy
+10|683.3|hoạch tỉnh là nguồn nguyên liệu cho nhà máy chế biến khoáng sản đang hoạt động
+10|702.7|theo quy định của pháp luật;
+10|724.0|đ) Khu vực đã được công nhận kết quả thăm dò khoáng sản và đủ điều kiện
+10|740.2|để cấp giấy phép khai thác khoáng sản theo quy định của Luật này;
+11|67.7|đ) Khu vực đã được cấp giấy phép thăm dò khoáng sản, giấy phép khai thác
+11|85.3|khoáng sản, đủ điều kiện để gia hạn, cấp lại, điều chỉnh, cấp đổi giấy phép thăm
+11|101.9|dò khoáng sản, giấy phép khai thác khoáng sản theo quy định của Luật này;
+11|125.6|e) Trường hợp quy định tại điểm đ khoản 2 Điều 4 của Luật này.
+11|148.7|3. Bộ trưởng Bộ Nông nghiệp và Môi trường tổ chức khoanh định, phê
+11|163.4|duyệt, điều chỉnh khu vực không đấu giá quyền khai thác khoáng sản thuộc thẩm
+11|179.6|quyền cấp giấy phép của mình.
+11|202.3|4. Chủ tịch Ủy ban nhân dân cấp tỉnh tổ chức khoanh định, phê duyệt, điều
+11|218.5|chỉnh khu vực không đầu giá quyền khai thác khoáng sản thuộc thấm quyền cấp
+11|234.0|giấy phép của mình.”.
+11|256.7|27. Sửa đỗi, bễ sung một số khoản, điểm của Điều 104 như sau:
+11|277.6|a) Sửa đối, bỗ sung điểm a và điểm b khoản 2 như sau:
+11|299.5|“a) Trường hợp trúng đấu giá quyền khai thác khoáng sản ở khu vực chưa
+11|315.0|có kết quả thăm dò khoáng sản, trong thời hạn 12 tháng đôi với khoáng sản nhóm
+11|331.6|1, nhóm II và 09 tháng đối với khoáng sản nhóm III kề từ ngày k‹ kết thúc cuộc đầu
+11|347.4|giá quyền khai thác khoáng sản, phải nộp hồ sơ để nghị câp giấy phép thăm dò
+11|365.0|khoáng sản hợp lệ cho cơ quan quản lý nhà nước có thâm quyên, trừ trường hợp
+11|379.8|trúng đấu giá quyền khai thác khoáng sản ở khu vực tận thu khoáng sản, khu vực
+11|398.5|khoáng sản nhóm IV;
+11|418.0|b) Trường hợp trúng đấu giá quyền khai thác khoáng sản ở khu vực đã có
+11|433.1|kết quả thăm dò khoáng sản hoặc trúng đấu giá ở khu vực tận thu khoáng sản, khu
+11|451.4|vực khoáng sản nhóm IV, trong thời hạn 36 tháng đối với khoáng sản nhóm I,
+11|466.6|nhóm II và 18 tháng đối với khoáng sản nhóm III, nhóm IV kể từ ngày kết thúc
+11|482.0|cuộc đầu giá quyền khai thác khoáng sản, phải nộp hồ sơ đề nghị cấp giấy phép
+11|498.6|khai thác khoáng sản, giấy phép khai thác tận thu khoáng sản hợp lệ cho cơ quan
+11|513.4|quản lý nhà nước có thâm quyền. Trường hợp bất khả kháng hoặc khi có Đi đổi
+11|531.4|vệ chính sách của Nhà nước dẫn đến không thể thực hiện thì được kéo dài;”
+11|551.2|b) Bồ sung khoản 3 vào sau khoản 2 như sau:
+11|573.1|“3. Chính phủ quy định chỉ tiết Điều này”.
+11|592.9|28. Sửa đổi, bỗ sung một số điểm của khoản 2 Điều 107 như sau:
+11|614.2|a) Sửa đổi, bỗ sung điểm b và điểm c như sau:
+11|636.1|“b) Khoanh định và công bố các khu vực có khoáng sản phân tán, nhỏ lẻ;
+11|653.8|khoanh định, phê duyệt khu vực dự trữ khoáng sản quốc gia, danh mục khoáng
+11|667.4|sản chiến lược, quan trọng:
+11|689.0|c) Tổ chức và chỉ đạo thực hiện kiểm tra chuyên ngành địa chất, khoáng
+11|706.3|sản trong phạm vi cả nước; giải quyết khiếu nại, tố cáo về địa chất, dán bệ, sản;
+11|721.8|xử lý vi phạm pháp luật về địa chất, khoáng sản theo quy định của pháp luật;”
+11|742.7|b) Bồ sung điểm d1 vào sau điểm d khoản 2 như sau:
+11|765.0|d1) Ban hành tiêu chuẩn, quy chuẩn, quy định kỹ thuật, định mức kinh tế
+11|780.8|kỹ thuật và quy định về địa chất, khoáng sản.”.
+12|65.2|29. Sửa đổi, bỗ sung các khoản 1, 2 và 3 Điều 108 như sau:
+12|88.9|“1. Bộ trưởng Bộ Nông nghiệp và Môi trường cấp giấy phép trong các
+12|106.2|trường hợp sau đây:
+12|125.6|a) Giấy phép thăm dò khoáng sản, giấy phép khai thác khoáng sản nhóm ];
+12|148.0|b) Giấy phép thăm dò khoáng sản, giấy phép khai thác khoáng sản tại khu
+12|163.8|vực biển nằm ngoài ranh giới quản lý hành chính trên biển của các tỉnh, thành
+12|179.6|phố; khu vực biển chưa xác định ranh giới quản lý hành chính trên biển của các
+12|196.2|tỉnh, thành phố.
+12|219.2|2. Trừ trường hợp quy định tại khoản 1 Điều này, Chủ tịch Ủy ban nhân
+12|233.6|dân cấp tỉnh cấp giấy phép trong các trường hợp sau đây:
+12|256.0|a) Giấy phép thăm dò khoáng sản nhóm II, nhóm IH; giấy phép khai thác
+12|274.3|khoáng sản nhóm II, nhóm IWÏ; giầy phép khai thác khoáng sản nhóm IV;
+12|292.7|b) Giấy phép thăm dò khoáng sản nhóm Ï tại khu vực có khoáng sản phân
+12|312.8|tán, nhỏ lẻ đã được Bộ trưởng Bộ Nông nghiệp và Môi trường khoanh định và
+12|326.2|công bố; giấy phép khai thác khoáng sản nhóm Ï tại khu vực có khoáng sản phân
+12|344.9|tán, nhỏ lẻ đã được Bộ trưởng Bộ Nông nghiệp và Môi trường khoanh định và
+12|358.2|công bố;
+12|380.2|c) Giấy phép khai thác tận thu khoáng sản.
+12|401.0|3. Người có thẩm quyền cấp giấy phép quy định tại khoản l và khoản 2
+12|418.0|Điều này có quyền cấp lại, gia hạn, điều chỉnh, thu hồi, chấp thuận trả lại, cấp đôi
+12|434.2|giấy phép và chấp thuận chuyển nhượng quyền thăm dò, khai thác khoáng sản đối
+12|451.1|với giây phép đó, bao gồm cả giấy phép do cơ quan khác cấp trước ngày Luật này
+12|468.0|có hiệu lực thi hành, trừ trường hợp quy định tại điểm b khoản 2 Điều 111 của
+12|482.8|Luật này mà tỗ chức, cá nhân lựa chọn thực hiện trình tự, thủ tục, thẩm quyển
+12|499.3|theo quy định của pháp luật tại thời điểm tiếp nhận hồ sơ hoặc trường hợp quy
+12|517.0|định tại khoản 4 Điều này.”.
+12|536.8|30. Thay thế cụm từ “Bộ Tài nguyên và Môi trường” bằng cụm từ “Bộ Nông
+12|553.3|nghiệp và Môi trường” tại khoản 4 Điều 10, điểm c khoản 2 và khoản 3 Điều 14,
+12|567.7|điểm d khoản 2 và khoản 3 Điều 20, khoản 5 và khoản 6 Điều 33, khoản 4 Điều 42,
+12|584.3|khoản 6 Điều 44, khoản 3 Điều 45, khoản 6 Điều 47, khoản 6 Điều 50, khoản 3 Điều
+12|600.1|57, khoản 4 Điều 59, khoản 2 Điều 63, khoản 6 Điều 64, khoản 3 Điều 69, điểm 8
+12|616.7|khoản 2 và khoản 4 Điều 70, khoản 3 Điều 74, điểm c khoản 2 Điều 76, khoản 5
+12|631.8|Điều 82, điểm b khoản 2 Điều 88, khoản 4 Điều 89, khoản 5 Điều 90, khoản 2 Điều
+12|648.7|93, khoản 5 Điều 96, khoản 2 và khoản 3 Điều 107.
+12|671.0|31. Thay thế cụm từ “Bộ Tài nguyên và Môi trường” bằng cụm từ “Bộ trưởng
+12|688.3|Bộ Nông nghiệp và Môi trường” tại khoản I Điều 3, điểm a khoản 2 Điều 84, điểm
+12|703.1|a khoản 1 Điều 96, khoản 2 Điều 101, khoản 1 Điều 106 và khoản 4 Điều 108.
+12|725.8|32. Thay thế cụm từ “Bộ Kế hoạch và Đầu tư? bằng cụm từ “Bộ Tài chính”
+12|742.0|tại khoản 4 Điều 10.
+13|66.6|33. Thay thế cụm từ “Ủy ban nhân dân” bằng cụm từ “Chủ tịch Ủy ban nhân
+13|83.5|dân” tại khoản 6 và khoản 8 Điều 33, khoản 3 Điều 49, khoản 2 Điều 51, điểm b
+13|85.3|»
+13|98.6|khoản 2 Điều 84, khoản 2 Điều 101, khoản I Điều 106, khoản 4 Điều 108 và khoản
+13|114.1|8 Điều 111.
+13|137.2|34. Thay thế cụm từ “Ủy ban nhân dân” bằng cụm từ “Ủy ban nhân dân, Chủ
+13|155.2|tịch Ủy ban nhân dân” tại khoản 4 Điêu 107.
+13|176.0|35. Bãi bỏ khoản 1 Điều 109.
+13|196.9|Điều 2. Sửa đổi, bỗ sung một số điều của Luật Đất đai số 31/2024/QH15
+13|213.1|được sửa đổi, bỗ sung một số điều theo Luật số 43/2024/QH15, Luật số
+13|230.0|47/2024/QH15, Luật số 58/2024/QH15, Luật số 71/2025/QH15, Luật số
+13|245.9|84/2025/QH15, Luật số 93/2025/QH15, Luật số 95/2025/QH15, Luật số
+13|262.1|116/2025/QH15, Luật số 130/2025/QH15 và Luật số 146/2025/QH15
+13|283.3|1. Bổ sung khoản 4 vào sau khoản 3 Điều 205 như sau:
+13|306.4|“4. Việc sử dụng đất để thăm dò, khai thác khoáng sản nhóm II làm vật
+13|323.3|liệu xây dựng, khai thác khoáng sản nhóm IV để phục vụ thi công các công trình,
+13|338.0|dự án quy định tại các điểm a, b, c, d và đ khoản 1a Điều 55 của Luật Địa chất và
+13|353.5|khoáng sản số 54/2024/QH15 đã được sửa đổi, bổ sung một số điều theo Luật số
+13|371.9|147/2025/QH15 được thực hiện như sau:
+13|391.7|a) Chủ đầu tư được thuê lại quyền sử dụng đất theo quy định của pháp luật
+13|407.2|về đất đai đối với đất rừng sản xuất là rừng trồng, đất phi nông nghiệp trừ đất quốc
+13|424.1|phòng, an ninh để thực hiện thăm dò, khai thác khoáng sản nhóm II làm vật liệu
+13|442.1|xây dựng, khai thác khoáng sản nhóm IV mà không phải thực hiện thủ tục chuyên
+13|456.5|mục đích sử dụng đất;
+13|479.2|b) Việc cho thuê lại quyền sử dụng đất tại khoản nảy thực hiện theo quy
+13|496.1|định của pháp luật về đất đai, pháp luật về dân sự và các pháp luật khác liên quan;
+13|518.4|c) Việc thăm dò, khai thác khoáng sản nhóm III làm vật liệu xây dựng, khai
+13|533.9|thác khoáng sản nhóm IV theo quy định của khoản này phải tuân thủ các quy định
+13|549.7|tại khoản 2 Điều này và không làm mắt đi điêu kiện cân thiệt đề sử dụng đất vào
+13|565.9|mục đích chính đã được nhà nước giao đất, cho thuê đất.”.
+13|585.7|2. Sửa đôi, bỗ sung điểm g khoản 1 Điều 218 như sau:
+13|607.7|“g) Đất quy định tại khoản 2 và khoản 3 Điều 9 của Luật này được sử dụng
+13|626.0|kêt hợp mục đích nông nghiệp, xây dựng công trình hạ tâng bưu chính, viên thông,
+13|642.2|công nghệ, thông tin, quảng cáo ngoài trời, điện mặt trời, sử dụng để thăm đò,
+13|658.4|khai thác khoáng sản nhóm III làm vật liệu xây dựng, khai thác khoáng sản nhóm
+13|674.6|IV theo quy định tại khoản 4 Điều 205 của Luật này.”.
+13|694.4|Điều 3. Hiệu lực thi hành
+13|719.6|Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026.
+13|739.1|Điều 4. Điều khoản chuyến tiếp
+13|761.4|1, Tổ chức, cá nhân đã nộp hỗ sơ và được cơ quan nhà nước có thẩm quyền
+13|779.4|tiệp nhận đề giải quyết theo thủ tục hành chính về địa chất, khoáng sản trước ngày
+14|67.3|Luật này có hiệu lực thi hành mà chưa có kết quả giải quyết thì được quyền lựa
+14|81.7|chọn áp dụng trình tự, thủ tục, thấm quyền theo quy định của pháp luật tại thời điểm
+14|98.3|tiếp nhận hỗ sơ hoặc theo quy định của Luật này.
+14|120.2|2. Kễ từ ngày Luật này có hiệu lực thị hành, việc tiếp nhận, giải quyết hồ
+14|137.2|sơ mới được thực hiện theo thẩm quyền quy định tại Luật này. Trường hợp tổ
+14|152.6|chức, cá nhân đã nộp hồ sơ và được cơ quan nhà nước có thầm quyên tiếp nhận
+14|170.3|trước ngày Luật này có hiệu lực thi hành nhưng có thay đổi về thâm quyên quản
+14|185.4|lý nhà nước thì cơ quan có thẩm quyền giải quyết thủ tục hành chính đã tiếp nhận
+14|200.5|hỗ sơ tiếp tục giải quyết hồ sơ cho đến khi hoàn thành, trừ trường hợp quy định
+14|217.1|tại khoản 1 Điều này.
+14|238.7|3. Tổ chức, cá nhân được cấp giấy phép, quyết định trong Ì hoạt động khoáng
+14|256.3|sản trước ngày Luật này có hiệu lực thi hành, bao gồm cả giấy phép khai thác
+14|271.1|khoáng sản được cấp theo quy định của Nghị. quyết sô 66.4/2025/NQ-CP thì được
+14|289.4|thực hiện như sau:
+14|308.9|a) Tiếp tục thực hiện đến hết thời hạn quy định trong giấy phép, quyết
+14|326.5|định trong hoạt động khoáng sản, trừ trường hợp quy định tại điểm b và điểm c
+14|343.4|khoản này;
+14|364.0|b) Trường hợp gia hạn, cấp / lại, điều chỉnh, trả lại giấy phép, quyết định
+14|379.8|trong hoạt động khoáng sản; chuyển nhượng quyền thăm dò, khai thác khoáng
+14|395.3|sản; phê duyệt đề án đóng cửa mỏ khoáng sản, chấp thuận phương án đóng cửa
+14|413.6|mỏ khoáng sản; đóng cửa mở khoáng sản thì được thực hiện theo quy định của
+14|427.3|Luật Địa chất và khoáng sản số 34/2024/QH15 đã được sửa đôi, bỗ sung một số
+14|442.8|điều theo Luật này, trừ khoản 7 và khoản 8 Điều này;
+14|465.1|c) Đối với giấy phép khai thác khoáng sản được cấp trước ngày Luật này
+14|482.8|có hiệu lực thi hành có nội dung không phù hợp với quy định tại khoản 2 Điều 56
+14|497.5|của Luật Địa chất và khoáng sản số 54/2024/QH15, trong thời hạn 36 tháng kể từ
+14|514.4|ngày Luật tnày, có hiệu lực thi hành, tổ chức, cá nhân có trách nhiệm thực hiện thủ
+14|528.8|tục cấp đổi giấy phép khai thác khoáng sản theo quy định của Luật Địa chất và
+14|546.5|khoáng sản sô 54/2024/QH15. Sau thời hạn nêu trên, tổ chức, cá nhân khai thác
+14|562.0|khoáng sản phải tạm dừng khai thác cho đến khi được cơ quan nhà nước hoặc
+14|577.1|người có thẩm quyền cấp đổi giấy phép khai thác khoáng sản.
+14|598.7|4. Đối với hành vi vi phạm đến mức phải thu hồi giấy phép thăm đò khoáng
+14|614.9|sản, giấy phép khai thác khoáng sản, giấy phép khai thác tận thu khoáng sản theo
+14|631.8|quy định của Luật Khoáng sản số 60/2010/QH12 mà đang được cơ quan có thẩm
+14|646.9|quyền xem xét giải quyết thì được áp dụng quy định của Luật Địa chất và khoáng
+14|664.2|sản số 54/2024/QH15 để giải quyết, trừ trường hợp quy định tại điểm a khoản 1
+14|679.3|Điều 52, điểm a khoản l Điều 66 và điểm a khoản 1 Điều 71 của Luật Địa chất
+14|696.2|và khoáng sản số 54/2024/QH15.
+14|718.2|5. Đối với giấy phép thăm dò, khai thác khoáng sản làm vật liệu xây dựng
+14|735.8|thông thường được câp trước ngày 01 tháng 7 năm 2025 thuộc thấm quyên cập
+14|750.6|phép của Ủy ban nhân dân cấp tỉnh mà không phù hợp với tiêu chí không đấu giá
+14|768.2|quyên khai thác khoáng sản thì được tiếp tục cho phép thực hiện thăm dò, công
+15|47.5|1§
+15|66.6|nhận báo cáo kết quả thăm dò, khai thác khoáng sản nếu đáp ứng đầy đủ các điều
+15|85.3|kiện sau đây:
+15|106.9|a) Khoáng sản khai thác được cung cấp cho công trình, dự án quy định tại
+15|122.8|các điểm a, b, œ, d và đ khoản 1a Điều 55 của Luật Địa chất và khoáng sản số
+15|140.8|54/2024/QH15 đã được sửa đổi, bỗ sung một số điều theo Luật này;
+15|166.0|b) Phù hợp với quy hoạch tỉnh;
+15|185.4|c) Tổ chức, cá nhân nếu có vi phạm vẫn phải được xem xét, xử lý theo quy
+15|204.1|định của pháp luật.
+15|223.9|6. Đối với khu vực khoáng sản đã được xác định là nguồn nguyên liệu phục
+15|240.1|vụ dự án đầu tư chế biến hoặc sử : dụng khoáng sản đã được cơ quan nhà nước có
+15|254.5|thâm quyền chấp thuận hoặc quyết định chủ trương đầu tư theo quy định của pháp
+15|272.5|luật về đầu tư, đầu tư công, đầu tư theo phương thức đối tác công tư trước ngày
+15|291.2|Luật này có hiệu lực thi hành thì việc cấp giây phép thăm đò khoáng sản, giây
+15|307.1|phép khai thác khoáng sản được thực hiện theo quy định của Luật Địa chất và
+15|320.8|khoáng sản số 54/2024/QH15 đã được sửa đổi, bỗ sung một số điều theo Luật này
+15|337.3|và không phải đấu giá quyền khai thác khoáng sản.
+15|359.3|7. Đối với giấy phép khai thác khoáng sản được cấp trước ngày Luật Địa
+15|375.1|chất và khoáng sản số 34/2024/QH15 có hiệu lực thi hành, việc cấp lại giấy phép
+15|392.8|khai thác khoáng sản mà không phải đầu giá quyền khai thác khoáng sản cho cùng
+15|407.2|tô chức, cá nhân khi đáp ứng các điều kiện và được thực hiện như sau:
+15|429.8|a) Giấy phép khai thác khoáng sản đã cấp phù hợp với quy hoạch khoáng
+15|446.8|sản, quy hoạch tỉnh tại thời điểm cấp giấy phép và chấm dứt hiệu lực sau ngày 01
+15|463.0|tháng 7 năm 201 1;
+15|486.0|b) Khu vực khai thác khoáng sản còn trữ lượng tính đến thời điểm đề nghị
+15|500.0|cấp lại giấy phép khai thác và khu vực khoáng sản chưa được cấp giấy phép cho
+15|515.9|tổ chức, cá nhân khác hoặc chưa được đưa vào kế hoạch đấu giá quyên khai thác
+15|534.2|khoáng sản;
+15|554.0|c) Tổ chức, cá nhân đã hoàn thành các nghĩa vụ tài chính đối với giấy phép
+15|571.0|khai thác khoáng sản đã được cấp trước đó và không vi phạm các nghĩa vụ theo
+15|586.4|quy định của pháp luật về khoáng sản đến mức bị truy cứu trách nhiệm hình sự;
+15|608.0|d) Tổ chức, cá nhân phải đáp ứng các điều kiện theo quy định của Luật
+15|623.9|Địa chất và khoáng sản số 54/2024/QH15 đã được sửa đổi, bổ sung một số điều
+15|643.0|theo Luật này;
+15|663.1|đ) Thời hạn của giấy phép khai thác khoáng sản thực hiện theo quy định tại
+15|678.2|điểm b khoản 4 Điều 56 của Luật Địa chất và khoáng sản số 54/2024/QH15 đã
+15|694.8|được sửa đôi, bổ sung một số điều theo Luật này và không quá 10 năm đối với
+15|704.9|giấy phép khai thác cát, sỏi lòng sông, lòng hỗ;
+15|733.3|e) Hồ sơ, trình tự, thủ tục, thẩm quyền cấp lại giấy phép khai thác khoáng
+15|752.0|sản được thực hiện theo quy định của Luật Địa chât và khoáng sản số
+15|766.8|54/2024/QH15 đã được sửa đôi, bổ sung một số điều theo Luật này.
+16|68.4|8. Tổ chức, cá nhân đã nộp hồ sơ đề nghị gia hạn giấy phép khai thác cát, sỏi
+16|85.0|lòng sông, lòng hồ trước thời điểm Luật Địa chất và khoáng sản số 54/2024/QH15
+16|100.4|có hiệu lực thi hành và được cơ quan quản lý nhà nước có thấm quyên tiếp nhận
+16|117.7|nhưng chưa có kết quả giải quyết thủ tục hành chính, Chủ tịch Ủy ban nhân dân
+16|134.6|cập tỉnh xem xét gia hạn giây phép khai thác khoáng sản khi hồ sơ đề nghị gia hạn
+16|150.1|giây phép khai thác đủ điều kiện gia hạn theo quy định của pháp luật tại thời điểm
+16|165.6|nộp hồ sơ. Thời gian gia hạn không vượt quá 10 năm.
+16|188.6|Trình tự, thủ tục, thâm quyền gia hạn được thực hiện theo quy định của
+16|204.5|Luật Địa chất và khoáng sản số 54/2024/QH15 đã được sửa đổi, bổ sung một số
+16|220.3|điều theo Luật này.
+16|243.0|9. Đối với khoáng sản đã khai thác, thu hồi trong phạm vi ranh giới, diện
+16|259.6|tích khu vực thực hiện dự án đầu tư khai thác khoáng sản theo giấy phép khai thác
+16|275.8|khoáng sản và đang được lưu giữ hoặc tập. kết tại các kho chứa, bãi chứa nhưng
+16|292.0|chưa được cơ quan nhà nước có thấm quyền ‹ cho phép thu hỏi, sử dụng thì Chủ
+16|307.1|tịch Ủy ban nhân dân cấp tỉnh xem xét, cấp giấy xác nhận đăng ký thu hôi khoáng
+16|324.4|sản theo quy định của Luật Địa chất và khoáng sản số 34/2024/QH15 đã được sửa
+16|339.5|đôi, bỗ sung một số điều theo Luật này.
+16|361.8|Tổ chức, cá nhân đăng ký thu hồi khoáng sản phải đáp ứng các điều kiện
+16|380.5|và không vi phạm các nghĩa vụ theo quy định của pháp luật về khoáng sản đến
+16|396.7|mức bị truy cứu trách nhiệm hình sự.
+16|417.2|10. Trường hợp trúng đấu giá quyền khai thác khoáng sản tại khu vực chưa
+16|432.4|có kết quả thăm đò khoáng sản và đã được cơ quan quản lý nhà nước có thâm quyền
+16|451.4|phê duyệt trữ lượng khoáng sản trước ngày 01 tháng 7 năm 2025 thì thời hạn ưu
+16|465.1|tiên nộp hồ sơ đề nghị cấp giấy phép khai thác khoáng sản được tính từ ngày Luật
+16|483.8|này có hiệu lực thi hành.
+16|529.2|Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XE,
+16|547.9|Kỹ hợp thứ 10 thông qua ngày 11 tháng 12 năm 202,
+16|573.1|Q22 n.
+16|576.0|SĐ1ABgạ,
+16|582.5|RHỦ TỊCH QUỐC HỘI
+16|685.1|Trần Thanh Mẫn

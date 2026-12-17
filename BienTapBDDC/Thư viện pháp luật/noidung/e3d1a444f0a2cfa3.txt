@@ -1,0 +1,3388 @@
+1|64.6|BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|79.6|Độc lập - Tự do - Hạnh phúc
+1|106.4|Số: /2025/TT-BNNMT Hà Nội, ngày tháng năm 2025
+1|151.4|THÔNG TƯ
+1|168.4|Quy định phân cấp, phân định thẩm quyền quản lý nhà nước
+1|185.3|trong lĩnh vực đất đai
+1|230.8|Căn cứ Luật Tổ chức Chính phủ năm 2025;
+1|254.8|Căn cứ Luật Tổ chức Chính quyền địa phương năm 2025;
+1|278.8|Căn cứ Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của
+1|296.8|Quốc hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy
+1|314.8|nhà nước;
+1|338.8|Căn cứ Nghị quyết số 202/2025/QH15 ngày 12 tháng 6 năm 2025 của
+1|356.8|Quốc hội về việc sắp xếp đơn vị hành chính cấp tỉnh;
+1|380.8|Căn cứ Nghị định số 35/2025/NĐ-CP ngày 25 tháng 02 năm 2025 của
+1|398.8|Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ
+1|416.9|Nông nghiệp và Môi trường;
+1|440.9|Căn cứ Nghị định số 151/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của
+1|458.9|Chính phủ quy định về phân định thẩm quyền của chính quyền địa phương 02
+1|476.9|cấp, phân quyền, phân cấp trong lĩnh vực đất đai;
+1|500.9|Theo đề nghị của Cục trưởng Cục Quản lý đất đai;
+1|524.9|Bộ trưởng Bộ Nông nghiệp và Môi trường ban hành Thông tư quy định
+1|542.9|phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực đất đai.
+1|595.3|Chương I
+1|615.9|QUY ĐỊNH CHUNG
+1|651.4|Điều 1. Phạm vi điều chỉnh
+1|675.4|Thông tư này quy định phân cấp, phân định thẩm quyền quản lý nhà nước
+1|693.4|trong lĩnh vực đất đai, bao gồm:
+1|717.4|1. Quy định chi tiết một số nội dung tại nghị định của Chính phủ quy định
+1|735.4|về phân định thẩm quyền của chính quyền địa phương 02 cấp, phân quyền, phân
+1|753.4|cấp trong lĩnh vực đất đai.
+2|60.0|2. Sửa đổi, bổ sung một số điều của các văn bản quy phạm pháp luật
+2|78.1|thuộc thẩm quyền ban hành của Bộ trưởng Bộ Nông nghiệp và Môi trường để
+2|96.1|thực hiện phân cấp, phân định thẩm quyền trong lĩnh vực đất đai.
+2|120.1|Điều 2. Đối tượng áp dụng
+2|144.1|Thông tư này áp dụng đối với các cơ quan hành chính nhà nước ở trung
+2|162.1|ương, chính quyền địa phương và các tổ chức, cá nhân có liên quan trong lĩnh
+2|180.1|vực đất đai.
+2|220.5|Chương II
+2|245.0|SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA CÁC THÔNG TƯ TRONG
+2|262.5|LĨNH VỰC ĐẤT ĐAI
+2|292.5|Điều 3. Sửa đổi, bổ sung một số nội dung của Thông tư số
+2|310.5|08/2024/TT-BTNMT ngày 31 tháng 7 năm 2024 của Bộ trưởng Bộ Tài
+2|328.5|nguyên và Môi trường quy định về thống kê, kiểm kê đất đai và lập bản đồ
+2|346.5|hiện trạng sử dụng đất
+2|370.5|1. Sửa đổi, bổ sung một số điểm, khoản của Điều 6 như sau:
+2|394.5|a) Sửa đổi, bổ sung điểm a khoản 1 như sau:
+2|418.5|“a) Thu thập các hồ sơ, tài liệu, bản đồ, số liệu liên quan đến biến động
+2|436.5|đất đai trong năm thống kê trên địa bàn cấp xã, hồ sơ địa giới đơn vị hành chính
+2|454.5|cấp xã; số liệu kiểm kê đất đai của kỳ trước hoặc số liệu thống kê đất đai được
+2|472.5|thực hiện trong năm trước của cấp xã và các tài liệu khác có liên quan; tiếp nhận
+2|490.5|Danh sách các trường hợp biến động trong năm thống kê đất đai và kỳ kiểm kê
+2|508.5|đất đai tại Phụ lục IV ban hành kèm theo Thông tư này do Văn phòng đăng ký
+2|526.5|đất đai chuyển đến;”;
+2|550.5|b) Sửa đổi, bổ sung tên khoản 2 và điểm a khoản 2 như sau:
+2|574.6|“2. Rà soát, tổng hợp, cập nhật, chỉnh lý các biến động đất đai trong năm
+2|592.6|thống kê:
+2|616.6|a) Các trường hợp thay đổi về loại đất, đối tượng sử dụng đất, đối tượng
+2|634.6|được giao quản lý đất tại Danh sách các trường hợp biến động trong năm thống
+2|652.6|kê đất đai do Văn phòng đăng ký đất đai chuyển đến; cập nhật thông tin trước và
+2|670.6|sau biến động của khoanh đất vào Danh sách các trường hợp biến động trong
+2|688.6|năm thống kê đất đai và kỳ kiểm kê đất đai tại Phụ lục IV ban hành kèm theo
+2|706.6|Thông tư này;
+2|738.8|Rà soát, tổng hợp các biến động đất đai trong năm thống kê đối với các
+2|757.0|trường hợp có biến động về loại đất, đối tượng sử dụng đất, đối tượng được giao
+3|60.0|quản lý đất đã thực hiện thủ tục về giao đất, cho thuê đất, chuyển mục đích sử
+3|78.1|dụng đất, thu hồi đất trong năm thống kê đất đai đối với cá nhân và cộng đồng
+3|96.1|dân cư vào Danh sách các trường hợp biến động trong năm thống kê đất đai và
+3|114.1|kỳ kiểm kê đất đai tại Phụ lục IV ban hành kèm theo Thông tư này, trừ các đơn
+3|132.1|vị hành chính cấp xã đã có cơ sở dữ liệu đất đai đang được quản lý, vận hành
+3|150.1|đồng bộ ở các cấp.”.
+3|182.3|2. Sửa đổi, bổ sung điểm a khoản 2 Điều 16 như sau:
+3|214.7|“a) Tỷ lệ lập bản đồ hiện trạng sử dụng đất cấp xã và cấp tỉnh xác định
+3|232.9|theo quy định sau đây:
+3|257.5|Đơn vị hành chính Diện tích tự nhiên (ha) Tỷ lệ bản đồ
+3|286.3|Từ 120 đến 500 1:2.000
+3|314.8|Trên 500 đến 3.000 1:5.000
+3|329.8|Cấp xã
+3|343.4|Trên 3.000 đến 12.000 1:10.000
+3|372.1|Trên 12.000 1:25.000
+3|400.6|Dưới 100.000 1:25.000
+3|429.2|Cấp tỉnh Từ 100.000 đến 350.000 1:50.000
+3|457.9|Trên 350.000 1:100.000
+3|488.1|Trường hợp lập bản đồ hiện trạng sử dụng đất của đơn vị hành chính có
+3|506.1|hình dạng đường địa giới phức tạp khó thể hiện nội dung khi lập bản đồ ở tỷ lệ
+3|524.1|theo quy định như chiều dài và chiều rộng lớn hơn nhau nhiều thì được phép lựa
+3|542.1|chọn tỷ lệ bản đồ lớn hơn hoặc nhỏ hơn một bậc so với quy định nêu trên trong
+3|560.1|phạm vi từ tỷ lệ 1:2.000 đến 1:100.000.”.
+3|584.2|3. Sửa đổi, bổ sung điểm d khoản 3 Điều 17 như sau:
+3|608.2|“d) Nhóm lớp giao thông và các đối tượng có liên quan: bản đồ hiện trạng
+3|626.2|sử dụng đất cấp xã thể hiện tất cả các loại đường giao thông các cấp, kể cả đường
+3|644.2|nội đồng, đường trục chính trong khu dân cư, đường mòn tại các xã miền núi,
+3|662.2|trung du. Bản đồ hiện trạng sử dụng đất cấp tỉnh thể hiện từ đường liên xã trở lên.
+3|680.2|Bản đồ hiện trạng sử dụng đất các vùng kinh tế - xã hội và cả nước thể hiện từ
+3|698.2|đường tỉnh lộ trở lên, đối với khu vực miền núi phải thể hiện cả đường liên xã;”.
+3|722.2|4. Sửa đổi, bổ sung khoản 3 Điều 21 như sau:
+3|746.2|“3. Việc kiểm tra, nghiệm thu công trình, sản phẩm thống kê, kiểm kê đất
+3|764.2|đai được thực hiện theo quy định của Bộ Nông nghiệp và Môi trường, Ủy ban
+4|60.0|nhân dân tỉnh, thành phố về kiểm tra, thẩm định và nghiệm thu công trình, sản
+4|78.1|phẩm trong lĩnh vực quản lý đất đai.”.
+4|102.1|5. Sửa đổi, bổ sung mục 8 phần I Phụ lục V như sau:
+4|126.1|“8. Bản đồ hiện trạng sử dụng đất cấp xã và bản đồ hiện trạng sử dụng
+4|144.1|đất cấp tỉnh được lập theo kinh tuyến trục của tỉnh, thành phố quy định tại
+4|162.1|Phụ lục số 01 ban hành kèm theo Thông tư số 26/2024/TT-BTNMT.”.
+4|186.1|Điều 4. Sửa đổi, bổ sung một số nội dung của Thông tư số 09/2024/TT-
+4|204.1|BTNMT ngày 31 tháng 7 năm 2024 của Bộ trưởng Bộ Tài nguyên và Môi
+4|222.1|trường quy định về nội dung, cấu trúc, kiểu thông tin cơ sở dữ liệu quốc gia
+4|240.1|về đất đai và yêu cầu kỹ thuật đối với phần mềm ứng dụng của Hệ thống
+4|258.1|thông tin quốc gia về đất đai
+4|282.1|1. Bổ sung Bảng “2.2.3.4. Nhóm lớp dữ liệu quy hoạch, kế hoạch sử dụng
+4|300.1|đất cấp xã tại Phụ lục I ban hành kèm theo Thông tư như sau:
+4|324.1|“2.2.3.4. Nhóm lớp dữ liệu quy hoạch, kế hoạch sử dụng đất cấp xã
+4|348.1|a) Lớp quy hoạch sử dụng đất cấp xã dạng vùng
+4|372.1|Tên lớp dữ liệu: QuyHoachSDDXa_Poly
+4|396.1|Kiểu dữ liệu không gian: Dữ liệu dạng vùng (GM_Polygon)
+4|426.3|Trường thông tin Kiểu dữ liệu
+4|441.9|Độ dài
+4|448.7|Tên Mô tả
+4|455.7|Ký hiệu trường Tiếng trường
+4|462.6|trường Tiếng Anh
+4|470.1|thông tin Việt
+4|477.5|thông tin
+4|493.5|Là dãy ký tự xác
+4|507.3|định duy nhất đối
+4|521.1|tượng trong một
+4|534.9|Mã đối Chuỗi bảng dữ liệu, được
+4|541.8|vungQuyHoachXaID CharacterString
+4|548.7|tượng ký tự khởi tạo tự động và
+4|562.5|sử dụng làm khóa
+4|576.2|chính trong mô hình
+4|590.1|dữ liệu quan hệ
+4|606.4|Là mã số đơn vị
+4|620.1|hành chính theo quy
+4|633.9|định của Thủ tướng
+4|640.9|Mã đơn vị
+4|647.7|Chuỗi Chính phủ về việc
+4|654.7|hành chính maDVHCXa CharacterString 5
+4|661.5|ký tự ban hành bảng danh
+4|668.6|cấp xã
+4|675.3|mục và mã số các
+4|689.1|đơn vị hành chính
+4|703.0|Việt Nam
+4|719.3|Tên vùng Chuỗi
+4|726.2|tenVungQuyHoach CharacterString 50 Tên vùng quy hoạch
+4|733.1|quy hoạch ký tự
+5|66.2|Trường thông tin Kiểu dữ liệu
+5|81.8|Độ dài
+5|88.7|Tên Mô tả
+5|95.6|Ký hiệu trường Tiếng trường
+5|102.6|trường Tiếng Anh
+5|110.0|thông tin Việt
+5|117.5|thông tin
+5|134.0|Mã mục Được xác định trong
+5|147.7|đích sử Chuỗi bảng mã: “Mục đích
+5|154.7|mucDichSuDungQH CharacterString 3
+5|161.5|dụng theo ký tự sử dụng theo quy
+5|175.4|quy hoạch hoạch”
+5|192.2|Là diện tích quy
+5|199.2|Số
+5|206.0|Diện tích dienTich Real hoạch, đơn vị tính
+5|213.0|thực
+5|219.9|theo héc-ta (ha)
+5|236.1|Là diện tích được
+5|249.8|Diện tích Số quy hoạch cấp trên
+5|256.9|dienTichPhanBo Real
+5|263.6|phân bổ thực phân bổ, đơn vị tính
+5|277.6|theo héc-ta (ha)
+5|294.8|Là diện tích được
+5|308.5|xác định trong cấp
+5|315.5|Diện tích Số
+5|322.3|dienTichXd Real lập quy hoạch, đơn
+5|329.3|xác định thực
+5|336.1|vị tính theo héc-ta
+5|349.9|(ha)
+5|368.3|Năm lập Số Là năm lập quy
+5|375.2|namQuyHoach Integer 4
+5|382.1|quy hoạch nguyên hoạch
+5|400.4|Dữ
+5|414.1|Dữ liệu đồ liệu Là dữ liệu đồ họa
+5|421.1|geo GM_Polygon
+5|427.9|họa dạng của đối tượng
+5|441.7|vùng
+5|466.1|b) Lớp quy hoạch sử dụng đất cấp xã dạng tuyến
+5|490.1|Tên lớp dữ liệu: QuyHoachSDDXa_Line
+5|514.1|Kiểu dữ liệu không gian: Dữ liệu dạng đường (GM_Polyline)
+5|544.1|Trường thông tin Kiểu dữ liệu
+5|561.1|Độ dài
+5|567.7|Tên Mô tả
+5|574.6|Ký hiệu trường Tiếng trường
+5|581.5|trường Tiếng Anh
+5|589.4|thông tin Việt
+5|597.3|thông tin
+5|615.4|Là dãy ký tự xác
+5|629.2|định duy nhất đối
+5|643.0|tượng trong một
+5|656.8|Mã đối Chuỗi bảng dữ liệu, được
+5|663.7|tuyenQuyHoach_XaID CharacterString
+5|670.6|tượng ký tự khởi tạo tự động và
+5|684.4|sử dụng làm khóa
+5|698.2|chính trong mô hình
+5|712.0|dữ liệu quan hệ
+5|730.3|Là mã số đơn vị
+5|736.2|Mã đơn vị
+5|743.1|Chuỗi hành chính theo quy
+5|750.0|hành chính maDVHCXa CharacterString 5
+5|756.9|ký tự định của Thủ tướng
+5|763.8|cấp xã
+5|771.7|Chính phủ về việc
+6|66.2|Trường thông tin Kiểu dữ liệu
+6|83.3|Độ dài
+6|89.7|Tên Mô tả
+6|96.7|Ký hiệu trường Tiếng trường
+6|103.5|trường Tiếng Anh
+6|111.5|thông tin Việt
+6|119.3|thông tin
+6|135.3|ban hành bảng danh
+6|149.1|mục và mã số các
+6|162.9|đơn vị hành chính
+6|176.7|Việt Nam
+6|195.1|Tên tuyến Chuỗi Tên tuyến quy
+6|202.1|tenTuyenQuyHoach CharacterString 50
+6|208.9|quy hoạch ký tự hoạch
+6|227.1|Mã mục Được xác định trong
+6|241.0|đích sử Chuỗi bảng mã: “Mục đích
+6|247.9|mucDichSuDungQH CharacterString 3
+6|254.8|dụng theo ký tự sử dụng theo quy
+6|268.6|quy hoạch hoạch”
+6|286.9|Là diện tích quy
+6|293.8|Số
+6|300.7|Diện tích dienTich Real hoạch, đơn vị tính
+6|307.6|thực
+6|314.5|theo héc-ta (ha)
+6|332.8|Là diện tích được
+6|346.6|Diện tích Số quy hoạch cấp trên
+6|353.5|dienTichPhanBo Real
+6|360.4|phân bổ thực phân bổ, đơn vị tính
+6|374.2|theo héc-ta (ha)
+6|392.5|Là diện tích được xác
+6|406.3|Diện tích Số định trong cấp lập quy
+6|413.2|dienTichXd Real
+6|420.1|xác định thực hoạch, đơn vị tính
+6|433.9|theo héc-ta (ha)
+6|452.2|Năm lập Số
+6|459.1|namQuyHoach Integer 4 Là năm lập quy hoạch
+6|466.0|quy hoạch nguyên
+6|484.3|Dữ
+6|498.0|Dữ liệu đồ liệu Là dữ liệu đồ họa
+6|505.0|geo GM_Polyline
+6|511.8|họa dạng của đối tượng
+6|525.6|đường
+6|549.1|c) Lớp quy hoạch sử dụng đất cấp xã dạng điểm
+6|572.1|Tên lớp dữ liệu: QuyHoachSDDXa_Point
+6|595.2|Kiểu dữ liệu không gian: Dữ liệu dạng điểm (GM_Point)
+6|625.0|Trường thông tin Kiểu dữ liệu
+6|640.7|Độ dài
+6|647.7|Tên Mô tả
+6|654.5|Ký hiệu trường Tiếng trường
+6|662.1|trường Tiếng Anh
+6|669.1|thông tin Việt
+6|675.9|thông tin
+6|691.6|Là dãy ký tự xác
+6|705.4|định duy nhất đối
+6|719.2|Mã đối Chuỗi tượng trong một
+6|726.2|diemQuyHoach_XaID CharacterString
+6|733.0|tượng ký tự bảng dữ liệu, được
+6|746.8|khởi tạo tự động và
+6|760.6|sử dụng làm khóa
+7|66.1|Trường thông tin Kiểu dữ liệu
+7|81.9|Độ dài
+7|88.8|Tên Mô tả
+7|95.7|Ký hiệu trường Tiếng trường
+7|103.2|trường Tiếng Anh
+7|110.1|thông tin Việt
+7|117.0|thông tin
+7|132.8|chính trong mô
+7|146.6|hình dữ liệu quan
+7|160.4|hệ
+7|174.7|Là mã số đơn vị
+7|188.5|hành chính theo quy
+7|202.3|định của Thủ tướng
+7|209.1|Mã đơn vị
+7|216.1|Chuỗi Chính phủ về việc
+7|222.9|hành chính maDVHCXa CharacterString 5
+7|229.9|ký tự ban hành bảng danh
+7|236.7|cấp xã
+7|243.7|mục và mã số các
+7|257.5|đơn vị hành chính
+7|271.3|Việt Nam
+7|286.0|Tên điểm Chuỗi
+7|292.8|tenDiemQuyHoach CharacterString 50 Tên điểm quy hoạch
+7|299.8|quy hoạch ký tự
+7|314.4|Mã mục Được xác định
+7|328.2|đích sử Chuỗi trong bảng mã:
+7|335.2|mucDichSuDungQH CharacterString 3
+7|342.0|dụng theo ký tự “Mục đích sử dụng
+7|355.8|quy hoạch theo quy hoạch”
+7|370.1|Là diện tích quy
+7|383.9|Diện tích dienTich Số thực Real hoạch, đơn vị tính
+7|397.7|theo héc-ta (ha)
+7|412.0|Là diện tích được
+7|425.8|quy hoạch cấp trên
+7|432.7|Diện tích
+7|439.6|dienTichPhanBo Số thực Real phân bổ, đơn vị
+7|446.5|phân bổ
+7|453.4|tính theo héc-ta
+7|467.2|(ha)
+7|481.6|Là diện tích được
+7|495.4|xác định trong cấp
+7|502.2|Diện tích
+7|509.2|dienTichXd Số thực Real lập quy hoạch, đơn
+7|516.0|xác định
+7|523.0|vị tính theo héc-ta
+7|536.8|(ha)
+7|551.4|Năm lập Số Là năm lập quy
+7|558.3|namQuyHoach Integer 4
+7|565.2|quy hoạch nguyên hoạch
+7|579.9|Dữ liệu
+7|586.9|Dữ liệu đồ Là dữ liệu đồ họa
+7|593.7|geo dạng GM_Point
+7|600.7|họa của đối tượng
+7|607.5|điểm
+7|628.0|d) Lớp vùng các khu vực bảo vệ nghiêm ngặt
+7|651.5|Tên lớp dữ liệu: KhuVucBaoVeNghiemNgat_Xa
+7|673.6|Kiểu dữ liệu không gian: Dữ liệu dạng vùng (GM_Polygon)
+7|703.4|Trường thông tin Kiểu dữ liệu
+7|713.6|Độ dài
+7|720.5|Mô tả
+7|727.0|Tên trường Ký hiệu trường Tiếng Tiếng trường
+7|741.8|thông tin thông tin Việt Anh
+8|66.2|Trường thông tin Kiểu dữ liệu
+8|76.3|Độ dài
+8|83.3|Mô tả
+8|89.7|Tên trường Ký hiệu trường Tiếng Tiếng trường
+8|104.5|thông tin thông tin Việt Anh
+8|121.5|Là dãy ký tự xác định
+8|135.3|duy nhất đối tượng trong
+8|149.1|một bảng dữ liệu, được
+8|156.1|Chuỗi Character
+8|162.9|Mã đối tượng khuVucBVNNXaID khởi tạo tự động và sử
+8|169.9|ký tự String
+8|176.7|dụng làm khóa chính
+8|190.5|trong mô hình dữ liệu
+8|204.3|quan hệ
+8|218.6|Là mã số đơn vị hành
+8|232.4|chính theo quy định của
+8|239.4|Mã đơn vị
+8|246.2|Chuỗi Character Thủ tướng Chính phủ về
+8|253.2|hành chính maDVHCXa 5
+8|260.0|ký tự String việc ban hành bảng danh
+8|267.0|cấp xã
+8|273.8|mục và mã số các đơn vị
+8|287.6|hành chính Việt Nam
+8|302.4|Tên vùng cần Chuỗi Character
+8|309.2|tenVungBaoVe 50 Tên vùng quy hoạch
+8|316.2|bảo vệ ký tự String
+8|330.8|Mã mục đích Được xác định trong
+8|337.7|Chuỗi Character
+8|344.6|sử dụng theo mucDichSuDungQH 3 bảng mã: “Mục đích sử
+8|351.5|ký tự String
+8|358.4|quy hoạch dụng theo quy hoạch”
+8|374.8|Là diện tích quy hoạch,
+8|388.6|Diện tích dienTich Số thực Real đơn vị tính theo héc-ta
+8|402.4|(ha)
+8|420.6|Dữ liệu
+8|427.6|Dữ liệu đồ GM_Poly Là dữ liệu đồ họa của
+8|434.4|geo dạng
+8|441.4|họa gon đối tượng
+8|448.2|vùng
+8|471.7|đ) Lớp vùng khu vực lấn biển sử dụng cho mục đích nông nghiệp, phi
+8|488.7|nông nghiệp
+8|511.7|Tên lớp dữ liệu: KhuVucLanBien_Xa
+8|533.9|Kiểu dữ liệu không gian: Dữ liệu dạng vùng (GM_Polygon)
+8|560.8|Trường thông tin Kiểu dữ liệu
+8|574.9|Độ dài
+8|579.7|Tên Mô tả
+8|586.5|Ký hiệu trường Tiếng trường
+8|593.5|trường Tiếng Anh
+8|600.3|thông tin Việt
+8|607.3|thông tin
+8|622.4|Là dãy ký tự xác định
+8|636.1|duy nhất đối tượng
+8|649.9|trong một bảng dữ liệu,
+8|656.8|Mã đối Chuỗi
+8|663.7|khuVucLanBien_XaID CharacterString được khởi tạo tự động
+8|670.7|tượng ký tự
+8|677.5|và sử dụng làm khóa
+8|691.3|chính trong mô hình dữ
+8|705.2|liệu quan hệ
+8|721.4|Mã đơn Là mã số đơn vị hành
+8|735.2|vị hành Chuỗi chính theo quy định của
+8|742.1|maDVHCXa CharacterString 5
+8|749.0|chính cấp ký tự Thủ tướng Chính phủ về
+8|762.9|xã việc ban hành bảng danh
+9|63.3|Trường thông tin Kiểu dữ liệu
+9|77.4|Độ dài
+9|82.1|Tên Mô tả
+9|88.9|Ký hiệu trường Tiếng trường
+9|95.9|trường Tiếng Anh
+9|102.7|thông tin Việt
+9|109.7|thông tin
+9|123.7|mục và mã số các đơn vị
+9|137.6|hành chính Việt Nam
+9|153.9|Tên vùng Chuỗi
+9|160.8|tenVungBaoVe CharacterString 50 Tên vùng quy hoạch
+9|167.7|lấn biển ký tự
+9|183.9|Mã mục
+9|190.9|Được xác định trong
+9|197.7|đích sử Chuỗi
+9|204.6|mucDichSuDungQH CharacterString 3 bảng mã: “Mục đích sử
+9|211.5|dụng theo ký tự
+9|218.5|dụng theo quy hoạch”
+9|225.5|quy hoạch
+9|241.7|Là diện tích quy hoạch,
+9|248.6|Diện tích dienTich Số thực Real
+9|255.6|đơn vị tính theo héc-ta (ha)
+9|271.8|Dữ liệu Dữ liệu Là dữ liệu đồ họa của
+9|278.8|geo GM_Polygon
+9|285.6|đồ họa dạng vùng đối tượng
+9|307.0|e) Lớp kế hoạch sử dụng đất cấp xã dạng vùng
+9|330.6|Tên lớp dữ liệu: KeHoachSDDXa_Poly
+9|352.6|Kiểu dữ liệu không gian: Dữ liệu dạng vùng (GM_Polygon)
+9|381.2|Trường thông tin Kiểu dữ liệu
+9|392.0|Độ dài
+9|399.5|Mô tả
+9|404.0|Tên trường Ký hiệu trường Tiếng trường
+9|412.6|Tiếng Anh
+9|420.0|thông tin thông tin Việt
+9|440.5|Là dãy ký tự xác định
+9|455.7|duy nhất đối tượng
+9|470.7|trong một bảng dữ
+9|478.0|Chuỗi ký CharacterS
+9|485.5|Mã đối tượng keHoachSDDCapXaID liệu, được khởi tạo tự
+9|493.0|tự tring
+9|500.7|động và sử dụng làm
+9|515.7|khóa chính trong mô
+9|530.5|hình dữ liệu quan hệ
+9|550.0|Là khóa ngoại để xác
+9|565.0|Vùng kế hoạch Chuỗi ký CharacterS định vùng kế hoạch sử
+9|572.5|vungKeHoachCapXaID
+9|580.0|sử dụng đất ID tự tring dụng đất của vùng kế
+9|595.0|hoạch nào
+9|614.6|Là khóa liên kết đến
+9|622.0|Liên kết dự án Chuỗi ký CharacterS
+9|629.6|congTrinhKeHoach_XaId dữ liệu thuộc tính của
+9|637.0|kế hoạch tự tring
+9|644.6|công trình quy hoạch
+9|662.9|Là mã số đơn vị hành
+9|676.7|chính theo quy định
+9|690.5|Mã đơn vị của Thủ tướng Chính
+9|697.5|Chuỗi ký CharacterS
+9|704.3|hành chính cấp maDVHCXa 5 phủ về việc ban hành
+9|711.3|tự tring
+9|718.1|xã bảng danh mục và mã
+9|731.9|số các đơn vị hành
+9|745.8|chính Việt Nam
+10|65.0|Trường thông tin Kiểu dữ liệu
+10|75.7|Độ dài
+10|83.3|Mô tả
+10|87.7|Tên trường Ký hiệu trường Tiếng trường
+10|96.2|Tiếng Anh
+10|103.7|thông tin thông tin Việt
+10|123.1|Tên vùng kế Chuỗi ký CharacterS
+10|130.1|tenVungKeHoach 50 Tên vùng quy hoạch
+10|136.9|hoạch tự tring
+10|155.3|Được xác định trong
+10|162.1|Mã mục đích
+10|169.1|Chuỗi ký CharacterS bảng mã: “Mục đích
+10|175.9|sử dụng theo mucDichSuDungKH 3
+10|182.9|tự tring sử dụng theo kế
+10|189.7|kế hoạch
+10|196.7|hoạch”
+10|214.9|Là diện tích thực hiện
+10|228.7|trong năm kế hoạch,
+10|235.7|Diện tích dienTich Real Số thực
+10|242.5|đơn vị tính theo héc-ta
+10|256.3|(ha)
+10|274.7|Năm lập quy Số
+10|281.5|namQuyHoach Integer 4 Là năm lập quy hoạch
+10|288.5|hoạch nguyên
+10|306.7|Năm lập kế Số
+10|313.7|namLapKH Integer 4 Là năm lập kế hoạch
+10|320.5|hoạch nguyên
+10|338.9|Dữ liệu
+10|345.7|GM_Polyg Là dữ liệu đồ họa của
+10|352.7|Dữ liệu đồ họa geo dạng
+10|359.5|on đối tượng
+10|366.5|vùng
+10|388.9|g) Lớp kế hoạch sử dụng đất cấp xã dạng tuyến
+10|412.4|Tên lớp dữ liệu: KeHoachSDDPXa_Line
+10|434.5|Kiểu dữ liệu không gian: Dữ liệu dạng đường (GM_Polyline)
+10|464.4|Trường thông tin Kiểu dữ liệu
+10|479.9|Độ dài
+10|486.9|Tên Mô tả
+10|493.8|Ký hiệu trường Tiếng trường
+10|500.8|trường Tiếng Anh
+10|508.2|thông tin Việt
+10|515.7|thông tin
+10|531.6|Là dãy ký tự xác định
+10|545.3|duy nhất đối tượng
+10|559.1|trong một bảng dữ liệu,
+10|566.2|Mã đối Chuỗi
+10|572.9|keHoachSDDCapXaID CharacterString được khởi tạo tự động
+10|580.0|tượng ký tự
+10|586.7|và sử dụng làm khóa
+10|600.5|chính trong mô hình dữ
+10|614.5|liệu quan hệ
+10|630.8|Tuyến kế Là khóa ngoại để xác
+10|644.5|hoạch sử Chuỗi định vùng kế hoạch sử
+10|651.4|tuyenKeHoachCapXaID CharacterString
+10|658.3|dụng đất ký tự dụng đất của tuyến kế
+10|672.2|ID hoạch nào
+10|688.5|Liên kết Là khóa liên kết đến dữ
+10|695.3|Chuỗi
+10|702.2|dự án kế congTrinhKeHoach_XaId CharacterString liệu thuộc tính của công
+10|709.3|ký tự
+10|716.1|hoạch trình quy hoạch
+10|732.4|Mã đơn Là mã số đơn vị hành
+10|738.8|Chuỗi
+10|745.6|vị hành maDVHCXa CharacterString 5 chính theo quy định của
+10|752.6|ký tự
+10|759.9|chính cấp Thủ tướng Chính phủ về
+11|66.2|Trường thông tin Kiểu dữ liệu
+11|81.8|Độ dài
+11|88.7|Tên Mô tả
+11|95.6|Ký hiệu trường Tiếng trường
+11|102.6|trường Tiếng Anh
+11|110.0|thông tin Việt
+11|117.5|thông tin
+11|132.3|xã việc ban hành bảng danh
+11|146.1|mục và mã số các đơn vị
+11|160.1|hành chính Việt Nam
+11|176.4|Tên
+11|183.2|Chuỗi
+11|190.1|tuyến kế tenTuyenKeHoach CharacterString 50 Tên tuyến kế hoạch
+11|197.1|ký tự
+11|204.0|hoạch
+11|220.2|Mã mục
+11|234.0|đích sử Được xác định trong
+11|241.0|Chuỗi
+11|247.8|dụng mucDichSuDungKH CharacterString 3 bảng mã: “Mục đích sử
+11|254.8|ký tự
+11|261.6|theo kế dụng theo kế hoạch”
+11|275.5|hoạch
+11|291.7|Là diện tích thực hiện
+11|305.5|trong năm kế hoạch,
+11|312.5|Diện tích dienTich Real Số thực
+11|319.3|đơn vị tính theo héc-ta
+11|333.2|(ha)
+11|349.4|Năm lập
+11|356.4|Số
+11|363.1|quy namQuyHoach Integer 4 Là năm lập quy hoạch
+11|370.2|nguyên
+11|377.0|hoạch
+11|393.4|Năm lập Số
+11|400.2|namLapKH Integer 4 Là năm lập kế hoạch
+11|407.2|kế hoạch nguyên
+11|423.5|Dữ liệu
+11|430.3|Dữ liệu Là dữ liệu đồ họa của
+11|437.2|geo dạng GM_Polyline
+11|444.3|đồ họa đối tượng
+11|451.1|đường
+11|472.4|h) Lớp khu chức năng cấp xã
+11|495.9|Tên lớp dữ liệu: KhuChucNangCapXa
+11|518.0|Kiểu dữ liệu không gian: Dữ liệu dạng vùng (GM_Polygon)
+11|541.7|Kiểu dữ
+11|548.5|Trường thông tin
+11|555.5|liệu Độ dài
+11|564.1|Mô tả
+11|571.1|Tên trường Ký hiệu trường Tiếng Tiếng trường
+11|586.1|thông tin thông tin Việt Anh
+11|602.7|Là dãy ký tự xác định
+11|616.4|duy nhất đối tượng
+11|630.2|trong một bảng dữ liệu,
+11|637.1|khuChucNangCap Chuỗi ký Character
+11|644.0|Mã đối tượng được khởi tạo tự động
+11|651.1|XaID tự String
+11|657.8|và sử dụng làm khóa
+11|671.6|chính trong mô hình dữ
+11|685.5|liệu quan hệ
+11|701.7|Tên khu chức Chuỗi ký Character
+11|708.7|tenKhuChucNang 50 Tên khu chức năng
+11|715.6|năng tự String
+11|731.8|Mã loại khu Được xác định trong
+11|738.8|Chuỗi ký Character
+11|745.6|chức năng loaiKhuChucNang 3 bảng mã: “Loại khu
+11|752.6|tự String
+11|759.6|cấp xã chức năng cấp xã”
+12|60.0|Kiểu dữ
+12|66.8|Trường thông tin
+12|73.8|liệu Độ dài
+12|82.4|Mô tả
+12|89.4|Tên trường Ký hiệu trường Tiếng Tiếng trường
+12|104.4|thông tin thông tin Việt Anh
+12|120.9|Năm lập quy Số
+12|127.8|namQuyHoach Integer 4 Là năm lập quy hoạch
+12|134.7|hoạch nguyên
+12|150.9|Dữ liệu
+12|157.9|Dữ liệu đồ GM_Poly Là dữ liệu đồ họa của
+12|164.7|geo dạng
+12|171.7|họa gon đối tượng
+12|178.7|vùng
+12|200.0|i) Lớp kế hoạch sử dụng đất cấp xã dạng điểm
+12|223.5|Tên lớp dữ liệu: KeHoachSDDXa_Point
+12|245.6|Kiểu dữ liệu không gian: Dữ liệu dạng điểm (GM_Point)
+12|275.5|Trường thông tin Kiểu dữ liệu
+12|291.0|Độ dài
+12|298.0|Tên Mô tả
+12|304.9|Ký hiệu trường Tiếng trường
+12|311.9|trường Tiếng Anh
+12|319.3|thông tin Việt
+12|326.8|thông tin
+12|342.7|Là dãy ký tự xác định
+12|356.4|duy nhất đối tượng
+12|370.2|trong một bảng dữ
+12|377.3|Mã đối Chuỗi
+12|384.0|keHoachSDDCapXaID CharacterString liệu, được khởi tạo tự
+12|391.1|tượng ký tự
+12|397.8|động và sử dụng làm
+12|411.6|khóa chính trong mô
+12|425.5|hình dữ liệu quan hệ
+12|441.9|Điểm kế Là khóa ngoại để
+12|455.5|hoạch sử Chuỗi xác định điểm kế
+12|462.5|diemKeHoachCapXaID CharacterString
+12|469.3|dụng đất ký tự hoạch sử dụng đất
+12|483.3|ID của kế hoạch nào
+12|499.6|Liên kết Là khóa liên kết đến
+12|506.4|Chuỗi
+12|513.3|dự án kế congTrinhKeHoach_XaId CharacterString dữ liệu thuộc tính của
+12|520.2|ký tự
+12|527.2|hoạch công trình kế hoạch
+12|543.4|Là mã số đơn vị
+12|557.2|hành chính theo quy
+12|571.0|định của Thủ tướng
+12|578.0|Mã đơn vị
+12|584.8|Chuỗi Chính phủ về việc
+12|591.7|hành chính maDVHCXa CharacterString 5
+12|598.6|ký tự ban hành bảng danh
+12|605.6|cấp xã
+12|612.4|mục và mã số các
+12|626.2|đơn vị hành chính
+12|640.1|Việt Nam
+12|656.3|Tên điểm Chuỗi
+12|663.3|tenDiemQuyHoachKeHoach CharacterString 50 Tên điểm kế hoạch
+12|670.1|kế hoạch ký tự
+12|686.5|Mã mục Được xác định trong
+12|700.1|đích sử Chuỗi bảng mã: “Mục đích
+12|707.1|mucDichSuDungKH CharacterString 3
+12|713.9|dụng theo ký tự sử dụng theo kế
+12|727.9|kế hoạch hoạch”
+12|744.2|Là diện tích thực
+12|757.5|Diện tích dienTich Real Số thực hiện trong năm kế
+12|771.7|hoạch, đơn vị tính
+13|66.2|Trường thông tin Kiểu dữ liệu
+13|81.8|Độ dài
+13|88.7|Tên Mô tả
+13|95.6|Ký hiệu trường Tiếng trường
+13|102.6|trường Tiếng Anh
+13|110.0|thông tin Việt
+13|117.5|thông tin
+13|132.5|theo héc-ta (ha)
+13|162.3|Năm lập Số Là năm lập quy
+13|169.2|namQuyHoach Integer 4
+13|176.1|quy hoạch nguyên hoạch
+13|192.3|Năm lập Số Là năm lập kế
+13|199.3|namLapKH Integer 4
+13|206.3|kế hoạch nguyên hoạch
+13|222.5|Dữ liệu
+13|229.4|Dữ liệu đồ Là dữ liệu đồ họa
+13|236.3|geo dạng GM_Point
+13|243.2|họa của đối tượng
+13|250.2|điểm
+13|273.3|2. Bổ sung Bảng “3.3.4. Nhóm dữ liệu quy hoạch, kế hoạch sử dụng đất
+13|291.3|cấp xã” tại Phụ lục I ban hành kèm theo Thông tư như sau:
+13|315.3|“3.3.4. Nhóm dữ liệu quy hoạch, kế hoạch sử dụng đất cấp xã
+13|339.3|a) Dữ liệu về quy hoạch sử dụng đất cấp xã
+13|363.3|Tên bảng dữ liệu: TTQuyHoachSDD_Xa
+13|393.4|Trường thông tin Kiểu dữ liệu
+13|407.4|Độ dài
+13|414.3|Tên Mô tả
+13|421.2|Ký hiệu Tiếng trường
+13|428.8|trường Tiếng Anh
+13|435.6|trường thông tin Việt
+13|442.6|thông tin
+13|456.6|Là dãy ký tự xác định
+13|470.4|duy nhất đối tượng trong
+13|484.2|một bảng dữ liệu, được
+13|491.1|Mã đối Chuỗi
+13|498.0|ttQuyHoachSDDXaID CharacterString khởi tạo tự động và sử
+13|504.9|tượng kí tự
+13|511.8|dụng làm khóa chính
+13|525.6|trong mô hình dữ liệu
+13|539.4|quan hệ
+13|555.7|Là mã số đơn vị hành
+13|569.5|chính theo quy định của
+13|576.4|Mã đơn vị
+13|583.4|Chuỗi Thủ tướng Chính phủ về
+13|590.2|hành chính maDVHCXa CharacterString 5
+13|597.2|ký tự việc ban hành bảng danh
+13|604.0|cấp xã
+13|611.0|mục và mã số các đơn vị
+13|624.8|hành chính Việt Nam
+13|643.0|Năm thành Số
+13|650.0|namThanhLap Integer 4 Là năm thành lập bản đồ
+13|656.8|lập nguyên
+13|675.2|Là mẫu số tỷ lệ của bản
+13|688.9|đồ quy hoạch, kế hoạch
+13|702.7|sử dụng đất. Chỉ áp dụng
+13|715.5|Tỷ lệ bản Số thuộc tính này trong
+13|722.5|tyLeBanDo Integer 10
+13|729.3|đồ nguyên trường hợp xây dựng dữ
+13|744.1|liệu quy hoạch từ nguồn
+13|757.9|bản đồ quy hoạch, kế
+13|771.7|hoạch sử dụng đất đã
+14|66.1|Trường thông tin Kiểu dữ liệu
+14|80.1|Độ dài
+14|87.1|Tên Mô tả
+14|93.9|Ký hiệu Tiếng trường
+14|101.5|trường Tiếng Anh
+14|108.5|trường thông tin Việt
+14|115.3|thông tin
+14|129.3|thành lập trước đây
+14|160.3|Là nguồn tài liệu dùng
+14|174.0|Nguồn Chuỗi để thành lập bản đồ quy
+14|180.9|nguonThanhLap CharacterString 20
+14|187.8|thành lập kí tự hoạch, kế hoạch sử dụng
+14|201.6|đất
+14|219.9|Là tên cơ quan có thẩm
+14|233.7|Cơ quan Chuỗi quyền phê duyệt bản đồ
+14|240.7|coQuanDuyet CharacterString 50
+14|247.6|duyệt kí tự quy hoạch, kế hoạch sử
+14|261.4|dụng đất
+14|279.7|Là tên cơ quan thành lập
+14|286.6|Cơ quan Chuỗi
+14|293.4|coQuanLap CharacterString 50 bản đồ quy hoạch, kế
+14|300.4|lập kí tự
+14|307.2|hoạch sử dụng đất
+14|325.6|Là tên đơn vị tư vấn lập
+14|339.4|Đơn vị tư Chuỗi bản đồ quy hoạch, kế
+14|346.3|donViTuVan CharacterString 50
+14|353.2|vấn kí tự hoạch sử dụng đất cấp
+14|367.0|tỉnh
+14|385.2|Là ngày phê duyệt bản
+14|392.2|Ngày phê Ngày
+14|399.0|ngayPheDuyet Date 10 đồ quy hoạch sử dụng
+14|406.0|duyệt tháng
+14|412.8|cấp tỉnh
+14|431.2|Liên kết Liên kết đến dữ liệu phi
+14|445.0|file cấu trúc
+14|473.4|b) Dữ liệu về kế hoạch sử dụng đất cấp xã
+14|496.8|Tên bảng dữ liệu: TTKeHoachSDD_Xa
+14|528.0|Trường thông tin Kiểu dữ liệu
+14|537.1|Độ dài
+14|544.1|Mô tả
+14|550.9|Tên trường Ký hiệu Tiếng trường
+14|558.5|Tiếng Anh
+14|565.3|thông tin trường thông tin Việt
+14|583.5|Là dãy ký tự xác định
+14|597.3|duy nhất đối tượng
+14|611.1|trong một bảng dữ
+14|618.1|Mã đối Chuỗi
+14|624.9|ttKeHoachSDDXaID CharacterString liệu, được khởi tạo tự
+14|631.7|tượng kí tự
+14|638.7|động và sử dụng làm
+14|652.5|khóa chính trong mô
+14|666.3|hình dữ liệu quan hệ
+14|684.5|Là mã số đơn vị hành
+14|698.3|chính theo quy định
+14|712.1|Mã đơn vị của Thủ tướng Chính
+14|719.1|Chuỗi
+14|725.9|hành chính maDVHCXa CharacterString 5 phủ về việc ban hành
+14|732.9|ký tự
+14|739.7|cấp xã bảng danh mục và mã
+14|753.6|số các đơn vị hành
+14|767.4|chính Việt Nam
+15|66.2|Trường thông tin Kiểu dữ liệu
+15|75.3|Độ dài
+15|82.2|Mô tả
+15|89.1|Tên trường Ký hiệu Tiếng trường
+15|96.7|Tiếng Anh
+15|103.5|thông tin trường thông tin Việt
+15|121.7|Năm thành Số Là năm thành lập
+15|128.5|namThanhLap Integer 4
+15|135.3|lập nguyên bản đồ
+15|153.7|Là mẫu số tỷ lệ của
+15|167.5|bản đồ kế hoạch sử
+15|181.3|dụng đất. Chỉ áp
+15|195.1|dụng thuộc tính này
+15|208.9|Số trong trường hợp xây
+15|215.9|Tỷ lệ bản đồ tyLeBanDo Integer 10
+15|222.7|nguyên dựng dữ liệu kế
+15|236.5|hoạch từ nguồn bản
+15|250.3|đồ kế hoạch sử dụng
+15|264.1|đất đã thành lập trước
+15|277.9|đây
+15|296.2|Là nguồn tài liệu
+15|310.0|Nguồn thành Chuỗi dùng để thành lập
+15|316.9|nguonThanhLap CharacterString 20
+15|323.8|lập kí tự bản đồ kế hoạch sử
+15|337.6|dụng đất
+15|355.9|Là tên cơ quan có
+15|369.7|Cơ quan Chuỗi thẩm quyền phê
+15|376.6|coQuanDuyet CharacterString 50
+15|383.5|duyệt kí tự duyệt bản đồ kế
+15|397.3|hoạch sử dụng đất
+15|415.6|Là tên cơ quan thành
+15|422.5|Chuỗi
+15|429.4|Cơ quan lập coQuanLap CharacterString 50 lập bản đồ kế hoạch
+15|436.3|kí tự
+15|443.2|sử dụng đất
+15|461.5|Là tên đơn vị tư vấn
+15|468.4|Đơn vị tư Chuỗi
+15|475.2|donViTuVan CharacterString 50 lập bản đồ kế hoạch
+15|482.2|vấn kí tự
+15|489.0|sử dụng đất cấp tỉnh
+15|507.4|Là ngày phê duyệt
+15|514.3|Ngày phê Ngày
+15|521.2|ngayPheDuyet Date 10 bản đồ kế hoạch sử
+15|528.0|duyệt tháng
+15|535.0|dụng cấp tỉnh
+15|553.3|Liên kết đến dữ liệu
+15|560.2|Liên kết file
+15|567.0|phi cấu trúc
+15|589.6|c) Dữ liệu về công trình quy hoạch, kế hoạch sử dụng đất cấp xã
+15|613.0|Tên bảng dữ liệu: CongTrinhQHKH_Xa
+15|644.0|Trường thông tin Kiểu dữ liệu Độ
+15|659.9|dài Mô tả
+15|667.3|Tên trường Ký hiệu Tiếng
+15|673.7|Tiếng Anh trường
+15|680.9|thông tin trường thông tin Việt
+15|699.1|Là dãy ký tự xác
+15|712.9|định duy nhất đối
+15|725.7|Mã đối Chuỗi tượng trong một
+15|732.5|CongTrinhKeHoachXaID CharacterString
+15|739.5|tượng kí tự bảng dữ liệu,
+15|754.3|được khởi tạo tự
+15|768.1|động và sử dụng
+16|65.8|Trường thông tin Kiểu dữ liệu Độ
+16|81.9|dài Mô tả
+16|89.3|Tên trường Ký hiệu Tiếng
+16|95.7|Tiếng Anh trường
+16|102.9|thông tin trường thông tin Việt
+16|119.0|làm khóa chính
+16|132.8|trong mô hình dữ
+16|146.6|liệu quan hệ
+16|165.0|Là mã số đơn vị
+16|178.7|hành chính theo
+16|192.5|quy định của
+16|206.3|Thủ tướng
+16|213.2|Mã đơn vị
+16|220.1|Chuỗi Chính phủ về
+16|227.0|hành chính maDVHCXa CharacterString 5
+16|233.9|ký tự việc ban hành
+16|240.8|cấp xã
+16|247.7|bảng danh mục
+16|261.5|và mã số các
+16|275.3|đơn vị hành
+16|289.1|chính Việt Nam
+16|307.4|Tên công Chuỗi Tên công trình,
+16|314.4|tenCongTrinh CharacterString 20
+16|321.2|trình dự án ký tự dự án
+16|339.6|Là loại công
+16|346.4|Loại công Chuỗi
+16|353.3|loaiCongTrinh CharacterString 10 trình quy hoạch
+16|360.2|trình ký tự
+16|367.1|hoặc kế hoạch
+16|385.4|Là diện tích của
+16|399.2|Diện tích dienTich Số thực Real công trình, dự
+16|413.1|án
+16|431.4|Là diện tích của
+16|438.3|Diện tích
+16|445.1|dienTichTangThem Số thực Real công trình được
+16|452.1|tăng thêm
+16|458.9|xác định tăng thêm
+16|477.3|Là mục đích sử
+16|484.2|Mã mục
+16|491.1|dụng theo kế
+16|497.9|đích sử Số
+16|504.9|mucDichSuDungKH Integer 3 hoạch nằm trong
+16|511.7|dụng theo nguyên
+16|518.7|danh mục bảng
+16|525.5|kế hoạch
+16|532.5|mã
+16|550.8|Là mục đích kèm
+16|557.7|Mục đích,
+16|564.5|diện tích cần
+16|571.5|diện tích
+16|578.3|mucDichSuDungChuyenM Chuỗi chuyển mục đích
+16|585.3|chuyển CharacterString 50
+16|592.1|DSD ký tự sử dụng ví dụ
+16|599.1|mục đích
+16|605.9|LUC(500)+CLN(
+16|612.9|sử dụng
+16|619.7|1000)
+16|638.1|Năm lập kế Số Là năm lập kế
+16|644.9|namKeHoach Integer 4
+16|651.9|hoạch nguyên hoạch
+16|670.1|Là năm thực
+16|677.1|Năm thực Số
+16|683.9|namThucHien Integer 4 hiện theo kế
+16|690.9|hiện nguyên
+16|697.7|hoạch
+16|716.1|Ghi chú công
+16|722.9|Chuỗi
+16|729.9|Ghi chú ghiChu CharacterString 255 trình dự án cấp
+16|736.7|ký tự
+16|743.7|xã
+17|65.8|Trường thông tin Kiểu dữ liệu Độ
+17|81.9|dài Mô tả
+17|89.3|Tên trường Ký hiệu Tiếng
+17|95.7|Tiếng Anh trường
+17|102.9|thông tin trường thông tin Việt
+17|121.1|Liên kết
+17|127.9|Liên kết đến
+17|134.9|không gian Chuỗi
+17|141.7|vungQuyHoachXaID CharacterString không gian vùng
+17|148.7|vùng quy ký tự
+17|155.5|quy hoạch
+17|162.5|hoạch
+17|180.7|Liên kết
+17|187.7|Liên kết đến
+17|194.5|không gian Chuỗi
+17|201.5|diemQuyHoach_XaID CharacterString không gian vùng
+17|208.3|điểm quy ký tự
+17|215.3|quy hoạch
+17|222.1|hoạch
+17|240.5|Liên kết
+17|247.3|Liên kết đến
+17|254.3|không gian Chuỗi
+17|261.1|vungKeHoachCapXaID CharacterString không gian vùng
+17|268.1|vùng kế ký tự
+17|274.9|kế hoạch
+17|281.9|hoạch
+17|300.1|Liên kết
+17|307.1|Liên kết đến
+17|313.9|không gian Chuỗi
+17|320.9|diemKeHoachCapXaID CharacterString không gian vùng
+17|327.7|điểm kế ký tự
+17|334.7|kế hoạch
+17|341.5|hoạch
+17|365.8|Điều 5. Sửa đổi, bổ sung một số nội dung của Thông tư số
+17|383.8|10/2024/TT-BTNMT ngày 31 ngày 7 tháng 2024 của Bộ trưởng Bộ Tài
+17|401.8|nguyên và Môi trường quy định về hồ sơ địa chính, Giấy chứng nhận quyền
+17|419.9|sử dụng đất, quyền sở hữu tài sản gắn liền với đất
+17|443.9|1. Sửa đổi, bổ sung điểm b khoản 5 Điều 8 như sau:
+17|467.9|“b) Việc thể hiện hình thức sử dụng đất như sau:
+17|491.9|- Hình thức sử dụng đất riêng được thể hiện: “Sử dụng riêng”;
+17|515.9|- Hình thức sử dụng đất chung được thể hiện: “Sử dụng chung”;
+17|539.9|- Trường hợp thửa đất thuộc quyền sử dụng chung của vợ và chồng hoặc
+17|557.9|của nhóm người sử dụng đất thì thể hiện: “Sử dụng chung của vợ và chồng
+17|575.9|(hoặc Sử dụng chung của nhóm người được cấp Giấy chứng nhận)”;
+17|599.9|- Trường hợp thửa đất có nhà chung cư, công trình xây dựng khác mà chủ
+17|617.9|đầu tư đã bán căn hộ, công trình xây dựng, hạng mục công trình xây dựng đầu tiên
+17|635.9|thì Giấy chứng nhận cấp cho chủ sở hữu căn hộ chung cư, công trình xây dựng,
+17|653.9|hạng mục công trình xây dựng thể hiện “Sử dụng chung của các chủ sở hữu căn hộ
+17|671.9|chung cư (hoặc công trình xây dựng, hạng mục công trình xây dựng)”;
+17|695.9|- Trường hợp thửa đất có phần diện tích thuộc quyền sử dụng chung
+17|713.9|của nhiều người sử dụng đất và có phần diện tích thuộc quyền sử dụng riêng
+17|730.8|của từng người sử dụng đất thì thể hiện: “… m2 sử dụng chung; … m2 sử
+17|749.9|dụng riêng”;
+18|59.6|- Trường hợp thửa đất có nhiều loại đất và có hình thức sử dụng chung, sử
+18|77.1|dụng riêng đối với từng loại đất thì lần lượt ghi “Sử dụng riêng” và loại đất sử
+18|94.6|dụng, diện tích đất sử dụng riêng; ghi “Sử dụng chung” và loại đất sử dụng, diện
+18|111.0|tích đất sử dụng chung. Ví dụ: “Sử dụng riêng: Đất ở 120m2, đất trồng cây lâu
+18|128.6|năm 300m2; Sử dụng chung: Đất ở 50m2, đất trồng cây hằng năm 200m2”.”.
+18|153.2|2. Bổ sung một khổ vào cuối khoản 3 Điều 10 như sau:
+18|176.6|“Trường hợp tài sản thuộc quyền sở hữu của vợ và chồng hoặc của nhóm
+18|194.1|người sở hữu thì thể hiện: “Sở hữu chung của vợ và chồng (hoặc Sở hữu chung
+18|211.6|của nhóm người được cấp Giấy chứng nhận).”.
+18|235.1|3. Sửa đổi, bổ sung khoản 3 Điều 15 như sau:
+18|258.7|“3. Hai (02) ký tự đầu tiên của Mã Giấy chứng nhận thể hiện thẩm quyền
+18|276.2|cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất,
+18|293.6|cụ thể như sau:
+18|317.1|a) Trường hợp cơ quan có chức năng quản lý đất đai cấp tỉnh cấp Giấy
+18|334.6|chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất lần đầu thì
+18|352.2|thể hiện: “T1”;
+18|375.7|b) Trường hợp Văn phòng đăng ký đất đai cấp Giấy chứng nhận quyền sử
+18|393.2|dụng đất, quyền sở hữu tài sản gắn liền với đất cho tổ chức, cá nhân nước ngoài
+18|410.6|khi thực hiện thủ tục đăng ký biến động đất đai, tài sản gắn liền với đất thì thể
+18|428.1|hiện: “T2”;
+18|451.7|c) Trường hợp Văn phòng đăng ký đất đai cấp Giấy chứng nhận quyền sử
+18|469.2|dụng đất, quyền sở hữu tài sản gắn liền với đất cho cá nhân, người gốc Việt
+18|486.7|Nam định cư ở nước ngoài, cộng đồng dân cư khi thực hiện thủ tục đăng ký biến
+18|504.2|động đất đai, tài sản gắn liền với đất thì thể hiện: “T3”;
+18|527.6|d) Trường hợp Chủ tịch Ủy ban nhân dân cấp xã cấp Giấy chứng nhận
+18|545.1|quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất lần đầu thì thể hiện: “X1”;
+18|568.7|đ) Trường hợp Chi nhánh Văn phòng đăng ký đất đai cấp Giấy chứng
+18|586.2|nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất cho cá nhân,
+18|603.7|người gốc Việt Nam định cư ở nước ngoài, cộng đồng dân cư khi thực hiện thủ
+18|621.3|tục đăng ký biến động đất đai, tài sản gắn liền với đất thì thể hiện: “X2”.”.
+18|644.7|4. Sửa đổi, bổ sung khoản 3 Điều 26 như sau:
+18|668.2|“3. Cơ quan chủ trì bàn giao hồ sơ địa chính quy định như sau:
+18|691.7|a) Sở Nông nghiệp và Môi trường chủ trì việc bàn giao hồ sơ địa
+18|709.2|chính giữa đơn vị tư vấn xây dựng hồ sơ địa chính với Văn phòng đăng ký
+18|726.7|đất đai thuộc Sở Nông nghiệp và Môi trường; giữa các Chi nhánh Văn
+18|744.3|phòng đăng ký đất đai trong trường hợp có điều chuyển, sáp nhập, điều
+18|761.7|chỉnh địa giới hành chính;
+19|60.0|b) Văn phòng đăng ký đất đai thuộc Sở Nông nghiệp và Môi trường chủ
+19|78.1|trì việc bàn giao hồ sơ địa chính cho Chi nhánh Văn phòng đăng ký đất đai hoặc
+19|96.1|giữa các Chi nhánh Văn phòng đăng ký đất đai; bàn giao bản sao hồ sơ địa chính
+19|114.1|giữa Chi nhánh Văn phòng đăng ký đất đai với Ủy ban nhân dân cấp xã; bàn
+19|132.1|giao hồ sơ địa chính giữa các đơn vị hành chính cấp xã do điều chuyển, sáp
+19|150.1|nhập, điều chỉnh địa giới hành chính.”.
+19|174.1|5. Sửa đổi, bổ sung điểm b và điểm c khoản 1 Điều 38 như sau:
+19|198.1|“b) Trường hợp Chủ tịch Ủy ban nhân dân cấp xã cấp Giấy chứng nhận
+19|216.1|thì ghi như sau:
+19|240.1|CHỦ TỊCH
+19|264.1|ỦY BAN NHÂN DÂN … (ghi tên đơn vị hành chính cấp xã)
+19|288.1|Chữ ký, đóng dấu của Ủy ban nhân dân, họ và tên người ký;
+19|312.1|c) Trường hợp cơ quan cấp Giấy chứng nhận là Sở Nông nghiệp và Môi
+19|330.1|trường thì ghi như sau:
+19|354.1|SỞ NÔNG NGHIỆP VÀ MÔI TRƯỜNG … (ghi tên đơn vị hành chính cấp tỉnh)
+19|378.1|GIÁM ĐỐC
+19|402.1|Chữ ký, đóng dấu của Sở Nông nghiệp và Môi trường và họ tên người ký;”.
+19|426.1|6. Sửa đổi, bổ sung Phụ lục số 02 như sau:
+19|450.1|“PHỤ LỤC SỐ 02
+19|474.1|BẢNG THÔNG SỐ KỸ THUẬT VỀ GIẤY NGUYÊN LIỆU ĐỂ IN
+19|492.1|PHÔI GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT,
+19|510.1|QUYỀN SỞ HỮU TÀI SẢN GẮN LIỀN VỚI ĐẤT
+19|547.0|Chỉ tiêu kỹ thuật
+19|553.8|STT Nội dung Đơn vị Ghi chú
+19|560.7|sau lão hóa
+19|580.0|Bột hóa học tẩy
+19|587.0|1 Thành phần bột giấy
+19|593.8|trắng
+19|613.4|Giấy in Offset
+19|620.2|2 Loại giấy
+19|627.1|Woodfree
+19|646.6|3 Khổ giấy mm 210x297
+19|666.4|1. Định lượng của giấy nguyên
+19|678.8|liệu khi cung cấp từ 165g/m2
+19|692.6|đến 170g/m2.
+19|700.5|4 Định lượng g/m2 (165 - 170) ±4%
+19|709.7|2. Định lượng của giấy nguyên
+19|723.5|liệu khi kiểm tra có biên độ từ
+19|735.9|158,4g/m2 đến 176,8g/m2.
+20|60.9|Chỉ tiêu kỹ thuật
+20|67.8|STT Nội dung Đơn vị Ghi chú
+20|74.6|sau lão hóa
+20|92.7|1. Độ dầy của giấy nguyên liệu
+20|106.5|khi cung cấp từ 214 µm đến
+20|120.3|220 µm.
+20|128.3|5 Độ dầy µm (214-220) ±5
+20|136.1|2. Độ dầy của giấy nguyên liệu
+20|149.9|khi kiểm tra có biên độ từ 209
+20|163.7|µm đến 225 µm.
+20|183.6|Độ bền kéo:
+20|201.8|6 - Chiều dọc kg/15mm ≥ 10,0
+20|221.7|- Chiều ngang kg/15mm ≥ 5,0
+20|241.2|Độ bền xé:
+20|259.4|7 - Chiều dọc g ≥ 90
+20|278.9|- Chiều ngang g ≥ 90
+20|298.3|8 Độ chịu bục kPa 350
+20|319.0|9 Độ trắng ISO % ≥ 95
+20|339.6|10 pH nước chiết 7,0 - 10,0
+20|360.1|11 Độ đục % ≥ 85
+20|380.8|12 Độ nhẵn Bekk giây ≥ 20,0
+20|399.9|13 Độ hút nước Cobb 60 g/m2 20-25
+20|422.4|14 Tuổi thọ năm > 100-<300
+20|448.2|7. Sửa đổi, bổ sung Phụ lục số 03 như sau:
+20|472.2|a) Sửa đổi, bổ sung nội dung a điểm 1 như sau:
+20|496.2|“a) Sơ đồ thửa đất được thể hiện trên cơ sở bản đồ địa chính hoặc mảnh
+20|514.2|trích đo bản đồ địa chính đã được sử dụng để cấp Giấy chứng nhận. Nội dung sơ
+20|532.2|đồ thể hiện các thông tin theo quy định tại điểm a khoản 1 Điều 39 của Thông tư
+20|550.2|này, trong đó thể hiện mốc giới quy hoạch sử dụng đất cấp huyện (trước ngày 01
+20|568.2|tháng 7 năm 2025) hoặc quy hoạch sử dụng đất cấp xã hoặc một trong các quy
+20|586.2|hoạch theo quy định của pháp luật về quy hoạch đô thị và nông thôn đối với nơi
+20|604.2|không lập quy hoạch sử dụng đất.
+20|628.2|Cạnh thửa đất thể hiện trên sơ đồ bằng đường nét liền khép kín; chiều dài
+20|646.2|các cạnh thửa đất thể hiện trên sơ đồ theo đơn vị mét (m), được làm tròn đến hai
+20|664.2|(02) chữ số thập phân (Hình 1, Hình 3, Hình 4). Trường hợp thửa đất có nhiều
+20|682.2|cạnh thửa, không đủ chỗ thể hiện chiều dài các cạnh thửa trên sơ đồ thì đánh số
+20|700.2|hiệu các đỉnh thửa bằng các chữ số tự nhiên theo chiều kim đồng hồ và lập biểu
+20|718.2|thể hiện chiều dài các cạnh thửa tại vị trí thích hợp trong sơ đồ thửa đất (Hình 2).
+20|742.2|Trường hợp thửa đất có ranh giới là đường cong thì thể hiện tổng chiều
+20|760.2|dài đường cong đó (Hình 3);”;
+21|60.0|b) Thay thế “Hình 2. Sơ đồ thửa đất có nhiều cạnh thửa” bằng “Hình 2.
+21|78.1|Sơ đồ thửa đất có nhiều cạnh thửa” như sau:
+21|100.6|Hình 2. Sơ đồ thửa đất có nhiều cạnh thửa
+21|348.2|Điều 6. Sửa đổi, bổ sung một số nội dung của Thông tư số
+21|366.2|11/2024/TT-BTNMT ngày 31 tháng 7 năm 2024 của Bộ trưởng Bộ Tài
+21|384.2|nguyên và Môi trường quy định kỹ thuật điều tra, đánh giá đất đai; kỹ
+21|402.2|thuật bảo vệ, cải tạo, phục hồi đất
+21|426.2|1. Sửa đổi, bổ sung điểm c khoản 1 Điều 5 như sau:
+21|450.2|“c) Bản đồ điều tra thực địa đối với điều tra, đánh giá ô nhiễm đất cấp tỉnh
+21|468.2|được lập cho từng khu vực đất bị ô nhiễm tùy thuộc vào phạm vi ảnh hưởng của
+21|486.2|nguồn gây ô nhiễm trên nền bản đồ hiện trạng sử dụng đất cấp xã cùng kỳ, tỷ lệ
+21|504.2|từ 1:2.000 đến 1:25.000.”.
+21|528.2|2. Sửa đổi, bổ sung chỉ tiêu số 2 Bảng 11/CLĐ Phân cấp chỉ tiêu đánh giá
+21|546.2|tính chất vật lý tại Phụ lục II như sau:
+21|574.7|Chỉ tiêu Phân cấp Ký hiệu Đánh giá
+21|600.5|Đất bị nén nhẹ (≤ 1) Dt1 100
+21|611.3|2. Dung
+21|626.2|trọng Đất bị nén trung bình (>1 - ≤ 1,2) Dt2 70
+21|639.6|(g/cm3)
+21|652.6|Đất bị nén nặng (> 1,2) Dt3 40
+21|674.3|Điều 7. Bổ sung Điều 139a vào sau Điều 139 của Thông tư số
+21|691.7|25/2024/TT-BTNMT ngày 26 tháng 11 năm 2024 của Bộ trưởng Bộ Tài
+21|709.2|nguyên và Môi trường quy định về quy trình xây dựng cơ sở dữ liệu quốc
+21|726.7|gia về đất đai như sau:
+21|745.2|“Điều 139a. Chỉnh lý cơ sở dữ liệu đất đai khi thực hiện sắp xếp đơn vị
+21|763.7|hành chính cấp tỉnh, cấp xã
+22|60.0|Việc chỉnh lý cơ sở dữ liệu đất đai được thực hiện đồng thời với việc chỉnh
+22|78.1|lý hồ sơ địa chính. Việc chỉnh lý, bổ sung vào cơ sở dữ liệu quốc gia về đất đai
+22|96.1|được thực hiện như sau:
+22|114.1|1. Công tác chuẩn bị
+22|132.1|Lập kế hoạch thi công chi tiết; Chuẩn bị nhân lực, địa điểm làm việc;
+22|150.1|Chuẩn bị vật tư, thiết bị, dụng cụ, phần mềm phục vụ cho công tác chỉnh lý cơ
+22|168.1|sở dữ liệu đất đai khi thực hiện sắp xếp đơn vị hành chính cấp tỉnh, cấp xã.
+22|186.1|2. Thu thập, đánh giá tài liệu
+22|204.1|a) Thu thập các tài liệu, dữ liệu đất đai bao gồm: hồ sơ địa chính, bản đồ
+22|222.1|địa chính đã được chỉnh lý sau khi sắp xếp đơn vị hành chính;
+22|240.1|b) Lập bản tham chiếu các thửa đất, tài sản gắn liền với đất của cơ sở dữ
+22|258.1|liệu đất đai cần chỉnh lý sau khi sắp xếp đơn vị hành chính.
+22|276.1|3. Chỉnh lý dữ liệu không gian đất đai
+22|294.1|a) Chỉnh lý dữ liệu không gian đất đai nền theo địa giới hành chính mới do
+22|312.1|cơ quan có thẩm quyền phê duyệt. Lớp dữ liệu đường địa giới hành chính cấp
+22|330.1|huyện, lớp dữ liệu địa phận hành chính cấp huyện đã xây dựng chuyển sang lưu
+22|348.1|trữ để phục vụ công tác quản lý, tra cứu;
+22|366.1|b) Chỉnh lý dữ liệu không gian của thửa đất, tài sản gắn liền với đất: cập
+22|384.1|nhật, bổ sung các thông tin về mã đơn vị hành chính cấp xã, số hiệu tờ bản đồ;
+22|402.1|số thửa đất; địa chỉ theo đơn vị hành chính mới;
+22|420.1|c) Chỉnh lý dữ liệu không gian địa chính của dữ liệu không gian đất đai
+22|438.1|chuyên đề theo hệ thống bản đồ địa chính đã được chỉnh lý.
+22|456.1|Dữ liệu không gian địa chính trước khi chỉnh lý được tổ chức lưu trữ, quản
+22|474.1|lý theo nguyên tắc quản lý thông tin lịch sử thay đổi của dữ liệu địa chính.
+22|492.1|4. Chỉnh lý dữ liệu thuộc tính địa chính
+22|510.1|Cập nhật, bổ sung nhóm dữ liệu về thửa đất và nhóm dữ liệu về tài sản gắn
+22|528.1|liền với đất với các trường thông tin về mã đơn vị hành chính, số hiệu tờ bản đồ,
+22|546.1|số thửa đất, địa chỉ theo đơn vị hành chính mới.
+22|564.1|Dữ liệu thuộc tính địa chính trước khi chỉnh lý được tổ chức lưu trữ, quản
+22|582.1|lý theo nguyên tắc quản lý thông tin lịch sử thay đổi của dữ liệu địa chính.
+22|606.1|5. Cập nhật dữ liệu đất đai phi cấu trúc của tài liệu về địa chính để đảm bảo
+22|624.1|liên kết tới dữ liệu thửa đất.
+22|648.1|6. Kiểm tra, nghiệm thu cơ sở dữ liệu địa chính.
+22|666.1|7. Đối soát, tích hợp dữ liệu vào hệ thống đang quản lý, vận hành cơ sở dữ
+22|684.1|liệu đất đai ở địa phương.”.
+22|708.1|Điều 8. Sửa đổi, bổ sung một số nội dung của Thông tư số
+22|726.1|26/2024/TT-BTNMT ngày 26 tháng 11 năm 2024 của Bộ trưởng Bộ Tài
+22|744.2|nguyên và Môi trường quy định kỹ thuật về đo đạc lập bản đồ địa chính
+22|762.2|1. Sửa đổi, bổ sung khoản 6 Điều 18 như sau:
+23|60.0|“6. Mảnh trích đo bản đồ địa chính được biên tập, trình bày và ký xác
+23|78.1|nhận theo mẫu quy định điểm 4 mục III Phụ lục số 22 kèm theo Thông tư này.
+23|96.1|Trường hợp trích đo bản đồ địa chính phục vụ đăng ký đất đai, cấp Giấy chứng
+23|114.1|nhận thuộc thẩm quyền của cấp xã thì mảnh trích đo bản đồ địa chính được biên
+23|132.1|tập, trình bày và ký xác nhận theo mẫu quy định điểm 5 mục III Phụ lục số 22
+23|150.1|kèm theo Thông tư này.
+23|168.1|Mảnh trích đo bản đồ địa chính giấy được in trên khổ giấy từ A4 đến A0
+23|186.1|tùy theo quy mô diện tích thửa đất trích đo và tỷ lệ trích đo để thể hiện được trọn
+23|204.1|vẹn thửa đất trích đo và trong phạm vi khung bản đồ địa chính theo tỷ lệ cần
+23|221.0|thành lập. Giấy in có định lượng 120g/m2 trở lên, bằng máy chuyên dụng in bản
+23|240.1|đồ, chế độ in đạt độ phân giải tối thiểu 1200 x 600 dpi, mực in chất lượng cao,
+23|258.1|phù hợp với yêu cầu kỹ thuật máy.”.
+23|276.1|2. Bổ sung điểm c vào sau điểm b khoản 2 Điều 23 như sau:
+23|294.1|“c) Trường hợp trích đo bản đồ địa chính phục vụ đăng ký đất đai, cấp
+23|312.1|Giấy chứng nhận thuộc thẩm quyền của cấp xã thì mảnh trích đo bản đồ địa
+23|330.1|chính do người sử dụng đất, đơn vị đo đạc và cơ quan có chức năng quản lý đất
+23|348.1|đai cấp xã ký xác nhận.”.
+23|366.1|3. Sửa đổi, bổ sung khoản 5 Điều 23 như sau:
+23|384.1|“5. Việc ký xác nhận bản đồ địa chính và mảnh trích đo bản đồ địa chính
+23|402.1|quy định tại các khoản 1, 2 và 3 Điều này thực hiện trên sản phẩm dạng giấy và
+23|420.1|dạng số. Việc ký xác nhận trên sản phẩm dạng số thực hiện ở định dạng tệp tin
+23|438.1|dữ liệu ảnh (raster) đối với bản đồ địa chính, mảnh trích đo bản đồ địa chính;
+23|456.1|thực hiện ở định dạng tệp tin dữ liệu văn bản *.pdf đối với sổ mục kê đất đai.
+23|474.1|Việc ký xác nhận mảnh trích đo bản đồ địa chính để thực hiện đăng ký đất đai,
+23|492.1|cấp Giấy chứng nhận thuộc thẩm quyền của cấp xã thực hiện trên sản phẩm
+23|510.1|dạng giấy hoặc dạng số”.
+23|528.1|4. Bổ sung khoản 3 vào sau khoản 2 Điều 27 như sau:
+23|546.1|“3. Trường hợp sáp nhập đơn vị hành chính thì việc xử lý đối với bản đồ
+23|564.1|địa chính, trích đo bản đồ địa chính đã lập trước thời điểm sáp nhập thực hiện
+23|582.1|như sau:
+23|600.1|a) Giữ nguyên kinh tuyến trục của bản đồ địa chính, trích đo bản đồ địa
+23|618.1|chính đã sử dụng trước thời điểm sáp nhập mà không phải điều chỉnh;
+23|636.1|b) Trường hợp sáp nhập đơn vị hành chính cấp xã thì căn cứ quy định tại
+23|654.1|điểm b khoản 7 Điều 17 Thông tư này, cơ quan có chức năng quản lý đất đai
+23|672.1|cấp tỉnh chỉ đạo và tổ chức thực hiện việc chỉnh lý số thứ tự tờ bản đồ để sử
+23|690.1|dụng sau khi hoàn thành việc sắp xếp đơn vị hành chính cấp xã; các nội dung
+23|708.1|khác của bản đồ địa chính thay đổi do thay đổi tên đơn vị hành chính (nếu có)
+23|726.1|thì cơ quan có chức năng quản lý đất đai cấp tỉnh xây dựng kế hoạch để chỉnh
+23|744.2|lý các thay đổi.”.
+23|762.2|5. Sửa đổi, bổ sung Phụ lục số 01 như sau:
+24|58.5|“Phụ lục số 01
+24|81.4|KINH TUYẾN TRỤC THEO TỈNH, THÀNH PHỐ
+24|120.1|STT Tỉnh, thành phố Kinh độ STT Tỉnh, thành phố Kinh độ
+24|144.9|1 Lai Châu 103o00' 18 Hưng Yên 105o30'
+24|163.4|2 Điện Biên 103o00' 105o30'
+24|173.7|19 Tây Ninh
+24|181.7|3 Sơn La 104o00' 105o45'
+24|200.2|104o30' 105o30'
+24|210.5|4 An Giang 20 Vĩnh Long
+24|218.7|104o45' 105o45'
+24|237.2|104o30' 21 Cao Bằng 105o45'
+24|247.4|5 Cà Mau
+24|255.6|105o00' 105o45'
+24|265.9|22 TP. Hồ Chí Minh
+24|274.1|6 Lào Cai 104o45' 107o45'
+24|292.5|7 Nghệ An 104o45' 106o15'
+24|302.8|23 Đồng Nai
+24|311.0|104o45' 107o45'
+24|329.4|8 Phú Thọ 105o00' 106o00'
+24|339.7|24 Quảng Trị
+24|347.9|106o00' 106o15'
+24|366.3|9 Thanh Hoá 105o00' 25 Thái Nguyên 106o30'
+24|384.8|105o00' 26 TP. Huế 107o00'
+24|395.0|10 Đồng Tháp
+24|403.2|105o45' 27 Lạng Sơn 107o15'
+24|421.7|105o00' 107o30'
+24|432.0|11 TP. Cần Thơ 28 Quảng Ngãi
+24|440.2|105o30' 108o00'
+24|458.5|12 TP. Hà Nội 105o00' 29 Quảng Ninh 107o45'
+24|477.0|105o00' 30 TP. Đà Nẵng 107o45'
+24|487.3|13 Ninh Bình
+24|495.5|105o30' 107o45'
+24|505.8|31 Lâm Đồng
+24|514.0|105o30' 108o30'
+24|524.3|14 Tuyên Quang
+24|532.3|106o00' 32 Khánh Hoà 108o15'
+24|550.8|105o30' 108o15'
+24|561.1|15 TP. Hải Phòng 33 Gia Lai
+24|569.3|105o45' 108o30'
+24|587.8|16 Hà Tĩnh 105o30' 34 Đắk Lắk 108o30'
+24|606.1|105o30'
+24|616.5|17 Bắc Ninh
+24|624.6|107o00'
+24|649.0|Đối với các tỉnh, thành phố có từ 02 kinh tuyến trục trở lên thì khi đo đạc
+24|667.0|lập bản đồ địa chính tại địa phương, cơ quan có chức năng quản lý đất đai cấp
+24|685.0|tỉnh quyết định sử dụng một kinh tuyến trục phù hợp với khu đo”.
+24|709.0|6. Bổ sung điểm 5 vào mục III Phụ lục số 22 như sau:
+25|59.6|“5. Mẫu trình bày mảnh trích đo bản đồ địa chính phục vụ đăng ký đất
+25|77.1|đai, cấp Giấy chứng nhận thuộc thẩm quyền của cấp xã”
+25|379.5|Điều 9. Sửa đổi, bổ sung một số điều của Thông tư số 29/2024/TT-
+25|396.6|BTNMT ngày 12 tháng 12 năm 2024 của Bộ trưởng Bộ Tài nguyên và Môi
+25|413.6|trường quy định kỹ thuật về lập, điều chỉnh quy hoạch, kế hoạch sử dụng đất
+25|436.5|1. Sửa đổi, bổ sung khoản 4 và khoản 5 Điều 1 như sau:
+25|459.6|“4. Kỹ thuật lập, điều chỉnh quy hoạch sử dụng đất cấp xã quy định tại
+25|476.6|Điều 19 Nghị định số 151/2025/NĐ-CP.
+25|499.5|5. Kỹ thuật lập, điều chỉnh kế hoạch sử dụng đất cấp xã quy định tại
+25|516.6|Điều 20 Nghị định số 151/2025/NĐ-CP”.
+25|539.6|2. Sửa đổi, bổ sung Chương V như sau
+25|562.5|“Chương V
+25|585.6|KỸ THUẬT LẬP QUY HOẠCH, KẾ HOẠCH SỬ DỤNG ĐẤT CẤP XÃ
+25|608.7|Điều 34. Điều tra, thu thập thông tin, tài liệu
+25|631.9|1. Điều tra, thu thập các thông tin, tài liệu liên quan đến lập quy hoạch
+25|649.5|sử dụng đất cấp xã, gồm: quy hoạch tỉnh, quy hoạch sử dụng đất cấp tỉnh; quy
+25|667.0|hoạch đô thị của thành phố đối với trường hợp không lập quy hoạch sử dụng
+25|684.5|đất cấp tỉnh; các quy hoạch có tính chất kỹ thuật, chuyên ngành; kế hoạch
+25|702.0|phát triển kinh tế - xã hội của địa phương; điều kiện tự nhiên, kinh tế, xã hội
+25|719.4|của địa phương; hiện trạng sử dụng đất, biến động đất đai, tiềm năng đất đai
+25|736.9|và kết quả thực hiện quy hoạch sử dụng đất thời kỳ trước của cấp xã; nhu cầu,
+25|754.5|khả năng sử dụng đất của các ngành, lĩnh vực và của địa phương; định mức
+26|59.6|sử dụng đất, tiến bộ khoa học và công nghệ có liên quan đến việc sử dụng đất.
+26|83.6|2. Tổng hợp, phân loại và đánh giá các thông tin, tài liệu điều tra, thu
+26|101.6|thập, gồm:
+26|125.6|a) Sắp xếp, phân loại theo chuyên mục, nguồn thông tin;
+26|149.6|b) Phân tích, đánh giá tính chính xác, khách quan để lựa chọn thông tin,
+26|167.6|tài liệu, số liệu, bản đồ sử dụng trong lập quy hoạch sử dụng đất.
+26|191.6|3. Điều tra, khảo sát thực địa, gồm:
+26|215.6|a) Xác định những nội dung cần điều tra, khảo sát thực địa; xây dựng kế
+26|233.6|hoạch điều tra, khảo sát thực địa;
+26|257.6|b) Điều tra, khảo sát thực địa, gồm: các nội dung chính tác động đến quy
+26|275.6|hoạch sử dụng đất cấp xã (các khu vực dự kiến phát triển các công trình hạ tầng
+26|293.6|của quốc gia, vùng, tỉnh trên địa bàn cấp xã; các công trình hạ tầng của cấp xã;
+26|311.6|các khu vực có khả năng phát triển hệ thống đô thị, khu công nghiệp, khu
+26|329.6|thương mại - dịch vụ, khu vực chuyên canh lúa chất lượng cao, khu vực có lợi
+26|347.6|thế cho phát triển các ngành, lĩnh vực của xã và các yếu tố khác có liên quan);
+26|365.6|các thông tin phục vụ để tiến hành khoanh vùng định hướng không gian sử dụng
+26|383.6|đất, dự báo xu thế chuyển dịch đất đai và các nội dung khác liên quan (nếu có);
+26|407.6|c) Chỉnh lý bổ sung thông tin, tài liệu trên cơ sở kết quả điều tra, khảo sát
+26|425.6|thực địa.
+26|449.6|4. Tổng hợp và xây dựng báo cáo chuyên đề kết quả điều tra, thu thập các
+26|467.6|thông tin, tài liệu.
+26|491.6|Điều 35. Phân tích, đánh giá điều kiện tự nhiên, kinh tế - xã hội, hiện
+26|509.6|trạng môi trường, biến đổi khí hậu và đánh giá các nguồn lực tác động trực
+26|527.6|tiếp đến việc sử dụng đất của cấp xã
+26|551.6|1. Phân tích, đánh giá điều kiện tự nhiên, tài nguyên và môi trường, gồm:
+26|575.7|a) Phân tích đặc điểm điều kiện tự nhiên, gồm: vị trí địa lý, địa hình, địa
+26|593.7|mạo, địa chất, khí hậu, thuỷ văn và các yếu tố khác có liên quan;
+26|617.7|b) Phân tích đặc điểm các nguồn tài nguyên, gồm: đất, nước, rừng, biển,
+26|635.7|khoáng sản và các yếu tố khác có liên quan (nếu có);
+26|659.7|c) Phân tích hiện trạng môi trường, gồm: không khí, đất, nước, chất thải
+26|677.7|rắn, sản xuất nông nghiệp và làng nghề; hoạt động khai thác khoáng sản và các
+26|695.7|yếu tố khác có liên quan (nếu có);
+26|719.7|d) Phân tích, đánh giá tác động của biến đổi khí hậu đến việc sử dụng đất,
+26|737.6|gồm: nước biển dâng, xâm nhập mặn, hoang mạc hóa, sa mạc hóa; xói mòn, sạt
+26|755.7|lở đất và các yếu tố khác có liên quan (nếu có).
+27|59.6|2. Phân tích, đánh giá thực trạng phát triển kinh tế - xã hội (tăng trưởng
+27|77.1|kinh tế; cơ cấu kinh tế theo khu vực kinh tế; thực trạng sử dụng đất của các
+27|94.6|ngành, lĩnh vực; thực trạng phát triển đô thị và phát triển nông thôn; tình hình
+27|112.1|dân số, lao động, việc làm và thu nhập, tập quán có liên quan đến sử dụng đất và
+27|129.7|các yếu tố khác có liên quan).
+27|153.2|3. Phân tích, đánh giá các nguồn lực tác động trực tiếp đến việc sử dụng
+27|170.6|đất của cấp xã, gồm: các nguồn lực tự nhiên, nguồn nhân lực, công nghệ, hạ tầng
+27|188.1|kỹ thuật, hạ tầng xã hội, khả năng đầu tư công và thu hút đầu tư ngoài ngân sách
+27|205.6|có liên quan đến việc sử dụng đất; các nguồn lực khác có liên quan đến việc sử
+27|223.1|dụng đất.
+27|246.7|4. Xây dựng báo cáo phân tích, đánh giá điều kiện tự nhiên, kinh tế - xã
+27|264.2|hội, hiện trạng môi trường, biến đổi khí hậu và đánh giá các nguồn lực tác động
+27|281.6|trực tiếp đến việc sử dụng đất của cấp xã.
+27|305.1|Điều 36. Phân tích, đánh giá hiện trạng sử dụng đất, biến động sử
+27|322.6|dụng đất 10 năm trước, kết quả thực hiện quy hoạch sử dụng đất kỳ trước
+27|346.2|1. Hiện trạng sử dụng đất theo loại đất quy định tại Điều 9 Luật Đất đai và
+27|363.7|các điều 4, 5 và 6 Nghị định số 102/2024/NĐ-CP ngày 30 tháng 7 năm 2024 của
+27|381.2|Chính phủ quy định chi tiết thi hành một số điều của Luật Đất đai.
+27|404.6|2. Biến động sử dụng đất theo loại đất quy định tại Điều 9 Luật Đất đai và
+27|422.1|các điều 4, 5 và 6 Nghị định số 102/2024/NĐ-CP.
+27|445.7|3. Phân tích, đánh giá kết quả thực hiện quy hoạch sử dụng đất kỳ trước
+27|463.2|(kết quả thực hiện các nhiệm vụ, giải pháp; kết quả thực hiện các chỉ tiêu sử
+27|480.7|dụng đất; kết quả thu hồi đất, chuyển mục đích sử dụng đất và các nội dung khác
+27|498.2|có liên quan). Trường hợp chưa có quy hoạch sử dụng đất kỳ trước thì đánh giá
+27|515.6|trên cơ sở nội dung quy hoạch sử dụng đất cấp xã trong quy hoạch sử dụng đất
+27|533.1|cấp huyện đã được phê duyệt (trước ngày 01/7/2025).
+27|556.7|4. Phân tích, đánh giá hiệu quả kinh tế, xã hội, môi trường trong việc sử
+27|574.2|dụng đất.
+27|597.7|5. Phân tích, đánh giá mặt được, tồn tại, nguyên nhân, bài học kinh
+27|615.3|nghiệm và giải pháp khắc phục.
+27|638.7|6. Lập bản đồ hiện trạng sử dụng đất phục vụ lập quy hoạch sử dụng đất
+27|656.2|cấp xã.
+27|679.7|7. Xây dựng báo cáo chuyên đề phân tích, đánh giá hiện trạng sử dụng
+27|697.2|đất, biến động sử dụng đất 10 năm trước, kết quả thực hiện quy hoạch sử dụng
+27|714.7|đất cấp xã kỳ trước.
+27|738.2|8. Trường hợp điều chỉnh quy hoạch sử dụng đất cấp xã thì đánh giá hiện
+27|755.7|trạng, biến động sử dụng đất và kết quả thực hiện quy hoạch sử dụng đất cấp xã
+28|59.6|đến thời điểm tổ chức điều chỉnh.
+28|83.6|Điều 37. Xác định các quan điểm, mục tiêu và dự báo xu thế chuyển
+28|101.6|dịch cơ cấu sử dụng đất
+28|125.6|1. Quan điểm sử dụng đất đối với nhóm đất nông nghiệp, nhóm đất phi
+28|143.6|nông nghiệp, nhóm đất chưa sử dụng phù hợp với mục tiêu phát triển kinh tế -
+28|161.6|xã hội của cấp xã trong kỳ quy hoạch sử dụng đất.
+28|185.6|2. Mục tiêu sử dụng đất đối với nhóm đất nông nghiệp, nhóm đất phi nông
+28|203.6|nghiệp, nhóm đất chưa sử dụng phù hợp với mục tiêu phát triển kinh tế - xã hội
+28|221.6|của cấp xã trong kỳ quy hoạch sử dụng đất.
+28|245.6|3. Dự báo xu thế chuyển dịch cơ cấu sử dụng đất trong thời kỳ quy hoạch, gồm:
+28|269.6|a) Dự báo các yếu tố tác động đến xu thế chuyển dịch cơ cấu sử dụng đất
+28|287.6|(dự báo về điều kiện tự nhiên, các nguồn tài nguyên, kinh tế - xã hội, kết quả
+28|305.6|điều tra đánh giá về chất lượng đất, thoái hóa đất, ô nhiễm đất, tiềm năng đất
+28|323.6|đai; quốc phòng, an ninh; dự báo tác động của biến đổi khí hậu và nước biển
+28|341.6|dâng và các yếu tố khác có liên quan);
+28|365.6|b) Dự báo xu thế chuyển dịch đất đai của xã, gồm: các loại đất trong
+28|383.6|nhóm đất nông nghiệp, nhóm đất phi nông nghiệp và khả năng khai thác đất
+28|401.6|chưa sử dụng đưa vào sử dụng trong kỳ quy hoạch sử dụng đất và các loại đất
+28|419.6|quy định tại Điều 9 Luật Đất đai và các điều 4, 5 và 6 Nghị định số
+28|437.6|102/2024/NĐ-CP.
+28|461.6|4. Xây dựng báo cáo chuyên đề Xác định các quan điểm, mục tiêu và dự
+28|479.6|báo xu thế chuyển dịch cơ cấu sử dụng đất.
+28|503.6|Điều 38. Định hướng sử dụng đất trong thời kỳ quy hoạch
+28|527.6|1. Xác định cơ sở xây dựng định hướng sử dụng đất đáp ứng nhu cầu sử
+28|545.6|dụng đất để phát triển kinh tế - xã hội; bảo đảm quốc phòng, an ninh; bảo vệ môi
+28|563.6|trường, phòng, chống thiên tai, thích ứng với biến đổi khí hậu.
+28|587.7|2. Định hướng sử dụng đất, tầm nhìn đáp ứng yêu cầu phát triển kinh tế -
+28|605.7|xã hội; bảo đảm quốc phòng, an ninh; bảo vệ môi trường, thích ứng với biến đổi
+28|623.7|khí hậu; bảo đảm phù hợp, đồng bộ giữa quy hoạch sử dụng đất với quy hoạch
+28|641.7|giao thông, quy hoạch đô thị và nông thôn.
+28|665.7|3. Xây dựng báo cáo chuyên đề định hướng sử dụng đất trong thời kỳ
+28|683.7|quy hoạch.
+28|707.7|Điều 39. Xây dựng phương án quy hoạch sử dụng đất
+28|731.6|1. Xác định các chỉ tiêu phát triển kinh tế - xã hội trong kỳ quy hoạch sử
+28|749.7|dụng đất, gồm: Các chỉ tiêu về kinh tế - xã hội, chỉ tiêu về bảo đảm quốc phòng,
+28|767.7|an ninh; chỉ tiêu về bảo vệ môi trường, thích ứng với biến đổi khí hậu; chỉ tiêu
+29|60.0|về phát triển kết cấu hạ tầng.
+29|84.1|2. Tổng hợp nhu cầu sử dụng đất, cân đối để xác định các chỉ tiêu sử dụng
+29|102.1|đất trong nhóm đất nông nghiệp, nhóm đất phi nông nghiệp và nhóm đất chưa sử
+29|120.1|dụng theo quy định tại Điều 9 Luật Đất đai và điều 4, 5 và 6 Nghị định số
+29|138.1|102/2024/NĐ-CP, trong đó xác định diện tích các loại đất để bảo đảm chính
+29|156.1|sách hỗ trợ đất đai cho đồng bào dân tộc thiểu số; xây dựng hệ thống biểu số
+29|174.1|liệu, sơ đồ, biểu đồ kèm theo.
+29|198.1|3. Xác định các chỉ tiêu sử dụng đất, gồm: Chỉ tiêu sử dụng đất do cấp
+29|216.1|tỉnh phân bổ cho cấp xã và các chỉ tiêu sử dụng đất còn lại trong kỳ quy hoạch
+29|234.1|sử dụng đất theo nhu cầu sử dụng đất của xã.
+29|258.1|4. Xác định diện tích đất chưa sử dụng đưa vào sử dụng trong thời kỳ
+29|276.1|quy hoạch.
+29|300.1|5. Xác định diện tích đất cần thu hồi trong thời kỳ quy hoạch.
+29|324.1|6. Xác định diện tích đất cần chuyển mục đích sử dụng đất quy định tại
+29|342.1|khoản 1 Điều 121 Luật Đất đai trong thời kỳ quy hoạch.
+29|366.1|7. Xác định ranh giới, vị trí, diện tích khu vực lấn biển để sử dụng vào
+29|384.1|mục đích nông nghiệp, phi nông nghiệp.
+29|408.1|8. Khoanh vùng các khu vực sử dụng đất cần quản lý nghiêm ngặt trong
+29|426.1|thời kỳ quy hoạch cấp xã, gồm: đất trồng lúa, đất rừng đặc dụng, đất rừng phòng
+29|444.1|hộ, đất rừng sản xuất là rừng tự nhiên.
+29|468.1|9. Phân kỳ quy hoạch sử dụng cho từng kỳ kế hoạch 05 năm theo nội
+29|486.1|dung quy định tại các khoản 3, 4, 5, 6, 7 và 8 Điều này.
+29|510.1|10. Giải pháp, nguồn lực thực hiện quy hoạch sử dụng đất, gồm:
+29|534.1|a) Giải pháp bảo vệ, cải tạo đất, bảo vệ môi trường và ứng phó biến đối
+29|552.1|khí hậu;
+29|576.1|b) Giải pháp về nguồn lực thực hiện quy hoạch sử dụng đất;
+29|600.1|c) Giải pháp tổ chức thực hiện và giám sát thực hiện quy hoạch sử dụng đất.
+29|624.1|11. Xây dựng hệ thống biểu số liệu, sơ đồ, biểu đồ.
+29|648.1|12. Lập bản đồ quy hoạch sử dụng đất cấp xã.
+29|672.1|13. Xây dựng báo cáo chuyên đề về phương án quy hoạch sử dụng đất cấp xã.
+29|696.1|Điều 40. Nội dung kế hoạch sử dụng đất 05 năm cấp xã trong quy
+29|714.1|hoạch sử dụng đất cấp xã
+29|738.1|1. Tổng hợp nhu cầu sử dụng đất và xác định chỉ tiêu sử dụng đất theo
+29|756.2|loại đất trong nhóm đất nông nghiệp, nhóm đất phi nông nghiệp và nhóm đất
+30|60.0|chưa sử dụng quy định tại Điều 9 Luật Đất đai và các điều 4, 5 và 6 Nghị định
+30|78.1|số 102/2024/NĐ-CP, gồm:
+30|102.1|a) Xác định các chỉ tiêu sử dụng đất theo loại đất đã được xác định trong
+30|120.1|kế hoạch kỳ trước và chỉ tiêu sử dụng đất theo loại đất quy định tại khoản 4 Điều
+30|138.1|67 Luật Đất đai được tiếp tục thực hiện trong kỳ kế hoạch;
+30|162.1|b) Xác định chỉ tiêu sử dụng đất theo loại đất quy định tại Điều 78 và
+30|180.1|Điều 79 Luật Đất đai thực hiện trong kỳ kế hoạch mà chưa có các văn bản theo
+30|198.1|quy định tại khoản 4 Điều 67 Luật Đất đai;
+30|222.1|c) Xác định các chỉ tiêu sử dụng đất theo nhu cầu sử dụng đất không
+30|240.1|thuộc quy định tại điểm a, điểm b khoản này và khoản 5 Điều 116 Luật Đất đai
+30|258.1|của cấp xã dự kiến thực hiện trong kỳ kế hoạch;
+30|282.1|d) Xác định các chỉ tiêu sử dụng đất theo các điểm a, b và c khoản này
+30|300.1|theo loại đất và được phân theo từng năm kế hoạch.
+30|324.1|2. Xác định diện tích đất chưa sử dụng đưa vào sử dụng trong kỳ kế hoạch.
+30|348.1|3. Xác định diện tích đất cần thu hồi trong kỳ kế hoạch.
+30|372.1|4. Xác định diện tích đất cần chuyển mục đích sử dụng đất trong kỳ kế hoạch.
+30|396.1|5. Xác định ranh giới, vị trí, diện tích khu vực lấn biển để sử dụng vào
+30|414.1|mục đích nông nghiệp, phi nông nghiệp.
+30|438.1|6. Xác định danh mục các công trình, dự án dự kiến thực hiện trong năm
+30|456.1|kế hoạch, gồm: các công trình, dự án quy định tại điểm a, b và c khoản 1 Điều
+30|474.1|này. Việc xác định danh mục các công trình, dự án phải xác định cụ thể các dự
+30|492.1|án bố trí đất ở, đất sản xuất cho đồng bào dân tộc thiểu số (nếu có); diện tích đất
+30|510.1|để đấu giá quyền sử dụng đất, các dự án thu hồi đất trong kỳ kế hoạch, dự án tái
+30|528.1|định cư, đất sản xuất dự kiến bồi thường cho người có đất thu hồi.
+30|552.1|7. Dự kiến các nguồn thu, chi từ tiền sử dụng đất, tiền thuê đất và thu hồi
+30|570.1|đất trong kỳ kế hoạch.
+30|594.1|8. Lập bản đồ kế hoạch sử dụng đất cấp xã, gồm:
+30|618.1|a) Bản đồ kế hoạch sử dụng đất thể hiện trên nền bản đồ quy hoạch sử
+30|636.1|dụng đất cấp xã đối với các khu vực có công trình, dự án nằm trong danh mục
+30|654.1|thu hồi đất, chuyển mục đích sử dụng đất;
+30|678.1|b) Bản đồ hoặc bản vẽ thể hiện vị trí, ranh giới, diện tích, loại đất đối với
+30|696.1|các công trình, dự án quy định tại điểm a khoản này trên nền bản đồ địa chính.
+30|714.1|Trường hợp không có bản đồ địa chính thì sử dụng trên nền bản đồ hiện trạng sử
+30|732.1|dụng đất cấp xã.
+30|756.2|9. Xây dựng báo cáo chuyên đề kế hoạch sử dụng đất cấp xã.
+31|60.0|Điều 41. Xây dựng báo cáo quy hoạch sử dụng đất và kế hoạch sử
+31|78.1|dụng đất 05 năm cấp xã
+31|102.1|1. Xây dựng báo cáo quy hoạch sử dụng đất và kế hoạch sử dụng đất 05
+31|120.1|năm của quy hoạch sử dụng đất cấp xã; các tài liệu có liên quan.
+31|144.1|2. Xây dựng báo cáo tóm tắt quy hoạch sử dụng đất và kế hoạch sử dụng
+31|162.1|đất 05 năm của quy hoạch sử dụng đất cấp xã.
+31|186.1|Điều 42. Kỹ thuật lập kế hoạch sử dụng đất cấp xã đối với trường hợp
+31|204.1|không phải lập quy hoạch sử dụng đất cấp xã
+31|228.1|1. Điều tra, thu thập thông tin, tài liệu theo quy định tại Điều 34 Thông tư
+31|246.1|này, quy hoạch đô thị và quy hoạch phân khu theo quy định của Luật Quy hoạch
+31|264.1|đô thị và nông thôn.
+31|288.1|2. Phân tích, đánh giá điều kiện tự nhiên, kinh tế - xã hội, hiện trạng môi
+31|306.1|trường, biến đổi khí hậu và đánh giá các nguồn lực của xã và tỉnh tác động trực
+31|324.1|tiếp đến việc sử dụng đất của cấp xã theo quy định tại Điều 35 Thông tư này.
+31|348.1|3. Phân tích, đánh giá hiện trạng sử dụng đất, biến động sử dụng đất 05
+31|366.1|năm, kết quả thực hiện kế hoạch sử dụng đất kỳ trước theo quy định tại Điều 36
+31|384.1|Thông tư này đối với những nội dung liên quan đến đánh giá, hiện trạng sử dụng
+31|402.1|đất theo 05 năm kế hoạch.
+31|426.1|5. Nội dung kế hoạch sử dụng đất 05 năm cấp xã theo quy định tại Điều 40
+31|444.1|Thông tư này.
+31|468.1|6. Xây dựng báo cáo và báo cáo tóm tắt kế hoạch sử dụng đất cấp xã; các
+31|486.1|tài liệu có liên quan.”.
+31|510.1|3. Sửa đổi khoản 3 và khoản 4 Điều 62 như sau:
+31|534.1|“3. Điều chỉnh quy hoạch sử dụng đất cấp xã được thực hiện theo quy
+31|552.1|định tại Chương V của Thông tư này.
+31|576.1|4. Điều chỉnh kế hoạch sử dụng cấp xã được thực hiện theo quy định tại
+31|594.1|Điều 42 Chương V của Thông tư này.”.
+31|635.7|Chương III
+31|653.2|ĐIỀU KHOẢN THI HÀNH
+31|682.7|Điều 10. Hiệu lực thi hành
+31|706.2|1. Thông tư này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025.
+31|729.7|2. Thay thế, bãi bỏ một số từ, cụm từ, nội dung tại Thông tư số
+31|747.3|08/2024/TT-BTNMT
+31|770.7|a) Thay thế các từ, cụm từ sau đây:
+32|60.0|- Cụm từ “Bộ Tài nguyên và Môi trường” bằng cụm từ “Bộ Nông nghiệp
+32|78.1|và Môi trường” tại điểm c khoản 1 Điều 3, khoản 6 Điều 4, khoản 8 Điều 8,
+32|96.1|khoản 11 Điều 12, khoản 5 Điều 14, khoản 2 và khoản 3 Điều 15, khoản 2 và
+32|114.1|khoản 3 Điều 21, khoản 1, 3 và 4 Điều 22, khoản 1, 3 và 5 Điều 23, khoản 5 và
+32|132.1|khoản 6 Điều 24, khoản 2 Điều 25, khoản 3 Điều 26, Phụ lục I, II, III, IV, V, VI;
+32|156.1|- Cụm từ “Cục Đăng ký và Dữ liệu thông tin đất đai” bằng cụm từ “Cục
+32|174.1|Quản lý đất đai” tại khoản 2 Điều 26;
+32|198.1|- Cụm từ “Sở Tài nguyên và Môi trường” bằng cụm từ “Sở Nông nghiệp
+32|216.1|và Môi trường” tại khoản 3 Điều 26;
+32|240.1|- Cụm từ “cấp huyện” bằng cụm từ “cấp xã” tại khoản 4 Điều 8, khoản 5
+32|258.1|Điều 12, điểm d khoản 2 Điều 21;
+32|282.1|- Cụm từ “theo từng tỉnh, thành phố” bằng cụm từ “theo tỉnh, thành phố”
+32|300.1|tại điểm a khoản 3 Điều 16;
+32|324.1|- Cụm từ “Đối với bản đồ hiện trạng sử dụng đất các vùng kinh tế - xã hội
+32|342.1|thể hiện đến đường địa giới đơn vị hành chính cấp huyện. Đối với bản đồ hiện
+32|360.1|trạng sử dụng đất cấp tỉnh, cấp huyện, cấp xã thể hiện đến đường địa giới đơn vị
+32|378.1|hành chính cấp xã.” bằng cụm từ “Đối với bản đồ hiện trạng sử dụng đất các
+32|396.1|vùng kinh tế - xã hội thể hiện đến đường địa giới đơn vị hành chính cấp xã. Đối
+32|414.1|với bản đồ hiện trạng sử dụng đất cấp tỉnh, cấp xã thể hiện đến đường địa giới
+32|432.1|đơn vị hành chính cấp xã.” tại điểm a khoản 3 Điều 17;
+32|456.1|- Từ “1:1.000” bằng từ “1:2.000” tại điểm c khoản 1 Điều 18;
+32|480.1|- Từ “huyện” bằng từ “tỉnh” tại khoản 1 Điều 22, khoản 1 Điều 23,
+32|498.1|khoản 3 Điều 24;
+32|522.1|- Từ “c” bằng từ “d” tại điểm a khoản 1 Điều 22;
+32|546.1|- Cụm từ “trên trực tiếp” bằng từ “tỉnh” tại khoản 4 Điều 22, điểm a
+32|564.1|khoản 5 Điều 23;
+32|588.1|- Cụm từ “Ghi tên đơn vị hành chính cấp huyện đối với trường hợp thống kê,
+32|606.1|kiểm kê đất đai cấp tỉnh;” bằng cụm từ “Ghi tên đơn vị hành chính cấp xã đối với
+32|624.1|trường hợp thống kê, kiểm kê đất đai cấp tỉnh” tại Biểu 03/TKKK Phụ lục I;
+32|648.1|- Cụm từ “cơ quan có chức năng quản lý đất đai cấp huyện/” bằng cụm từ
+32|666.1|“Ủy ban nhân dân cấp xã/” tại Phụ lục IV;
+32|690.1|- Cụm từ “Tên xã, phường, thị trấn” bằng cụm từ “Tên xã, phường, đặc
+32|708.1|khu” tại khoản 1 Điều 2, điểm b khoản 1 Điều 3, số thứ tự 115 mục 6 Phần II
+32|726.1|Phụ lục V, số thứ tự 11 mục I phần III Phụ lục V;
+32|750.2|- Cụm từ “XÃ ĐỨC LONG” bằng cụm từ “Xã A”, cụm từ “XÃ THỤY
+32|768.2|HÙNG” bằng cụm từ “Xã B”, Cụm từ “XÃ ĐANH SĨ” bằng cụm từ “Xã C”, Cụm
+33|60.0|từ “HUYỆN PHỤC HÒA” bằng cụm từ “Xã D” tại điểm a mục 7 Phần II Phụ lục V;
+33|84.1|- Cụm từ “TỈNH CAO BẰNG” bằng cụm từ “TỈNH X”, cụm từ “TỈNH
+33|102.1|LẠNG SƠN” bằng cụm từ “TỈNH Y” tại điểm a mục 7 Phần II Phụ lục V;
+33|126.1|- Cụm từ “Tên thành phố trực thuộc TW” bằng cụm từ “Tên thành phố”
+33|144.1|tại số thứ tự 110 mục 6 Phần II Phụ lục V;
+33|168.1|- Thay thế tên huyện và ký hiệu đường địa giới hành chính cấp huyện
+33|186.1|bằng tên xã và ký hiệu đường địa giới hành chính cấp xã tại mẫu khung quy
+33|204.1|định tại điểm a mục 7 Phần II Phụ lục V;
+33|228.1|- Cụm từ “PHƯỜNG, THỊ TRẤN” bằng cụm từ “PHƯỜNG” tại điểm e
+33|246.1|mục 7 Phần II Phụ lục V;
+33|270.1|- Cụm từ “CÔNG CHỨC ĐỊA CHÍNH XÃ” bằng cụm từ “CƠ QUAN
+33|288.1|CÓ CHỨC NĂNG QUẢN LÝ ĐẤT ĐAI CẤP XÃ” tại điểm e mục 7 Phần II
+33|306.1|Phụ lục V ban hành kèm theo Thông tư.
+33|330.1|b) Bãi bỏ các từ, cụm từ và các điểm, khoản, điều sau đây:
+33|354.1|- Cụm từ “ở quận, huyện, thị xã, thành phố trực thuộc tỉnh, thành phố
+33|372.1|thuộc thành phố trực thuộc trung ương (sau đây gọi là cấp huyện);” tại điểm b
+33|390.1|khoản 5 Điều 4;
+33|414.1|- Điều 7, Điều 11, điểm c khoản 2 Điều 21, khoản 2 và điểm b khoản 3
+33|432.1|Điều 22, khoản 2 và điểm d khoản 3 Điều 23, khoản 4 Điều 24, điểm b mục 7
+33|450.1|Phần II Phụ lục V;
+33|474.1|- Các cụm từ “cấp huyện,”, “cấp huyện và”, “, cấp huyện” tại khoản 2,
+33|492.1|khoản 3 Điều 8, khoản 2 và khoản 4 Điều 12, Điều 16, điểm a và khoản 1 Điều 18,
+33|510.1|khoản 4 Điều 22, điểm a khoản 5 Điều 23, khoản 2 Điều 24, mục 2 phần VII của
+33|528.1|Phụ lục VI, mục 1 phần I của Phụ lục V;
+33|552.1|- Từ “1:1.000” tại điểm a khoản 6 Điều 18;
+33|576.1|- Cụm từ “cơ quan có chức năng quản lý đất đai cấp huyện,” tại điểm d
+33|594.1|khoản 1, điểm a khoản 4 Điều 10;
+33|618.1|- Cụm từ “, Ủy ban nhân dân cấp huyện” tại điểm c và điểm d khoản 1
+33|636.1|Điều 12;
+33|660.1|- Các cụm từ “huyện:...”, “huyện,” tại Phụ lục I, III, IV;
+33|684.1|- Cụm từ “Ghi tên đơn vị hành chính cấp xã đối với trường hợp thống kê,
+33|702.1|kiểm kê đất đai cấp huyện;” tại Biểu 03/TKKK Phụ lục I;
+33|726.1|- Cụm từ “Công chức địa chính cấp xã” tại Phụ lục IV;
+33|750.2|- Cụm từ “cơ quan có chức năng quản lý đất đai cấp huyện,” tại mục 2
+33|768.2|Phần II của Phụ lục VI;
+34|60.0|- Cụm từ “Địa giới hành chính cấp huyện” tại mục 1 Phần II Phụ lục V;
+34|84.1|- Cụm từ “Tên thành phố trực thuộc tỉnh” tại số thứ tự 111 mục 6 Phần II
+34|102.1|Phụ lục V;
+34|126.1|- Cụm từ “Tên thị xã” tại số thứ tự 113 mục 6 Phần II Phụ lục V;
+34|150.1|- Cụm từ “Tên quận, huyện” tại số thứ tự 114 mục 6 Phần II Phụ lục V;
+34|174.1|- Cụm từ “Tên huyện lỵ” tại số thứ tự 118 mục 6 Phần II Phụ lục V;
+34|198.1|- Cụm từ “HUYỆN THẠCH AN” tại điểm a mục 7 phần II Phụ lục V;
+34|222.1|- Cụm từ “MẪU XÁC NHẬN VÀ KÝ DUYỆT BẢN ĐỒ HIỆN TRẠNG
+34|240.1|SỬ DỤNG ĐẤT CẤP HUYỆN”, “UBND HUYỆN (QUẬN, THỊ XÃ,
+34|258.1|THÀNH PHỐ)”, “CƠ QUAN CÓ CHỨC NĂNG QUẢN LÝ ĐẤT ĐAI” tại
+34|276.1|điểm e mục 7 Phần II Phụ lục V;
+34|300.1|- Tên đối tượng, phân lớp, màu và thông số màu “Tên huyện, quận, thị xã,
+34|318.1|thành phố trực thuộc tỉnh và tên huyện, quận, thị xã, thành phố trực thuộc tỉnh
+34|336.1|lân cận” tại số thứ tự 10 mục I Phần III Phụ lục V;
+34|360.1|- Tên đối tượng, phân lớp, màu, thông số màu, tên, kiểu ký hiệu (dạng
+34|378.1|đường): “Đường địa giới hành chính cấp huyện xác định”, “Đường địa giới hành
+34|396.1|chính cấp huyện chưa xác định” tại số thứ tự 18 và số thứ tự 19 mục II Phần III Phụ
+34|414.1|lục V; “Đường huyện nửa theo tỷ lệ” tại số thứ tự 31 mục IV Phần III Phụ lục V;
+34|438.1|- Tên đối tượng, phân lớp, màu, thông số màu, tên, kiểu ký hiệu (dạng điểm)
+34|456.1|“Ủy ban nhân dân cấp huyện” tại số thứ tự 61 mục VII Phần III Phụ lục V;
+34|480.1|- Ký hiệu 1:1.000 tại Phụ lục V; ký hiệu và tên ký hiệu: “Đường địa giới
+34|498.1|hành chính cấp huyện” tại số thứ tự 3 mục 1 Phần II Phụ lục V; “Trụ sở
+34|516.1|UBND cấp huyện” tại số thứ tự 9 mục 2 Phần II Phụ lục V; “Đường huyện”
+34|534.1|tại số thứ tự 23 mục 3 Phần II Phụ lục V;
+34|558.1|- Cột “cấp huyện” thể hiện loại đất trên bản đồ hiện trạng sử dụng đất
+34|576.1|tại mục 8 Phần II Phụ lục V;
+34|600.1|- Cụm từ “, làm tròn số đến một chữ số thập phân sau dấu phẩy (0,1
+34|618.1|ha) đối với cấp huyện” tại mục 3 phần VI Phụ lục VI.
+34|642.1|3. Thay thế, bãi bỏ một số từ, cụm từ tại Thông tư số 09/2024/TT-BTNMT
+34|666.1|a) Thay thế các cụm từ như sau:
+34|690.1|- Cụm từ “Bộ Tài nguyên và Môi trường” bằng cụm từ “Bộ Nông nghiệp
+34|708.1|và Môi trường” tại điểm a khoản 4 Điều 15; khoản 3 Điều 19; Phụ lục I;
+34|732.1|- Cụm từ “Cục Đăng ký và Dữ liệu thông tin đất đai” bằng cụm từ “Cục
+34|750.2|Quản lý đất đai” tại khoản 1 Điều 19;
+35|60.0|- Cụm từ “Sở Tài nguyên và Môi trường” bằng cụm từ “Sở Nông nghiệp
+35|78.1|và Môi trường” tại khoản 3 Điều 19; Phụ lục I, Phụ lục IV, Phụ lục V;
+35|102.1|- Cụm từ “cấp huyện” bằng cụm từ “cấp xã” tại điểm c khoản 2 Điều 5,
+35|120.1|điểm khoản 3 Điều 6, Phụ lục IV, Phụ lục V;
+35|144.1|- Cụm từ “cấp tỉnh, cấp huyện, cấp xã” bằng cụm từ “cấp tỉnh, cấp xã”;
+35|162.1|cụm từ “tổng hợp các mẫu biểu từ cấp xã lên cấp huyện và từ cấp huyện lên cấp
+35|180.1|tỉnh” bằng cụm từ “tổng hợp các mẫu biểu từ cấp xã lên cấp tỉnh”; cụm từ “Có
+35|198.1|công cụ để người dùng nhập tài liệu phi cấu trúc thống kê, kiểm kê cấp xã,
+35|216.1|huyện, tỉnh.” bằng cụm từ “Có công cụ để người dùng nhập tài liệu phi cấu trúc
+35|234.1|thống kê, kiểm kê cấp xã, cấp tỉnh.” tại điểm 3.5 Mục III Phụ lục V ban hành
+35|252.1|kèm theo Thông tư;
+35|276.1|b) Bãi bỏ các từ, cụm từ sau đây:
+35|300.1|- Cụm từ “lớp dữ liệu đường địa giới hành chính cấp huyện”, “lớp dữ liệu
+35|318.1|địa phận hành chính cấp huyện;” tại điểm b khoản 1 Điều 5;
+35|342.1|- Cụm từ “nhóm lớp dữ liệu thống kê, kiểm kê đất đai cấp huyện;” tại
+35|360.1|điểm đ khoản 2 Điều 5, cụm từ “nhóm dữ liệu thống kê, kiểm kê đất đai cấp
+35|378.1|huyện;” tại khoản 5 Điều 6;
+35|402.1|- Từ “từng” tại điểm c khoản 1 Điều 10;
+35|426.1|- Các cụm từ “Ủy ban nhân dân cấp huyện”, “Phòng Tài nguyên và Môi
+35|444.1|trường”, “công chức địa chính cấp xã” tại Phụ lục IV, Phụ lục V.
+35|468.1|4. Thay thế, bãi bỏ, bổ sung một số cụm từ, bãi bỏ nội dung tại Thông tư
+35|486.1|số 10/2024/TT-BTNMT
+35|510.1|a) Thay thế các cụm từ sau đây:
+35|534.1|- Cụm từ “Bộ Tài nguyên và Môi trường” bằng cụm từ “Bộ Nông nghiệp
+35|552.1|và Môi trường” tại khoản 6 Điều 15, khoản 1 Điều 25, khoản 1 Điều 27, khoản
+35|570.1|1, 2 và 3 Điều 30, khoản 3 Điều 45;
+35|594.1|- Cụm từ “Cục Đăng ký và Dữ liệu thông tin đất đai” bằng cụm từ “Cục
+35|612.1|Quản lý đất đai” tại khoản 1 Điều 45;
+35|636.1|- Cụm từ “Sở Tài nguyên và Môi trường” bằng cụm từ “Sở Nông nghiệp
+35|654.1|và Môi trường” tại Điều 23, khoản 3, 4 Điều 28; khoản 1, 2, 3 Điều 30; điểm d
+35|672.1|khoản 1 Điều 38, khoản 3 Điều 45;
+35|696.1|- Cụm từ “Ủy ban nhân dân thành phố Hà Nội” bằng cụm từ “Sở Nông
+35|714.1|nghiệp và Môi trường thành phố Hà Nội” tại khoản 5 Điều 15;
+35|738.1|- Cụm từ “quy hoạch sử dụng đất cấp huyện hoặc quy hoạch chung hoặc
+35|756.2|quy hoạch phân khu hoặc quy hoạch xây dựng hoặc quy hoạch nông thôn” bằng
+36|60.0|cụm từ “quy hoạch sử dụng đất cấp huyện hoặc quy hoạch sử dụng đất cấp xã
+36|78.1|hoặc một trong các quy hoạch theo quy định của pháp luật về quy hoạch đô thị
+36|96.1|và nông thôn” tại điểm b khoản 1 Điều 11;
+36|119.6|- Cụm từ “ngày 29/7/2024 của Ủy ban nhân dân huyện Hải Hậu” bằng cụm
+36|137.1|từ “ngày 29/10/2025 của Ủy ban nhân dân xã X” tại điểm c khoản 17 Điều 13;
+36|160.6|- Cụm từ “huyện Từ Liêm thành quận Bắc Từ Liêm thì ghi: “Tên huyện
+36|178.1|thay đổi từ huyện Từ Liêm thành quận Bắc Từ Liêm”” bằng cụm từ “xã X thành
+36|195.7|xã Y thì ghi: “Thay đổi tên xã X thành xã Y”” tại khoản 21 Điều 13;
+36|219.2|- Cụm từ “huyện, quận, thị xã, thành phố thuộc tỉnh, thành phố thuộc thành
+36|236.6|phố trực thuộc trung ương” bằng cụm từ “xã, phường, đặc khu” tại điểm b khoản 1
+36|254.1|Điều 23;
+36|277.6|- Cụm từ “Ủy ban nhân dân cấp xã (trực tiếp là công chức làm công tác địa
+36|295.2|chính cấp xã)” bằng cụm từ “Ủy ban nhân dân cấp xã (trực tiếp là cơ quan có
+36|312.7|chức năng quản lý đất đai cấp xã” tại điểm c khoản 2 Điều 23;
+36|336.2|- Cụm từ “quy hoạch sử dụng đất” bằng từ “quy hoạch” tại điểm a
+36|353.6|khoản 1 Điều 39.
+36|377.1|b) Bãi bỏ từ, cụm từ sau đây:
+36|400.6|- Cụm từ “thị trấn” tại khoản 1 Điều 2;
+36|424.2|- Từ “huyện” tại khoản 6 Điều 8; khoản 5 Điều 10; khoản 4 Điều 12; điểm
+36|441.7|a khoản 2 Điều 35; điểm b khoản 1 Điều 37; điểm b khoản 2 Điều 37;
+36|465.2|- Cụm từ “của ... (ghi tên và thông tin của bên chuyển quyền)” tại khoản
+36|482.6|12 Điều 13;
+36|506.1|- Cụm từ “hoặc theo đơn vị hành chính cấp huyện nơi không thành lập đơn
+36|523.7|vị hành chính cấp xã” tại khoản 1 Điều 17;
+36|547.2|- Cụm từ “Cơ quan có chức năng quản lý đất đai cấp tỉnh (sau đây gọi là
+36|564.7|Sở Tài nguyên và Môi trường), cơ quan có chức năng quản lý đất đai cấp huyện
+36|582.3|(sau đây gọi là Phòng Tài nguyên và Môi trường),” tại khoản 3 Điều 23;
+36|605.7|- Cụm từ “tọa độ đỉnh thửa” tại điểm a khoản 1 Điều 39;
+36|629.2|- Cụm từ “thị trấn hoặc theo cấp huyện đối với nơi không có đơn vị hành
+36|646.7|chính cấp xã” tại điểm 1 mục I Hướng dẫn thể hiện thông tin trên Sổ địa chính
+36|664.2|Mẫu số 01/ĐK, Phụ lục 06.
+36|687.7|c) Bổ sung các cụm từ sau đây:
+36|711.3|- Cụm từ “(đối với trường hợp có văn bản miễn nộp tiền)” vào cuối
+36|728.7|gạch đầu dòng thứ 2 của điểm b khoản 7 Điều 8; cụm từ “, gia hạn sử dụng
+36|746.2|đất, giấy tờ khác về quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất”
+36|763.7|vào sau cụm từ “chuyển mục đích sử dụng đất” tại gạch đầu dòng thứ 2 điểm
+37|59.6|a khoản 11 Điều 8;
+37|84.4|- Cụm từ “hoặc Hộ chiếu: “HC: … (số hộ chiếu) cấp ngày …/…/…, quốc
+37|103.5|tịch: …” (đối với người Việt Nam định cư ở nước ngoài là công dân Việt Nam)”
+37|122.5|vào cuối điểm a khoản 3 Điều 12;
+37|147.4|- Cụm từ “… (Ghi tên và thông tin của bên nhận chuyển quyền) trước
+37|166.5|cụm từ “nhận chuyển quyền theo …” tại khoản 12 Điều 13;
+37|191.5|- Cụm từ “theo quy định tại khoản 5 Điều 8 của Thông tư này” sau cụm từ
+37|210.4|“và sử dụng chung với người khác” tại điểm b khoản 1 Điều 36;
+37|235.5|- Cụm từ “toàn bộ thửa đất hoặc” vào sau cụm từ “16. Trường hợp chuyển
+37|254.5|mục đích sử dụng” và cụm từ “điểm a và” vào trước cụm từ “điểm c khoản 17”
+37|273.4|tại khoản 16 Điều 41;
+37|298.5|- Cụm từ ““Đủ điều kiện cấp giấy” hoặc” vào trước cụm từ “Không đủ
+37|317.5|điều kiện cấp giấy” tại gạch đầu dòng thứ 5 điểm b khoản 1 Điều 11 và tại nội
+37|336.4|dung 4.1.(d) điểm 4 mục II phần HƯỚNG DẪN THỂ HIỆN THÔNG TIN
+37|355.5|TRÊN SỔ ĐỊA CHÍNH Mẫu số 01 Phụ lục số 06;
+37|380.5|- Cụm từ “, chuyển đổi loại hình doanh nghiệp theo quy định của pháp
+37|399.4|luật về doanh nghiệp” vào sau cụm từ “chuyển đổi mô hình tổ chức” dòng
+37|418.5|STT14 Phụ lục số 05;
+37|443.5|d) Bãi bỏ khoản 2 Điều 38, nội dung d điểm 1, Hình 5 và Hình 5a Phụ lục
+37|462.5|số 03.
+37|487.5|5. Thay thế, bãi bỏ một số cụm từ tại Thông tư số 11/2024/TT-BTNMT
+37|512.5|a) Thay thế một số cụm từ sau đây:
+37|537.5|- Cụm từ “Quận/ huyện/ thị xã/ thành phố” bằng cụm từ “Xã/ Phường” tại
+37|556.5|cột B của: Mẫu số 03/QĐC, Mẫu số 05/QĐC, Mẫu số 08/QĐC, Mẫu số
+37|575.5|15/QĐC, Mẫu số 18/QĐC, Mẫu số 21/QĐC Phụ lục I;
+37|600.5|- Cụm từ “Huyện…” bằng cụm từ “Xã…” tại dòng 1, 2, 3… của: Mẫu số
+37|619.6|03/QĐC, Mẫu số 05/QĐC, Mẫu số 08/QĐC, Mẫu số 15/QĐC, Mẫu số 18/QĐC,
+37|638.5|Mẫu số 21/QĐC Phụ lục I;
+37|663.5|- Cụm từ “cấp huyện” bằng cụm từ “cấp xã” tại điểm b khoản 1 Điều 5, điểm
+37|682.6|1 Mẫu số 05/CLĐ, tại điểm 1 thuộc Mục B Phụ lục IV;
+37|707.5|- Cụm từ “Xã, huyện, tỉnh” bằng cụm từ “Xã, tỉnh” tại Mục 1 Mẫu số
+37|726.5|02/QTĐ, Mục 3 Mẫu số 02/BVĐ Phụ lục VI;
+37|751.6|- Cụm từ “Vị trí (xã, huyện, tỉnh/phường, quận, thành phố)” bằng cụm từ
+37|770.6|“Vị trí (xã/phường, tỉnh/thành phố)” tại cột B của: Mẫu số 24a/QĐC, Mẫu số
+38|60.9|24b/QĐC, Mẫu số 25a/QĐC, Mẫu số 25b/QĐC, Mẫu số 26/QĐC, Mẫu số
+38|80.0|27/QĐC, Mẫu số 28/QĐC, Mẫu số 29/QĐC Phụ lục I;
+38|104.1|- Cụm từ “Tiếp giáp quốc lộ □, tiếp giáp tỉnh lộ □, tiếp giáp huyện lộ □,
+38|122.1|tiếp giáp xã lộ □, không tiếp giáp lộ □” bằng cụm từ “Tiếp giáp quốc lộ □, tiếp
+38|140.1|giáp đường tỉnh □, tiếp giáp đường xã □, không tiếp giáp đường giao thông □”
+38|158.1|tại Mẫu số 02/CLĐ Phụ lục I;
+38|182.1|- Cụm từ “Xã… Huyện… Tỉnh…” bằng cụm từ “Xã… Tỉnh…” tại
+38|200.1|mục 1 Mẫu số 04/CLĐ, Mẫu số 05/CLĐ Phụ lục II; Mẫu số 04/ONĐ Phụ lục
+38|218.1|IV, Mẫu số 02/QTĐ Phụ lục V;
+38|242.1|- Cụm từ “xã, liên xã” bằng cụm từ “xã”; “huyện, liên huyện” bằng cụm
+38|260.1|từ “liên xã” tại Mục II Mẫu số 27/CLĐ Phụ lục II.
+38|284.1|b) Bãi bỏ cụm từ và các dòng sau đây:
+38|308.1|- Cụm từ “Huyện (quận, thị xã, thành phố thuộc tỉnh)” tại mục 4 Mẫu số 01/QTĐ
+38|326.1|Phụ lục V;
+38|350.1|- Dòng STT4 thuộc Bảng số 30/CLĐ, Bảng số 31/CLĐ, Bảng số 32/CLĐ
+38|368.1|Phụ lục II, Bảng số 20/THĐ Phụ lục III, Bảng số 06/ONĐ Phụ lục IV; dòng
+38|386.1|STT6, STT7 mục Phần Đ Phụ lục V; dòng STT5 Bảng số 05/BVĐ Phụ lục VI.
+38|410.1|6. Thay thế một số cụm từ tại Thông tư số 12/2024/TT-BTNMT ngày
+38|428.1|31/7/2024 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết về đào
+38|446.1|tạo, bồi dưỡng, cập nhật kiến thức cho cá nhân hành nghề tư vấn định giá đất;
+38|464.1|khung chương trình đào tạo, bồi dưỡng nghiệp vụ về giá đất
+38|488.1|a) Cụm từ “Bộ Tài nguyên và Môi trường” bằng cụm từ “Bộ Nông nghiệp
+38|506.1|và Môi trường” tại khoản 1, 2, 3 Điều 3, Điều 4, Điều 5, Điều 6, khoản 2, 3 Điều
+38|524.1|9, Phụ lục’;
+38|548.1|b) Cụm từ “Cục Quy hoạch và Phát triển tài nguyên đất” bằng cụm từ
+38|566.1|“Cục Quản lý đất đai” tại khoản 2 Điều 8.
+38|590.2|c) Bỏ cụm từ “thanh tra Bộ Tài nguyên và Môi trường” tại khoản 1 Điều 5.
+38|614.2|7. Thay thế, bãi bỏ một số cụm từ tại Thông tư số 25/2024/TT-BTNMT
+38|638.2|a) Thay thế một số cụm từ sau đây:
+38|662.2|- Cụm từ “Bộ Tài nguyên và Môi trường” bằng cụm từ “Bộ Nông nghiệp
+38|680.2|và Môi trường” tại khoản 1 Điều 4, khoản 1 Điều 59, khoản 2 Điều 93, khoản 2
+38|698.2|Điều 94, khoản 2 Điều 113, khoản 2 Điều 140, sau khoản 3 Điều 142, Phụ lục
+38|716.2|ban hành kèm theo Thông tư;
+38|740.2|- Cụm từ “Cục Đăng ký và Dữ liệu thông tin đất đai” bằng cụm từ “Cục
+38|758.2|Quản lý đất đai” tại khoản 6 Điều 4, tại khoản 1 Điều 142;
+39|60.0|- Cụm từ “Sở Tài nguyên và Môi trường” bằng cụm từ “Sở Nông nghiệp
+39|78.1|và Môi trường” tại khoản 3 Điều 142;
+39|102.1|- Cụm từ “cấp huyện” bằng cụm từ “cấp xã” tại khoản 6 Điều 4, khoản 2,
+39|120.1|3 Điều 41, khoản 2 Điều 44;
+39|144.1|- Cụm từ “Xã ….. huyện …… tỉnh …..” bằng cụm từ “Xã ….. tỉnh …..”
+39|162.1|tại Phụ lục II, Phụ lục III, Phụ lục IV;
+39|186.9|- Cụm từ “Xã ….. thuộc huyện ……” bằng cụm từ “Xã ….. thuộc tỉnh
+39|206.0|…..” tại Phụ lục V;
+39|230.9|- Cụm từ “Huyện…./Tỉnh…” bằng cụm từ “Xã…./Tỉnh…”, cụm từ
+39|249.9|“Xã.../Huyện…/Tỉnh…/Vùng kinh tế - xã hội…/cả nước” bằng cụm từ
+39|269.0|“Xã.../Tỉnh…/Vùng kinh tế - xã hội…/cả nước”, cụm từ “Xã …../Huyện…/Tỉnh
+39|288.0|……” bằng cụm từ “Xã …../ Tỉnh …..”; cụm từ “theo phạm vi đơn vị hành chính
+39|306.9|cấp huyện hoặc cấp tỉnh” bằng cụm từ “theo phạm vi đơn vị hành chính cấp xã
+39|326.0|hoặc cấp tỉnh” tại Phụ lục VIII.
+39|351.0|b) Bãi bỏ một số cụm từ sau đây:
+39|375.9|- Cụm từ “Đối với các đơn vị hành chính cấp huyện đã xây dựng cơ sở dữ
+39|395.0|liệu đất đai nhưng chưa đầy đủ dữ liệu của tất cả các đơn vị hành chính cấp xã
+39|414.0|thì xây dựng bổ sung để đảm bảo khép kín đơn vị hành chính cấp huyện.” tại
+39|432.9|khoản 6 Điều 4;
+39|458.0|- Cụm từ “, cấp huyện”, “cấp huyện,” tại điểm a khoản 3 Điều 8, điểm b
+39|477.0|khoản 1 Điều 59; điểm b khoản 1 Điều 60;
+39|501.9|- Cụm từ “hằng năm” tại khoản 2 Điều 41.
+39|527.0|8. Thay thế, bãi bỏ một số cụm từ, nội dung tại Thông tư số 26/2024/TT-
+39|546.0|BTNMT
+39|570.9|a) Thay thế một số cụm từ sau đây:
+39|596.1|- Cụm từ “theo từng tỉnh, thành phố trực thuộc Trung ương” bằng cụm từ
+39|615.0|“theo tỉnh, thành phố” tại khoản 1 Điều 3;
+39|640.0|- Cụm từ “xã, phường, thị trấn” bằng cụm từ “xã, phường, đặc khu” tại
+39|659.1|điểm b khoản 2 Điều 5, điểm đ khoản 1 Điều 9;
+39|684.0|- Cụm từ “Huyện” và “Thị trấn” bằng từ “Xã”; ký tự “H.” bằng ký tự “X.” ở
+39|703.0|mẫu khung tại các điểm 1, 2, 3 và 4 mục III Phụ lục số 22 kèm theo Thông tư;
+39|728.1|- Cụm từ “Bộ Tài nguyên và Môi trường” bằng cụm từ “Bộ Nông nghiệp
+39|747.0|và Môi trường” tại khoản 4 Điều 13, khoản 1 và khoản 2 Điều 25;
+40|60.9|- Cụm từ “công chức làm công tác địa chính ở xã, phường, thị trấn”; cụm
+40|80.0|từ “Công chức địa chính” bằng cụm từ “đại diện cơ quan có chức năng quản lý
+40|98.9|đất đai cấp xã” tại điểm b khoản 2 Điều 13;
+40|123.9|- Cụm từ “Cục Đăng ký và Dữ liệu thông tin đất đai” bằng cụm từ “Cục
+40|143.0|Quản lý đất đai” tại điểm đ khoản 1 Điều 25, khoản 2 Điều 29.
+40|167.3|b) Bãi bỏ một số cụm từ sau đây:
+40|191.3|- Cụm từ: “; tên của đơn vị hành chính huyện, quận, thị xã, thành phố trực
+40|209.3|thuộc tỉnh, thành phố trực thuộc thành phố trung ương (sau đây gọi là cấp
+40|227.3|huyện)” quy định tại điểm b khoản 2 Điều 5;
+40|251.4|- Cụm từ “cơ quan có chức năng quản lý đất đai cấp huyện” quy định tại
+40|269.4|điểm đ khoản 1 Điều 9 và Phụ lục số 12b kèm theo Thông tư;
+40|293.4|- Cụm từ “Địa giới huyện DH”, “Địa giới huyện xác định”, “Địa giới
+40|311.4|huyện chưa xác định”, “Mốc địa giới huyện, số hiệu”, “huyện” tại mục I; cụm từ
+40|329.4|“huyện”, “mốc địa giới cấp huyện DH3” tại mục III Phụ lục số 21;
+40|353.4|- Cụm từ “HUYỆN: ............................. Mã:” Phụ lục số 18;
+40|377.4|- Cụm từ “thị trấn” tại các phụ lục số 07, 09, 13, 15, 16, 19 và 20;
+40|401.4|- Cụm từ “Huyện (quận, thị xã, thành phố)” tại các phụ lục số 16, 19 và 20.
+40|425.4|c) Bãi bỏ điểm b khoản 1 Điều 25; mục 4 Phụ lục số 12b.
+40|449.4|9. Thay thế một số cụm từ, bãi bỏ điều tại Thông tư số 29/2024/TT-BTNMT
+40|473.4|a) Thay thế một số cụm từ, phụ lục sau đây:
+40|497.4|- Cụm từ “Bộ Tài nguyên và Môi trường” bằng cụm từ “Bộ Nông nghiệp
+40|515.4|và Môi trường” tại khoản 2 Điều 5, khoản 2 Điều 64, khoản 3 Điều 65, Phụ lục
+40|533.4|ban hành kèm theo Thông tư;
+40|557.4|- Cụm từ “Cục Quy hoạch và Phát triển tài nguyên đất” bằng cụm từ “Cục
+40|575.4|Quản lý đất đai” tại khoản 2 Điều 65;
+40|599.4|- Cụm từ “Sở Tài nguyên và Môi trường bằng cụm từ “Sở Nông nghiệp
+40|617.4|và Môi trường” tại khoản 3 Điều 65;
+40|641.4|- Cụm từ “cấp huyện” bằng cụm từ “cấp xã” tại Điều 4, Điều 5, Điều 6,
+40|659.4|khoản 2 Điều 27, Điều 28; khoản 3, 4, 5, 6, 7 và 8 Điều 32; trong các nội dung
+40|677.4|tại Phụ lục VI;
+40|701.4|- Cụm từ “huyện” bằng cụm từ “xã” tại các Biểu số 01/CT, 04/CT, 05/CT,
+40|719.4|06/CT, 07/CT, 08/CT, 09/CT, 16/CT; Phụ biểu số 01/PBCT; các Biểu số 01/TP,
+40|737.4|04/TP, 05/TP, 06/TP, 07/TP, 08/TP, 09/TP; Phụ biểu số 01/PBTP Phụ lục II;
+40|761.4|- Cụm từ “kế hoạch sử dụng đất hằng năm cấp huyện” bằng cụm từ “kế
+41|60.3|hoạch sử dụng đất cấp xã” tại Điều 4;
+41|84.3|- Phụ lục IV bằng Phụ lục về quy hoạch, kế hoạch sử đất cấp xã kèm theo
+41|102.3|Thông tư này.
+41|126.3|b) Bãi bỏ Điều 63.
+41|150.5|Điều 11. Quy định chuyển tiếp về ghi số vào sổ cấp Giấy chứng nhận
+41|168.5|tại Thông tư số 10/2024/TT-BTNMT
+41|192.3|Số vào sổ cấp Giấy chứng nhận được ghi bằng chữ và số (là số thứ tự vào
+41|210.3|sổ cấp Giấy chứng nhận) theo quy định như sau:
+41|234.3|1. Đối với Giấy chứng nhận thuộc thẩm quyền Chủ tịch Ủy ban nhân dân
+41|252.3|cấp xã cấp thì ghi chữ “CX”; tiếp theo ghi số thứ tự vào sổ cấp Giấy chứng nhận
+41|270.3|theo thứ tự liên tục, bắt đầu từ số 01 cho Giấy chứng nhận được cấp đầu tiên
+41|288.3|theo hướng dẫn tại Thông tư này.
+41|312.6|2. Đối với Giấy chứng nhận thuộc thẩm quyền của Sở Nông nghiệp và
+41|331.2|Môi trường cấp thì ghi như sau:
+41|355.6|a) Đối với đơn vị hành chính cấp tỉnh không thực hiện sắp xếp thì ghi
+41|374.1|chữ “CT”; tiếp theo ghi số thứ tự vào sổ cấp Giấy chứng nhận theo thứ tự liên
+41|392.6|tục, tiếp theo số vào sổ cấp Giấy chứng nhận trước ngày Thông tư này có hiệu
+41|411.1|lực thi hành;
+41|435.6|b) Đối với đơn vị hành chính cấp tỉnh hình thành sau sắp xếp thì ghi chữ
+41|454.2|“CT”; tiếp theo ghi số thứ tự vào sổ cấp Giấy chứng nhận theo thứ tự liên tục,
+41|472.7|bắt đầu từ số 01 cho Giấy chứng nhận được cấp đầu tiên theo hướng dẫn tại
+41|491.1|Thông tư này.
+41|515.6|3. Đối với Giấy chứng nhận do Văn phòng đăng ký đất đai thuộc Sở Nông
+41|534.1|nghiệp và Môi trường cấp thì ghi như sau:
+41|558.6|a) Đối với đơn vị hành chính cấp tỉnh không thực hiện sắp xếp thì ghi
+41|577.2|chữ “VP”; tiếp theo ghi số thứ tự vào sổ cấp Giấy chứng nhận theo thứ tự liên
+41|595.7|tục, tiếp theo số vào sổ cấp Giấy chứng nhận trước ngày Thông tư này có hiệu
+41|614.2|lực thi hành;
+41|638.7|b) Đối với đơn vị hành chính cấp tỉnh hình thành sau sắp xếp thì ghi chữ
+41|657.1|“VP”; tiếp theo ghi số thứ tự vào sổ cấp Giấy chứng nhận theo thứ tự liên tục,
+41|675.6|bắt đầu từ số 01 cho Giấy chứng nhận được cấp đầu tiên theo hướng dẫn tại
+41|694.2|Thông tư này.
+41|718.7|4. Đối với Giấy chứng nhận do Chi nhánh Văn phòng đăng ký đất đai cấp
+41|737.2|thì ghi như sau:
+41|761.7|a) Đối với Chi nhánh Văn phòng đăng ký đất đai không thực hiện sắp xếp
+42|60.5|thì ghi chữ “CN”; tiếp theo ghi số thứ tự vào sổ cấp Giấy chứng nhận theo thứ tự
+42|79.1|liên tục, tiếp theo số vào sổ cấp Giấy chứng nhận trước ngày Thông tư này có
+42|97.6|hiệu lực thi hành;
+42|122.1|b) Đối với Chi nhánh Văn phòng đăng ký đất đai thực hiện sắp xếp thì ghi
+42|140.6|chữ “CN”; tiếp theo ghi số thứ tự vào sổ cấp Giấy chứng nhận theo thứ tự liên
+42|159.1|tục, bắt đầu từ số 01 cho Giấy chứng nhận được cấp đầu tiên theo hướng dẫn tại
+42|177.5|Thông tư này.
+42|202.1|Điều 12. Trách nhiệm thi hành
+42|226.6|1. Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân
+42|245.1|tỉnh, thành phố và cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi
+42|263.6|hành Thông tư này.
+42|288.4|2. Cục Quản lý đất đai có trách nhiệm kiểm tra việc thực hiện Thông tư này.
+42|313.5|3. Sở Nông nghiệp và Môi trường có trách nhiệm triển khai việc thực hiện
+42|332.5|Thông tư này ở địa phương.
+42|357.4|Trong quá trình thực hiện nếu có khó khăn, vướng mắc đề nghị cơ quan,
+42|376.5|tổ chức, cá nhân phản ánh về Bộ Nông nghiệp và Môi trường (qua Cục Quản lý
+42|395.5|đất đai) để xem xét, quyết định./.
+42|423.9|Nơi nhận: KT. BỘ TRƯỞNG
+42|437.3|- Thủ tướng Chính phủ, các Phó Thủ tướng Chính phủ; THỨ TRƯỞNG
+42|450.1|- Văn phòng Trung ương Đảng và các Ban của Đảng;
+42|462.7|- Văn phòng Quốc hội;
+42|475.4|- Văn phòng Chủ tịch nước;
+42|488.0|- Văn phòng Chính phủ;
+42|500.6|- Hội đồng Dân tộc và các Ủy ban của Quốc hội;
+42|513.3|- Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ;
+42|525.9|- Viện Kiểm sát nhân dân tối cao;
+42|538.6|- Tòa án nhân dân tối cao;
+42|551.2|- UBTW Mặt trận Tổ quốc Việt Nam;
+42|563.8|- Cơ quan Trung ương của các đoàn thể;
+42|575.2|- Bộ trưởng, các Thứ trưởng Bộ NN&MT; Lê Minh Ngân
+42|589.2|- UBND các tỉnh, thành phố;
+42|601.9|- Cục Kiểm tra văn bản và QLXLVPHC (Bộ Tư pháp);
+42|614.5|- Sở NN&MT các tỉnh, thành phố;
+42|627.1|- Công báo; Cổng Thông tin điện tử Chính phủ;
+42|639.8|- Các đơn vị trực thuộc Bộ NN&MT;
+42|652.4|- Cổng TTĐT Bộ NN&MT;
+42|665.1|- Lưu: VT, QLĐĐ.
+43|21.5|Phụ lục về quy hoạch, kế hoạch sử dụng đất cấp xã
+43|34.2|(Ban hành kèm theo Thông tư số /2025/TT-BNNMT ngày tháng năm 2025
+43|46.5|của Bộ trưởng Bộ Nông nghiệp và Môi trường)
+43|77.7|STT Ký hiệu Biểu Tên biểu
+43|102.7|1 Biểu số 01/CX Hiện trạng sử dụng đất năm 20… của xã …
+43|128.6|2 Biểu số 02/CX Biến động sử dụng đất năm (20…-20…) của xã…
+43|154.6|3 Biểu số 03/CX Kết quả thực hiện quy hoạch sử dụng đất kỳ trước của xã …
+43|180.5|4 Biểu số 04/CX Kết quả thực hiện kế hoạch sử dụng đất năm 20… của xã …
+43|206.4|5 Biểu số 05/CX Quy hoạch sử dụng đất đến năm 20… của xã...
+43|232.3|6 Biểu số 06/CX Diện tích đất cần thu hồi trong quy hoạch sử dụng đất thời kỳ (20…-20…) của xã...
+43|252.1|Diện tích cần chuyển mục đích sử dụng đất trong quy hoạch sử dụng đất thời kỳ (20…-
+43|258.3|7 Biểu số 07/CX
+43|264.5|20…) của xã…
+43|279.3|Diện tích đất chưasửdụngđưa vàosử dụngtrongquyhoạch sửdụng đất thời kỳ(20…-
+43|285.5|8 Biểu số 08/CX
+43|291.6|20…) của xã…
+43|307.7|Diệntíchcáckhuvựclấnbiểnđưavàosửdụngtrongquyhoạchsửdụngđấtthờikỳ(20…-
+43|314.0|9 Biểu số 09/CX
+43|320.1|20…) của xã…
+43|342.4|10 Biểu số 10/CX Phân kỳ quy hoạch sử dụng đất cho từng kỳ kế hoạch 05 năm của xã…
+43|370.8|15 Biểu số 11/CX Kế hoạch sử dụng đất đến năm 20… của xã…
+43|399.3|16 Biểu số 12/CX Kế hoạch thu hồi đất thời kỳ (20..20..) của xã…
+43|427.7|17 Biểu số 13/CX Kế hoạch chuyển mục đích sử dụng đất thời kỳ (20..20..) của xã…
+43|456.2|18 Biểu số 14/CX Kế hoạch đưa đất chưa sử dụng vào sử dụng thời kỳ (20..20..) của xã…
+43|482.6|21 Biểu số 15/CX Chu chuyển đất đai theo quy hoạch sử dụng đất thời kỳ (20…-20…) của xã…
+43|506.9|21 Biểu số 16/CX Chu chuyển đất đai theo kế hoạch sử dụng đất thời kỳ (20…-20…) của xã…
+43|525.2|Danhmụccôngtrình,dựánthựchiệntrongkếhoạchsửdụngđấtthờikỳ(20…20…)của
+43|531.3|24 Biểu số 17/CX
+43|537.5|xã…
+44|43.8|Biểu số 01/CX
+44|57.8|Hiện trạng sử dụng đất năm 20… của xã …
+44|85.7|Cơ cấu
+44|92.5|STT Chỉ tiêu sử dụng đất Mã Diện tích (ha)
+44|99.5|(%)
+44|113.8|(1) (2) (3) (4) (5)
+44|127.8|1 Nhóm đất nông nghiệp NNP
+44|143.8|1.1 Đất trồng lúa LUA
+44|160.1|1.1.1 Đất chuyên trồng lúa LUC
+44|176.4|1.1.2 Đất trồng lúa còn lại LUK
+44|192.8|1.2 Đất trồng cây hằng năm khác HNK
+44|209.1|1.3 Đất trồng cây lâu năm CLN
+44|225.4|1.4 Đất rừng đặc dụng RDD
+44|241.7|1.5 Đất rừng phòng hộ RPH
+44|258.0|1.6 Đất rừng sản xuất RSX
+44|274.4|Trong đó: Đất rừng sản xuất là rừng tự nhiên RSN
+44|290.7|1.7 Đất nuôi trồng thủy sản NTS
+44|307.0|1.8 Đất chăn nuôi tập trung CNT
+44|323.3|1.9 Đất làm muối LMU
+44|339.7|1.10 Đất nông nghiệp khác NKH
+44|355.9|2 Nhóm đất phi nông nghiệp PNN
+44|371.8|2.1 Đất ở tại nông thôn ONT
+44|387.9|2.2 Đất ở tại đô thị ODT
+44|404.0|2.3 Đất xây dựng trụ sở cơ quan TSC
+44|420.3|2.4 Đất quốc phòng CQP
+44|436.6|2.5 Đất an ninh CAN
+44|452.9|2.6 Đất xây dựng công trình sự nghiệp DSN
+44|469.3|2.6.1 Đất xây dựng cơ sở văn hóa DVH
+44|485.6|2.6.2 Đất xây dựng cơ sở xã hội DXH
+44|501.9|2.6.3 Đất xây dựng cơ sở y tế DYT
+44|518.2|2.6.4 Đất xây dựng cơ sở giáo dục và đào tạo DGD
+44|534.6|2.6.5 Đất xây dựng cơ sở thể dục, thể thao DTT
+44|549.7|2.6.6 Đất xây dựng cơ sở khoa học và công nghệ DKH
+44|564.9|2.6.7 Đất xây dựng cơ sở môi trường DMT
+44|581.2|2.6.8 Đất xây dựng cơ sở khí tượng thủy văn DKT
+44|597.6|2.6.9 Đất xây dựng cơ sở ngoại giao DNG
+44|613.9|2.6.10 Đất xây dựng công trình sự nghiệp khác DSK
+44|630.2|2.7 Đất sản xuất, kinh doanh phi nông nghiệp CSK
+44|645.3|2.7.1 Đất khu công nghiệp SKK
+44|659.4|2.7.2 Đất cụm công nghiệp SKN
+44|673.4|2.7.3 Đất khu công nghệ thông tin tập trung SCT
+44|687.5|2.7.4 Đất thương mại, dịch vụ TMD
+44|701.5|2.7.5 Đất cơ sở sản xuất phi nông nghiệp SKC
+44|715.5|2.7.6 Đất sử dụng cho hoạt động khoáng sản SKS
+45|43.6|Cơ cấu
+45|50.4|STT Chỉ tiêu sử dụng đất Mã Diện tích (ha)
+45|57.4|(%)
+45|71.9|2.8 Đất sử dụng vào mục đích công cộng CCC
+45|85.9|2.8.1 Đất công trình giao thông DGT
+45|100.0|2.8.2 Đất công trình thủy lợi DTL
+45|114.0|2.8.3 Đất công trình cấp nước, thoát nước DCT
+45|128.0|2.8.4 Đất công trình phòng, chống thiên tai DPC
+45|142.2|Đất có di tích lịch sử - văn hóa danh lam thắng cảnh,
+45|149.2|2.8.5 DDD
+45|156.2|di sản thiên nhiên
+45|170.3|2.8.6 Đất công trình xử lý chất thải DRA
+45|184.4|2.8.7 Đất công trình năng lượng, chiếu sáng công cộng DNL
+45|198.5|Đất công trình hạ tầng bưu chính, viễn thông, công
+45|205.5|2.8.8 DBV
+45|212.4|nghệ thông tin
+45|226.6|2.8.9 Đất chợ dân sinh, chợ đầu mối DCH
+45|240.8|Đất khu vui chơi, giải trí công cộng, sinh hoạt cộng
+45|247.7|2.8.10 DKV
+45|254.7|đồng
+45|268.8|2.9 Đất tôn giáo TON
+45|282.9|2.10 Đất tín ngưỡng TIN
+45|297.0|Đấtnghĩatrang,nhàtanglễ,cơ sởhỏa táng;đất cơsở
+45|304.0|2.11 NTD
+45|311.0|lưu giữ tro cốt
+45|325.1|2.12 Đất có mặt nước chuyên dùng TVC
+45|339.2|2.12.1 Đất có mặt nước chuyên dùng dạng ao, hồ, đầm, phá MNC
+45|353.2|2.12.2 Đất có mặt nước dạng sông, ngòi, kênh, rạch, suối SON
+45|367.3|2.13 Đất phi nông nghiệp khác PNK
+45|381.3|3 Nhóm đất chưa sử dụng CSD
+45|394.9|Trong đó: -
+45|408.9|3.1 Đất bằng chưa sử dụng BCS
+45|422.9|3.2 Đất đồi núi chưa sử dụng DCS
+45|437.0|3.3 Núi đá không có rừng cây NCS
+45|451.0|3.4 Đất có mặt nước chưa sử dụng MCS
+45|463.9|4 Đất sử dụng cho khu công nghệ cao*
+45|478.8|Ghi chú: Đất khu công nghệ cao không cộng vào tổng diện tích tự nhiên.
+46|56.4|Biểu số 02/CX
+46|70.9|Biến động sử dụng đất năm (20…-20…) của xã…
+46|84.7|Đơn vị tính: ha
+46|98.8|Diện tích năm hiện
+46|112.3|Diện trạng
+46|126.2|STT Chỉ tiêu sử dụng đất Mã tích Tăng (+),
+46|140.2|năm ... Diện tích giảm (-)
+46|168.0|(1) (2) (3) (4) (5) (6)=(5)-(4)
+46|181.5|1 Nhóm đất nông nghiệp NNP
+46|197.7|1.1 Đất trồng lúa LUA
+46|214.0|1.1.1 Đất chuyên trồng lúa LUC
+46|230.3|1.1.2 Đất trồng lúa còn lại LUK
+46|246.6|1.2 Đất trồng cây hằng năm khác HNK
+46|263.0|1.3 Đất trồng cây lâu năm CLN
+46|279.0|1.4 Đất rừng đặc dụng RDD
+46|295.1|1.5 Đất rừng phòng hộ RPH
+46|311.5|1.6 Đất rừng sản xuất RSX
+46|326.7|Trong đó: Đất rừng sản xuất là rừng tự
+46|333.7|- RSN
+46|340.6|nhiên
+46|354.8|1.7 Đất nuôi trồng thủy sản NTS
+46|368.8|1.8 Đất chăn nuôi tập trung CNT
+46|389.9|1.9 Đất làm muối
+46|396.9|LMU
+46|411.1|1.10 Đất nông nghiệp khác NKH
+46|425.1|2 Nhóm đất phi nông nghiệp PNN
+46|438.7|2.1 Đất ở tại nông thôn ONT
+46|452.7|2.2 Đất ở tại đô thị ODT
+46|466.7|2.3 Đất xây dựng trụ sở cơ quan TSC
+46|480.8|2.4 Đất quốc phòng CQP
+46|494.8|2.5 Đất an ninh CAN
+46|508.9|2.6 Đất xây dựng công trình sự nghiệp DSN
+46|522.9|2.6.1 Đất xây dựng cơ sở văn hóa DVH
+46|537.0|2.6.2 Đất xây dựng cơ sở xã hội DXH
+46|551.0|2.6.3 Đất xây dựng cơ sở y tế DYT
+46|565.0|2.6.4 Đất xây dựng cơ sở giáo dục và đào tạo DGD
+46|579.1|2.6.5 Đất xây dựng cơ sở thể dục, thể thao DTT
+46|600.2|2.6.6 Đất xây dựng cơ sở khoa học và công nghệ DKH
+46|628.4|2.6.7 Đất xây dựng cơ sở môi trường
+46|635.4|DMT
+46|649.5|2.6.8 Đất xây dựng cơ sở khí tượng thủy văn DKT
+46|663.6|2.6.9 Đất xây dựng cơ sở ngoại giao DNG
+46|684.7|Đất xây dựng công trình sự nghiệp khác DSK
+46|691.7|2.6.10
+46|705.8|2.7 Đất sản xuất, kinh doanh phi nông nghiệp CSK
+46|719.9|2.7.1 Đất khu công nghiệp SKK
+46|733.9|2.7.2 Đất cụm công nghiệp SKN
+46|747.9|2.7.3 Đất khu công nghệ thông tin tập trung SCT
+47|56.6|Diện tích năm hiện
+47|70.2|Diện trạng
+47|84.1|STT Chỉ tiêu sử dụng đất Mã tích Tăng (+),
+47|98.0|năm ... Diện tích giảm (-)
+47|133.3|2.7.4 Đất thương mại, dịch vụ
+47|140.3|TMD
+47|154.5|2.7.5 Đất cơ sở sản xuất phi nông nghiệp SKC
+47|168.5|2.7.6 Đất sử dụng cho hoạt động khoáng sản SKS
+47|182.6|2.8 Đất sử dụng vào mục đích công cộng CCC
+47|196.6|2.8.1 Đất công trình giao thông DGT
+47|210.6|2.8.2 Đất công trình thủy lợi DTL
+47|224.7|2.8.3 Đất công trình cấp nước, thoát nước DCT
+47|238.7|2.8.4 Đất công trình phòng, chống thiên tai DPC
+47|252.9|Đất có di tích lịch sử - văn hóa danh lam
+47|259.8|2.8.5 DDD
+47|266.8|thắng cảnh, di sản thiên nhiên
+47|281.0|2.8.6 Đất công trình xử lý chất thải DRA
+47|295.1|Đất công trình năng lượng, chiếu sáng
+47|302.1|2.8.7 DNL
+47|309.1|công cộng
+47|323.3|Đất công trình hạ tầng bưu chính, viễn
+47|330.3|2.8.8 DBV
+47|337.3|thông, công nghệ thông tin
+47|351.4|2.8.9 Đất chợ dân sinh, chợ đầu mối DCH
+47|365.6|Đất khu vui chơi, giải trí công cộng, sinh
+47|372.5|DKV
+47|379.5|2.8.10 hoạt cộng đồng
+47|393.7|2.9 Đất tôn giáo TON
+47|407.7|2.10 Đất tín ngưỡng TIN
+47|421.9|Đất nghĩa trang, nhà tang lễ, cơ sở hỏa
+47|428.8|2.11 NTD
+47|435.8|táng; đất cơ sở lưu giữ tro cốt
+47|449.9|2.12 Đất có mặt nước chuyên dùng TVC
+47|464.1|Đất có mặt nước chuyên dùngdạng ao, hồ,
+47|478.0|2.12.1 đầm, phá MNC
+47|492.3|Đất có mặt nước dạng sông, ngòi, kênh,
+47|499.3|SON
+47|506.2|2.12.2 rạch, suối
+47|520.4|2.13 Đất phi nông nghiệp khác PNK
+47|534.4|3 Nhóm đất chưa sử dụng CSD
+47|548.0|Trong đó: -
+47|562.0|3.1 Đất bằng chưa sử dụng BCS
+47|576.1|3.2 Đất đồi núi chưa sử dụng DCS
+47|590.1|3.3 Núi đá không có rừng cây NCS
+47|604.2|3.4 Đất có mặt nước chưa sử dụng MCS
+47|617.0|4 Đất sử dụng cho khu công nghệ cao*
+48|53.5|Biểu số 03/CX
+48|64.7|Kết quả thực hiện quy hoạch sử dụng đất kỳ trước của xã …
+48|75.0|Kết quả thực hiện
+48|85.9|Diện tích Trong đó:
+48|91.9|Năm hiện
+48|97.4|được Diện tích (ha);
+48|102.7|STT Chỉ tiêu sử dụng đất Mã trạng Diện tích
+48|108.5|duyệt Tăng (+), giảm Tỷ lệ
+48|113.8|(ha) (ha)
+48|119.5|(ha) (-) (%)
+48|142.0|(8)=(7)/[(5)-
+48|146.6|(1) (2) (3) (4) (5) (6) (7)=(6)-(4)
+48|151.3|(4)]x100
+48|160.9|1 Nhóm đất nông nghiệp NNP
+48|171.7|1.1 Đất trồng lúa LUA
+48|182.9|1.1.1 Đất chuyên trồng lúa LUC
+48|194.1|1.1.2 Đất trồng lúa còn lại LUK
+48|205.2|1.2 Đất trồng cây hằng năm khác HNK
+48|216.4|1.3 Đất trồng cây lâu năm CLN
+48|227.5|1.4 Đất rừng đặc dụng RDD
+48|238.7|1.5 Đất rừng phòng hộ RPH
+48|249.9|1.6 Đất rừng sản xuất RSX
+48|261.1|Trong đó: Đất rừng sản xuất là rừng tự
+48|266.7|RSN
+48|272.2|nhiên
+48|283.3|1.7 Đất nuôi trồng thủy sản NTS
+48|294.5|1.8 Đất chăn nuôi tập trung CNT
+48|305.7|1.9 Đất làm muối LMU
+48|316.8|1.10 Đất nông nghiệp khác NKH
+48|328.1|2 Nhóm đất phi nông nghiệp PNN
+48|339.2|2.1 Đất ở tại nông thôn ONT
+48|350.3|2.2 Đất ở tại đô thị ODT
+48|361.5|2.3 Đất xây dựng trụ sở cơ quan TSC
+48|372.6|2.4 Đất quốc phòng CQP
+48|383.8|2.5 Đất an ninh CAN
+48|395.0|2.6 Đất xây dựng công trình sự nghiệp DSN
+48|406.1|2.6.1 Đất xây dựng cơ sở văn hóa DVH
+48|417.3|2.6.2 Đất xây dựng cơ sở xã hội DXH
+48|428.4|2.6.3 Đất xây dựng cơ sở y tế DYT
+48|439.6|2.6.4 Đất xây dựng cơ sở giáo dục và đào tạo DGD
+48|450.8|2.6.5 Đất xây dựng cơ sở thể dục, thể thao DTT
+48|467.6|2.6.6 Đất xây dựng cơ sở khoa học và công nghệ DKH
+48|484.3|2.6.7 Đất xây dựng cơ sở môi trường DMT
+48|495.4|2.6.8 Đất xây dựng cơ sở khí tượng thủy văn DKT
+48|506.6|2.6.9 Đất xây dựng cơ sở ngoại giao DNG
+48|517.8|2.6.10 Đất xây dựng công trình sự nghiệp khác DSK
+48|528.9|2.7 Đất sản xuất, kinh doanh phi nông nghiệp CSK
+48|540.1|2.7.1 Đất khu công nghiệp SKK
+48|551.2|2.7.2 Đất cụm công nghiệp SKN
+48|562.4|2.7.3 Đất khu công nghệ thông tin tập trung SCT
+48|573.6|2.7.4 Đất thương mại, dịch vụ TMD
+48|584.7|2.7.5 Đất cơ sở sản xuất phi nông nghiệp SKC
+48|595.9|2.7.6 Đất sử dụng cho hoạt động khoáng sản SKS
+48|607.0|2.8 Đất sử dụng vào mục đích công cộng CCC
+48|618.2|2.8.1 Đất công trình giao thông DGT
+48|629.4|2.8.2 Đất công trình thủy lợi DTL
+48|640.5|2.8.3 Đất công trình cấp nước, thoát nước DCT
+48|651.7|2.8.4 Đất công trình phòng, chống thiên tai DPC
+48|663.0|Đất có di tích lịch sử - văn hóa danh lam
+48|668.5|2.8.5 DDD
+48|674.0|thắng cảnh, di sản thiên nhiên
+48|685.2|2.8.6 Đất công trình xử lý chất thải DRA
+48|696.5|Đấtcôngtrìnhnănglượng,chiếusángcông
+48|702.0|2.8.7 DNL
+48|707.5|cộng
+48|718.8|Đất công trình hạ tầng bưu chính, viễn
+48|724.3|2.8.8 DBV
+48|729.8|thông, công nghệ thông tin
+49|53.0|Kết quả thực hiện
+49|64.0|Diện tích Trong đó:
+49|70.0|Năm hiện
+49|75.5|được Diện tích (ha);
+49|80.8|STT Chỉ tiêu sử dụng đất Mã trạng Diện tích
+49|86.5|duyệt Tăng (+), giảm Tỷ lệ
+49|91.8|(ha) (ha)
+49|97.6|(ha) (-) (%)
+49|120.2|2.8.9 Đất chợ dân sinh, chợ đầu mối DCH
+49|131.5|Đất khu vui chơi, giải trí công cộng, sinh
+49|137.0|2.8.10 DKV
+49|142.6|hoạt cộng đồng
+49|153.7|2.9 Đất tôn giáo TON
+49|164.9|2.10 Đất tín ngưỡng TIN
+49|176.2|Đấtnghĩatrang,nhàtanglễ,cơsởhỏatáng;
+49|181.7|2.11 NTD
+49|187.2|đất cơ sở lưu giữ tro cốt
+49|198.4|2.12 Đất có mặt nước chuyên dùng TVC
+49|209.7|Đấtcómặtnướcchuyêndùngdạngao,hồ,
+49|215.2|2.12.1 MNC
+49|220.7|đầm, phá
+49|232.0|Đất có mặt nước dạng sông, ngòi, kênh,
+49|237.5|2.12.2 SON
+49|243.0|rạch, suối
+49|254.2|2.13 Đất phi nông nghiệp khác PNK
+49|265.5|3 Nhóm đất chưa sử dụng CSD
+49|276.5|Trong đó: -
+49|287.7|3.1 Đất bằng chưa sử dụng BCS
+49|298.8|3.2 Đất đồi núi chưa sử dụng DCS
+49|310.0|3.3 Núi đá không có rừng cây NCS
+49|321.2|3.4 Đất có mặt nước chưa sử dụng MCS
+49|331.4|Ghi chú: Đánh giá kết quả theo các chỉ tiêu sử dụng đất đã được phê duyệt
+50|52.3|Biểu số 04/CX
+50|66.5|Kết quả thực hiện kế hoạch sử dụng đất năm 20… của xã …
+50|79.4|Diện tích kế hoạch chưa
+50|84.4|Kết quả thực hiện
+50|89.3|thực hiện (ha)
+50|95.2|Diện
+50|100.3|Năm tích Trong đó: Trong đó:
+50|110.2|hiện Tổng số
+50|115.1|STT Chỉ tiêu sử dụng đất Mã được
+50|119.3|trạng Diện Diện tích Tăng
+50|124.4|duyệt Diện tích
+50|129.3|(ha) tích (ha) (ha); Tăng Tỷ lệ (+), Diện tích
+50|134.3|(ha) chuyển
+50|139.3|(+), giảm (-) (%) giảm (-) hủy bỏ
+50|144.3|kỳ sau
+50|164.3|(8)=(7)/[(5)- (11)=(9)-
+50|168.5|(1) (2) (3) (4) (5) (6) (7)=(6)-(4) (9)=(6)-(5) (10)
+50|172.7|(4)]*100 (10)
+50|185.8|1 Nhóm đất nông nghiệp NNP
+50|200.2|1.1 Đất trồng lúa LUA
+50|214.8|1.1.1 Đất chuyên trồng lúa LUC
+50|229.3|1.1.2 Đất trồng lúa còn lại LUK
+50|243.8|1.2 Đất trồng cây hằng năm khác HNK
+50|258.3|1.3 Đất trồng cây lâu năm CLN
+50|272.8|1.4 Đất rừng đặc dụng RDD
+50|287.4|1.5 Đất rừng phòng hộ RPH
+50|301.9|1.6 Đất rừng sản xuất RSX
+50|317.3|Trongđó:Đấtrừngsảnxuấtlàrừng
+50|322.3|RSN
+50|327.2|tự nhiên
+50|342.7|1.7 Đất nuôi trồng thủy sản NTS
+50|357.2|1.8 Đất chăn nuôi tập trung CNT
+50|371.7|1.9 Đất làm muối LMU
+50|386.3|1.10 Đất nông nghiệp khác NKH
+50|400.9|2 Nhóm đất phi nông nghiệp PNN
+50|415.3|2.1 Đất ở tại nông thôn ONT
+50|429.8|2.2 Đất ở tại đô thị ODT
+50|444.3|2.3 Đất xây dựng trụ sở cơ quan TSC
+50|458.9|2.4 Đất quốc phòng CQP
+50|473.4|2.5 Đất an ninh CAN
+50|487.9|2.6 Đất xây dựng công trình sự nghiệp DSN
+50|502.5|2.6.1 Đất xây dựng cơ sở văn hóa DVH
+50|517.0|2.6.2 Đất xây dựng cơ sở xã hội DXH
+50|531.5|2.6.3 Đất xây dựng cơ sở y tế DYT
+50|546.9|Đấtxâydựngcơsởgiáodụcvàđào
+50|551.9|2.6.4 DGD
+50|556.8|tạo
+50|572.3|2.6.5 Đất xây dựng cơ sở thể dục, thể thao DTT
+50|587.7|Đấtxâydựngcơsởkhoahọcvàcông
+50|592.7|2.6.6 DKH
+50|597.6|nghệ
+50|613.1|2.6.7 Đất xây dựng cơ sở môi trường DMT
+50|628.5|Đất xây dựng cơ sở khí tượng thủy
+50|633.5|2.6.8 DKT
+50|638.4|văn
+50|653.9|2.6.9 Đất xây dựng cơ sở ngoại giao DNG
+50|669.3|Đất xây dựng công trình sự nghiệp
+50|674.3|DSK
+50|679.2|2.6.10 khác
+50|695.6|Đất sản xuất, kinh doanh phi nông
+50|700.6|2.7 CSK
+50|705.5|nghiệp
+50|721.0|2.7.1 Đất khu công nghiệp SKK
+51|51.1|Diện tích kế hoạch chưa
+51|56.1|Kết quả thực hiện
+51|61.0|thực hiện (ha)
+51|66.9|Diện
+51|71.9|Năm tích Trong đó: Trong đó:
+51|81.9|hiện Tổng số
+51|86.8|STT Chỉ tiêu sử dụng đất Mã được
+51|91.0|trạng Diện Diện tích Tăng
+51|96.1|duyệt Diện tích
+51|101.0|(ha) tích (ha) (ha); Tăng Tỷ lệ (+), Diện tích
+51|106.0|(ha) chuyển
+51|110.9|(+), giảm (-) (%) giảm (-) hủy bỏ
+51|116.0|kỳ sau
+51|136.3|2.7.2 Đất cụm công nghiệp SKN
+51|150.8|2.7.3 Đất khu công nghệ thông tin tập trung SCT
+51|165.3|2.7.4 Đất thương mại, dịch vụ TMD
+51|179.8|2.7.5 Đất cơ sở sản xuất phi nông nghiệp SKC
+51|189.4|Đất sử dụng cho hoạt động khoáng
+51|194.4|2.7.6 SKS
+51|199.4|sản
+51|208.9|2.8 Đất sử dụng vào mục đích công cộng CCC
+51|223.4|2.8.1 Đất công trình giao thông DGT
+51|237.9|2.8.2 Đất công trình thủy lợi DTL
+51|252.4|2.8.3 Đất công trình cấp nước, thoát nước DCT
+51|267.0|2.8.4 Đất công trình phòng, chống thiên tai DPC
+51|282.3|Đấtcóditíchlịchsử-vănhóadanh
+51|287.4|2.8.5 DDD
+51|292.3|lam thắng cảnh, di sản thiên nhiên
+51|307.8|2.8.6 Đất công trình xử lý chất thải DRA
+51|323.1|Đất công trình năng lượng, chiếu
+51|328.2|2.8.7 DNL
+51|333.1|sáng công cộng
+51|349.4|Đất công trình hạ tầng bưu chính,
+51|354.5|2.8.8 DBV
+51|359.4|viễn thông, công nghệ thông tin
+51|374.9|2.8.9 Đất chợ dân sinh, chợ đầu mối DCH
+51|390.2|Đấtkhuvuichơi,giảitrícôngcộng,
+51|395.3|DKV
+51|400.2|2.8.10 sinh hoạt cộng đồng
+51|415.7|2.9 Đất tôn giáo TON
+51|430.2|2.10 Đất tín ngưỡng TIN
+51|445.5|Đất nghĩa trang, nhà tang lễ, cơ sở
+51|450.6|2.11 NTD
+51|455.5|hỏa táng; đất cơ sở lưu giữ tro cốt
+51|471.0|2.12 Đất có mặt nước chuyên dùng TVC
+51|486.4|Đất có mặt nước chuyên dùng dạng
+51|491.4|MNC
+51|496.3|2.12.1 ao, hồ, đầm, phá
+51|512.7|Đất có mặt nước dạng sông, ngòi,
+51|517.7|SON
+51|522.6|2.12.2 kênh, rạch, suối
+51|538.1|2.13 Đất phi nông nghiệp khác PNK
+51|552.7|3 Nhóm đất chưa sử dụng CSD
+51|567.1|Trong đó: -
+51|581.7|3.1 Đất bằng chưa sử dụng BCS
+51|596.2|3.2 Đất đồi núi chưa sử dụng DCS
+51|610.7|3.3 Núi đá không có rừng cây NCS
+51|625.2|3.4 Đất có mặt nước chưa sử dụng MCS
+51|657.6|Ghi chú: Diện tích tại cột (5) tính cả diện tích theo kế hoạch được duyệt và diện tích các công trình, dự án theo quy định tại khoản 4 Điều 67 Luật Đất đai 2024
+52|50.3|Biểu số 05/CX
+52|70.9|Quy hoạch sử dụng đất đến năm 20… của xã...
+52|112.3|Diện tích Diện tích
+52|118.5|Tổng diện
+52|124.7|STT Chỉ tiêu sử dụng đất Mã cấp tỉnh cấp xã xác
+52|130.9|tích
+52|137.0|phân bổ định
+52|168.0|(1) (2) (3) (4) (5) (6)=(4)+(5)
+52|186.3|1 Nhóm đất nông nghiệp NNP
+52|204.3|1.1 Đất trồng lúa LUA
+52|222.4|1.1.1 Đất chuyên trồng lúa LUC
+52|240.5|1.1.2 Đất trồng lúa còn lại LUK
+52|258.6|1.2 Đất trồng cây hằng năm khác HNK
+52|276.7|1.3 Đất trồng cây lâu năm CLN
+52|294.9|1.4 Đất rừng đặc dụng RDD
+52|313.0|1.5 Đất rừng phòng hộ RPH
+52|331.1|1.6 Đất rừng sản xuất RSX
+52|349.2|Trong đó: Đất rừng sản xuất là rừng tự nhiên RSN
+52|367.4|1.7 Đất nuôi trồng thủy sản NTS
+52|385.5|1.8 Đất chăn nuôi tập trung CNT
+52|403.6|1.9 Đất làm muối LMU
+52|421.7|1.10 Đất nông nghiệp khác NKH
+52|440.0|2 Nhóm đất phi nông nghiệp PNN
+52|458.0|2.1 Đất ở tại nông thôn ONT
+52|476.1|2.2 Đất ở tại đô thị ODT
+52|494.2|2.3 Đất xây dựng trụ sở cơ quan TSC
+52|512.3|2.4 Đất quốc phòng CQP
+52|530.5|2.5 Đất an ninh CAN
+52|548.6|2.6 Đất xây dựng công trình sự nghiệp DSN
+52|566.7|2.6.1 Đất xây dựng cơ sở văn hóa DVH
+52|584.8|2.6.2 Đất xây dựng cơ sở xã hội DXH
+52|602.9|2.6.3 Đất xây dựng cơ sở y tế DYT
+52|621.1|2.6.4 Đất xây dựng cơ sở giáo dục và đào tạo DGD
+52|639.2|2.6.5 Đất xây dựng cơ sở thể dục, thể thao DTT
+52|657.3|2.6.6 Đất xây dựng cơ sở khoa học và công nghệ DKH
+52|675.4|2.6.7 Đất xây dựng cơ sở môi trường DMT
+52|693.6|2.6.8 Đất xây dựng cơ sở khí tượng thủy văn DKT
+52|711.7|2.6.9 Đất xây dựng cơ sở ngoại giao DNG
+53|58.5|Diện tích Diện tích
+53|64.8|Tổng diện
+53|70.9|STT Chỉ tiêu sử dụng đất Mã cấp tỉnh cấp xã xác
+53|77.1|tích
+53|83.3|phân bổ định
+53|112.9|2.6.10 Đất xây dựng công trình sự nghiệp khác DSK
+53|131.0|2.7 Đất sản xuất, kinh doanh phi nông nghiệp CSK
+53|149.2|2.7.1 Đất khu công nghiệp SKK
+53|167.3|2.7.2 Đất cụm công nghiệp SKN
+53|185.4|2.7.3 Đất khu công nghệ thông tin tập trung SCT
+53|203.5|2.7.4 Đất thương mại, dịch vụ TMD
+53|221.7|2.7.5 Đất cơ sở sản xuất phi nông nghiệp SKC
+53|239.8|2.7.6 Đất sử dụng cho hoạt động khoáng sản SKS
+53|257.9|2.8 Đất sử dụng vào mục đích công cộng CCC
+53|276.0|2.8.1 Đất công trình giao thông DGT
+53|294.1|2.8.2 Đất công trình thủy lợi DTL
+53|312.3|2.8.3 Đất công trình cấp nước, thoát nước DCT
+53|330.4|2.8.4 Đất công trình phòng, chống thiên tai DPC
+53|347.0|Đất có di tích lịch sử - văn hóa danh lam thắng
+53|353.1|2.8.5 DDD
+53|359.3|cảnh, di sản thiên nhiên
+53|375.9|2.8.6 Đất công trình xử lý chất thải DRA
+53|394.0|2.8.7 Đất công trình năng lượng, chiếu sáng công cộng DNL
+53|411.2|Đất công trình hạ tầng bưu chính, viễn thông,
+53|417.3|2.8.8 DBV
+53|423.5|công nghệ thông tin
+53|440.7|2.8.9 Đất chợ dân sinh, chợ đầu mối DCH
+53|456.5|Đất khu vui chơi, giải trí công cộng, sinh hoạt
+53|462.8|2.8.10 DKV
+53|468.9|cộng đồng
+53|484.9|2.9 Đất tôn giáo TON
+53|503.0|2.10 Đất tín ngưỡng TIN
+53|519.2|Đất nghĩa trang, nhà tang lễ, cơ sở hỏa táng; đất
+53|525.4|2.11 NTD
+53|531.5|cơ sở lưu giữ tro cốt
+53|547.9|2.12 Đất có mặt nước chuyên dùng TVC
+53|563.5|Đất có mặt nước chuyên dùngdạngao, hồ, đầm,
+53|569.6|2.12.1 MNC
+53|575.8|phá
+53|584.1|Đất có mặt nước dạng sông, ngòi, kênh, rạch,
+53|590.2|2.12.2 SON
+53|596.5|suối
+53|604.3|2.13 Đất phi nông nghiệp khác PNK
+53|616.9|3 Nhóm đất chưa sử dụng CSD
+53|629.2|- Trong đó: -
+53|641.7|3.1 Đất bằng chưa sử dụng BCS
+53|654.2|3.2 Đất đồi núi chưa sử dụng DCS
+53|666.7|3.3 Núi đá không có rừng cây NCS
+53|679.2|3.4 Đất có mặt nước chưa sử dụng MCS
+54|48.8|Biểu số 06/CX
+54|62.2|Diện tích đất cần thu hồi trong quy hoạch sử dụng đất thời kỳ (20…-20…) của xã...
+54|74.6|Đơn vị tính: ha
+54|88.4|Các kỳ kế hoạch
+54|101.3|Kỳ đầu, Kỳ cuối,
+54|107.9|STT Chỉ tiêu sử dụng đất Mã Cả thời kỳ
+54|114.5|đến đến
+54|127.7|năm…. năm….
+54|141.1|(1) (2) (3) (4)=(5)+(6) (5) (6)
+54|154.6|1 Nhóm đất nông nghiệp NNP
+54|167.5|1.1 Đất trồng lúa LUA
+54|180.7|1.1.1 Đất chuyên trồng lúa LUC
+54|193.9|1.1.2 Đất trồng lúa còn lại LUK
+54|207.1|1.2 Đất trồng cây hằng năm khác HNK
+54|220.3|1.3 Đất trồng cây lâu năm CLN
+54|233.5|1.4 Đất rừng đặc dụng RDD
+54|246.7|1.5 Đất rừng phòng hộ RPH
+54|259.9|1.6 Đất rừng sản xuất RSX
+54|273.1|Trong đó: Đất rừng sản xuất là rừng tự nhiên RSN
+54|286.3|1.7 Đất nuôi trồng thủy sản NTS
+54|299.5|1.8 Đất chăn nuôi tập trung CNT
+54|312.8|1.9 Đất làm muối LMU
+54|326.0|1.10 Đất nông nghiệp khác NKH
+54|339.3|2 Nhóm đất phi nông nghiệp PNN
+54|352.0|2.1 Đất ở tại nông thôn ONT
+54|365.2|2.2 Đất ở tại đô thị ODT
+54|378.4|2.3 Đất xây dựng trụ sở cơ quan TSC
+54|391.6|2.4 Đất quốc phòng CQP
+54|404.8|2.5 Đất an ninh CAN
+54|418.0|2.6 Đất xây dựng công trình sự nghiệp DSN
+54|431.2|2.6.1 Đất xây dựng cơ sở văn hóa DVH
+54|444.4|2.6.2 Đất xây dựng cơ sở xã hội DXH
+54|457.6|2.6.3 Đất xây dựng cơ sở y tế DYT
+54|470.8|2.6.4 Đất xây dựng cơ sở giáo dục và đào tạo DGD
+54|484.0|2.6.5 Đất xây dựng cơ sở thể dục, thể thao DTT
+54|497.2|2.6.6 Đất xây dựng cơ sở khoa học và công nghệ DKH
+54|510.4|2.6.7 Đất xây dựng cơ sở môi trường DMT
+54|523.6|2.6.8 Đất xây dựng cơ sở khí tượng thủy văn DKT
+54|536.8|2.6.9 Đất xây dựng cơ sở ngoại giao DNG
+54|550.0|2.6.10 Đất xây dựng công trình sự nghiệp khác DSK
+54|563.2|2.7 Đất sản xuất, kinh doanh phi nông nghiệp CSK
+54|576.4|2.7.1 Đất khu công nghiệp SKK
+54|589.6|2.7.2 Đất cụm công nghiệp SKN
+54|602.8|2.7.3 Đất khu công nghệ thông tin tập trung SCT
+54|616.0|2.7.4 Đất thương mại, dịch vụ TMD
+54|629.2|2.7.5 Đất cơ sở sản xuất phi nông nghiệp SKC
+54|642.5|2.7.6 Đất sử dụng cho hoạt động khoáng sản SKS
+54|655.7|2.8 Đất sử dụng vào mục đích công cộng CCC
+54|668.9|2.8.1 Đất công trình giao thông DGT
+54|682.1|2.8.2 Đất công trình thủy lợi DTL
+54|695.3|2.8.3 Đất công trình cấp nước, thoát nước DCT
+54|708.5|2.8.4 Đất công trình phòng, chống thiên tai DPC
+55|48.8|Các kỳ kế hoạch
+55|61.7|Kỳ đầu, Kỳ cuối,
+55|68.3|STT Chỉ tiêu sử dụng đất Mã Cả thời kỳ
+55|74.9|đến đến
+55|88.1|năm…. năm….
+55|101.6|Đất có di tích lịch sử - văn hóa danh lam thắng
+55|108.2|2.8.5 DDD
+55|114.8|cảnh, di sản thiên nhiên
+55|128.2|2.8.6 Đất công trình xử lý chất thải DRA
+55|141.4|2.8.7 Đất công trình năng lượng, chiếu sáng công cộng DNL
+55|154.7|Đất công trình hạ tầng bưu chính, viễn thông,
+55|161.3|2.8.8 DBV
+55|167.9|công nghệ thông tin
+55|181.2|2.8.9 Đất chợ dân sinh, chợ đầu mối DCH
+55|194.5|Đất khu vui chơi, giải trí công cộng, sinh hoạt
+55|201.1|2.8.10 DKV
+55|207.7|cộng đồng
+55|221.1|2.9 Đất tôn giáo TON
+55|234.3|2.10 Đất tín ngưỡng TIN
+55|247.6|Đất nghĩa trang, nhà tang lễ, cơ sở hỏa táng; đất
+55|254.2|2.11 NTD
+55|260.8|cơ sở lưu giữ tro cốt
+55|274.1|2.12 Đất có mặt nước chuyên dùng TVC
+55|287.4|Đất có mặt nước chuyên dùng dạng ao, hồ, đầm,
+55|294.0|2.12.1 MNC
+55|300.6|phá
+55|314.1|Đất có mặt nước dạng sông, ngòi, kênh, rạch,
+55|320.7|2.12.2 SON
+55|327.3|suối
+55|340.6|2.13 Đất phi nông nghiệp khác PNK
+56|19.8|Biểu số 07/CX
+56|31.7|Diện tích cần chuyển mục đích sử dụng đất trong quy hoạch sử dụng đất thời kỳ (20…-20…)
+56|43.4|của xã…
+56|49.0|Đơn vị
+56|60.7|tính: ha
+56|67.1|Các kỳ kế hoạch
+56|79.0|Kỳ đầu, Kỳ cuối,
+56|84.5|STT Chỉ tiêu sử dụng đất Mã Cả thời kỳ
+56|90.7|đến đến
+56|102.5|năm…. năm….
+56|115.6|(1) (2) (3) (4)=(5)+(6) (5) (6)
+56|126.6|Chuyển đất nông nghiệp sang đất phi
+56|132.4|1 NNP/PNN
+56|138.4|nông nghiệp
+56|149.7|Trong đó: -
+56|161.6|1.1 Đất trồng lúa LUA/PNN
+56|173.4|1.2 Đất trồng cây hằng năm khác HNK/PNN
+56|185.3|1.3 Đất trồng cây lâu năm CLN/PNN
+56|197.2|1.4 Đất rừng đặc dụng RDD/PNN
+56|209.1|1.5 Đất rừng phòng hộ RPH/PNN
+56|221.0|1.6 Đất rừng sản xuất RSX/PNN
+56|233.0|Trong đó: đất rừng sản xuất là rừng tự
+56|238.8|RSN/PNN
+56|244.7|nhiên
+56|256.7|1.7 Đất nuôi trồng thủy sản NTS/PNN
+56|268.6|1.8 Đất chăn nuôi tập trung CNT/PNN
+56|280.5|1.9 Đất làm muối LMU/PNN
+56|292.4|1.10 Đất nông nghiệp khác NKH/PNN
+56|304.4|Chuyểnđổicơcấusửdụngđấttrongnội
+56|310.1|2 -
+56|316.1|bộ đất nông nghiệp
+56|327.4|- Trong đó: -
+56|339.4|Chuyển đất trồng lúa sang loại đất khác
+56|345.3|2.1 LUA/NNP
+56|351.2|trong nhóm đất nông nghiệp
+56|363.3|Chuyển đất rừng đặc dụng sang loại đất
+56|369.2|2.2 RDD/NNP
+56|375.1|khác trong nhóm đất nông nghiệp
+56|387.2|Chuyển đất rừng phòng hộ sang loại đất
+56|393.1|2.3 RPH/NNP
+56|398.9|khác trong nhóm đất nông nghiệp
+56|411.1|Chuyểnđấtrừngsảnxuấtsangloạiđấtkhác
+56|416.9|2.4 RSX/NNP
+56|422.8|trong nhóm đất nông nghiệp
+56|434.8|Chuyển các loại đất khác sang đất chăn
+56|446.5|3 nuôi tập trung khi thực hiện các dự án
+56|452.3|MHT/CNT
+56|458.3|chăn nuôi tập trung quy mô lớn
+56|469.6|Chuyểnđổicơcấusửdụngđấttrongnội
+56|475.4|4 -
+56|481.4|bộ đất phi nông nghiệp
+56|492.7|- Trong đó: -
+56|504.9|Chuyển đất phi nôngnghiệpđược quyđịnh
+56|516.7|tại Điều 118 Luật Đất đai sang các loại đất
+56|522.6|4.1 MHT/PNC
+56|528.4|phi nôngnghiệp quyđịnh tạiĐiều 119hoặc
+56|540.2|Điều 120 Luật Đất đai
+56|552.6|Đất phi nông nghiệp không phải là đất ở
+56|558.4|4.2 MHT/OTC
+56|564.3|chuyển sang đất ở
+56|576.6|Chuyển đất xây dựng công trình sự nghiệp
+56|588.3|4.3 sang đất sản xuất, kinh doanh phi nông MHT/CSK
+56|600.1|nghiệp
+56|612.4|Chuyển đất xâydựng công trình côngcộng
+56|624.2|4.4 có mục đích kinh doanh sang đất sản xuất, MHT/CSK
+56|636.0|kinh doanh phi nông nghiệp
+56|648.3|Chuyển đất sản xuất, kinh doanh phi nông
+56|660.1|4.5 nghiệp không phải đất thương mại, dịch vụ MHT/TMD
+56|671.9|sang đất thương mại, dịch vụ
+56|683.8|Ghi chú:
+56|695.3|NNP là mã đất bổ sung, bao gồm các loại đất khác trong nhóm đất nông nghiệp;
+56|707.6|PNN là mã loại đất theo quy hoạch
+56|719.5|MHT là mã đất theo hiện trạng sử dụng đất
+57|53.2|Biểu số 08/CX
+57|69.1|Diện tích đất chưa sử dụng đưa vào sử dụng trong quy hoạch sử dụng đất thời kỳ (20…-
+57|83.0|20…) của xã…
+57|98.2|Đơn vị tính: ha
+57|123.4|Các kỳ kế hoạch
+57|134.4|STT Chỉ tiêu sử dụng đất Mã Cả thời kỳ
+57|144.0|Kỳ đầu, Kỳ cuối,
+57|158.0|đến đến
+57|175.1|(1) (2) (3) (4)=(5)+(6) (5) (6)
+57|195.9|1 Nhóm đất nông nghiệp NNP
+57|212.9|1.1 Đất trồng lúa LUA
+57|227.0|1.1.1 Đất chuyên trồng lúa LUC
+57|241.0|1.1.2 Đất trồng lúa còn lại LUK
+57|255.0|1.2 Đất trồng cây hằng năm khác HNK
+57|269.1|1.3 Đất trồng cây lâu năm CLN
+57|283.1|1.4 Đất rừng đặc dụng RDD
+57|297.2|1.5 Đất rừng phòng hộ RPH
+57|311.2|1.6 Đất rừng sản xuất RSX
+57|325.4|Trong đó: Đất rừng sản xuất là rừng tự
+57|332.3|RSN
+57|339.3|nhiên
+57|353.5|1.7 Đất nuôi trồng thủy sản NTS
+57|367.5|1.8 Đất chăn nuôi tập trung CNT
+57|381.5|1.9 Đất làm muối LMU
+57|395.6|1.10 Đất nông nghiệp khác NKH
+57|409.6|2 Nhóm đất phi nông nghiệp PNN
+57|423.2|2.1 Đất ở tại nông thôn ONT
+57|437.2|2.2 Đất ở tại đô thị ODT
+57|451.3|2.3 Đất xây dựng trụ sở cơ quan TSC
+57|465.3|2.4 Đất quốc phòng CQP
+57|479.4|2.5 Đất an ninh CAN
+57|493.4|2.6 Đất xây dựng công trình sự nghiệp DSN
+57|507.4|2.6.1 Đất xây dựng cơ sở văn hóa DVH
+57|521.5|2.6.2 Đất xây dựng cơ sở xã hội DXH
+57|535.5|2.6.3 Đất xây dựng cơ sở y tế DYT
+57|549.6|2.6.4 Đất xây dựng cơ sở giáo dục và đào tạo DGD
+57|563.6|2.6.5 Đất xây dựng cơ sở thể dục, thể thao DTT
+57|584.7|2.6.6 Đất xây dựng cơ sở khoa học và công nghệ DKH
+57|605.8|2.6.7 Đất xây dựng cơ sở môi trường DMT
+57|619.9|2.6.8 Đất xây dựng cơ sở khí tượng thủy văn DKT
+57|633.9|2.6.9 Đất xây dựng cơ sở ngoại giao DNG
+57|648.0|2.6.10 Đất xây dựng công trình sự nghiệp khác DSK
+57|662.0|2.7 Đất sản xuất, kinh doanh phi nông nghiệp CSK
+57|676.1|2.7.1 Đất khu công nghiệp SKK
+57|690.1|2.7.2 Đất cụm công nghiệp SKN
+57|704.1|2.7.3 Đất khu công nghệ thông tin tập trung SCT
+57|718.2|2.7.4 Đất thương mại, dịch vụ TMD
+57|732.2|2.7.5 Đất cơ sở sản xuất phi nông nghiệp SKC
+58|60.1|Các kỳ kế hoạch
+58|71.2|STT Chỉ tiêu sử dụng đất Mã Cả thời kỳ
+58|80.8|Kỳ đầu, Kỳ cuối,
+58|94.7|đến đến
+58|111.8|(1) (2) (3) (4)=(5)+(6) (5) (6)
+58|129.4|2.7.6 Đất sử dụng cho hoạt động khoáng sản SKS
+58|143.4|2.8 Đất sử dụng vào mục đích công cộng CCC
+58|157.5|2.8.1 Đất công trình giao thông DGT
+58|171.5|2.8.2 Đất công trình thủy lợi DTL
+58|185.6|2.8.3 Đất công trình cấp nước, thoát nước DCT
+58|199.6|2.8.4 Đất công trình phòng, chống thiên tai DPC
+58|213.8|Đất có di tích lịch sử - văn hóa danh lam
+58|220.7|2.8.5 DDD
+58|227.7|thắng cảnh, di sản thiên nhiên
+58|241.8|2.8.6 Đất công trình xử lý chất thải DRA
+58|256.0|Đất công trình năng lượng, chiếu sáng
+58|263.0|2.8.7 DNL
+58|269.9|công cộng
+58|284.2|Đất công trình hạ tầng bưu chính, viễn
+58|291.2|2.8.8 DBV
+58|298.1|thông, công nghệ thông tin
+58|312.3|2.8.9 Đất chợ dân sinh, chợ đầu mối DCH
+58|326.5|Đất khu vui chơi, giải trí công cộng, sinh
+58|333.4|2.8.10 DKV
+58|340.4|hoạt cộng đồng
+58|354.5|2.9 Đất tôn giáo TON
+58|368.6|2.10 Đất tín ngưỡng TIN
+58|382.7|Đất nghĩa trang, nhà tang lễ, cơ sở hỏa
+58|389.7|2.11 NTD
+58|396.7|táng; đất cơ sở lưu giữ tro cốt
+58|410.8|2.12 Đất có mặt nước chuyên dùng TVC
+58|425.0|Đất có mặt nước chuyên dùngdạngao, hồ,
+58|431.9|2.12.1 MNC
+58|438.9|đầm, phá
+58|453.2|Đất có mặt nước dạng sông, ngòi, kênh,
+58|460.1|2.12.2 SON
+58|467.1|rạch, suối
+58|481.3|2.13 Đất phi nông nghiệp khác PNK
+59|56.5|Biểu số 09/CX
+59|69.6|Diện tích các khu vực lấn biển đưa vào sử dụng trong quy hoạch sử
+59|82.8|dụng đất thời kỳ (20…-20…) của xã…
+59|108.1|Đơn vị tính: ha
+59|121.4|Các kỳ kế
+59|134.6|hoạch
+59|147.5|Kỳ
+59|154.1|STT Chỉ tiêu sử dụng đất Mã Cả thời kỳ Kỳ đầu,
+59|160.7|cuối,
+59|167.3|đến
+59|173.9|đến
+59|180.5|năm….
+59|187.1|năm….
+59|200.7|(1) (2) (3) (4)=(5)+(6) (5) (6)
+59|211.7|1 Nhóm đất nông nghiệp NNP
+59|224.5|1.1 Đất trồng lúa LUA
+59|237.7|1.1.1 Đất chuyên trồng lúa LUC
+59|250.9|1.1.2 Đất trồng lúa còn lại LUK
+59|264.1|1.2 Đất trồng cây hằng năm khác HNK
+59|277.3|1.3 Đất trồng cây lâu năm CLN
+59|290.5|1.4 Đất rừng đặc dụng RDD
+59|303.7|1.5 Đất rừng phòng hộ RPH
+59|317.0|1.6 Đất rừng sản xuất RSX
+59|330.4|Trong đó: Đất rừng sản xuất là rừng tự
+59|336.9|RSN
+59|343.6|nhiên
+59|356.8|1.7 Đất nuôi trồng thủy sản NTS
+59|370.0|1.8 Đất chăn nuôi tập trung CNT
+59|383.2|1.9 Đất làm muối LMU
+59|396.4|1.10 Đất nông nghiệp khác NKH
+59|409.6|2 Nhóm đất phi nông nghiệp PNN
+59|422.4|2.1 Đất ở tại nông thôn ONT
+59|435.6|2.2 Đất ở tại đô thị ODT
+59|448.8|2.3 Đất xây dựng trụ sở cơ quan TSC
+59|462.0|2.4 Đất quốc phòng CQP
+59|475.3|2.5 Đất an ninh CAN
+59|488.5|2.6 Đất xây dựng công trình sự nghiệp DSN
+59|501.7|2.6.1 Đất xây dựng cơ sở văn hóa DVH
+59|514.9|2.6.2 Đất xây dựng cơ sở xã hội DXH
+59|528.1|2.6.3 Đất xây dựng cơ sở y tế DYT
+59|541.3|2.6.4 Đất xây dựng cơ sở giáo dục và đào tạo DGD
+59|554.5|2.6.5 Đất xây dựng cơ sở thể dục, thể thao DTT
+59|574.4|2.6.6 Đất xây dựng cơ sở khoa học và công nghệ DKH
+59|594.3|2.6.7 Đất xây dựng cơ sở môi trường DMT
+59|607.5|2.6.8 Đất xây dựng cơ sở khí tượng thủy văn DKT
+59|620.7|2.6.9 Đất xây dựng cơ sở ngoại giao DNG
+59|633.9|2.6.10 Đất xây dựng công trình sự nghiệp khác DSK
+59|647.1|2.7 Đất sản xuất, kinh doanh phi nông nghiệp CSK
+59|660.3|2.7.1 Đất khu công nghiệp SKK
+59|673.5|2.7.2 Đất cụm công nghiệp SKN
+59|686.7|2.7.3 Đất khu công nghệ thông tin tập trung SCT
+59|699.9|2.7.4 Đất thương mại, dịch vụ TMD
+59|713.1|2.7.5 Đất cơ sở sản xuất phi nông nghiệp SKC
+60|56.4|Các kỳ kế
+60|69.6|hoạch
+60|82.4|Kỳ
+60|89.0|STT Chỉ tiêu sử dụng đất Mã Cả thời kỳ Kỳ đầu,
+60|95.6|cuối,
+60|102.2|đến
+60|108.8|đến
+60|115.4|năm….
+60|122.0|năm….
+60|135.6|(1) (2) (3) (4)=(5)+(6) (5) (6)
+60|146.7|2.7.6 Đất sử dụng cho hoạt động khoáng sản SKS
+60|159.9|2.8 Đất sử dụng vào mục đích công cộng CCC
+60|173.1|2.8.1 Đất công trình giao thông DGT
+60|186.3|2.8.2 Đất công trình thủy lợi DTL
+60|199.5|2.8.3 Đất công trình cấp nước, thoát nước DCT
+60|212.7|2.8.4 Đất công trình phòng, chống thiên tai DPC
+60|226.1|Đất có di tích lịch sử - văn hóa danh lam
+60|232.6|2.8.5 DDD
+60|239.3|thắng cảnh, di sản thiên nhiên
+60|252.5|2.8.6 Đất công trình xử lý chất thải DRA
+60|265.9|Đất công trình năng lượng, chiếu sáng
+60|272.4|2.8.7 DNL
+60|279.1|công cộng
+60|292.6|Đất công trình hạ tầng bưu chính, viễn
+60|299.1|2.8.8 DBV
+60|305.8|thông, công nghệ thông tin
+60|319.0|2.8.9 Đất chợ dân sinh, chợ đầu mối DCH
+60|332.4|Đất khu vui chơi, giải trí công cộng, sinh
+60|338.9|2.8.10 DKV
+60|345.6|hoạt cộng đồng
+60|358.8|2.9 Đất tôn giáo TON
+60|372.0|2.10 Đất tín ngưỡng TIN
+60|385.5|Đất nghĩa trang, nhà tang lễ, cơ sở hỏa
+60|392.0|2.11 NTD
+60|398.7|táng; đất cơ sở lưu giữ tro cốt
+60|411.9|2.12 Đất có mặt nước chuyên dùng TVC
+60|425.3|Đấtcómặtnướcchuyêndùngdạngao,hồ,
+60|431.8|2.12.1 MNC
+60|438.5|đầm, phá
+60|452.0|Đất có mặt nước dạng sông, ngòi, kênh,
+60|458.4|2.12.2 SON
+60|465.2|rạch, suối
+60|478.4|2.13 Đất phi nông nghiệp khác PNK
+61|45.1|Biểu số 10/CX
+61|57.6|Phân kỳ quy hoạch sử dụng đất cho từng kỳ kế hoạch 05 năm của xã…
+61|82.5|Các kỳ kế hoạch
+61|88.4|Năm hiện
+61|95.0|Kỳ đầu, đến Kỳ cuối, đến
+61|100.8|trạng
+61|107.4|năm…. năm….
+61|111.5|STT Chỉ tiêu sử dụng đất Mã
+61|125.4|Diện tích Cơ cấu Diện tích Cơ cấu Diện tích Cơ cấu
+61|136.8|(ha) (%) (ha) (%) (ha) (%)
+61|154.8|(1) (2) (3) (4) (5) (6) (7) (8) (9)
+61|166.6|1 Nhóm đất nông nghiệp NNP
+61|178.7|1.1 Đất trồng lúa LUA
+61|191.2|1.1.1 Đất chuyên trồng lúa LUC
+61|203.7|1.1.2 Đất trồng lúa còn lại LUK
+61|216.1|1.2 Đất trồng cây hằng năm khác HNK
+61|228.6|1.3 Đất trồng cây lâu năm CLN
+61|241.1|1.4 Đất rừng đặc dụng RDD
+61|253.6|1.5 Đất rừng phòng hộ RPH
+61|266.1|1.6 Đất rừng sản xuất RSX
+61|278.7|Trongđó:Đấtrừngsảnxuấtlàrừngtự
+61|284.9|RSN
+61|291.0|nhiên
+61|303.6|1.7 Đất nuôi trồng thủy sản NTS
+61|316.1|1.8 Đất chăn nuôi tập trung CNT
+61|328.6|1.9 Đất làm muối LMU
+61|341.1|1.10 Đất nông nghiệp khác NKH
+61|353.6|2 Nhóm đất phi nông nghiệp PNN
+61|365.7|2.1 Đất ở tại nông thôn ONT
+61|378.2|2.2 Đất ở tại đô thị ODT
+61|390.6|2.3 Đất xây dựng trụ sở cơ quan TSC
+61|403.1|2.4 Đất quốc phòng CQP
+61|415.6|2.5 Đất an ninh CAN
+61|428.1|2.6 Đất xây dựng công trình sự nghiệp DSN
+61|440.6|2.6.1 Đất xây dựng cơ sở văn hóa DVH
+61|453.0|2.6.2 Đất xây dựng cơ sở xã hội DXH
+61|465.5|2.6.3 Đất xây dựng cơ sở y tế DYT
+61|484.4|2.6.4 Đất xây dựng cơ sở giáo dục và đào tạo DGD
+61|503.1|2.6.5 Đất xây dựng cơ sở thể dục, thể thao DTT
+61|515.7|Đất xây dựng cơ sở khoa học và công
+61|521.9|2.6.6 DKH
+61|528.1|nghệ
+61|540.7|2.6.7 Đất xây dựng cơ sở môi trường DMT
+61|553.1|2.6.8 Đất xây dựng cơ sở khí tượng thủy văn DKT
+61|565.6|2.6.9 Đất xây dựng cơ sở ngoại giao DNG
+61|584.5|2.6.10 Đất xây dựng công trình sự nghiệp khác DSK
+61|603.3|Đất sản xuất, kinh doanh phi nông
+61|609.5|2.7 CSK
+61|615.7|nghiệp
+61|628.3|2.7.1 Đất khu công nghiệp SKK
+61|640.8|2.7.2 Đất cụm công nghiệp SKN
+61|653.2|2.7.3 Đất khu công nghệ thông tin tập trung SCT
+61|665.7|2.7.4 Đất thương mại, dịch vụ TMD
+61|678.2|2.7.5 Đất cơ sở sản xuất phi nông nghiệp SKC
+61|690.7|2.7.6 Đất sử dụng cho hoạt động khoáng sản SKS
+61|703.2|2.8 Đất sử dụng vào mục đích công cộng CCC
+61|715.6|2.8.1 Đất công trình giao thông DGT
+62|45.1|Các kỳ kế hoạch
+62|51.0|Năm hiện
+62|57.6|Kỳ đầu, đến Kỳ cuối, đến
+62|63.3|trạng
+62|69.9|năm…. năm….
+62|74.1|STT Chỉ tiêu sử dụng đất Mã
+62|88.0|Diện tích Cơ cấu Diện tích Cơ cấu Diện tích Cơ cấu
+62|99.4|(ha) (%) (ha) (%) (ha) (%)
+62|117.3|(1) (2) (3) (4) (5) (6) (7) (8) (9)
+62|129.1|2.8.2 Đất công trình thủy lợi DTL
+62|141.6|2.8.3 Đất công trình cấp nước, thoát nước DCT
+62|154.1|2.8.4 Đất công trình phòng, chống thiên tai DPC
+62|166.7|Đất có di tích lịch sử - văn hóa danh
+62|172.9|2.8.5 DDD
+62|179.1|lam thắng cảnh, di sản thiên nhiên
+62|191.7|2.8.6 Đất công trình xử lý chất thải DRA
+62|204.3|Đất công trình năng lượng, chiếu sáng
+62|210.5|2.8.7 DNL
+62|216.6|công cộng
+62|229.3|Đất công trình hạ tầng bưu chính, viễn
+62|235.6|2.8.8 DBV
+62|241.7|thông, công nghệ thông tin
+62|254.3|2.8.9 Đất chợ dân sinh, chợ đầu mối DCH
+62|266.9|Đất khu vui chơi, giải trí công cộng,
+62|273.1|2.8.10 DKV
+62|279.3|sinh hoạt cộng đồng
+62|291.9|2.9 Đất tôn giáo TON
+62|304.3|2.10 Đất tín ngưỡng TIN
+62|317.0|Đất nghĩa trang, nhà tang lễ, cơ sở hỏa
+62|323.2|2.11 NTD
+62|329.3|táng; đất cơ sở lưu giữ tro cốt
+62|341.9|2.12 Đất có mặt nước chuyên dùng TVC
+62|354.5|Đất có mặt nước chuyên dùng dạng ao,
+62|360.8|2.12.1 MNC
+62|366.9|hồ, đầm, phá
+62|379.6|Đấtcómặtnướcdạngsông,ngòi,kênh,
+62|385.8|2.12.2 SON
+62|392.0|rạch, suối
+62|404.6|2.13 Đất phi nông nghiệp khác PNK
+62|417.0|3 Nhóm đất chưa sử dụng CSD
+62|429.2|Trong đó: -
+62|441.6|3.1 Đất bằng chưa sử dụng BCS
+62|454.1|3.2 Đất đồi núi chưa sử dụng DCS
+62|466.6|3.3 Núi đá không có rừng cây NCS
+62|479.1|3.4 Đất có mặt nước chưa sử dụng MCS
+62|490.6|4 Đất sử dụng cho khu công nghệ cao*
+63|45.1|Biểu số 11/CX
+63|57.6|Kế hoạch sử dụng đất đến năm 20… của xã…
+63|69.6|Đơn vị tính: ha
+63|82.4|Phân theo đến từng
+63|94.4|Tổng diện năm
+63|100.5|STT Chỉ tiêu sử dụng đất Mã
+63|106.8|tích Năm Năm Năm
+63|119.3|… … …
+63|131.6|(1) (2) (3) (6)=(7)+(8)+… (7) (8) (9)
+63|142.4|1 Nhóm đất nông nghiệp NNP
+63|154.6|1.1 Đất trồng lúa LUA
+63|167.1|1.1.1 Đất chuyên trồng lúa LUC
+63|179.5|1.1.2 Đất trồng lúa còn lại LUK
+63|192.0|1.2 Đất trồng cây hằng năm khác HNK
+63|204.5|1.3 Đất trồng cây lâu năm CLN
+63|217.0|1.4 Đất rừng đặc dụng RDD
+63|229.5|1.5 Đất rừng phòng hộ RPH
+63|241.9|1.6 Đất rừng sản xuất RSX
+63|254.4|Trong đó: Đất rừng sản xuất là rừng tự nhiên RSN
+63|266.9|1.7 Đất nuôi trồng thủy sản NTS
+63|279.4|1.8 Đất chăn nuôi tập trung CNT
+63|291.9|1.9 Đất làm muối LMU
+63|304.3|1.10 Đất nông nghiệp khác NKH
+63|316.8|2 Nhóm đất phi nông nghiệp PNN
+63|329.0|2.1 Đất ở tại nông thôn ONT
+63|341.4|2.2 Đất ở tại đô thị ODT
+63|353.9|2.3 Đất xây dựng trụ sở cơ quan TSC
+63|366.4|2.4 Đất quốc phòng CQP
+63|378.9|2.5 Đất an ninh CAN
+63|391.4|2.6 Đất xây dựng công trình sự nghiệp DSN
+63|403.8|2.6.1 Đất xây dựng cơ sở văn hóa DVH
+63|416.3|2.6.2 Đất xây dựng cơ sở xã hội DXH
+63|428.8|2.6.3 Đất xây dựng cơ sở y tế DYT
+63|441.3|2.6.4 Đất xây dựng cơ sở giáo dục và đào tạo DGD
+63|453.8|2.6.5 Đất xây dựng cơ sở thể dục, thể thao DTT
+63|466.2|2.6.6 Đất xây dựng cơ sở khoa học và công nghệ DKH
+63|478.7|2.6.7 Đất xây dựng cơ sở môi trường DMT
+63|491.2|2.6.8 Đất xây dựng cơ sở khí tượng thủy văn DKT
+63|503.7|2.6.9 Đất xây dựng cơ sở ngoại giao DNG
+63|516.2|2.6.10 Đất xây dựng công trình sự nghiệp khác DSK
+63|528.7|2.7 Đất sản xuất, kinh doanh phi nông nghiệp CSK
+63|541.1|2.7.1 Đất khu công nghiệp SKK
+63|553.6|2.7.2 Đất cụm công nghiệp SKN
+63|566.1|2.7.3 Đất khu công nghệ thông tin tập trung SCT
+63|578.6|2.7.4 Đất thương mại, dịch vụ TMD
+63|591.1|2.7.5 Đất cơ sở sản xuất phi nông nghiệp SKC
+63|603.5|2.7.6 Đất sử dụng cho hoạt động khoáng sản SKS
+63|616.0|2.8 Đất sử dụng vào mục đích công cộng CCC
+63|628.5|2.8.1 Đất công trình giao thông DGT
+63|641.0|2.8.2 Đất công trình thủy lợi DTL
+63|653.5|2.8.3 Đất công trình cấp nước, thoát nước DCT
+63|666.0|2.8.4 Đất công trình phòng, chống thiên tai DPC
+63|678.6|Đất có di tích lịch sử - văn hóa danh lam thắng cảnh,
+63|684.8|2.8.5 DDD
+63|690.9|di sản thiên nhiên
+63|703.5|2.8.6 Đất công trình xử lý chất thải DRA
+63|716.0|2.8.7 Đất công trình năng lượng, chiếu sáng công cộng DNL
+64|45.0|Phân theo đến từng
+64|57.0|Tổng diện năm
+64|63.1|STT Chỉ tiêu sử dụng đất Mã
+64|69.3|tích Năm Năm Năm
+64|81.8|… … …
+64|94.5|Đất công trình hạ tầng bưu chính, viễn thông, công
+64|100.8|2.8.8 DBV
+64|106.9|nghệ thông tin
+64|119.5|2.8.9 Đất chợ dân sinh, chợ đầu mối DCH
+64|132.1|Đất khu vui chơi, giải trí công cộng, sinh hoạt cộng
+64|138.3|2.8.10 DKV
+64|144.5|đồng
+64|157.1|2.9 Đất tôn giáo TON
+64|169.6|2.10 Đất tín ngưỡng TIN
+64|182.2|Đấtnghĩatrang,nhàtanglễ,cơsởhỏatáng;đất cơsở
+64|188.4|2.11 NTD
+64|194.5|lưu giữ tro cốt
+64|207.1|2.12 Đất có mặt nước chuyên dùng TVC
+64|219.6|2.12.1 Đất có mặt nước chuyên dùng dạng ao, hồ, đầm, phá MNC
+64|232.1|2.12.2 Đất có mặt nước dạng sông, ngòi, kênh, rạch, suối SON
+64|244.6|2.13 Đất phi nông nghiệp khác PNK
+64|257.1|3 Nhóm đất chưa sử dụng CSD
+64|269.2|Trong đó: -
+64|281.7|3.1 Đất bằng chưa sử dụng BCS
+64|294.1|3.2 Đất đồi núi chưa sử dụng DCS
+64|306.6|3.3 Núi đá không có rừng cây NCS
+64|319.1|3.4 Đất có mặt nước chưa sử dụng MCS
+65|48.6|Biểu số 12/CX
+65|60.6|Kế hoạch thu hồi đất thời kỳ (20..20..) của xã…
+65|71.9|Đơn vị tính: ha
+65|84.0|Tổng diện Phân theo đến từng năm
+65|89.9|STT Chỉ tiêu sử dụng đất Mã
+65|95.8|tích Năm… Năm… Năm…
+65|107.4|(1) (2) (3) (4)=(5)+(6)+… (5) (6) (7)
+65|116.8|1 Nhóm đất nông nghiệp NNP
+65|128.2|1.1 Đất trồng lúa LUA
+65|140.0|1.1.1 Đất chuyên trồng lúa LUC
+65|152.0|1.1.2 Đất trồng lúa còn lại LUK
+65|163.8|1.2 Đất trồng cây hằng năm khác HNK
+65|175.7|1.3 Đất trồng cây lâu năm CLN
+65|187.6|1.4 Đất rừng đặc dụng RDD
+65|199.5|1.5 Đất rừng phòng hộ RPH
+65|211.4|1.6 Đất rừng sản xuất RSX
+65|223.2|Trong đó: Đất rừng sản xuất là rừng tự nhiên RSN
+65|235.1|1.7 Đất nuôi trồng thủy sản NTS
+65|247.0|1.8 Đất chăn nuôi tập trung CNT
+65|258.9|1.9 Đất làm muối LMU
+65|270.8|1.10 Đất nông nghiệp khác NKH
+65|282.8|2 Nhóm đất phi nông nghiệp PNN
+65|294.2|2.1 Đất ở tại nông thôn ONT
+65|306.0|2.2 Đất ở tại đô thị ODT
+65|317.9|2.3 Đất xây dựng trụ sở cơ quan TSC
+65|329.8|2.4 Đất quốc phòng CQP
+65|341.7|2.5 Đất an ninh CAN
+65|353.6|2.6 Đất xây dựng công trình sự nghiệp DSN
+65|365.5|2.6.1 Đất xây dựng cơ sở văn hóa DVH
+65|377.3|2.6.2 Đất xây dựng cơ sở xã hội DXH
+65|389.2|2.6.3 Đất xây dựng cơ sở y tế DYT
+65|401.1|2.6.4 Đất xây dựng cơ sở giáo dục và đào tạo DGD
+65|413.0|2.6.5 Đất xây dựng cơ sở thể dục, thể thao DTT
+65|424.9|2.6.6 Đất xây dựng cơ sở khoa học và công nghệ DKH
+65|436.7|2.6.7 Đất xây dựng cơ sở môi trường DMT
+65|448.6|2.6.8 Đất xây dựng cơ sở khí tượng thủy văn DKT
+65|460.5|2.6.9 Đất xây dựng cơ sở ngoại giao DNG
+65|472.4|2.6.10 Đất xây dựng công trình sự nghiệp khác DSK
+65|484.3|2.7 Đất sản xuất, kinh doanh phi nông nghiệp CSK
+65|496.2|2.7.1 Đất khu công nghiệp SKK
+65|508.0|2.7.2 Đất cụm công nghiệp SKN
+65|519.9|2.7.3 Đất khu công nghệ thông tin tập trung SCT
+65|531.8|2.7.4 Đất thương mại, dịch vụ TMD
+65|543.7|2.7.5 Đất cơ sở sản xuất phi nông nghiệp SKC
+65|555.6|2.7.6 Đất sử dụng cho hoạt động khoáng sản SKS
+65|567.4|2.8 Đất sử dụng vào mục đích công cộng CCC
+65|579.3|2.8.1 Đất công trình giao thông DGT
+65|591.2|2.8.2 Đất công trình thủy lợi DTL
+65|603.1|2.8.3 Đất công trình cấp nước, thoát nước DCT
+65|615.0|2.8.4 Đất công trình phòng, chống thiên tai DPC
+65|627.0|Đất có di tích lịch sử - văn hóa danh lam thắng
+65|632.8|2.8.5 DDD
+65|638.7|cảnh, di sản thiên nhiên
+65|650.7|2.8.6 Đất công trình xử lý chất thải DRA
+65|662.6|2.8.7 Đất công trình năng lượng, chiếu sáng công cộng DNL
+65|674.6|Đất công trình hạ tầng bưu chính, viễn thông,
+65|680.5|2.8.8 DBV
+65|686.4|công nghệ thông tin
+65|698.4|2.8.9 Đất chợ dân sinh, chợ đầu mối DCH
+65|710.4|Đất khu vui chơi, giải trí công cộng, sinh hoạt
+65|716.3|2.8.10 DKV
+65|722.1|cộng đồng
+66|48.4|Tổng diện Phân theo đến từng năm
+66|54.2|STT Chỉ tiêu sử dụng đất Mã
+66|60.1|tích Năm… Năm… Năm…
+66|72.2|2.9 Đất tôn giáo TON
+66|84.1|2.10 Đất tín ngưỡng TIN
+66|96.1|Đất nghĩa trang, nhà tang lễ, cơ sở hỏa táng; đất
+66|102.0|2.11 NTD
+66|107.9|cơ sở lưu giữ tro cốt
+66|119.9|2.12 Đất có mặt nước chuyên dùng TVC
+66|131.9|Đất có mặt nước chuyên dùng dạng ao, hồ, đầm,
+66|137.8|2.12.1 MNC
+66|143.6|phá
+66|161.7|2.12.2 Đất có mặt nước dạng sông, ngòi, kênh, rạch, suối SON
+66|179.6|2.13 Đất phi nông nghiệp khác PNK
+67|37.8|Biểu số 13/CX
+67|49.8|Kế hoạch chuyển mục đích sử dụng đất thời kỳ (20..20..) của xã…
+67|61.1|Đơn vị tính:
+67|67.8|Phân theo đến từng
+67|79.2|Tổng diện năm
+67|85.1|STT Chỉ tiêu sử dụng đất Mã Năm
+67|91.0|tích (ha) Năm… Năm…
+67|97.2|…
+67|108.8|(4)=(5)+(6)+
+67|113.1|(1) (2) (3) (5) (6) (7)
+67|117.8|…
+67|127.0|Chuyển đất nông nghiệp sang đất phi nông
+67|132.7|1 NNP/PNN
+67|138.7|nghiệp
+67|150.0|Trong đó: -
+67|161.9|1.1 Đất trồng lúa LUA/PNN
+67|173.8|1.2 Đất trồng cây hằng năm khác HNK/PNN
+67|185.7|1.3 Đất trồng cây lâu năm CLN/PNN
+67|197.6|1.4 Đất rừng đặc dụng RDD/PNN
+67|209.4|1.5 Đất rừng phòng hộ RPH/PNN
+67|221.3|1.6 Đất rừng sản xuất RSX/PNN
+67|233.2|Trong đó: đất rừng sản xuất là rừng tự nhiên RSN/PNN
+67|245.1|1.7 Đất nuôi trồng thủy sản NTS/PNN
+67|257.0|1.8 Đất chăn nuôi tập trung CNT/PNN
+67|268.8|1.9 Đất làm muối LMU/PNN
+67|280.7|1.10 Đất nông nghiệp khác NKH/PNN
+67|292.7|Chuyển đổi cơ cấu sử dụng đất trong nội bộ
+67|298.5|2 -
+67|304.5|đất nông nghiệp
+67|315.8|- Trong đó: -
+67|327.8|Chuyển đất trồng lúa sang loại đất khác trong
+67|333.7|2.1 LUA/NNP
+67|339.5|nhóm đất nông nghiệp
+67|351.7|Chuyển đất rừng đặc dụng sang loại đất khác
+67|357.5|2.2 RDD/NNP
+67|363.4|trong nhóm đất nông nghiệp
+67|375.5|Chuyển đất rừng phòng hộ sang loại đất khác
+67|381.4|2.3 RPH/NNP
+67|387.3|trong nhóm đất nông nghiệp
+67|399.4|Chuyểnđấtrừngsảnxuấtsangloạiđấtkháctrong
+67|405.3|2.4 RSX/NNP
+67|411.2|nhóm đất nông nghiệp
+67|423.2|Chuyển các loại đất khác sang đất chăn nuôi
+67|434.8|3 tậptrungkhithựchiệncácdựánchănnuôitập
+67|440.7|MHT/CNT
+67|446.7|trung quy mô lớn
+67|458.0|Chuyển đổi cơ cấu sử dụng đất trong nội bộ
+67|463.7|4 -
+67|469.7|đất phi nông nghiệp
+67|481.0|- Trong đó: -
+67|493.3|Chuyển đất phi nông nghiệp được quy định tại
+67|505.0|Điều 118 Luật Đất đai sang các loại đất phi nông
+67|510.9|4.1 MHT/PNC
+67|516.8|nghiệp quyđịnh tại Điều 119 hoặc Điều 120Luật
+67|528.6|Đất đai
+67|540.9|Đất phi nông nghiệp không phải là đất ở chuyển
+67|546.8|4.2 MHT/OTC
+67|552.7|sang đất ở
+67|564.8|Chuyển đất xây dựng công trình sự nghiệp sang
+67|570.7|4.3 MHT/CSK
+67|576.6|đất sản xuất, kinh doanh phi nông nghiệp
+67|588.8|Chuyển đất xây dựng công trình công cộng có
+67|600.6|4.4 mụcđíchkinhdoanhsangđấtsảnxuất,kinhdoanh MHT/CSK
+67|612.3|phi nông nghiệp
+67|624.7|Chuyểnđấtsảnxuất,kinhdoanhphinôngnghiệp
+67|636.5|4.5 không phải đất thương mại, dịch vụ sang đất MHT/TMD
+67|648.2|thương mại, dịch vụ
+67|660.1|Ghi chú:
+67|671.6|NKR là mã đất bổ sung, bao gồm các loại đất khác trong nhóm đất nông nghiệp;
+67|683.7|NPC là mã đất bổ sung, bao gồm các loại đất khác chuyển sang đất chăn nuôi tập trung;
+67|695.6|PNO là mã đất bổ sung, bao gồm các loại đất phi nông nghiệp được quy định tại Điều 118 Luật Đất
+67|707.5|PNC là mã đất bổ sung, bao gồm các loại đất phi nông nghiệp được quy định tại Điều 119, Điều 120
+67|719.1|PKO là mã đất bổ sung, bao gồm các loại đất phi nông nghiệp không phải là đất ở;
+67|731.0|CCO là mã đất bổ sung, bao gồm các loại đất xây dựng công trình công cộng có mục đích kinh doanh;
+67|743.1|CSO là mã đất bổ sung, bao gồm các loại đất sản xuất, kinh doanh phi nông nghiệp không phải đất
+68|50.7|Biểu số 14/CX
+68|63.2|Kế hoạch đưa đất chưa sử dụng vào sử dụng thời kỳ (20..20..) của xã…
+68|87.8|Tổng diện Phân theo đến từng năm
+68|93.9|STT CXỉ tiêu sử dụng đất Mã
+68|100.2|tích (ha) Năm… Năm… Năm…
+68|113.0|(1) (2) (3) (4)=(5)+(6)+… (5) (6) (7)
+68|123.5|1 Nhóm đất nông nghiệp NNP
+68|135.6|1.1 Đất trồng lúa LUA
+68|148.1|1.1.1 Đất chuyên trồng lúa LUC
+68|160.6|1.1.2 Đất trồng lúa còn lại LUK
+68|173.1|1.2 Đất trồng cây hằng năm khác HNK
+68|185.5|1.3 Đất trồng cây lâu năm CLN
+68|198.0|1.4 Đất rừng đặc dụng RDD
+68|210.5|1.5 Đất rừng phòng hộ RPH
+68|223.0|1.6 Đất rừng sản xuất RSX
+68|235.7|Trong đó: Đất rừng sản xuất là rừng tự
+68|241.8|RSN
+68|248.1|nhiên
+68|260.5|1.7 Đất nuôi trồng thủy sản NTS
+68|273.0|1.8 Đất chăn nuôi tập trung CNT
+68|285.5|1.9 Đất làm muối LMU
+68|298.0|1.10 Đất nông nghiệp khác NKH
+68|310.5|2 Nhóm đất phi nông nghiệp PNN
+68|322.6|2.1 Đất ở tại nông thôn ONT
+68|335.1|2.2 Đất ở tại đô thị ODT
+68|347.6|2.3 Đất xây dựng trụ sở cơ quan TSC
+68|360.0|2.4 Đất quốc phòng CQP
+68|372.5|2.5 Đất an ninh CAN
+68|385.0|2.6 Đất xây dựng công trình sự nghiệp DSN
+68|397.5|2.6.1 Đất xây dựng cơ sở văn hóa DVH
+68|410.0|2.6.2 Đất xây dựng cơ sở xã hội DXH
+68|422.4|2.6.3 Đất xây dựng cơ sở y tế DYT
+68|434.9|2.6.4 Đất xây dựng cơ sở giáo dục và đào tạo DGD
+68|447.4|2.6.5 Đất xây dựng cơ sở thể dục, thể thao DTT
+68|466.2|2.6.6 Đất xây dựng cơ sở khoa học và công nghệ DKH
+68|485.0|2.6.7 Đất xây dựng cơ sở môi trường DMT
+68|497.5|2.6.8 Đất xây dựng cơ sở khí tượng thủy văn DKT
+68|509.9|2.6.9 Đất xây dựng cơ sở ngoại giao DNG
+68|522.4|2.6.10 Đất xây dựng công trình sự nghiệp khác DSK
+68|534.9|2.7 Đất sản xuất, kinh doanh phi nông nghiệp CSK
+68|547.4|2.7.1 Đất khu công nghiệp SKK
+68|559.9|2.7.2 Đất cụm công nghiệp SKN
+68|572.3|2.7.3 Đất khu công nghệ thông tin tập trung SCT
+68|584.8|2.7.4 Đất thương mại, dịch vụ TMD
+68|597.3|2.7.5 Đất cơ sở sản xuất phi nông nghiệp SKC
+68|609.8|2.7.6 Đất sử dụng cho hoạt động khoáng sản SKS
+68|622.3|2.8 Đất sử dụng vào mục đích công cộng CCC
+68|634.7|2.8.1 Đất công trình giao thông DGT
+68|647.2|2.8.2 Đất công trình thủy lợi DTL
+68|659.7|2.8.3 Đất công trình cấp nước, thoát nước DCT
+68|672.2|2.8.4 Đất công trình phòng, chống thiên tai DPC
+68|684.9|Đất có di tích lịch sử - văn hóa danh lam
+68|691.0|2.8.5 DDD
+68|697.3|thắng cảnh, di sản thiên nhiên
+68|709.8|2.8.6 Đất công trình xử lý chất thải DRA
+69|50.4|Tổng diện Phân theo đến từng năm
+69|56.5|STT CXỉ tiêu sử dụng đất Mã
+69|62.7|tích (ha) Năm… Năm… Năm…
+69|75.5|(1) (2) (3) (4)=(5)+(6)+… (5) (6) (7)
+69|86.3|Đấtcôngtrìnhnănglượng,chiếusángcông
+69|92.4|2.8.7 DNL
+69|98.6|cộng
+69|111.3|Đất công trình hạ tầng bưu chính, viễn
+69|117.5|2.8.8 DBV
+69|123.7|thông, công nghệ thông tin
+69|136.2|2.8.9 Đất chợ dân sinh, chợ đầu mối DCH
+69|148.9|Đất khu vui chơi, giải trí công cộng, sinh
+69|155.1|2.8.10 DKV
+69|161.3|hoạt cộng đồng
+69|173.8|2.9 Đất tôn giáo TON
+69|186.3|2.10 Đất tín ngưỡng TIN
+69|199.0|Đất nghĩa trang, nhà tang lễ, cơ sở hỏa
+69|205.1|2.11 NTD
+69|211.3|táng; đất cơ sở lưu giữ tro cốt
+69|223.8|2.12 Đất có mặt nước chuyên dùng TVC
+69|236.5|Đất có mặt nướcchuyên dùngdạng ao, hồ,
+69|242.7|2.12.1 MNC
+69|248.9|đầm, phá
+69|261.6|Đất có mặt nước dạng sông, ngòi, kênh,
+69|267.7|2.12.2 SON
+69|274.0|rạch, suối
+69|286.5|2.13 Đất phi nông nghiệp khác PNK
+70|16.7|Biểu số 15/CX
+70|27.0|Chu chuyển đất đai theo quy hoạch sử dụng đất thời kỳ (20…-20…) của xã…
+70|36.9|Diện tích Chu chuyển đất đai đến năm …. Diện tích
+70|42.9|Cộng
+70|46.6|STT Loại đất Mã đầu kỳ
+70|51.2|NNP LUA LUC LUK CLN RPH RSX NTS CNT PNN ONT ODT TSC CQP CAN DSN DYT DTT DKT DSK CSK SKK SKN SCT SKC SKS CCC DGT DTL DCT DPC DRA DNL DBV TON TIN NTD TVC SON PNK CSD - BCS DCS NCS
+70|46.8|Giảm
+70|50.5|giảm
+70|46.8|cuối kỳ
+70|54.2|năm… HNK RDD RSN LMU NKH DVH DXH DGD DKH DMT DNG TMD DDD DCH DKV MNC khác năm ...
+70|65.0|Tổng diện tích tự nhiên
+70|73.8|1 Nhóm đất nông nghiệp NNP
+70|82.2|1.1 Đất trồng lúa LUA
+70|90.7|1.1.1 Đất chuyên trồng lúa LUC
+70|99.2|1.1.2 Đất trồng lúa còn lại LUK
+70|107.8|1.2 Đất trồng cây hằng năm khác HNK
+70|116.3|1.3 Đất trồng cây lâu năm CLN
+70|124.8|1.4 Đất rừng đặc dụng RDD
+70|133.3|1.5 Đất rừng phòng hộ RPH
+70|141.8|1.6 Đất rừng sản xuất RSX
+70|150.4|Trongđó:Đấtrừngsảnxuấtlà
+70|154.6|RSN
+70|158.8|rừng tự nhiên
+70|167.3|1.7 Đất nuôi trồng thủy sản NTS
+70|175.8|1.8 Đất chăn nuôi tập trung CNT
+70|184.3|1.9 Đất làm muối LMU
+70|192.8|1.10 Đất nông nghiệp khác NKH
+70|201.5|2 Nhóm đất phi nông nghiệp PNN
+70|209.9|2.1 Đất ở tại nông thôn ONT
+70|218.4|2.2 Đất ở tại đô thị ODT
+70|227.0|2.3 Đất xây dựng trụ sở cơ quan TSC
+70|235.5|2.4 Đất quốc phòng CQP
+70|244.0|2.5 Đất an ninh CAN
+70|252.5|Đất xây dựng công trình sự
+70|256.7|2.6 DSN
+70|260.9|nghiệp
+70|269.4|2.6.1 Đất xây dựng cơ sở văn hóa DVH
+70|278.0|2.6.2 Đất xây dựng cơ sở xã hội DXH
+70|286.5|2.6.3 Đất xây dựng cơ sở y tế DYT
+70|295.0|Đấtxâydựngcơsởgiáodụcvà
+70|299.2|2.6.4 DGD
+70|303.4|đào tạo
+70|311.9|Đấtxâydựngcơsởthểdục,thể
+70|316.1|2.6.5 DTT
+70|320.3|thao
+70|328.8|Đấtxâydựngcơsởkhoahọcvà
+70|333.0|2.6.6 DKH
+70|337.2|công nghệ
+70|345.8|2.6.7 Đất xây dựng cơ sở môi trường DMT
+70|354.3|Đất xây dựng cơ sở khí tượng
+70|358.5|2.6.8 DKT
+70|362.7|thủy văn
+70|371.2|2.6.9 Đất xây dựng cơ sở ngoại giao DNG
+70|379.7|Đất xây dựng công trình sự
+70|383.9|2.6.10 DSK
+70|388.1|nghiệp khác
+70|396.7|Đấtsảnxuất,kinhdoanhphinông
+70|400.9|2.7 CSK
+70|405.1|nghiệp
+70|413.6|2.7.1 Đất khu công nghiệp SKK
+70|422.1|2.7.2 Đất cụm công nghiệp SKN
+70|430.6|Đấtkhucôngnghệthôngtintập
+70|434.8|2.7.3 SCT
+70|439.0|trung
+70|447.5|2.7.4 Đất thương mại, dịch vụ TMD
+70|456.1|Đất cơ sở sản xuất phi nông
+70|460.3|2.7.5 SKC
+70|464.5|nghiệp
+70|473.0|Đất sử dụng cho hoạt động
+70|477.2|2.7.6 SKS
+70|481.4|khoáng sản
+70|489.9|Đấtsửdụngvàomụcđíchcông
+70|494.1|2.8 CCC
+70|498.3|cộng
+70|506.8|2.8.1 Đất công trình giao thông DGT
+70|515.3|2.8.2 Đất công trình thủy lợi DTL
+70|523.9|Đất công trình cấp nước, thoát
+70|528.1|2.8.3 DCT
+70|532.3|nước
+70|540.8|Đấtcôngtrìnhphòng,chốngthiên
+70|545.0|2.8.4 DPC
+70|549.2|tai
+70|557.8|Đấtcóditíchlịchsử-vănhóa
+70|566.2|2.8.5 danhlamthắngcảnh,disảnthiên DDD
+70|574.6|nhiên
+70|583.2|2.8.6 Đất công trình xử lý chất thải DRA
+70|591.7|Đấtcôngtrìnhnănglượng,chiếu
+70|595.9|2.8.7 DNL
+70|600.1|sáng công cộng
+70|608.6|Đấtcôngtrìnhhạtầngbưuchính,
+70|612.8|2.8.8 DBV
+70|617.0|viễn thông, công nghệ thông tin
+70|625.5|2.8.9 Đất chợ dân sinh, chợ đầu mối DCH
+70|634.0|Đất khu vui chơi, giải trí công
+70|638.2|2.8.10 DKV
+70|642.4|cộng, sinh hoạt cộng đồng
+70|651.0|2.9 Đất tôn giáo TON
+70|659.5|2.10 Đất tín ngưỡng TIN
+70|668.0|Đấtnghĩatrang,nhàtanglễ,cơsở
+70|672.2|2.11 NTD
+70|676.4|hỏa táng; đất cơ sở lưu giữ tro cốt
+70|684.9|2.12 Đất có mặt nước chuyên dùng TVC
+70|693.4|Đất có mặt nước chuyên dùng
+70|697.6|2.12.1 MNC
+70|701.8|dạng ao, hồ, đầm, phá
+70|710.4|Đấtcómặtnướcdạngsông,ngòi,
+70|714.6|2.12.2 SON
+70|718.8|kênh, rạch, suối
+70|727.3|2.13 Đất phi nông nghiệp khác PNK
+70|735.9|3 Nhóm đất chưa sử dụng CSD
+70|744.3|Trong đó: -
+70|752.9|3.1 Đất bằng chưa sử dụng BCS
+70|761.4|3.2 Đất đồi núi chưa sử dụng DCS
+70|770.7|3.3 Núi đá không có rừng cây NCS
+70|780.0|3.4 Đất có mặt nước chưa sử dụng MCS
+70|788.5|- Tăng khác -
+70|797.1|- Cộng tăng -
+70|805.7|- Diện tích cuối kỳ, năm….. -
+71|16.7|Biểu số 16/CX
+71|27.0|Chu chuyển đất đai theo kế hoạch sử dụng đất thời kỳ (20…-20…) của xã…
+71|36.9|Diện tích Chu chuyển đất đai đến năm …. Diện tích
+71|42.9|Cộng
+71|46.6|STT Loại đất Mã năm...
+71|51.2|NNP LUA LUC LUK CLN RPH RSX NTS CNT PNN ONT ODT TSC CQP CAN DSN DYT DTT DKT DSK CSK SKK SKN SCT SKC SKS CCC DGT DTL DCT DPC DRA DNL DBV TON TIN NTD TVC SON PNK CSD - BCS DCS NCS
+71|46.8|Giảm
+71|50.5|giảm
+71|46.8|cuối kỳ
+71|54.2|năm… HNK RDD RSN LMU NKH DVH DXH DGD DKH DMT DNG TMD DDD DCH DKV MNC khác năm ...
+71|65.0|Tổng diện tích tự nhiên
+71|73.8|1 Nhóm đất nông nghiệp NNP
+71|82.2|1.1 Đất trồng lúa LUA
+71|90.7|1.1.1 Đất chuyên trồng lúa LUC
+71|99.2|1.1.2 Đất trồng lúa còn lại LUK
+71|107.8|1.2 Đất trồng cây hằng năm khác HNK
+71|116.3|1.3 Đất trồng cây lâu năm CLN
+71|124.8|1.4 Đất rừng đặc dụng RDD
+71|133.3|1.5 Đất rừng phòng hộ RPH
+71|141.8|1.6 Đất rừng sản xuất RSX
+71|150.4|Trongđó:Đấtrừngsảnxuấtlà
+71|154.6|RSN
+71|158.8|rừng tự nhiên
+71|167.3|1.7 Đất nuôi trồng thủy sản NTS
+71|175.8|1.8 Đất chăn nuôi tập trung CNT
+71|184.3|1.9 Đất làm muối LMU
+71|192.8|1.10 Đất nông nghiệp khác NKH
+71|201.5|2 Nhóm đất phi nông nghiệp PNN
+71|209.9|2.1 Đất ở tại nông thôn ONT
+71|218.4|2.2 Đất ở tại đô thị ODT
+71|227.0|2.3 Đất xây dựng trụ sở cơ quan TSC
+71|235.5|2.4 Đất quốc phòng CQP
+71|244.0|2.5 Đất an ninh CAN
+71|252.5|Đất xây dựng công trình sự
+71|256.7|2.6 DSN
+71|260.9|nghiệp
+71|269.4|2.6.1 Đất xây dựng cơ sở văn hóa DVH
+71|278.0|2.6.2 Đất xây dựng cơ sở xã hội DXH
+71|286.5|2.6.3 Đất xây dựng cơ sở y tế DYT
+71|295.0|Đấtxâydựngcơsởgiáodụcvà
+71|299.2|2.6.4 DGD
+71|303.4|đào tạo
+71|311.9|Đấtxâydựngcơsởthểdục,thể
+71|316.1|2.6.5 DTT
+71|320.3|thao
+71|328.8|Đấtxâydựngcơsởkhoahọcvà
+71|333.0|2.6.6 DKH
+71|337.2|công nghệ
+71|345.8|2.6.7 Đất xây dựng cơ sở môi trường DMT
+71|354.3|Đất xây dựng cơ sở khí tượng
+71|358.5|2.6.8 DKT
+71|362.7|thủy văn
+71|371.2|2.6.9 Đất xây dựng cơ sở ngoại giao DNG
+71|379.7|Đất xây dựng công trình sự
+71|383.9|2.6.10 DSK
+71|388.1|nghiệp khác
+71|396.7|Đấtsảnxuất,kinhdoanhphinông
+71|400.9|2.7 CSK
+71|405.1|nghiệp
+71|413.6|2.7.1 Đất khu công nghiệp SKK
+71|422.1|2.7.2 Đất cụm công nghiệp SKN
+71|430.6|Đấtkhucôngnghệthôngtintập
+71|434.8|2.7.3 SCT
+71|439.0|trung
+71|447.5|2.7.4 Đất thương mại, dịch vụ TMD
+71|456.1|Đất cơ sở sản xuất phi nông
+71|460.3|2.7.5 SKC
+71|464.5|nghiệp
+71|473.0|Đất sử dụng cho hoạt động
+71|477.2|2.7.6 SKS
+71|481.4|khoáng sản
+71|489.9|Đấtsửdụngvàomụcđíchcông
+71|494.1|2.8 CCC
+71|498.3|cộng
+71|506.8|2.8.1 Đất công trình giao thông DGT
+71|515.3|2.8.2 Đất công trình thủy lợi DTL
+71|523.9|Đất công trình cấp nước, thoát
+71|528.1|2.8.3 DCT
+71|532.3|nước
+71|540.8|Đấtcôngtrìnhphòng,chốngthiên
+71|545.0|2.8.4 DPC
+71|549.2|tai
+71|557.8|Đấtcóditíchlịchsử-vănhóa
+71|566.2|2.8.5 danhlamthắngcảnh,disảnthiên DDD
+71|574.6|nhiên
+71|583.2|2.8.6 Đất công trình xử lý chất thải DRA
+71|591.7|Đấtcôngtrìnhnănglượng,chiếu
+71|595.9|2.8.7 DNL
+71|600.1|sáng công cộng
+71|608.6|Đấtcôngtrìnhhạtầngbưuchính,
+71|612.8|2.8.8 DBV
+71|617.0|viễn thông, công nghệ thông tin
+71|625.5|2.8.9 Đất chợ dân sinh, chợ đầu mối DCH
+71|634.0|Đất khu vui chơi, giải trí công
+71|638.2|2.8.10 DKV
+71|642.4|cộng, sinh hoạt cộng đồng
+71|651.0|2.9 Đất tôn giáo TON
+71|659.5|2.10 Đất tín ngưỡng TIN
+71|668.0|Đấtnghĩatrang,nhàtanglễ,cơsở
+71|672.2|2.11 NTD
+71|676.4|hỏa táng; đất cơ sở lưu giữ tro cốt
+71|684.9|2.12 Đất có mặt nước chuyên dùng TVC
+71|693.4|Đất có mặt nước chuyên dùng
+71|697.6|2.12.1 MNC
+71|701.8|dạng ao, hồ, đầm, phá
+71|710.4|Đấtcómặtnướcdạngsông,ngòi,
+71|714.6|2.12.2 SON
+71|718.8|kênh, rạch, suối
+71|727.3|2.13 Đất phi nông nghiệp khác PNK
+71|735.9|3 Nhóm đất chưa sử dụng CSD
+71|744.3|Trong đó: -
+71|752.9|3.1 Đất bằng chưa sử dụng BCS
+71|761.4|3.2 Đất đồi núi chưa sử dụng DCS
+71|770.7|3.3 Núi đá không có rừng cây NCS
+71|780.0|3.4 Đất có mặt nước chưa sử dụng MCS
+71|788.5|- Tăng khác -
+71|797.1|- Cộng tăng -
+71|805.7|- Diện tích cuối kỳ, năm….. -
+72|53.9|Biểu số 17/CX
+72|63.9|Danh mục công trình, dự án thực hiện trong kế hoạch sử dụng đất thời kỳ (20…20…) của xã…
+72|73.2|Tăng thêm Địa điểm Vị trí trên bản đồ địa
+72|82.5|Diện tích Diện tích Trong đó: (đến Tổ chính (tờ bản đồ số...);
+72|87.0|Tổng diện
+72|91.7|thực hiện hiện Sử dụng dân trường hợp không có
+72|96.0|STT Hạng mục tích dự án Tổng diện
+72|100.9|trong kỳ kế trạng vào diện phố/thôn/ bản đồ địa chính thì sử
+72|105.5|(ha) tích (ha)
+72|110.2|hoạch (ha) (ha) tích từng buôn/bản/ dụng trên nền bản đồ
+72|119.4|loại đất ấp/….) hiện trạng sử dụng đất
+72|128.2|(1) (2) (3) (4)=(5)+(6) (5) (6) (7) (8) (9)
+72|135.8|Các công trình, dự án đã được xác
+72|145.7|định trong kế hoạch sử dụng đất trước
+72|155.7|I và các công trình, dự án theo quy định
+72|165.7|tại khoản 4 Điều 67 Luật Đất đai được
+72|175.6|tiếp tục thực hiện trong kỳ kế hoạch
+72|186.0|…
+72|197.4|…
+72|208.8|…
+72|219.0|Các công trình, dự án theo quy định tại
+72|228.9|Điều 78 và Điều 79 Luật Đất đai thực
+72|238.9|II hiện trong kỳ kế hoạCX mà CXưa có
+72|248.8|các văn bản theo quy định tại khoản 4
+72|258.8|Điều 67 Luật Đất đai
+72|268.8|…
+72|280.6|…
+72|292.0|…
+72|306.9|Cáccôngtrình,dựántheonhucầusửdụng
+72|316.1|đấtkhôngthuộcquyđịnhtạimụcI,mụcII
+72|325.4|III Biểunày vàkhông thuộc trường hợpquy
+72|334.6|địnhtạikhoản5Điều116LuậtĐấtđaidự
+72|343.9|kiến thực hiện trong năm kế hoạch
+72|357.9|…
+72|369.7|…
+72|381.1|…
+72|392.8|IV Nhu cầu sử dụng đất khác
+72|404.2|…
+72|415.6|…

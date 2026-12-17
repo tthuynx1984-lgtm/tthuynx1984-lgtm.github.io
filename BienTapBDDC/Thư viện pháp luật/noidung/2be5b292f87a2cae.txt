@@ -1,0 +1,33 @@
+1|58.5|QUỐC HỘI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|73.8|Độc lập - Tự do - Hạnh phúc
+1|92.3|Nghị quyết số: 62/2026/QH16
+1|153.5|NGHỊ QUYẾT
+1|170.6|Về việc điều chỉnh địa giới đơn vị hành chính
+1|187.6|giữa thành phố Hà Nội và tỉnh Phú Thọ
+1|229.6|QUỐC HỘI
+1|258.7|Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được sửa đổi,
+1|275.5|bổ sung một số điều theo Nghị quyết số 203/2025/QH15;
+1|297.6|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;
+1|319.7|Xét Tờ trình số 1001/TTr-CP ngày 06 tháng 11 năm 2026 của Chính phủ,
+1|336.7|Báo cáo thẩm tra số 1357/BC-UBPLTP16 ngày 11 tháng 11 năm 2026 của Ủy ban
+1|353.5|Pháp luật và Tư pháp của Quốc hội và ý kiến của các vị đại biểu Quốc hội,
+1|388.6|QUYẾT NGHỊ:
+1|423.6|Điều 1. Điều chỉnh địa giới đơn vị hành chính giữa thành phố Hà Nội
+1|440.6|và tỉnh Phú Thọ
+1|462.7|Điều chỉnh diện tích tự nhiên là 40,06 km² và quy mô dân số là 1.057 người
+1|479.5|tại khu vực của xã Thịnh Minh, xã Lương Sơn và phường Kỳ Sơn của tỉnh Phú Thọ
+1|496.6|về thành phố Hà Nội quản lý.
+1|518.7|Điều 2. Hiệu lực thi hành
+1|540.8|Nghị quyết này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2027.
+1|562.6|Điều 3. Tổ chức thực hiện
+1|584.7|1. Chính phủ, Hội đồng nhân dân, Ủy ban nhân dân thành phố Hà Nôị,
+1|601.7|Hội đồng nhân dân, Ủy ban nhân dân tỉnh Phú Tho ̣và các cơ quan, tổ chức hữu
+1|618.8|quan có trách nhiệm tổ chức thi hành Nghị quyết này; ổn định tổ chức, hoạt động
+1|635.6|của các cơ quan, tổ chức ở địa phương; ổn định đời sống của Nhân dân địa phương,
+1|652.6|bảo đảm yêu cầu phát triển kinh tế - xã hội, quốc phòng và an ninh trên địa bàn.
+1|674.7|2. Giao Chính phủ chỉ đạo Ủy ban nhân dân tỉnh Phú Tho,̣ Ủy ban nhân dân
+1|691.8|thành phố Hà Nôị tổ chức bàn giao, tiếp nhận địa bàn, dân cư, đất đai, rừng, tài
+1|708.8|sản, công trình, dự án, hồ sơ, dữ liệu và các nhiệm vụ quản lý nhà nước có liên
+1|725.6|quan, trong đó hoàn thành việc bàn giao hồ sơ, dữ liệu trực tiếp phục vụ quản lý
+1|742.7|địa bàn, giải quyết thủ tục hành chính, quản lý, bảo vệ rừng và phòng cháy, chữa
+1|759.7|cháy rừng trước ngày Nghị quyết này có hiệu lực thi hành, bảo đảm hoạt động

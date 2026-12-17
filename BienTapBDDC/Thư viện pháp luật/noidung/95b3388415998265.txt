@@ -1,0 +1,1396 @@
+1|2.9|Người ký: CÔNG THÔNG TIN ĐIỆN TỬ CHÍNH PHỦ
+1|10.1|Email: thongtinchinhphu@chinhphu. vn
+1|20.5|Cơ quan: VĂN PHÒNG CHÍNH PHỦ
+1|24.5|CHINHPHU.VNThời gian ký: 18.08.2025 16:28:57 +07:00 rỡ.
+1|67.7|CHÍNH PHỦ CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|86.8|Độc lập - Tự do - Hạnh phúc
+1|116.6|Số: 226/2025/NĐ-CP Bà Nội, ngày 15 tháng 8 năm 2025
+1|155.2|CỔNG THÔNG Tf: ĐIỆN TỬ CHÍNH PHỦ
+1|172.4|tà Giờ:...És... Ta NGHỊ ĐỊN H
+1|189.7|Ngụ 4É LÊ. Sửa đôi, bồ sung một sô điều của các nghị định
+1|203.4|quy định chỉ tiết thi hành Luật Đất đai
+1|247.7|Căn cứ Luật Tổ chức Chỉnh phú số 63/2025/QH15;
+1|277.6|Căn cứ Luật TỔ chức chính quyền địa phương số 72/2025/QH15;
+1|307.1|Căn cứ Luật Đắt đai số 31⁄2024QH15 được sửa đổi, bổ Sung một số
+1|324.7|điều bởi các Luật số 43/2024/QH15, số 47/2024/QH15, số 58/2024/QH15, Luật
+1|342.0|số 71/2025/QH15, số 84/2025/QH15, số 93/2025/QH15 và số 95/2025/QH15;
+1|371.9|Căn cứ Nghị quyết số 190/2025/QH15 của Quốc hội quy định về xử lý một
+1|389.2|số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà Hước;
+1|418.0|Căn cứ Nghị quyết số 198/2025/QH1 5 của Quốc hội quy định về một số cờ
+1|436.7|chế, chính sách đặc biệt phát triển kinh tế tư nhân;
+1|466.2|Căn cứ Nghị quyết số 206/2025/QH15 của Quốc hội về cơ chế đặc biệt xử
+1|483.8|lý khó khăn, vướng mắc do quy định của pháp luật;
+1|513.4|Theo đề nghị của Bộ trưởng Bộ Nóng nghiệp và Môi trưởng,
+1|543.2|Chính phủ ban hành Nghị định sửa đổi, bố sung một số điều của các nghị
+1|560.2|định quy định chỉ tiết thi hành Luật Đát đai.
+1|609.1|Điều 1. Sửa đỗi, bỗ sung một số điều của Nghị định số 71/2024/NĐ-CP
+1|626.0|ngày 27 tháng 6 năm 2024 của Chính phú quy định về giá đất
+1|653.4|1. Sửa đối, bỗ sung khoản 1 Điều 3 như sau:
+1|681.8|“1, Chuyên nhượng trên thị trường là chuyển nhượng quyền : sử dụng ‹ đất hoặc
+1|698.0|chuyên nhượng quyên sử dụng đất, quyền sở hữu tài sản gắn liền với đất khi đã
+1|715.0|thực hiện thủ tục về thuế, phí, lệ phí tại cơ quan thuế hoặc đã đăng ký biến động
+1|731.2|tại Văn phòng đăng ký đất đai hoặc đã ký hợp đồng chuyển nhượng giữa chủ đầu
+1|745.9|tư dự án bất động sản, nhà ở thương mại với khách hàng theo quy định của phế
+1|763.9|luật trừ trường hợp hợp đồng mua, bán bất động sản hình thành trong tương lai.”
+2|81.4|2. Sửa đôi, bô sung một sô điểm, khoản của Điêu 4 như sau:
+2|110.9|a) Sửa đối, bô sung điểm a và điểm b khoản 2 như sau:
+2|136.8|“a) Thông tin đầu vào để định giá đất là giá đất đã hoàn thành chuyển nhượng
+2|154.4|trên thị trường, giá đất đã trúng đấu giá quyền sử dụng đất sau khi hoàn thành
+2|173.5|nghĩa vụ tài chính quy định tại các điểm a, b và c khoản 3 Điều 158 Luật Đật đai;
+2|200.2|b) Thông tỉn tại điểm a khoản này được lấy từ các nguồn: cơ sở đữ liệu:
+2|217.4|quốc gia về đất đai, cơ sở dữ liệu quốc gia về giá; Văn phòng đăng ký đất đai;
+2|234.4|cơ quan thuế; đơn vị, tổ chức thực hiện việc đấu giá quyền sử dụng đất, đầu giá
+2|251.6|tài sản; sàn giao dịch bất động sản, doanh nghiệp bất động sản; thông tin thu
+2|269.3|thập qua điều tra, khảo sát.
+2|296.6|Trên cơ sở thông tin thu thập được để xác định giá mặt bằng chung; giá
+2|315.0|mặt bằng chung là bình quân số học của các giá đất thu thập được. Tổ chức
+2|331.9|thực hiện định giá đất lựa chọn thông tin giá đất theo thứ tự ưu tiên đối với
+2|349.2|thông tin gần giá mặt bằng chung:”.
+2|378.4|b) Sửa đổi, bỗ sung khoản 3 như sau:
+2|407.9|“3. Việc lựa chọn thông tin của các thửa đất so sánh thực hiện theo thứ tự ưu
+2|427.3|tiên như sau:
+2|453.6|a) Có khoảng cách gần nhất đến thửa đất, khu đất cần định giá và không
+2|470.9|bị giới hạn bởi địa giới hành chính của các đơn vị hành chính cấp xã trong địa
+2|487.8|bàn hành chính cấp tỉnh. Trường hợp mở rộng phạm vì thu thập thông tin ngoài
+2|504.7|địa bàn hành chính cấp tỉnh, tổ chức thực hiện định giá đất phải giải trình cụ
+2|522.0|thê lý do trong Báo cáo thuyết minh xây dựng phương án giá đất để Hội đồng
+2|538.9|thâm định giá đất xem xét, quyết định;
+2|568.4|b) Tương đồng nhất định về các yếu tố ảnh hưởng đến giá đất;
+2|597.6|c) Thông tin gần nhất với thời điểm định giá đắt.
+2|626.8|Trường hợp có nhiều nguồn thông tin khác nhau phát sinh tại cùng thời
+2|643.7|điểm thì ưu tiên lựa chọn nguồn thông tin theo thứ tự như sau: cơ sở dữ liệu
+2|660.6|quốc gia về đất đai, cơ sở đữ liệu quốc gia về giá; Văn phòng đăng ký đất đai;
+2|677.9|cơ quan thuế; đơn vị tổ chức thực hiện việc đấu giá quyền sử dụng đất, đấu giá
+2|693.4|tài sản; sàn giao dịch bất động sản, doanh nghiệp bất động sản; thông tin thu
+2|710.3|thập qua điều tra, khảo sát; trường hợp thông tin được hình thành trước ngày
+2|728.3|01 tháng 8 năm 2024 thì được lựa chọn thông tin phù hợp tình hình thực tế về
+2|745.2|giá đất tại địa phương mà không căn cứ vào thứ tự ưu tiên nêu tại điểm này;”.
+3|81.0|c) Sửa đổi, bổ sung điểm b khoản 4 như sau:
+3|110.2|“b) Đối với trường hợp tài sản gắn liền với đất là cây lâu năm, rừng trồng
+3|136.4|Đối với cây lâu năm thì giá trị của tài sản gắn liền với đất tại thời điểm
+3|153.0|chuyển nhượng, trúng đấu giá quyền sử đụng đất là giá trị khai thác tính theo
+3|169.6|thu nhập từ việc thu hoạch sản phẩm tương ứng với số năm còn lại trong chu
+3|185.4|kỳ thu hoạch hoặc được xác định theo đơn giá bồi thường đối với cây lâu năm
+3|201.6|do Ủy ban nhân dân cấp tỉnh ban hành.
+3|227.5|Đối với rừng trồng. thì giá trị của tài sản gắn liền với đất tại thời điểm
+3|244.1|chuyển nhượng, trúng đấu giá quyền sử dụng đất thực hiện theo quy định của
+3|262.8|pháp luật chuyên ngành; trường hợp chưa có quy định thì giá trị của tài sản
+3|274.7|gắn liền với đất được xác định bằng tổng chỉ phí đã đầu tư để trồng, chăm
+3|292.3|sóc rừng trồng đến thời điểm chuyên nhượng, trúng đấu giá quyên sử dụng
+3|308.2|đất hoặc được xác định theo đơn giá bồi thường đối với rừng trồng đo Ủy ban
+3|325.4|nhân dân cấp tỉnh ban hành.
+3|350.6|Tổ chức thực biện định giá đất đề xuất cách xác định giá trị của tài sản gắn
+3|366.8|liền với đất là cây lâu năm, rừng trồng để Hội đồng thẩm định giá đất cụ thể
+3|383.8|xem xét, quyết định.”.
+3|410.0|d) Sửa đổi, bỗ sung khoản 5 như sau:
+3|436.3|“5, Xác định giá của thửa đất so sánh như sau:
+3|471.2|Giá trị của tài sản gắn
+3|482.4|Giá trị quyên sử
+3|487.4|liền với đất tại thời
+3|498.6|dụng đât và tài sản
+3|506.5|điểm chuyên nhượng,
+3|514.8|găn liên với đât của
+3|519.8|+ HẤ R trúng đầu giá quyền
+3|524.2|Giá đất của thửa đât so sánh BnN đụng Phủ
+3|547.9|thửa đất so =
+3|567.0|sánh
+3|579.6|Diện tích thửa đất so sánh
+3|607.7|đ) Sửa đổi, bỗ sung tên của khoản 6 và đim a khoản 6 như sau:
+3|635.8|“6. Căn cứ các yếu tố ảnh hưởng đến giá đất quy định tại Điều 8 của
+3|652.0|Nghị định này và đặc điểm của thửa đất, khu đất cần định giá, việc điều chỉnh
+3|668.5|giá của thửa đất so sánh theo giá trị tuyệt đối hoặc tỷ lệ phần trăm (%) thực
+3|685.1|hiện theo nguyên tắc sau:
+3|713.2|a) Lấy các yếu tố ánh hưởng đến giá đất của thửa đất cần định giá
+3|732.2|làm chuẩn đê điêu chỉnh giá của thửa đât so sánh; thực hiện điêu chỉnh theo
+3|748.8|giá trị tuyệt đôi trước, điêu chỉnh theo tỷ lệ phân trăm (%) sau;”
+4|83.2|3. Sửa đổi, bỗ sung một số điểm, khoản của Điều 5 như sau:
+4|114.5|a) Sửa đôi, bỗ sung điểm a khoản 1 như sau:
+4|140.0|“a) Đối với đất phi nông nghiệp thì khảo sát, thu thập từ việc cho thuê đất,
+4|157.3|cho thuê mặt bằng trong thời gian 03 năm (được tính từ ngày 01 tháng 01 đến
+4|175.0|hết ngày 31 tháng 12) liên tục liền kề trước thời điểm định giá của thửa đất, khu
+4|192.2|đất cần định giá hoặc trong 01 năm (được tính từ ngày 01 tháng 01 đến hết ngày
+4|209.9|31 tháng 12) liền kề trước thời điểm định giá của 03 thửa đất có khoảng cách
+4|226.8|gần nhất đến thửa đất, khu đất cần định giá, ưu tiên lựa chọn thửa đất có sự
+4|244.1|tương đồng nhất định đến các yếu tố ảnh hưởng đến giá đất để so sánh theo
+4|264.2|phương pháp so sánh.
+4|290.5|Trường hợp không thu thập được thông tin từ việc cho thuê đất, cho thuê
+4|307.4|mặt bằng thì thu thập thông tin về thu nhập từ hoạt động sản xuất, kinh doanh
+4|327.6|ghi trong báo cáo tài chính trong thời gian 03 năm (được tính từ ngày 01 tháng
+4|341.6|01 đến hết ngày 31 tháng 12) liên tục liền kề với năm xác định thời điểm định
+4|358.9|giá của thửa đất, khu đất cần định giá hoặc trong báo cáo tài chính của 01 năm
+4|376.2|(được tính từ ngày 01 tháng 01 đến hết ngày 31 tháng 12) liền kề với năm xác
+4|393.1|định thời điểm định giá của 03 thửa đất có khoảng cách gần nhất đến thửa đất,
+4|410.4|khu đất cần định giá, ưu tiên lựa chọn thửa đất có sự tương đồng nhất định đến
+4|427.7|các yếu tố ảnh hưởng đến giá đất;”.
+4|456.8|b) Sửa đôi, bỗ sung điểm a và điểm b khoản 2 như sau:
+4|486.0|“a) Đối với đất phi nông nghiệp
+4|515.2|Chỉ phí để tạo ra thu nhập từ việc sử dụng đất quy định tại điểm a khoản
+4|532.1|1 Điều này là các khoản chỉ phí xây dựng, đầu tư phát triển thương hiệu, đầu
+4|549.4|tư công trình hạ tầng, thúc đây việc kinh doanh, hỗ trợ khách hàng, vận hành,
+4|566.6|duy tu, bảo dưỡng công trình xây dựng gắn liền với đất, đảm bảo an ninh, chỉ
+4|583.6|phí sản xuất được xác định theo định mức, đơn giá do cơ quản nhà nước có
+4|600.5|thâm quyền ban hành, các khoản thuế liên quan đến sử dụng đất và các khoản
+4|617.8|chỉ phí khác do Hội đồng thâm định giá đất quyết định, lựa chọn phù hợp với
+4|635.0|dự án và tình hình thực tế tại địa phương.
+4|664.2|Trường hợp chỉ phí để tạo ra thu nhập từ việc sử dụng đất chưa có định
+4|681.5|mức, đơn giá do cơ quan nhà nước có thẩm quyền ban hành thì thu thập thông
+4|698.4|tin đối với các chỉ phí nêu trên ghi trong báo cáo tài chính; trường hợp báo
+4|715.3|cáo tài chính không thể hiện rõ chỉ phí để tạo ra thu nhập từ việc sử dụng đất
+4|732.2|thì khảo sát chỉ phí để tạo ra thu nhập từ việc sử dụng đất thực tế phổ biến
+4|752.0|trên thị trường;
+5|81.0|b) Đối với đất nông nghiệp
+5|106.6|Chi phí để tạo ra thu nhập từ việc sử dụng đất gồm các khoản thuế liên quan
+5|121.3|đến sử dụng đất, chỉ phí sản xuất căn cứ vào định mức, đơn giá do cơ quan nhà
+5|139.0|nước có thâm quyền ban hành tại cơ quan thống kê, cơ quan thuế, cơ quan chuyên
+5|155.5|môn về nông nghiệp và môi trường và thực hiện theo quy định tại điểm b khoản 1
+5|171.7|Điều này.
+5|196.6|Trường hợp không có số liệu từ cơ quan thống kê, cơ quan thuế, Cơ quan
+5|214.2|chuyên môn về nông nghiệp và môi trường thì thu thập thông tin về chỉ phí để
+5|230.0|tạo ra thu nhập từ việc sử dụng đất thực tế phô biến trên thị trường của 03 thửa
+5|245.9|đất có khoảng cách gần nhất đến thửa đất, khu đất cần định giá, ưu tiên lựa chọn
+5|262.1|thửa đất có sự tương đồng nhất định về các yếu tố ảnh hưởng đến giá đất.”.
+5|290.5|4. Sửa đôi, bô sung một sô điểm, khoản của Điều 6 như sau:
+5|315.7|a) Sửa đôi, bỗ sung các điểm a, b và d khoản 2 như sau:
+5|338.0|“a) Tổng doanh thu phát triển của thửa đất, khu đất được xác định trên cơ
+5|354.2|sở ước tính giá chuyển nhượng, giá thuê đất, giá thuê mặt bằng, giá kinh doanh
+5|370.1|sản phẩm, dịch vụ, mức biến động của giá chuyên nhượng, giá thuê đất, giá
+5|386.6|thuê mặt bằng, giá kinh doanh sản phẩm, dịch vụ trong thời gian thực hiện dự
+5|403.2|án và các yêu tô khác hình thành doanh thu bao gồm: thời gian bán hàng; thời
+5|418.7|điểm bắt đầu bán hàng, kinh đoanh sản phẩm, dịch vụ; tỷ lệ bán hàng; tỷ lệ lắp
+5|434.9|đầy; các yếu tố khác phù hợp với tình hình thực tế tại địa phương và từng dự án.
+5|458.6|Giá kinh doanh sản phẩm, dịch vụ được áp á dụng trong trường hợp không
+5|475.9|thu thập được giá chuyển nhượng, giá thuê đất, giá thuê mặt bằng;
+5|501.5|b) Khảo sát, thu thập thông tin về giá chuyển nhượng, giá thuê đất, giá
+5|520.6|thuê mặt băng; giá kinh doanh sản phẩm, dịch vụ.
+5|542.9|Thông tin về giá bán nhà ở, căn hộ, công trình xây dựng, một phần công
+5|558.7|trình xây dựng, giá đất thu thập theo quy định tại khoản 2 và khoản 3 Điều 4
+5|573.1|của Nghị định này; thông tin về giá thuê đất, .61á thuê mặt bằng thu thập thông
+5|590.4|qua các hợp đồng cho thuê đất, thuê mặt bằng; thông tin về giá kinh doanh
+5|604.8|sản phẩm, dịch vụ thông qua việc điều tra, khảo sát các dự án có hình thức
+5|622.8|kinh doanh sản phẩm, dịch vụ tương tự, có khoảng cách gần nhất đến thửa
+5|639.0|đất, khu đất cần định giá và có sự tương đồng nhất định về các yếu tố ảnh
+5|655.2|hưởng đến giá đất quy định tại Điều 8 Nghị định này;.
+5|680.8|“đ) Việc xác định mức biến động của giá chuyển nhượng, giá thuê đất, giá
+5|697.0|thuê mặt bằng, giá kinh doanh sản phẩm, dịch vụ căn cứ vào số liệu của cơ quan
+5|713.2|thống kê hoặc cơ quan quản lý thị trường bất động sản. Trường hợp không có
+5|729.4|số liệu của cơ quan thống kê hoặc cơ quan quản lý thị trường bất động sản thì
+5|748.8|thực hiện như sau:
+6|78.8|Đối với trường hợp xác định mức biến động của giá chuyên nhượng thì
+6|97.6|căn cứ theo chỉ sô giá tiêu dùng nhóm nhà ở, điện, nước và vật liệu xây dựng
+6|112.0|bình quân 03 năm liền kề trước thời điểm định giá đất (được tính từ ngày 01
+6|127.8|tháng 01 đến hết ngày 31 tháng 12) do cơ quan nhà nước có thâm quyền công
+6|145.4|bế áp dụng trên địa bàn hành chính cấp tỉnh hoặc trên phạm vi cả nước.
+6|164.9|Đối với trường hợp xác định mức biến động của giá thuê đất, giá thuê mặt
+6|180.7|bằng thì căn cứ theo mức biến động thể hiện trong các hợp đồng cho thuê đất,
+6|198.0|cho thuê mặt bằng hoặc chỉ số giá tiêu dùng nhóm nhà ở, điện, nước và vật liệu
+6|213.8|xây dựng bình quân 03 năm liên kề trước thời điểm định giá đất (được tính từ
+6|230.0|ngày 01 tháng 01 đến hết ngày 31 tháng 12) do cơ quan nhà nước có thấm quyền
+6|247.3|công bố áp dụng trên địa bàn hành chính cấp tỉnh hoặc trên phạm vi cả nước.
+6|266.8|Đối với trường hợp xác định mức biến động của giá kinh doanh sản phẩm,
+6|286.2|dịch vụ thì căn cứ sô liệu thực tê trên thị trường.
+6|303.5|Việc lựa chọn mức biến động quy định tại điểm này do tổ chức thực hiện
+6|322.6|định giá đât đề xuất đề Hội đông thâm định giá đất xem xét, quyết định;”.
+6|338.4|b) Sửa đổi, bỗ sung các điểm a và điểm b khoản 3 như sau:
+6|360.0|“a) Các chỉ phí đầu tư xây dựng để xác định giá đất trong Nghị định này
+6|379.1|bao gôm:
+6|399.2|Chi phí xây dựng các công trình, hạng mục công trình của dự án (có
+6|412.9|tính đến chi phí dự phòng cho yêu tố trượt giá), gồm: xây dựng các công trình
+6|429.1|hạ tầng kỹ thuật, công trình kiến trúc và các công trình xây dựng khác thuộc
+6|447.8|dự án theo quy hoạch đã được phê duyệt;
+6|476.3|Chi phí xây dựng các công trình, hạng mục công trình xây dựng tạm,
+6|492.5|phụ trợ phục vụ thi công; chỉ phí phá dỡ các công trình xây dựng không thuộc
+6|506.2|phạm vì của công tác phá dỡ giải phóng mặt bằng đã được xác định trong chỉ
+6|522.0|phí bồi thường, hỗ trợ, tái định cư;
+6|550.4|Chỉ phí thiết bị (bao gồm cả các khoản thuế có liên quan);
+6|581.4|Chi phí quản lý dự án;
+6|607.0|Chi phí tư vấn đầu tư xây dựng;
+6|635.4|Chi phí san lấp mặt bằng, chỉ phí rà phá bom mìn, chỉ phí khảo sát địa
+6|651.6|chất, chỉ phí, lệ phí thực hiện các thủ tục về xây dựng công trình, chỉ phí bảo
+6|667.8|hiểm công trình trong thời gian xây dựng và các chi phí hợp lý, hợp lệ khác
+6|684.4|theo quy định của pháp luật về xây dựng mà góp phân trực tiếp hình thành
+6|700.2|doanh thu phát triển của dự án, á do tổ chức thực hiện định giá đất lựa chọn đối
+6|716.0|với từng dự án cụ thể, đề xuất Hội đồng thâm định giá đất xem xét, quyết định.
+6|744.1|Trường hợp áp dụng suất vốn đầu tư thì thực hiện theo quy định của
+7|81.4|pháp luật xây dựng về suất vốn đầu tư xây dựng công trình.
+7|110.2|Trường hợp xác định giá đất đối với dự án lấn biển hoặc hạng mục lần
+7|125.3|biển trong dự án đầu tư thì ngoài chỉ phí lấn biển đã được cơ quan nhà nước
+7|141.8|có thẩm quyền phê duyệt còn bao gồm các chỉ phí đầu tư xây dựng quy định
+7|158.0|tại điểm này mà chưa được xác định trong dự án lấn biển đã được phê duyệt
+7|174.6|hoặc hạng mục lần biển trong đự án đầu tư đã được phê duyệt.
+7|203.4|Trường hợp thửa đất, khu đất cần định giá thực hiện dự án đầu tư xây
+7|219.6|dựng kinh doanh nhà ở để bán hoặc để bán kết hợp cho thuê được chuyển
+7|235.4|nhượng quyền sử dụng đất dưới hình thức phân lô, bán nền thì không tính chỉ
+7|250.6|phí xây dựng nhà ở trong chỉ phí đầu tư xây dựng;
+7|280.1|b) Chỉ phí kinh doanh bao gồm: chỉ phí tiếp thị, quảng cáo, phát triển
+7|296.3|thương biệu, bán hàng, hỗ trợ chiết khấu bán hàng, chi phí quản lý vận hành
+7|312.5|được tính bằng tỷ lệ % trên doanh thu phù hợp với tính chất, quy mô dự án và
+7|328.3|tình hình thực tế tại địa phương. Trường hợp khi ước tính doanh thu phát triển
+7|344.5|đã loại trừ các chi phí quy định tại điểm này trong khi lựa chọn thửa đất so sánh
+7|360.7|thì không tính đến các chỉ phí này khi ước tính chỉ phí phát triển;”.
+7|389.2|©) Sửa đôi, bỗ sung điểm b và điêm c khoản 4 như sau:
+7|411.8|“b) Việc ước tính tổng chỉ phí đầu tư xây đựng căn cứ theo thứ tự ưu tiên
+7|430.6|như sau:
+7|452.5|Dự toán xây dựng đã được cơ quan chuyên môn về xây dựng thấm định
+7|468.7|và chủ đầu tư phê duyệt theo quy định của pháp luật về xây dựng;
+7|496.8|Dự toán xây dựng dựa trên định mức, đơn giá do cơ quan nhà nước có
+7|508.7|thẩm quyền ban hành, công bố và đã được cơ quan, tổ chức tư vấn thâm định
+7|526.0|hoặc thâm tra độc lập. Cơ quan, tổ chức tư vấn thâm định hoặc thấm tra độc lập
+7|542.2|chịu trách nhiệm trước pháp luật về kết quả thẩm định hoặc thâm tra đối với dự
+7|560.9|toán xây dựng mà mình đã thực hiện;
+7|583.2|Suất vốn đầu tư xây dựng do Bộ Xây dựng công bố.
+7|608.0|Dự toán xây dựng được thâm định, thâm tra quy định tại điểm này được
+7|627.1|phép xác định chậm nhật đên thời điểm tô chức phiên họp đâu tiên của Hội đông
+7|643.3|thâm định giá đất cụ thê;
+7|666.0|e) Trường hợp chưa có các căn cứ quy định tại điểm b khoản này thì tổ
+7|682.2|chức thực hiện định giá đất thu thập thông tin về chỉ phí thực tế phô biến của
+7|698.4|03 dự án đầu tư cùng mục đích sử dụng đất chính có khoảng cách gần nhất đến
+7|715.0|thửa đất, khu đất cần định giá, tương đồng nhất định về các yếu tố ảnh hưởng
+7|731.2|đến giá đất để đề xuất Hội đồng thâm định giá đất xem xét, quyết định cho từng
+7|750.2|dự án.”.
+8|81.4|d) Sửa đối, bỗ sung khoản 7 như sau:
+8|108.0|“7. Trường hợp trong quyết định giao đất, cho thuê đất có diện tích giao đất
+8|124.6|có thu tiền sử dụng đất, có diện tích cho thuê đất trả tiền thuê đất một lần cho cả
+8|141.1|thời gian thuê hoặc có diện tích cho thuê đất trả tiền thuê đất hằng năm hoặc có
+8|157.3|diện tích giao đất không thu tiền sử dụng đất thì giá đất của thửa đất cần định giá
+8|173.5|quy định tại khoản 6 Điều này được xác định theo từng phần diện tích giao đất có
+8|190.1|thu tiền sử dụng đất, cho thuê đất trả tiền thuê đất một lần cho cả thời gian thuê
+8|205.9|trong quyết định giao đất, cho thuê đất đó. Việc phân bổ chị phí xây dựng kết cầu
+8|221.8|hạ tầng kỹ thuật theo từng phần diện tích giao đất có thu tiền sử đụng đất, cho thuê đất
+8|239.0|trả tiền thuê đất một lần cho cả thời gian thuê được thực hiện theo công thức sau:
+8|275.8|Tổng chỉ phí xây dựng kết cấu
+8|292.3|Chỉ phí xây dựng kết hạ tầng kỹ thuật của toàn bộ ¬.
+8|306.7|cấu hạ tầng kỹ thuật diện tích theo quyết định My
+8|322.9|Ấn LẦU TA . R giao đất có
+8|330.8|đôi với phân diện tích — Tổng diện tích giao đấtcóthu Ý — thu tiền sử
+8|347.0|giao đât có thu tiên tiền sử dụng đất, dụng đất
+8|363.2|sử dụng đât cho thuê đất trả tiền thuê đất
+8|381.2|một lần cho cả thời gian thuê
+8|403.6|Tổng chỉ phí xây dựng kết cấu
+8|417.6|Chỉ phí xây dựng kết hạ tầng kỹ thuật của toàn bộ Diện tích.
+8|434.2|câu hạ tầng kỹ thuật diện tích theo quyết định cho thuê đât
+8|450.0|đôi với phân diện tích _ R nan 7e ¬ _ trả tiến thuê
+8|461.9|cho thuê đất trảtiền  — Tông điện tíchgiaođâtcóthu đất mộilần
+8|476.6|thuê đất một lần cho tiên sử dụng đất, cho cả thời
+8|493.9|cả thời gian thuê cho thuê đât trả tiên thuê đât gian thuê
+8|507.6|một lần cho cả thời gian thuê
+8|535.7|Trong đó: Tổng chi phí xây dựng kết cấu hạ tầng kỹ thuật của toàn bộ diện
+8|551.9|tích theo quyết định được xác định trong chỉ phí đầu tư xây dựng quy định tại
+8|568.1|khoản 3 Điều này được thực hiện theo quy định của pháp luật vê xây dựng.”.
+8|591.5|đ) Sửa đổi, bỗ sung khoản 8 như sau:
+8|624.6|“8. Trường hợp thửa đất, khu đất cần định giá được cơ quan nhà nước có
+8|640.4|thấm quyền giao đất, cho thuê đất để thực hiện dự án đầu tư theo nhiều quyết
+8|659.9|định thì thực hiện như sau:
+8|685.4|a) Trường hợp diện tích giao đất, cho thuê đất có đầy đủ điều kiện để tính
+8|701.3|được doanh thu phát triển, chỉ phí phát triển của thửa đất, khu đất thì xác định
+8|717.5|doanh thu phát triển ước tính, chỉ phí phát triển ước tính được thực hiện theo
+8|733.3|diện tích giao đất, cho thuê đất của quyết định đó;
+9|80.6|b) Trường hợp diện tích giao đất, cho thuê đất không ước tính được doanh
+9|97.2|thu phát triên hoặc chi phí phát triển ước tính lớn hơn doanh thu phát triển ước
+9|113.4|tính đối với diện tích cần định giá đất thì việc xác định doanh thu phát triển ước
+9|130.0|tính, chỉ phí phát triển ước tính được thực hiện cho toàn bộ dự án theo quy hoạch
+9|146.5|chỉ tiết hoặc quy hoạch tổng mặt bằng được cơ quan, cấp có thâm quyền phê
+9|163.1|duyệt hoặc chấp thuận theo quy định pháp luật về quy hoạch đô thị và nông thôn;
+9|192.2|c) Trường hợp trong một dự án có quyết định giao đất, cho thuê đất đáp
+9|208.4|ứng các điều kiện quy định tại điểm a khoản này đồng thời có quyết định giao
+9|224.3|đất chỉ với diện tích đất không thu tiền sử dụng đất hoặc có quyết định cho thuê
+9|241.9|đất chỉ với điện tích đất thuê trả tiền hằng năm hoặc có quyết định giao đất, cho
+9|258.8|thuê đất có phần diện tích không thu tiền sử dụng đất, phần diện tích trả tiền
+9|275.4|thuê đất hằng năm hoặc diện tích đất còn lại của đự án chưa được giao đất thuộc
+9|292.3|trường hợp giao đất không thu tiền sử dụng đất, chưa được cho thuê đất thuộc
+9|308.5|trường hợp trả tiền thuê đất hằng năm thì việc xác định doanh thu phát triển
+9|325.4|ước tính, chỉ phí phát triển ước tính được thực hiện cho toàn bộ dự án theo quy
+9|341.6|hoạch chỉ tiết hoặc quy hoạch tổng mặt bằng được cơ quan, cấp có thâm
+9|358.6|quyền phê duyệt hoặc chấp thuận theo quy định pháp luật về quy hoạch đô
+9|378.4|thị và nông thôn.”.
+9|403.9|5. Sửa đổi, bổ sung điểm h khoản 1 Điều 8 như sau:
+9|432.4|“h. Các yếu tổ khác ảnh hưởng đến giá đất phù hợp với điều kiện thực tế,
+9|448.9|truyền thống văn hóa, phong tục tập quán của địa phương, chỉ phí phát triển
+9|465.5|thương hiệu, chỉ phí thúc đẩy kinh doanh, hỗ trợ khách hàng, quà tặng, khuyến
+9|483.1|mại mà chủ đầu tư đã cộng vào giá bán và các chỉ phí hợp lý khác ảnh hưởng
+9|499.7|đến giá đất.”.
+9|528.5|6. Sửa đổi, bố sung Điều 10 như sau:
+9|556.6|“Điều 10. Trách nhiệm của các cơ quan, đơn vị trong việc cung cấp
+9|575.6|thông tin
+9|600.8|Các cơ quan, tổ chức, đơn vị được giao quản lý, khai thác, sử dụng nguồn
+9|617.4|thông tin quy định tại điểm b khoản 2 Điều 4 và điểm b khoản 1 Điều 5 của Nghị
+9|634.0|định này có trách nhiệm cung cấp thông tin để phục vụ công tác định giá đất
+9|650.9|bằng văn bản hoặc phương thức điện tử trong thời hạn 05 ngày làm việc kê từ
+9|667.8|ngày nhận được văn bản yêu cầu của cơ quan có chức năng quản lý đất đai hoặc
+9|684.7|tổ chức thực hiện định giá đất.
+9|713.5|Trường hợp thu thập thông tin từ cơ sở dữ liệu quốc gia về đất đai thì khai
+9|733.7|thác trong cơ sở dữ liệu của địa phương.”.
+10|78.1|7. Sửa đôi, bỗ sung điểm d khoản 2 Điều 12 như sau:
+10|100.4|“đ) Đối với đất xây dựng trụ sở cơ quan; đất xây dựng công trình sự
+10|116.6|nghiệp; đất sử dụng vào các mục đích công cộng không có mục đích kinh
+10|132.8|doanh, đất tôn giáo, đất tín ngưỡng; đất nghĩa trang, nhà tang lễ, cơ sở hỏa táng:
+10|149.0|đất cơ sở lưu trữ tro cốt thì căn cứ vào giá đất cùng mục đích sử dụng tại khu
+10|165.2|vực lân cận để quy định mức giá đất.
+10|188.3|Trường hợp trong bảng giá đất không có giá loại đất cùng mục đích sử
+10|203.4|dụng thì căn cứ vào giá đất ở hoặc giá đất thương mại, dịch vụ tại khu vực lân
+10|220.7|cận để quy định mức giá đất. Riêng đối với đất xây dựng công trình sự nghiệp
+10|236.9|thì căn cứ vào giá đất thương mại, dịch vụ hoặc đất cơ sở sản xuất phi nông
+10|252.7|nghiệp tại khu vực lân cận đề quy định mức giá đất cho phù hợp với tình hình
+10|268.2|thực tế tại địa phương; ”.
+10|292.3|8. Sửa đổi, bổ sung khoản 5 Điều 13 như sau:
+10|315.7|“5. Căn cứ vào điều kiện thực tế tại địa phương, cơ quan có chức năng quản
+10|331.9|lý đất đai ¡cấp tỉnh quyết định đặt hàng, giao nhiệm vụ cho đơn vị sự nghiệp công
+10|347.4|lập đủ điều kiện hoạt động tư vấn xác định giá, đất hoặc lựa chọn tô chức tư vân
+10|364.0|xác định giá đất theo quy định của pháp luật về đấu thầu đề xây dựng bảng giá đất.”
+10|387.4|9. Bổ sung khoản 6 vào Điều 14 như sau:
+10|410.4|“6. Trong thời hạn không quá 1Š ngày kế từ ngày quyết. định ban hành bảng
+10|427.0|giá đất; quyết định điều chỉnh, sửa đổi, bổ sung bảng giá đất, Ủy ban nhân dân
+10|443.2|cấp tỉnh gửi kết quả về Bộ Nông nghiệp và Môi trường theo Mẫu số 28 của Phụ
+10|461.9|lục II ban hành kèm theo Nghị định sô 151/2025/NĐ-CP ngày 12 tháng 6 năm 2025
+10|475.2|của Chính phủ quy định về phân định thẩm quyền của chính quyên địa phương
+10|491.4|02 cấp, phân quyền, phân cấp trong lĩnh vực đất đai.”
+10|514.4|10. Sửa đôi, bỗ sung khoản 2 Điều 16 như sau:
+10|537.8|“2, Trình tự, thủ tục điều chỉnh, sửa đổi, bỗổ sung bảng giá đất thực hiện
+10|554.0|theo quy định tại các Điều 13, 14 và 15 của Nghị định này; trường hợp điều
+10|570.2|chỉnh, sửa đổi, bố sung bảng giá đất trong năm thì áp dụng một số hoặc toàn bộ
+10|586.4|trình tự quy định tại Điều 13, 14 và 15 Nghị định này.”
+10|609.8|11. Sửa đổi, bỗ sung khoản 2 Điều 20 như sau:
+10|633.2|“2. Căn cứ quy định tại khoản 1 Điều này và tình hình thực tế tại địa
+10|649.4|phương, Hội đồng nhân dân cấp tỉnh quy định tiêu chí cụ thể để xác định vị trí
+10|665.3|đối với từng loại đất, số lượng vị trí đất trong bảng giá đất đồng thời với việc
+10|681.5|quyết định bảng giá đất. Đối với thửa đất, khu đất có yếu tố thuận lợi hoặc kém
+10|692.6|thuận lợi trong việc sử đụng đất, Hội đồng nhân dân cấp tỉnh căn cứ tình hình
+10|713.5|thực tế tại địa phương để quy định tăng hoặc giảm mức giá đối với một số
+10|732.6|trường hợp sau:
+11|79.9|a) Đất thương mại, dịch vụ, đất sản xuất, kinh doanh phi nông nghiệp
+11|96.1|không phải là đất thương mại, dịch vụ có khả năng sinh lợi cao, có lợi thế trong
+11|110.9|việc sử dụng đất làm mặt bằng sản XUẤT, kinh doanh, thương mại và dịch vụ;
+11|128.2|đất nông nghiệp trong khu dân cư, trong địa giới hành chính phường; đất nông
+11|144.7|nghiệp trong cùng thửa đất có nhà ở;
+11|170.6|b) Thửa đất ở có các yếu tố thuận lợi hơn hoặc kém thuận lợi hơn về các yếu tố
+11|189.4|ảnh hưởng đến giá đât so với các thủa đât ở có cùng vị trí đất trong bảng giá đât.”.
+11|212.8|12. Sửa đối, bỗ sung khoản 2 Điều 24 như sau:
+11|239.0|“2. Có cơ sở dữ liệu giá đất gồm: giá đất được ghi trong hợp đồng chuyển
+11|255.2|nhượng quyền sử dụng đất; giá trúng đấu giá quyền sử dụng đất sau khi hoàn thành
+11|271.4|nghĩa vụ tài chính; thông tin giá đất thu thập qua điều tra, khảo sát trong thời gian
+11|287.6|24 tháng tính từ thời điểm phê duyệt dự án xây dựng bảng giá đất về trước.”.
+11|313.6|13. Sửa đổi, bỗổ sung khoản 2 Điều 31 như sau:
+11|339.8|“2, Căn cứ hồ sơ định giá đất cụ thể và điều kiện thực tế tại địa phương, cơ
+11|356.0|quan có chức năng quản lý đất đai cấp tỉnh, cơ quan có chức năng quản lý đất đai
+11|372.2|cấp xã quyết định đặt hàng, giao nhiệm vụ cho đơn vị sự nghiệp công lập đủ điều
+11|388.4|kiện hoạt động tư vấn xác định giá đất hoặc lựa chọn tổ chức tư vấn xác định giá
+11|404.3|đất theo quy định của pháp luật về đấu thầu để xác định giá đất cụ thể.”
+11|429.1|14. Sửa đỗi, bổ sung một sỐ điểm, khoản của Điều 34 như sau:
+11|456.8|a) Sửa đổi, bố sung khoản I như sau:
+11|483.1|“1, Cơ quan có chức năng quản lý đất đai kiểm tra tính đầy đủ về nội dung
+11|499.3|của Báo cáo thuyết minh xây dựng phương án giá đất; xây dựng, Tờ trình vê
+11|515.5|phương án giá đất, văn bản đề nghị thâm định phương án giá đất; trình Hội
+11|531.4|đồng thâm định GIÁ, đất cụ thê thâm định phương án giá đất, trừ trường hợp quy
+11|547.6|định tại khoản 3 Điều này. Hồ sơ trình Hội đồng thâm định giá đất cụ thê gồm:
+11|573.1|a) Văn bản đề nghị thâm định phương án giá đất;
+11|599.0|b) Tờ trình về phương án giá đất;
+11|625.7|©) Báo cáo thuyết minh xây dựng phương án giá đất, dự thảo Chứng thư
+11|644.8|định giá đât;
+11|668.2|đ) Hồ sơ định giá đất cụ thể.”.
+11|693.4|b) Bồ sung khoản 3 như sau:
+11|721.4|“4. Trường hợp xác định giá đất cụ thể đề tính tiền bồi thường khi Nhà
+11|740.5|nước thu hôi đât được thực hiện như sau:
+12|79.6|a) Cơ quan có chức năng quản lý đất đai cấp xã cung. cấp phương án giá
+12|95.4|đất cho đơn vị, tổ chức thực hiện nhiệm vụ bồi thường, hỗ trợ, tái định cư để
+12|111.6|lập phương án bồi thường, hỗ trợ, tái định cư;
+12|138.2|b) Cơ quan có chức năng quản lý đất đai cấp xã tô chức việc tiếp thu, hoàn
+12|154.1|thiện hồ sơ theo quy định tại khoản 1 Điều này;
+12|182.9|©) Cơ quan có chức năng quản lý đất đai cấp xã chủ trì, phối hợp với Hội
+12|198.7|đồng thẩm định giá đất cụ thê, các cơ quan có liên quan để tô chức thâm định
+12|214.9|phương á án bồi thường, hỗ trợ, tái định cư đồng thời với việc thâm định phương án
+12|234.0|giá đât.”.
+12|259.6|15. Sửa đối, bổ sung khoản 3 và khoản 4 Điều 35 như sau:
+12|287.6|“3, Trường hợp giá đất cụ thể được áp dụng đề tính tiền bồi thường khi Nhà
+12|303.5|nước thu hồi đất theo quy định tại điểm e khoản 1 Điều 160 Luật Đất đai thì cơ
+12|319.7|quan có chức năng quản lý đất đai cấp xã hoàn thiện hồ sơ giá đất cụ thê quy định
+12|335.9|tại các điểm b, c, d và đ khoản 2 Điều này, hồ sơ phương án bồi thường, hỗ trợ,
+12|352.1|tái định cư, trình Chủ tịch Ủy ban nhân dân cấp xã phê duyệt trong cùng một
+12|368.3|quyết định.
+12|396.4|4. Cơ quan có chức năng quản lý đất đai có trách nhiệm lưu trữ và cập
+12|412.6|nhật vào cơ sở dữ liệu quốc gia vê đất đai và công khai báo cáo thuyết minh
+12|428.4|phương á án giá đất, quyết định giá đất trên Cổng thông tin điện tử. Hỗ sơ định
+12|444.6|giá đất cụ thể được lưu giữ ít nhất là mười năm, kế từ ngày có quyết định phê
+12|460.8|duyệt giá đất cụ thể của cơ quan nhà nước có thm quyển, trừ trường hợp pháp
+12|477.0|luật có quy định khác. Trong thời gian không quá l5 ngày kể từ ngày Chủ tịch
+12|493.2|Ủy ban nhân dân cấp có thẩm quyền quyết định giá đất cụ thể, cơ quan có chức
+12|509.4|năng quản lý đất đai / gửi / kết quả xác định giá đất cụ thê về Bộ Nông nghiệp và
+12|525.2|Môi trường theo Mẫu số 43 của Phụ lục II ban hành kèm theo Nghị định số
+12|545.0|151/2025/NĐ-CP.”.
+12|569.9|16. Sửa đổi, bỗ sung một số điểm, khoản của Điều 36 như sau:
+12|598.7|a) Sửa đôi, bỗ sung điểm b khoản 1 như sau:
+12|626.8|“b) Có thời gian công tác thực tế theo ngành hoặc chuyên ngành đào tạo
+12|645.5|từ 24 tháng trở lên sau khi có băng tốt nghiệp ngành hoặc chuyên ngành quy
+12|661.7|định tại điểm a khoản này tính đên ngày đăng ký danh sách định giá viên, thay
+12|678.2|đôi, bô sung danh sách định giá viên;”.
+12|701.6|b) Sửa đổi, bỗ sung khoản 3 như sau:
+12|731.2|“3, Cơ sở đào tạo, bồi dưỡng nghiệp vụ về giá đất xây dựng kế hoạch đào
+12|749.9|tạo, bôi dưỡng nghiệp vụ về giá đất, phải đảm bảo đội ngũ giảng viên, giáo
+13|79.6|trình và tài liệu dự kiến giảng dạy, bộ câu hỏi thi sát hạch hoàn thành khóa đào
+13|95.4|tạo, bồi dưỡng nghiệp vụ về giá đất, tiền hành đánh giá quá trình tham gia đào
+13|111.6|tạo của người học, tổ chức sát hạch hoàn thành khóa đào tạo, bồi dưỡng nghiệp
+13|127.8|vụ về giá đất, cấp Giấy chứng nhận hoàn thành khóa đào tạo, bồi dưỡng nghiệp
+13|139.0|vụ về giá đất và thực hiện lưu trữ thông tin theo quy định.”.
+13|172.4|17. Sửa đổi, bỗ sung điểm b khoản 1 Điều 38 như sau:
+13|200.5|“b) Kiểm tra, xử lý vi phạm trong việc áp dụng phương pháp định giá đất;
+13|216.7|xây dựng, điều chỉnh, sửa đổi, bỗ sung bảng giá đất; giá đất cụ thể, hoạt động
+13|232.6|tư vấn xác định giá đất và cơ sở đào tạo, bồi dưỡng nghiệp vụ về giá đất theo
+13|251.6|quy định của pháp luật.”.
+13|276.8|18. Sửa đổi, bỗ sung điểm a khoản 4 Điều 39 như sau:
+13|305.3|“a) Cá nhân được cấp Chứng chỉ định giá đất mà trước hoặc sau ngày 31
+13|321.8|tháng 12 năm 2026 vẫn còn thời hạn và không thuộc trường hợp thu hồi theo quy
+13|337.3|định của pháp luật thì tiếp tục được hành nghề định giá đất trong thời hạn còn lại
+13|353.5|của Chứng chỉ định giá đất; trường hợp hết thời hạn từ ngày 01 tháng 8 năm 2024
+13|369.7|đến ngày 31 tháng 12 năm 2026 thì tiếp tục được hành nghề định giá đất đến hết
+13|388.8|ngày 31 tháng 12 năm 2026;”.
+13|414.4|19, Thay thế Phụ lục II ban hành kèm theo Nghị định số 71/2024/NĐ-CP
+13|433.1|băng Phụ lục I ban hành kèm theo Nghị định này.
+13|458.3|Điều 2. Sửa đi, bỗ sung một số điều của Nghị định số 88/2024/NĐ-CP
+13|477.4|ngày 15 tháng 7 năm 2024 của Chính phủ quy định về bôi thường, hỗ trợ,
+13|493.6|tái định cư khi Nhà nước thu hồi đât
+13|521.6|1. Bồ sung Điều 7a vào sau Điều 7 như sau:
+13|546.8|“Điều 7a. Xử lý trường hợp đã có quyết định thu hồi đất để thực
+13|563.0|hiện dự án mà có sự thay đổi về quy hoạch, mốc giới, hướng tuyến
+13|591.1|Trong thời gian xây dựng mà đã ban hành quyết định thu hồi đất theo quy
+13|605.5|định của Luật Đất đai đối với thửa đất hoặc một phần diện tích của thửa đất nhưng
+13|623.2|có sự thay đổi về quy hoạch, mốc giới, hướng tuyến nên chỉ sử dụng một phần
+13|639.4|diện tích đất đã thu hồi để xây dựng dự án, công trình và hành lang bảo vệ an toàn
+13|655.9|dự án, công trình thì Chủ tịch Ủy ban nhân dân cấp xã quyết định điều chỉnh quyết
+13|672.1|định thu hồi đất, quyết định phê duyệt phương án bồi thường, hỗ trợ, tái định cư
+13|688.7|cho phù hp với tình hình thực tế theo đề nghị của chủ đầu tư hoặc của người sử
+13|704.5|dụng đất.”
+13|733.3|2. Bố sung Điều 14a vào sau Điều 14 như sau:
+14|80.6|“Điều 14a. Bồi thường đối với cây trồng, vật nuôi
+14|108.7|1. Trường hợp bồi thường đối với cây lâu năm là loại cho thu hoạch nhiều
+14|124.9|lần quy định tại khoản 2 Điều 103 Luật Đất đai mà không xác định được sản
+14|144.0|lượng vườn cây còn chưa thu hoạch tương ứng với sô năm còn lại trong chu kỳ
+14|154.8|thu hoạch thì mức bồi thường được tính bằng giá trị thiệt hại thực tế của vườn cây.
+14|185.8|2. Trường hợp khi Ủy ban nhân dân cấp tỉnh xem xét ban hành đơn giá
+14|201.6|bồi thường thiệt hại về cây trồng, vật nuôi quy định tại khoản 6 Điều 103 Luật
+14|216.4|Đất đai mà chưa có quy trình sản xuất cây trồng, vật nuôi được cấp có thâm
+14|234.0|quyền ban hành thì căn cứ vào tình hình thực tế của địa phương để ban hành.”.
+14|261.0|3. Sửa đổi, bổ sung khoản 4 Điều 17 như sau:
+14|290.5|“4. Chỉ phí đầu tư vào đất còn lại trừ trường hợp quy định tại khoản 6 Điều
+14|309.6|này được xác định như sau:
+14|327.2|P1+P2 + P3 + P4
+14|341.6|P = b‹ 12
+14|354.6|TI
+14|380.5|Trong đó:
+14|403.9|P: Chi phí đầu tư vào đất còn lại;
+14|429.8|P1: Chi phí san lắp mặt bằng;
+14|458.6|P2: Chỉ phí cải tạo làm tăng độ màu mỡ của đât, thau chua rửa mặn, chông
+14|474.8|xói mòn, xâm thực đôi với đât sử dụng vào mục đích sản xuât nông nghiệp;
+14|498.2|P3: Chỉ phí gia cố khả năng chịu lực chống rung, sụt lún đất đối với đất
+14|517.7|làm mặt băng sản xuât, kinh doanh;
+14|540.7|P4: Chỉ phí khác có liên quan đã đầu tư vào đất phù hợp với mục đích sử
+14|560.2|dụng đât;
+14|583.2|Các chỉ phí P1, P2, P3 và P4 nêu trên phải quy. đổi phù hợp. với giá thị trường
+14|599.4|tại thời điểm có quyết định phê duyệt phương án bồi thường, hỗ trợ, tái định cư.
+14|625.7|TI: Thời hạn sử dụng đất;
+14|652.3|T2: Thời hạn sử dụng đất còn lại.
+14|676.1|Đối với trường hợp thời điểm đầu tư vào đất sau thời điểm được Nhà nước
+14|697.0|giao đất, cho thuê đât thì thời hạn sử dụng đât (T1) được tính từ thời điêm đâu
+14|713.5|tư vào đât.”.
+14|736.6|4. Bỗ sung điểm d vào khoản 1 Điều 19 như sau:
+15|78.8|“d) Số nhân khẩu trong hộ gia đình được hỗ trợ tại khoản này là những
+15|95.0|người có chung quyền sử dụng đất tại thời điểm phê duyệt phương án bồi
+15|111.2|thường, hỗ trợ, tái định cư và nhân khẩu là thành viên hộ gia đình phát sinh sau
+15|127.1|thời điểm giao đất nông nghiệp cho hộ gia đình đó (nếu có); việc xác định số
+15|143.3|nhân khẩu có chung quyền sử dụng đất do các thành viên trong hộ gia đình tự
+15|162.4|thỏa thuận và chịu trách nhiệm trước pháp luật.”.
+15|187.6|5. Bố sung khoản 5 vào Điều 22 như sau:
+15|216.0|“$. Hộ gia đình, cá nhân trực tiếp sản xuất nông nghiệp được hỗ trợ đào
+15|230.4|tạo, chuyển đôi nghề và tìm kiếm việc làm quy định tại điềm a khoản 1 Điều 109
+15|248.0|Luật Đất đai bao gồm cả trường hợp đủ điều kiện được cấp Giấy chứng nhận
+15|263.9|quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất.”.
+15|292.3|6. Bố sung khoản 5 và khoản 6 vào Điều 24 như sau:
+15|319.3|“5. Hộ gia đình, cá nhân khi Nhà nước thu hồi đất gắn liền với nhà ở phải
+15|339.5|đi chuyên chỗ ở mà không đủ điêu kiện được bôi thường về đât ở, nêu không
+15|352.8|có chỗ ở nào khác trong địa bàn cấp xã nơi có đất thu hồi thì được Nhà nước
+15|371.5|giao đât ở có thu tiên sử dụng đât hoặc bán, cho thuê, cho thuê mua nhà ở.
+15|397.1|6. Địa điểm tái định cư được lựa chọn theo thứ tự ưu tiên sau đây:
+15|425.9|a) Tại địa bàn đơn vị hành chính cấp xã nơi có đất bị thu hồi;
+15|454.0|b) Tại địa bàn đơn vị hành chính cấp xã khác có điều kiện tương đương
+15|470.2|trong trường hợp tại địa bàn đơn vị hành chính cấp xã nơi có đất thu hồi không
+15|485.6|có đất đề bô trí tái định cư;
+15|514.1|c) Ưu tiên lựa chọn khu đất có vị trí thuận lợi để hình thành khu tái định cư.”.
+15|541.8|7. Sửa đôi, bỗ sung khoản 2 và khoản 7 Điều 27 như sau:
+15|569.9|a) Sửa đổi, bố sung khoản 2 như sau:
+15|598.0|“2. Cơ quan có thấm quyền phê duyệt phương án bồi thường, hễ trợ, tái
+15|616.7|định cư quyêt định phê duyệt chỉ phí bảo đảm cho việc tô chức thực hiện bôi
+15|632.9|thường, hỗ trợ, tái định cư, cưỡng chê kiêm đêm, cưỡng chê thu hỗi đât.”.
+15|658.8|b) Sửa đổi, bổ sung khoản 7 như sau:
+15|687.6|7. Việc lập, phê duyệt dự toán, sử dụng và thanh quyết toán chỉ phí đảm
+15|703.4|bảo cho việc tổ chức thực hiện bồi thường, hỗ trợ, tái định cư, cưỡng chế kiếm
+15|719.6|đếm, cưỡng chế thu hồi đất thực hiện theo quy định của Pháp luật vê ngân sách,
+15|736.2|pháp luật về đầu tư công và pháp luật khác có liên quan.”
+16|78.8|§. Bồ sung khoản 6 vào Điều 31 như sau:
+16|107.3|“6. Đối với trường hợp được tiếp tục sử dụng đất để thực hiện dự án đầu
+16|123.1|tư quy định tại khoản 9, khoản 10 Điều 255 Luật Đất đai, được sửa đổi, bổ sung
+16|139.7|tại khoản 3 Điều 1 Luật số 43/2024/QH15 ngày 29 tháng 6 năm 2024 sửa đổi,
+16|150.8|bổ sung một số điều của Luật Đất đai số 3 1/2024/QHI15, Luật Nhà ở số
+16|172.1|27/2023/QH15, Luật Kinh doanh bất động sản số 29/2023/QH15 và Luật Các
+16|187.9|tổ chức tín dụng số 32/2024/QH15 và tại thời điểm có văn bản chấp thuận chủ
+16|202.7|trương đầu tư hoặc lựa chọn nhà đầu tư, chủ đầu tư của cơ quan có thâm quyền
+16|220.3|hoặc đã lựa chọn được nhà đầu tư, chủ đầu tư theo đúng quy định của pháp luật
+16|236.2|về đầu tư, pháp luật về nhà ở, pháp luật về đấu thầu mà thuộc trường hợp Nhà
+16|252.4|nước thu hồi đất nhưng đến nay chưa hoàn thành việc thu hồi đất và nhà đầu
+16|268.9|tư, chủ đầu tư đã ứng trước tiền bồi thường, hỗ trợ, tái định cư hoặc đã chỉ trả
+16|284.8|bồi thường, hỗ trợ tái định cư một phần diện tích của dự án thì được tiếp tục
+16|300.6|thực hiện thu hồi đất, bồi thường, hỗ trợ, tái định cư để . giao đất, cho thuê đất
+16|316.8|theo quy định tại khoản 9, khoản 10 Điều 255 Luật Đất đai, khoản 3 Điều 1
+16|333.7|Luật số 43/2024/QHI15.”.
+16|361.1|Điều 3. Sửa đỗi, bỗ sung một số điều của Nghị định số 101/2024/NĐ-CP
+16|377.3|ngày 29 tháng 7 năm 2024 của Chính phủ quy định về điều tra cơ bản đất
+16|392.4|đai; đăng ký, cấp Giấy chứng nhận quyên sử dụng đất, quyền sở hữu tài sản
+16|410.0|gắn liền với đất và Hệ thống thông tin đất đai
+16|438.1|1. Sửa đôi, bỗ sung khoản 7 Điều 9 như sau:
+16|466.2|“7. Ủy ban nhân dân cấp xã phối hợp, hỗ trợ đơn vị đo đạc và đơn vị giám
+16|482.0|sát, kiểm tra, nghiệm thu trong quá trình thực hiện theo thiết kế kỹ thuật - dự
+16|497.9|toán hoặc phương án nhiệm vụ đo đạc lập bản đồ địa chính đã được cấp có thâm
+16|514.4|quyền phê duyệt; báo cáo cơ quan có chức năng quản lý đất đai cấp tỉnh tình
+16|530.3|hình đo đạc lập bản đồ địa chính và việc quản lý, sử dụng, biến động bản đồ
+16|546.8|địa chính tại địa phương; quản lý, bảo vệ điểm địa chính trên địa bàn; ký xác
+16|563.4|nhận bản đồ địa chính, mảnh trích đo bản đồ địa chính theo quy định, trừ trường
+16|578.9|hợp mảnh trích đo bản. đồ địa chính phục vụ đăng ký, cập Giấy chứng nhận
+16|595.1|quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất thuộc thâm quyền của
+16|611.6|cấp xã thì do cơ quan có chức năng quản lý đất đai cấp xã ký xác nhận.”
+16|640.4|2. Sửa đổi, bổ sung Điều 17 như sau:
+16|667.8|“Điều 17. Điều kiện về năng lực của tô chức dịch vụ tư vấn điều tra,
+16|687.6|đánh giá đât đai
+16|712.1|1. Tổ chức dịch vụ tư vấn được thực hiện điều tra, đánh giá đất đai khi có
+16|731.5|một trong các điễu kiện sau đây:
+17|81.4|a) Đơn vị sự nghiệp công lập có chức năng, nhiệm vụ thực hiện các hoạt
+17|94.7|động dịch vụ tư vấn điều tra, đánh giá đất đai; có ít nhất 01 chuyên gia tư vấn đáp
+17|110.9|ứng điều kiện quy định tại điểm a hoặc điểm b khoản 2 Điều này và Ít nhất 01
+17|127.1|chuyên gia tư vân đáp ứng điều kiện quy định tại điểm e hoặc điểm d khoản 2
+17|143.3|Điều này; được thuê phòng phân tích, thử nghiệm đủ điều kiện quy định tại
+17|159.5|khoản 3 Điều này;
+17|187.6|b) Doanh nghiệp có đăng ký kinh doanh dịch vụ tư vẫn điều tra, đánh giá
+17|204.1|đất đai; có ít nhất 01 chuyên gia tư vấn đáp ứng điều kiện quy định tại điểm a
+17|220.7|hoặc điểm b khoản 2 Điều này và Ít nhất 01 chuyên gia tư vẫn đáp ứng điều kiện
+17|237.2|quy định tại điểm c hoặc điểm d khoản 2 Điều này; được thuê phòng phân tích,
+17|253.8|thử nghiệm đủ điều kiện quy định tại khoản 3 Điều này.
+17|282.6|2. Chuyên gia tư vấn chủ trì thực hiện điều tra, đánh giá đất đai cấp tỉnh
+17|298.8|phải có bằng đại học và có từ 24 tháng kinh nghiệm trở lên thuộc một trong các
+17|315.4|chuyên ngành về khoa học đất, nông hóa thổ nhưỡng, môi trường, quản lý đất
+17|332.3|đai và các chuyên ngành khác liên quan đến điều tra, đánh giá đất đai và đồng
+17|348.8|thời đáp ứng một trong các điều kiện sau đây:
+17|377.6|a) Đã chủ trì thực hiện ít nhất 01 dự án, nhiệm vụ thuộc một trong các hoạt
+17|397.1|động điều tra, đánh giá đất đai cả nước, các vùng kinh tê - xã hội;
+17|423.0|b) Đã chủ trì thực hiện ít nhất 01 dự án, nhiệm vụ thuộc một trong các hoạt
+17|442.1|động điêu tra, đánh giá đât đai câp tỉnh;
+17|468.0|c) Đã trực tiếp tham gia thực hiện ít nhất 01 dự án, nhiệm vụ thuộc một trong
+17|487.4|các hoạt động điêu tra, đánh giá đât đai cả nước, các vùng kinh tế - xã hội;
+17|513.4|d) Đã trực tiếp tham gia thực hiện ít nhất 01 dự án, nhiệm vụ thuộc một
+17|532.4|trong các hoạt động điều tra, đánh giá đât đai cấp tỉnh.
+17|558.4|3. Đơn vị thực hiện phân tích mẫu đất, mẫu nước có phòng phân tích được
+17|574.9|cơ quan có thấm quyên cấp phép hoạt động phân tích, thử nghiệm mẫu đất, mẫu
+17|593.6|nước (không bao gôm hoạt động lây mâu) theo quy định của pháp luật.
+17|619.6|4. Việc lựa chọn tổ chức tư vấn điều tra, đánh giá đất đai thực hiện theo
+17|636.5|quy định pháp luật về giao nhiệm vụ, đặt hàng hoặc đâu thầu cung cấp sản phẩm
+17|653.4|dịch vụ công sử dụng từ nguồn vốn sự nghiệp bảo vệ môi trường và các nguồn
+17|670.0|vốn khác theo quy định của pháp luật.”.
+17|702.0|3. Sửa đôi, bô sung một sô điểm, khoản của Điêu 18 như sau:
+17|730.8|a) Sửa đôi, bô sung điêm a và điêm c khoản 11 như sau:
+18|79.9|“a) Đối tượng được ghi nợ tiền sử dụng đất khi cấp Giấy chứng nhận quyền
+18|95.0|sử dụng đất, quyên sở hữu tài sản gắn liên với đất lần đầu là cá nhân, hộ gia
+18|113.4|đình đang sử dụng đất có nhu cầu ghỉ nợ;”
+18|141.8|“c) Trình tự, thủ tục ghi nợ, thanh toán, xóa nợ tiền sử dụng đất cho hộ gia
+18|161.3|đình, cá nhân được ghi nợ tiên sử dụng đất quy định tại khoản này được thực
+18|178.2|hiện theo quy định của pháp luật về thu tiên sử dụng đât, tiên thuê đât.
+18|202.0|Thời hạn nợ tiền sử dụng đất của đối tượng quy định tại điểm a khoản này
+18|216.7|được tính cho đến khi người sử dụng đất thực hiện quyền chuyển đổi, chuyên
+18|234.0|nhượng, tặng cho quyên sử dụng đất, thế chấp, góp vốn bằng quyền sử dụng
+18|250.2|đất và phải nộp đủ tiên sử dụng đất còn nợ trước khi thực hiện các quyền này;
+18|266.4|trường hợp tặng cho, thừa kế quyền sử dụng đất thì người nhận tặng cho thuộc
+18|282.6|hộ nghèo, hộ cận nghèo và người nhận thừa kế được tiếp tục ghi nợ;”.
+18|308.9|b) Bồ sung khoản 12 như sau:
+18|334.4|“12. Khi thực hiện đăng ký biến động đất đai, tài sản gắn liền với đất đối với
+18|351.0|hộ gia đình, cá nhân mà đo đạc để xác định lại kích thước các cạnh, điện tích của
+18|367.2|thửa đất, tại thời điểm nhận đủ hồ SƠ, cơ quan giải quyết thủ tục không nhận được
+18|383.0|văn bản của cơ quan có thấm quyền về việc xử phạt vi phạm hành chính về hành
+18|398.9|vi lần đất, chiếm đất, đồng thời người sử dụng đất cam kết không lấn đất, chiếm
+18|415.4|đất hoặc nhận chuyển quyên thêm diện tích đất thì được xác định là ranh giới thửa
+18|431.3|đất không thay đổi so với ranh giới thửa đất tại thời điểm cấp Giấy chứng nhận.”.
+18|457.2|4. Bố sung khoản 5 vào Điều 26 như sau:
+18|483.5|“s, Đối với trường hợp đất có nguồn gốc nông, lâm trường mà nông, lâm
+18|499.3|trường hoặc các công ty nông, lâm nghiệp sử dụng đất trước đó đã giải thê hoặc
+18|515.5|phá sản không còn trực tiếp quản lý, sử đụng đất thì Ủy ban nhân dân cấp tỉnh
+18|531.7|chỉ đạo việc đo đạc, lập hỗ sơ địa chính, đăng ký đất đai và cấp Giấy chứng
+18|547.9|nhận quyền sử dụng, đất, quyền sở hữu tài sản găn liền với đất cho các đối tượng
+18|564.1|đủ điều kiện cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn
+18|580.7|liền với đất theo quy định của Luật Đất đai năm 2024 và Nghị định này mà
+18|596.5|không phải lập phương án sử dụng đất theo quy định tại Điều 181 Luật Đất đai
+18|614.5|năm 2024 và Nghị định này. ”.
+18|639.4|Điều 4. Sửa đối, bỗ sung một số điều của Nghị định số 102/2024/NĐ-CP
+18|655.2|ngày 30 tháng 7 năm 2024 của Chính phú quy định chỉ tiệt thi hành một số
+18|674.6|điều của Luật Đật đai
+18|697.7|1. Bỗ sung Điều 23 vào sau Điều 22 như sau:
+18|723.6|“Điều 23. Tư vấn lập quy hoạch, kế hoạch sử dụng đất cấp tỉnh, quy
+18|739.8|hoạch, kế hoạch sử dụng đất cấp xã
+19|77.0|1. Điều kiện của tổ chức tư vấn lập quy hoạch, kế hoạch sử dụng đất cấp
+19|93.2|tỉnh, quy hoạch, kế hoạch sử dụng đất cấp xã
+19|119.2|a) Tổ chức tư vấn lập quy hoạch, kế hoạch sử dụng đất cấp tỉnh phải có ít
+19|135.0|nhất 01 chuyên gia tư vân đáp ứng một trong các điều kiện quy định tại điểm a
+19|151.2|và b khoản 2 Điều này và ít nhất 05 chuyên gia tư vấn đáp ứng điều kiện quy
+19|167.0|định tại điểm e khoản 2 Điều này;
+19|193.0|b) Tổ chức tư vấn lập quy hoạch, kế hoạch sử dụng đất cấp xã phải có ít
+19|209.2|nhất 01 chuyên gia tư vân đáp ứng một trong các điều kiện quy định tại điểm a
+19|225.0|và b khoản 3 Điều này và ít nhất 05 chuyên gia tư vấn đáp ứng điều kiện quy
+19|241.2|định tại điểm e khoản 3 Điều này.
+19|267.1|2. Chuyên gia tư vấn chủ trì lập quy hoạch, kế hoạch sử dụng đất cấp tỉnh
+19|285.8|phải có băng đại học trở lên thuộc chuyên ngành liên quan đên quản lý đất đai
+19|302.0|và đáp ứng một trong các điêu kiện sau:
+19|325.1|a) Đã chủ trì lập ít nhất 01 quy hoạch cùng cấp hoặc quy hoạch cao hơn
+19|340.6|hoặc kế hoạch sử dụng đất cùng cấp hoặc kế hoạch sử dụng đất cao hơn;
+19|367.2|b) Đã trực tiếp tham gia lập ít nhất 02 quy hoạch cùng cấp hoặc quy hoạch
+19|383.0|cao hơn hoặc kế hoạch sử dụng đất cùng cấp hoặc kế hoạch sử dụng đất cao hơn;
+19|409.0|c) Đã trực tiếp tham gia lập ít nhất 01 quy hoạch cùng cấp hoặc quy hoạch
+19|425.2|cao hơn hoặc kế hoạch sử dụng đất cùng cấp hoặc kế hoạch sử dụng đất cao hơn.
+19|451.1|3. Chuyên gia tư vấn chủ trì lập quy hoạch, kế hoạch sử dụng đất cấp xã
+19|466.9|phải có bằng đại học trở lên thuộc chuyên ngành liên quan đến quản lý đất đai
+19|483.1|và đáp ứng một trong các điều kiện sau:
+19|509.4|a) Đã chủ trì lập ít nhất 01 quy hoạch cùng cấp hoặc quy hoạch cao hơn
+19|524.9|hoặc kế hoạch sử dụng đất cùng cấp hoặc kế hoạch sử dụng đất cao hơn;
+19|551.2|b) Đã trực tiếp tham gia lập ít nhất 02 quy hoạch cùng cấp hoặc quy hoạch
+19|567.0|cao hơn hoặc kế hoạch sử dụng đất cùng cấp hoặc kế hoạch sử dụng đất cao hơn;
+19|592.9|c) Đã trực tiếp tham gia lập ít nhất 01 quy hoạch cùng cấp hoặc quy hoạch
+19|609.1|cao hơn hoặc kế hoạch sử dụng đất cùng cấp hoặc kế hoạch sử dụng đất cao hơn.
+19|635.4|4. Lựa chọn tô chức tư vấn lập quy hoạch, kế hoạch sử dụng đất cấp tỉnh,
+19|651.6|quy hoạch, kế hoạch sử dụng đất cấp xã thực hiện các hình thức lựa chọn nhà
+19|667.8|thầu theo quy định của pháp luật về đấu thầu, pháp luật về giao nhiệm vụ, đặt
+19|684.4|hàng cung cấp sản phẩm, dịch vụ công sử dụng ngân sách nhà nước.”
+19|711.0|2. Sửa đỗi, bỗ sung một số điểm, khoản của Điều 31 như sau:
+19|740.2|a) Sửa đối, bô sung điểm b và điểm c khoản 2 như sau:
+20|79.6|“b) Trường hợp dự án đầu tư chậm tiến độ sử dụng đất 24 tháng so với
+20|95.0|tiến độ ghi trong dự án đầu tư kể từ khi nhận bàn giao đất trên thực địa thì
+20|111.6|việc gia hạn sử dụng đất không quá 24 tháng được áp dụng cho toàn bộ diện
+20|127.4|tích đất thực hiện dự án; thời điểm để tính gia hạn sử dụng đất không quá 24
+20|144.0|tháng được tính từ ngày bắt đầu của tháng thứ 25 kế từ thời điểm phải kết
+20|159.5|thúc việc đầu tư xây dựng.
+20|185.0|Trường hợp dự án được giao đất, cho thuê đất theo tiến độ thì việc gia hạn
+20|200.5|sử dụng đất không quá 24 tháng được áp dụng ‹ đối với từng phần diện tích đất
+20|215.3|theo quyết định giao đất, cho thuê đất; thời điểm để tính gia hạn sử dụng đất
+20|227.9|không quá 24 tháng được tính từ ngày bắt đầu của tháng thứ 25 kể từ thời điểm
+20|248.8|phải kết thúc việc đầu tư xây dựng trên phần diện tích đất đó;
+20|274.0|e) Trường hợp đến thời điểm kiểm tra, thanh tra mới xác định hành vi
+20|289.8|không sử dụng đất đã quá 12 tháng liên tục hoặc đã chậm tiến độ sử dụng đất
+20|305.6|quá 24 tháng thì thời điểm để tính gia hạn sử dụng, đất không quá 24 tháng được
+20|321.8|tính từ ngày cơ quan có thâm quyên giao đất, cho thuê đất quyết định gia hạn.
+20|336.2|Quyết định gia hạn tiến độ sử dụng đất của cơ quan có thâm quyền được ban
+20|353.5|hành trong thời hạn 30 ngày kể từ ngày nhận được báo cáo kết quả kiểm tra
+20|369.7|hoặc kết luận thanh tra nếu người sử dụng đất có văn bản để nghị.
+20|394.9|Quyết định gia hạn tiến độ sử dụng đất phải thể hiện rõ hành vi không đưa
+20|412.2|đât vào sử dụng hoặc chậm tiên độ sử dụng đât, diện tích vì phạm theo quy định
+20|429.5|tại điểm b khoản này, thời gian cho gia hạn, chê tài yêu câu thực hiện;”.
+20|451.8|b) Bồ sung điểm e khoản 2 như sau:
+20|476.6|“e) Trường hợp quá 12 tháng kê từ ngày bàn giao đất trên thực địa mà chủ
+20|492.8|đầu tư dự án chưa thực hiện đầu tư xây dựng các hạng mục, công trình theo dự
+20|508.7|án đã được phê duyệt thì được xác định thuộc trường hợp không đưa đất vào
+20|527.8|sử dụng 12 tháng liên tục.
+20|549.7|Trường hợp quá 24 tháng kế từ khi hết tiến độ đầu tư được ghi trong dự
+20|565.6|án đầu tư (hoặc dự án đầu tư điều chỉnh theo đúng quy định của pháp luật đầu
+20|581.8|tư) mà chủ đầu tư chưa hoàn thành đầu tư xây dựng toàn bộ các hạng mục, công
+20|600.8|trình theo dự án đã được phê duyệt thì được xác định thuộc trường hợp chậm
+20|614.2|tiến độ sử dụng đất 24 tháng so với tiến độ ghi trong dự án đầu tư.
+20|639.4|Khi hết thời hạn gia hạn sử dụng đất được ghi trong quyết định gia hạn mà
+20|655.6|chủ đầu tư chưa hoàn thành đầu tư xây dựng toàn bộ các hạng mục, công trình
+20|671.4|theo dự án đã được phê duyệt thì được xác định thuộc trường hợp hết thời hạn
+20|687.6|được gia hạn mà chủ đầu tư vẫn chưa đưa đất vào sử dụng.”.
+20|712.4|c) Sửa đối, bố sung khoản 4 như sau:
+20|737.6|“4. Thời gian bị ảnh hưởng đối với trường hợp bất khả kháng không tính
+21|79.6|vào thời gian được gia hạn sử dụng đất theo quy định tại khoản § Điều §I Luật
+21|95.4|Đất đai. Thời điểm xác định thời gian bị ảnh hưởng đối với trường hợp bất khả
+21|112.0|kháng được tính từ thời điểm kết thúc thời gian gia hạn.
+21|136.4|Chủ tịch Ủy ban nhân dân cấp tỉnh căn cứ quy định về các trường hợp bắt
+21|152.6|khả kháng của pháp luật và thực tế triển khai các dự án đầu tư để xem xét, quyết
+21|168.8|định thời gian bị ảnh hưởng đo trường hợp bất khả kháng trên địa bàn cấp tỉnh.”
+21|199.8|3. Sửa đôi, bỗ sung một sô điểm, khoản của Điêu 32 như sau:
+21|228.6|a) Sửa đối, bô sung khoản 3 như sau:
+21|254.5|“3. Trong thời hạn 10 ngày kể từ ngày nhận được hồ sơ, Chủ tịch Ủy ban
+21|271.4|nhân dân cập có thấm quyền có trách nhiệm thông báo thu hồi đất cho người có
+21|288.4|đất thu hồi, chủ sở hữu tài sản gắn liền với đất, người có quyền lợi và nghĩa vụ
+21|305.3|liên quan (nếu có). Người có đất thu hồi, chủ sở hữu tài sản gắn liền với đất,
+21|322.2|người có quyên lợi và nghĩa vụ liên quan đối với tài sản quy định tại khoản 2 và
+21|338.8|khoản 3 Điều 105 Luật Đất đai có trách nhiệm xử lý tài sản trên đất theo thời hạn
+21|356.0|quy định tại thông báo thu hồi đất kể từ ngày nhận được thông báo thu hồi đất
+21|373.0|nhưng không quá 45 ngày, trừ trường hợp quy định tại khoản 7 Điều này.”.
+21|401.4|b) Sửa đổi, bỗ sung điểm a khoản 7 như sau:
+21|430.2|“a) Trường hợp thu hồi đất theo quy định tại khoản 6 Điều 81 Luật Đất
+21|447.1|đai thì giá trị tài sản được xác định tại thời điểm quyết định thu hồi đất do Hội
+21|463.7|đồng định giá tài sản xác định. Trong thời hạn 10 ngày kề từ ngày có quyết định
+21|480.6|thu hồi đất, cơ quan có chức năng quản lý đất đai trình cấp có thẩm quyền thu
+21|497.5|hồi đất thành lập Hội đồng định giá tài sản.
+21|526.7|Giá trị tài sản còn lại sau khi trừ đi các chỉ phí để thu hồi đất, bao gồm chỉ
+21|542.9|phí lập hồ sơ thu hồi đất, chi phí cưỡng chế thu hồi đất (nếu có), chỉ phí định
+21|559.8|giá tài sản và các chỉ phí khác để thu hồi đất, được hoàn trả cho chủ sở hữu tài
+21|576.4|sản gắn liền với đất thu hồi trong thời hạn không quá 30 ngày kể từ ngày nhà
+21|593.3|đầu tư khác được Nhà nước giao đất, cho thuê đất nộp nghĩa vụ tài chính bằng
+21|610.6|hoặc lớn hơn số tiền hoàn trả nêu trên.”.
+21|639.7|4. Bỗ sung khoản 4 vào Điều 33 như sau:
+21|669.2|“4, Trường hợp thu hồi đất theo quy định tại điểm đ khoản 1 Điều 82 Luật
+21|686.2|Đất đai đối với hộ gia đình, cá nhân, cộng đồng dân cư, tổ chức được giao rừng
+21|703.1|không thu tiền và phải thu hồi rừng thì thực hiện thu hồi đất đồng thời với thu
+21|720.4|hồi rừng, theo quy định sau:
+22|80.6|a) Trong thời hạn 30 ngày kế từ ngày nhận được văn bản là căn cứ thu hồi
+22|97.2|rừng theo quy định của pháp luật về lâm nghiệp, cơ quan chuyên môn về nông
+22|114.5|nghiệp và môi trường cấp xã trình Chủ tịch Ủy ban nhân dân cấp xã quyết định
+22|130.3|thu hồi đất đồng thời với thu hồi rừng theo Mẫu số 01d tại Phụ lục ban hành
+22|150.1|kèm theo Nghị định này;
+22|176.8|b) Trách nhiệm của người có đất thu hồi thực hiện theo quy định của pháp
+22|195.8|luật về đât đai và pháp luật về lâm nghiệp.”.
+22|220.3|5. Sửa đối, bổ sung điểm b và điểm đ khoản 2 Điều 35 như sau:
+22|251.3|a) Sửa đối, bố sung điểm b khoản 2 như sau:
+22|279.7|“b) Trong thời hạn 24 tháng kể từ ngày dự án đầu tư bị chấm dứt hoạt động
+22|295.2|theo quy định, chủ đầu tư được thực hiện chuyển quyền sử dụng đất, bán tài sản
+22|311.0|gắn liên với đất cho tổ chức, cá nhân khác theo quy định của pháp luật hoặc được
+22|327.2|xem xét chuyển mục đích sử dụng đất theo quy định;”.
+22|355.3|b) Sửa đối, bỗ sung điểm d khoản 2 như sau:
+22|383.8|“d) Trường hợp khi hết thời hạn quy định tại điểm a khoản này mà chủ
+22|399.6|đầu tư không thực hiện chuyển quyền sử dụng đất, bán tài sản của mình gắn
+22|415.4|liền với đất cho nhà đầu tư khác hoặc không đủ điều kiện chuyển mục đích sử
+22|429.8|dụng đất theo quy định thì Nhà nước thu hôi đất, không bồi thường. về đất, tài
+22|447.1|sản gắn liền với đất. Trong trường hợp bất khả kháng quy định tại Điều 31 Nghị
+22|463.3|định này thì được xem xét gia hạn thời hạn quy định tại điểm a khoản này bằng
+22|479.5|thời gian xảy ra tình trạng bất khả kháng. Chi phí thu hồi đất, xử lý tài sản găn
+22|495.4|liền với đất do ngân sách nhà nước bảo đảm; nhà đầu tư được lựa chọn để tiếp
+22|511.9|tục sử dụng đất có trách nhiệm nộp ngân sách nhà nước khoản chỉ phí này trước
+22|527.8|khi được Nhà nước giao đất, cho thuê đất.”.
+22|555.8|6. Bồ sung Điều 44 vào sau Điều 43 như sau:
+22|583.9|“Điều 44. Căn cứ giao đất, cho thuê đất, cho phép chuyển mục đích sử
+22|600.1|dụng đất đôi với trường hợp không thuộc diện chấp thuận chủ trương đầu
+22|618.8|tư, chấp thuận nhà đầu tư theo pháp luật về đầu tư
+22|644.0|Căn cứ giao đất, cho thuê đất, cho phép chuyên mục đích sử dụng đất đối
+22|660.2|với trường hợp không thuộc diện chấp thuận chủ trương đầu tư, chấp thuận nhà
+22|676.4|đầu tư theo pháp luật về đầu tư là quy hoạch sử dụng đất cấp xã hoặc quy hoạch
+22|692.3|được lập theo quy định của pháp luật về quy hoạch đô thị và nông thôn đã được
+22|708.8|cơ quan có thâm quyền phê duyệt.”.
+22|736.6|7. Sửa đổi, bổ sung Điều 50 như sau:
+23|78.5|“Điều 50. Trình tự, thủ tục chấp thuận chuyển mục đích sử dụng đắt
+23|94.3|trồng lúa, đất rừng đặc dụng, đất rừng phòng hộ, đất rừng sản xuất sang
+23|110.5|mục đích khác quy định tại khoản 1 Điều 122 Luật Đất đai
+23|138.6|1. Cơ quan có chức năng quản lý đất đai cấp xã có trách nhiệm tông hợp
+23|154.1|nhu cầu và lập danh mục dự án phải chuyển mục đích sử dụng đất trồng lúa,
+23|170.3|đất rừng đặc dụng, đất rừng phòng hộ và đất rừng sản xuất đề thực hiện dự
+23|186.1|án đầu tư trên địa bản, trừ các trường hợp quy định tại khoản 4 Điều 67 Luật
+23|205.2|Đât đai.
+23|230.0|2. Ủy ban nhân dân cấp xã trình Ủy ban nhân dân cấp tỉnh chấp thuận danh
+23|246.2|mục dự án phải chuyển mục đích sử dụng đất có diện tích đất trồng lúa, đất
+23|262.1|rừng đặc dụng, đất rừng phòng hộ, đất rừng sản xuất.
+23|290.2|3. Ủy ban nhân dân cấp tỉnh có văn bản chấp thuận danh mục dự án phải
+23|306.0|chuyển mục đích sử dụng đất có diện tích đất trồng lúa, đất rừng đặc dụng, đất
+23|322.2|rừng phòng hộ, đất rừng sản xuất.
+23|349.9|4. Đối với trường hợp chuyển mục đích sử dụng đất trồng lúa, đất rừng
+23|366.1|đặc dụng, đất rừng phòng hộ và đất rừng sản xuất sang mục đích khác mà không
+23|382.0|phải lập dự án đầu tư theo quy định của pháp luật về đầu tư thì không phải thực
+23|398.2|hiện thủ tục quy định tại các khoản 1, 2 và 3 Điều này.”.
+23|425.9|§. Bổ sung khoản 5 vào sau khoản 4 Điều 54 như sau:
+23|454.0|“5. Trình tự, thủ tục giao đất, cho thuê đất đối với trường hợp quy định tại
+23|469.8|điểm p khoản 3, khoản 5 Điều 124 Luật Đất đai và trường hợp đất đưa ra đấu
+23|486.0|giá 02 lần không thành do không có người tham gia đấu giá cho trường hợp
+23|501.8|phải lập dự án đầu tư theo trình tự, thủ tục quy định tại khoản 1, 3 và 4 mục Ï
+23|517.7|phần III Phụ lục I ban hành kèm theo Nghị định số 151/2025/NĐ-CP;”.
+23|548.6|9. Sửa đôi, bỗ sung một sô điểm, khoản của Điều 5Š như sau:
+23|576.4|a) Sửa đối, bô sung điểm e khoản 3 như sau:
+23|601.9|“e) Dự kiến giá khởi điểm, khoản tiền đặt trước phải nộp khi tham gia đấu
+23|618.1|giá, thời hạn nộp tiền trúng đầu giá và các khoản thu khác theo quy định của pháp
+23|634.3|luật. Căn cứ tình hình thực tế của địa phương, cơ quan phê duyệt phương án đấu
+23|650.5|giá quyền sử dụng đất quyết định thời hạn nộp tiền trúng đấu giá “không quá thời
+23|666.7|hạn nộp tiền sử dụng đất, tiền thuê đất được quy định tại pháp luật về quản lý thuế;”
+23|695.5|b) Sửa đổi, bỗ sung khoản 4 như sau:
+23|724.0|“4. Thắm định, phê duyệt phương án đấu giá quyền sử dụng đất
+24|76.7|a) Trường hợp đấu giá quyền sử dụng đất thuộc thâm quyền giao đất, cho
+24|92.5|thuê đất của Chủ tịch Ủy ban nhân dân cấp xã thì cơ quan có chức năng quản
+24|108.4|lý đất đai cấp xã kiểm tra, hoàn thiện hồ sơ trình Chủ tịch Ủy ban nhân dân cấp
+24|119.5|xã phê duyệt phương án đấu giá quyền sử dụng đất;
+24|152.6|b) Trường hợp đấu giá quyền sử dụng đất thuộc thâm quyền giao đất, cho
+24|168.5|thuê đất của Chủ tịch Ủy ban nhân dân cập tỉnh thì cơ quan có chức năng quản
+24|184.3|lý đất đai cấp tỉnh kiểm tra, hoàn thiện hô sơ trình Chủ tịch Ủy ban nhân dân
+24|200.5|cấp tỉnh phê duyệt phương án đấu giá quyền sử dụng đất.”.
+24|223.2|c) Sửa đổi, bố sung điểm b khoản 5 như sau:
+24|245.9|b) Cơ quan có chức năng quản lý đất đai tổ chức xác định giá khởi điểm
+24|261.7|theo quy định của pháp luật. Thời điểm xác định giá khởi điểm để đấu giá quyền
+24|277.9|sử dụng đất khi nhà nước giao đất, cho thuê đất là thời điểm cơ quan có thâm
+24|294.1|quyển phê duyệt phương án đấu giá quyền sử dụng đất;”.
+24|317.2|d) Sửa đối, bố sung điểm b khoản 6 như sau:
+24|339.8|“b) Cơ quan có chức năng quản lý đất đại kiểm tra, hoàn thiện hồ sơ trình
+24|356.0|Chủ tịch Ủy ban nhân dân cấp có thâm quyền phê duyệt phương án đầu giá
+24|371.9|quyền sử dụng đất quy, định tại khoản 4 Điều này để ban hành quyết định đấu
+24|388.1|giá quyền sử dụng đất.
+24|410.8|đ) Sửa đối, bổ sung khoản 7 như sau:
+24|433.8|“7. Việc lựa chọn đơn vị, tổ chức thực hiện cuộc bán đấu giá quyền sử
+24|449.6|dụng đất thực hiện theo quy định của pháp luật về đấu giá tài sản, Trình tự thực
+24|465.8|hiện cuộc bán đấu giá quyền sử dụng đất thực hiện theo quy định tại khoản 2
+24|481.7|Điều 229 Luật Đất đai và Luật Đấu giá tài sản.”
+24|507.2|e) Sửa đôi, bô sung điêm a và điêm c khoản 9 như sau:
+24|527.8|“a) Trong thời hạn không quá 05 ngày làm việc kế từ ngày nhận được.
+24|543.6|quyết định công nhận kết quả trúng đấu giá của Chủ tịch Ủy ban nhân dân cập
+24|559.8|có thẩm quyền, cơ quan thuế gửi thông báo nộp tiền sử dụng đất hoặc tiền thuê
+24|575.6|đất bằng văn bản cho người đã trúng đấu giá theo quy định của pháp luật về
+24|591.8|quản lý thuế;”
+24|614.9|“e) Kế từ thời điểm công bố kết quả trúng đấu giá thì khoản tiền đặt trước
+24|633.6|và tiên lãi (nêu có) được chuyên thành tiên đặt cọc đề bảo đảm thực hiện nghĩa
+24|649.8|vụ tài chính của người sử dụng đât.
+24|670.0|Trường hợp người trúng đấu giá không nộp tiền hoặc không nộp đủ tiền
+24|686.2|trúng đầu giá quyền sử dụng đất theo quy định tại điểm b khoản này thì sau thời
+24|702.4|hạn phải hoàn thành việc nộp tiền ghi trong phương án đầu giá quyền sử dụng
+24|718.2|đất đã được phê duyệt, cơ quan thuế có trách nhiệm thông báo đến cơ quan có
+24|734.4|chức năng quản lý đất đai trình Chủ tịch Ủy ban nhân dân cấp có thâm quyền
+25|78.1|hủy quyết định công nhận kết quả trúng đấu giá, người trúng đấu giá không
+25|95.8|được nhận lại tiền đặt cọc. Đối với trường hợp người trúng đầu giá đã nộp nhiều
+25|112.0|hơn khoản tiền đặt cọc thì được Nhà nước hoàn trả số tiền chênh lệch nhiều
+25|128.2|hơn so với số tiền đặt cọc theo quy định;”.
+25|151.2|10. Sửa đỗi, bổ sung một số điểm, khoản của Điều 56 như sau:
+25|174.2|a) Sửa đổi, bổ sung khoản 1 như sau:
+25|197.6|“1. Cơ quan có chức năng quản lý đất đai cấp. xã lập phương án: đấu giá
+25|213.8|quyền sử dụng đất trình Chủ tịch Ủy ban nhân dân cấp xã xem xét, quyết định.”
+25|239.8|b) Sửa đỗi, bố sung khoản 5 như sau:
+25|266.0|“5. Người trúng đấu giá ký hợp đồng thuê đất với Chủ tịch Ủy ban nhân
+25|282.2|dân cấp xã; nộp tiền thuê đất theo hợp đồng đã được ký kết.”
+25|308.2|11. Bỗ sung khoản 3 vào Điều 57 như sau:
+25|334.4|“3, Quy định về điều kiện có quy hoạch chỉ tiết hoặc có quy boạch phân
+25|349.2|khu tỷ lệ 1/2000 được cơ quan có thâm quyền phê duyệt để đấu thầu lựa chọn
+25|366.5|nhà đầu tư thực hiện dự án đầu tư có sử dụng đất tại điểm b, khoản 3 Điều 126
+25|382.7|Luật Đất đai chỉ áp dụng đối với trường hợp được Nhà nước giao đất có thu
+25|398.9|tiền sử dụng đất hoặc cho thuê đất thu tiền thuê đất một lần cho cả thời gian
+25|415.1|thuê để thực hiện dự án đầu tư xây dựng khu đô thị, khu dân cư nông thôn.”
+25|441.4|12. Sửa đổi, bỗ sung khoản 4 và bổ sung khoản 5 vào Điều 77 như sau:
+25|468.0|“4, Cơ quan có chức năng quản lý đất đai trình cơ quan, người có thâm
+25|483.8|quyền ký cấp Giấy chứng nhận trên cơ sở phương án sử dụng đất; trao Giấy
+25|500.4|chứng nhận cho người được cấp; chuyển 01 bộ hồ sơ kèm theo Giấy chứng
+25|516.2|nhận đã cấp trước đó (nếu có), 01 bản sao Giấy chứng nhận đã cấp đến Văn
+25|532.1|phòng đăng ký đất đai hoặc Chi nhánh Văn phòng đăng ký đất đai để lập, cập
+25|548.3|nhật hồ sơ địa chính, cơ sở dữ liệu đất đai.
+25|574.2|5. Đối với trường hợp địa phương đã thực hiện dồn điền, đổi thửa đất nông
+25|588.2|nghiệp trước ngày Nghị định này có hiệu lực thi hành nhưng không có phương
+25|604.4|án dồn điền, đổi thửa hoặc phương á án dồn điền, đổi thửa chưa được cơ quan có
+25|622.4|thâm quyền phê duyệt và trên thực tế người dân đã sử dụng đất ốn định sau dồn
+25|637.9|điền, đổi thửa thì thực hiện việc cấp Giây chứng nhận quyên sử dụng đất, quyền
+25|655.2|sở hữu tài sản gắn liền với đất theo quy định về cấp Giấy chứng nhận lần đầu.”
+25|681.5|13. Sửa đối, bố sung một số điểm, khoản của Điều 94 như sau:
+25|710.6|a) Bô sung điêm c vào sau điểm b khoản 2 như sau:
+25|734.4|“e) Đối với dự án thuộc trường hợp đang có quyền sử dụng đất quy định
+25|750.6|tại Điều 127 Luật Đất đai thì trình tự, thủ tục chuyên mục đích sử dụng đất
+26|79.2|để thực hiện dự án đầu tư theo trình tự, thủ tục quy định tại khoản 1, 2, 3 và 4 mục
+26|98.6|1 phần III Phụ lục I ban hành kèm theo Nghị định số 151/2025/NĐ-CP;”.
+26|123.8|b) Bồ sung điểm a vào trước điểm b khoản 3 như sau:
+26|152.6|“a) Trường hợp giao đất, cho thuê đất không đấu giá quyền sử dụng đất
+26|168.5|để thực hiện dự án đầu tư thì trình tự, thủ tục thực hiện theo trình tự, thủ tục
+26|185.0|quy định tại khoản 1, 2, 3 và 4 mục I phần THI Phụ lục I ban hành kèm theo
+26|200.9|Nghị định số 151/2025/NĐ-CP;”.
+26|229.3|14. Bồ sung khoản 4 vào trước khoản 5 Điều 99 như sau:
+26|257.4|“4. Đối với trường hợp đã có nội dung sử dụng đất lâm nghiệp kết hợp để
+26|276.1|xây dựng công trình phục vụ du lịch sinh thái, nghỉ dưỡng, giải trí theo quy
+26|289.4|định của pháp luật về lâm nghiệp được thể hiện ở phương án quản lý rừng bền
+26|304.2|vững và đề á án du lịch sinh thái, nghỉ dưỡng, giải trí của khu rừng được cơ quan
+26|321.8|có thâm quyền phê duyệt thì người sử dụng đất không phải lập phương án sử
+26|338.0|dụng đất kết hợp đa mục đích quy định tại khoản 3 Điều này. Tổ chức, cá nhân
+26|354.2|sử dụng đất lâm nghiệp trong trường hợp này có trách nhiệm thực hiện theo
+26|370.1|quy định của pháp luật về đất đai và pháp luật về lâm nghiệp.”.
+26|398.5|15. Sửa đối, bỗ sung khoản 11 Điều 112 như sau:
+26|426.6|“11. Trường hợp khu công nghiệp được đầu tư bằng ngân sách nhà nước
+26|442.8|mà cơ quan nhà nước có thẩm quyên đã giao cho tổ chức, đơn vị sự nghiệp công
+26|458.6|lập quản lý trước ngày 01 tháng 8 năm 2024 thì Chủ tịch Ủy, ban nhân dân cấp
+26|474.8|có thâm quyền cho các tổ chức, cá nhân thuê đất gắn với kết cầu hạ tầng đã được
+26|490.7|đầu tư theo trình tự, thủ tục chuyển hình thức giao đất, cho thuê đất quy định tại
+26|506.9|mục II phần II Phụ lục I ban hành kèm theo Nghị định số 151/2025/NĐ-CP.”.
+26|535.3|16. Thay thế Mẫu số 01d tại Phụ lục kèm theo Nghị định số 102/2024/NĐ-CP
+26|554.4|băng Phụ lục IV ban hành kèm theo Nghị định này.
+26|580.0|Điều 5. Sửa đỗi, bỗ sung một số điều của Nghị định số 112/2024/NĐ-CP
+26|598.7|ngày 11 tháng 9 năm 2024 của Chính phủ quy định chỉ tiết về đât trồng lúa
+26|627.5|1. Sửa đôi, bô sung Điều 7 như sau:
+26|652.3|À Ẩ r rÝ Ã ^ ^ ^ ^* ^ £ À Z
+26|655.6|“Điều 7. Kê hoạch chuyên đỗi cơ cầu cây trồng, vật nuôi trên đât trông lúa
+26|680.4|1. Chủ tịch Ủy ban nhân dân cấp tỉnh căn cứ vào quy hoạch, kế hoạch sử
+26|697.0|dụng đất cấp tỉnh đã được cấp có thâm quyền phê duyệt theo quy định của pháp
+26|712.8|luật, đề xuất của Chủ tịch Ủy ban nhân dân câp xã và đề nghị của cơ quan chuyên
+26|728.6|môn về nông nghiệp và môi trường cấp tỉnh, ban hành Kế hoạch chuyên đôi cơ
+26|745.2|cầu cây trồng, vật nuôi trên đất trồng lúa phạm vỉ toàn tỉnh theo mẫu tại Phụ lục
+27|82.1|I ban hành kèm theo Nghị định này; thời gian ban hành trước ngày 30 tháng 11
+27|95.8|năm trước của năm kế hoạch.
+27|118.8|2. Chủ tịch Ủy ban nhân dân cấp xã căn cứ vào Kế hoạch chuyển đổi cơ cầu
+27|134.6|cây trồng, vật nuôi trên đất trồng lúa đã được phê duyệt và nhu câu chuyển đổi
+27|151.6|của người sử dụng đất trồng lúa, ban hành Kế hoạch chuyển đôi cơ cấu cây
+27|167.0|trồng, vật nuôi trên đất trồng lúa trên địa bàn xã theo mẫu Phụ lục [II ban hành
+27|186.1|kèm theo Nghị định này; thời gian ban hành trước ngày 30 tháng 12 năm trước
+27|199.4|của năm kế hoạch.”.
+27|222.8|2. Sửa đổi, bỗ sung Điều 10 như sau:
+27|245.9|“Điều 10. Quy định bóc tách và sử dụng tầng đất mặt khi xây dựng
+27|262.4|công trình (rên đất được chuyển đổi từ đất chuyên trồng lúa sang mục đích
+27|281.2|phi nông nghiệp
+27|300.6|1. Người được nhà nước giao đất, cho thuê đất, cho phép chuyển mục đích
+27|319.0|sử dụng đât khi xây dựng công trình trên đât được chuyên đội từ đât chuyên trông,
+27|336.6|lúa sang đất phi nông nghiệp phải có phương án sử dụng tâng đât mặt được lập
+27|352.8|theo quy định.
+27|373.3|2. Nội dung phương án sử dụng tầng đất mặt bao gồm:
+27|396.7|a) Thông tin của người được nhà nước giao đất, cho thuê đất, cho phép.
+27|415.4|chuyên mục đích sử dụng đât;
+27|436.0|b) Thông tin về diện tích đất chuyên trồng lúa đề nghị chuyển đổi;
+27|458.6|c) Khối lượng tầng đất mặt sau khi bóc tách;
+27|481.0|đ) Phương án, vị trí và mục đích sử dụng khối lượng đất mặt được bóc tách.
+27|505.1|3. Độ sâu tầng đất mặt phải bóc tách tối thiểu từ 20 cm (cen-ti-mét) tính từ
+27|524.2|mặt ruộng.
+27|544.3|4. Phương án sử dụng tầng đất mặt là thành phần hồ sơ giao đất, cho thuê
+27|562.7|đất, cho phép chuyên mục đích sử dụng đât trông lúa sang mục đích phi nông
+27|578.9|nghiệp.”.
+27|599.0|3. Thay thế Phụ lục I và Phụ lục II ban hành kèm theo Nghị định số
+27|618.1|112/2024/NĐ-CP băng Phụ lục II và Phụ lục IH ban hành kèm theo Nghị định này.
+27|638.6|Điều 6. Sửa đối, bỗ sung một số điều của Nghị định số 151/2025/NĐ-CP
+27|655.2|ngày 12 thắng 6 năm 2025 của Chính phủ quy định về phân định thấm
+27|670.0|quyền của chính quyền địa phương 02 cầp, phân quyền, phân cấp trong
+27|687.6|lĩnh vực đất đai
+27|711.0|1. Bố sung điểm o vào khoản 1 Điều 5 như sau:
+27|733.0|“o) Quyết. định đấu giá quyền sử dụng đất, phê duyệt giá khởi điểm của
+27|750.6|khu đất, thửa đất đấu giá, quyết định công nhận kết quả trúng đấu giá quyền sử
+28|19.4|{
+28|77.4|dụng đất quy định tại Điều 229 Luật Đất đai đối với đối tượng quy định tại
+28|93.6|điểm a khoản 2 Điều 123 Luật Đất đai.”
+28|119.2|2. Bố sung điểm k vào khoản 1 Điều 9 như sau:
+28|144.0|“k) Quyết. định đấu giá quyền sử dụng đất, phê duyệt giá khởi điểm của
+28|160.2|khu đất, thửa đất đấu giá, quyết định công nhận kết quả trúng đấu giá quyền sử
+28|176.4|dụng đất quy định tại Điều 229 Luật Đất đai đối với đối tượng quy định tại
+28|193.0|khoản 1 Điều 123 Luật Đất đai.”.
+28|216.7|3. Bồ sung khoản 4 vào Điều 10 như sau:
+28|242.6|“4. Việc giao đất, cho thuê đất, cho phép chuyển mục đích sử dụng đất đối
+28|258.5|với các trường hợp quy định tại khoản 3 Điều này găn với việc cấp Giây chứng
+28|275.0|nhận quyên sử dụng đất, quyền sở hữu tài sản gắn liền với đất.”
+28|300.6|4. Sửa đối, bỗ sung một số nội dung của Phụ lục I như sau:
+28|322.6|a) Bổ sung điểm c1 vào sau điểm c khoản 2 mục I phần II như sau:
+28|350.3|“e1) Cơ quan chuyên môn về nông nghiệp và môi trường chuyển thông
+28|366.5|tin theo Mẫu số 19 ban hành theo Nghị định này đến cơ quan thuế để xác định
+28|382.7|số tiền phải nộp để Nhà nước bổ sung điện tích đất chuyên trồng lúa bị mắt
+28|398.5|hoặc tăng hiệu quả sử dụng đất trồng lúa (nếu có); người sử dụng đất nộp tiền
+28|415.4|theo thông báo của cơ quan thuế (nếu có).”.
+28|440.3|b) Bồ sung khoản 7 mục I Phần II như sau:
+28|465.5|7. Cơ quan thuế có trách nhiệm xác định số tiền ¡ phải nộp, gửi thông báo
+28|481.7|số tiền phải nộp, xác nhận đã hoàn thành việc nộp tiền để Nhà nước bổ sung
+28|497.9|diện tích đất chuyên trồng lúa bị mất hoặc tăng hiệu quả sử dụng đất trồng lúa
+28|516.6|(nêu có).”.
+28|538.9|c) Sửa đổi, bỗ sung khoản 16 Mục I Phần IV như sau:
+28|564.5|“16. Trường hợp cần thiết phải điều chỉnh, sửa đổi, bỗ sung bảng giá đất
+28|579.2|trong năm thì Hội đồng nhân dân cập tỉnh quyết định áp dụng một sô hoặc toàn
+28|596.9|bệ theo trình tự quy định mục I Phần IV Phụ lục này.”
+28|606.6|d) Sửa đổi, bỗổ sung khoản 2 và khoản 10 Mục II Phần TV như sau:
+28|647.3|“2. Cơ quan có chức năng quản lý đất đai cấp tỉnh, cơ quan có chức năng
+28|663.5|quản lý đất đai cập xã quyết định đặt hàng, giao nhiệm vụ cho đơn vị sự nghiệp
+28|679.7|công lập đủ điều kiện hoạt động tư vấn xác định giá đất hoặc lựa chọn tổ chức
+28|695.5|tư vẫn xác định giá đất theo quy định của pháp luật về đấu thầu để xác định giá
+28|711.7|đất cụ thể.”
+28|736.9|“10. Trường hợp giá đất cụ thể được áp dụng để tính tiền bồi thường khi
+29|80.6|Nhà nước thu hồi đất theo quy định tại điểm e khoản Ï Điều 160 Luật Đất đai
+29|97.6|thì cơ quan có chức năng quản lý đất đai cấp xã cung, cấp phương án giá đất
+29|112.7|cho đơn vị, tổ chức thực hiện nhiệm vụ bồi thường, hỗ trợ, tái định cư đề lập
+29|128.9|phương án bồi thường, hỗ trợ, tái định cư; việc thâm định và phê duyệt phương
+29|145.1|án giá đất được thực hiện theo quy định tại khoản 3 Điều 34 và khoản 3 Điều 35
+29|161.6|của Nghị định số 71/2024/NĐ-CP.”
+29|186.5|5s. Bỗ sung điểm (11) và điểm (12) vào Mục II của HƯỚNG DẪN GHI
+29|202.7|MỘT SÓ THÔNG TIN TẠI PHIẾU CHUYỂN THÔNG TIN tại Mẫu số 19
+29|221.8|Phụ lục JI như sau:
+29|244.1|a) Bồ sung điểm (11) như sau:
+29|269.3|“11) Áp dụng đối với trường hợp tính tiền sử dụng ‹ đât/tiền thuê đấttiền
+29|285.5|đê Nhà nước bổ sung diện tích đất chuyên trồng lúa bị mắt hoặc tăng hiệu quả
+29|302.0|sử dụng đất trồng lúa (nếu có) theo bảng giá đất tại mục 3.1.3;”;
+29|326.9|b) Bồ sung điểm (12) như sau:
+29|352.4|“(12) Hướng dẫn xác định “diện tích chuyển mục đích sử dụng đất” tại
+29|371.5|mục 3.1.4, như sau:
+29|392.0|Diện tích chuyển mục đích sử dụng đất theo quy định khoản I tại
+29|412.6|Điều 121 Luật Đất đai;
+29|434.9|Diện tích đất chuyên trồng lúa chuyển sang mục đích khác (nếu có) theo
+29|454.0|quy định tại điểm b khoản 4 Điêu 182 Luật Đất đai.”.
+29|476.3|Điều 7. Thay thế, bố sung, bãi bỏ một số cụm từ tại các điều, khoản
+29|492.1|của các nghị định quy định chỉ tiết thi hành Luật Đất đai
+29|517.3|1. Thay thế, bãi bỏ các điểm, khoản, cụm tử, mẫu tại Nghị định số
+29|536.0|71/2024/NĐ-CP
+29|558.4|a) Thay thế các cụm từ như sau:
+29|582.1|Cụm từ “thuê hoặc giao nhiệm vụ” bằng cụm từ “thuê, đặt hàng hoặc giao
+29|602.3|nhiệm vụ” tại khoản 4 Điêu 3;
+29|624.6|Cụm từ “cấp huyện” bằng cụm từ “cấp xã” tại khoản 4 Điều 13, khoản 3
+29|643.7|Điều 38;
+29|664.9|Cụm từ “Mẫu số 01 Phụ lục I ban hành kèm theo Nghị định này” bằng cụm
+29|685.8|từ “Mẫu số 29 Phụ lục II ban hành kèm theo Nghị định sô 151/2025/NĐ-CP” tại
+29|702.0|khoản I Điêu 19;
+29|724.7|Cụm từ “Văn phòng Đăng ký . đất đai; đơn vị tô chức thực hiện việc đấu giá
+29|740.9|quyền sử dụng đất, đơn vị, tổ chức đầu giá tài sản;” bằng cụm từ “Văn phòng đăng
+30|76.3|ký đất đai; cơ quan thuế; đơn vị, tổ chức thực hiện việc đầu giá quyền sử dụng đất,
+30|96.8|đầu giá tài sản;” tại khoản 2 Điều 19;
+30|117.7|Cụm từ “từ Mẫu số 02 đến Mẫu số 03 của Phụ lục I ban hành kèm theo Nghị
+30|137.9|định này” băng cụm từ “từ Mẫu sô 30 đên Mẫu số 31 Phụ lục II ban hành kèm theo
+30|154.4|Nghị định sô 151/2025/NĐ-CP” tại khoản 4 Điều 19;
+30|176.8|Cụm từ “theo Mẫu số 02 và Mẫu số 03 Phụ lục I kèm theo Nghị định này”
+30|193.7|bằng cụm từ “theo Mẫu số 30 và Mẫn sô 31 Phụ lục II ban hành kèm theo Nghị
+30|209.5|định số 151/2025/NĐ-CP” tại khoản 3 Điều 25;
+30|237.2|Cụm từ “từ Mẫu số 02 đến Mẫu số 03 Phụ lục I ban hành kèm theo Nghị
+30|253.1|định này” bằng cụm từ “từ Mẫu số 30 đến Mẫu số 31 Phụ lục II ban hành kèm theo
+30|271.4|Nghị định số 151/2025/NĐ-CP” tại điểm a khoản 1 Điều 33;
+30|298.1|Cụm từ “Mẫu số 04 của Phụ lục I ban hành kèm theo Nghị định này” bằng
+30|317.2|cụm từ “Mẫu số 32 Phụ lục II ban hành kèm theo Nghị định số 151/2025/NĐ-CP”
+30|334.1|tại khoản 2 Điều 2];
+30|362.9|Cụm từ “từ Mẫu số 09 đến Mẫu số 11 Phụ lục I ban hành kèm theo Nghị
+30|379.8|định này” bằng cụm từ “từ Mẫu số 33 đến Mẫu số 36 Phụ lục II ban hành kèm theo
+30|397.1|Nghị định số 151/2025/NĐ-CP” tại khoản 3 Điều 22;
+30|425.5|Cụm từ “từ Mẫu số 12 đến Mẫu số 15 Phụ lục I ban hành kèm theo Nghị
+30|443.2|định này” bằng cụm từ “từ Mẫu số 37 đến Mẫu số 40 Phụ lục TĨ ban hành kèm theo
+30|462.2|Nghị định số 151/2025/NĐ-CP” tại khoản 1 Điều 23;
+30|487.1|Cụm từ “Mẫu số 16 Phụ lục I ban hành kèm theo Nghị định này” bằng cụm
+30|505.4|từ “Mẫu số 41 Phụ lục II ban hành kèm theo Nghị định số 151/2025/NĐ-CP” tại
+30|522.4|điểm b khoản 3 Điều 33;
+30|551.5|Cụm từ “Mẫu số 17 Phụ lục ï ban hành kèm theo Nghị định này” bằng cụm
+30|568.4|từ “Mẫu số 42 Phụ lục II ban hành kèm theo Nghị định số 151/2025/NĐ-CP” tại
+30|585.0|điểm b khoản 3 Điều 33.
+30|614.5|b) Thay thế các mẫu như sau:
+30|643.7|Mẫu số 01 Phụ lục Ï ban hành kèm theo Nghị định số 71/2024/NĐ-CP bằng
+30|660.6|Mẫu số 29 Phụ lục II ban hành kèm theo Nghị định số 151/2025/NĐ-CP;
+30|689.4|Mẫu số 02 Phụ lục I ban hành kèm theo Nghị định số 71/2024/NĐ-CP bằng
+30|706.3|Miẫu số 30 Phụ lục II ban hành kèm theo Nghị định số 151/2025/NĐ-CP;
+30|735.1|Mẫu số 03 Phụ lục I ban hành kèm theo Nghị định số 71/2024/NĐ-CP bằng
+31|79.9|Miu số 31 Phụ lục II ban hành kèm theo Nghị định số 151/2025/NĐ-CP;
+31|108.4|Mẫu số 04 Phụ lục I ban hành kèm theo Nghị định số 71/2024/NĐ-CP bằng
+31|125.3|Mẫu số 32 Phụ lục II ban hành kèm theo Nghị định sô 151/2025/NĐ-CP;
+31|154.1|Mẫu số 08 Phụ lục Ï ban hành kèm theo Nghị định số 71/2024/NĐ-CP bằng
+31|171.0|Mẫu số 33 Phụ lục II ban hành kèm theo Nghị định số 151/2025/NĐ-CP;
+31|199.4|Mẫu số 09 Phụ lục I ban hành kèm theo Nghị định số 71/2024/NĐ-CP bằng
+31|216.7|Mẫu số 34 Phụ lục II ban hành kèm theo Nghị định số 151/2025/NĐ-CP;
+31|245.2|Mẫu số 10 Phụ lục I ban hành kèm theo Nghị định số 71/2024/NĐ-CP bằng
+31|262.1|Mẫu số 35 Phụ lục II ban hành kèm theo Nghị định số 151/2025/NĐ-CP;
+31|290.2|Mẫu số 11 Phụ lục I ban hành kèm theo Nghị định số 71/2024/NĐ-CP bằng
+31|307.4|Mẫu số 36 Phụ lục II ban hành kèm theo Nghị định số 151/2025/NĐ-CP;
+31|335.5|Mẫu số 12 Phụ lục I ban hành kèm theo Nghị định số 71/2024/NĐ-CP bằng
+31|352.8|Mẫu số 37 Phụ lục II ban hành kèm theo Nghị định số 151/2025/NĐ-CP;
+31|380.9|Mẫu số 13 Phụ lục I ban hành kèm theo Nghị định số 71/2024/NĐ-CP bằng
+31|397.8|Mẫu số 38 Phụ lục II ban hành kèm theo Nghị định số 151/2025/NĐ-CP;
+31|426.2|Mẫu số 14 Phụ lục I ban hành kèm theo Nghị định số 71/2024/NĐ-CP bằng
+31|443.2|Mẫu số 39 Phụ lục II ban hành kèm theo Nghị định số 151/2025/NĐ-CP;
+31|471.6|Mẫu số 15 Phụ lục I ban hành kèm theo Nghị định số 71/2024/NĐ-CP bằng
+31|488.2|Mẫu số 40 Phụ lục IÏ ban hành kèm theo Nghị định số 151/2025/NĐ-CP;
+31|517.0|Mẫu số 16 Phụ lục I ban hành kèm theo Nghị định số 71/2024/NĐ-CP bằng
+31|533.9|Mẫu số 41 Phụ lục H ban hành kèm theo Nghị định số 151/2025/NĐ-CP;
+31|562.0|Mẫu số 17 Phụ lục I ban hành kèm theo Nghị định số 71/2024/NĐ-CP bằng
+31|578.9|Mẫu số 42 Phụ lục II ban hành kèm theo Nghị định số 151/2025/NĐ-CP.
+31|608.4|e) Bãi bỏ các cụm từ, khoản và mẫu như sau:
+31|637.2|Khoản 4, khoản 5 Điều 36; điểm c khoản 1 Điều 38;
+31|666.0|Cụm từ “cấp huyện” tại điểm c khoản 1 Điều 14 và Điều 22;
+31|695.2|Cụm từ “thị trấn” tại điểm b khoản 1 Điều 14, khoản 1 Điều 19, Điều 21;
+31|724.3|Mẫu số 05, 06, 07 của Phụ lục I.
+32|78.5|2. Thay thế, bãi bỏ các cụm từ, mẫu sau đây tại Nghị định số 88/2024/NĐ-CP
+32|106.9|a) Thay thế các cụm từ, mẫu như sau:
+32|135.7|Cụm từ “Mẫu quyết định phê duyệt phương án bồi thường, hỗ trợ, tái
+32|151.6|định cư tại Phụ lục ban hành kèm theo Nghị định này" bằng cụm từ "Mẫu quyết
+32|169.2|định phê duyệt phương án bồi thường, hỗ trợ, tái định cư tại Phụ lục ban hành
+32|185.8|kèm theo Nghị định số 151/2025/NĐ-CP" tại khoản 4 Điều 3;
+32|213.1|Cụm từ “cấp huyện, xã” bằng cụm từ “ “cấp xã” tại khoản 5 Điều 8;
+32|243.0|Cụm từ “cấp huyện” bằng cụm từ “cấp xã” tại khoản 1 và khoán 2 Điều 15,
+32|262.4|khoản 2 Điều 24;
+32|288.4|Cụm từ “Trường hợp quận, thành phó, thị xã thuộc thành phố trực thuộc
+32|304.6|trung ương, thị xã, thành phố thuộc tỉnh nơi có đất thu hồi” bằng cụm từ “Trường
+32|320.4|hợp cấp xã nơi có đất thu hồi” tại khoản 2 Điều 15;
+32|346.7|Cụm từ “xã, phường, thị trần nơi có đất thu hồi” bằng cụm từ “cấp xã nơi có
+32|366.8|đât thu hôi” tại điểm a, điểm b khoản 2 Điêu 11; điêm b khoản I Điều 19;
+32|392.0|Cụm từ “Ủy ban nhân dân cấp có thâm quyền” bằng cụm từ “cơ quan có
+32|411.5|thâm quyên” tại điểm b khoản 1 Điều 19;
+32|436.0|Mẫu quyết định phê duyệt phương án bồi thường, hỗ trợ, tái định cư tại
+32|451.4|Phụ lục ban hành kèm theo Nghị định sô 88/2024/NĐ-CP bằng Miẫu số 44 Phụ
+32|468.0|lục II ban hành kèm theo Nghị định số 151/2025/NĐ-CP.
+32|495.4|b) Bãi bỏ cụm từ “và công chức làm công tác địa chính ở cấp xấ” tại khoản 1
+32|515.2|Điều 2.
+32|539.3|3. Thay thế, bổ sung, bãi bỏ các điều, từ, cụm từ tại Nghị định số
+32|559.1|101/2024/NĐ-CP
+32|584.3|a) Thay thế các cụm từ như sau:
+32|611.6|Cụm từ “điểm a và điểm b Điều này” bằng cụm từ “điểm a và điểm b khoản
+32|631.1|này” tại điểm c khoản 3 Điều 4;
+32|657.7|Cụm từ “được lưu trữ 01 bộ tại Bộ Tài nguyên và Mỗi trường, 01 bộ tại
+32|674.6|Bộ Nông nghiệp và Phát triên nông thôn” băng cụm từ “được lưu trữ 02 bộ tại
+32|691.2|Bộ Nông nghiệp và Môi trường” tại khoản 4 Điều 16;
+32|716.0|Cụm từ “số thửa đất, số tờ bản đồ” bằng cụm từ “số hiệu thửa đất (gồm
+32|735.1|số thửa đất, số tờ bản đồ)” tại điểm b khoản 1 và điểm b khoản 2 Điều 18;
+33|78.5|Cụm từ “Mục 3 và Mục 4 Chương III của Nghị định này” bằng cụm từ
+33|96.1|“nội dung B và nội dung C Phần V Phụ lục I ban hành kèm theo Nghị định số
+33|112.3|151/2025/NĐ-CP”; cụm từ “Mục 5 Chương HII của Nghị định này” băng cụm
+33|128.5|từ “các Mục XVII, XVIII nội dung C Phần V Phụ lục I ban hành kèm theo Nghị
+33|144.7|định số 151/2025/NĐ-CP và Điều 50 Nghị định này” tại khoản 3 Điều 18;
+33|173.2|Cụm từ “của Ủy ban nhân dân cấp huyện” bằng cụm từ “của Ủy bạn
+33|191.9|nhân dân cập huyện lập trước ngày 01 tháng 7 năm 2025” tại điểm d khoản 2
+33|208.1|Điều 19;
+33|233.6|Cụm từ “khoản 1 Điều 28, Điều 31 và Điều 36 của Nghị định này” bằng
+33|249.8|cụm từ “khoản 1 Mục I nội dung B, Mục II và Mục V nội dung C Phần V Phụ
+33|266.0|lục I ban hành kèm theo Nghị định số 151/2025/NĐ-CP” tại điểm d khoản 1
+33|280.4|Điều 24, điểm a khoản 6 Điều 25; cụm từ “Điều 37 của Nghị định này” bằng
+33|298.1|cụm từ “Mục VÌ nội dung C Phần V Phụ lục I ban hành kèm theo Nghị định số
+33|314.3|151/2025/NĐ-CP” tại điểm d khoản 2 Điều 24;
+33|342.4|Cụm từ “quy hoạch sử dụng đất cấp huyện hoặc quy hoạch chung hoặc quy
+33|358.6|lò phân khu hoặc quy hoạch xây dựng hoặc quy hoạch nông thôn” bằng cụm
+33|374.8|ừ “quy hoạch sử dụng đất cấp huyện hoặc quy hoạch sử dụng đất cấp xã hoặc một
+33|377.6|trong các quy hoạch theo quy định của pháp luật về quy hoạch đô thị và nông
+33|406.8|thôn” tại khoản 3 và khoản 6 Điều 25; điểm c khoản 1, điểm c khoản 2 Điều 26;
+33|435.2|Cụm từ “Điều 29 và Điều 37 của Nghị định này” bằng cụm từ “Mục II
+33|454.0|nội dung B, Mục VI nội dung C Phân V Phụ lục I1 ban hành kèm theo Nghị
+33|469.8|định sô 151/2025/NĐ-CP” tại điểm b khoản 6 Điều 25;
+33|494.3|Cụm từ “Cục Đăng ký và Dữ liệu thông tin đất đai” bằng cụm từ “Cục Quản
+33|514.4|lý đât đai” tại khoản 1 Điêu 58;
+33|539.6|Cụm từ “63 tỉnh, thành phế” bằng cụm từ “các tỉnh, thành phổ” tại điểm d
+33|558.4|khoản I Điều 64;
+33|583.6|Cụm từ “Điều 41 của Nghị định này” bằng cụm từ “Mục X nội dung C
+33|602.3|Phần V Phụ lục L ban hành kèm theo Nghị định số 151/2025/NĐ-CP” tại khoản 4
+33|618.5|Điều 19 và khoản 3 Điều 65;
+33|644.4|"¬ Cụm từ “Điều 35 của Nghị định này” bằng cụm từ “Mục IV nội dung C
+33|663.5|Phân V Phụ lục L ban hành kèm theo Nghị định sô 151/2025/NĐ-CP” tại khoản 4
+33|679.3|Điều 65.
+33|708.1|b) Bồ sung các cụm từ như sau:
+33|734.4|Cụm từ “, trừ trường hợp chuyên nhượng, quyền sử dụng đất, quyền SỞ
+33|745.6|hữu tài sản gắn liền với đât do bên nhận thế chấp hoặc người có thâm quyền
+34|80.6|theo quy định của pháp luật thực hiện để xử lý tài sản thế chấp” vào cuối điểm h
+34|98.3|khoản 2 Điêu 19;
+34|124.2|Cụm từ “; thẩm quyền ký duyệt bản đồ địa chính, mảnh trích đo bản đồ
+34|141.5|địa chính thực hiện theo quy định tại Nghị định này” vào cuối khoản 1 Điều 65.
+34|171.4|c) Bãi bỏ điều, các từ, cụm từ như sau:
+34|199.8|Điều 7;
+34|225.7|Cụm từ “cơ quan có chức năng quản lý đất đai cấp huyện” tại điểm b
+34|244.4|khoản 1 Điêu 8;
+34|270.7|Cụm từ “Chỉ đạo cơ quan có chức năng quản lý đất đai cấp huyện, Ủy ban
+34|289.8|nhân dân câp xã” tại điệm c khoản 6 Điều 9;
+34|315.7|Từ “huyện” tại điểm c khoản 2 Điều 53.
+34|346.0|4. Thay thế, bổ sung, bãi bỏ các điểm, từ, cụm từ, mẫu tại Nghị định số
+34|365.4|102/2024/NĐ-CP
+34|391.3|a) Thay thế các từ, cụm từ như sau:
+34|419.8|Cụm từ “cấp huyện” bằng cụm từ “cấp xã” tại các điểm b, c và d
+34|436.3|khoản 2 Điều 8, khoản 2 Điều 11, khoản 6 Điều 13, điểm h và điểm ¡ khoản 1
+34|452.9|Điều 18, các điểm c, d, đ và e khoản 1 Điều 19, khoản 3 Điều 22, tên và khoản
+34|469.4|1, 2 và 3 Điều 24, khoản 3 Điều 25, khoán 4 Điều 26, khoản 3 Điều 29, điểm a
+34|486.0|và điểm c khoản 6 Điều 32, khoản 1 và khoản 4 Điều 36, khoản 5 Điều 43,
+34|502.6|điểm a khoản 3 Điều 54, các khoản I, 2 và 4 Điều 67, Điều 69, khoản 2 và
+34|519.1|khoản 3 Điều 70, khoản 2 Điều 78, khoản 8 Điều 93, khoản 4 Điều 94, khoản 2
+34|535.7|Điều 97, điểm c khoản 3 Điều 100, điểm c khoản 6 Điều 101, điểm b khoản 2
+34|552.2|Điều 103, khoản 2, điểm a khoản 3, điểm a, b khoản 6, điểm a, b khoản 7 Điều
+34|569.5|108, khoản 2 Điều 110;
+34|598.0|Từ “đảo” bằng cụm từ “đặc khu” tại khoản 2 Điều 9, khoản 1 Điều 10, khoản 6
+34|617.8|Điều 12;
+34|643.7|Cụm từ “điểm d khoản 1” bằng cụm từ “điểm đ khoản 1” tại khoản 3
+34|663.1|Điêu 10;
+34|688.7|Cụm từ “mẫu Giấy chứng nhận” bằng cụm từ “phôi Giấy chứng nhận” tại
+34|705.6|điểm đ khoản 2 Điều 13;
+34|733.3|Cụm từ “Irung tâm phát triển quỹ đất” bằng cụm từ “Tổ chức phát triển
+34|753.8|quỹ đât” tại tên Điều 14;
+35|78.1|Cụm từ “Trung tâm phát triển quỹ đất” bằng cụm từ ““Tổ chức phát triển
+35|95.8|quỹ đất, Chi nhánh tổ chức phát triển quỹ đất khu vực” tại các khoản 2, 3, 4 và 5
+35|112.0|Điều 14;
+35|141.8|Cụm từ “Trung tâm phát triển quỹ đất cấp tỉnh, Trung tâm phát triển quỹ
+35|157.7|đất cấp huyện” bằng cụm từ “Tổ chức phát triển quỹ đất, Chi nhánh tổ chức
+35|174.6|phát triển quỹ đất khu vực” tại khoản 6 Điều 14;
+35|203.4|Cụm từ “ Nghị quyết của Chính phủ” bằng cụm từ “Quyết định của Bộ
+35|220.7|trưởng Bộ Nông nghiệp và Môi trường” tại điểm c khoản 2 Điều 15;
+35|249.5|Cụm từ “Chính phủ” bằng cụm từ “Bộ trưởng Bộ Nông nghiệp và Môi
+35|268.9|trường” tại điểm đ khoản 3 Điều 15, khoản 1 Điêu 17;
+35|295.6|Cụm từ “Thủ tướng Chính phủ” bằng cụm từ “Bộ trưởng Bộ Nông nghiệp
+35|315.0|và Môi trường” tại điểm a khoản 3 Điều 15, các khoản 2, 3 và 4 Điêu 17;
+35|341.6|Cụm từ “Bộ Tài nguyên và Môi trường” bằng cụm từ “Cơ quan có chức
+35|358.2|năng quản lý đất đai thuộc Bộ Nông nghiệp và Môi trường” tại các điềm a, b và đ
+35|373.7|khoản 3 Điều 15, khoản 1 và 2 Điều 17;
+35|404.3|Cụm từ “Quyết định của Thủ tướng Chính phủ” bằng cụm từ “Nghị quyết
+35|424.1|của Hội đồng nhân dân” tại điểm e khoản 2 Điều 19;
+35|452.9|Cụm từ “quy hoạch đô thị” vào sau cụm từ “quy hoạch được lập theo pháp
+35|469.8|luật quy hoạch đô thị và nông thôn” tại điểm đ khoản 1 Điêu 22;
+35|496.1|Cụm từ “Quyết định kiểm đếm bắt buộc theo Mẫu số 01a; Quyết định
+35|513.0|cưỡng chế kiểm đếm bắt buộc theo Mẫu số 01b; Quyết định thu hồi đất theo
+35|528.5|Mẫu số 0Ic; Quyết định cưỡng chế thu hồi đất theo Mẫu số 01 đ tại Phụ lục ban
+35|546.5|hành kèm theo Nghị định này” bằng cụm từ “Quyết định kiểm đếm bắt buộc
+35|563.4|theo Mẫu số 45; Quyết định cưỡng chế kiểm đếm bắt buộc theo Mẫu số 46;
+35|580.0|Quyết định thu hồi đất theo Mẫu số 47; Quyết định cưỡng chế thu hồi đất theo
+35|596.9|Mẫu số 48 tại Phụ lục ban hành kèm theo Nghị định số 151/2025/NĐ-CP" tại
+35|614.2|khoản 2 Điều 28;
+35|643.3|Cụm từ “cấp huyện” bằng cụm từ “khu vực” tại điểm d khoản 4 Điều 29;
+35|672.8|Cụm từ “quy hoạch sử dụng đất cấp huyện hoặc quy hoạch chung hoặc quy
+35|689.8|hoạch phân khu được phê duyệt theo quy định của pháp luật về quy hoạch đô thị
+35|707.0|hoặc quy hoạch chỉ tiết xây dựng đô thị, quy hoạch xây dựng điểm dân cư nông
+35|724.3|thôn, quy hoạch xây dựng xã nông thôn mới” bằng cụm từ “quy hoạch sử dụng đất
+35|741.2|cấp xã hoặc quy hoạch chung hoặc quy hoạch phân khu được phê duyệt theo quy
+36|35.3|36 -
+36|79.2|định của pháp luật về quy hoạch đô thị và nông thôn” tại điểm c khoản I Điều 47;
+36|107.3|Cụm từ “kế hoạch sử dụng đất hằng năm cấp huyện” bằng cụm từ “kế hoạch
+36|125.3|sử dụng đất cấp xấ” tại tên và các khoản 1, 2 và 3 Điêu 24, khoản 3 Điều 70, điêm e
+36|143.6|khoản 2 Điều 109;
+36|171.7|Cụm từ “khoản 4 Điều 60 Nghị định này” bằng cụm từ “khoản 4 Mục Ì
+36|189.4|Phần VII Phụ lục I Nghị định số 151/2025/NĐ-CP” tại khoản 1 Điều 61;
+36|218.2|Cụm từ “khoản 2 Điều 68 Nghị định này” bằng cụm từ “khoản 7 Mục IV
+36|235.4|Phần VII Phụ lục I Nghị định số 151/2025/NĐ-CP” tại khoản 3 Điều 67, cụm
+36|253.1|từ “khoản 4 Điều 68 Nghị định này” bằng cụm từ “khoản 7 Mục IV Phần VII
+36|270.4|Phụ lục I Nghị định số 151/2025/NĐ-CP” tại khoản 4 Điều 67;
+36|299.5|Cụm từ “Điều 60 Nghị định này” bằng cụm từ “Mục I Phần VII Phụ lục I
+36|317.2|Nghị định số 151/2025/NĐ-CP” tại điểm b khoản 2 Điều 94;
+36|346.7|Cụm từ “khoản 3 và khoản 6 Điều 44 Nghị định này” bằng cụm từ “mục I
+36|364.3|phần III Phụ lục I ban hành kèm theo Nghị định số 151/2025/NĐ-CP” tại điểm a
+36|380.2|khoản 2 Điều 96; cụm từ “2, 4 và 6 Điều 44 Nghị định này” bằng cụm từ “mục Ï
+36|398.9|phần III Phụ lục I ban hành kèm theo Nghị định số 151/2025/NĐ-CP” tại điểm b
+36|416.5|khoản 2 Điều 96;
+36|446.0|Cụm từ “Điều 49 Nghị định này” bằng cụm từ “mục I phần TH Phụ lục I
+36|463.3|ban hành kèm theo Nghị định số 151/2025/NĐ-CP” tại điểm b khoản 2 Điều 96,
+36|480.6|khoản 3 Điều 98, điểm h khoản 1 Điều 112;
+36|509.0|Cụm từ “nhiều huyện” bằng cụm từ “nhiều xã” tại điểm a khoản 3 Điều 91;
+36|539.6|Cụm từ “Cơ quan có chức năng quản lý đất đai” bằng cụm từ “Cơ quan
+36|557.3|có chức năng quản lý đất đai các cấp” tại khoản 1 Điều 102;
+36|587.2|Mẫu số 01a; 01b; 01c; 01đ tại Phụ lục ban hành kèm theo Nghị định số
+36|604.8|102/2024/NĐ-CP bằng Mẫu số 45; 46; 47; 48 tại Phụ lục ban hành kèm theo
+36|622.1|Nghị định số 151/2025/NĐ-CP.
+36|651.6|b) Bồ sung một số cụm từ sau đây:
+36|681.8|Cụm từ “và nông thôn” vào sau cụm từ “quy hoạch đô thị” tại điểm b
+36|701.3|khoản 1 Điêu 19;
+36|728.3|Cụm từ “Chủ tịch” vào trước cụm từ “Ủy ban nhân đân cấp có thẩm
+36|748.1|quyên” tại khoản 11 Điêu 55, khoản 8 Điêu 112.
+37|78.8|e) Bãi bỏ một số điểm, khoản, cụm từ, mẫu như sau:
+37|109.8|Điêm b khoản 1 Điều 69;
+37|136.4|Cụm từ “trước khi Ủy ban nhân dân thành phố trực thuộc trung ương
+37|153.7|trình Thủ tướng Chính phủ phê duyệt.” tại điểm đ khoản 3 Điều 19;
+37|182.9|Cụm từ “, thị trần” tại điểm b khoản 1 Điều 5, khoản 2 Điều 9, khoản Ï
+37|193.7|Điều 10, điểm b khoản 1 Điều 79;
+37|229.3|Cụm từ “, Ủy ban nhân dân cấp huyện” tại tiêu đề khoản 2 Điều 8 và
+37|248.0|cụm từ “báo cáo Ủy ban nhân dân câp huyện” tại điểm a khoản 2 Điêu 8;
+37|273.2|Cụm từ “cấp huyện,” tại khoản 1 Điều 11, điểm a khoản 1 Điều 12;
+37|301.0|Cụm từ “; đại diện lãnh đạo Ủy ban nhân dân cắp xã nơi có đất thu hồi”
+37|319.7|tại khoản 1 Điêu 36;
+37|344.9|Cụm từ “Ban Chỉ huy quân sự huyện, quận, thị xã, thành phố thuộc tỉnh,
+37|362.2|thành phô thuộc thành phô trực thuộc trung ương, Bộ Chỉ huy Bộ đội Biên
+37|379.4|phòng cấp tỉnh, thành phô trực thuộc trung ương,” tại điểm a khoán 1 Điêu 79;
+37|404.6|Cụm từ “Công an huyện, quận, thị xã, thành phố thuộc tỉnh, thành phố
+37|420.8|thuộc thành phố trực thuộc trung ương,” tại điểm b khoản 1 Điều 79;
+37|448.6|Cụm từ “, công chức làm công tác địa chính cấp xã” tại khoản l Điều
+37|467.6|102, điêm a khoản 4 Điêu 103;
+37|492.5|Cụm từ “; đại diện lãnh đạo Ủy ban nhân dân cấp xã nơi có đất” tại điểm b
+37|511.9|khoản 7 Điều 108;
+37|534.6|Cụm từ “đến từng đơn vị hành chính cấp huyện” tại khoản 2 Điều 110;
+37|560.9|Các mẫu số 02a, 02b, 02c, 02d, 02đ, 03, 04a, 04b, 04c, 04d, 04đ, 04e,
+37|579.6|04g, 04h, 06, 07, 08, 11, 12, 13, 14 và 15 tại Phụ lục.
+37|604.4|5. Thay thế, bãi bỏ các từ, cụm từ, phụ lục tại Nghị định số 112/2024/NĐ-CP
+37|631.1|a) Thay thế các từ, cụm từ như sau:
+37|657.0|Cụm từ “quy hoạch sử dụng đất cấp huyện” bằng cụm từ “quy hoạch sử
+37|676.4|dụng đất cập xã” tại điểm a khoản 1 Điều 5;
+37|703.1|Từ “xã” băng cụm từ “câp xã” tại điểm d khoản 2 Điêu 15;
+37|726.5|Cụm từ “cấp huyện” bằng cụm từ “cấp xã” tại điểm e khoản 4 Điều 20.
+38|32.0|38. ị
+38|77.8|b) Bãi bỏ một số cụm từ, phụ lục như sau:
+38|104.0|Cụm từ “thanh tra” tại điểm e khoản 4 Điều 20;
+38|130.0|Cụm từ “thị trấn” tại Phụ lục IV, V, VI;
+38|158.8|Phụ lục L, II, IH, VI, VIH, 1X, X, XI, XI, XII.
+38|183.6|6. Thay thế, bổ sung, bãi bỏ các điểm, khoán, cụm từ tại Nghị định số
+38|204.5|151/2025/NĐ-CP
+38|231.5|a) Thay thế các cụm từ sau đây:
+38|261.4|Cụm từ “Điều 53 Nghị định số 102/2024/NĐ-CP ngày 30 tháng 7
+38|279.4|năm 2024 của Chính phủ quy định chỉ tiết thi hành một số điều của Luật Đất
+38|297.0|đai (sau đây gọi là Nghị định số 102/2024/NĐ-CP);” bằng cụm từ “Mục V Phần III
+38|315.0|Phụ lục I Nghị định số 151/2025/NĐ-CP” tại điểm d khoản 4 Điều 5;
+38|341.3|Cụm từ “điểm b khoản 4 Điều 99 Nghị định số 102/2024/NĐ-CP” bằng
+38|362.5|cụm từ “Mục V Phần VII Phụ lục I Nghị định số 151/2025/NĐ-CP” tại điểm g
+38|380.5|khoản 4 Điều 5 và điểm ¡ khoán 2 Điều 17;
+38|410.4|Cụm từ “điểm c khoản 3 Điều 100 Nghị định số 102/2024/NĐ-CP” bằng
+38|428.4|cụm từ “Mục VI Phần VII Phụ lục I Nghị định số 151/2025/NĐ-CP” tại điểm h
+38|446.4|khoản 4 Điều 5;
+38|476.3|Cụm từ “khoản 4 và khoản 5 Điều 60 Nghị định số 102/2024/NĐ-CP”
+38|494.3|bằng cụm từ “Mục I Phần VII Phụ lục I Nghị định số 151/2025/NĐ-CP” tại
+38|512.3|điểm c khoản 4 Điều 9;
+38|541.8|Cụm từ “khoản 4 Điều 68 Nghị định số 102/2024/NĐ-CP” bằng cụm từ
+38|560.2|“Mục IV Phần VII Phụ lục I Nghị định số 151/2025/NĐ-CP” tại điểm e khoản 4
+38|578.2|Điều 9 và điểm g khoản 2 Điều 14;
+38|608.0|Cụm từ “khoản 3 Điều 73 Nghị định số 102/2024/NĐ-CP” bằng cụm từ
+38|626.0|“Mục VI Phần HI Phụ lục I Nghị định số 151/2025/NĐ-CP” tại điểm k khoản
+38|644.4|4 Điều 9;
+38|674.3|Cụm từ “khoản 3 và khoản 4 Điều 21 Nghị định số 101/2024/NĐ-CP”
+38|692.3|bằng cụm từ “Mục I nội dung A Phần V Phụ lục I ban hành kèm theo Nghị định
+38|710.3|này” tại khoản 1 Điều 18;
+38|740.2|Cụm từ “Trình Ủy ban nhân đân cấp tỉnh quyết định bảng giá đất bằng
+39|81.0|cụm từ “Trình Ủy ban nhân dân cấp tỉnh để trình Hội đồng nhân dân cấp tỉnh
+39|99.0|quyết định bảng giá đất” tại điểm b khoản 12 Mục ï Phần IV Phụ lục I;
+39|129.2|Cụm từ “Ủy ban nhân dân cấp tỉnh quyết định bảng giá đất” bằng cụm
+39|147.2|từ “Hội đồng nhân dân cấp tỉnh quyết định bảng giá đất” tại điểm b khoản 1
+39|165.2|Điều 16, khoản 13 Mục I Phần IV Phụ lục ï;
+39|195.5|Cụm từ “công khai trên Cổng thông tin điện tử toàn bộ kết quả định giá
+39|211.7|đất cụ thể tại địa phương” bằng cụm từ “công khai báo cáo thuyết minh phương
+39|227.9|án giá đất, quyết định giá đất trên Công thông tin điện tử” tại khoản 11 Mục II
+39|243.7|Phân IV Phụ lục I;
+39|272.2|Cụm từ “Sau khi nhận được thông báo của cơ quan thuế về việc hoàn thành
+39|288.0|nghĩa vụ tài chính” bằng cụm từ “Khi có thông tin từ cơ sở dữ liệu được liên thông
+39|304.2|hoặc chứng từ hoặc giấy tờ chứng minh đã hoàn thành nghĩa vụ tài chính” tại
+39|320.4|khoản 2, khoản 3 Mục V, điểm d khoản 3 Mục VI, điểm b khoản 3 Mục XII, điểm
+39|336.2|b khoản 4 và điểm c khoản 5 Mục XIH nội dung C Phần V Phụ lục I;
+39|364.7|Cụm từ “Chủ tịch Ủy ban nhân dân cấp tỉnh” bằng cụm từ “Chủ tịch Ủy
+39|380.9|ban nhân dân cấp có thâm quyền”, cụm từ “cơ quan có chức năng quản NI đất
+39|397.1|đai cấp tỉnh” bằng cụm từ “cơ quan có chức năng quản lý đất đai cùng cấp” tại
+39|416.2|Mục I Phân VII Phụ lục I;
+39|441.4|Cụm từ “Quyết định” bằng cụm từ “Quyết định/Nghị quyết” tại Mẫu số 28
+39|460.4|Phụ lục II;
+39|484.6|Cụm từ “Quyết định số ... ngày ... tháng ... năm ... của UBND...”
+39|497.2|bằng cụm từ “Nghị quyết số . . ngày ... thắng... năm ... của HĐND...” tại
+39|513.0|Mẫu số 37, 38, 39, 40 Phụ lục H:
+39|545.8|Cụm từ “Ghi rõ tên Ủy ban nhân dân cấp tỉnh nơi có đất” bằng cụm từ
+39|561.6|“Ghi rõ tên cấp tỉnh/cấp xã nơi có đất” tại ghi chú 2 Mẫu số 49 Phụ lục II
+39|585.0|b) Bổ sung các cụm từ sau đây:
+39|609.1|Bỗ sung điểm 8a vào sau điểm 8 tại Mẫu số 49 Phụ lục II như sau:
+39|627.5|“8a. Hình thức giao đất/cho thuê đất sau khi nhận chuyên nhượng, thuê quyền
+39|645.5|sử dụng đất, nhận góp vốn bằng quyền sử dụng đất :............................... ;
+39|649.4|”»
+39|670.3|Cụm từ “; Hình thức sử dụng đất:
+39|673.2|vào sau cụm từ: “Thời gian
+39|688.0|sử đụng đất:.................
+39|688.7|tại khoản 8 Mẫu số 01 Phụ lục II;
+39|711.4|Cụm từ “; Hình thức sử dụng đất: ” vào sau cụm từ: “Thời hạn
+39|724.0|sử dụng khu vực biển: "—— ” tại khoản 7 Mẫu số 05 Phụ lục HH;
+40|81.0|c) Bãi bỏ khoản 3 Điều 5, khoản 2 Điều 8, điểm o khoản 4 Điều 9, điểm a
+40|97.9|khoản 6 Mục III Phần IV Phụ lục I; Mẫu số 11 Phụ lục II.
+40|125.3|Điều 8. Điều khoản chuyển tiếp
+40|151.6|1. Đối với trường hợp bồi thường, hỗ trợ, tái định cư đã được triển khai
+40|168.1|nhưng chưa có quyết định phê duyệt phương án bồi thường, hỗ trợ, tái định cư -
+40|184.0|của cơ quan nhà nước có thẳm quyên trước ngày Nghị định này có hiệu lực thi
+40|200.2|hành thì tiếp tục thực hiện việc bồi thường, hỗ trợ, tái định cư theo quy định
+40|219.2|của Nghị định này.
+40|242.6|2. Các trường hợp đã triển khai thực hiện xác định giá đất cụ thể trước
+40|259.2|ngày Nghị định này có hiệu lực thi hành nhưng chưa ban hành quyết định giá
+40|274.7|đất cụ thể thì Chủ tịch Ủy ban nhân dân câp có thâm quyền quyết định việc tiếp
+40|291.2|tục thực hiện và ban hành quyết định giá đất cụ thể theo quy định của pháp luật
+40|310.0|trước ngày Nghị định này có hiệu lực thi hành hoặc áp dụng quy định tại Nghị
+40|326.2|định này.
+40|349.6|3. Trường hợp đã được cấp có thâm quyền giao đất, cho thuê đất trước ngày
+40|368.3|Nghị định này, có hiệu lực thi hành nhưng chưa được giao rừng, cho thuê rừng
+40|382.0|thì thực hiện giao rừng, cho thuê rừng theo quy định của pháp luật về lâm nghiệp
+40|400.7|và các quy định.liên quan tại Nghị định này.
+40|426.2|Trường hợp đã giao rừng, cho thuê rừng trước ngày Nghị định này có hiệu
+40|441.7|lực thi hành mà chưa có quyết định giao đất, cho thuê đất thì trình tự, thủ tục
+40|457.9|giao đất, cho thuê đất thực hiện theo quy định tại Nghị định này.
+40|487.1|4. Các dự án phải chuyển mục đích sử dụng đất trồng lúa, đất rùng đặc
+40|503.3|dụng, đất rừng phòng hộ, đất rừng sản xuất đã được Hội đồng nhân dân cấp
+40|519.5|tỉnh thông qua trước ngày Nghị định này có hiệu lực thị hành thì tiếp tục thực
+40|535.7|hiện việc giao đất, cho thuê đất, cho phép chuyển mục đích sử dụng đất theo
+40|554.8|quy định.
+40|577.8|5. Các biểu mẫu quy định trong Nghị định này và Nghị định số
+40|594.0|151/2025/NĐ-CP thay thể các biểu mẫu quy định trong các nghị định quy định
+40|610.2|chỉ tiết thi hành Luật Đất đai. Trường hợp các biểu mẫu quy định trong các nghị
+40|626.4|định quy định chỉ tiết thi hành Luật Đất đai không sửa đổi, bổ sung, thay thế, bãi
+40|642.6|bỏ tại Nghị định này và Nghị định số 151/2025/NĐ-CP thì tiếp tục thực hiện.
+40|669.2|6. Trường hợp các nội dung, trình tự, thú tục tại Nghị định số 151/2025/NĐ-CP
+40|687.6|có sự khác biệt so với Nghị định này thì thực hiện theo quy định tại Nghị định này.
+40|711.4|Điều 9. Hiệu lực thi hành
+40|740.2|1. Nghị định này có hiệu lực thi hành từ ngày 15 tháng 8 năm 2025.
+41|78.1|2. Các quy định sau đây hết hiệu lực kể từ ngày Nghị định này có hiệu lực
+41|96.5|thi hành:
+41|122.4|a) Nghị định số 36/2019/NĐ-CP ngày 19 tháng 12 năm 2019 của Chính
+41|141.1|phủ quy định về khung giá đât;
+41|166.7|b) Nghị định số 26/2021/NĐ-CP ngày 25 tháng 3 năm 2021 của Chính
+41|182.9|phủ về việc quy định chỉ tiết một số điều của Nghị quyết số 132/2020/QH14
+41|199.1|ngày 17 tháng L1 năm 2020 của Quốc hội thí điểm một số chính sách để tháo
+41|214.9|gỡ vướng mắc, tồn đọng trong quản lý, sử dụng đất quốc phòng, an ninh kết
+41|231.1|hợp với hoạt động lao động sản xuất, xây dựng kinh tế.
+41|259.2|Điều 10. Trách nhiệm thi hành
+41|290.5|Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc
+41|303.8|Chính phủ, Chủ tịch Ủy ban nhân dân các cấp, tổ chức và cá nhân có liên quan
+41|322.6|chịu trách nhiệm thi hành Nghị định này./.
+41|364.3|Nơi nhận: TM. CHÍNH PHỦ
+41|377.3|Ban Bí thư Trung ương Đảng; L THỦ TƯỚNG
+41|391.7|Thủ tướng, các Phó Thủ tướng Chính phủ; >ề- } R
+41|405.4|Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ;
+41|430.9|Văn phòng Trung ương và các Ban của Đảng;
+41|441.4|Văn phòng Tổng Bí thư;
+41|456.1|Văn phòng Chủ tịch nước;
+41|466.6|Hội đồng Dân tộc và các Ủy ban của Quốc hội;
+41|479.2|Văn phòng Quốc hội;
+41|492.1|Tòa án nhân dân tối cao;
+41|504.7|Viện kiểm sát nhân dân tối cao;
+41|517.7|Kiểm toán nhà nước;
+41|529.9|Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;
+41|542.5|Cơ quan trung ương của các tổ chức chính trị - xã hội;
+41|555.5|VPCP: BTCN, các PCN, Trợ lý TTg, TGĐ Cổng TTĐT,
+41|569.9|các Vụ, Cục, đơn vị trực thuộc, Công báo;
+41|582.5|Lưu: VT, NN (2). 70

@@ -1,0 +1,1876 @@
+1|58.7|CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|73.7|Độc lập - Tự do - Hạnh phúc
+1|124.7|THÔNG TƯ
+1|146.8|Quy định về thống kê, kiểm kê đất đai
+1|162.9|và lập bản đồ hiện trạng sử dụng đất
+1|209.6|Thông tư số 08/2024/TT-BTNMT ngày 31 tháng 7 năm 2024 của Bộ
+1|226.6|trưởng Bộ Tài nguyên và Môi trường quy định về thống kê, kiểm kê đất đai và
+1|243.7|lập bản đồ hiện trạng sử dụng đất, có hiệu lực từ ngày 01 tháng 8 năm 2024,
+1|260.7|được sửa đổi, bổ sung bởi:
+1|283.6|Thông tư số 23/2025/TT-BNNMT ngày 20 tháng 6 năm 2025 của Bộ
+1|300.7|trưởng Bộ Nông nghiệp và Môi trường quy định phân cấp, phân định thẩm
+1|317.6|quyền quản lý nhà nước trong lĩnh vực đất đai, có hiệu lực kể từ ngày 01 tháng 7
+1|334.6|năm 2025.
+1|357.7|Căn cứ Luật Đất đai ngày 18 tháng 01 năm 2024;
+1|380.6|Căn cứ Luật sửa đổi, bổ sung một số điều của Luật Đất đai số
+1|397.6|31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật Kinh doanh bất động sản số
+1|414.7|29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15 ngày 29 tháng 6
+1|431.7|năm 2024;
+1|454.7|Căn cứ Nghị định số 102/2024/NĐ-CP ngày 30 tháng 7 năm 2024 của
+1|471.7|Chính phủ quy định chi tiết thi hành một số điều của Luật Đất đai;
+1|494.6|Căn cứ Nghị định số 68/2022/NĐ-CP ngày 22 tháng 9 năm 2022 của
+1|511.7|Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ
+1|528.7|Tài nguyên và Môi trường;
+1|551.7|Theo đề nghị của Cục trưởng Cục Đăng ký và Dữ liệu thông tin đất đai,
+1|574.7|Bộ trưởng Bộ Tài nguyên và Môi trường ban hành Thông tư quy định về
+1|590.6|thống kê, kiểm kê đất đai và lập bản đồ hiện trạng sử dụng đất.1
+1|632.1|1 Thông tư số 23/2025/TT-BNNMT quy định phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực
+1|644.4|đất đai có căn cứ ban hành như sau:
+1|655.9|“Căn cứ Luật Tổ chức Chính phủ năm 2025;
+1|667.3|Căn cứ Luật Tổ chức Chính quyền địa phương năm 2025;
+1|678.8|Căn cứ Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc hội quy định về xử lý một số vấn đề
+1|690.3|liên quan đến sắp xếp tổ chức bộ máy nhà nước;
+1|701.9|Căn cứ Nghị quyết số 202/2025/QH15 ngày 12 tháng 6 năm 2025 của Quốc hội về việc sắp xếp đơn vị hành
+1|713.4|chính cấp tỉnh;
+1|724.9|Căn cứ Nghị định số 35/2025/NĐ-CP ngày 25 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ,
+1|736.3|quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Môi trường;
+1|747.8|Căn cứ Nghị định số 151/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của Chính phủ quy định về phân định thẩm
+1|759.3|quyền của chính quyền địa phương 02 cấp, phân quyền, phân cấp trong lĩnh vực đất đai;
+2|60.0|Chương I
+2|78.1|QUY ĐỊNH CHUNG
+2|101.1|Điều 1. Phạm vi điều chỉnh
+2|122.9|Thông tư này quy định về thống kê, kiểm kê đất đai và lập bản đồ hiện
+2|139.7|trạng sử dụng đất tại khoản 8 Điều 59 Luật Đất đai.
+2|161.6|Điều 2. Đối tượng áp dụng
+2|183.4|1. Cơ quan quản lý nhà nước về đất đai, cơ quan có chức năng quản lý đất
+2|200.2|đai ở địa phương; Văn phòng đăng ký đất đai, Chi nhánh Văn phòng đăng ký đất
+2|215.9|đai; công chức làm công tác địa chính ở xã, phường, đặc khu2.
+2|238.7|2. Bộ Quốc phòng, Bộ Công an.
+2|260.6|3. Người sử dụng đất, người được giao quản lý đất.
+2|282.4|4. Các cơ quan, tổ chức, cá nhân khác có liên quan đến việc thực hiện
+2|299.2|thống kê, kiểm kê đất đai và lập bản đồ hiện trạng sử dụng đất.
+2|321.0|Điều 3. Phạm vi thống kê, kiểm kê đất đai
+2|342.8|1. Phạm vi thống kê, kiểm kê đất đai thực hiện theo quy định tại khoản 1
+2|359.6|Điều 57 Luật Đất đai và được xác định như sau:
+2|381.4|a) Địa giới đơn vị hành chính các cấp xác định theo hồ sơ địa giới đơn vị
+2|398.2|hành chính mới nhất được cấp có thẩm quyền phê duyệt;
+2|420.0|b) Trường hợp chưa thống nhất về đường địa giới đơn vị hành chính xã,
+2|435.7|phường, đặc khu3 (sau đây gọi là cấp xã) giữa hồ sơ địa giới đơn vị hành chính
+2|453.6|với hiện trạng đang quản lý thì các đơn vị hành chính cấp xã có liên quan cùng
+2|470.4|xác định phạm vi chưa thống nhất, cùng thực hiện thống kê, kiểm kê đất đai khu
+2|487.2|vực chưa thống nhất theo các chỉ tiêu quy định tại Điều 4 Thông tư này.
+2|509.0|Trường hợp khu vực chưa được xác định trong hồ sơ địa giới đơn vị hành
+2|525.8|chính thì đơn vị hành chính thực tế đang quản lý khu vực đó thực hiện thống kê,
+2|542.6|kiểm kê đất đai;
+2|564.5|c) Trường hợp đơn vị hành chính tiếp giáp biển thì phạm vi thống kê,
+2|581.3|kiểm kê đất đai thực hiện đến đường mép nước biển thấp nhất trung bình nhiều
+2|598.1|năm; trường hợp đường mép nước biển thấp nhất trung bình nhiều năm do Bộ
+2|613.8|Nông nghiệp và Môi trường4 công bố nhưng hiện trạng không phù hợp với thực
+2|631.7|tế đang quản lý, sử dụng đất thì thống kê, kiểm kê đất đai theo hiện trạng.
+2|667.3|Theo đề nghị của Cục trưởng Cục Quản lý đất đai;
+2|678.8|Bộ trưởng Bộ Nông nghiệp và Môi trường ban hành Thông tư quy định phân cấp, phân định thẩm quyền quản lý
+2|690.3|nhà nước trong lĩnh vực đất đai.”.
+2|701.1|2 Cụm từ “xã, phường, thị trấn” bằng cụm từ “xã, phường, đặc khu” theo quy định tại điểm a khoản 2 Điều 10 của
+2|713.4|Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+2|724.1|3 Cụm từ “Tên xã, phường, thị trấn” bằng cụm từ “Tên xã, phường, đặc khu” theo quy định tại điểm a khoản 2 Điều 10
+2|736.3|của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+2|747.1|4 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định
+2|759.3|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+3|59.3|Đối với khu vực biển theo quy định tại khoản 4 Điều 190 Luật Đất đai mà
+3|76.4|chưa có quyết định giao đất, cho thuê đất đồng thời giao khu vực biển để lấn
+3|93.3|biển theo quy định tại khoản 7 Điều 72 Nghị định số 102/2024/NĐ-CP ngày 30
+3|110.3|tháng 7 năm 2024 của Chính phủ quy định chi tiết thi hành một số điều của Luật
+3|127.4|Đất đai (sau đây gọi là Nghị định số 102/2024/NĐ-CP) thì thực hiện thống kê,
+3|144.4|kiểm kê đất đai khu vực này vào loại đất có mặt nước chưa sử dụng.
+3|167.3|2. Phạm vi kiểm kê đất đai chuyên đề được thực hiện theo quy định tại
+3|184.4|khoản 3 Điều 57 Luật Đất đai.
+3|207.4|Điều 4. Chỉ tiêu thống kê, kiểm kê đất đai
+3|230.3|1. Chỉ tiêu thống kê, kiểm kê đất đai là diện tích của từng loại đất, đối
+3|247.4|tượng sử dụng đất và đối tượng được giao quản lý đất được xác định như sau:
+3|270.3|a) Đối với thống kê đất đai thì diện tích của từng loại đất, đối tượng sử
+3|287.4|dụng đất và đối tượng được giao quản lý đất được xác định trên cơ sở số liệu
+3|304.4|thống kê đất đai năm liền trước hoặc kỳ kiểm kê đất đai liền trước được rà soát
+3|321.3|lại các trường hợp có biến động đã được cập nhật, chỉnh lý trong năm thống kê
+3|338.4|đất đai theo hồ sơ địa chính;
+3|361.4|b) Đối với kiểm kê đất đai thì diện tích của từng loại đất, đối tượng sử dụng
+3|378.3|đất và đối tượng được giao quản lý đất được xác định trên cơ sở hồ sơ địa chính
+3|395.4|và rà soát thực tế hiện trạng đang quản lý, sử dụng đất trong kỳ kiểm kê đất đai.
+3|418.4|2. Loại đất khi thống kê, kiểm kê đất đai thực hiện theo quy định tại Điều
+3|435.5|9 Luật Đất đai, các điều 4, 5 và 6 Nghị định số 102/2024/NĐ-CP.
+3|458.4|Việc xác định loại đất quy định tại khoản này được thực hiện theo quy
+3|475.4|định tại Điều 10 Luật Đất đai và Điều 7 Nghị định số 102/2024/NĐ-CP. Trường
+3|492.3|hợp đất được sử dụng đất kết hợp đa mục đích theo quy định tại Điều 218 Luật
+3|509.4|Đất đai thì thống kê, kiểm kê đất đai theo loại đất chính.
+3|532.4|3. Đối tượng sử dụng đất khi thực hiện thống kê, kiểm kê đất đai là người
+3|549.5|sử dụng đất quy định tại Điều 4 Luật Đất đai.
+3|572.4|4. Đối tượng được giao quản lý đất khi thực hiện thống kê, kiểm kê đất
+3|589.4|đai là người chịu trách nhiệm trước Nhà nước đối với đất được giao quản lý quy
+3|606.5|định tại Điều 7 Luật Đất đai.
+3|629.4|5. Khi thực hiện thống kê, kiểm kê đất đai thì diện tích được tổng hợp
+3|646.5|theo quy định sau:
+3|669.4|a) Diện tích các loại đất để tổng hợp vào biểu thống kê, kiểm kê đất đai
+3|686.4|quy định tại điểm a khoản 1 Điều 5 Thông tư này ở cấp xã được tổng hợp tự
+3|703.5|động từ bản đồ kiểm kê đất đai lập theo quy định tại Điều 20 Thông tư này;
+3|726.4|b) Diện tích các loại đất để tổng hợp vào các biểu thống kê, kiểm kê đất
+4|58.2|đai5 ở tỉnh, thành phố trực thuộc trung ương (sau đây gọi là cấp tỉnh) được tổng
+4|76.4|hợp từ các biểu thống kê, kiểm kê đất đai cấp dưới trực tiếp;
+4|99.3|c) Diện tích các loại đất để tổng hợp vào các biểu thống kê, kiểm kê đất
+4|116.3|đai cả nước được tổng hợp từ các biểu thống kê, kiểm kê đất đai cấp tỉnh;
+4|139.4|d) Tổng diện tích của đơn vị hành chính xác định theo quy định tại điểm a
+4|156.3|và điểm c khoản 1 Điều 3 Thông tư này được tổng hợp vào biểu quy định tại
+4|173.3|điểm a khoản 1 Điều 5 Thông tư này.
+4|196.4|Đối với các trường hợp quy định tại điểm b khoản 1 Điều 3 Thông tư này
+4|213.3|thì được tổng hợp riêng phần diện tích khu vực này vào biểu quy định tại điểm a
+4|230.3|khoản 1 Điều 5 Thông tư này mà không tính vào tổng diện tích theo phạm vi địa
+4|247.4|giới đơn vị hành chính, diện tích khu vực này được tổng hợp vào tổng diện tích
+4|264.4|của đơn vị hành chính cấp trên.
+4|287.4|6. Số liệu thống kê, kiểm kê đất đai của các cấp và cả nước thực hiện và báo
+4|303.3|cáo trên phần mềm thống kê, kiểm kê đất đai của Bộ Nông nghiệp và Môi trường6.
+4|327.3|7. Mã ký hiệu loại đất, đối tượng sử dụng đất và đối tượng được giao quản
+4|344.4|lý đất quy định như sau:
+4|367.4|a) Mã ký hiệu loại đất thực hiện theo quy định tại mục A Phụ lục II ban
+4|384.4|hành kèm theo Thông tư này;
+4|407.4|b) Mã ký hiệu đối tượng sử dụng đất thực hiện theo quy định tại mục B
+4|424.4|Phụ lục II ban hành kèm theo Thông tư này;
+4|447.3|c) Mã ký hiệu đối tượng được giao quản lý đất thực hiện theo quy định tại
+4|464.4|mục C Phụ lục II ban hành kèm theo Thông tư này.
+4|487.4|8. Hệ thống các biểu thống kê, kiểm kê đất đai theo quy định tại Điều 5
+4|504.5|Thông tư này.
+4|527.4|Điều 5. Hệ thống các biểu thống kê, kiểm kê đất đai
+4|550.4|1. Hệ thống biểu thống kê, kiểm kê đất đai bao gồm:
+4|573.3|a) Biểu 01/TKKK (Thống kê, kiểm kê diện tích đất đai): để tổng hợp
+4|590.4|chung về diện tích các loại đất theo đối tượng sử dụng đất và theo đối tượng
+4|607.5|được giao quản lý đất;
+4|630.4|b) Biểu 02/TKKK (Thống kê, kiểm kê đối tượng sử dụng đất và đối tượng
+4|647.4|được giao quản lý đất): để tổng hợp chi tiết số lượng người sử dụng đất, người
+4|664.5|được giao quản lý đất theo từng loại đất;
+4|712.6|5 Cụm từ “ở quận, huyện, thị xã, thành phố trực thuộc tỉnh, thành phố thuộc thành phố trực thuộc trung ương
+4|724.9|(sau đây gọi là cấp huyện);” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-
+4|736.3|BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+4|747.1|6 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định
+4|759.3|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+5|59.3|c) Biểu 03/TKKK (Thống kê, kiểm kê diện tích đất đai theo đơn vị hành
+5|76.4|chính): để tổng hợp số liệu diện tích các loại đất theo từng đơn vị hành chính cấp
+5|93.4|dưới trực tiếp của cấp thực hiện thống kê, kiểm kê đất đai;
+5|116.3|d) Biểu 04/TKKK (Cơ cấu, diện tích theo loại đất, đối tượng sử dụng đất
+5|133.4|và đối tượng được giao quản lý đất): để tính toán chi tiết cơ cấu về diện tích các
+5|150.4|loại đất theo đối tượng sử dụng đất và đối tượng được giao quản lý đất;
+5|173.3|đ) Biểu 05/TKKK (Chu chuyển diện tích của các loại đất): để xác định
+5|190.4|việc tăng hoặc giảm diện tích các loại đất trong năm thống kê đất đai, trong kỳ
+5|207.4|kiểm kê đất đai;
+5|230.3|e) Biểu 06/TKKKQPAN (Thống kê, kiểm kê đất quốc phòng, đất an
+5|247.4|ninh): áp dụng trong thống kê, kiểm kê đất quốc phòng, đất an ninh do Bộ Quốc
+5|264.3|phòng, Bộ Công an thực hiện để tổng hợp diện tích đất quốc phòng, đất an ninh
+5|281.4|trên địa bàn cấp tỉnh.
+5|304.4|2. Nội dung, hình thức các biểu thống kê, kiểm kê đất đai thực hiện theo
+5|321.4|quy định tại Phụ lục I ban hành kèm theo Thông tư này.
+5|345.1|Chương II
+5|366.1|THỐNG KÊ, KIỂM KÊ ĐẤT ĐAI CÁC CẤP VÀ CẢ NƯỚC
+5|387.1|Mục 1
+5|408.1|THỐNG KÊ ĐẤT ĐAI
+5|428.3|Điều 6. Thống kê đất đai cấp xã
+5|450.3|1. Công tác chuẩn bị:
+5|471.3|a)7 Thu thập các hồ sơ, tài liệu, bản đồ, số liệu liên quan đến biến động
+5|489.3|đất đai trong năm thống kê trên địa bàn cấp xã, hồ sơ địa giới đơn vị hành chính
+5|506.4|cấp xã; số liệu kiểm kê đất đai của kỳ trước hoặc số liệu thống kê đất đai được
+5|523.4|thực hiện trong năm trước của cấp xã và các tài liệu khác có liên quan; tiếp nhận
+5|540.3|Danh sách các trường hợp biến động trong năm thống kê đất đai và kỳ kiểm kê
+5|557.4|đất đai tại Phụ lục IV ban hành kèm theo Thông tư này do Văn phòng đăng ký
+5|574.3|đất đai chuyển đến;
+5|596.4|b) Xác định phạm vi thống kê đất đai ở cấp xã theo quy định tại Điều 3
+5|613.3|Thông tư này;
+5|635.3|c) Phân loại, đánh giá và lựa chọn các hồ sơ, tài liệu, bản đồ, số liệu thu thập.
+5|656.3|2.8 Rà soát, tổng hợp, cập nhật, chỉnh lý các biến động đất đai trong năm
+5|674.3|thống kê:
+5|724.1|7 Điểm này được sửa đổi, bổ sung theo quy định tại điểm a khoản 1 Điều 3 của Thông tư số 23/2025/TT-
+5|736.3|BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+5|747.1|8 Điểm này được sửa đổi, bổ sung theo quy định tại điểm b khoản 1 Điều 3 của Thông tư số 23/2025/TT-
+5|759.3|BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+6|58.0|a)9 Các trường hợp thay đổi về loại đất, đối tượng sử dụng đất, đối tượng
+6|76.0|được giao quản lý đất tại Danh sách các trường hợp biến động trong năm thống
+6|92.8|kê đất đai do Văn phòng đăng ký đất đai chuyển đến; cập nhật thông tin trước và
+6|109.6|sau biến động của khoanh đất vào Danh sách các trường hợp biến động trong
+6|126.4|năm thống kê đất đai và kỳ kiểm kê đất đai tại Phụ lục IV ban hành kèm theo
+6|143.2|Thông tư này;
+6|164.9|Rà soát, tổng hợp các biến động đất đai trong năm thống kê đối với các
+6|181.7|trường hợp có biến động về loại đất, đối tượng sử dụng đất, đối tượng được giao
+6|198.5|quản lý đất đã thực hiện thủ tục về giao đất, cho thuê đất, chuyển mục đích sử dụng
+6|215.3|đất, thu hồi đất trong năm thống kê đất đai đối với cá nhân và cộng đồng dân cư
+6|232.1|vào Danh sách các trường hợp biến động trong năm thống kê đất đai và kỳ kiểm kê
+6|248.9|đất đai tại Phụ lục IV ban hành kèm theo Thông tư này, trừ các đơn vị hành chính
+6|265.8|cấp xã đã có cơ sở dữ liệu đất đai đang được quản lý, vận hành đồng bộ ở các cấp.
+6|287.6|b) Khoanh vẽ nội nghiệp vào bản đồ kiểm kê đất đai và biên tập tổng hợp
+6|304.4|các thửa đất thành các khoanh đất theo quy định tại Điều 20 Thông tư này;
+6|326.2|c) Tính toán diện tích trong năm thống kê đất đai theo từng khoanh đất,
+6|343.0|cập nhật các khoanh đất có thay đổi lên bản đồ kiểm kê đất đai.
+6|364.8|3. Xử lý, tổng hợp số liệu thống kê đất đai của cấp xã và lập các biểu theo quy
+6|381.6|định tại các điểm a, b, d và đ khoản 1 Điều 5 Thông tư này và lập Danh sách các
+6|398.4|khoanh đất thống kê, kiểm kê đất đai tại Phụ lục III ban hành kèm theo Thông tư này.
+6|420.2|4. Phân tích, đánh giá hiện trạng sử dụng đất, nguyên nhân biến động đất
+6|437.0|đai trong năm thống kê đất đai so với số liệu thống kê đất đai của năm liền trước
+6|453.8|và kiểm kê đất đai của kỳ liền trước, đề xuất các giải pháp tăng cường quản lý,
+6|470.6|nâng cao hiệu quả sử dụng đất trên địa bàn cấp xã.
+6|492.5|5. Xây dựng báo cáo kết quả thống kê đất đai cấp xã với nội dung chính:
+6|514.2|a) Khái quát về điều kiện tự nhiên, kinh tế - xã hội; tình hình tổ chức thực
+6|531.0|hiện, nguồn số liệu, tài liệu sử dụng để tổng hợp thống kê đất đai tại cấp xã và
+6|547.8|đánh giá độ tin cậy của tài liệu, số liệu thu thập;
+6|569.6|b) Đánh giá hiện trạng sử dụng đất; phân tích biến động đất đai trong năm
+6|586.4|thống kê đất đai;
+6|608.3|c) Đánh giá cụ thể đối với trường hợp thay đổi về địa giới đơn vị hành
+6|625.1|chính, việc chưa thống nhất về địa giới đơn vị hành chính (nếu có);
+6|646.8|d) Đề xuất, kiến nghị.
+6|668.7|6. Hoàn thiện, phê duyệt kết quả thống kê đất đai cấp xã.
+6|690.5|7. In sao và giao nộp kết quả thống kê đất đai theo quy định tại khoản 1 và
+6|707.3|điểm a khoản 4 Điều 22 Thông tư này.
+6|747.1|9 Điểm này được sửa đổi, bổ sung theo quy định tại điểm b khoản 1 Điều 3 của Thông tư số 23/2025/TT-
+6|759.3|BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+7|58.0|Điều 7. 10 (được bãi bỏ)
+7|80.9|Điều 8. Thống kê đất đai cấp tỉnh
+7|102.8|1. Công tác chuẩn bị:
+7|124.6|a) Xây dựng văn bản chỉ đạo và kế hoạch thực hiện thống kê đất đai trên
+7|141.4|địa bàn cấp tỉnh;
+7|163.1|b) Thu thập các hồ sơ, tài liệu, số liệu liên quan đến biến động đất đai
+7|179.9|trong năm thống kê trên địa bàn cấp tỉnh, hồ sơ quy hoạch, kế hoạch sử dụng đất
+7|196.7|của cấp tỉnh, hồ sơ địa giới đơn vị hành chính cấp tỉnh; số liệu kiểm kê đất đai
+7|213.5|của kỳ trước hoặc số liệu thống kê đất đai được thực hiện trong năm trước của
+7|230.3|cấp tỉnh và các tài liệu khác có liên quan;
+7|252.2|c) Xác định phạm vi thống kê đất đai ở cấp tỉnh theo quy định tại Điều 3
+7|269.0|Thông tư này;
+7|290.8|d) Phân loại, đánh giá và lựa chọn các hồ sơ, tài liệu, số liệu thu thập.
+7|312.6|2. Rà soát, tổng hợp các biến động đất đai trong năm thống kê đối với các
+7|329.4|trường hợp có biến động về loại đất, đối tượng sử dụng đất, đối tượng được giao
+7|346.2|quản lý đất đã thực hiện thủ tục về giao đất, cho thuê đất, chuyển mục đích sử
+7|363.0|dụng đất, thu hồi đất trong năm thống kê đất đai đối với tổ chức trong nước; tổ
+7|379.8|chức tôn giáo, tổ chức tôn giáo trực thuộc; người gốc Việt Nam định cư ở nước
+7|396.6|ngoài, tổ chức kinh tế có vốn đầu tư nước ngoài; tổ chức nước ngoài có chức
+7|413.4|năng ngoại giao vào Danh sách các trường hợp biến động trong năm thống kê
+7|430.2|đất đai và kỳ kiểm kê đất đai tại Phụ lục IV ban hành kèm theo Thông tư này để
+7|445.9|gửi Ủy ban nhân dân cấp xã11 trừ các đơn vị cấp xã đã có cơ sở dữ liệu đất đai
+7|463.8|đang được quản lý, vận hành đồng bộ ở các cấp.
+7|485.6|3. Hướng dẫn, kiểm tra, đôn đốc, giải quyết khó khăn, vướng mắc trong
+7|501.3|quá trình tổ chức thực hiện thống kê đất đai của12 cấp xã.
+7|523.2|4. Tiếp nhận kết quả thống kê đất đai của cấp xã13 và kết quả thống kê đất
+7|541.1|quốc phòng, đất an ninh do Bộ Quốc phòng và Bộ Công an chuyển đến:
+7|561.7|a) Rà soát, kiểm tra kết quả thống kê đất đai của cấp xã14 về tính đầy đủ
+7|578.5|và nội dung thống kê đất đai theo quy định; chỉ đạo cấp xã15 chỉnh sửa, hoàn
+7|596.4|thiện số liệu, báo cáo kết quả thống kê đất đai (nếu có);
+7|632.1|10 Điều này được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có
+7|644.4|hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+7|655.1|11 Cụm từ “cấp huyện,” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT,
+7|667.3|có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+7|678.1|12 Cụm từ “cấp huyện,” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT,
+7|690.3|có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+7|701.1|13 Cụm từ “cấp huyện” được thay thế bởi cụm từ “cấp xã” theo quy định tại điểm a khoản 2 Điều 10 của Thông tư số
+7|713.4|23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+7|724.1|14 Cụm từ “cấp huyện” được thay thế bởi cụm từ “cấp xã” theo quy định tại điểm a khoản 2 Điều 10 của Thông tư số
+7|736.3|23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+7|747.1|15 Cụm từ “cấp huyện” được thay thế bởi cụm từ “cấp xã” theo quy định tại điểm a khoản 2 Điều 10 của Thông tư số
+7|759.3|23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+8|59.3|b) Rà soát, đối chiếu số liệu đất quốc phòng, đất an ninh do Bộ Quốc phòng
+8|76.4|và Bộ Công an chuyển đến với số liệu địa phương tổng hợp; trường hợp số liệu có
+8|93.3|sự sai lệch thì đề nghị Bộ Quốc phòng và Bộ Công an xem xét để thống nhất.
+8|115.4|5. Xử lý, tổng hợp số liệu thống kê đất đai của cấp tỉnh và lập các biểu
+8|132.3|theo quy định tại các điểm điểm a, b, c, d và đ khoản 1 Điều 5 Thông tư này.
+8|154.4|6. Phân tích, đánh giá hiện trạng sử dụng đất, nguyên nhân biến động đất
+8|171.3|đai trong năm thống kê đất đai so với số liệu thống kê đất đai của năm liền trước
+8|188.3|và kiểm kê đất đai của kỳ liền trước, đề xuất các giải pháp tăng cường quản lý,
+8|205.3|nâng cao hiệu quả sử dụng đất trên địa bàn cấp tỉnh.
+8|227.2|7. Xây dựng báo cáo kết quả thống kê đất đai cấp tỉnh với nội dung chính:
+8|249.3|a) Khái quát về điều kiện tự nhiên, kinh tế - xã hội; tình hình tổ chức thực
+8|266.4|hiện, nguồn số liệu, tài liệu sử dụng để tổng hợp thống kê đất đai tại cấp tỉnh và
+8|283.3|đánh giá độ tin cậy của tài liệu, số liệu thu thập;
+8|305.4|b) Đánh giá hiện trạng sử dụng đất; đánh giá tình hình thực hiện quy
+8|322.4|hoạch, kế hoạch sử dụng đất trong năm thống kê đất đai; phân tích biến động đất
+8|339.3|đai trong năm thống kê đất đai;
+8|361.4|c) Đánh giá đối với trường hợp thay đổi về địa giới đơn vị hành chính,
+8|378.3|việc chưa thống nhất về địa giới đơn vị hành chính (nếu có);
+8|400.3|d) Đề xuất, kiến nghị biện pháp nâng cao hiệu quả quản lý, sử dụng đất.
+8|422.4|8. Chỉnh sửa, hoàn thiện số liệu, báo cáo kết quả thống kê đất đai cấp tỉnh
+8|438.3|trong trường hợp Bộ Nông nghiệp và Môi trường16 đề nghị theo quy định tại
+8|456.3|khoản 2 Điều 9 Thông tư này.
+8|478.4|9. Hoàn thiện, phê duyệt và công bố kết quả thống kê đất đai cấp tỉnh theo
+8|495.3|quy định tại khoản 3 Điều 59 Luật Đất đai.
+8|517.4|10. In sao và giao nộp kết quả thống kê đất đai theo quy định tại khoản 3
+8|534.3|và điểm b khoản 4 Điều 22 Thông tư này.
+8|556.3|Điều 9. Thống kê đất đai cả nước
+8|578.3|1. Công tác chuẩn bị:
+8|600.3|a) Xây dựng văn bản chỉ đạo Ủy ban nhân dân cấp tỉnh thực hiện thống kê
+8|617.3|đất đai;
+8|639.4|b) Thu thập các hồ sơ, tài liệu, số liệu liên quan đến kiểm kê đất đai của
+8|656.3|kỳ trước, thống kê đất đai năm trước của cả nước.
+8|678.4|2. Tiếp nhận kết quả thống kê đất quốc phòng, đất an ninh của Bộ Quốc
+8|695.4|phòng, Bộ Công an; tiếp nhận kết quả thống kê đất đai của cấp tỉnh và chỉ đạo
+8|712.5|chỉnh sửa, hoàn thiện số liệu, báo cáo kết quả thống kê đất đai (nếu có), đồng
+8|747.1|16 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định
+8|759.3|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+9|59.3|thời đề nghị Ủy ban nhân dân cấp tỉnh xem xét lại việc công bố kết quả thống kê
+9|76.3|đất đai của địa phương.
+9|98.3|3. Xử lý, tổng hợp số liệu thống kê đất đai cả nước và lập các biểu theo
+9|115.3|quy định tại các điểm a, b, c, d và đ khoản 1 Điều 5 Thông tư này.
+9|137.3|4. Phân tích, đánh giá hiện trạng sử dụng đất, nguyên nhân biến động đất
+9|154.4|đai trong năm thống kê đất đai so với số liệu thống kê đất đai của năm liền trước
+9|171.3|và kiểm kê đất đai của kỳ liền trước, đề xuất các giải pháp tăng cường quản lý,
+9|188.2|nâng cao hiệu quả sử dụng đất cả nước.
+9|210.3|5. Xây dựng báo cáo kết quả thống kê đất đai cả nước với nội dung chính:
+9|232.3|a) Tình hình tổ chức thực hiện thống kê đất đai;
+9|254.4|b) Đánh giá hiện trạng sử dụng đất, phân tích biến động đất đai trong năm
+9|271.3|thống kê đất đai;
+9|293.2|c) Đề xuất, kiến nghị biện pháp tăng cường quản lý sử dụng đất đai.
+9|315.3|6. Hoàn thiện và công bố kết quả thống kê đất đai cả nước theo quy định
+9|332.2|tại khoản 4 Điều 59 Luật Đất đai.
+9|354.8|Mục 2
+9|375.3|KIỂM KÊ ĐẤT ĐAI
+9|395.1|Điều 10. Kiểm kê đất đai cấp xã
+9|417.0|1. Công tác chuẩn bị:
+9|438.8|a) Xây dựng kế hoạch thực hiện kiểm kê đất đai trên địa bàn cấp xã;
+9|460.7|b) Phổ biến, quán triệt nhiệm vụ đến các cán bộ và tuyên truyền cho
+9|477.5|người dân về kế hoạch thực hiện kiểm kê đất đai;
+9|499.2|c) Đánh giá thực trạng nguồn lực, thiết bị kỹ thuật; phân công trách nhiệm
+9|516.0|và sự phối hợp giữa các lực lượng liên quan của cấp xã để thực hiện đảm bảo về
+9|532.8|nội dung và thời gian theo quy định;
+9|554.6|d) Thu thập các hồ sơ, tài liệu, bản đồ, số liệu liên quan đến biến động đất
+9|571.4|đai trong kỳ kiểm kê đất đai trên địa bàn cấp xã, hồ sơ kết quả kiểm kê đất đai
+9|588.2|kỳ trước và kết quả thống kê đất đai hằng năm trong kỳ kiểm kê đất đai của cấp
+9|605.0|xã; rà soát cơ sở dữ liệu đất đai (nếu có); tiếp nhận Danh sách các trường hợp
+9|621.9|biến động trong năm thống kê đất đai và kỳ kiểm kê đất đai tại Phụ lục IV ban
+9|637.6|hành kèm theo Thông tư này do17 Văn phòng đăng ký đất đai chuyển đến;
+9|660.5|đ) Xác định phạm vi kiểm kê đất đai ở cấp xã theo quy định tại Điều 3
+9|677.3|Thông tư này.
+9|699.0|2. Rà soát, đối chiếu, lựa chọn các tài liệu, số liệu, bản đồ thu thập để sử
+9|715.8|dụng cho lập bản đồ kiểm kê đất đai:
+9|747.1|17 Cụm từ “cơ quan có chức năng quản lý đất đai cấp huyện,” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10
+9|759.3|của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+10|59.3|a) Đối với cấp xã đã có cơ sở dữ liệu đất đai được xây dựng sau thời điểm
+10|76.4|lập bản đồ kiểm kê đất đai kỳ trước mà đang được vận hành thì sử dụng cơ sở dữ
+10|93.3|liệu đất đai để thực hiện lập bản đồ kiểm kê đất đai;
+10|115.4|b) Đối với cấp xã chưa có cơ sở dữ liệu đất đai nhưng đã có bản đồ địa
+10|132.3|chính thành lập sau thời điểm lập bản đồ kiểm kê đất đai kỳ trước thì sử dụng
+10|149.2|bản đồ địa chính để thực hiện lập bản đồ kiểm kê đất đai.
+10|171.3|Đối với cấp xã có bản đồ kiểm kê đất đai kỳ trước được lập từ bản đồ địa
+10|188.3|chính nhưng tại thời điểm kiểm kê đất đai chưa xây dựng cơ sở dữ liệu đất đai
+10|205.3|thì sử dụng bản đồ kiểm kê đất đai kỳ trước;
+10|227.3|c) Đối với cấp xã có bản đồ kiểm kê đất đai kỳ trước chưa được lập từ bản
+10|244.4|đồ địa chính và không có các nguồn tài liệu tại điểm a và điểm b khoản này thì
+10|261.3|sử dụng các nguồn tài liệu sau (nếu có): bình đồ ảnh mới thành lập trước thời
+10|278.4|điểm kiểm kê không quá 02 năm đã được nắn chỉnh về cơ sở toán học của bản
+10|295.4|đồ kiểm kê đất đai cần lập theo quy định; dữ liệu không gian đất đai nền; cơ sở
+10|312.3|dữ liệu nền địa lý quốc gia; hệ thống bản đồ địa hình quốc gia mới thành lập sau
+10|329.4|kỳ kiểm kê đất đai gần nhất có tỷ lệ lớn hơn hoặc bằng tỷ lệ bản đồ kiểm kê đất
+10|346.3|đai đã lập kỳ trước để lập bản đồ kiểm kê đất đai.
+10|368.2|3. In tài liệu phục vụ cho kiểm kê đất đai.
+10|390.3|4. Điều tra, rà soát, cập nhật, chỉnh lý các biến động đất đai trong kỳ kiểm kê:
+10|412.4|a) Rà soát các trường hợp thay đổi về loại đất, đối tượng sử dụng đất, đối
+10|429.3|tượng được giao quản lý đất tại danh sách các trường hợp biến động trong kỳ
+10|445.3|kiểm kê đất đai do18 Văn phòng đăng ký đất đai chuyển đến; cập nhật thông tin
+10|463.4|trước và sau biến động của khoanh đất vào Danh sách các trường hợp biến động
+10|480.3|trong năm thống kê đất đai và kỳ kiểm kê đất đai tại Phụ lục IV ban hành kèm
+10|497.3|theo Thông tư này;
+10|519.3|b) Rà soát khoanh vẽ nội nghiệp phục vụ lập bản đồ kiểm kê đất đai; tài
+10|536.4|liệu sử dụng cho điều tra kiểm kê đối với các trường hợp có biến động đã thực
+10|553.4|hiện thủ tục hành chính về đất đai và biên tập tổng hợp các thửa đất thành các
+10|570.3|khoanh đất theo quy định tại Điều 20 Thông tư này; in bản đồ kiểm kê đất đai
+10|587.3|phục vụ điều tra khoanh vẽ ngoại nghiệp;
+10|609.4|c) Điều tra đối soát ngoài thực địa, xác định ranh giới các khoanh đất theo
+10|626.3|loại đất, đối tượng sử dụng đất, đối tượng được giao quản lý đất;
+10|648.4|d) Chuyển vẽ, xử lý tiếp biên, đóng vùng các khoanh đất và cập nhật thông
+10|665.4|tin loại đất, đối tượng sử dụng đất, đối tượng được giao quản lý đất lên bản đồ
+10|682.3|kiểm kê đất đai dạng số từ kết quả điều tra thực địa theo chỉ tiêu kiểm kê chi tiết;
+10|704.1|đ) Chuyển vẽ, xử lý tiếp biên, đóng vùng các khoanh đất sau khi đã thực
+10|747.1|18 Cụm từ “cơ quan có chức năng quản lý đất đai cấp huyện,” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10
+10|759.3|của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+11|59.0|hiện theo quy định tại điểm b và điểm c khoản này để biên tập, lập bản đồ kiểm
+11|75.7|kê đất đai theo quy định tại Điều 20 Thông tư này;
+11|97.3|e) Lập Danh sách các khoanh đất thống kê, kiểm kê đất đai theo quy định
+11|113.8|tại Phụ lục III ban hành kèm theo Thông tư này.
+11|135.4|5. Xử lý, tổng hợp số liệu kiểm kê đất đai của cấp xã, lập các biểu quy
+11|152.1|định tại các điểm a, b, d và đ khoản 1 Điều 5 Thông tư này.
+11|173.7|6. Xây dựng báo cáo thuyết minh hiện trạng sử dụng đất với nội dung chính:
+11|195.3|a) Khái quát về tình hình quản lý đất đai của địa phương;
+11|216.9|b) Hiện trạng sử dụng đất theo từng loại đất trong các nhóm đất (nhóm đất
+11|233.5|nông nghiệp, nhóm đất phi nông nghiệp và nhóm đất chưa sử dụng);
+11|255.1|c) Hiện trạng sử dụng đất theo đối tượng sử dụng đất và đối tượng được
+11|271.6|giao quản lý đất;
+11|293.2|d) So sánh, phân tích, đánh giá hiện trạng sử dụng đất của kỳ kiểm kê đất
+11|309.9|đai với kỳ kiểm kê đất đai liền trước.
+11|331.5|7. Lập bản đồ hiện trạng sử dụng đất cấp xã và xây dựng báo cáo thuyết
+11|348.1|minh bản đồ hiện trạng sử dụng đất theo quy định tại các điều 16, 17, 18 và 19
+11|364.6|Thông tư này.
+11|386.2|8. Xây dựng báo cáo kết quả kiểm kê đất đai cấp xã với nội dung chính:
+11|407.8|a) Khái quát về điều kiện tự nhiên, kinh tế - xã hội; tình hình tổ chức thực
+11|424.5|hiện, phương pháp điều tra, thu thập số liệu kiểm kê đất đai, nguồn gốc số liệu
+11|441.1|thu thập tại cấp xã và đánh giá độ tin cậy của số liệu thu thập;
+11|462.7|b) Đánh giá hiện trạng sử dụng đất theo các chỉ tiêu kiểm kê đất đai; phân
+11|479.3|tích nguyên nhân biến động về sử dụng đất của năm kiểm kê đất đai với số liệu
+11|495.9|của 02 kỳ kiểm kê đất đai gần nhất;
+11|517.5|c) Đánh giá tình hình chưa thống nhất về đường địa giới đơn vị hành
+11|534.1|chính thực hiện trong kỳ kiểm kê đất đai (nếu có);
+11|555.7|d) Đề xuất, kiến nghị biện pháp nâng cao hiệu quả quản lý, sử dụng đất.
+11|577.3|9. Kiểm tra, nghiệm thu kết quả kiểm kê đất đai của cấp xã.
+11|598.9|10. Hoàn thiện, phê duyệt kết quả kiểm kê đất đai của cấp xã.
+11|620.5|11. In sao và giao nộp kết quả kiểm kê đất đai theo quy định tại khoản 1
+11|637.1|và điểm a khoản 5 Điều 23 Thông tư này.
+11|657.6|Điều 11. 19 (được bãi bỏ)
+11|680.3|Điều 12. Kiểm kê đất đai cấp tỉnh
+11|701.9|1. Công tác chuẩn bị:
+11|747.1|19 Điều này được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực
+11|759.3|kể từ ngày 01 tháng 7 năm 2025..
+12|59.0|a) Xây dựng kế hoạch thực hiện kiểm kê đất đai trên địa bàn cấp tỉnh;
+12|80.7|b) Xây dựng văn bản chỉ đạo, hướng dẫn, đôn đốc thực hiện kiểm kê đất đai;
+12|101.2|c) Phổ biến, quán triệt nhiệm vụ đến Ủy ban nhân dân cấp xã20 và các sở, ban,
+12|118.9|ngành của cấp tỉnh về kế hoạch kiểm kê đất đai;
+12|139.4|d) Tổ chức tập huấn chuyên môn cho Ủy ban nhân dân cấp xã21 và các sở,
+12|157.0|ban, ngành của cấp tỉnh có liên quan;
+12|178.6|đ) Thu thập các hồ sơ, tài liệu, bản đồ, số liệu liên quan đến biến động đất
+12|195.3|đai trong kỳ kiểm kê đất đai trên địa bàn cấp tỉnh, hồ sơ quy hoạch, kế hoạch sử
+12|211.9|dụng đất cấp tỉnh, hồ sơ địa giới đơn vị hành chính cấp tỉnh; hồ sơ kết quả kiểm
+12|228.4|kê đất đai kỳ trước, kết quả thống kê đất đai hằng năm trong kỳ kiểm kê đất đai
+12|245.1|của cấp tỉnh và các tài liệu khác có liên quan;
+12|266.7|e) Xác định phạm vi kiểm kê đất đai ở cấp tỉnh theo quy định tại Điều 3
+12|283.3|Thông tư này;
+12|304.9|g) Phân loại, đánh giá và lựa chọn các hồ sơ, tài liệu, bản đồ, số liệu thu
+12|321.4|thập để sử dụng cho kiểm kê đất đai.
+12|343.0|2. Rà soát, tổng hợp các biến động đất đai trong kỳ kiểm kê đối với các
+12|359.7|trường hợp có thay đổi về loại đất, đối tượng sử dụng đất, đối tượng quản lý đất
+12|376.3|đã thực hiện thủ tục về giao đất, cho thuê đất, chuyển mục đích sử dụng đất, thu
+12|392.8|hồi đất trong kỳ kiểm kê đất đai đối với tổ chức trong nước; tổ chức tôn giáo, tổ
+12|409.5|chức tôn giáo trực thuộc; người gốc Việt Nam định cư ở nước ngoài, tổ chức
+12|426.1|kinh tế có vốn đầu tư nước ngoài; tổ chức nước ngoài có chức năng ngoại giao
+12|442.7|vào Danh sách các trường hợp biến động trong năm thống kê đất đai và kỳ kiểm
+12|459.3|kê đất đai tại Phụ lục IV ban hành kèm theo Thông tư này để gửi Ủy ban nhân
+12|474.8|dân cấp xã22, trừ các đơn vị hành chính đã xây dựng cơ sở dữ liệu đất đai sử
+12|492.5|dụng đồng bộ ở các cấp.
+12|514.1|3. In tài liệu phục vụ cho kiểm kê đất đai.
+12|535.7|4. Hướng dẫn, kiểm tra, đôn đốc, giải quyết khó khăn, vướng mắc trong
+12|551.3|quá trình tổ chức thực hiện kiểm kê đất đai của23 cấp xã.
+12|572.9|5. Tiếp nhận kết quả kiểm kê đất đai của cấp xã24 và kết quả kiểm kê đất
+12|590.5|quốc phòng, đất an ninh do Bộ Quốc phòng và Bộ Công an chuyển đến:
+12|655.1|20 Cụm từ “, Ủy ban nhân dân cấp huyện” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số
+12|667.3|23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+12|678.1|21 Cụm từ “, Ủy ban nhân dân cấp huyện” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số
+12|690.3|23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+12|701.1|22 Cụm từ “cấp huyện,” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT,
+12|713.4|có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+12|724.1|23 Cụm từ “cấp huyện,” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT,
+12|736.3|có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+12|747.1|24 Cụm từ “cấp huyện” được thay thế bởi cụm từ “cấp xã” theo quy định tại điểm a khoản 2 Điều 10 của Thông tư số
+12|759.3|23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+13|57.9|a) Rà soát, kiểm tra kết quả kiểm kê đất đai của cấp xã25 về tính đầy đủ và
+13|74.5|nội dung kiểm kê đất đai theo quy định; chỉ đạo cấp xã26 chỉnh sửa, hoàn thiện
+13|92.2|số liệu, báo cáo kết quả kiểm kê đất đai (nếu có);
+13|113.8|b) Rà soát, đối chiếu số liệu đất quốc phòng, đất an ninh do Bộ Quốc phòng
+13|130.5|và Bộ Công an chuyển đến với số liệu do địa phương tổng hợp; trường hợp số liệu
+13|147.1|có sự sai lệch thì đề nghị Bộ Quốc phòng và Bộ Công an xem xét để thống nhất.
+13|168.7|6. Xử lý, tổng hợp số liệu kiểm kê đất đai của cấp tỉnh, lập các biểu quy định
+13|185.2|tại các điểm a, b, c, d và đ khoản 1 Điều 5 Thông tư này và xây dựng báo cáo thuyết
+13|201.9|minh hiện trạng sử dụng đất theo quy định tại khoản 6 Điều 10 Thông tư này.
+13|223.5|7. Lập bản đồ hiện trạng sử dụng đất và xây dựng báo cáo thuyết minh
+13|240.1|bản đồ hiện trạng sử dụng đất cấp tỉnh theo quy định tại các điều 16, 17, 18
+13|256.6|và 19 Thông tư này.
+13|278.2|8. Xây dựng báo cáo kết quả kiểm kê đất đai cấp tỉnh với nội dung chính:
+13|299.8|a) Khái quát về điều kiện tự nhiên, kinh tế - xã hội; tình hình tổ chức thực
+13|316.5|hiện, nguồn số liệu, tài liệu sử dụng để tổng hợp kiểm kê đất đai tại cấp tỉnh;
+13|333.1|đánh giá độ tin cậy của tài liệu, số liệu thu thập;
+13|354.7|b) Đánh giá hiện trạng sử dụng đất; tình hình thực hiện kế hoạch sử dụng
+13|371.2|đất 05 năm cấp tỉnh; phân tích nguyên nhân biến động về sử dụng đất của năm
+13|387.9|kiểm kê đất đai với số liệu của 02 kỳ kiểm kê đất đai gần nhất;
+13|409.5|c) Đánh giá đối với trường hợp thay đổi về địa giới đơn vị hành chính,
+13|426.1|việc chưa thống nhất về địa giới đơn vị hành chính (nếu có);
+13|447.7|d) Đề xuất, kiến nghị biện pháp nâng cao hiệu quả quản lý, sử dụng đất.
+13|469.3|9. Kiểm tra, nghiệm thu kết quả kiểm kê đất đai của cấp tỉnh.
+13|490.9|10. Hoàn thiện, phê duyệt kết quả kiểm kê đất đai của cấp tỉnh.
+13|512.5|11. Chỉnh sửa, hoàn thiện số liệu, báo cáo kết quả kiểm kê đất đai cấp tỉnh
+13|528.0|trong trường hợp Bộ Nông nghiệp và Môi trường27 đề nghị theo quy định tại
+13|545.7|khoản 3 Điều 13 Thông tư này.
+13|567.3|12. In sao và giao nộp kết quả kiểm kê đất đai theo quy định tại khoản 3
+13|583.9|và điểm b khoản 5 Điều 23 Thông tư này.
+13|605.5|Điều 13. Kiểm kê đất đai cả nước
+13|627.1|1. Công tác chuẩn bị:
+13|648.7|a) Xây dựng văn bản chỉ đạo Ủy ban nhân dân cấp tỉnh thực hiện kiểm kê
+13|665.3|đất đai;
+13|701.1|25 Cụm từ “cấp huyện” được thay thế bởi cụm từ “cấp xã” theo quy định tại điểm a khoản 2 Điều 10 của Thông tư số
+13|713.4|23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+13|724.1|26 Cụm từ “cấp huyện” được thay thế bởi cụm từ “cấp xã” theo quy định tại điểm a khoản 2 Điều 10 của Thông tư số
+13|736.3|23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+13|747.1|27 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại
+13|759.3|điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+14|59.0|b) Xây dựng kế hoạch thực hiện kiểm kê đất đai và các tài liệu hướng dẫn
+14|75.7|chuyên môn (nếu có);
+14|97.3|c) Tổ chức tập huấn chuyên môn cho Ủy ban nhân dân cấp tỉnh và các cơ
+14|113.8|quan có liên quan;
+14|135.4|d) Thu thập các hồ sơ, tài liệu, bản đồ, số liệu liên quan trong kỳ kiểm kê
+14|152.1|đất đai, quy hoạch, kế hoạch sử dụng đất quốc gia; hồ sơ kết quả kiểm kê đất đai
+14|168.7|kỳ trước, kết quả thống kê đất đai hằng năm trong kỳ kiểm kê đất đai của cả
+14|185.2|nước và các tài liệu khác có liên quan.
+14|206.8|2. Hướng dẫn, kiểm tra, đôn đốc việc thực hiện kiểm kê đất đai trên phạm
+14|223.5|vi cả nước.
+14|245.1|3. Tiếp nhận kết quả kiểm kê đất quốc phòng, đất an ninh của Bộ Quốc
+14|261.7|phòng, Bộ Công an; tiếp nhận kết quả kiểm kê đất đai của cấp tỉnh và chỉ đạo
+14|278.2|chỉnh sửa, hoàn thiện số liệu, báo cáo kết quả kiểm kê đất đai (nếu có).
+14|299.8|4. Xử lý, tổng hợp số liệu kiểm kê đất đai cả nước; lập các biểu quy định tại
+14|316.5|các điểm a, b, c, d và đ khoản 1 Điều 5 Thông tư này và xây dựng báo cáo thuyết
+14|333.1|minh hiện trạng sử dụng đất theo quy định tại khoản 6 Điều 10 Thông tư này.
+14|354.7|5. Lập bản đồ hiện trạng sử dụng đất, xây dựng báo cáo thuyết minh bản
+14|371.2|đồ hiện trạng sử dụng đất của cả nước theo quy định tại các điều 16, 17, 18 và
+14|387.9|19 Thông tư này.
+14|409.5|6. Xây dựng báo cáo kết quả kiểm kê đất đai cả nước với nội dung chính:
+14|431.1|a) Tình hình tổ chức thực hiện kiểm kê đất đai của cả nước;
+14|452.7|b) Phân tích, đánh giá hiện trạng sử dụng đất; phân tích nguyên nhân
+14|469.3|biến động về sử dụng đất giữa năm kiểm kê đất đai với số liệu của 02 kỳ
+14|485.9|kiểm kê đất đai gần nhất; tình hình chưa thống nhất về đường địa giới đơn vị
+14|502.5|hành chính cấp tỉnh thực hiện trong kỳ kiểm kê đất đai (nếu có);
+14|524.1|c) Đề xuất, kiến nghị biện pháp nâng cao hiệu quả quản lý, sử dụng đất.
+14|545.7|7. Kiểm tra, nghiệm thu kết quả kiểm kê đất đai cả nước.
+14|567.3|8. Hoàn thiện và báo cáo Thủ tướng Chính phủ kết quả kiểm kê đất
+14|583.9|đai cả nước.
+14|605.5|9. In sao và công bố kết quả kiểm kê đất đai theo quy định tại khoản 4 và
+14|622.1|điểm c khoản 5 Điều 23 Thông tư này.
+14|644.8|Mục 3
+14|665.8|THỐNG KÊ, KIỂM KÊ ĐẤT QUỐC PHÒNG, ĐẤT AN NINH
+14|686.8|VÀ KIỂM KÊ ĐẤT ĐAI CHUYÊN ĐỀ
+14|706.9|Điều 14. Thống kê, kiểm kê đất quốc phòng, đất an ninh
+14|729.0|1. Thống kê, kiểm kê đất quốc phòng, đất an ninh do Bộ Quốc phòng, Bộ
+14|745.9|Công an chủ trì, phối hợp với Ủy ban nhân dân cấp tỉnh thực hiện.
+14|768.0|2. Ủy ban nhân dân cấp tỉnh chỉ đạo, hướng dẫn Ủy ban nhân dân cấp
+15|59.3|dưới trong việc phối hợp với Bộ Quốc phòng, Bộ Công an rà soát, thống nhất
+15|76.3|các địa điểm và diện tích đất quốc phòng, đất an ninh ở địa phương.
+15|98.3|3. Việc thống kê, kiểm kê đất quốc phòng, đất an ninh theo chỉ tiêu các
+15|115.4|loại đất quy định tại điểm c khoản 3 Điều 9 Luật Đất đai; khoản 3 Điều 5 Nghị
+15|132.3|định số 102/2024/NĐ-CP và được tổng hợp vào biểu quy định tại điểm e khoản
+15|149.2|1 Điều 5 Thông tư này.
+15|171.3|4. Kết quả thống kê, kiểm kê đất quốc phòng, đất an ninh gồm báo cáo và
+15|188.2|biểu số liệu thống kê, kiểm kê quy định tại điểm e khoản 1 Điều 5 Thông tư này.
+15|210.3|5. Bộ Quốc phòng, Bộ Công an gửi kết quả thống kê, kiểm kê đất quốc
+15|226.2|phòng, đất an ninh trên phạm vi cả nước về Bộ Nông nghiệp và Môi trường28
+15|244.4|trước ngày 31 tháng 3 của năm kế tiếp đối với kết quả thống kê đất đai; trước
+15|261.3|ngày 30 tháng 6 của năm kế tiếp đối với kết quả kiểm kê đất đai.
+15|283.3|Điều 15. Kiểm kê đất đai chuyên đề
+15|305.4|1. Kiểm kê đất đai chuyên đề là việc kiểm kê chuyên sâu về một hoặc một
+15|322.4|số chỉ tiêu loại đất quy định tại Điều 9 Luật Đất đai, các điều 4, 5 và 6 Nghị định
+15|339.3|số 102/2024/NĐ-CP; loại đối tượng sử dụng đất quy định tại khoản 3 Điều 4
+15|356.4|Thông tư này; loại đối tượng được giao quản lý đất quy định tại khoản 4 Điều 4
+15|373.4|Thông tư này và các nội dung khác có liên quan theo yêu cầu của quản lý nhà
+15|390.3|nước về đất đai trong từng thời kỳ.
+15|412.4|2. Nội dung, hoạt động kiểm kê đất đai chuyên đề được thực hiện theo
+15|428.2|quyết định của Bộ trưởng Bộ Nông nghiệp và Môi trường29, quyết định của Chủ
+15|446.3|tịch Ủy ban nhân dân cấp tỉnh.
+15|467.3|3. Căn cứ quyết định của Bộ trưởng Bộ Nông nghiệp và Môi trường30 về
+15|485.4|kiểm kê đất đai chuyên đề, đơn vị được giao thực hiện kiểm kê chuyên đề có
+15|501.3|trách nhiệm xây dựng trình Bộ trưởng Bộ Nông nghiệp và Môi trường31 hướng
+15|519.3|dẫn chỉ tiêu, biểu mẫu, kế hoạch, trình tự thực hiện và giao nộp kết quả kiểm kê
+15|536.3|đất đai chuyên đề.
+15|558.3|4. Căn cứ quyết định của Chủ tịch Ủy ban nhân dân cấp tỉnh về kiểm kê
+15|575.4|đất đai chuyên đề, đơn vị được giao thực hiện kiểm kê đất đai chuyên đề có
+15|592.4|trách nhiệm xây dựng trình Chủ tịch Ủy ban nhân dân cấp tỉnh hướng dẫn chỉ
+15|609.4|tiêu, biểu mẫu, kế hoạch, trình tự thực hiện và giao nộp kết quả kiểm kê đất đai
+15|626.3|chuyên đề.
+15|678.1|28 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định
+15|690.3|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+15|701.1|29 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định
+15|713.4|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+15|724.1|30 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định
+15|736.3|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+15|747.1|31 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định
+15|759.3|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025
+16|60.0|Mục 4
+16|81.1|BẢN ĐỒ HIỆN TRẠNG SỬ DỤNG ĐẤT
+16|101.2|Điều 16. Quy định chung về lập bản đồ hiện trạng sử dụng đất
+16|123.3|1. Bản đồ hiện trạng sử dụng đất được lập theo từng đơn vị hành chính
+16|139.2|cấp xã32, cấp tỉnh, các vùng kinh tế - xã hội và cả nước để thể hiện sự phân bố
+16|157.3|các loại đất tại thời điểm kiểm kê đất đai, gồm:
+16|179.3|a) Bản đồ hiện trạng sử dụng đất cấp xã được lập trên cơ sở tổng hợp, khái
+16|196.3|quát hóa nội dung của bản đồ kiểm kê đất đai quy định tại Điều 20 Thông tư này;
+16|217.2|b) Bản đồ hiện trạng sử dụng đất33 cấp tỉnh được lập trên cơ sở tiếp biên,
+16|235.4|tổng hợp, khái quát hóa nội dung bản đồ hiện trạng sử dụng đất của các đơn vị
+16|252.3|hành chính trực thuộc;
+16|274.4|c) Bản đồ hiện trạng sử dụng đất các vùng kinh tế - xã hội được lập
+16|291.3|trên cơ sở tiếp biên, tổng hợp, khái quát nội dung bản đồ hiện trạng sử dụng
+16|308.4|đất của các đơn vị hành chính cấp tỉnh trong quá trình thực hiện kiểm kê đất
+16|325.3|đai cả nước;
+16|347.4|d) Bản đồ hiện trạng sử dụng đất cả nước được lập trên cơ sở tiếp biên,
+16|364.4|tổng hợp, khái quát nội dung bản đồ hiện trạng sử dụng đất cấp tỉnh hoặc của
+16|381.3|các vùng kinh tế - xã hội.
+16|403.3|2. Xác định tỷ lệ lập bản đồ hiện trạng sử dụng đất
+16|424.3|a)34 Tỷ lệ lập bản đồ hiện trạng sử dụng đất cấp xã và cấp tỉnh xác định
+16|442.3|theo quy định sau đây:
+16|466.2|Đơn vị hành chính Diện tích tự nhiên (ha) Tỷ lệ bản đồ
+16|486.6|Từ 120 đến 500 1:2.000
+16|507.1|Trên 500 đến 3.000 1:5.000
+16|517.4|Cấp xã
+16|527.6|Trên 3.000 đến 12.000 1:10.000
+16|548.1|Trên 12.000 1:25.000
+16|568.7|Dưới 100.000 1:25.000
+16|589.2|Cấp tỉnh Từ 100.000 đến 350.000 1:50.000
+16|609.6|Trên 350.000 1:100.000
+16|628.9|Trường hợp lập bản đồ hiện trạng sử dụng đất của đơn vị hành chính có
+16|646.0|hình dạng đường địa giới phức tạp khó thể hiện nội dung khi lập bản đồ ở tỷ lệ
+16|662.9|theo quy định như chiều dài và chiều rộng lớn hơn nhau nhiều thì được phép lựa
+16|701.1|32 Cụm từ “cấp huyện,” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT,
+16|713.4|có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+16|724.1|33 Cụm từ “cấp huyện và” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-
+16|736.3|BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+16|747.1|34 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 3 của Thông tư số 23/2025/TT-BNNMT, có
+16|759.3|hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+17|59.3|chọn tỷ lệ bản đồ lớn hơn hoặc nhỏ hơn một bậc so với quy định nêu trên trong
+17|76.3|phạm vi từ tỷ lệ 1:2.000 đến 1:100.000.
+17|98.3|b) Bản đồ hiện trạng sử dụng đất các vùng kinh tế - xã hội lập ở tỷ lệ
+17|115.3|1:250.000; bản đồ hiện trạng sử dụng đất cả nước lập ở tỷ lệ 1: 1.000.000.
+17|137.2|3. Cơ sở toán học:
+17|158.2|a) Bản đồ hiện trạng sử dụng đất của từng đơn vị hành cấp xã35, cấp tỉnh
+17|176.3|được lập trong hệ quy chiếu và hệ tọa độ quốc gia VN-2000, hệ độ cao quốc gia,
+17|192.3|lưới chiếu hình trụ ngang đồng góc, múi chiếu 30 (3 độ), hệ số điều chỉnh tỷ lệ
+17|209.2|biến dạng chiều dài k = 0,9999, kinh tuyến trục theo tỉnh, thành phố36 quy định
+17|215.8|0
+17|227.2|tại Phụ lục V kèm theo Thông tư này;
+17|249.3|b) Bản đồ hiện trạng sử dụng đất các vùng kinh tế - xã hội sử dụng lưới
+17|265.3|chiếu hình trụ ngang đồng góc, múi chiếu 60 (6 độ), hệ số điều chỉnh tỷ lệ biến
+17|283.3|dạng chiều dài k = 0,9996;
+17|288.8|0
+17|305.4|c) Bản đồ hiện trạng sử dụng đất cả nước sử dụng lưới chiếu hình nón
+17|321.2|đồng góc với 2 vĩ tuyến chuẩn 110 (11 độ) và 210 (21 độ);
+17|344.4|d) Ngoài các thông số quy định tại điểm a, b khoản này thì các thông số
+17|361.4|khác thực hiện theo quy định tại Thông tư số 973/2001/TT-TCĐC ngày 20 tháng
+17|378.3|6 năm 2001 của Tổng cục trưởng Tổng cục Địa chính về hướng dẫn áp dụng hệ
+17|395.2|quy chiếu và hệ toạ độ quốc gia VN-2000 theo tỷ lệ bản đồ cần lập.
+17|416.2|4. Bản đồ hiện trạng sử dụng đất cấp xã,37 cấp tỉnh, các vùng kinh tế - xã
+17|434.3|hội và cả nước dạng số tuân thủ các quy định như sau:
+17|455.3|a) Bản đồ hiện trạng sử dụng đất cấp xã,38 cấp tỉnh thể hiện ở các thông số:
+17|473.4|Đơn vị đo (Working Units); đơn vị làm việc chính (Master Units) là mét (m); đơn
+17|490.4|vị làm việc phụ (Sub Units) là milimét (mm); độ phân giải (Resolution) là 1000;
+17|507.3|tọa độ điểm trung tâm làm việc (Storage Center Point/Global Origin) là X:
+17|524.3|500000m, Y: 1000000 m;
+17|546.3|b) Bản đồ hiện trạng sử dụng đất các cấp ở dạng số được lưu trữ dưới
+17|563.4|định dạng tệp tin *.dgn, kèm theo bộ ký hiệu; tệp tin phải ở dạng mở, cho
+17|580.4|phép chỉnh sửa, cập nhật thông tin khi cần thiết và định dạng fonts chữ, số
+17|597.3|tiếng Việt theo bảng mã Unicode TCVN 6909:2001; thống nhất sử dụng bộ
+17|614.4|thư viện các ký hiệu độc lập và các ký hiệu hình tuyến đã được thiết kế sẵn
+17|631.3|cho các tỷ lệ của bản đồ.
+17|678.1|35 Cụm từ “, cấp huyện,” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-
+17|690.3|BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+17|701.1|36 Cụm từ “theo từng tỉnh, thành phố” được thay thế bởi cụm từ “theo tỉnh, thành phố” theo quy định tại điểm a khoản
+17|713.4|2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+17|724.1|37 Cụm từ “cấp huyện,” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT,
+17|736.3|có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+17|747.1|38 Cụm từ “cấp huyện,” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT,
+17|759.3|có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+18|59.2|Điều 17. Nội dung bản đồ hiện trạng sử dụng đất
+18|81.3|1. Nhóm lớp cơ sở toán học và các nội dung liên quan bao gồm: lưới
+18|98.3|kilômét, lưới kinh vĩ tuyến, tỷ lệ bản đồ, khung bản đồ, chú dẫn, biểu đồ cơ cấu
+18|115.3|sử dụng đất, trình bày ngoài khung và các nội dung khác có liên quan.
+18|137.3|2. Nhóm lớp hiện trạng sử dụng đất bao gồm: ranh giới các khoanh đất
+18|154.3|tổng hợp và ký hiệu loại đất.
+18|176.2|3. Các nhóm lớp thuộc dữ liệu nền địa lý gồm:
+18|198.3|a) Nhóm lớp biên giới, địa giới gồm đường biên giới quốc gia và đường
+18|215.3|địa giới đơn vị hành chính các cấp. Đối với bản đồ hiện trạng sử dụng đất cả
+18|232.4|nước thể hiện đến đường địa giới đơn vị hành chính cấp tỉnh. Đối với bản đồ
+18|249.3|hiện trạng sử dụng đất các vùng kinh tế - xã hội thể hiện đến đường địa giới đơn
+18|266.4|vị hành chính cấp xã. Đối với bản đồ hiện trạng sử dụng đất cấp tỉnh, cấp xã thể
+18|282.2|hiện đến đường địa giới đơn vị hành chính cấp xã.39
+18|305.4|Khi đường địa giới đơn vị hành chính các cấp trùng nhau thì biểu thị
+18|322.3|đường địa giới đơn vị hành chính cấp cao nhất;
+18|344.4|b) Nhóm lớp địa hình gồm các đối tượng để thể hiện đặc trưng cơ bản về
+18|361.4|địa hình của khu vực cần lập bản đồ như: đường bình độ (khu vực núi cao có độ
+18|378.3|dốc lớn chỉ biểu thị đường bình độ cái), điểm độ cao, điểm độ sâu, ghi chú độ
+18|395.2|cao, độ sâu; đường mô tả đặc trưng địa hình và các dạng địa hình đặc biệt;
+18|417.3|c) Nhóm lớp thủy hệ và các đối tượng có liên quan gồm: biển, hồ, ao, đầm,
+18|434.4|phá, thùng đào, sông, ngòi, kênh, rạch, suối và các đối tượng thủy văn khác. Mức
+18|451.4|độ thể hiện các đối tượng của nhóm lớp này trên bản đồ hiện trạng sử dụng đất
+18|468.3|các cấp được tổng quát hóa theo tỷ lệ bản đồ hiện trạng sử dụng đất các cấp;
+18|489.3|d)40 Nhóm lớp giao thông và các đối tượng có liên quan: bản đồ hiện trạng
+18|507.3|sử dụng đất cấp xã thể hiện tất cả các loại đường giao thông các cấp, kể cả
+18|524.4|đường nội đồng, đường trục chính trong khu dân cư, đường mòn tại các xã miền
+18|541.4|núi, trung du. Bản đồ hiện trạng sử dụng đất cấp tỉnh thể hiện từ đường liên xã
+18|558.3|trở lên. Bản đồ hiện trạng sử dụng đất các vùng kinh tế - xã hội và cả nước thể
+18|575.4|hiện từ đường tỉnh lộ trở lên, đối với khu vực miền núi phải thể hiện cả đường
+18|592.3|liên xã;
+18|614.4|đ) Nhóm lớp đối tượng kinh tế, xã hội thể hiện tên các địa danh, trụ sở
+18|631.5|cơ quan chính quyền các cấp; tên công trình hạ tầng và các công trình quan
+18|678.1|39 Cụm từ “Đối với bản đồ hiện trạng sử dụng đất các vùng kinh tế - xã hội thể hiện đến đường địa giới đơn vị hành
+18|690.3|chính cấp huyện. Đối với bản đồ hiện trạng sử dụng đất cấp tỉnh, cấp huyện, cấp xã thể hiện đến đường địa giới đơn vị
+18|701.9|hành chính cấp xã.” bằng cụm từ “Đối với bản đồ hiện trạng sử dụng đất các vùng kinh tế - xã hội thể hiện đến đường
+18|713.4|địa giới đơn vị hành chính cấp xã. Đối với bản đồ hiện trạng sử dụng đất cấp tỉnh, cấp xã thể hiện đến đường địa giới
+18|724.9|đơn vị hành chính cấp xã.” theo quy định tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu
+18|736.3|lực kể từ ngày 01 tháng 7 năm 2025.
+18|747.1|40 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 3 của Thông tư số 23/2025/TT-BNNMT, có
+18|759.3|hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+19|59.3|trọng khác. Mức độ thể hiện các đối tượng của nhóm lớp này trên bản đồ hiện
+19|76.4|trạng sử dụng đất các cấp được tổng quát hóa theo tỷ lệ bản đồ hiện trạng sử
+19|93.3|dụng đất các cấp.
+19|115.3|4. Các ghi chú, thuyết minh.
+19|137.3|5. Hình thức thể hiện nội dung bản đồ hiện trạng sử dụng đất các cấp thực
+19|154.3|hiện theo quy định tại Phụ lục V ban hành kèm theo Thông tư này.
+19|176.2|Điều 18. Biên tập bản đồ hiện trạng sử dụng đất
+19|198.3|Việc biên tập, tổng hợp, khái quát hóa nội dung bản đồ hiện trạng sử dụng
+19|215.2|đất của từng cấp bảo đảm yêu cầu sau:
+19|237.3|1. Khoanh đất tổng hợp của bản đồ hiện trạng sử dụng đất được biên tập,
+19|254.2|tổng hợp như sau:
+19|276.3|a) Khoanh đất tổng hợp của bản đồ hiện trạng sử dụng đất cấp xã được thể
+19|293.4|hiện bằng ranh giới và ký hiệu loại đất (gồm mã và màu loại đất) theo các chỉ
+19|309.3|tiêu kiểm kê đất đai. Khoanh đất tổng hợp của bản đồ hiện trạng sử dụng đất41
+19|327.3|cấp tỉnh, các vùng kinh tế - xã hội và cả nước được thể hiện bằng ranh giới và ký
+19|344.4|hiệu loại đất theo các chỉ tiêu tổng hợp quy định tại Phụ lục V ban hành kèm
+19|361.3|theo Thông tư này;
+19|383.2|b) Ký hiệu loại đất gồm mã và màu loại đất;
+19|405.3|c) Các khoanh đất trên bản đồ hiện trạng sử dụng đất các cấp phải bảo
+19|422.4|đảm ranh giới khép kín, không có phần diện tích chồng, hở giữa các khoanh đất.
+19|439.4|Ranh giới khoanh đất phải được khái quát hóa, làm trơn, bảo đảm diện tích
+19|456.3|khoanh đất theo tỷ lệ bản đồ như sau:
+19|480.8|Tỷ lệ bản đồ Diện tích khoanh đất trên bản đồ
+19|501.2|Từ 1:2.00042 đến 1:10.000 ≥ 16 mm2
+19|522.8|Từ 1:25.000 đến 1:100.000 ≥ 9 mm2
+19|544.3|Từ 1:250.000 đến 1:1.000.000 ≥ 4 mm2
+19|564.9|Trường hợp khoanh đất có diện tích nhỏ hơn theo quy định nêu trên thì
+19|581.9|thể hiện bằng ký hiệu tượng trưng là hình chấm tròn có đường kính là 2 mm và
+19|598.9|theo màu của loại đất cần thể hiện. Riêng đối với các đảo có diện tích nhỏ hơn
+19|616.0|quy định trên đây thì vẫn phải được thể hiện trên bản đồ hiện trạng sử dụng đất
+19|632.9|kèm theo ghi chú tên đảo (nếu có) mà không thực hiện tổng quát hóa;
+19|655.0|2. Đối với đường biên giới, địa giới đơn vị hành chính phải được biên tập
+19|671.9|bảo đảm yêu cầu nhận biết đối tượng khi in trên giấy; trường hợp đường địa giới
+19|688.9|các cấp trùng với đối tượng hình tuyến một nét thì đường địa giới cần được thể
+19|724.1|41 Cụm từ “cấp huyện,” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT,
+19|736.3|có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+19|747.1|42 Từ “1:1.000” được thay thế bằng từ “1:2.000” theo quy định tại điểm a khoản 2 Điều 10 của Thông tư số
+19|759.3|23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+20|59.2|hiện so le hai bên và cách đường đối tượng hình tuyến 0,2 mm trên bản đồ.
+20|80.9|3. Các yếu tố hình tuyến (sông, suối, kênh mương…) có chiều dài dưới 2
+20|97.5|cm trên bản đồ thì được phép loại bỏ; yếu tố hình tuyến có độ rộng dưới 0,5 mm
+20|113.9|trên bản đồ được biên tập thành 1 nét theo tâm của yếu tố hình tuyến đó.
+20|135.4|Trường hợp đường sắt và đường ô tô đi sát nhau cho phép dịch chuyển vị
+20|151.9|trí đường ô tô để đảm bảo giữ vị trí đúng cho đường sắt.
+20|173.5|Các yếu tố hình tuyến khi tổng hợp phải bảo đảm giữ được tính chất đặc
+20|190.0|trưng của đối tượng để phản ánh đúng mật độ, kiểu phân bố, đặc điểm sử dụng;
+20|206.5|đối với sông suối phải thể hiện được vị trí đầu nguồn, các dòng chảy đặc biệt
+20|222.9|như suối nước nóng, nước khoáng.
+20|244.5|4. Đối với đường bờ biển khi tổng quát hóa phải bảo đảm giữ được hình
+20|261.0|dáng đặc trưng của từng kiểu bờ. Đối với khu vực có nhiều cửa sông, bờ biển có
+20|277.5|dạng hình cong tròn được phép gộp 2 hoặc 3 khúc uốn nhỏ nhưng phải giữ lại
+20|294.0|các cửa sông, dòng chảy đổ ra biển và các bãi bồi.
+20|315.4|5. Các đối tượng địa lý khác, ghi chú địa danh, tên riêng, thuyết minh tiến
+20|332.0|hành lựa chọn, cập nhật hoặc loại bỏ đảm bảo phù hợp về mật độ thông tin, khả
+20|348.4|năng đọc và tính mỹ quan của bản đồ.
+20|369.9|6. Khung bản đồ hiện trạng sử dụng đất được trình bày như sau:
+20|390.4|a) Đối với bản đồ tỷ lệ43 1:2.000, 1:5.000 và 1:10.000 chỉ biểu thị lưới
+20|408.0|kilômét, với kích thước ô vuông lưới kilômét là 10cm x 10cm;
+20|429.5|b) Đối với bản đồ tỷ lệ 1:25.000 biểu thị lưới kilômét, với kích thước ô
+20|445.9|vuông lưới kilômét là 8cm x 8cm;
+20|467.5|c) Đối với bản đồ tỷ lệ 1:50.000, 1:100.000, 1:250.000 và 1:1.000.000 chỉ
+20|483.9|biểu thị lưới kinh tuyến, vĩ tuyến với kích thước ô lưới kinh tuyến, vĩ tuyến như sau:
+20|505.5|Tỷ lệ bản đồ K ích thước ô lưới
+20|521.6|hiện trạng sử dụng đất kinh tuyến, vĩ tuyến
+20|539.0|1:50.000 5’x 5’
+20|557.5|1:100.000 10’x 10’
+20|576.1|1:250.000 20’ x 20'
+20|593.5|1:1.000.000 10 x 10
+20|612.5|7. Việc biên tập bản đồ hiện trạng sử dụng đất dạng số ngoài việc thực
+20|629.1|hiện theo quy định tại các khoản 1, 2, 3, 4, 5 và 6 Điều này, còn phải thực hiện
+20|645.5|theo các yêu cầu:
+20|667.1|a) Các đối tượng dạng đường phải thể hiện liên tục, không đứt đoạn và chỉ được
+20|683.5|dừng tại các điểm nút giao nhau giữa các đường thể hiện các đối tượng cùng kiểu;
+20|705.0|b) Những đối tượng dạng vùng phải thể hiện là các vùng khép kín;
+20|747.1|43 Từ “1:1.000,” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu
+20|759.3|lực kể từ ngày 01 tháng 7 năm 2025.
+21|59.0|c) Các đối tượng dạng điểm phải thể hiện bằng các ký hiệu dạng điểm
+21|75.4|trong các bộ ký hiệu đã được thiết kế sẵn;
+21|97.0|d) Các đối tượng trên bản đồ hiện trạng sử dụng đất phải thể hiện đúng
+21|113.5|lớp, màu sắc, lực nét và các thông số kèm theo như quy định tại bảng phân lớp
+21|130.0|đối tượng tại Phụ lục V ban hành kèm theo Thông tư này. Mỗi khoanh đất phải
+21|146.5|có một mã loại đất, khi biên tập lược bỏ để in không được xóa mà phải chuyển
+21|162.9|về lớp riêng để lưu trữ.
+21|184.7|Điều 19. Báo cáo thuyết minh bản đồ hiện trạng sử dụng đất
+21|206.8|1. Căn cứ pháp lý; mục đích, yêu cầu của việc lập bản đồ hiện trạng sử
+21|223.7|dụng đất.
+21|245.8|2. Khái quát về vị trí địa lý của đơn vị hành chính.
+21|267.8|3. Thời điểm xây dựng và hoàn thành việc lập bản đồ hiện trạng sử dụng đất.
+21|289.9|4. Các nguồn tài liệu sử dụng và phương pháp, công nghệ lập bản đồ hiện
+21|306.8|trạng sử dụng đất.
+21|328.8|5. Xác định khu vực đã đo đạc bản đồ địa chính chính quy.
+21|350.8|6. Đánh giá chất lượng bản đồ hiện trạng sử dụng đất về mức độ đầy đủ,
+21|367.8|chi tiết và độ chính xác của các yếu tố nội dung.
+21|389.8|7. Những vấn đề còn tồn tại, hạn chế của bản đồ hiện trạng sử dụng đất.
+21|411.8|8. Kết luận, kiến nghị biện pháp khắc phục hạn chế, tồn tại.
+21|433.8|Điều 20. Bản đồ kiểm kê đất đai
+21|455.9|1. Bản đồ kiểm kê đất đai là bản đồ thể hiện các khoanh đất khép kín
+21|472.9|trong một đơn vị hành chính cấp xã, các khoanh đất thể hiện được diện tích theo
+21|489.9|loại đất, đối tượng sử dụng đất, đối tượng được giao quản lý đất theo quy định
+21|506.9|tại các khoản 2, 3 và 4 Điều 4 Thông tư này.
+21|528.9|2. Bản đồ kiểm kê đất đai được lập ở dạng số và được thực hiện theo Phụ
+21|545.9|lục VI ban hành kèm theo Thông tư này.
+21|568.3|Chương III
+21|588.8|KIỂM TRA, GIAO NỘP, QUẢN LÝ KẾT QUẢ
+21|606.4|THỐNG KÊ, KIỂM KÊ ĐẤT ĐAI
+21|626.3|Điều 21. Kiểm tra kết quả thống kê, kiểm kê đất đai
+21|648.4|1. Nội dung kiểm tra gồm:
+21|670.5|a) Mức độ đầy đủ của tài liệu, số liệu của hồ sơ kết quả thống kê, kiểm kê
+21|687.4|đất đai;
+21|709.5|b) Tính đầy đủ, chính xác của việc khoanh vẽ các khoanh đất và xác định
+21|726.4|loại đất, loại đối tượng sử dụng đất, đối tượng được giao quản lý đất trên bản đồ
+21|743.3|kiểm kê đất đai của cấp xã;
+21|765.4|c) Mức độ đầy đủ, chính xác của việc tổng hợp các khoanh đất trong danh
+22|59.3|sách các khoanh đất trong kỳ thống kê, kiểm kê đất đai so với bản đồ kiểm kê
+22|76.4|đất đai và so với danh sách các trường hợp biến động trong kỳ thống kê, kiểm kê
+22|93.3|đất đai đã được Ủy ban nhân dân cấp xã rà soát, xác nhận;
+22|115.4|d) Tính chính xác trong việc tổng hợp số liệu trong các biểu thống kê,
+22|132.3|kiểm kê đất đai;
+22|154.4|đ) Tính thống nhất số liệu giữa các biểu thống kê, kiểm kê đất đai với bản
+22|171.3|đồ kiểm kê đất đai của cấp xã; giữa các biểu số liệu thống kê, kiểm kê đất đai
+22|188.2|của từng cấp; biểu số liệu với báo cáo kết quả thống kê, kiểm kê đất đai;
+22|210.3|e) Chất lượng báo cáo kết quả thống kê, kiểm kê đất đai các cấp phải đảm
+22|227.3|bảo đầy đủ về nội dung theo quy định tại khoản 5 Điều 6, khoản 7 Điều 7, khoản
+22|244.4|7 Điều 8, khoản 5 Điều 9, khoản 8 Điều 10, khoản 8 Điều 11, khoản 9 Điều 12,
+22|261.3|khoản 6 Điều 13 Thông tư này;
+22|283.4|g) Chất lượng bản đồ hiện trạng sử dụng đất các cấp, bản đồ kiểm kê đất
+22|300.3|đai cấp xã phải đảm bảo độ chính xác, đầy đủ theo quy định tại các điều 16, 17,
+22|317.2|18, và 20 Thông tư này.
+22|339.3|2. Trách nhiệm kiểm tra kết quả thống kê, kiểm kê đất đai:
+22|361.4|a) Tổ chức, cá nhân trực tiếp thực hiện thống kê, kiểm kê đất đai tự kiểm
+22|378.3|tra và chịu trách nhiệm về kết quả thực hiện trong quá trình thực hiện;
+22|400.4|b) Ủy ban nhân dân cấp xã tự kiểm tra và phê duyệt kết quả thống kê,
+22|417.3|kiểm kê đất đai cấp xã;
+22|438.2|c)44 (được bãi bỏ)
+22|461.4|d) Cơ quan có chức năng quản lý đất đai cấp tỉnh có trách nhiệm kiểm tra
+22|477.3|kết quả thống kê, kiểm kê đất đai của cấp xã45, tự kiểm tra và trình Ủy ban nhân
+22|495.3|dân cấp tỉnh phê duyệt kết quả thống kê, kiểm kê đất đai cấp tỉnh;
+22|517.4|đ) Cơ quan có chức năng tham mưu giúp Bộ trưởng Bộ Nông nghiệp
+22|533.3|và Môi trường46 quản lý nhà nước về thống kê, kiểm kê đất đai kiểm tra kết
+22|551.4|quả thống kê, kiểm kê đất quốc phòng, đất an ninh của Bộ Quốc phòng, Bộ
+22|568.3|Công an, kiểm tra kết quả thực hiện thống kê, kiểm kê đất đai của cấp tỉnh.
+22|589.3|3. 47Việc kiểm tra, nghiệm thu công trình, sản phẩm thống kê, kiểm kê
+22|607.5|đất đai được thực hiện theo quy định của Bộ Nông nghiệp và Môi trường,
+22|624.4|Ủy ban nhân dân tỉnh, thành phố về kiểm tra, thẩm định và nghiệm thu công
+22|641.3|trình, sản phẩm trong lĩnh vực quản lý đất đai.
+22|678.1|44 Điểm c khoản 2 Điều 21 này được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số
+22|690.3|23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+22|701.1|45 Cụm từ “cấp huyện” được thay thế bởi từ “cấp xã” theo quy định tại điểm a khoản 2 Điều 10 của Thông tư số
+22|713.4|23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+22|724.1|46 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định
+22|736.3|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+22|747.1|47 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 3 của Thông tư số 23/2025/TT-BNNMT, có
+22|759.3|hiệu lực kể từ ngày 01 tháng 7 năm 2025
+23|58.8|Điều 22. Giao nộp, công bố kết quả thống kê đất đai
+23|79.4|1. Hồ sơ cấp xã giao nộp cấp tỉnh48, gồm:
+23|101.9|a) Báo cáo kết quả thống kê đất đai kèm theo các biểu quy định tại điểm
+23|117.4|a, b, d49 và đ khoản 1 Điều 5 Thông tư này đã được phê duyệt (01 bộ giấy và
+23|134.9|01 bộ số);
+23|156.4|b) Bản đồ kiểm kê đất đai định dạng *.dgn, bộ dữ liệu kết quả thống kê
+23|173.0|đất đai được tổng hợp từ phần mềm thống kê, kiểm kê đất đai của Bộ Nông
+23|188.3|nghiệp và Môi trường50 (các định dạng được đóng gói theo tiêu chuẩn kỹ thuật
+23|206.0|về ứng dụng công nghệ thông tin trong cơ quan nhà nước) và danh sách các
+23|222.4|khoanh đất trong năm thống kê đất đai (01 bộ số).
+23|242.8|2.51 (được bãi bỏ)
+23|264.3|3. Hồ sơ của cấp tỉnh giao nộp Bộ Nông nghiệp và Môi trường52, gồm:
+23|287.0|a) Báo cáo kết quả thống kê đất đai kèm theo các biểu thống kê đất đai
+23|303.4|của cấp tỉnh quy định tại điểm a, b, c, d và đ khoản 1 Điều 5 Thông tư này đã
+23|319.9|được phê duyệt (01 bộ giấy và 01 bộ số);
+23|340.4|b)53 (được bãi bỏ)
+23|363.0|c) Hồ sơ kết quả thống kê đất đai cấp xã quy định tại khoản 1 Điều này
+23|379.4|(01 bộ số).
+23|401.0|4. Thời gian giao nộp, công bố kết quả thống kê đất đai hằng năm được
+23|417.4|quy định như sau:
+23|438.0|a) Thời gian giao nộp báo cáo về kết quả thống kê đất đai của cấp xã,54 lên
+23|454.4|cấp tỉnh55 do Ủy ban nhân dân cấp tỉnh quyết định;
+23|477.0|b) Ủy ban nhân dân cấp tỉnh hoàn thành, phê duyệt và công bố kết quả
+23|492.5|thống kê đất đai và giao nộp báo cáo Bộ Nông nghiệp và Môi trường56 trước
+23|510.0|ngày 31 tháng 3 năm kế tiếp, trừ năm kiểm kê đất đai;
+23|563.1|48 Từ “huyện” được thay thế bởi từ “tỉnh” theo quy định tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-
+23|575.3|BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+23|586.1|49 Từ “c” được thay thế bởi từ “d” theo quy định tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT,
+23|598.3|có hiệu lực kể từ ngày 01 tháng 7 năm 2025
+23|609.0|50 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định
+23|621.3|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+23|632.1|51 Khoản 2 Điều 22 này được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-
+23|644.4|BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+23|655.1|52 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định
+23|667.3|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+23|678.1|53 Điểm b khoản 3 Điều 22 này được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số
+23|690.3|23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+23|701.1|54 Cụm từ “cấp huyện,” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT,
+23|713.4|có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+23|724.1|55 Cụm từ “trên trực tiếp” bằng từ “tỉnh” theo quy định tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-
+23|736.3|BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+23|747.1|56 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định
+23|759.3|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+24|57.5|c) Bộ Nông nghiệp và Môi trường57 tổng hợp kết quả thống kê đất đai
+24|74.8|hằng năm của cả nước và công bố trước ngày 30 tháng 6 của hằng năm.
+24|95.6|Điều 23. Giao nộp, công bố kết quả kiểm kê đất đai
+24|115.1|1. Hồ sơ cấp xã giao nộp cấp tỉnh58 gồm:
+24|137.0|a) Báo cáo kết quả kiểm kê đất đai đã được phê duyệt (01 bộ giấy và 01 bộ số);
+24|157.6|b) Biểu số liệu kiểm kê đất đai cấp xã quy định tại điểm a, b, d và đ khoản
+24|173.8|1 Điều 5 Thông tư này và báo cáo thuyết minh hiện trạng sử dụng đất đã được
+24|190.0|phê duyệt (01 bộ giấy và 01 bộ số);
+24|210.8|c) Bản đồ hiện trạng sử dụng đất và báo cáo thuyết minh bản đồ hiện
+24|227.0|trạng sử dụng đất đã được phê duyệt (01 bộ giấy và 01 bộ số định dạng *.dgn);
+24|247.6|d) Bản đồ kiểm kê đất đai định dạng *.dgn, bộ dữ liệu kết quả kiểm kê đất
+24|263.8|đai được tổng hợp từ phần mềm thống kê, kiểm kê đất đai của Bộ Nông nghiệp
+24|279.0|và Môi trường59 (các định dạng được đóng gói theo tiêu chuẩn kỹ thuật về ứng
+24|296.2|dụng công nghệ thông tin trong cơ quan nhà nước) và danh sách các khoanh đất
+24|312.4|trong năm kiểm kê đất đai (01 bộ số).
+24|332.1|2.60 (được bãi bỏ)
+24|352.8|3. Hồ sơ cấp tỉnh giao nộp Bộ Nông nghiệp và Môi trường61 gồm:
+24|374.6|a) Báo cáo kết quả kiểm kê đất đai đã được phê duyệt (01 bộ giấy và 01 bộ số);
+24|395.2|b) Biểu số liệu kiểm kê đất đai cấp tỉnh quy định tại điểm a, b, c, d và đ
+24|411.4|khoản 1 Điều 5 Thông tư này và báo cáo thuyết minh hiện trạng sử dụng đất đã
+24|427.6|được phê duyệt (01 bộ giấy và 01 bộ số);
+24|448.4|c) Bản đồ hiện trạng sử dụng đất kèm báo cáo thuyết minh bản đồ hiện trạng
+24|464.6|sử dụng đất cấp tỉnh đã được phê duyệt (01 bộ giấy và 01 bộ số định dạng *.dgn);
+24|484.2|d)62 (được bãi bỏ)
+24|506.0|đ) Hồ sơ kết quả kiểm kê đất đai cấp xã quy định tại khoản 1 Điều này (01
+24|522.2|bộ số).
+24|542.9|4. Hồ sơ kết quả kiểm kê đất đai cả nước trình Thủ tướng Chính phủ gồm:
+24|563.6|a) Báo cáo kết quả kiểm kê đất đai kèm các biểu kiểm kê đất đai của cả nước
+24|579.8|quy định tại điểm a, b và c khoản 1 Điều 5 Thông tư này (01 bộ giấy và 01 bộ số);
+24|600.5|b) Bản đồ hiện trạng sử dụng đất cả nước (01 bộ giấy và 01 bộ số).
+24|632.1|57 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định
+24|644.4|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+24|655.1|58 Từ “huyện” được thay thế bởi từ “tỉnh” theo quy định tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-
+24|667.3|BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025
+24|678.1|59 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định
+24|690.3|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+24|701.1|60 Khoản 2 Điều 23 này được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-
+24|713.4|BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+24|724.1|61 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định
+24|736.3|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+24|747.1|62 Điểm b khoản 3 Điều 23 này được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số
+24|759.3|23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+25|58.5|5. Thời gian giao nộp, công bố kết quả kiểm kê đất đai được quy định như sau:
+25|77.4|a) Thời gian giao nộp báo cáo về kết quả kiểm kê đất đai của cấp xã,63 lên
+25|93.4|cấp tỉnh64 do Ủy ban nhân dân cấp tỉnh quyết định;
+25|114.5|b) Ủy ban nhân dân cấp tỉnh hoàn thành, phê duyệt và giao nộp báo cáo
+25|129.4|Bộ Nông nghiệp và Môi trường65 kết quả kiểm kê đất đai trước ngày 30 tháng 6
+25|146.6|của năm kế tiếp năm kiểm kê đất đai;
+25|165.4|c) Bộ Nông nghiệp và Môi trường66 hoàn thành tổng hợp, báo cáo Thủ
+25|182.6|tướng Chính phủ và công bố kết quả kiểm kê đất đai 05 năm của cả nước trước
+25|198.5|ngày 30 tháng 9 của năm kế tiếp của năm kiểm kê đất đai.
+25|218.6|Điều 24. Quản lý hồ sơ kết quả thống kê, kiểm kê đất đai
+25|238.5|1. Kết quả thống kê, kiểm kê đất đai sau khi được cấp có thẩm quyền phê
+25|254.6|duyệt và công bố được cập nhật vào cơ sở dữ liệu quốc gia về đất đai.
+25|273.4|2. Hồ sơ kết quả thống kê, kiểm kê đất đai của cấp xã,67 cấp tỉnh và cả
+25|290.6|nước (dạng giấy và dạng số) quy định tại Điều 22 và Điều 23 Thông tư này được
+25|306.6|quản lý theo quy định của pháp luật về lưu trữ; tài liệu sử dụng để điều tra kiểm
+25|322.5|kê đã cập nhật, chỉnh lý biến động (dạng giấy) được quản lý đến thời điểm công
+25|338.6|bố kết quả kiểm kê đất đai.
+25|358.5|3. Hồ sơ kết quả thống kê, kiểm kê đất đai của cấp xã được lưu trữ, quản lý
+25|373.5|tại Ủy ban nhân dân cấp xã và cơ quan có chức năng quản lý đất đai cấp tỉnh68.
+25|393.4|4.69 (được bãi bỏ)
+25|414.6|5. Hồ sơ kết quả thống kê, kiểm kê đất đai của cấp tỉnh được lưu trữ, quản lý tại
+25|429.4|cơ quan có chức năng quản lý đất đai cấp tỉnh và Bộ Nông nghiệp và Môi trường70.
+25|450.6|6. Hồ sơ kết quả thống kê, kiểm kê đất đai cả nước được lưu trữ, quản lý
+25|465.5|tại Bộ Nông nghiệp và Môi trường71.
+25|486.6|7. Việc quản lý dữ liệu thống kê, kiểm kê đất đai và bản đồ hiện trạng sử
+25|502.5|dụng đất được thực hiện theo quy định của pháp luật về xây dựng, quản lý, vận
+25|518.6|hành và khai thác hệ thống thông tin quốc gia về đất đai.
+25|563.1|63 Cụm từ “cấp huyện,” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT,
+25|575.3|có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+25|586.1|64 Cụm từ “trên trực tiếp” bằng từ “tỉnh” theo quy định tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-
+25|598.3|BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+25|609.0|65 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định
+25|621.3|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+25|632.1|66 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định
+25|644.4|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+25|655.1|67 Cụm từ “cấp huyện,” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT,
+25|667.3|có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+25|678.1|68 Từ “huyện” được thay thế bởi từ “tỉnh” theo quy định tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-
+25|690.3|BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+25|701.1|69 Khoản 4 Điều 24 này được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-
+25|713.4|BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+25|724.1|70 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định
+25|736.3|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+25|747.1|71 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định
+25|759.3|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+26|59.3|Chương IV
+26|78.3|TỔ CHỨC THỰC HIỆN72
+26|99.3|Điều 25. Hiệu lực thi hành
+26|121.3|1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 8 năm 2024.
+26|143.3|2. Thông tư số 27/2018/TT-BTNMT ngày 14 tháng 12 năm 2018 của Bộ Tài
+26|160.4|nguyên và Môi trường quy định về thống kê, kiểm kê đất đai và lập bản đồ hiện
+26|177.3|trạng sử dụng đất hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành.
+26|199.3|Điều 26. Trách nhiệm tổ chức thực hiện
+26|221.3|1. Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp
+26|238.3|tỉnh có trách nhiệm chỉ đạo, triển khai thực hiện Thông tư này.
+26|259.2|2. Cục Quản lý đất đai73 có trách nhiệm kiểm tra việc thực hiện Thông tư này.
+26|281.2|3. Sở Nông nghiệp và Môi trường74 có trách nhiệm triển khai việc thực
+26|299.2|hiện Thông tư này ở địa phương.
+26|321.3|Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, đề nghị các cơ
+26|337.3|quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Nông nghiệp và Môi trường75 để
+26|355.3|xem xét, quyết định./.
+26|384.7|BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG XÁC THỰC VĂN BẢN HỢP NHẤT
+26|408.7|Số: /VBHN-BNNMT Hà Nội, ngày tháng năm 2025
+26|431.1|Nơi nhận: KT. BỘ TRƯỞNG
+26|444.7|- Văn phòng Chính phủ (để đăng Công báo);
+26|450.7|THỨ TRƯỞNG
+26|457.3|- Bộ trưởng (để báo cáo);
+26|469.9|- UBND các tỉnh, thành phố;
+26|482.6|- Sở NN&MT các tỉnh, thành phố;
+26|495.2|- Cổng thông tin điện tử Bộ NN&MT;
+26|507.9|- Các đơn vị thuộc Bộ NN&MT;
+26|520.5|- Lưu: VT, QLĐĐ.
+26|564.7|Lê Minh Ngân
+26|632.1|72 Điều 12 Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025 quy định như sau:
+26|644.4|“Điều 12. Trách nhiệm thi hành
+26|655.9|1. Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân tỉnh, thành phố và cơ quan, tổ chức, cá
+26|667.3|nhân có liên quan chịu trách nhiệm thi hành Thông tư này.
+26|678.8|2. Cục Quản lý đất đai có trách nhiệm kiểm tra việc thực hiện Thông tư này.
+26|690.3|3. Sở Nông nghiệp và Môi trường có trách nhiệm triển khai việc thực hiện Thông tư này ở địa phương.”
+26|701.1|73 Cụm từ “Cục Đăng ký và Dữ liệu thông tin đất đai” được thay thế bởi cụm từ “Cục Quản lý đất đai” theo quy định
+26|713.4|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+26|724.1|74 Cụm từ “Sở Tài nguyên và Môi trường” được thay thế bởi cụm từ “Sở Nông nghiệp và Môi trường” theo quy định
+26|736.3|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+26|747.1|75 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định
+26|759.3|tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+27|58.7|Phụ lục I:
+27|79.6|HỆ THỐNG BIỂU THỐNG KÊ, KIỂM KÊ ĐẤT ĐAI
+27|100.4|(Ban hành kèm theo Thông tư số 08/2024/TT-BTNMT ngày 31 tháng 7 năm
+27|116.5|của Bộ trưởng Bộ Tài nguyên và Môi trường)
+27|149.6|Thứ
+27|157.6|Ký hiệu biểu Tên biểu
+27|165.8|tự
+27|202.0|1 Biểu 01/TKKK Thống kê, kiểm kê diện tích đất đai
+27|241.0|Thống kê, kiểm kê đối tượng sử dụng đất và
+27|249.1|2 Biểu 02/TKKK
+27|257.1|đối tượng được giao quản lý đất
+27|288.0|Thống kê, kiểm kê diện tích đất đai theo đơn
+27|296.1|3 Biểu 03/TKKK
+27|304.2|vị hành chính
+27|335.0|Cơ cấu, diện tích theo loại đất, đối tượng sử
+27|343.0|4 Biểu 04/TKKK
+27|351.1|dụng đất và đối tượng được giao quản lý đất
+27|390.1|5 Biểu 05/TKKK Chu chuyển diện tích của các loại đất
+27|429.0|Thống kê, kiểm kê đất quốc phòng, đất an
+27|437.1|6 Biểu 06/TKKKQPAN
+27|445.2|ninh
+28|29.6|CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+28|38.8|Biểu 01/TKKK Độc lập - Tự do - Hạnh Phúc Đơn vị báo cáo:
+28|47.9|Xã:….............…......…………
+28|56.5|THỐNG KÊ, KIỂM KÊ DIỆN TÍCH ĐẤT ĐAI (1) ..1
+28|66.4|(Đến ngày 31/12/…………) Tỉnh:………………………….
+28|75.6|Đơn vị tính diện tích: ha
+28|97.6|Diện tích đất theo đối tượng được
+28|101.0|Diện tích đất theo đối tượng sử dụng đất
+28|104.4|giao quản lý đất
+28|111.8|Cá nhân trong nước, Cơ quan
+28|118.7|Tổng diện người Việt Nam định Tổ chức trong nước (TCC) nhà nước,
+28|122.4|Người gốc Tổ chức Đơn vị
+28|125.6|Thứ tích đất của cư ở nước ngoài (CNC) Tổ chức tôn Tổ chức nước cơ quan Cộng
+28|129.1|Loại đất Mã Cộng đồng Việt Nam kinh tế có sự Tổ chức
+28|132.5|tự đơn vị hành Người Việt Cơ quan nhà Tổ chức xã giáo, tổ chức ngoài có chức đảng và đồng dân
+28|136.2|chính Tổng số Cá nhân Nam định nước, cơ quan Đơn vị sự hội, tổ chức Tổ chức Tổ chức tôn giáo trực dân cư năng ngoại định cư ở vốn đầu tư Tổng số đơn vị vũ nghiệp kinh tế cư
+28|143.2|nghiệp (CDS) nước ngoài nước ngoài công lập (KTQ)
+28|146.6|trong nước cư ở nước đảng và đơn vị xã hội - nghề kinh tế khác thuộc (TTG) giao (TNG) trang (CDQ)
+28|150.0|công lập (NGV) (TVN) (TSQ)
+28|153.5|(CNV) ngoài vũ trang nhân nghiệp (TKT) (TKH) nhân dân
+28|157.2|(TSN)
+28|160.3|(CNN) dân (TCN) (TXH) (TCQ)
+28|168.0|(1) (2) (3) (4)=(5)+(18) (5)=(6)+…+(17) (6) (7) (8) (9) (10) (11) (12) (13) (14) (15) (16) (17) (18)=(19)+…+(22) (19) (20) (21) (22)
+28|175.4|Tổng diện tích
+28|182.9|I Nhóm đất nông nghiệp NNP
+28|190.2|1 Đất trồng cây hằng năm CHN
+28|197.7|1.1 Đất trồng lúa LUA
+28|205.1|1.1.1 Đất chuyên trồng lúa LUC
+28|212.4|1.1.2 Đất trồng lúa còn lại LUK
+28|219.9|1.2 Đất trồng cây hằng năm khác HNK
+28|227.3|2 Đất trồng cây lâu năm CLN
+28|234.6|3 Đất lâm nghiệp LNP
+28|242.1|3.1 Đất rừng đặc dụng RDD
+28|249.5|3.2 Đất rừng phòng hộ RPH
+28|256.8|3.3 Đất rừng sản xuất RSX
+28|264.3|Trong đó: Đất rừng sản xuất là rừng tự
+28|267.7|RSN
+28|271.1|nhiên
+28|278.5|4 Đất nuôi trồng thủy sản NTS
+28|286.0|5 Đất chăn nuôi tập trung CNT
+28|293.3|6 Đất làm muối LMU
+28|300.7|7 Đất nông nghiệp khác NKH
+28|308.2|II Nhóm đất phi nông nghiệp PNN
+28|315.5|1 Đất ở OTC
+28|322.9|1.1 Đất ở tại nông thôn ONT
+28|330.4|1.2 Đất ở tại đô thị ODT
+28|337.7|2 Đất xây dựng trụ sở cơ quan TSC
+28|345.2|3 Đất quốc phòng, an ninh CQA
+28|352.6|3.1 Đất quốc phòng CQP
+28|359.9|3.2 Đất an ninh CAN
+28|367.4|4 Đất xây dựng công trình sự nghiệp DSN
+28|374.8|4.1 Đất xây dựng cơ sở văn hóa DVH
+28|382.1|4.2 Đất xây dựng cơ sở xã hội DXH
+28|389.6|4.3 Đất xây dựng cơ sở y tế DYT
+28|397.0|4.4 Đất xây dựng cơ sở giáo dục và đào tạo DGD
+28|404.3|4.5 Đất xây dựng cơ sở thể dục, thể thao DTT
+28|411.8|4.6 Đất xây dựng cơ sở khoa học và công nghệ DKH
+28|419.2|4.7 Đất xây dựng cơ sở môi trường DMT
+28|426.5|4.8 Đất xây dựng cơ sở khí tượng thủy văn DKT
+28|434.0|4.9 Đất xây dựng cơ sở ngoại giao DNG
+28|441.4|4.10 Đất xây dựng công trình sự nghiệp khác DSK
+28|448.7|Đất sản xuất, kinh doanh phi nông
+28|452.2|5 CSK
+28|455.7|nghiệp
+28|463.0|5.1 Đất khu công nghiệp, cụm công nghiệp SCC
+28|470.5|5.1.1 Đất khu công nghiệp SKK
+28|477.9|5.1.2 Đất cụm công nghiệp SKN
+28|485.2|5.1.3 Đất khu công nghệ thông tin tập trung SCT
+28|492.7|5.2 Đất thương mại, dịch vụ TMD
+28|500.1|5.3 Đất cơ sở sản xuất phi nông nghiệp SKC
+28|507.4|5.4 Đất sử dụng cho hoạt động khoáng sản SKS
+28|514.9|6 Đất sử dụng vào mục đích công cộng CCC
+28|522.3|6.1 Đất công trình giao thông DGT
+28|529.6|6.2 Đất công trình thủy lợi DTL
+28|537.1|6.3 Đất công trình cấp nước, thoát nước DCT
+28|544.5|6.4 Đất công trình phòng, chống thiên tai DPC
+29|36.1|Diện tích đất theo đối tượng được
+29|39.6|Diện tích đất theo đối tượng sử dụng đất
+29|43.1|giao quản lý đất
+29|50.4|Cá nhân trong nước, Cơ quan
+29|57.3|Tổng diện người Việt Nam định Tổ chức trong nước (TCC) nhà nước,
+29|61.1|Người gốc Tổ chức Đơn vị
+29|64.2|Thứ tích đất của cư ở nước ngoài (CNC) Tổ chức tôn Tổ chức nước cơ quan Cộng
+29|67.7|Loại đất Mã Cộng đồng Việt Nam kinh tế có sự Tổ chức
+29|71.2|tự đơn vị hành Người Việt Cơ quan nhà Tổ chức xã giáo, tổ chức ngoài có chức đảng và đồng dân
+29|74.9|chính Tổng số Cá nhân Nam định nước, cơ quan Đơn vị sự hội, tổ chức Tổ chức Tổ chức tôn giáo trực dân cư năng ngoại định cư ở vốn đầu tư Tổng số đơn vị vũ nghiệp kinh tế cư
+29|81.7|nghiệp (CDS) nước ngoài nước ngoài công lập (KTQ)
+29|85.2|trong nước cư ở nước đảng và đơn vị xã hội - nghề kinh tế khác thuộc (TTG) giao (TNG) trang (CDQ)
+29|88.7|công lập (NGV) (TVN) (TSQ)
+29|92.0|(CNV) ngoài vũ trang nhân nghiệp (TKT) (TKH) nhân dân
+29|95.8|(TSN)
+29|99.0|(CNN) dân (TCN) (TXH) (TCQ)
+29|106.7|(1) (2) (3) (4)=(5)+(18) (5)=(6)+…+(17) (6) (7) (8) (9) (10) (11) (12) (13) (14) (15) (16) (17) (18)=(19)+…+(22) (19) (20) (21) (22)
+29|114.0|Đất có di tích lịch sử - văn hóa danh lam
+29|117.5|6.5 DDD
+29|121.0|thắng cảnh, di sản thiên nhiên
+29|128.3|6.6 Đất công trình xử lý chất thải DRA
+29|135.7|Đất công trình năng lượng, chiếu sáng công
+29|139.2|6.7 DNL
+29|142.7|cộng
+29|150.0|Đất công trình hạ tầng bưu chính, viễn
+29|153.5|6.8 DBV
+29|157.0|thông, công nghệ thông tin
+29|164.3|6.9 Đất chợ dân sinh, chợ đầu mối DCH
+29|171.7|Đất khu vui chơi, giải trí công cộng, sinh
+29|175.2|6.10 DKV
+29|178.7|hoạt cộng đồng
+29|186.0|7 Đất tôn giáo TON
+29|193.5|8 Đất tín ngưỡng TIN
+29|200.9|Đất nghĩa trang, nhà tang lễ, cơ sở hỏa
+29|204.3|9 NTD
+29|207.7|táng; đất cơ sở lưu trữ tro cốt
+29|215.2|10 Đất có mặt nước chuyên dùng TVC
+29|222.5|Đất có mặt nước chuyên dùng dạng ao, hồ,
+29|226.0|10.1 MNC
+29|229.5|đầm, phá
+29|236.9|Đất có mặt nước dạng sông, ngòi, kênh,
+29|240.3|10.2 SON
+29|243.7|rạch, suối
+29|251.2|11 Đất phi nông nghiệp khác PNK
+29|258.5|III Nhóm đất chưa sử dụng CSD
+29|265.9|Đất do Nhà nước thu hồi theo quy định của
+29|269.4|1 CGT
+29|272.8|pháp luật đất đai chưa giao, chưa cho thuê
+29|280.2|2 Đất bằng chưa sử dụng BCS
+29|287.7|3 Đất đồi núi chưa sử dụng DCS
+29|295.0|4 Núi đá không có rừng cây NCS
+29|302.4|5 Đất có mặt nước chưa sử dụng MCS
+29|309.9|Ngày…...tháng…...năm …... Ngày…...tháng…...năm …... Ngày tháng năm
+29|315.8|Người lập biểu Cơ quan có chức năng quản lý đất đai(2) TM. Ủy ban nhân dân
+29|323.7|(Ký, ghi rõ họ tên) (Ký tên, đ óng dấu) (K ý tên, đóng dấ u)
+29|332.6|Ghi chú:
+29|339.0|(1) Trường hợp địa phương có khu vực chưa thống nhất đường địa giới đơn vị hành chính thì sử dụng biểu này để tổng hợp riêng khu vực chưa thống nhất đường địa giới đơn vị hành chính và tên biểu tại (1) bổ sung thêm cụm từ "KHU VỰC CHƯA THỐNG NHẤT ĐƯỜNG ĐỊA GIỚI
+29|346.4|ĐƠN VỊ HÀNH CHÍNH".
+29|353.2|Trường hợp địa phương có khu vực chưa được xác định trong hồ sơ địa giới của đơn vị hành chính thì đơn vị hành chính thực tế đang quản lý khu vực đó thực hiện thống kê, kiểm kê đất đai thì sử dụng biểu này để tổng hợp riêng khu vực chưa được xác định và tên biểu tại (1) bổ sung
+29|360.2|thêm cụm từ "KHU VỰC CHƯA XÁC ĐỊNH ĐƯỜNG ĐỊA GIỚI".
+29|366.6|( 2) Cơ quan có chức năng quản lý đất đai: Ghi tê n cơ quan quản lý đất đ ai của cấp thực h iện thống k ê, kiểm kê đấ t đai.
+29|395.5|1 Cụm từ “huyện:...” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+30|52.1|CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+30|61.3|Độc lập - Tự do - Hạnh Phúc Đơn vị báo cáo:
+30|70.5|Biểu 02/TKKK Xã:….............…......…………
+30|79.1|THỐNG KÊ, KIỂM KÊ ĐỐI TƯỢNG SỬ DỤNG ĐẤT VÀ ĐỐI TƯỢNG ĐƯỢC GIAO QUẢN LÝ ĐẤT ..2
+30|88.9|(Đến ngày 31/12/…………) Tỉnh:………………………….
+30|98.1|Đơn vị tính số lượng: người
+30|120.3|Số lượng người sử dụng đất Số lượng người được giao quản lý đất
+30|128.8|Cá nhân trong nước, người
+30|136.9|Việt Nam định cư ở nước Tổ chức trong nước (TCC) Tổ chức
+30|141.2|Cơ quan nhà
+30|144.9|ngoài (CNC) Tổ chức tôn Tổ chức Người gốc kinh tế
+30|149.2|nước, cơ quan Đơn vị sự Cộng
+30|153.0|Thứ Cơ quan nhà giáo, tổ chức Cộng nước ngoài Việt Nam có vốn Tổ chức
+30|157.0|Loại đất Mã Tổng số đảng và đơn nghiệp đồng
+30|161.0|tự Người Việt nước, cơ Đơn vị sự Tổ chức xã tôn giáo đồng dân có chức định cư ở đầu tư kinh tế
+30|165.3|Cá nhân Tổ chức Tổ chức vị vũ trang công lập dân cư
+30|169.3|Nam định cư ở quan đảng và nghiệp hội, tổ chức trực thuộc cư (CDS) năng ngoại nước ngoài nước (KTQ)
+30|173.4|trong nước kinh tế khác nhân dân (TSQ) (CDQ)
+30|177.3|nước ngoài đơn vị vũ công lập xã hội-nghề (TTG) giao (TNG) (CNN) ngoài
+30|181.4|(CNV) (TKT) (TKH) (TCQ)
+30|185.5|(CNN) trang nhân (TSN) nghiệp (TXH) (TVN)
+30|193.8|dân (TCN)
+30|202.3|(1) (2) (3) (4)=(5)+… (5) (6) (7) (8) (9) (10) (11) (12) (13) (14) (15) (16) (17) (18) (19) (20)
+30|210.8|Tổng số
+30|219.4|I Nhóm đất nông nghiệp NNP
+30|228.0|1 Đất trồng lúa LUA
+30|236.5|2 Đất trồng cây hằng năm khác HNK
+30|245.0|3 Đất trồng cây lâu năm CLN
+30|253.6|4 Đất rừng đặc dụng RDD
+30|262.2|5 Đất rừng phòng hộ RPH
+30|270.7|6 Đất rừng sản xuất RSX
+30|279.2|7 Đất nuôi trồng thủy sản NTS
+30|287.8|8 Đất chăn nuôi tập trung CNT
+30|296.4|9 Đất làm muối LMU
+30|304.9|10 Đất nông nghiệp khác NKH
+30|313.4|II Nhóm đất phi nông nghiệp PNN
+30|322.0|1 Đất ở tại nông thôn ONT
+30|330.6|2 Đất ở tại đô thị ODT
+30|339.1|3 Đất xây dựng trụ sở cơ quan TSC
+30|347.7|4 Đất quốc phòng CQP
+30|356.2|5 Đất an ninh CAN
+30|364.8|6 Đất xây dựng công trình sự nghiệp DSN
+30|373.3|6.1 Đất xây dựng cơ sở văn hóa DVH
+30|381.9|6.2 Đất xây dựng cơ sở xã hội DXH
+30|390.4|6.3 Đất xây dựng cơ sở y tế DYT
+30|399.0|6.4 Đất xây dựng cơ sở giáo dục và đào tạo DGD
+30|407.5|6.5 Đất xây dựng cơ sở thể dục thể thao DTT
+30|416.1|Đất xây dựng cơ sở khoa học và
+30|420.1|6.6 DKH
+30|424.1|công nghệ
+30|432.6|6.7 Đất xây dựng cơ sở môi trường DMT
+30|441.3|6.8 Đất xây dựng cơ sở khí tượng thủy văn DKT
+30|449.8|6.9 Đất xây dựng cơ sở ngoại giao DNG
+30|458.3|6.10 Đất xây dựng công trình sự nghiệp khác DSK
+30|466.8|Đất sản xuất, kinh doanh phi nông
+30|470.9|7 CSK
+30|474.9|nghiệp
+30|483.5|7.1 Đất khu công nghiệp SKK
+30|492.0|7.2 Đất cụm công nghiệp SKN
+30|500.6|7.3 Đất khu công nghệ thông tin tập trung SCT
+30|509.1|7.4 Đất thương mại, dịch vụ TMD
+30|517.7|7.5 Đất cơ sở sản xuất phi nông nghiệp SKC
+30|526.2|7.6 Đất sử dụng cho hoạt động khoáng sản SKS
+30|534.8|8 Đất sử dụng vào mục đích công cộng CCC
+30|543.3|8.1 Đất công trình giao thông DGT
+31|36.3|Số lượng người sử dụng đất Số lượng người được giao quản lý đất
+31|44.8|Cá nhân trong nước, người
+31|52.9|Việt Nam định cư ở nước Tổ chức trong nước (TCC) Tổ chức
+31|57.2|Cơ quan nhà
+31|61.0|ngoài (CNC) Tổ chức tôn Tổ chức Người gốc kinh tế
+31|65.2|nước, cơ quan Đơn vị sự Cộng
+31|69.1|Thứ Cơ quan nhà giáo, tổ chức Cộng nước ngoài Việt Nam có vốn Tổ chức
+31|73.0|Loại đất Mã Tổng số đảng và đơn nghiệp đồng
+31|77.1|tự Người Việt nước, cơ Đơn vị sự Tổ chức xã tôn giáo đồng dân có chức định cư ở đầu tư kinh tế
+31|81.3|Cá nhân Tổ chức Tổ chức vị vũ trang công lập dân cư
+31|85.4|Nam định cư ở quan đảng và nghiệp hội, tổ chức trực thuộc cư (CDS) năng ngoại nước ngoài nước (KTQ)
+31|89.4|trong nước kinh tế khác nhân dân (TSQ) (CDQ)
+31|93.4|nước ngoài đơn vị vũ công lập xã hội-nghề (TTG) giao (TNG) (CNN) ngoài
+31|97.4|(CNV) (TKT) (TKH) (TCQ)
+31|101.5|(CNN) trang nhân (TSN) nghiệp (TXH) (TVN)
+31|109.8|dân (TCN)
+31|118.3|(1) (2) (3) (4)=(5)+… (5) (6) (7) (8) (9) (10) (11) (12) (13) (14) (15) (16) (17) (18) (19) (20)
+31|126.9|8.2 Đất công trình thủy lợi DTL
+31|135.4|8.3 Đất công trình cấp nước, thoát nước DCT
+31|144.0|8.4 Đất công trình phòng, chống thiên tai DPC
+31|152.5|Đất có di tích lịch sử - văn hóa danh
+31|156.6|8.5 DDD
+31|160.5|lam thắng cảnh, di sản thiên nhiên
+31|169.2|8.6 Đất công trình xử lý chất thải DRA
+31|177.7|Đất công trình năng lượng, chiếu
+31|181.8|8.7 DNL
+31|185.7|sáng công cộng
+31|194.3|Đất công trình hạ tầng bưu chính,
+31|198.4|8.8 DBV
+31|202.3|viễn thông, công nghệ thông tin
+31|211.0|8.9 Đất chợ dân sinh, chợ đầu mối DCH
+31|219.5|Đất khu vui chơi, giải trí công cộng,
+31|223.4|8.10 DKV
+31|227.5|sinh hoạt cộng đồng
+31|236.0|9 Đất tôn giáo TON
+31|244.6|10 Đất tín ngưỡng TIN
+31|253.2|Đất nghĩa trang, nhà tang lễ, cơ sở
+31|257.2|11 NTD
+31|261.2|hỏa táng; đất cơ sở lưu trữ tro cốt
+31|269.8|Đất có mặt nước chuyên dùng dạng
+31|273.8|12 MNC
+31|277.8|ao, hồ, đầm, phá
+31|286.3|Đất có mặt nước dạng sông, ngòi,
+31|290.4|13 SON
+31|294.4|kênh, rạch, suối
+31|303.0|14 Đất phi nông nghiệp khác PNK
+31|311.5|III Nhóm đất chưa sử dụng CSD
+31|320.0|Đất do Nhà nước thu hồi theo quy
+31|328.1|1 định của pháp luật đất đai chưa giao, CGT
+31|336.1|chưa cho thuê
+31|344.8|2 Đất bằng chưa sử dụng BCS
+31|353.3|3 Đất đồi núi chưa sử dụng DCS
+31|361.8|4 Núi đá không có rừng cây NCS
+31|370.3|5 Đất có mặt nước chưa sử dụng MCS
+31|379.0|Ngày…...tháng…...năm …... Ngày…...tháng…...năm …...
+31|386.4|Người lập biểu UBND cấp xã/Cơ quan có chức năng quản lý đất đai(1)
+31|395.1|(Ký, ghi r õ họ tên) (Ký t ên, đó ng dấu)
+31|413.5|Ghi chú: (1) Cơ quan có chức năng quản lý đất đai: Ghi tên cơ quan quản lý đất đai của cấp thực hiện thống kê, kiểm kê đất đai.
+31|440.7|2 Cụm từ “huyện:...” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+32|51.9|CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+32|60.0|Biểu 03/TKKK Độc lập - Tự do - Hạnh Phúc Đơn vị báo cáo:
+32|67.4|THỐNG KÊ, KIỂM KÊ DIỆN TÍCH ĐẤT ĐAI THEO ĐƠN VỊ HÀNH CHÍNH ..3
+32|76.0|(Đến ngày 31/12/…………) Tỉnh: .........……......……..……
+32|84.1|Đơn vị tính diện tích: ha
+32|105.1|Diện tích theo từng đơn vị hành chính trực thuộc
+32|116.9|Tên đơn vị hành Khu vực chưa thống nhất
+32|120.0|Thứ tự Loại đất Mã Tổng diện tích
+32|123.3|chính (cấp xã4, tỉnh) … (1) … (1) … (1) … (1) … (1) … (1) … (1) … (1) đường địa giới đơn vị
+32|129.8|(1) hành chính (nếu có) (2)
+32|142.4|(1) (2) (3) (4)=(5)+…. (5) (6) (7) (8) (9) (10) (11) (12) … ….
+32|149.8|Tổng diện tích
+32|157.2|I Nhóm đất nông nghiệp NNP
+32|164.6|1 Đất trồng cây hằng năm CHN
+32|172.0|1.1 Đất trồng lúa LUA
+32|179.4|1.1.1 Đất chuyên trồng lúa LUC
+32|186.7|1.1.2 Đất trồng lúa còn lại LUK
+32|194.2|1.2 Đất trồng cây hằng năm khác HNK
+32|201.6|2 Đất trồng cây lâu năm CLN
+32|208.9|3 Đất lâm nghiệp LNP
+32|216.4|3.1 Đất rừng đặc dụng RDD
+32|223.8|3.2 Đất rừng phòng hộ RPH
+32|231.1|3.3 Đất rừng sản xuất RSX
+32|238.6|Trong đó: Đất rừng sản xuất là rừng tự nhiên RSN
+32|246.0|4 Đất nuôi trồng thủy sản NTS
+32|253.3|5 Đất chăn nuôi tập trung CNT
+32|260.8|6 Đất làm muối LMU
+32|268.2|7 Đất nông nghiệp khác NKH
+32|275.5|II Nhóm đất phi nông nghiệp PNN
+32|283.0|1 Đất ở OTC
+32|290.4|1.1 Đất ở tại nông thôn ONT
+32|297.7|1.2 Đất ở tại đô thị ODT
+32|305.2|2 Đất xây dựng trụ sở cơ quan TSC
+32|312.6|3 Đất quốc phòng, an ninh CQA
+32|319.9|3.1 Đất quốc phòng CQP
+32|327.4|3.2 Đất an ninh CAN
+32|334.8|4 Đất xây dựng công trình sự nghiệp DSN
+32|342.2|4.1 Đất xây dựng cơ sở văn hóa DVH
+32|349.6|4.2 Đất xây dựng cơ sở xã hội DXH
+32|357.0|4.3 Đất xây dựng cơ sở y tế DYT
+32|364.4|4.4 Đất xây dựng cơ sở giáo dục và đào tạo DGD
+32|371.8|4.5 Đất xây dựng cơ sở thể dục, thể thao DTT
+32|379.2|4.6 Đất xây dựng cơ sở khoa học và công nghệ DKH
+32|386.6|4.7 Đất xây dựng cơ sở môi trường DMT
+32|394.0|4.8 Đất xây dựng cơ sở khí tượng thủy văn DKT
+32|401.4|4.9 Đất xây dựng cơ sở ngoại giao DNG
+32|408.8|4.10 Đất xây dựng công trình sự nghiệp khác DSK
+32|416.2|5 Đất sản xuất, kinh doanh phi nông nghiệp CSK
+32|423.6|5,1 Đất khu công nghiệp, cụm công nghiệp SCC
+32|431.0|5.1.1 Đất khu công nghiệp SKK
+32|438.4|5.1.2 Đất cụm công nghiệp SKN
+32|445.8|5.1.3 Đất khu công nghệ thông tin tập trung SCT
+32|453.2|5.2 Đất thương mại, dịch vụ TMD
+32|460.6|5.3 Đất cơ sở sản xuất phi nông nghiệp SKC
+32|468.1|5.4 Đất sử dụng cho hoạt động khoáng sản SKS
+32|475.4|6 Đất sử dụng vào mục đích công cộng CCC
+32|482.8|6.1 Đất công trình giao thông DGT
+32|490.3|6.2 Đất công trình thủy lợi DTL
+32|497.6|6.3 Đất công trình cấp nước, thoát nước DCT
+32|505.0|6.4 Đất công trình phòng, chống thiên tai DPC
+32|512.5|Đất có di tích lịch sử - văn hóa danh lam thắng cảnh, di
+32|515.8|6.5 DDD
+32|519.3|sản thiên nhiên
+32|526.8|6.6 Đất công trình xử lý chất thải DRA
+32|534.1|6.7 Đất công trình năng lượng, chiếu sáng công cộng DNL
+33|36.1|Diện tích theo từng đơn vị hành chính trực thuộc
+33|47.9|Tên đơn vị hành Khu vực chưa thống nhất
+33|51.1|Thứ tự Loại đất Mã Tổng diện tích
+33|54.3|chính (cấp xã4, tỉnh) … (1) … (1) … (1) … (1) … (1) … (1) … (1) … (1) đường địa giới đơn vị
+33|60.8|(1) hành chính (nếu có) (2)
+33|73.4|(1) (2) (3) (4)=(5)+…. (5) (6) (7) (8) (9) (10) (11) (12) … ….
+33|80.8|Đất công trình hạ tầng bưu chính, viễn thông, công nghệ
+33|84.2|6.8 DBV
+33|87.7|thông tin
+33|95.0|6.9 Đất chợ dân sinh, chợ đầu mối DCH
+33|102.5|6.10 Đất khu vui chơi, giải trí công cộng, sinh hoạt cộng đồng DKV
+33|109.9|7 Đất tôn giáo TON
+33|117.2|8 Đất tín ngưỡng TIN
+33|124.7|Đất nghĩa trang, nhà tang lễ, cơ sở hỏa táng; đất cơ sở
+33|128.2|9 NTD
+33|131.6|lưu trữ tro cốt
+33|139.0|10 Đất có mặt nước chuyên dùng TVC
+33|146.4|10.1 Đất có mặt nước chuyên dùng dạng ao, hồ, đầm, phá MNC
+33|153.8|10.2 Đất có mặt nước dạng sông, ngòi, kênh, rạch, suối SON
+33|161.2|11 Đất phi nông nghiệp khác PNK
+33|168.6|III Nhóm đất chưa sử dụng CSD
+33|176.0|Đất do Nhà nước thu hồi theo quy định của pháp luật đất
+33|179.4|1 CGT
+33|182.9|đai chưa giao, chưa cho thuê
+33|190.3|2 Đất bằng chưa sử dụng BCS
+33|197.7|3 Đất đồi núi chưa sử dụng DCS
+33|205.1|4 Núi đá không có rừng cây NCS
+33|212.5|5 Đất có mặt nước chưa sử dụng MCS
+33|219.9|Ngày…...tháng…...năm …... Ngày…...tháng…...năm …...
+33|225.9|Người lập biểu Cơ quan có chức năng quản lý đất đai(3)
+33|233.7|(Ký, ghi rõ họ tên) (Ký tên, đóng dấu)
+33|260.8|Ghi chú: ( 1) 5(được bãi bỏ);
+33|267.8|6Ghi tên đơn vị hành chính cấp xã đối với trường hợp thống kê, kiểm đất đai cấp tỉnh;
+33|275.1|Ghi tên đơn vị hành chính cấp tỉnh đối với trường hợp thống kê, kiểm đất đai các vùng kinh tế - xã hội và cả nước.
+33|281.6|(2) Đối với địa phương có khu vực chưa thống nhất đường địa giới đơn vị hành chính và khu vực chưa được xác định thì tổng hợp diện tích đất vào cột này.
+33|288.4|(3) Cơ quan có chức năng quản lý đất đai: Ghi tên cơ quan quản lý đất đai của cấp thực hiện thống kê, kiểm kê đất đai.
+33|316.0|3 Cụm từ “huyện:...” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+33|323.0|4 Từ “huyện,” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+33|329.8|5 Cụm từ “Ghi tên đơn vị hành chính cấp xã đối với trường hợp thống kê, kiểm kê đất đai cấp huyện;” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+33|336.8|6 Cụm từ “Ghi tên đơn vị hành chính cấp huyện đối với trường hợp thống kê, kiểm kê đất đai cấp tỉnh;” được thay thế bằng cụm từ “Ghi tên đơn vị hành chính cấp xã đối với trường hợp thống kê, kiểm kê đất đai cấp tỉnh” theo quy định tại điểm a khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu
+33|344.1|lực kể từ ngày 01 tháng 7 năm 2025.
+34|51.9|CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+34|60.0|Biểu 04/TKKK Độc lập - Tự do - Hạnh Phúc Đơn vị báo cáo:
+34|76.0|CƠ CẤU, DIỆN TÍCH THEO LOẠI ĐẤT, ĐỐI TƯỢNG SỬ DỤNG ĐẤT VÀ ĐỐI TƯỢNG ĐƯỢC GIAO QUẢN LÝ ĐẤT Xã:………………….….…….…
+34|83.4|(Đến ngày 31/12/…………) ..7
+34|92.2|Tỉnh:……………….……………
+34|113.2|Cơ cấu, diện tích theo đối tượng được giao quản lý
+34|116.6|Cơ cấu, diện tích đất theo đối tượng sử dụng đất
+34|120.1|đất
+34|127.4|Cá nhân trong nước, người
+34|134.4|Việt Nam định cư ở nước Tổ chức trong nước (TCC)
+34|138.1|Cơ quan nhà
+34|141.2|ngoài (CNC) Tổ chức Người gốc
+34|145.0|Tổ chức tôn Tổ chức kinh nước, cơ
+34|148.2|Tổng số Cơ quan nhà Cộng đồng nước ngoài Việt Nam Đơn vị sự Cộng đồng
+34|151.9|giáo, tổ chức tế có vốn đầu quan đảng Tổ chức kinh
+34|155.3|Thứ Người Việt nước, cơ quan Tổ chức xã dân cư có chức năng định cư ở nghiệp công dân cư
+34|158.8|Loại đất Mã Đơn vị sự tôn giáo trực tư nước và đơn vị vũ tế (KTQ)
+34|162.2|tự Cá nhân trong Nam định cư ở đảng và đơn hội, tổ chức Tổ chức kinh Tổ chức khác (CDS) ngoại giao nước ngoài lập (TSQ) (CDQ)
+34|165.7|nghiệp công thuộc (TTG) ngoài (TVN) trang nhân
+34|169.1|nước (CNV) nước ngoài vị vũ trang xã hội - nghề tế (TKT) (TKH) (TNG) (CNN)
+34|172.6|lập (TSN) dân (TCQ)
+34|176.3|(CNN) nhân dân nghiệp (TXH)
+34|183.1|(TCN)
+34|190.6|Cơ Diện Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ
+34|194.1|Diện Diện Cơ cấu Cơ cấu
+34|197.5|cấu tích tích cấu tích cấu tích cấu tích cấu tích cấu tích cấu tích cấu tích cấu tích cấu tích cấu tích cấu tích cấu tích cấu tích cấu
+34|200.9|tích (ha) tích (ha) (%) (%)
+34|204.4|(%) (ha) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%)
+34|211.8|(1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11) (12) (13) (14) (15) (16) (17) (18) (19) (20) (21) (22) (23) (24) (25) (26) (27) (28) (29) (30) (31) (32) (33) (34) (35) (36) (37)
+34|219.1|Tổng diện tích
+34|226.6|I Nhóm đất nông nghiệp NNP
+34|234.0|1 Đất trồng cây hằng năm CHN
+34|241.3|1.1 Đất trồng lúa LUA
+34|248.8|1.1.1 Đất chuyên trồng lúa LUC
+34|256.2|1.1.2 Đất trồng lúa còn lại LUK
+34|263.5|1.2 Đất trồng cây hằng năm khác HNK
+34|271.0|2 Đất trồng cây lâu năm CLN
+34|278.4|3 Đất lâm nghiệp LNP
+34|285.7|3.1 Đất rừng đặc dụng RDD
+34|293.2|3.2 Đất rừng phòng hộ RPH
+34|300.6|3.3 Đất rừng sản xuất RSX
+34|307.9|Trong đó: Đất rừng sản xuất là rừng tự
+34|311.4|RSN
+34|314.9|nhiên
+34|322.3|4 Đất nuôi trồng thủy sản NTS
+34|329.7|5 Đất chăn nuôi tập trung CNT
+34|337.1|6 Đất làm muối LMU
+34|344.6|7 Đất nông nghiệp khác NKH
+34|351.9|II Nhóm đất phi nông nghiệp PNN
+34|359.3|1 Đất ở OTC
+34|366.8|1.1 Đất ở tại nông thôn ONT
+34|374.1|1.2 Đất ở tại đô thị ODT
+34|381.5|2 Đất xây dựng trụ sở cơ quan TSC
+34|389.0|3 Đất quốc phòng, an ninh CQA
+34|396.3|3.1 Đất quốc phòng CQP
+34|403.7|3.2 Đất an ninh CAN
+34|411.0|4 Đất xây dựng công trình sự nghiệp DSN
+34|418.5|4.1 Đất xây dựng cơ sở văn hóa DVH
+34|425.9|4.2 Đất xây dựng cơ sở xã hội DXH
+34|433.2|4.3 Đất xây dựng cơ sở y tế DYT
+34|440.7|4.4 Đất xây dựng cơ sở giáo dục và đào tạo DGD
+34|448.1|4.5 Đất xây dựng cơ sở thể dục, thể thao DTT
+34|455.4|4.6 Đất xây dựng cơ sở khoa học và công nghệ DKH
+34|462.9|4.7 Đất xây dựng cơ sở môi trường DMT
+34|470.4|4.8 Đất xây dựng cơ sở khí tượng thủy văn DKT
+34|477.7|4.9 Đất xây dựng cơ sở ngoại giao DNG
+34|485.1|4.10 Đất xây dựng công trình sự nghiệp khác DSK
+34|492.6|5 Đất sản xuất, kinh doanh phi nông nghiệp CSK
+34|499.9|5.1 Đất khu công nghiệp, cụm công nghiệp SCC
+34|507.3|5.1.1 Đất khu công nghiệp SKK
+34|514.8|5.1.2 Đất cụm công nghiệp SKN
+34|522.1|5.1.3 Đất khu công nghệ thông tin tập trung SCT
+34|529.5|5.2 Đất thương mại, dịch vụ TMD
+34|537.0|5.3 Đất cơ sở sản xuất phi nông nghiệp SKC
+34|544.3|5.4 Đất sử dụng cho hoạt động khoáng sản SKS
+35|36.1|Cơ cấu, diện tích theo đối tượng được giao quản lý
+35|39.6|Cơ cấu, diện tích đất theo đối tượng sử dụng đất
+35|43.1|đất
+35|50.4|Cá nhân trong nước, người
+35|57.3|Việt Nam định cư ở nước Tổ chức trong nước (TCC)
+35|61.1|Cơ quan nhà
+35|64.2|ngoài (CNC) Tổ chức Người gốc
+35|67.9|Tổ chức tôn Tổ chức kinh nước, cơ
+35|71.2|Tổng số Cơ quan nhà Cộng đồng nước ngoài Việt Nam Đơn vị sự Cộng đồng
+35|74.9|giáo, tổ chức tế có vốn đầu quan đảng Tổ chức kinh
+35|78.2|Thứ Người Việt nước, cơ quan Tổ chức xã dân cư có chức năng định cư ở nghiệp công dân cư
+35|81.7|Loại đất Mã Đơn vị sự tôn giáo trực tư nước và đơn vị vũ tế (KTQ)
+35|85.2|tự Cá nhân trong Nam định cư ở đảng và đơn hội, tổ chức Tổ chức kinh Tổ chức khác (CDS) ngoại giao nước ngoài lập (TSQ) (CDQ)
+35|88.7|nghiệp công thuộc (TTG) ngoài (TVN) trang nhân
+35|92.0|nước (CNV) nước ngoài vị vũ trang xã hội - nghề tế (TKT) (TKH) (TNG) (CNN)
+35|95.5|lập (TSN) dân (TCQ)
+35|99.2|(CNN) nhân dân nghiệp (TXH)
+35|106.1|(TCN)
+35|113.5|Cơ Diện Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ Diện Cơ
+35|117.0|Diện Diện Cơ cấu Cơ cấu
+35|120.5|cấu tích tích cấu tích cấu tích cấu tích cấu tích cấu tích cấu tích cấu tích cấu tích cấu tích cấu tích cấu tích cấu tích cấu tích cấu
+35|123.8|tích (ha) tích (ha) (%) (%)
+35|127.3|(%) (ha) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%) (ha) (%)
+35|134.8|(1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11) (12) (13) (14) (15) (16) (17) (18) (19) (20) (21) (22) (23) (24) (25) (26) (27) (28) (29) (30) (31) (32) (33) (34) (35) (36) (37)
+35|142.1|6 Đất sử dụng vào mục đích công cộng CCC
+35|149.5|6.1 Đất công trình giao thông DGT
+35|157.0|6.2 Đất công trình thủy lợi DTL
+35|164.3|6.3 Đất công trình cấp nước, thoát nước DCT
+35|171.7|6.4 Đất công trình phòng, chống thiên tai DPC
+35|179.2|Đất có di tích lịch sử - văn hóa danh lam
+35|182.5|6.5 DDD
+35|186.0|thắng cảnh, di sản thiên nhiên
+35|193.5|6.6 Đất công trình xử lý chất thải DRA
+35|200.9|Đất công trình năng lượng, chiếu sáng
+35|204.3|6.7 DNL
+35|207.7|công cộng
+35|215.2|Đất công trình hạ tầng bưu chính, viễn
+35|218.5|6.8 DBV
+35|222.0|thông, công nghệ thông tin
+35|229.5|6.9 Đất chợ dân sinh, chợ đầu mối DCH
+35|236.9|Đất khu vui chơi, giải trí công cộng, sinh
+35|240.3|6.10 DKV
+35|243.7|hoạt cộng đồng
+35|251.2|7 Đất tôn giáo TON
+35|258.5|8 Đất tín ngưỡng TIN
+35|265.9|Đất nghĩa trang, nhà tang lễ, cơ sở hỏa
+35|269.4|9 NTD
+35|272.8|táng; đất cơ sở lưu trữ tro cốt
+35|280.2|10 Đất có mặt nước chuyên dùng TVC
+35|287.7|Đất có mặt nước chuyên dùng dạng ao,
+35|291.1|10.1 MNC
+35|294.5|hồ, đầm, phá
+35|301.9|Đất có mặt nước dạng sông, ngòi, kênh,
+35|305.4|10.2 SON
+35|308.8|rạch, suối
+35|316.2|11 Đất phi nông nghiệp khác PNK
+35|323.7|III Nhóm đất chưa sử dụng CSD
+35|331.0|Đất do Nhà nước thu hồi theo quy định của
+35|334.5|1 CGT
+35|338.0|pháp luật đất đai chưa giao, chưa cho thuê
+35|345.4|2 Đất bằng chưa sử dụng BCS
+35|352.7|3 Đất đồi núi chưa sử dụng DCS
+35|360.2|4 Núi đá không có rừng cây NCS
+35|367.6|5 Đất có mặt nước chưa sử dụng MCS
+35|374.9|Ngày…...tháng…...năm …... Ngày…...tháng…...năm …...
+35|385.4|Người lập biểu
+35|381.9|UBND cấp xã/Cơ q
+35|388.7|đ
+35|381.9|u
+35|388.7|ất
+35|381.9|a n
+35|388.7|đ a
+35|381.9|c
+35|388.7|i
+35|381.9|ó
+35|387.8|(1 )
+35|381.9|c hức năng quản lý
+35|395.7|(Ký, ghi rõ họ tên) (Ký tên, đóng dấu)
+35|422.8|G hi chú: (1) Cơ quan có chức năng quản lý đất đ ai: G hi tên cơ q uan qu ản lý đ ất đai củ a cấp th ực hiện thống kê , kiểm kê đất đa i.
+35|437.6|7 Cụm từ “huyện:...” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+36|51.9|CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+36|60.0|Biểu 05/TKKK Độc lập - Tự do - Hạnh Phúc Đơn vị báo cáo:
+36|68.0|CHU CHUYỂN DIỆN TÍCH CỦA CÁC LOẠI ĐẤT Xã:….............…......……
+36|75.4|(Từ ngày ...... /...... /......đến ngày 31/12/………) ..8
+36|84.1|Tỉnh:……………………
+36|92.2|Đơn vị tính diện tích: ha
+36|113.1|STT Loại đất Mã N … ăm .. LUA HNK CLN RDD RPH RSX NTS CNT LMU NKH ONT ODT TSC CQP CAN DVH DXH DYT DGD DTT DKH DMT DKT DNG DSK SKK SKN SCT TMD SKC SKS DGT DTL DCT DPC DDD DRA DNL DBV DCH DKV TON TIN NTD MNC SON PNK CGT BCS DCS NCS MCS k G h i á ả c m (2 )
+36|125.0|(1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11) (12) (13) (14) (15) (16) (17) (18) (19) (20) (21) (22) (23) (24) (25) (26) (27) (28) (29) (30) (31) (32) (33) (34) (35) (36) (37) (38) (39) (40) (41) (42) (43) (44) (45) (46) (47) (48) (49) (50) (51) (52) (53) (54) (55) (56) (57)
+36|132.0|1 Đất trồng lúa LUA -
+36|140.1|2 Đ kh ấ á t c t rồng cây hằng năm HNK -
+36|153.0|3 Đất trồng cây lâu năm CLN -
+36|163.6|4 Đất rừng đặc dụng RDD -
+36|174.0|5 Đất rừng phòng hộ RPH -
+36|184.6|6 Đất rừng sản xuất RSX -
+36|195.1|7 Đất nuôi trồng thủy sản NTS -
+36|205.6|8 Đất chăn nuôi tập trung CNT -
+36|216.1|9 Đất làm muối LMU -
+36|226.6|10 Đất nông nghiệp khác NKH -
+36|237.1|11 Đất ở tại nông thôn ONT -
+36|247.6|12 Đất ở tại đô thị ODT -
+36|258.1|13 Đất xây dựng trụ sở cơ quan TSC -
+36|268.6|14 Đất quốc phòng CQP -
+36|279.1|15 Đất an ninh CAN -
+36|289.6|16 Đất xây dựng cơ sở văn hóa DVH -
+36|300.1|17 Đất xây dựng cơ sở xã hội DXH -
+36|310.6|18 Đất xây dựng cơ sở y tế DYT -
+36|319.3|19 Đ và ấ t đ x ào â y t ạ d o ự ng cơ sở giáo dục DGD -
+36|331.3|20 Đ th ấ ể t t x h â a y o dựng cơ sở thể dục, DTT -
+36|343.3|21 Đ và ấ t c ô x n ây g d n ự gh n ệ g cơ sở khoa học DKH -
+36|358.2|22 Đ trư ất ờ x n â g y dựng cơ sở môi DMT -
+36|375.8|23 Đ th ấ ủ t y x v â ă y n d ựng cơ sở khí tượng DKT -
+36|393.6|24 Đ gi ấ a t o x ây dựng cơ sở ngoại DNG -
+36|411.3|25 Đ ng ấ h t i x ệ â p y k d h ự ác n g công trình sự DSK -
+36|429.1|26 Đất khu công nghiệp SKK -
+36|444.0|27 Đất cụm công nghiệp SKN -
+36|458.8|28 Đ tậ ấ p t t k ru h n u g c ông nghệ thông tin SCT -
+36|479.5|29 Đất thương mại, dịch vụ TMD -
+36|494.4|30 Đ ng ấ h t i c ệ ơ p sở sản xuất phi nông SKC -
+36|512.1|31 Đ kh ấ o t á s n ử g d s ụ ả n n g cho hoạt động SKS -
+36|529.5|32 Đất công trình giao thông DGT -
+36|542.0|33 Đất công trình thủy lợi DTL -
+37|36.0|STT Loại đất Mã N … ăm .. LUA HNK CLN RDD RPH RSX NTS CNT LMU NKH ONT ODT TSC CQP CAN DVH DXH DYT DGD DTT DKH DMT DKT DNG DSK SKK SKN SCT TMD SKC SKS DGT DTL DCT DPC DDD DRA DNL DBV DCH DKV TON TIN NTD MNC SON PNK CGT BCS DCS NCS MCS k G h i á ả c m (2 )
+37|47.9|(1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11) (12) (13) (14) (15) (16) (17) (18) (19) (20) (21) (22) (23) (24) (25) (26) (27) (28) (29) (30) (31) (32) (33) (34) (35) (36) (37) (38) (39) (40) (41) (42) (43) (44) (45) (46) (47) (48) (49) (50) (51) (52) (53) (54) (55) (56) (57)
+37|56.0|34 Đ th ấ o t á c t ô n n ư g ớ c tr ình cấp nước, DCT -
+37|73.7|35 Đ th ấ iê t n c ô ta n i g trình phòng, chống DPC -
+37|88.6|Đất có di tích lịch sử - văn
+37|94.3|36 hóa danh lam thắng cảnh, di DDD -
+37|100.1|sản thiên nhiên
+37|109.2|37 Đ th ấ ả t i c ông trình xử lý chất DRA -
+37|127.0|38 Đ ch ấ i t ế u cô s n á g n g tr c ìn ô h n g n ă c n ộ g n g lư ợng, DNL -
+37|141.9|Đất công trình hạ tầng bưu
+37|147.6|39 chính, viễn thông, công nghệ DBV -
+37|153.4|thông tin
+37|162.5|40 Đ m ấ ố t i c hợ dân sinh, chợ đầu DCH -
+37|180.3|41 Đ cộ ấ n t g k , h s u in v h u h i o c ạ h t ơ c i, ộ g n i g ả i đ t ồ r n í g c ông DKV -
+37|195.9|42 Đất tôn giáo TON -
+37|205.4|43 Đất tín ngưỡng TIN -
+37|214.1|Đất nghĩa trang, nhà tang lễ,
+37|219.9|44 cơ sở hỏa táng; đất cơ sở lưu NTD -
+37|225.7|trữ tro cốt
+37|234.8|45 Đ dù ấ n t g c ó d ạ m n ặ g t a n o ư , ớ h c ồ , c h đ u ầm yê , n p há MNC -
+37|252.5|46 Đ ng ấ ò t i c , ó k ê m n ặ h t , n rạ ư c ớ h c , d su ạ ố n i g sông, SON -
+37|273.2|47 Đất phi nông nghiệp khác PNK -
+37|293.8|48
+37|285.2|Đ
+37|290.9|t đ
+37|302.3|t
+37|290.9|h
+37|302.3|h
+37|296.7|ấ
+37|285.2|ấ
+37|290.9|e
+37|302.3|u
+37|296.7|t
+37|285.2|t
+37|290.9|o
+37|302.3|ê
+37|296.7|đ
+37|285.2|d
+37|290.9|q a
+37|285.2|o
+37|290.9|i u c
+37|285.2|N
+37|290.9|y h
+37|285.2|h
+37|290.9|đ ư
+37|285.2|à
+37|290.9|ị a n
+37|285.2|n
+37|290.9|h g
+37|285.2|ư
+37|290.9|i c a
+37|285.2|ớ
+37|290.9|ủ o
+37|285.2|c
+37|290.9|a ,
+37|285.2|t
+37|290.9|c p
+37|285.2|h
+37|290.9|h h
+37|285.2|u
+37|290.9|ư á
+37|285.2|h
+37|290.9|a p
+37|285.2|ồ
+37|290.9|c l
+37|285.2|i
+37|290.9|u h ậ o t CGT -
+37|311.2|49 Đất bằng chưa sử dụng BCS -
+37|323.7|50 Đất đồi núi chưa sử dụng DCS -
+37|336.2|51 Núi đá không có rừng cây NCS -
+37|346.4|52 Đất có mặt nước chưa sử MCS -
+37|352.2|dụng
+37|358.2|53 Tăng khác (2)
+37|370.6|Diện tích năm thống kê, kiểm kê - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+37|382.6|Ngày…...tháng…...năm …... Ngày…...tháng…...năm …...
+37|388.0|Người lập biểu UBND cấp xã/Cơ quan có chức năng quản lý đất đai(1)
+37|394.2|(Ký, ghi rõ họ tên) (Ký tên, đóng dấu)
+37|405.2|Ghi chú: (1) Cơ quan có chức năng quản lý đất đai: Ghi tên cơ quan quản lý đất đai của cấp thực hiện thống kê, kiểm kê đất đai.
+37|417.2|đ ơ n
+37|411.0|( 2
+37|417.2|v
+37|411.0|)
+37|417.2|ị
+37|411.4|T
+37|417.2|hà
+37|411.4|ổ
+37|417.2|n
+37|411.4|n
+37|417.2|h
+37|411.4|g
+37|417.2|c
+37|411.4|h
+37|417.2|h
+37|411.4|ợ
+37|417.2|í
+37|411.4|p
+37|417.2|n h
+37|411.4|d
+37|417.2|.
+37|411.4|i ện tích các lo ại đất có s ự tăng , giảm so với năm th ống kê , kiểm k ê đất đ ai liền trước mà năm thống kê, kỳ kiểm k ê liền trước c hưa đư ợc tổn g hợp vào tổn g diện tích củ a
+37|429.2|8 Cụm từ “huyện:...” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+38|52.6|CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+38|66.5|Biểu 06/TKKKQPAN Độc lập - Tự do - Hạnh phúc
+38|86.3|THỐNG KÊ, KIỂM KÊ ĐẤT QUỐC PHÒNG, ĐẤT AN NINH
+38|106.1|Tỉnh, thành phố:……………………….
+38|119.9|(Đến ngày 31/12/…………)
+38|133.7|Đơn vị tính diện tích: ha
+38|147.9|Tình hình đo đạc lập bản đồ địa chính
+38|154.9|Trong đó diện tích kết hợp
+38|161.7|Diện tích hoặc trích đo địa chính, cấp Giấy chứng
+38|168.7|vào mục đích khác
+38|175.5|Thứ Đơn vị (hoặc điểm) Địa chỉ sử dụng đất quốc nhận
+38|182.7|Ghi chú
+38|189.6|tự sử dụng đất đất phòng/ đất Số Giấy Diện tích đã
+38|196.8|Loại đất kết Diện tích
+38|203.4|an ninh Diện tích chứng nhận cấp giấy
+38|210.6|hợp đã đo đạc
+38|217.4|đã cấp chứng nhận
+38|231.1|(1) (2) (3) (4) (5) (6) (7) (8) (9) (10)
+38|412.0|Ngày…...tháng…...năm …... Ngày…...tháng…...năm …...
+38|425.8|Đơn vị lập biểu Bộ Quốc phòng/Bộ Công an
+38|439.6|(T hủ trưởng đơn vị ký tê n, đóng d ấu) (Ký tên, đóng dấu)
+39|53.8|Phụ lục II:
+39|71.4|MÃ KÝ HIỆU LOẠI ĐẤT, MÃ KÝ HIỆU ĐỐI TƯỢNG SỬ DỤNG ĐẤT,
+39|86.3|MÃ KÝ HIỆU ĐỐI TƯỢNG ĐƯỢC GIAO QUẢN LÝ ĐẤT
+39|105.4|(Ban hành kèm theo Thông tư số 08/2024/TT-BTNMT ngày 31 tháng 7 năm
+39|119.8|của Bộ trưởng Bộ Tài nguyên và Môi trường)
+39|152.2|Thứ tự Chỉ tiêu Mã ký hiệu
+39|169.7|A LOẠI ĐẤT
+39|186.0|I Nhóm đất nông nghiệp NNP
+39|202.2|1 Đất trồng cây hằng năm CHN
+39|217.1|1.1 Đất trồng lúa LUA
+39|230.6|1.1.1 Đất chuyên trồng lúa LUC
+39|244.1|1.1.2 Đất trồng lúa còn lại LUK
+39|257.7|1.2 Đất trồng cây hằng năm khác HNK
+39|272.6|2 Đất trồng cây lâu năm CLN
+39|287.4|3 Đất lâm nghiệp LNP
+39|300.9|3.1 Đất rừng đặc dụng RDD
+39|314.4|3.2 Đất rừng phòng hộ RPH
+39|327.9|3.3 Đất rừng sản xuất RSX
+39|342.8|Trong đó: Đất rừng sản xuất là rừng tự nhiên RSN
+39|361.8|4 Đất nuôi trồng thủy sản NTS
+39|383.3|5 Đất chăn nuôi tập trung CNT
+39|401.9|6 Đất làm muối LMU
+39|418.1|7 Đất nông nghiệp khác NKH
+39|434.5|II Nhóm đất phi nông nghiệp PNN
+39|450.7|1 Đất ở OTC
+39|467.0|1.1 Đất ở tại nông thôn ONT
+39|481.9|1.2 Đất ở tại đô thị ODT
+39|495.3|2 Đất xây dựng trụ sở cơ quan TSC
+39|508.9|3 Đất quốc phòng, an ninh CQA
+39|522.3|3.1 Đất quốc phòng CQP
+39|535.9|3.2 Đất an ninh CAN
+39|551.0|4 Đất xây dựng công trình sự nghiệp DSN
+39|566.1|4.1 Đất xây dựng cơ sở văn hóa DVH
+39|579.5|4.2 Đất xây dựng cơ sở xã hội DXH
+39|593.1|4.3 Đất xây dựng cơ sở y tế DYT
+39|606.5|4.4 Đất xây dựng cơ sở giáo dục và đào tạo DGD
+39|620.1|4.5 Đất xây dựng cơ sở thể dục, thể thao DTT
+39|633.6|4.6 Đất xây dựng cơ sở khoa học và công nghệ DKH
+39|647.1|4.7 Đất xây dựng cơ sở môi trường DMT
+39|660.6|4.8 Đất xây dựng cơ sở khí tượng thủy văn DKT
+39|674.1|4.9 Đất xây dựng cơ sở ngoại giao DNG
+39|687.6|4.10 Đất xây dựng công trình sự nghiệp khác DSK
+39|702.7|5 Đất sản xuất, kinh doanh phi nông nghiệp CSK
+39|717.8|5.1 Đất khu công nghiệp, cụm công nghiệp SCC
+39|732.7|5.1.1 Đất khu công nghiệp SKK
+39|749.0|5.1.2 Đất cụm công nghiệp SKN
+39|765.2|5.1.3 Đất khu công nghệ thông tin tập trung SCT
+39|781.4|5.2 Đất thương mại, dịch vụ TMD
+40|54.7|Thứ tự Chỉ tiêu Mã ký hiệu
+40|70.9|5.3 Đất cơ sở sản xuất phi nông nghiệp SKC
+40|87.2|5.4 Đất sử dụng cho hoạt động khoáng sản SKS
+40|103.4|6 Đất sử dụng vào mục đích công cộng CCC
+40|118.3|6.1 Đất công trình giao thông DGT
+40|131.9|6.2 Đất công trình thủy lợi DTL
+40|145.3|6.3 Đất công trình cấp nước, thoát nước DCT
+40|158.9|6.4 Đất công trình phòng, chống thiên tai DPC
+40|172.3|6.5 Đất có di tích lịch sử - văn hóa, danh lam thắng cảnh, di sản thiên nhiên DDD
+40|185.9|6.6 Đất công trình xử lý chất thải DRA
+40|199.3|6.7 Đất công trình năng lượng, chiếu sáng công cộng DNL
+40|212.9|6.8 Đất công trình hạ tầng bưu chính, viễn thông, công nghệ thông tin DBV
+40|226.3|6.9 Đất chợ dân sinh, chợ đầu mối DCH
+40|239.9|6.10 Đất khu vui chơi, giải trí công cộng, sinh hoạt cộng đồng DKV
+40|253.4|7 Đất tôn giáo TON
+40|266.9|8 Đất tín ngưỡng TIN
+40|280.4|Đất nghĩa trang, nhà tang lễ, cơ sở hỏa táng; đất cơ sở lưu trữ
+40|286.8|9 NTD
+40|293.4|tro cốt
+40|306.9|10 Đất có mặt nước chuyên dùng TVC
+40|320.4|10.1 Đất có mặt nước chuyên dùng dạng ao, hồ, đầm, phá MNC
+40|333.9|10.2 Đất có mặt nước dạng sông, ngòi, kênh, rạch, suối SON
+40|347.4|11 Đất phi nông nghiệp khác PNK
+40|362.3|III Nhóm đất chưa sử dụng CSD
+40|377.2|Đất do Nhà nước thu hồi theo quy định của pháp luật đất đai chưa giao,
+40|383.7|1 CGT
+40|390.2|chưa cho thuê
+40|405.0|2 Đất bằng chưa sử dụng BCS
+40|421.2|3 Đất đồi núi chưa sử dụng DCS
+40|437.6|4 Núi đá không có rừng cây NCS
+40|453.8|5 Đất có mặt nước chưa sử dụng MCS
+40|470.0|B ĐỐI TƯỢNG SỬ DỤNG ĐẤT
+40|484.9|Cá nhân trong nước, người Việt Nam định cư ở nước ngoài là công dân
+40|491.5|1 CNC
+40|497.9|Việt Nam
+40|511.4|1.1 Cá nhân trong nước CNV
+40|524.9|1.2 Người Việt Nam định cư ở nước ngoài là công dân Việt Nam CNN
+40|538.4|2 Tổ chức trong nước TCC
+40|551.9|2.1 Cơ quan nhà nước, cơ quan đảng và đơn vị vũ trang nhân dân TCN
+40|565.4|2.2 Đơn vị sự nghiệp công lập TSN
+40|578.9|2.3 Tổ chức xã hội, tổ chức xã hội - nghề nghiệp TXH
+40|592.4|2.4 Tổ chức kinh tế TKT
+40|605.9|2.5 Tổ chức khác TKH
+40|620.8|3 Tổ chức tôn giáo, tổ chức tôn giáo trực thuộc TTG
+40|637.0|4 Cộng đồng dân cư CDS
+40|653.4|5 Tổ chức nước ngoài có chức năng ngoại giao TNG
+40|669.6|6 Người gốc Việt Nam định cư ở nước ngoài NGV
+40|685.8|7 Tổ chức kinh tế có vốn đầu tư nước ngoài TVN
+40|702.1|C ĐỐI TƯỢNG ĐƯỢC GIAO QUẢN LÝ ĐẤT
+40|718.3|1 Cơ quan nhà nước, cơ quan đảng và đơn vị vũ trang nhân dân TCQ
+40|734.6|2 Đơn vị sự nghiệp công lập TSQ
+40|750.8|3 Tổ chức kinh tế KTQ
+40|767.0|4 Cộng đồng dân cư CDQ
+41|55.8|Phụ lục III:
+41|80.5|DANH SÁCH CÁC KHOANH ĐẤT THỐNG KÊ, KIỂM KÊ ĐẤT ĐAI
+41|100.6|(Đến ngày 31/12/…………)
+41|120.0|Xã: ………………………….. 1 tỉnh:…………………..
+41|140.3|(Ban hành kèm theo Thông tư số 08/2024/TT-BTNMT ngày 31 tháng 7 năm
+41|155.2|của Bộ trưởng Bộ Tài nguyên và Môi trường)
+41|189.7|Mã loại Mã khu
+41|195.4|Thứ tự Mã loại đất Mã đối tượng
+41|202.4|Diện tích đất sử vực
+41|208.7|khoanh Ghi chú
+41|213.1|(m2) Hiện Kỳ dụng Hiện Kỳ tổng
+41|221.4|đất
+41|225.8|trạng trước kết hợp trạng trước hợp
+41|247.8|(1) (2) (3) (4) (5) (6) (7) (8) (9)
+41|622.9|Ngày…...tháng…...năm …… Ngày…...tháng…...năm ……
+41|638.6|Người lập biểu TM. Ủy ban nhân dân (cấp xã)
+41|654.3|(Ký, ghi rõ họ tên) (Ký tên, đóng dấu)
+41|694.4|1 Cụm từ “huyện:...” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có
+41|706.7|hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+42|31.9|Phụ lục IV:
+42|58.6|DANH SÁCH CÁC TRƯỜNG HỢP BIẾN ĐỘNG TRONG NĂM THỐNG KÊ ĐẤT ĐAI VÀ KỲ KIỂM KÊ ĐẤT ĐAI
+42|71.2|(Đến ngày 31/12/…………)
+42|83.0|Xã: …………………………..1 tỉnh:…………………..
+42|102.7|(Ban hành kèm theo Thông tư số 08/2024/TT-BTNMT ngày 31 tháng 7 năm
+42|116.5|của Bộ trưởng Bộ Tài nguyên và Môi trường)
+42|136.6|Thông tin khoanh Kết quả kiểm tra
+42|141.6|Thông tin do Ủy ban nhân dân cấp xã/2Văn phòng Đăng ký đất đai xác định
+42|148.1|đất thực địa của cấp xã
+42|160.1|Số hiệu thửa đất Mã loại đất Mã loại đối tượng
+42|166.1|Diện tích có Trước
+42|171.9|Trước Sau Tên người sử Địa chỉ thửa Sau biến
+42|177.5|biến động Trước biến Sau biến Trước biến Sau biến biến Nội dung thay đổi
+42|183.3|biến biến dụng đất đất động
+42|188.3|(m2) động động động động động
+42|195.0|động động
+42|207.9|(1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11) (12)
+42|296.4|Ngày…...tháng…...năm …... Ngày…...tháng…...năm …… Ngày…...tháng…...năm …...
+42|311.8|Người lập biểu Ủy ban nhân dân cấp xã/3Văn phòng Đăng ký đất đai ..4
+42|330.2|(Ký, ghi rõ họ tên) (Ký tên, đóng dấu) (Ký, ghi rõ họ tên)
+42|371.5|Ghi chú:
+42|381.8|- Trường hợp thay đổi loại đối tượng sử dụng đất (do chuyển quyền hoặc do nhà nước thu hồi để giao hoặc cho đối tượng khác thuê, ...) thì tại cột 3 ghi lần lượt đối tượng trước khi biến động và
+42|392.3|đối tượng sau khi biến động;
+42|402.6|- Trường hợp có biến động về loại đất hoặc loại đối tượng sử dụng đất đối với một phần thửa đất thì chỉ cần thể hiện thông tin đối với phần diện tích có thay đổi về loại đối tượng sử dụng, loại đất;
+42|412.9|- Cột (10) và (11) do Ủy ban nhân dân xã xác nhận trong kỳ thống kê, kiểm kê đất đai;
+42|423.2|- Cột (12) do Ủy ban nhân dân xã kiểm tra thực địa và xác nhận trong kỳ kiểm kê đất đai.
+42|459.1|1 Cụm từ “huyện:...” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+42|469.5|2 Cụm từ “cơ quan có chức năng quản lý đất đai cấp huyện/” được thay thế bởi cụm từ "Ủy ban nhân dân cấp xã/" theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu
+42|480.5|lực kể từ ngày 01 tháng 7 năm 2025.
+42|490.2|3 Cụm từ “cơ quan có chức năng quản lý đất đai cấp huyện/” được thay thế bởi cụm từ "Ủy ban nhân dân cấp xã/" theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu
+42|501.1|lực kể từ ngày 01 tháng 7 năm 2025.
+42|510.9|4 Cụm từ “Công chức địa chính cấp xã” được bãi bỏ theo quy định tại điểm b khoản 2 Điều 10 của Thông tư số 23/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.

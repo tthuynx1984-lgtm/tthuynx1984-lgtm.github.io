@@ -1,0 +1,2317 @@
+1|88.5|QUỐC HỘI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|106.5|Độc lập - Tự do - Hạnh phúc
+1|124.5|Luật số: 58/2024/QH15
+1|159.0|LUẬT
+1|175.9|ĐẦU TƯ CÔNG
+1|206.4|Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
+1|231.3|Quốc hội ban hành Luật Đầu tư công.
+1|259.9|Chương I
+1|277.0|NHỮNG QUY ĐỊNH CHUNG
+1|315.5|Điều 1. Phạm vi điều chỉnh
+1|338.4|Luật này quy định việc quản lý nhà nước về đầu tư công; quản lý và sử dụng
+1|358.3|vốn đầu tư công; quyền, nghĩa vụ và trách nhiệm của cơ quan, đơn vị, tổ chức, cá
+1|378.4|nhân liên quan đến hoạt động đầu tư công.
+1|401.4|Điều 2. Đối tượng áp dụng
+1|424.3|Luật này áp dụng đối với cơ quan, đơn vị, tổ chức, cá nhân tham gia hoặc có
+1|444.4|liên quan đến hoạt động đầu tư công, quản lý và sử dụng vốn đầu tư công.
+1|467.4|Điều 3. Áp dụng Luật Đầu tư công, điều ước quốc tế, thỏa thuận quốc tế
+1|490.3|1. Việc quản lý, sử dụng vốn đầu tư công, hoạt động đầu tư công phải tuân thủ
+1|510.4|quy định của Luật này và quy định khác của pháp luật có liên quan.
+1|533.2|2. Trường hợp điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam
+1|553.0|là thành viên có quy định khác với quy định của Luật này thì áp dụng theo quy
+1|572.8|định của điều ước quốc tế đó.
+1|595.8|3. Việc thực hiện chương trình, dự án đầu tư công tại nước ngoài tuân thủ quy
+1|615.7|định của điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành
+1|635.8|viên, thỏa thuận quốc tế giữa bên Việt Nam với bên nước ngoài.
+1|658.8|4. Việc quản lý, sử dụng vốn đầu tư của Nhà nước tại doanh nghiệp thực hiện
+1|678.7|theo quy định của pháp luật về quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất,
+1|698.8|kinh doanh tại doanh nghiệp.
+1|721.6|Điều 4. Giải thích từ ngữ
+1|744.1|Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
+2|89.5|1. Báo cáo đề xuất chủ trương đầu tư là tài liệu trình bày các nội dung nghiên
+2|109.7|cứu sơ bộ về sự cần thiết, tính khả thi, tính hiệu quả, dự kiến nguồn vốn và mức
+2|129.9|vốn của chương trình đầu tư công, dự án nhóm B, nhóm C làm cơ sở để cấp có
+2|150.1|thẩm quyền quyết định chủ trương đầu tư.
+2|173.3|2. Báo cáo nghiên cứu tiền khả thi là tài liệu trình bày các nội dung nghiên cứu
+2|193.5|sơ bộ về sự cần thiết, tính khả thi, tính hiệu quả, tổng mức đầu tư, dự kiến nguồn
+2|213.7|vốn và mức vốn của dự án quan trọng quốc gia và dự án nhóm A làm cơ sở để cấp
+2|233.9|có thẩm quyền quyết định chủ trương đầu tư.
+2|257.1|3. Báo cáo nghiên cứu khả thi là tài liệu trình bày các nội dung nghiên cứu về
+2|277.3|sự cần thiết, mức độ khả thi, hiệu quả, nguồn vốn và mức vốn của chương trình, dự
+2|297.5|án đầu tư công làm cơ sở để cấp có thẩm quyền quyết định đầu tư.
+2|320.7|4. Bộ, cơ quan trung ương và địa phương là cơ quan, tổ chức được Thủ tướng
+2|340.9|Chính phủ giao kế hoạch đầu tư công, bao gồm:
+2|364.1|a) Cơ quan trung ương của tổ chức chính trị, Viện kiểm sát nhân dân tối cao,
+2|384.3|Tòa án nhân dân tối cao, Kiểm toán nhà nước, Văn phòng Trung ương Đảng, Văn
+2|404.5|phòng Chủ tịch nước, Văn phòng Quốc hội, Bộ, cơ quan ngang Bộ, cơ quan thuộc
+2|424.7|Chính phủ, cơ quan trung ương của Mặt trận Tổ quốc Việt Nam và của tổ chức
+2|444.9|chính trị - xã hội (sau đây gọi là Bộ, cơ quan trung ương);
+2|468.1|b) Ủy ban nhân dân cấp tỉnh;
+2|491.3|c) Doanh nghiệp nhà nước, cơ quan, tổ chức và doanh nghiệp khác được cơ
+2|511.5|quan nhà nước có thẩm quyền giao thực hiện nhiệm vụ, dự án đầu tư công bằng
+2|531.7|văn bản.
+2|554.9|5. Chương trình, dự án đầu tư công sử dụng vốn ODA, vốn vay ưu đãi nước
+2|575.1|ngoài gồm chương trình đầu tư công, dự án đầu tư, dự án hỗ trợ kỹ thuật chuẩn bị
+2|595.3|dự án đầu tư sử dụng vốn ODA, vốn vay ưu đãi nước ngoài.
+2|618.5|6. Chủ chương trình là cơ quan, tổ chức được giao chủ trì quản lý chương trình
+2|638.7|đầu tư công.
+2|661.9|7. Chủ đầu tư là cơ quan, tổ chức được giao trực tiếp quản lý dự án đầu tư công.
+2|685.1|8. Chủ trương đầu tư là quyết định của cấp có thẩm quyền về những nội dung
+2|705.3|chủ yếu của chương trình, dự án đầu tư, làm căn cứ để lập, trình và phê duyệt
+2|725.5|quyết định đầu tư chương trình, dự án đầu tư, quyết định phê duyệt báo cáo nghiên
+2|745.7|cứu khả thi dự án đầu tư công.
+3|88.9|9. Chương trình đầu tư công là một tập hợp các mục tiêu, nhiệm vụ, giải pháp
+3|108.4|nhằm thực hiện các mục tiêu phát triển kinh tế - xã hội.
+3|131.5|10. Chương trình mục tiêu quốc gia là chương trình đầu tư công nhằm thực
+3|151.7|hiện các mục tiêu kinh tế - xã hội của từng giai đoạn cụ thể trong phạm vi cả nước.
+3|174.9|11. Cơ quan chủ quản là Bộ, cơ quan trung ương và địa phương quy định tại
+3|195.1|khoản 4 Điều này quản lý chương trình, dự án.
+3|218.3|12. Cơ quan chuyên môn quản lý đầu tư công là đơn vị có chức năng quản lý
+3|238.5|đầu tư công thuộc Bộ Kế hoạch và Đầu tư; đơn vị được giao quản lý đầu tư công
+3|258.7|của Bộ, cơ quan trung ương, địa phương, đơn vị sự nghiệp công lập.
+3|281.9|13. Cơ quan quản lý nhà nước về đầu tư công bao gồm Chính phủ, Bộ Kế
+3|302.1|hoạch và Đầu tư, Ủy ban nhân dân các cấp.
+3|325.3|14. Dự án đầu tư công là dự án sử dụng toàn bộ hoặc một phần vốn đầu tư công.
+3|348.5|15. Dự án đầu tư công khẩn cấp là dự án đầu tư công được cấp có thẩm quyền
+3|368.7|quyết định nhằm kịp thời phòng, chống, khắc phục hậu quả thiên tai, thảm họa,
+3|388.9|dịch bệnh, thực hiện nhiệm vụ cấp bách để bảo đảm quốc phòng, an ninh, đối
+3|409.1|ngoại, nhiệm vụ chính trị của quốc gia.
+3|432.3|16. Đầu tư công là hoạt động đầu tư của Nhà nước vào các chương trình,
+3|452.5|nhiệm vụ, dự án và đối tượng đầu tư công khác theo quy định của Luật này.
+3|475.7|17. Đề xuất chương trình, dự án sử dụng vốn ODA, vốn vay ưu đãi nước ngoài
+3|495.9|là báo cáo bằng văn bản thuyết minh về sự cần thiết đầu tư, sự phù hợp với định
+3|516.1|hướng thu hút, quản lý và sử dụng vốn ODA, vốn vay ưu đãi nước ngoài từng thời
+3|536.3|kỳ, dự kiến cơ cấu nguồn vốn, nhà tài trợ và cơ chế tài chính trong nước làm cơ sở
+3|556.5|để cấp có thẩm quyền phê duyệt.
+3|579.7|18. Hoạt động đầu tư công bao gồm lập, thẩm định, quyết định chủ trương đầu
+3|599.9|tư, quyết định đầu tư chương trình, nhiệm vụ, dự án đầu tư công; lập, thẩm định,
+3|620.1|phê duyệt, giao, triển khai thực hiện kế hoạch đầu tư công; quản lý, sử dụng vốn
+3|640.3|đầu tư công; nghiệm thu, bàn giao chương trình, quyết toán dự án đầu tư công;
+3|660.5|theo dõi và đánh giá, kiểm tra, thanh tra kế hoạch, chương trình, nhiệm vụ, dự án
+3|680.7|đầu tư công.
+3|703.9|19. Kế hoạch đầu tư công là một tập hợp các mục tiêu, định hướng, danh mục
+3|724.1|chương trình, dự án đầu tư công; cân đối nguồn vốn đầu tư công, phương án phân
+3|744.3|bổ vốn, các giải pháp huy động nguồn lực và triển khai thực hiện.
+4|88.4|20. Nhiệm vụ chuẩn bị đầu tư là các hoạt động để lập đề xuất dự án đối với dự
+4|107.2|án sử dụng vốn ODA, vốn vay ưu đãi nước ngoài; lập, thẩm định, quyết định chủ
+4|126.0|trương đầu tư; lập, thẩm định, quyết định đầu tư dự án.
+4|147.8|21. Nhiệm vụ quy hoạch là các hoạt động được thực hiện để lập, công bố quy
+4|166.6|hoạch, lập, điều chỉnh quy hoạch và công bố quy hoạch điều chỉnh theo quy định
+4|185.4|của Luật Quy hoạch.
+4|207.2|22. Nợ đọng xây dựng cơ bản là giá trị khối lượng thực hiện đã được nghiệm
+4|226.0|thu của chương trình, nhiệm vụ, dự án nhưng chưa được cấp có thẩm quyền giao
+4|244.8|kế hoạch đầu tư công trung hạn, không bao gồm các dự án đầu tư công khẩn cấp.
+4|266.6|23. Phân cấp quản lý nhà nước về đầu tư công là xác định quyền hạn và trách
+4|285.4|nhiệm của cơ quan, tổ chức, cá nhân có thẩm quyền trong hoạt động đầu tư công.
+4|307.2|24. Vốn đầu tư công bao gồm vốn ngân sách nhà nước chi cho đầu tư công;
+4|326.0|vốn từ nguồn thu hợp pháp của các cơ quan nhà nước, đơn vị sự nghiệp công lập
+4|344.8|dành để đầu tư theo quy định của pháp luật.
+4|366.6|25. Vốn ngân sách trung ương là vốn chi cho đầu tư công thuộc ngân sách
+4|385.4|trung ương theo quy định của Luật Ngân sách nhà nước.
+4|407.2|26. Vốn ngân sách địa phương là vốn chi cho đầu tư công thuộc ngân sách địa
+4|426.0|phương theo quy định của Luật Ngân sách nhà nước.
+4|447.8|27. Vốn ngân sách trung ương bổ sung có mục tiêu cho ngân sách địa phương
+4|466.6|là vốn thuộc ngân sách trung ương bổ sung cho ngân sách địa phương để đầu tư
+4|485.4|chương trình, nhiệm vụ, dự án đầu tư công và đối tượng đầu tư công khác theo
+4|504.2|nhiệm vụ cụ thể được cấp có thẩm quyền quyết định.
+4|526.0|Điều 5. Đối tượng đầu tư công
+4|547.8|1. Đầu tư chương trình, dự án kết cấu hạ tầng kinh tế - xã hội.
+4|569.6|2. Đầu tư phục vụ hoạt động của cơ quan nhà nước, đơn vị sự nghiệp công lập,
+4|588.4|tổ chức chính trị, tổ chức chính trị - xã hội.
+4|610.2|3. Đầu tư và hỗ trợ hoạt động đầu tư cung cấp sản phẩm, dịch vụ công ích,
+4|629.0|phúc lợi xã hội.
+4|650.8|4. Đầu tư của Nhà nước tham gia thực hiện dự án theo phương thức đối tác
+4|669.6|công tư (dự án PPP) theo quy định của pháp luật về đầu tư theo phương thức đối
+4|688.4|tác công tư, bồi thường, chấm dứt hợp đồng dự án PPP trước thời hạn được cấp có
+4|707.2|thẩm quyền quyết định, chi trả phần giảm doanh thu các dự án PPP thuộc trách
+4|726.0|nhiệm của Nhà nước, thanh toán theo hợp đồng dự án đầu tư xây dựng công trình
+4|744.8|theo hình thức hợp đồng Xây dựng - Chuyển giao (dự án BT) bằng tiền.
+5|88.9|5. Đầu tư thực hiện nhiệm vụ quy hoạch.
+5|111.0|6. Cấp bù lãi suất tín dụng ưu đãi, phí quản lý; cấp vốn điều lệ cho các ngân hàng
+5|130.0|chính sách, quỹ tài chính nhà nước ngoài ngân sách; hỗ trợ đầu tư cho các đối tượng
+5|149.0|khác theo quyết định của Chính phủ hoặc quyết định của Thủ tướng Chính phủ.
+5|171.0|Chính phủ quy định trình tự, thủ tục thực hiện đầu tư tại khoản này.
+5|193.0|7. Bố trí vốn ngân sách địa phương để thực hiện chính sách tín dụng ưu đãi thông
+5|212.0|qua Ngân hàng Chính sách xã hội chi nhánh tỉnh, thành phố trực thuộc Trung ương.
+5|234.0|Chính phủ quy định điều kiện, tiêu chí, nguyên tắc bố trí vốn để ủy thác thực
+5|253.0|hiện chính sách tín dụng ưu đãi thông qua Ngân hàng Chính sách xã hội.
+5|275.0|Hội đồng nhân dân cấp tỉnh quyết định cơ chế, chính sách cụ thể và bố trí vốn
+5|294.0|ngân sách địa phương để thực hiện chính sách này. Ủy ban nhân dân cấp tỉnh thực
+5|313.0|hiện ủy thác vốn ngân sách địa phương để thực hiện chính sách ưu đãi theo quyết
+5|332.0|định của Hội đồng nhân dân cấp tỉnh.
+5|354.0|8. Đối tượng đầu tư công khác theo quy định của pháp luật có liên quan.
+5|376.0|Điều 6. Phân loại dự án đầu tư công
+5|398.0|1. Căn cứ vào tính chất, dự án đầu tư công được phân loại như sau:
+5|420.3|a) Dự án có cấu phần xây dựng là dự án sử dụng vốn đầu tư công để đầu tư xây
+5|439.6|dựng mới, cải tạo, nâng cấp, mở rộng dự án đã đầu tư xây dựng, bao gồm cả phần
+5|458.8|mua tài sản, mua trang thiết bị của dự án;
+5|481.2|b) Dự án không có cấu phần xây dựng là dự án sử dụng vốn đầu tư công để
+5|500.5|mua tài sản, nhận chuyển nhượng quyền sử dụng đất, mua, sửa chữa, nâng cấp
+5|519.7|trang thiết bị, máy móc và dự án khác không quy định tại điểm a khoản này;
+5|542.1|c) Trường hợp sử dụng vốn ngoài kế hoạch đầu tư công để thực hiện các nhiệm
+5|561.4|vụ, dự án quy định tại điểm a và điểm b khoản này được thực hiện theo quy định của
+5|580.6|pháp luật về ngân sách nhà nước và quy định khác của pháp luật có liên quan.
+5|603.0|2. Căn cứ mức độ quan trọng và quy mô, dự án đầu tư công được phân loại
+5|622.3|như sau:
+5|644.5|a) Dự án quan trọng quốc gia, dự án nhóm A, dự án nhóm B, dự án nhóm C
+5|663.9|theo tiêu chí quy định tại các điều 8, 9, 10 và 11 của Luật này;
+5|686.2|b) Cấp có thẩm quyền khi phê duyệt chủ trương đầu tư dự án quan trọng quốc
+5|705.4|gia, dự án nhóm A, nhóm B, nhóm C có quyền quyết định việc tách hoặc không
+5|724.8|tách nội dung bồi thường, hỗ trợ, tái định cư, giải phóng mặt bằng thành dự án
+5|744.1|thành phần độc lập.
+6|89.1|Thời gian thực hiện dự án thành phần độc lập bồi thường, hỗ trợ, tái định cư,
+6|108.8|giải phóng mặt bằng được tính trong tổng thời gian bố trí vốn thực hiện dự án quy
+6|128.5|định tại Điều 57 của Luật này;
+6|151.2|c) Dự án đầu tư công liên quan đến nhiều ngành, lĩnh vực khác nhau thì việc
+6|170.9|phân nhóm theo ngành, lĩnh vực dự án căn cứ vào tỷ trọng vốn đầu tư theo ngành,
+6|190.6|lĩnh vực chiếm tỷ trọng lớn nhất trong tổng mức đầu tư dự án;
+6|213.3|d) Dự án không thuộc các tiêu chí quy định tại các điều 8, 9, 10 và 11 của Luật
+6|233.0|này được áp dụng tiêu chí phân loại theo tổng mức đầu tư quy định tại khoản 5
+6|252.7|Điều 9, khoản 4 Điều 10 và khoản 4 Điều 11 của Luật này;
+6|275.4|đ) Chính phủ quy định chi tiết việc phân loại dự án đầu tư công quy định tại
+6|295.1|các điều 9, 10 và 11 của Luật này.
+6|317.8|Điều 7. Ngành, lĩnh vực sử dụng vốn đầu tư công
+6|340.5|1. Ngành, lĩnh vực sử dụng vốn đầu tư công bao gồm:
+6|363.2|a) Quốc phòng;
+6|385.9|b) An ninh và trật tự, an toàn xã hội;
+6|408.6|c) Giáo dục, đào tạo và giáo dục nghề nghiệp;
+6|431.3|d) Khoa học, công nghệ;
+6|454.0|đ) Y tế, dân số và gia đình;
+6|476.7|e) Văn hóa, thông tin;
+6|499.4|g) Phát thanh, truyền hình, thông tấn;
+6|522.1|h) Thể dục, thể thao;
+6|544.8|i) Bảo vệ môi trường;
+6|567.5|k) Các hoạt động kinh tế;
+6|590.2|l) Hoạt động của cơ quan nhà nước, đơn vị sự nghiệp công lập, tổ chức chính
+6|609.9|trị và tổ chức chính trị - xã hội;
+6|632.6|m) Bảo đảm xã hội;
+6|655.3|n) Ngành, lĩnh vực khác theo quy định của pháp luật.
+6|678.0|2. Chính phủ quy định chi tiết Điều này.
+6|700.7|Điều 8. Tiêu chí phân loại dự án quan trọng quốc gia
+6|723.4|Dự án quan trọng quốc gia là dự án đầu tư độc lập hoặc cụm công trình liên kết
+6|743.1|chặt chẽ với nhau thuộc một trong các tiêu chí sau đây:
+7|88.9|1. Sử dụng vốn đầu tư công từ 30.000 tỷ đồng trở lên;
+7|111.9|2. Ảnh hưởng lớn đến môi trường hoặc tiềm ẩn khả năng ảnh hưởng nghiêm
+7|131.8|trọng đến môi trường, bao gồm:
+7|154.9|a) Nhà máy điện hạt nhân;
+7|177.9|b) Sử dụng đất có yêu cầu chuyển mục đích sử dụng đất rừng đặc dụng từ 50 ha
+7|197.8|trở lên; rừng phòng hộ đầu nguồn, rừng phòng hộ biên giới từ 50 ha trở lên; rừng
+7|217.9|phòng hộ chắn gió, chắn cát bay, chắn sóng, lấn biển từ 500 ha trở lên; rừng sản
+7|237.9|xuất từ 1.000 ha trở lên;
+7|260.8|3. Sử dụng đất có yêu cầu chuyển mục đích sử dụng đất trồng lúa nước từ hai
+7|280.9|vụ trở lên với quy mô từ 500 ha trở lên;
+7|303.9|4. Di dân tái định cư từ 20.000 người trở lên ở miền núi, từ 50.000 người trở
+7|323.8|lên ở các vùng khác;
+7|346.9|5. Dự án đòi hỏi phải áp dụng cơ chế, chính sách đặc biệt cần được Quốc hội
+7|366.9|quyết định.
+7|389.8|Điều 9. Tiêu chí phân loại dự án nhóm A
+7|412.9|Trừ dự án quan trọng quốc gia quy định tại Điều 8 của Luật này, dự án thuộc
+7|432.9|một trong các tiêu chí sau đây là dự án nhóm A:
+7|455.8|1. Dự án không phân biệt tổng mức đầu tư thuộc một trong các trường
+7|475.9|hợp sau đây:
+7|498.9|a) Dự án sản xuất chất độc hại, chất nổ, trừ dự án sản xuất chất độc hại, chất nổ
+7|518.8|thuộc lĩnh vực quốc phòng, an ninh;
+7|541.9|b) Dự án hạ tầng khu công nghiệp, khu chế xuất, khu công nghệ cao;
+7|564.9|2. Dự án có tổng mức đầu tư từ 4.600 tỷ đồng trở lên thuộc lĩnh vực sau đây:
+7|587.8|a) Giao thông, bao gồm cầu, cảng biển, cảng sông, sân bay, đường sắt, đường
+7|607.9|quốc lộ;
+7|630.9|b) Công nghiệp điện;
+7|653.8|c) Khai thác dầu khí;
+7|676.9|d) Hóa chất, phân bón, xi măng;
+7|699.9|đ) Chế tạo máy, luyện kim;
+7|722.8|e) Khai thác, chế biến khoáng sản;
+7|745.9|g) Xây dựng khu nhà ở;
+8|88.9|3. Dự án có tổng mức đầu tư từ 3.000 tỷ đồng trở lên thuộc lĩnh vực sau đây:
+8|111.4|a) Giao thông, trừ dự án quy định tại điểm a khoản 2 Điều này;
+8|133.9|b) Thủy lợi, phòng chống thiên tai;
+8|156.4|c) Cấp thoát nước, xử lý rác thải và công trình hạ tầng kỹ thuật khác;
+8|178.9|d) Kỹ thuật điện;
+8|201.4|đ) Sản xuất thiết bị thông tin, điện tử;
+8|223.9|e) Hóa dược;
+8|246.4|g) Sản xuất vật liệu, trừ dự án quy định tại điểm d khoản 2 Điều này;
+8|268.9|h) Công trình cơ khí, trừ dự án quy định tại điểm đ khoản 2 Điều này;
+8|291.4|i) Bưu chính, viễn thông;
+8|313.9|4. Dự án có tổng mức đầu tư từ 2.000 tỷ đồng trở lên thuộc lĩnh vực sau đây:
+8|336.4|a) Sản xuất nông nghiệp, lâm nghiệp, diêm nghiệp, nuôi trồng thủy sản;
+8|358.9|b) Vườn quốc gia, khu bảo tồn thiên nhiên;
+8|381.4|c) Hạ tầng kỹ thuật khu đô thị mới;
+8|403.9|d) Công nghiệp, trừ dự án thuộc lĩnh vực công nghiệp quy định tại các
+8|423.4|khoản 1, 2 và 3 Điều này;
+8|445.9|5. Dự án có tổng mức đầu tư từ 1.600 tỷ đồng trở lên thuộc lĩnh vực sau đây:
+8|468.4|a) Y tế, văn hóa, xã hội, thông tin, giáo dục;
+8|490.9|b) Nghiên cứu khoa học, môi trường, công nghệ thông tin, phát thanh, truyền
+8|510.4|hình, tài chính, ngân hàng;
+8|532.9|c) Kho tàng;
+8|555.4|d) Du lịch, thể dục, thể thao;
+8|577.9|đ) Xây dựng dân dụng, trừ xây dựng khu nhà ở quy định tại điểm g khoản 2
+8|597.4|Điều này;
+8|619.9|e) Dự án thuộc lĩnh vực quốc phòng, an ninh, trừ dự án quy định tại các
+8|639.4|khoản 1, 2, 3 và 4 Điều này.
+8|661.9|Điều 10. Tiêu chí phân loại dự án nhóm B
+8|684.4|1. Dự án thuộc lĩnh vực quy định tại khoản 2 Điều 9 của Luật này có tổng mức
+8|703.9|đầu tư từ 240 tỷ đồng đến dưới 4.600 tỷ đồng.
+8|726.4|2. Dự án thuộc lĩnh vực quy định tại khoản 3 Điều 9 của Luật này có tổng mức
+8|745.9|đầu tư từ 160 tỷ đồng đến dưới 3.000 tỷ đồng.
+9|89.7|3. Dự án thuộc lĩnh vực quy định tại khoản 4 Điều 9 của Luật này có tổng mức
+9|110.2|đầu tư từ 120 tỷ đồng đến dưới 2.000 tỷ đồng.
+9|133.7|4. Dự án thuộc lĩnh vực quy định tại khoản 5 Điều 9 của Luật này có tổng mức
+9|154.2|đầu tư từ 90 tỷ đồng đến dưới 1.600 tỷ đồng.
+9|177.7|Điều 11. Tiêu chí phân loại dự án nhóm C
+9|201.2|1. Dự án thuộc lĩnh vực quy định tại khoản 2 Điều 9 của Luật này có tổng mức
+9|221.7|đầu tư dưới 240 tỷ đồng.
+9|245.2|2. Dự án thuộc lĩnh vực quy định tại khoản 3 Điều 9 của Luật này có tổng mức
+9|265.7|đầu tư dưới 160 tỷ đồng.
+9|289.2|3. Dự án thuộc lĩnh vực quy định tại khoản 4 Điều 9 của Luật này có tổng mức
+9|309.7|đầu tư dưới 120 tỷ đồng.
+9|333.2|4. Dự án thuộc lĩnh vực quy định tại khoản 5 Điều 9 của Luật này có tổng mức
+9|353.7|đầu tư dưới 90 tỷ đồng.
+9|377.2|Điều 12. Điều chỉnh tiêu chí phân loại dự án đầu tư công
+9|400.7|1. Quốc hội quyết định điều chỉnh tiêu chí phân loại dự án quan trọng quốc gia
+9|421.2|quy định tại Điều 8 của Luật này.
+9|444.7|2. Chính phủ trình Ủy ban Thường vụ Quốc hội quyết định điều chỉnh tiêu chí
+9|465.2|phân loại dự án đầu tư công quy định tại các điều 9, 10 và 11 của Luật này và báo
+9|485.7|cáo Quốc hội tại kỳ họp gần nhất.
+9|509.2|3. Việc điều chỉnh tiêu chí phân loại dự án đầu tư công quy định tại khoản 1 và
+9|529.7|khoản 2 Điều này được thực hiện trong trường hợp chỉ số giá có biến động lớn
+9|550.2|hoặc có điều chỉnh lớn về phân cấp quản lý đầu tư công liên quan đến tiêu chí phân
+9|570.7|loại dự án đầu tư công hoặc xuất hiện các yếu tố quan trọng khác tác động tới tiêu
+9|591.2|chí phân loại dự án đầu tư công.
+9|614.7|Điều 13. Nguyên tắc quản lý đầu tư công
+9|638.2|1. Tuân thủ quy định của pháp luật về đầu tư công.
+9|661.7|2. Phù hợp với chiến lược phát triển kinh tế - xã hội, kế hoạch phát triển kinh
+9|682.2|tế - xã hội 05 năm của quốc gia, quy hoạch có liên quan theo quy định của pháp
+9|702.7|luật về quy hoạch.
+9|726.2|3. Thực hiện đúng trách nhiệm và quyền hạn của cơ quan quản lý nhà nước, tổ
+9|746.7|chức, cá nhân liên quan đến đầu tư công.
+10|88.4|4. Quản lý việc sử dụng vốn đầu tư công theo đúng quy định đối với từng
+10|107.2|nguồn vốn; bảo đảm đầu tư tập trung, đồng bộ, chất lượng, tiết kiệm, hiệu quả và
+10|126.0|khả năng cân đối nguồn lực; không để thất thoát, lãng phí.
+10|147.8|5. Bảo đảm công khai, minh bạch trong hoạt động đầu tư công.
+10|169.6|Điều 14. Nội dung quản lý nhà nước về đầu tư công
+10|191.4|1. Ban hành và tổ chức thực hiện văn bản quy phạm pháp luật về đầu tư công.
+10|213.2|2. Xây dựng và tổ chức thực hiện chiến lược, chương trình, kế hoạch, giải
+10|232.0|pháp, chính sách đầu tư công.
+10|253.8|3. Theo dõi, cung cấp thông tin về quản lý và sử dụng vốn đầu tư công.
+10|275.6|4. Đánh giá hiệu quả đầu tư công; kiểm tra, thanh tra, giám sát việc thực hiện
+10|294.4|quy định của pháp luật về đầu tư công, việc tuân thủ kế hoạch đầu tư công.
+10|316.2|5. Xử lý vi phạm pháp luật, giải quyết khiếu nại, tố cáo của tổ chức, cá nhân
+10|335.0|liên quan đến hoạt động đầu tư công.
+10|356.8|6. Khen thưởng cơ quan, tổ chức, đơn vị, cá nhân có thành tích trong hoạt
+10|375.6|động đầu tư công.
+10|397.4|7. Hợp tác quốc tế về đầu tư công.
+10|419.2|Điều 15. Công khai, minh bạch trong đầu tư công
+10|441.0|1. Nội dung công khai, minh bạch trong đầu tư công bao gồm:
+10|462.8|a) Chính sách, pháp luật và việc tổ chức thực hiện chính sách, pháp luật trong
+10|481.6|quản lý và sử dụng vốn đầu tư công;
+10|503.4|b) Nguyên tắc, tiêu chí và định mức phân bổ vốn đầu tư công;
+10|525.2|c) Nguyên tắc, tiêu chí, căn cứ xác định danh mục dự án trong kế hoạch đầu tư
+10|544.0|công trung hạn và hằng năm;
+10|565.8|d) Kế hoạch, chương trình đầu tư công trên địa bàn; vốn bố trí cho từng
+10|584.6|chương trình theo từng năm, tiến độ thực hiện và giải ngân vốn chương trình đầu
+10|603.4|tư công;
+10|625.2|đ) Danh mục dự án trên địa bàn, bao gồm quy mô, tổng mức đầu tư, thời gian,
+10|644.0|địa điểm; báo cáo đánh giá tác động tổng thể của dự án tới địa bàn đầu tư;
+10|665.8|e) Kế hoạch phân bổ vốn đầu tư công trung hạn và hằng năm, bao gồm danh
+10|684.6|mục dự án và mức vốn đầu tư công bố trí cho từng dự án;
+10|706.4|g) Tình hình huy động các nguồn lực và nguồn vốn khác tham gia thực hiện dự
+10|725.2|án đầu tư công;
+10|747.0|h) Tình hình và kết quả thực hiện kế hoạch, chương trình, dự án;
+11|88.3|i) Tiến độ thực hiện và giải ngân của dự án;
+11|110.0|k) Kết quả nghiệm thu, đánh giá chương trình, dự án;
+11|131.7|l) Quyết toán vốn đầu tư công.
+11|153.4|2. Người đứng đầu cơ quan, tổ chức, đơn vị phải thực hiện việc công khai các
+11|172.1|nội dung đầu tư công theo quy định của pháp luật.
+11|191.6|Điều 16. Chi phí lập, thẩm định, theo dõi, kiểm tra, đánh giá, kế hoạch,
+11|207.6|chương trình, nhiệm vụ, dự án đầu tư công
+11|228.8|1. Chi phí lập, thẩm định báo cáo đề xuất chủ trương đầu tư chương trình đầu
+11|247.5|tư công sử dụng nguồn chi thường xuyên của cơ quan, đơn vị thực hiện các nhiệm
+11|266.2|vụ này.
+11|288.1|2. Chi phí thực hiện nhiệm vụ chuẩn bị đầu tư được sử dụng từ nguồn vốn đầu
+11|307.1|tư công, chi thường xuyên của ngân sách nhà nước, các nguồn vốn hợp pháp khác
+11|326.1|và thực hiện quyết toán trong giá trị tổng mức đầu tư của dự án.
+11|348.1|Trường hợp dự án không được cấp có thẩm quyền quyết định chủ trương đầu
+11|367.1|tư, quyết định đầu tư, các khoản chi thực hiện nhiệm vụ chuẩn bị đầu tư dự án
+11|386.1|được hạch toán và quyết toán theo quy định của Chính phủ.
+11|408.1|3. Chi phí lập, thẩm định kế hoạch đầu tư công sử dụng nguồn chi thường
+11|427.1|xuyên của cơ quan, đơn vị lập, thẩm định kế hoạch.
+11|449.1|4. Chi phí theo dõi, kiểm tra, đánh giá kế hoạch, chương trình, dự án sử dụng
+11|468.1|nguồn chi thường xuyên của cơ quan, đơn vị thực hiện các nhiệm vụ này.
+11|490.1|5. Đối với chương trình, dự án sử dụng vốn ODA, vốn vay ưu đãi nước ngoài,
+11|509.1|khuyến khích nhà tài trợ hỗ trợ tài chính để thanh toán các chi phí quy định tại Điều này.
+11|531.1|Điều 17. Các hành vi bị nghiêm cấm trong đầu tư công
+11|553.1|1. Quyết định chủ trương đầu tư hoặc quyết định điều chỉnh chủ trương đầu tư
+11|572.1|không phù hợp với chiến lược, quy hoạch, kế hoạch; không xác định được nguồn
+11|591.1|vốn và khả năng cân đối vốn; không đúng thẩm quyền, trình tự, thủ tục theo quy
+11|610.1|định của pháp luật.
+11|632.1|2. Quyết định đầu tư chương trình, dự án khi chưa được cấp có thẩm quyền
+11|651.1|quyết định chủ trương đầu tư theo quy định; quyết định đầu tư hoặc quyết định
+11|670.1|điều chỉnh chương trình, dự án không đúng thẩm quyền, không đúng với các nội
+11|689.1|dung về mục tiêu, địa điểm, vượt mức vốn đầu tư công, vượt mức vốn đầu tư công
+11|708.1|của ngân sách cấp trên, vượt tổng mức đầu tư trong chủ trương đầu tư đã được cấp
+11|727.1|có thẩm quyền quyết định. Quyết định điều chỉnh tổng vốn đầu tư của chương
+11|746.1|trình, tổng mức đầu tư của dự án trái quy định của pháp luật.
+12|88.2|3. Lợi dụng chức vụ, quyền hạn để chiếm đoạt, vụ lợi, tham nhũng trong quản
+12|106.6|lý và sử dụng vốn đầu tư công.
+12|128.2|4. Chủ chương trình, chủ đầu tư thông đồng với tổ chức tư vấn, nhà thầu dẫn
+12|146.7|tới quyết định chủ trương đầu tư, quyết định đầu tư chương trình, dự án gây thất
+12|165.1|thoát, lãng phí vốn, tài sản của Nhà nước, tài nguyên của quốc gia; làm tổn hại,
+12|183.7|xâm phạm lợi ích hợp pháp của công dân và của cộng đồng.
+12|205.2|5. Đưa, nhận, môi giới hối lộ.
+12|227.0|6. Yêu cầu tổ chức, cá nhân tự bỏ vốn đầu tư khi chương trình, dự án chưa
+12|246.0|được quyết định chủ trương đầu tư, chưa được phê duyệt quyết định đầu tư; thực
+12|265.0|hiện dự án khi chưa được giao kế hoạch đầu tư công gây nợ đọng xây dựng cơ bản.
+12|287.0|7. Sử dụng vốn đầu tư công không đúng mục đích, không đúng đối tượng, vượt
+12|306.0|tiêu chuẩn, định mức theo quy định của pháp luật.
+12|328.0|8. Làm giả, làm sai lệch thông tin, hồ sơ, tài liệu liên quan đến quyết định
+12|347.0|chủ trương đầu tư, quyết định đầu tư, triển khai thực hiện chương trình, nhiệm
+12|366.0|vụ, dự án.
+12|388.0|9. Cố ý báo cáo, cung cấp thông tin không đúng, không trung thực, không
+12|407.0|khách quan ảnh hưởng đến việc lập, thẩm định, quyết định kế hoạch, chương trình,
+12|426.0|dự án, theo dõi, đánh giá, kiểm tra, thanh tra và xử lý vi phạm trong triển khai thực
+12|445.0|hiện kế hoạch, chương trình, nhiệm vụ, dự án.
+12|466.6|10. Cố ý hủy hoại, lừa dối, che giấu hoặc lưu giữ không đầy đủ tài liệu, chứng
+12|485.2|từ, hồ sơ liên quan đến quyết định chủ trương đầu tư, quyết định đầu tư, triển khai
+12|503.7|thực hiện chương trình, nhiệm vụ, dự án.
+12|525.1|11. Cản trở việc phát hiện hành vi vi phạm pháp luật về đầu tư công.
+12|555.4|Chương II
+12|572.5|CHỦ TRƯƠNG ĐẦU TƯ VÀ QUYẾT ĐỊNH ĐẦU TƯ
+12|589.5|CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
+12|623.5|Mục 1
+12|640.5|LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ
+12|678.4|Điều 18. Thẩm quyền quyết định chủ trương đầu tư chương trình, dự án
+12|700.9|1. Quốc hội quyết định chủ trương đầu tư chương trình, dự án sau đây:
+12|723.4|a) Chương trình mục tiêu quốc gia;
+12|745.9|b) Dự án quan trọng quốc gia.
+13|89.7|2. Chính phủ quyết định chủ trương đầu tư chương trình đầu tư công sử dụng
+13|110.2|vốn ngân sách trung ương, trừ chương trình quy định tại điểm a khoản 1 Điều này.
+13|133.7|3. Thủ tướng Chính phủ quyết định chủ trương đầu tư dự án sau đây:
+13|157.2|a) Dự án quy định tại điểm a khoản 1 Điều 9 của Luật này;
+13|180.7|b) Dự án nhóm A do Bộ, cơ quan trung ương quản lý có tổng mức đầu tư từ
+13|201.2|10.000 tỷ đồng trở lên.
+13|224.7|4. Người đứng đầu Bộ, cơ quan trung ương quyết định chủ trương đầu tư dự án
+13|245.2|nhóm A, nhóm B, nhóm C do cơ quan, tổ chức mình quản lý, trừ dự án quy định
+13|265.7|tại khoản 3 Điều này.
+13|289.5|5. Hội đồng nhân dân cấp tỉnh quyết định chủ trương đầu tư chương trình, dự
+13|310.3|án sau đây:
+13|334.0|a) Chương trình đầu tư công sử dụng vốn ngân sách địa phương, bao gồm cả
+13|354.9|vốn bổ sung có mục tiêu từ ngân sách trung ương, nguồn vốn hợp pháp của địa
+13|375.7|phương thuộc cấp mình quản lý;
+13|399.4|b) Dự án nhóm A sử dụng vốn ngân sách địa phương các cấp, bao gồm cả vốn
+13|420.3|bổ sung có mục tiêu từ ngân sách trung ương, nguồn vốn hợp pháp của địa phương
+13|441.1|trên địa bàn tỉnh, dự án nhóm A thực hiện trên địa bàn từ 02 đơn vị hành chính cấp
+13|461.8|tỉnh trở lên do Ủy ban nhân dân cấp tỉnh là cơ quan chủ quản theo quyết định của
+13|482.7|Thủ tướng Chính phủ, trừ dự án quy định tại khoản 3 Điều này.
+13|506.5|6. Hội đồng nhân dân cấp huyện quyết định chủ trương đầu tư chương trình
+13|527.2|đầu tư công sử dụng vốn ngân sách địa phương, bao gồm cả vốn bổ sung có mục
+13|548.1|tiêu từ ngân sách cấp trên, nguồn vốn hợp pháp của địa phương thuộc cấp mình
+13|568.9|quản lý.
+13|592.6|7. Ủy ban nhân dân cấp tỉnh quyết định chủ trương đầu tư dự án sau đây:
+13|616.5|a) Dự án nhóm B, nhóm C sử dụng vốn ngân sách địa phương, bao gồm cả vốn
+13|637.3|bổ sung có mục tiêu từ ngân sách cấp trên, nguồn vốn hợp pháp của địa phương
+13|658.0|thuộc cấp mình quản lý;
+13|681.9|b) Dự án nhóm B, nhóm C thực hiện trên địa bàn từ 02 đơn vị hành chính cấp
+13|702.7|tỉnh trở lên do Ủy ban nhân dân cấp tỉnh là cơ quan chủ quản theo quyết định của
+13|723.4|Thủ tướng Chính phủ;
+13|747.0|c) Dự án nhóm B, nhóm C sử dụng vốn ODA, vốn vay ưu đãi nước ngoài.
+14|89.7|8. Ủy ban nhân dân cấp huyện quyết định chủ trương đầu tư dự án sau đây:
+14|113.0|a) Dự án nhóm B, nhóm C sử dụng vốn ngân sách địa phương, bao gồm cả vốn
+14|133.2|bổ sung có mục tiêu từ ngân sách cấp trên, nguồn vốn hợp pháp của địa phương
+14|153.4|thuộc cấp mình quản lý;
+14|176.6|b) Dự án nhóm B, nhóm C thực hiện trên địa bàn từ 02 đơn vị hành chính cấp
+14|196.8|huyện trở lên do Chủ tịch Ủy ban nhân dân cấp tỉnh giao là cơ quan chủ quản; dự
+14|217.0|án nhóm B, nhóm C thực hiện trên địa bàn từ 02 đơn vị hành chính cấp xã trở lên;
+14|240.2|c) Dự án tại khoản 9 Điều này theo đề nghị của Ủy ban nhân dân cấp xã.
+14|263.4|9. Ủy ban nhân dân cấp xã quyết định chủ trương đầu tư dự án nhóm B,
+14|283.6|nhóm C sử dụng vốn ngân sách địa phương, bao gồm cả vốn bổ sung có mục
+14|303.8|tiêu từ ngân sách cấp trên, nguồn vốn hợp pháp của địa phương thuộc cấp mình
+14|324.0|quản lý. Trường hợp chưa đủ năng lực chuyên môn về quản lý, thực hiện dự án,
+14|344.2|Ủy ban nhân dân cấp xã báo cáo Ủy ban nhân dân cấp huyện quyết định chủ
+14|364.4|trương đầu tư dự án nhóm B, nhóm C do cấp mình quản lý.
+14|387.6|10. Hội đồng thành viên hoặc Chủ tịch công ty hoặc Hội đồng quản trị của
+14|407.8|doanh nghiệp nhà nước quyết định chủ trương đầu tư dự án nhóm A, nhóm B,
+14|428.0|nhóm C được giao nhiệm vụ đầu tư theo quyết định của Thủ tướng Chính phủ, trừ
+14|448.2|dự án quy định tại khoản 3 Điều này.
+14|471.4|11. Trường hợp điều chỉnh chủ trương đầu tư chương trình, dự án, thẩm quyền
+14|491.6|quyết định điều chỉnh chủ trương đầu tư chương trình, dự án thực hiện theo quy
+14|511.8|định tại khoản 1 Điều 37 của Luật này.
+14|535.0|12. Chính phủ quy định các nội dung sau đây:
+14|558.2|a) Việc phân cấp thẩm quyền, trình tự, thủ tục quyết định chủ trương đầu tư
+14|578.4|đối với chương trình, dự án sử dụng vốn từ nguồn thu hợp pháp của các cơ quan
+14|598.6|nhà nước, đơn vị sự nghiệp công lập dành để đầu tư phù hợp với quy định về
+14|618.8|quyền tự chủ tài chính của các cơ quan, đơn vị.
+14|642.0|Trường hợp chương trình, dự án quy định tại khoản này có sử dụng nguồn vốn
+14|662.2|ngân sách nhà nước thì thẩm quyền, trình tự, thủ tục thực hiện theo quy định của
+14|682.4|Luật này đối với chương trình, dự án sử dụng vốn ngân sách nhà nước;
+14|705.6|b) Trình tự, thủ tục quyết định chủ trương đầu tư đối với dự án có sử dụng vốn
+14|725.8|ngân sách địa phương do cơ quan trung ương thực hiện, dự án có sử dụng vốn
+14|746.0|ngân sách cấp huyện, cấp xã do cơ quan cấp tỉnh, cấp huyện thực hiện;
+15|88.9|c) Hồ sơ, nội dung và thời gian thẩm định, quyết định chủ trương đầu tư chương
+15|108.4|trình, dự án.
+15|130.9|Điều 19. Điều kiện quyết định chủ trương đầu tư chương trình, dự án
+15|153.4|1. Phù hợp với chiến lược, phương hướng, kế hoạch phát triển kinh tế - xã hội
+15|172.9|và quy hoạch có liên quan theo quy định của pháp luật về quy hoạch đã được cấp
+15|192.4|có thẩm quyền quyết định hoặc phê duyệt.
+15|214.9|2. Không trùng lặp với các chương trình, dự án đã có quyết định chủ trương
+15|234.4|đầu tư hoặc đã có quyết định đầu tư.
+15|256.9|3. Phù hợp với khả năng cân đối nguồn vốn đầu tư công và khả năng huy động
+15|276.4|các nguồn vốn khác đối với chương trình, dự án sử dụng nhiều nguồn vốn.
+15|298.9|4. Phù hợp với khả năng vay, trả nợ công, nợ Chính phủ và nợ chính quyền địa
+15|318.4|phương.
+15|340.9|5. Bảo đảm hiệu quả kinh tế - xã hội, quốc phòng, an ninh và phát triển
+15|360.4|bền vững.
+15|382.9|6. Các nhiệm vụ, dự án không phải quyết định chủ trương đầu tư bao gồm:
+15|405.4|a) Nhiệm vụ chuẩn bị đầu tư;
+15|427.9|b) Nhiệm vụ quy hoạch;
+15|450.4|c) Dự án đầu tư công khẩn cấp;
+15|472.9|d) Dự án thuộc chương trình mục tiêu quốc gia;
+15|495.4|đ) Dự án thành phần thuộc dự án đã được cấp có thẩm quyền quyết định chủ
+15|514.9|trương đầu tư;
+15|537.4|e) Dự án đầu tư sử dụng vốn ODA không hoàn lại, dự án hỗ trợ kỹ thuật sử
+15|556.9|dụng vốn ODA không hoàn lại để chuẩn bị dự án đầu tư.
+15|576.6|Điều 20. Trình tự, thủ tục quyết định chủ trương đầu tư chương trình mục
+15|592.6|tiêu quốc gia, dự án quan trọng quốc gia
+15|614.4|1. Cơ quan được giao nhiệm vụ chuẩn bị đầu tư chương trình, dự án có trách
+15|633.9|nhiệm sau đây:
+15|656.4|a) Giao đơn vị trực thuộc lập báo cáo đề xuất chủ trương đầu tư đối với
+15|675.9|chương trình mục tiêu quốc gia, báo cáo nghiên cứu tiền khả thi đối với dự án quan
+15|695.4|trọng quốc gia;
+15|717.9|b) Thành lập Hội đồng để thẩm định báo cáo đề xuất chủ trương đầu tư, báo
+15|737.4|cáo nghiên cứu tiền khả thi;
+16|89.4|c) Hoàn thiện báo cáo đề xuất chủ trương đầu tư, báo cáo nghiên cứu tiền khả
+16|109.3|thi trình Thủ tướng Chính phủ.
+16|135.1|2. Thủ tướng Chính phủ thành lập Hội đồng thẩm định nhà nước do Bộ trưởng
+16|156.1|Bộ Kế hoạch và Đầu tư làm Chủ tịch để thẩm định báo cáo đề xuất chủ trương đầu
+16|177.1|tư chương trình mục tiêu quốc gia, báo cáo nghiên cứu tiền khả thi dự án quan
+16|198.1|trọng quốc gia.
+16|224.1|3. Chính phủ trình Quốc hội xem xét, quyết định chủ trương đầu tư chương
+16|245.1|trình mục tiêu quốc gia, dự án quan trọng quốc gia.
+16|271.1|4. Cơ quan của Quốc hội thẩm tra hồ sơ về chương trình mục tiêu quốc gia, dự
+16|292.2|án quan trọng quốc gia do Chính phủ trình.
+16|318.1|5. Quốc hội xem xét, thông qua nghị quyết về chủ trương đầu tư đối với chương
+16|339.1|trình mục tiêu quốc gia, dự án quan trọng quốc gia với nội dung chủ yếu sau đây:
+16|365.1|a) Đối với chương trình mục tiêu quốc gia, bao gồm: mục tiêu, phạm vi, tổng vốn
+16|386.1|đầu tư, địa điểm, thời gian thực hiện, cơ chế, giải pháp và chính sách thực hiện.
+16|412.1|b) Đối với dự án quan trọng quốc gia, bao gồm: mục tiêu, quy mô, tổng mức
+16|433.2|đầu tư, công nghệ chính (nếu có), địa điểm, thời gian thực hiện, cơ chế, giải pháp
+16|454.2|và chính sách thực hiện.
+16|476.2|Điều 21. Hồ sơ quyết định chủ trương đầu tư chương trình mục tiêu quốc
+16|492.1|gia, dự án quan trọng quốc gia
+16|516.3|1. Tờ trình của Chính phủ.
+16|541.3|2. Báo cáo đề xuất chủ trương đầu tư đối với chương trình mục tiêu quốc gia,
+16|561.4|báo cáo nghiên cứu tiền khả thi đối với dự án quan trọng quốc gia.
+16|586.3|3. Báo cáo thẩm định của Hội đồng thẩm định nhà nước.
+16|611.4|4. Tài liệu khác có liên quan.
+16|633.1|Điều 22. Thủ tục và nội dung thẩm tra chủ trương đầu tư chương trình
+16|649.1|mục tiêu quốc gia, dự án quan trọng quốc gia
+16|673.6|1. Thủ tục thẩm tra được quy định như sau:
+16|699.5|a) Chậm nhất là 60 ngày trước ngày khai mạc kỳ họp Quốc hội, Chính phủ gửi
+16|720.6|hồ sơ quyết định chủ trương đầu tư chương trình mục tiêu quốc gia, dự án quan
+16|741.6|trọng quốc gia đến cơ quan chủ trì thẩm tra;
+17|88.5|b) Cơ quan chủ trì thẩm tra có quyền yêu cầu Chính phủ và cơ quan, tổ chức,
+17|107.5|cá nhân có liên quan báo cáo về những vấn đề thuộc nội dung chương trình mục
+17|126.5|tiêu quốc gia, dự án quan trọng quốc gia; tổ chức khảo sát thực tế về những vấn đề
+17|145.5|thuộc nội dung chương trình mục tiêu quốc gia, dự án quan trọng quốc gia;
+17|167.5|c) Cơ quan, tổ chức, cá nhân được cơ quan chủ trì thẩm tra yêu cầu có trách
+17|186.5|nhiệm cung cấp đầy đủ thông tin, tài liệu phục vụ cho việc thẩm tra.
+17|208.5|2. Nội dung thẩm tra bao gồm:
+17|230.5|a) Việc đáp ứng tiêu chí xác định chương trình mục tiêu quốc gia, dự án quan
+17|249.5|trọng quốc gia;
+17|271.5|b) Sự cần thiết đầu tư chương trình, dự án;
+17|293.5|c) Việc tuân thủ các quy định của pháp luật;
+17|315.5|d) Sự phù hợp với chiến lược, phương hướng, kế hoạch phát triển kinh tế - xã
+17|334.5|hội và quy hoạch có liên quan theo quy định của pháp luật về quy hoạch;
+17|356.5|đ) Những thông số cơ bản của chương trình, dự án, bao gồm mục tiêu, quy mô,
+17|375.5|hình thức đầu tư, phạm vi, địa điểm, diện tích đất cần sử dụng, thời gian, tiến độ
+17|394.5|thực hiện, phương án lựa chọn công nghệ chính, giải pháp bảo vệ môi trường,
+17|413.5|nguồn vốn, khả năng thu hồi vốn và trả nợ vốn vay;
+17|435.5|e) Đánh giá hiệu quả kinh tế - xã hội, bảo đảm quốc phòng, an ninh và phát
+17|454.5|triển bền vững;
+17|476.5|g) Đánh giá mức độ rủi ro tại quốc gia đầu tư đối với dự án quan trọng quốc
+17|495.5|gia đầu tư tại nước ngoài.
+17|515.1|Điều 23. Trình tự, thủ tục quyết định chủ trương đầu tư chương trình đầu
+17|531.1|tư công thuộc thẩm quyền của Chính phủ
+17|552.9|1. Chủ chương trình có trách nhiệm sau đây:
+17|575.4|a) Giao đơn vị trực thuộc lập báo cáo đề xuất chủ trương đầu tư;
+17|597.9|b) Giao đơn vị có chức năng thẩm định hoặc thành lập Hội đồng để thẩm định
+17|617.4|báo cáo đề xuất chủ trương đầu tư;
+17|639.9|c) Hoàn thiện báo cáo đề xuất chủ trương đầu tư trình Thủ tướng Chính phủ.
+17|662.4|2. Thủ tướng Chính phủ thành lập Hội đồng liên ngành hoặc giao Bộ Kế hoạch
+17|681.9|và Đầu tư chủ trì, phối hợp với các cơ quan có liên quan thẩm định báo cáo đề xuất
+17|701.4|chủ trương đầu tư.
+17|723.9|3. Chủ chương trình hoàn chỉnh báo cáo đề xuất chủ trương đầu tư theo ý kiến
+17|743.4|thẩm định quy định tại khoản 2 Điều này trình Chính phủ.
+18|88.9|4. Chính phủ xem xét, quyết định chủ trương đầu tư chương trình, bao gồm
+18|108.4|mục tiêu, phạm vi, tổng vốn đầu tư, thời gian thực hiện, cơ chế và giải pháp, chính
+18|127.9|sách thực hiện.
+18|147.6|Điều 24. Trình tự, thủ tục quyết định chủ trương đầu tư dự án nhóm A
+18|163.6|thuộc thẩm quyền của Thủ tướng Chính phủ
+18|185.4|1. Người đứng đầu Bộ, cơ quan trung ương và địa phương có trách nhiệm sau đây:
+18|207.9|a) Giao cơ quan chuyên môn hoặc đơn vị trực thuộc, bao gồm cả đơn vị sự
+18|227.4|nghiệp công lập trực thuộc tổ chức lập báo cáo nghiên cứu tiền khả thi;
+18|249.9|b) Giao đơn vị, cơ quan có chức năng thẩm định hoặc thành lập Hội đồng để
+18|269.4|thẩm định báo cáo nghiên cứu tiền khả thi;
+18|291.9|c) Chỉ đạo đơn vị, cơ quan quy định tại điểm a khoản này hoàn chỉnh báo cáo
+18|311.4|nghiên cứu tiền khả thi để trình Thủ tướng Chính phủ.
+18|333.9|2. Thủ tướng Chính phủ quyết định thành lập Hội đồng thẩm định liên ngành
+18|353.4|hoặc giao cho một cơ quan chủ trì thẩm định báo cáo nghiên cứu tiền khả thi làm
+18|372.9|cơ sở cho việc quyết định chủ trương đầu tư dự án.
+18|395.7|Hội đồng thẩm định liên ngành hoặc cơ quan chủ trì thẩm định được mời tổ
+18|415.5|chức, cá nhân có chuyên môn, kinh nghiệm tham gia thẩm định báo cáo nghiên
+18|435.3|cứu tiền khả thi hoặc yêu cầu chủ đầu tư lựa chọn tổ chức, cá nhân có chuyên môn,
+18|455.1|kinh nghiệm tham gia thẩm định báo cáo nghiên cứu tiền khả thi.
+18|477.9|3. Bộ Kế hoạch và Đầu tư chủ trì thẩm định nguồn vốn và khả năng cân đối
+18|497.7|vốn gửi Hội đồng thẩm định liên ngành hoặc cơ quan chủ trì thẩm định.
+18|520.5|4. Hội đồng thẩm định liên ngành hoặc cơ quan chủ trì thẩm định quy định tại
+18|540.3|khoản 2 Điều này gửi ý kiến thẩm định để Bộ, cơ quan trung ương và địa phương
+18|560.1|hoàn chỉnh báo cáo nghiên cứu tiền khả thi trình Thủ tướng Chính phủ.
+18|582.9|5. Thủ tướng Chính phủ quyết định chủ trương đầu tư, bao gồm mục tiêu, quy
+18|602.7|mô, tổng mức đầu tư, cơ cấu nguồn vốn, địa điểm, thời gian thực hiện.
+18|622.4|Điều 25. Trình tự, thủ tục quyết định chủ trương đầu tư dự án nhóm A
+18|638.4|thuộc thẩm quyền của Hội đồng nhân dân cấp tỉnh
+18|660.3|1. Chủ tịch Ủy ban nhân dân cấp tỉnh có trách nhiệm sau đây:
+18|682.8|a) Giao đơn vị trực thuộc, bao gồm cả đơn vị sự nghiệp công lập trực thuộc
+18|702.3|hoặc Ủy ban nhân dân cấp huyện lập báo cáo nghiên cứu tiền khả thi;
+18|724.8|b) Thành lập Hội đồng thẩm định do Chủ tịch hoặc một Phó Chủ tịch Ủy ban
+18|744.3|nhân dân cấp tỉnh làm Chủ tịch Hội đồng, cơ quan chuyên môn quản lý đầu tư
+19|88.9|công cấp tỉnh là Thường trực Hội đồng thẩm định và các cơ quan liên quan là
+19|108.4|thành viên để thẩm định báo cáo nghiên cứu tiền khả thi, nguồn vốn và khả năng
+19|127.9|cân đối vốn;
+19|151.4|c) Chỉ đạo đơn vị quy định tại điểm a khoản này hoàn chỉnh báo cáo nghiên
+19|171.0|cứu tiền khả thi theo ý kiến thẩm định.
+19|194.4|2. Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cùng cấp quyết định
+19|213.9|chủ trương đầu tư dự án thuộc cấp mình quản lý, bao gồm mục tiêu, quy mô,
+19|233.4|tổng mức đầu tư, cơ cấu nguồn vốn, địa điểm, thời gian thực hiện, dự kiến kế
+19|252.9|hoạch bố trí vốn.
+19|273.6|Điều 26. Trình tự, thủ tục quyết định chủ trương đầu tư dự án nhóm A,
+19|289.6|nhóm B, nhóm C thuộc thẩm quyền của người đứng đầu Bộ, cơ quan trung ương
+19|312.4|1. Người đứng đầu Bộ, cơ quan trung ương có trách nhiệm sau đây:
+19|336.6|a) Giao đơn vị trực thuộc, bao gồm cả đơn vị sự nghiệp công lập trực thuộc tổ
+19|356.9|chức lập báo cáo nghiên cứu tiền khả thi, báo cáo đề xuất chủ trương đầu tư;
+19|381.2|b) Thành lập Hội đồng thẩm định hoặc giao đơn vị có chức năng để thẩm định
+19|401.5|báo cáo nghiên cứu tiền khả thi, báo cáo đề xuất chủ trương đầu tư, thẩm định
+19|421.8|nguồn vốn và khả năng cân đối vốn;
+19|446.1|c) Chỉ đạo đơn vị quy định tại điểm a khoản này hoàn thiện báo cáo nghiên
+19|466.4|cứu tiền khả thi, báo cáo đề xuất chủ trương đầu tư theo ý kiến thẩm định.
+19|490.7|2. Người đứng đầu Bộ, cơ quan trung ương quyết định chủ trương đầu tư, bao
+19|511.0|gồm mục tiêu, quy mô, tổng mức đầu tư, cơ cấu nguồn vốn, địa điểm, thời gian
+19|531.3|thực hiện, dự kiến kế hoạch bố trí vốn.
+19|552.1|Điều 27. Trình tự, thủ tục quyết định chủ trương đầu tư chương trình đầu
+19|568.1|tư công do địa phương quản lý
+19|590.9|1. Chủ tịch Ủy ban nhân dân các cấp có trách nhiệm sau đây:
+19|614.9|a) Giao đơn vị trực thuộc, bao gồm cả đơn vị sự nghiệp công lập trực thuộc
+19|634.9|hoặc Ủy ban nhân dân cấp dưới trực tiếp lập báo cáo đề xuất chủ trương đầu tư;
+19|658.9|b) Thành lập Hội đồng thẩm định hoặc giao đơn vị có chức năng để thẩm định
+19|678.9|báo cáo đề xuất chủ trương đầu tư, thẩm định nguồn vốn và khả năng cân đối vốn
+19|698.8|đối với chương trình đầu tư công thuộc cấp mình quản lý;
+19|722.9|c) Chỉ đạo đơn vị quy định tại điểm a khoản này hoàn thiện báo cáo đề xuất
+19|742.9|chủ trương đầu tư theo ý kiến thẩm định.
+20|89.8|2. Ủy ban nhân dân trình Hội đồng nhân dân cùng cấp quyết định chủ trương
+20|110.2|đầu tư chương trình đầu tư công, bao gồm mục tiêu, phạm vi, quy mô, tổng vốn
+20|130.7|đầu tư, cơ cấu nguồn vốn, địa điểm, thời gian thực hiện, dự kiến kế hoạch bố trí
+20|151.2|vốn, cơ chế và giải pháp, chính sách thực hiện.
+20|173.2|Điều 28. Trình tự, thủ tục quyết định chủ trương đầu tư dự án nhóm B,
+20|189.1|nhóm C thuộc thẩm quyền của Ủy ban nhân dân các cấp
+20|212.9|1. Chủ tịch Ủy ban nhân dân các cấp có trách nhiệm sau đây:
+20|238.3|a) Giao đơn vị trực thuộc, bao gồm cả đơn vị sự nghiệp công lập trực thuộc
+20|258.7|(nếu có) hoặc Ủy ban nhân dân cấp dưới trực tiếp tổ chức lập báo cáo đề xuất chủ
+20|279.2|trương đầu tư;
+20|304.8|b) Thành lập Hội đồng thẩm định hoặc giao đơn vị có chức năng để thẩm định
+20|325.2|báo cáo đề xuất chủ trương đầu tư dự án thuộc cấp mình quản lý;
+20|350.8|c) Chỉ đạo đơn vị quy định tại điểm a khoản này hoàn thiện báo cáo đề xuất
+20|371.2|chủ trương đầu tư theo ý kiến thẩm định.
+20|396.7|2. Ủy ban nhân dân các cấp quyết định chủ trương đầu tư dự án thuộc cấp
+20|417.2|mình quản lý, bao gồm mục tiêu, quy mô, tổng mức đầu tư, cơ cấu nguồn vốn, địa
+20|437.7|điểm, thời gian thực hiện.
+20|459.7|Điều 29. Trình tự, thủ tục quyết định chủ trương đầu tư dự án nhóm A,
+20|475.6|nhóm B, nhóm C sử dụng vốn đầu tư công do doanh nghiệp nhà nước quản lý
+20|500.2|1. Căn cứ văn bản của Thủ tướng Chính phủ về việc giao doanh nghiệp nhà nước
+20|520.7|là cơ quan chủ quản thực hiện dự án, Hội đồng thành viên hoặc Chủ tịch công ty hoặc
+20|541.2|Hội đồng quản trị của doanh nghiệp nhà nước có trách nhiệm sau đây:
+20|566.8|a) Giao đơn vị trực thuộc tổ chức lập báo cáo nghiên cứu tiền khả thi, báo cáo
+20|587.2|đề xuất chủ trương đầu tư;
+20|612.7|b) Thành lập Hội đồng thẩm định hoặc giao đơn vị có chức năng để thẩm định
+20|633.2|báo cáo nghiên cứu tiền khả thi, báo cáo đề xuất chủ trương đầu tư;
+20|658.8|c) Chỉ đạo đơn vị quy định tại điểm a khoản này hoàn thiện báo cáo nghiên
+20|679.2|cứu tiền khả thi, báo cáo đề xuất chủ trương đầu tư theo ý kiến thẩm định.
+20|704.8|2. Hội đồng thành viên hoặc Chủ tịch công ty hoặc Hội đồng quản trị của
+20|725.2|doanh nghiệp nhà nước quyết định chủ trương đầu tư, bao gồm mục tiêu, quy mô,
+20|745.7|tổng mức đầu tư, cơ cấu nguồn vốn, địa điểm, thời gian thực hiện.
+21|86.1|Điều 30. Trình tự, thủ tục quyết định chủ trương đầu tư dự án thực hiện
+21|102.1|trên địa bàn từ 02 đơn vị hành chính cấp tỉnh trở lên
+21|123.9|1. Trường hợp dự án thực hiện trên địa bàn từ 02 đơn vị hành chính cấp tỉnh
+21|143.4|trở lên do Ủy ban nhân dân cấp tỉnh là cơ quan chủ quản, các Ủy ban nhân dân cấp
+21|162.9|tỉnh liên quan có trách nhiệm thống nhất phương án giao 01 Ủy ban nhân dân cấp
+21|182.4|tỉnh làm cơ quan chủ quản thực hiện dự án, báo cáo Hội đồng nhân dân cấp tỉnh
+21|201.9|thông qua chủ trương giao 01 Ủy ban nhân dân cấp tỉnh là cơ quan chủ quản thực
+21|221.4|hiện dự án.
+21|243.9|Trên cơ sở nghị quyết của Hội đồng nhân dân cấp tỉnh, Ủy ban nhân dân cấp
+21|263.4|tỉnh được đề xuất là cơ quan chủ quản thực hiện dự án báo cáo Thủ tướng Chính
+21|282.9|phủ xem xét, quyết định giao Ủy ban nhân dân cấp tỉnh là cơ quan chủ quản thực
+21|302.4|hiện dự án.
+21|324.9|2. Trên cơ sở quyết định của Thủ tướng Chính phủ, Ủy ban nhân dân cấp tỉnh
+21|344.4|được giao là cơ quan chủ quản thực hiện dự án có trách nhiệm:
+21|366.9|a) Trình Hội đồng nhân dân cấp tỉnh quyết định chủ trương đầu tư dự án
+21|386.4|nhóm A theo trình tự, thủ tục quy định tại Điều 25 của Luật này;
+21|408.9|b) Quyết định chủ trương đầu tư dự án nhóm B, nhóm C theo trình tự, thủ tục
+21|428.4|quy định tại Điều 28 của Luật này.
+21|448.1|Điều 31. Trình tự, thủ tục quyết định chủ trương đầu tư dự án thực hiện
+21|464.1|trên địa bàn từ 02 đơn vị hành chính cấp huyện, cấp xã trở lên
+21|486.0|1. Trường hợp dự án thực hiện trên địa bàn từ 02 đơn vị hành chính cấp huyện
+21|505.5|trở lên do Ủy ban nhân dân cấp huyện là cơ quan chủ quản, các Ủy ban nhân dân
+21|525.0|cấp huyện liên quan có trách nhiệm thống nhất phương án giao 01 Ủy ban nhân
+21|544.5|dân cấp huyện làm cơ quan chủ quản thực hiện dự án, báo cáo Hội đồng nhân dân
+21|564.0|cấp huyện thông qua chủ trương giao 01 Ủy ban nhân dân cấp huyện là cơ quan
+21|583.5|chủ quản thực hiện dự án.
+21|606.0|Trên cơ sở nghị quyết của Hội đồng nhân dân cấp huyện, Ủy ban nhân dân cấp
+21|625.4|huyện được đề xuất là cơ quan chủ quản thực hiện dự án báo cáo Chủ tịch Ủy ban
+21|644.9|nhân dân cấp tỉnh xem xét, quyết định giao Ủy ban nhân dân cấp huyện là cơ quan
+21|664.4|chủ quản thực hiện dự án.
+21|686.9|2. Trên cơ sở quyết định của Chủ tịch Ủy ban nhân dân cấp tỉnh, Ủy ban nhân
+21|706.4|dân cấp huyện được giao là cơ quan chủ quản thực hiện dự án có trách nhiệm tổ
+21|725.9|chức lập, thẩm định, quyết định chủ trương đầu tư dự án theo quy định tại Điều 28
+21|745.4|của Luật này.
+22|88.9|3. Trường hợp dự án thực hiện địa bàn từ 02 đơn vị hành chính cấp xã trở lên,
+22|108.4|Ủy ban nhân dân cấp huyện quyết định chủ trương đầu tư dự án theo trình tự, thủ
+22|127.9|tục quy định tại Điều 28 của Luật này và tổ chức thực hiện theo quy định của pháp
+22|147.4|luật liên quan.
+22|167.1|Điều 32. Nguyên tắc, thẩm quyền, trình tự, thủ tục quyết định chủ trương
+22|183.1|đầu tư dự án đầu tư công tại nước ngoài, dự án đầu tư theo phương thức đối
+22|199.1|tác công tư, dự án đầu tư xây dựng nhà ở công vụ
+22|221.5|1. Nguyên tắc, thẩm quyền, trình tự, thủ tục quyết định chủ trương đầu tư dự
+22|241.7|án đầu tư công nhóm A, nhóm B, nhóm C tại nước ngoài thực hiện theo quy định
+22|261.9|của Chính phủ.
+22|285.1|2. Nguyên tắc, thẩm quyền, trình tự, thủ tục quyết định chủ trương đầu tư dự
+22|305.3|án đầu tư theo phương thức đối tác công tư thực hiện theo quy định của pháp luật
+22|325.5|về đầu tư theo phương thức đối tác công tư.
+22|348.7|3. Việc quyết định chủ trương đầu tư, quyết định đầu tư và quyết định chủ đầu
+22|368.9|tư dự án đầu tư xây dựng nhà ở công vụ; mua, thuê nhà ở thương mại để làm nhà ở
+22|389.1|công vụ thực hiện theo quy định của pháp luật về nhà ở.
+22|408.9|Điều 33. Nội dung báo cáo đề xuất chủ trương đầu tư chương trình đầu
+22|424.9|tư công
+22|447.4|Nội dung chủ yếu của báo cáo đề xuất chủ trương đầu tư chương trình đầu tư
+22|467.7|công bao gồm:
+22|490.9|1. Sự cần thiết của chương trình để thực hiện các mục tiêu chiến lược, kế
+22|511.1|hoạch phát triển kinh tế - xã hội và quy hoạch có liên quan theo quy định của pháp
+22|531.3|luật về quy hoạch;
+22|554.5|2. Mục tiêu, phạm vi chương trình;
+22|577.7|3. Dự kiến tổng mức vốn và cơ cấu nguồn lực thực hiện chương trình, khả
+22|597.9|năng cân đối nguồn vốn đầu tư công, huy động các nguồn vốn và nguồn lực khác;
+22|621.1|4. Danh mục dự án thành phần (nếu có) đối với chương trình mục tiêu quốc
+22|641.3|gia, chương trình đầu tư công khác;
+22|664.5|5. Dự kiến kế hoạch bố trí vốn và tiến độ thực hiện chương trình phù hợp với
+22|684.7|điều kiện thực tế và khả năng huy động các nguồn lực theo thứ tự ưu tiên hợp lý,
+22|704.9|bảo đảm đầu tư tập trung, có hiệu quả;
+22|728.1|6. Xác định chi phí liên quan trong quá trình thực hiện và chi phí vận hành sau
+22|748.3|khi chương trình kết thúc;
+23|88.9|7. Phân tích, đánh giá sơ bộ những ảnh hưởng, tác động về môi trường, xã hội của
+23|108.4|chương trình, tính toán hiệu quả đầu tư về mặt kinh tế - xã hội của chương trình;
+23|130.9|8. Giải pháp tổ chức thực hiện.
+23|150.6|Điều 34. Nội dung báo cáo nghiên cứu tiền khả thi dự án quan trọng quốc
+23|166.6|gia và dự án nhóm A
+23|189.9|1. Nội dung báo cáo nghiên cứu tiền khả thi dự án quan trọng quốc gia và dự án
+23|209.8|nhóm A có cấu phần xây dựng thực hiện theo quy định của pháp luật về xây dựng.
+23|233.9|2. Nội dung chủ yếu của báo cáo nghiên cứu tiền khả thi dự án quan trọng
+23|253.9|quốc gia và dự án nhóm A không có cấu phần xây dựng bao gồm:
+23|277.9|a) Sự cần thiết đầu tư, các điều kiện để thực hiện đầu tư, đánh giá về sự phù
+23|297.9|hợp với quy hoạch có liên quan theo quy định của pháp luật về quy hoạch;
+23|321.9|b) Dự báo nhu cầu, phạm vi phục vụ và dự kiến mục tiêu đầu tư, quy mô và
+23|341.8|hình thức đầu tư;
+23|365.9|c) Khu vực, địa điểm đầu tư, dự kiến nhu cầu diện tích sử dụng đất và nhu cầu
+23|385.9|sử dụng tài nguyên khác;
+23|409.9|d) Phân tích, lựa chọn sơ bộ về công nghệ, kỹ thuật và các điều kiện cung cấp
+23|429.9|vật tư, thiết bị, nguyên liệu, năng lượng, dịch vụ, hạ tầng;
+23|453.9|đ) Phân tích, lựa chọn sơ bộ các phương án đầu tư và quy mô các hạng mục
+23|473.8|đầu tư;
+23|497.9|e) Phương án tổng thể đền bù, giải phóng mặt bằng, tái định cư, biện pháp bảo
+23|517.9|vệ môi trường;
+23|541.9|g) Phân tích, đánh giá sơ bộ tác động xã hội; đánh giá sơ bộ tác động môi
+23|561.9|trường (nếu có) theo quy định của pháp luật về bảo vệ môi trường;
+23|585.9|h) Xác định sơ bộ tổng mức đầu tư, phương án huy động vốn, cơ cấu nguồn vốn;
+23|609.9|i) Xác định sơ bộ chi phí liên quan trong quá trình thực hiện và chi phí vận
+23|629.8|hành dự án sau khi hoàn thành;
+23|653.9|k) Dự kiến kế hoạch bố trí vốn, tiến độ thực hiện dự án, phân chia giai đoạn
+23|673.9|đầu tư;
+23|697.9|l) Xác định sơ bộ hiệu quả đầu tư về kinh tế - xã hội của dự án;
+23|721.9|m) Phân chia các dự án thành phần hoặc tiểu dự án (nếu có);
+23|745.9|n) Giải pháp tổ chức thực hiện.
+24|86.1|Điều 35. Nội dung báo cáo đề xuất chủ trương đầu tư dự án nhóm B,
+24|102.1|nhóm C
+24|124.9|Nội dung chủ yếu của báo cáo đề xuất chủ trương đầu tư dự án nhóm B, nhóm C
+24|144.4|bao gồm:
+24|167.9|1. Sự cần thiết đầu tư, các điều kiện để thực hiện đầu tư, đánh giá về sự phù
+24|187.5|hợp với quy hoạch có liên quan theo quy định của pháp luật về quy hoạch;
+24|210.9|2. Mục tiêu, quy mô, địa điểm và phạm vi đầu tư;
+24|234.4|3. Dự kiến tổng mức đầu tư và cơ cấu nguồn vốn đầu tư, khả năng cân đối
+24|253.9|nguồn vốn đầu tư công và việc huy động các nguồn vốn, nguồn lực khác để thực
+24|273.4|hiện dự án;
+24|296.9|4. Dự kiến tiến độ triển khai thực hiện đầu tư, dự kiến kế hoạch bố trí vốn phù
+24|316.5|hợp với điều kiện thực tế và khả năng huy động các nguồn lực theo thứ tự ưu tiên
+24|336.0|hợp lý, bảo đảm đầu tư tập trung, có hiệu quả;
+24|359.4|5. Xác định sơ bộ chi phí liên quan trong quá trình thực hiện và chi phí vận
+24|378.9|hành dự án sau khi hoàn thành;
+24|402.4|6. Phân tích, đánh giá sơ bộ tác động về môi trường, xã hội; xác định sơ bộ
+24|421.9|hiệu quả đầu tư về kinh tế - xã hội;
+24|445.4|7. Phân chia các dự án thành phần (nếu có);
+24|468.9|8. Giải pháp tổ chức thực hiện.
+24|489.6|Điều 36. Phân cấp thẩm định nguồn vốn và khả năng cân đối vốn chương
+24|505.6|trình, dự án
+24|528.4|1. Việc thẩm định nguồn vốn và khả năng cân đối vốn là một nội dung trong
+24|547.9|thẩm định chủ trương đầu tư.
+24|571.4|2. Bộ Kế hoạch và Đầu tư chủ trì thẩm định nguồn vốn và khả năng cân đối
+24|591.0|vốn đối với chương trình, dự án sau đây:
+24|614.4|a) Chương trình mục tiêu quốc gia;
+24|637.9|b) Dự án quan trọng quốc gia;
+24|661.4|c) Chương trình đầu tư công do Chính phủ quyết định chủ trương đầu tư;
+24|684.9|d) Chương trình, dự án đầu tư công do Thủ tướng Chính phủ quyết định chủ
+24|704.4|trương đầu tư.
+24|727.9|3. Người đứng đầu Bộ, cơ quan trung ương giao cơ quan chuyên môn quản lý
+24|747.4|đầu tư công chủ trì, phối hợp với các cơ quan liên quan thẩm định nguồn vốn và
+25|88.9|khả năng cân đối vốn đối với dự án sử dụng vốn đầu tư công thuộc cơ quan mình
+25|108.4|quản lý trong phạm vi tổng số vốn của kế hoạch đầu tư công trung hạn hiện hành,
+25|127.9|tổng mức vốn đầu tư công trung hạn dự kiến giai đoạn sau được Thủ tướng Chính
+25|147.4|phủ thông báo và nguồn vốn hợp pháp khác được cấp có thẩm quyền thông báo,
+25|166.9|bao gồm cả phần vốn quy định tại khoản 2 và khoản 3 Điều 93 của Luật này, trừ
+25|186.4|dự án quy định tại khoản 2 Điều này.
+25|211.1|4. Chủ tịch Ủy ban nhân dân các cấp giao cơ quan chuyên môn quản lý đầu tư
+25|232.2|công chủ trì, phối hợp với các cơ quan liên quan thẩm định nguồn vốn và khả năng
+25|253.2|cân đối vốn đối với chương trình, dự án sử dụng vốn đầu tư công thuộc cấp mình
+25|274.2|quản lý trong phạm vi tổng số vốn đầu tư công trung hạn được Thủ tướng Chính
+25|295.2|phủ hoặc cấp có thẩm quyền thông báo cho giai đoạn sau, tổng mức vốn đầu tư
+25|316.2|công trung hạn hiện hành được Quốc hội, Hội đồng nhân dân các cấp quyết định
+25|337.2|cho địa phương và số vượt thu thực tế của ngân sách địa phương (nếu có) dành cho
+25|358.2|đầu tư phát triển, nguồn vốn hợp pháp khác, phần vốn quy định tại khoản 2 và
+25|379.2|khoản 3 Điều 93 của Luật này.
+25|404.1|5. Đối với vốn ODA, vốn vay ưu đãi nước ngoài, cơ quan có thẩm quyền quy
+25|425.1|định tại các khoản 2, 3 và 4 của Điều này căn cứ quyết định phê duyệt đề xuất
+25|446.1|chương trình, dự án của Thủ tướng Chính phủ đối với vốn ODA, vốn vay ưu đãi
+25|467.1|nước ngoài, thư quan tâm hoặc văn bản cam kết của nhà tài trợ nước ngoài đối với
+25|488.1|vốn ODA không hoàn lại để thẩm định nguồn vốn và khả năng cân đối vốn trong
+25|509.1|phạm vi tổng số vốn của kế hoạch đầu tư công trung hạn hiện hành. Trường hợp
+25|530.1|dự án có thời gian thực hiện qua 02 kỳ kế hoạch đầu tư công trung hạn liên tiếp thì
+25|551.1|thực hiện theo quy định tại khoản 2 và khoản 3 Điều 93 của Luật này.
+25|575.8|Điều 37. Điều chỉnh, dừng chủ trương đầu tư
+25|600.4|1. Cấp quyết định chủ trương đầu tư chương trình, dự án thì có thẩm quyền
+25|621.0|quyết định điều chỉnh, dừng chủ trương đầu tư chương trình, dự án đó và chịu
+25|641.7|trách nhiệm về quyết định của mình.
+25|666.3|2. Việc điều chỉnh chủ trương đầu tư chương trình, dự án thực hiện trong
+25|686.8|trường hợp chương trình, dự án phát sinh thay đổi về mục tiêu, địa điểm, vượt
+25|707.4|mức vốn đầu tư công, vượt mức vốn đầu tư công của ngân sách cấp trên, vượt
+25|728.1|tổng mức đầu tư chương trình, dự án so với nội dung tại chủ trương đầu tư
+25|748.6|chương trình, dự án.
+26|89.8|3. Trình tự, thủ tục quyết định điều chỉnh chủ trương đầu tư được quy định
+26|110.4|như sau:
+26|133.6|a) Đối với chương trình đầu tư công, thực hiện theo quy định tại các điều 20,
+26|153.6|23 và 27 của Luật này;
+26|176.5|b) Đối với dự án quan trọng quốc gia, thực hiện theo quy định tại Điều 20 của
+26|196.6|Luật này;
+26|219.6|c) Đối với dự án nhóm A, nhóm B, nhóm C, thực hiện theo quy định tại các
+26|239.5|điều 24, 25, 26, 28 và 29 của Luật này;
+26|262.6|d) Đối với dự án thực hiện trên địa bàn từ 02 đơn vị hành chính cấp tỉnh trở lên
+26|282.6|do Ủy ban nhân dân cấp tỉnh là cơ quan chủ quản, thực hiện theo quy định tại Điều 30
+26|302.5|của Luật này;
+26|325.6|đ) Đối với dự án thực hiện trên địa bàn từ 02 đơn vị hành chính cấp huyện, cấp
+26|345.6|xã trở lên do Ủy ban nhân dân cấp huyện là cơ quan chủ quản, thực hiện theo quy
+26|365.5|định tại Điều 31 của Luật này.
+26|388.6|4. Chính phủ quy định về hồ sơ, trình tự, thủ tục, nội dung điều chỉnh chủ
+26|408.6|trương đầu tư chương trình, dự án; các trường hợp dừng chủ trương đầu tư chương
+26|428.5|trình, dự án và trình tự, thủ tục thực hiện.
+26|467.7|Mục 2
+26|487.2|LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH ĐẦU TƯ
+26|506.7|CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
+26|553.6|Điều 38. Thẩm quyền quyết định đầu tư chương trình, dự án
+26|576.1|1. Thủ tướng Chính phủ quyết định đầu tư chương trình, dự án sau đây:
+26|598.6|a) Chương trình mục tiêu quốc gia, dự án quan trọng quốc gia đã được Quốc
+26|618.1|hội quyết định chủ trương đầu tư;
+26|640.6|b) Chương trình đầu tư công đã được Chính phủ quyết định chủ trương đầu tư.
+26|663.1|2. Người đứng đầu Bộ, cơ quan trung ương có thẩm quyền sau đây:
+26|685.6|a) Quyết định đầu tư dự án nhóm A, nhóm B, nhóm C thuộc thẩm quyền
+26|705.1|quản lý;
+26|727.6|b) Được phân cấp hoặc ủy quyền quyết định đầu tư đối với dự án nhóm B,
+26|747.1|nhóm C quy định tại điểm a khoản này cho cơ quan, đơn vị trực thuộc;
+27|88.5|c) Căn cứ điều kiện cụ thể của dự án, được giao Ban quản lý dự án đầu tư xây
+27|107.5|dựng chuyên ngành hoặc Ban quản lý dự án đầu tư xây dựng khu vực làm chủ đầu
+27|126.5|tư. Trường hợp không có Ban quản lý dự án hoặc có Ban quản lý dự án nhưng
+27|145.5|không đủ điều kiện thực hiện thì được giao cơ quan, tổ chức có kinh nghiệm, năng
+27|164.5|lực quản lý làm chủ đầu tư và chịu trách nhiệm về quyết định của mình.
+27|186.5|3. Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định đầu tư chương trình, dự án
+27|205.5|sau đây:
+27|227.5|a) Chương trình đầu tư công, dự án nhóm A đã được Hội đồng nhân dân cấp
+27|246.5|tỉnh quyết định chủ trương đầu tư;
+27|268.5|b) Dự án nhóm B, nhóm C do cấp tỉnh quản lý;
+27|290.8|c) Dự án nhóm B, nhóm C sử dụng vốn vay ODA, vốn vay ưu đãi nước ngoài;
+27|310.0|dự án sử dụng vốn ODA không hoàn lại.
+27|332.4|4. Chủ tịch Ủy ban nhân dân cấp huyện, cấp xã quyết định đầu tư chương
+27|351.7|trình, dự án sau đây:
+27|373.9|a) Chương trình đầu tư công đã được Hội đồng nhân dân cùng cấp quyết định
+27|393.3|chủ trương đầu tư;
+27|415.6|b) Dự án nhóm B, nhóm C do cấp mình quản lý.
+27|437.8|5. Giám đốc hoặc Tổng giám đốc doanh nghiệp nhà nước quyết định đầu tư dự
+27|457.2|án nhóm A, nhóm B, nhóm C đã được Hội đồng thành viên hoặc Chủ tịch công ty
+27|476.5|hoặc Hội đồng quản trị quyết định chủ trương đầu tư.
+27|498.7|6. Trường hợp điều chỉnh quyết định đầu tư chương trình, dự án, thẩm quyền
+27|518.1|điều chỉnh quyết định đầu tư chương trình, dự án thực hiện theo quy định tại khoản 3
+27|537.4|Điều 46 của Luật này.
+27|559.6|7. Chính phủ quy định việc phân cấp thẩm quyền, trình tự, thủ tục quyết định
+27|579.0|đầu tư đối với chương trình, dự án sử dụng vốn từ nguồn thu hợp pháp của cơ quan
+27|598.3|nhà nước, đơn vị sự nghiệp công lập dành để đầu tư phù hợp với quy định về
+27|617.5|quyền tự chủ tài chính của các cơ quan, đơn vị.
+27|639.6|8. Người đứng đầu Bộ, cơ quan trung ương, địa phương quyết định đầu tư
+27|658.6|chương trình, dự án chịu trách nhiệm về hiệu quả đầu tư các chương trình, dự án
+27|677.6|được phê duyệt.
+27|700.0|Điều 39. Căn cứ lập, thẩm định, quyết định đầu tư chương trình, dự án
+27|722.5|1. Chiến lược và kế hoạch phát triển kinh tế - xã hội.
+27|745.0|2. Quy hoạch có liên quan theo quy định của pháp luật về quy hoạch.
+28|88.9|3. Sự cần thiết của chương trình, dự án.
+28|111.4|4. Mục tiêu của chương trình, dự án.
+28|133.9|5. Chủ trương đầu tư đã được cấp có thẩm quyền quyết định.
+28|156.4|6. Khả năng huy động và cân đối nguồn vốn đầu tư công và các nguồn vốn
+28|175.9|khác để thực hiện chương trình, dự án.
+28|195.6|Điều 40. Trình tự lập, thẩm định, quyết định đầu tư chương trình mục tiêu
+28|211.6|quốc gia
+28|233.8|1. Căn cứ chủ trương đầu tư đã được Quốc hội quyết định, chủ chương trình
+28|253.9|lập báo cáo nghiên cứu khả thi chương trình trình Thủ tướng Chính phủ.
+28|276.9|2. Thủ tướng Chính phủ thành lập Hội đồng thẩm định nhà nước do Bộ trưởng
+28|296.8|Bộ Kế hoạch và Đầu tư làm Chủ tịch Hội đồng để thẩm định chương trình.
+28|319.9|3. Hội đồng thẩm định nhà nước thẩm định các nội dung quy định tại khoản 1
+28|339.9|Điều 47 của Luật này.
+28|362.8|4. Căn cứ ý kiến thẩm định của Hội đồng thẩm định nhà nước, chủ chương
+28|382.9|trình hoàn chỉnh báo cáo nghiên cứu khả thi chương trình và dự thảo quyết định
+28|402.9|đầu tư chương trình gửi Hội đồng thẩm định nhà nước trình Thủ tướng Chính phủ
+28|422.8|xem xét, quyết định.
+28|442.6|Điều 41. Trình tự lập, thẩm định, quyết định đầu tư chương trình đầu tư
+28|458.6|công do Chính phủ quyết định chủ trương đầu tư
+28|480.9|1. Căn cứ chủ trương đầu tư đã được Chính phủ quyết định, chủ chương trình
+28|500.8|lập báo cáo nghiên cứu khả thi chương trình và tổ chức thẩm định theo quy định
+28|520.9|của pháp luật trình Thủ tướng Chính phủ.
+28|543.9|2. Bộ Kế hoạch và Đầu tư tổ chức thẩm định các nội dung quy định tại khoản 1
+28|563.8|Điều 47 của Luật này.
+28|586.9|3. Căn cứ ý kiến thẩm định của Bộ Kế hoạch và Đầu tư, chủ chương trình hoàn
+28|606.9|chỉnh báo cáo nghiên cứu khả thi chương trình và dự thảo quyết định đầu tư
+28|626.8|chương trình gửi Bộ Kế hoạch và Đầu tư trình Thủ tướng Chính phủ xem xét,
+28|646.9|quyết định.
+28|666.6|Điều 42. Trình tự lập, thẩm định, quyết định đầu tư chương trình đầu tư
+28|682.6|công do Hội đồng nhân dân quyết định chủ trương đầu tư
+28|704.4|1. Căn cứ chủ trương đầu tư đã được Hội đồng nhân dân quyết định, chủ
+28|723.9|chương trình lập báo cáo nghiên cứu khả thi chương trình và tổ chức thẩm định
+28|743.4|theo quy định của pháp luật trình Chủ tịch Ủy ban nhân dân cùng cấp.
+29|88.9|2. Chủ tịch Ủy ban nhân dân giao cơ quan chuyên môn tổ chức thẩm định các
+29|108.4|nội dung quy định tại khoản 1 Điều 47 của Luật này.
+29|130.9|3. Căn cứ ý kiến thẩm định, chủ chương trình hoàn chỉnh báo cáo nghiên cứu
+29|150.4|khả thi chương trình và dự thảo quyết định đầu tư chương trình trình Chủ tịch Ủy
+29|169.9|ban nhân dân xem xét, quyết định.
+29|192.4|Điều 43. Trình tự lập, thẩm định, quyết định đầu tư dự án
+29|214.9|1. Trình tự lập, thẩm định, quyết định đầu tư dự án quan trọng quốc gia được
+29|234.4|quy định như sau:
+29|256.5|a) Căn cứ chủ trương đầu tư đã được Quốc hội quyết định, chủ đầu tư lập báo
+29|275.5|cáo nghiên cứu khả thi dự án báo cáo cơ quan chủ quản xem xét, trình Thủ tướng
+29|294.5|Chính phủ;
+29|316.5|b) Bộ Kế hoạch và Đầu tư báo cáo Thủ tướng Chính phủ thành lập Hội đồng
+29|335.5|thẩm định nhà nước để thẩm định dự án;
+29|357.5|c) Hội đồng thẩm định nhà nước thẩm định các nội dung quy định tại khoản 2
+29|376.5|và khoản 3 Điều 47 của Luật này;
+29|398.5|d) Căn cứ ý kiến thẩm định, chủ đầu tư hoàn chỉnh báo cáo nghiên cứu khả thi
+29|417.5|dự án báo cáo cơ quan chủ quản thông qua, gửi Hội đồng thẩm định nhà nước;
+29|439.5|đ) Hội đồng thẩm định nhà nước trình Thủ tướng Chính phủ xem xét, quyết
+29|458.5|định đầu tư dự án.
+29|480.5|2. Trình tự lập, thẩm định, quyết định đầu tư dự án không thuộc trường hợp quy
+29|499.5|định tại khoản 1 Điều này và không có cấu phần xây dựng được quy định như sau:
+29|521.5|a) Căn cứ chủ trương đầu tư đã được cấp có thẩm quyền quyết định, chủ đầu tư
+29|540.5|lập báo cáo nghiên cứu khả thi dự án trình cấp có thẩm quyền quyết định đầu tư;
+29|562.5|b) Người đứng đầu Bộ, cơ quan trung ương, Chủ tịch Ủy ban nhân dân các cấp
+29|581.5|thành lập Hội đồng thẩm định hoặc giao cơ quan chuyên môn tổ chức thẩm định
+29|600.5|dự án;
+29|622.5|c) Hội đồng thẩm định hoặc cơ quan chuyên môn thẩm định các nội dung quy
+29|641.5|định tại khoản 2 Điều 47 của Luật này;
+29|663.5|d) Căn cứ ý kiến thẩm định, chủ đầu tư hoàn chỉnh báo cáo nghiên cứu khả thi
+29|682.5|dự án để cấp có thẩm quyền xem xét, quyết định đầu tư.
+29|704.5|3. Trình tự lập, thẩm định, quyết định đầu tư dự án có cấu phần xây dựng thực
+29|723.5|hiện theo quy định của pháp luật về xây dựng và quy định khác của pháp luật có
+29|742.5|liên quan, trừ dự án quan trọng quốc gia.
+30|88.9|4. Nguyên tắc, thẩm quyền, nội dung, trình tự, thủ tục lập, thẩm định, quyết
+30|108.4|định báo cáo nghiên cứu khả thi dự án theo phương thức đối tác công tư thực hiện
+30|127.9|theo quy định của pháp luật về đầu tư theo phương thức đối tác công tư.
+30|150.4|5. Nguyên tắc, thẩm quyền, nội dung, trình tự, thủ tục lập, thẩm định, quyết định
+30|169.9|đầu tư dự án đầu tư công tại nước ngoài thực hiện theo quy định của Chính phủ.
+30|189.6|Điều 44. Trình tự lập, thẩm định, phê duyệt chi phí chuẩn bị dự án, dự
+30|205.6|toán nhiệm vụ chuẩn bị đầu tư và dự toán nhiệm vụ quy hoạch
+30|227.8|1. Trình tự lập, thẩm định, phê duyệt chi phí chuẩn bị dự án hoặc dự toán
+30|247.9|nhiệm vụ chuẩn bị đầu tư dự án có cấu phần xây dựng thực hiện theo quy định của
+30|267.9|pháp luật về xây dựng.
+30|290.8|2. Trình tự lập, thẩm định, phê duyệt dự toán nhiệm vụ chuẩn bị đầu tư của dự
+30|310.9|án không có cấu phần xây dựng và nhiệm vụ quy hoạch thực hiện như sau:
+30|333.9|a) Căn cứ nhiệm vụ chuẩn bị đầu tư, nhiệm vụ quy hoạch được cấp có thẩm
+30|353.8|quyền quyết định, cơ quan, tổ chức được giao nhiệm vụ chuẩn bị đầu tư, nhiệm vụ
+30|373.9|quy hoạch lập dự toán nhiệm vụ chuẩn bị đầu tư, nhiệm vụ quy hoạch trình người
+30|393.9|đứng đầu Bộ, cơ quan trung ương, Chủ tịch Ủy ban nhân dân các cấp quyết định;
+30|416.8|b) Người đứng đầu Bộ, cơ quan trung ương, Chủ tịch Ủy ban nhân dân các cấp
+30|436.9|thành lập Hội đồng thẩm định hoặc giao cơ quan chuyên môn tổ chức thẩm định
+30|456.9|dự toán nhiệm vụ chuẩn bị đầu tư, nhiệm vụ quy hoạch;
+30|479.8|c) Hội đồng thẩm định hoặc cơ quan chuyên môn thẩm định nội dung dự toán
+30|499.9|theo quy định của pháp luật;
+30|522.9|d) Căn cứ ý kiến thẩm định, chủ đầu tư hoàn chỉnh dự toán nhiệm vụ chuẩn bị
+30|542.8|đầu tư, nhiệm vụ quy hoạch trình người đứng đầu Bộ, cơ quan trung ương, Chủ
+30|562.9|tịch Ủy ban nhân dân các cấp phê duyệt dự toán;
+30|585.9|đ) Người đứng đầu Bộ, cơ quan trung ương, Chủ tịch Ủy ban nhân dân các cấp
+30|605.8|được phân cấp cho người đứng đầu cơ quan, đơn vị trực thuộc, đơn vị sự nghiệp
+30|625.9|công lập trực thuộc tổ chức lập, thẩm định, phê duyệt dự toán nhiệm vụ quy hoạch,
+30|645.9|dự toán nhiệm vụ chuẩn bị đầu tư.
+30|665.6|Điều 45. Trình tự, thủ tục quyết định đầu tư đối với dự án đầu tư công
+30|681.6|khẩn cấp
+30|703.5|1. Người đứng đầu Bộ, cơ quan trung ương, Chủ tịch Ủy ban nhân dân các cấp
+30|723.0|có thẩm quyền quyết định và chịu trách nhiệm về việc thực hiện dự án đầu tư công
+30|742.5|khẩn cấp thuộc cấp mình quản lý.
+31|89.6|2. Người đứng đầu Bộ, cơ quan trung ương, Chủ tịch Ủy ban nhân dân các cấp
+31|109.9|tổ chức lập, thẩm định báo cáo nghiên cứu khả thi, báo cáo kinh tế - kỹ thuật và
+31|130.2|quyết định đầu tư dự án.
+31|153.5|3. Chủ đầu tư dự án được tự quyết định toàn bộ công việc trong hoạt động đầu
+31|173.8|tư để tổ chức thực hiện dự án bảo đảm tiến độ, chất lượng và chịu trách nhiệm về
+31|194.1|quyết định của mình.
+31|217.4|4. Người đứng đầu Bộ, cơ quan trung ương báo cáo Chính phủ việc thực hiện
+31|237.7|dự án đầu tư công khẩn cấp. Chủ tịch Ủy ban nhân dân báo cáo Hội đồng nhân dân
+31|258.0|cùng cấp việc thực hiện dự án đầu tư công khẩn cấp tại kỳ họp gần nhất.
+31|281.3|Điều 46. Điều chỉnh chương trình, dự án
+31|304.6|1. Việc điều chỉnh chương trình được thực hiện trong các trường hợp sau đây:
+31|327.9|a) Khi điều chỉnh mục tiêu và thay đổi điều kiện thực hiện trong chiến lược, kế
+31|348.2|hoạch phát triển kinh tế - xã hội và quy hoạch có liên quan theo quy định của pháp
+31|368.5|luật về quy hoạch;
+31|391.8|b) Khi điều chỉnh hoặc dừng chủ trương đầu tư của cấp có thẩm quyền;
+31|415.1|c) Do nguyên nhân bất khả kháng làm thay đổi về mục tiêu, phạm vi, chi phí
+31|435.4|và thời gian thực hiện chương trình.
+31|458.7|2. Việc điều chỉnh dự án được thực hiện trong các trường hợp sau đây:
+31|482.0|a) Khi điều chỉnh hoặc dừng chủ trương đầu tư của cấp có thẩm quyền;
+31|505.3|b) Khi điều chỉnh quy hoạch ảnh hưởng trực tiếp tới dự án;
+31|528.6|c) Do nguyên nhân bất khả kháng làm thay đổi về mục tiêu, quy mô đầu tư, chi
+31|548.9|phí và thời gian thực hiện dự án;
+31|572.2|d) Do ảnh hưởng của sự cố thiên tai, hỏa hoạn hoặc yếu tố bất khả kháng khác
+31|592.5|khi đã hết thời gian bảo hiểm của dự án;
+31|615.8|đ) Xuất hiện các yếu tố mang lại hiệu quả cao hơn về tài chính, kinh tế - xã hội
+31|636.1|do việc điều chỉnh dự án mang lại và được cơ quan có thẩm quyền thẩm định;
+31|659.4|e) Khi chỉ số giá trong thời gian thực hiện dự án lớn hơn chỉ số giá được sử
+31|679.7|dụng để tính dự phòng trượt giá trong tổng mức đầu tư dự án được cấp có thẩm
+31|700.0|quyền quyết định.
+31|723.3|3. Cấp quyết định đầu tư chương trình, dự án có thẩm quyền quyết định điều
+31|743.6|chỉnh chương trình, dự án đó và chịu trách nhiệm về quyết định của mình.
+32|90.1|4. Cấp có thẩm quyền chỉ được điều chỉnh chương trình, dự án sau khi chương
+32|111.1|trình, dự án đã được thực hiện thẩm định, kiểm tra, đánh giá theo quy định của
+32|132.1|Luật này.
+32|156.1|5. Trường hợp thay đổi một trong các nội dung về mục tiêu, địa điểm, vượt
+32|177.1|mức vốn đầu tư công, vượt mức vốn đầu tư công của ngân sách cấp trên, vượt tổng
+32|198.1|mức đầu tư dự án so với tổng mức đầu tư đã được cấp có thẩm quyền quyết định
+32|219.1|chủ trương đầu tư, chương trình, dự án phải thực hiện trình tự, thủ tục quyết định
+32|240.1|điều chỉnh chủ trương đầu tư trước khi cấp có thẩm quyền quyết định điều chỉnh
+32|261.1|chương trình, dự án.
+32|285.1|6. Chính phủ quy định nội dung, trình tự, thủ tục lập, thẩm định điều chỉnh
+32|306.1|chương trình, dự án.
+32|330.1|Điều 47. Nội dung báo cáo nghiên cứu khả thi chương trình, dự án
+32|354.1|1. Báo cáo nghiên cứu khả thi chương trình đầu tư công bao gồm các nội dung
+32|375.1|chủ yếu sau đây:
+32|399.1|a) Sự cần thiết đầu tư;
+32|423.1|b) Đánh giá thực trạng của ngành, lĩnh vực thuộc mục tiêu và phạm vi của
+32|444.1|chương trình; những vấn đề cấp bách cần được giải quyết trong chương trình;
+32|468.1|c) Mục tiêu tổng quát, mục tiêu cụ thể, kết quả, các chỉ tiêu chủ yếu trong từng
+32|489.1|giai đoạn;
+32|513.1|d) Phạm vi của chương trình;
+32|537.1|đ) Các dự án thành phần (nếu có) đối với chương trình mục tiêu quốc gia; danh
+32|558.1|mục dự án thành phần đối với chương trình đầu tư công khác (nếu có);
+32|582.1|e) Dự kiến tổng mức vốn để thực hiện chương trình, phân bổ vốn theo mục tiêu,
+32|603.1|dự án thành phần và thời gian thực hiện, nguồn vốn và phương án huy động vốn;
+32|627.1|g) Dự kiến thời gian và tiến độ thực hiện chương trình;
+32|651.1|h) Giải pháp để thực hiện chương trình; cơ chế, chính sách áp dụng đối với
+32|672.1|chương trình; khả năng lồng ghép, phối hợp với các chương trình khác;
+32|696.1|i) Yêu cầu hợp tác quốc tế (nếu có);
+32|720.1|k) Tổ chức thực hiện chương trình;
+32|744.1|l) Đánh giá hiệu quả kinh tế - xã hội chung của chương trình.
+33|88.9|2. Báo cáo nghiên cứu khả thi dự án không có cấu phần xây dựng bao gồm các
+33|108.4|nội dung chủ yếu sau đây:
+33|131.7|a) Sự cần thiết đầu tư;
+33|155.2|b) Đánh giá sự phù hợp với quy hoạch có liên quan theo quy định của pháp
+33|175.7|luật về quy hoạch;
+33|199.2|c) Phân tích, xác định mục tiêu, nhiệm vụ, kết quả đầu ra của dự án; phân tích,
+33|219.7|lựa chọn quy mô hợp lý; xác định phân kỳ đầu tư; lựa chọn hình thức đầu tư;
+33|243.2|d) Phân tích các điều kiện tự nhiên, điều kiện kinh tế - kỹ thuật, lựa chọn địa
+33|263.7|điểm đầu tư;
+33|287.2|đ) Phương án tổ chức quản lý, khai thác, sử dụng dự án;
+33|310.7|e) Đánh giá tác động môi trường và giải pháp bảo vệ môi trường;
+33|334.2|g) Phương án tổng thể đền bù, giải phóng mặt bằng, tái định cư;
+33|357.7|h) Dự kiến tiến độ thực hiện dự án; các mốc thời gian chính thực hiện đầu tư;
+33|381.2|i) Xác định tổng mức đầu tư, cơ cấu nguồn vốn, phương án huy động vốn;
+33|404.7|k) Xác định chi phí liên quan trong quá trình thực hiện và chi phí vận hành
+33|425.2|trong giai đoạn khai thác dự án;
+33|448.7|l) Tổ chức quản lý dự án, bao gồm xác định chủ đầu tư, phân tích lựa chọn hình
+33|469.2|thức tổ chức quản lý thực hiện dự án, mối quan hệ và trách nhiệm của các chủ thể liên
+33|489.7|quan đến quá trình thực hiện dự án, tổ chức bộ máy quản lý khai thác dự án;
+33|513.2|m) Phân tích hiệu quả đầu tư, bao gồm hiệu quả và tác động kinh tế - xã hội,
+33|533.7|quốc phòng, an ninh, khả năng thu hồi vốn đầu tư (nếu có).
+33|557.2|3. Nội dung báo cáo nghiên cứu khả thi dự án có cấu phần xây dựng thực hiện theo
+33|577.7|quy định của pháp luật về xây dựng và quy định khác của pháp luật có liên quan.
+33|597.6|Điều 48. Hồ sơ, nội dung, thời gian thẩm định, quyết định chương trình,
+33|613.6|dự án
+33|635.4|1. Hồ sơ thẩm định chương trình, dự án bao gồm:
+33|657.9|a) Tờ trình thẩm định chương trình, dự án;
+33|680.4|b) Báo cáo nghiên cứu khả thi chương trình, dự án;
+33|702.9|c) Các tài liệu khác có liên quan.
+33|725.4|2. Chính phủ quy định hồ sơ quyết định chương trình, dự án, nội dung, thời
+33|744.9|gian thẩm định, quyết định chương trình, dự án.
+34|87.0|Chương III
+34|103.9|LẬP, THẨM ĐỊNH, PHÊ DUYỆT
+34|121.0|VÀ GIAO KẾ HOẠCH ĐẦU TƯ CÔNG
+34|164.4|Điều 49. Phân loại kế hoạch đầu tư công
+34|186.9|1. Phân loại kế hoạch đầu tư công theo thời hạn kế hoạch bao gồm:
+34|209.4|a) Kế hoạch đầu tư công trung hạn được lập trong thời hạn 05 năm, phù hợp
+34|228.9|với kế hoạch phát triển kinh tế - xã hội 05 năm;
+34|251.4|b) Kế hoạch đầu tư công hằng năm để triển khai thực hiện kế hoạch đầu tư
+34|270.9|công trung hạn, phù hợp với mục tiêu kế hoạch phát triển kinh tế - xã hội hằng
+34|290.4|năm và cân đối vốn đầu tư công hằng năm.
+34|312.9|2. Phân loại kế hoạch đầu tư công theo cấp quản lý bao gồm:
+34|335.4|a) Kế hoạch đầu tư công của quốc gia;
+34|357.9|b) Kế hoạch đầu tư công của các Bộ, cơ quan trung ương;
+34|380.4|c) Kế hoạch đầu tư công của các cấp chính quyền địa phương.
+34|402.9|3. Phân loại kế hoạch đầu tư công theo nguồn vốn đầu tư bao gồm:
+34|425.8|a) Kế hoạch đầu tư vốn ngân sách trung ương, bao gồm đầu tư theo ngành, lĩnh
+34|445.9|vực, chương trình đầu tư công, phần vốn đầu tư của Nhà nước tham gia thực hiện
+34|465.9|các dự án PPP;
+34|488.8|b) Kế hoạch đầu tư vốn ngân sách địa phương, bao gồm đầu tư theo ngành,
+34|508.9|lĩnh vực, chương trình đầu tư công, phần vốn đầu tư của Nhà nước tham gia thực
+34|528.9|hiện các dự án PPP;
+34|551.8|c) Kế hoạch đầu tư vốn từ nguồn thu hợp pháp của cơ quan nhà nước, đơn vị
+34|571.9|sự nghiệp công lập dành để đầu tư.
+34|594.9|Điều 50. Căn cứ lập kế hoạch đầu tư công trung hạn và hằng năm
+34|617.8|1. Căn cứ lập kế hoạch đầu tư công trung hạn bao gồm:
+34|640.9|a) Tình hình và kết quả thực hiện kế hoạch phát triển kinh tế - xã hội 05 năm
+34|660.9|và kế hoạch đầu tư công trung hạn giai đoạn trước;
+34|683.8|b) Chiến lược phát triển kinh tế - xã hội; phương hướng hoặc kế hoạch phát
+34|703.9|triển kinh tế - xã hội 05 năm của quốc gia, ngành, lĩnh vực, địa phương; kế hoạch
+34|723.9|tài chính 05 năm; kế hoạch vay, trả nợ công 05 năm; mục tiêu ưu tiên đầu tư trong
+34|743.8|kế hoạch 05 năm của quốc gia, ngành, lĩnh vực, địa phương;
+35|88.9|c) Quy hoạch có liên quan theo quy định của pháp luật về quy hoạch;
+35|111.4|d) Nhu cầu và dự báo khả năng huy động các nguồn vốn đầu tư để xây dựng
+35|130.9|kết cấu hạ tầng kinh tế - xã hội, khả năng cân đối vốn ngân sách nhà nước;
+35|153.4|đ) Dự báo tác động của tình hình thế giới và trong nước đến sự phát triển và
+35|172.9|khả năng huy động các nguồn vốn đầu tư;
+35|195.4|e) Cơ chế và chính sách thu hút các nguồn vốn đầu tư của các thành phần kinh
+35|214.9|tế để xây dựng kết cấu hạ tầng kinh tế - xã hội.
+35|237.4|2. Căn cứ lập kế hoạch đầu tư công hằng năm bao gồm:
+35|259.9|a) Tình hình và kết quả thực hiện kế hoạch phát triển kinh tế - xã hội của quốc
+35|279.4|gia, ngành, lĩnh vực, địa phương; kết quả thực hiện kế hoạch đầu tư công năm trước;
+35|301.9|b) Kế hoạch phát triển kinh tế - xã hội hằng năm;
+35|324.4|c) Kế hoạch đầu tư công trung hạn;
+35|346.9|d) Nhu cầu và khả năng cân đối các nguồn lực để đầu tư xây dựng kết cấu hạ
+35|366.4|tầng kinh tế - xã hội trong năm kế hoạch.
+35|388.9|Điều 51. Nguyên tắc lập kế hoạch đầu tư công trung hạn và hằng năm
+35|411.9|1. Phù hợp với các mục tiêu phát triển tại chiến lược phát triển kinh tế - xã hội,
+35|431.8|phương hướng hoặc kế hoạch phát triển kinh tế - xã hội 05 năm và hằng năm của
+35|451.9|quốc gia, ngành, lĩnh vực, địa phương và các quy hoạch đã được phê duyệt, kế
+35|471.9|hoạch tài chính 05 năm, kế hoạch vay, trả nợ công 05 năm.
+35|494.8|2. Phù hợp với khả năng cân đối nguồn vốn đầu tư công và thu hút các nguồn
+35|514.9|vốn đầu tư của các thành phần kinh tế khác; bảo đảm cân đối vĩ mô, ưu tiên an
+35|534.9|toàn nợ công.
+35|557.8|3. Việc phân bổ vốn đầu tư công phải tuân thủ nguyên tắc, tiêu chí, định mức
+35|577.9|phân bổ vốn đầu tư công trong từng giai đoạn đã được cấp có thẩm quyền phê duyệt.
+35|600.9|4. Ưu tiên bố trí vốn cho các ngành, lĩnh vực, vùng lãnh thổ theo mục tiêu và
+35|620.8|định hướng phát triển của từng thời kỳ.
+35|643.9|5. Bảo đảm công khai, minh bạch và công bằng.
+35|666.9|6. Bảo đảm quản lý tập trung, thống nhất về mục tiêu, cơ chế, chính sách; thực
+35|686.8|hiện phân cấp trong quản lý đầu tư, tạo quyền chủ động cho Bộ, cơ quan trung
+35|706.9|ương và địa phương theo quy định của pháp luật nhằm nâng cao hiệu quả đầu tư.
+35|729.4|7. Kế hoạch đầu tư công hằng năm phải phù hợp với kế hoạch đầu tư công
+35|748.9|trung hạn đã được phê duyệt, trừ kế hoạch đầu tư công năm đầu tiên.
+36|86.1|Điều 52. Nội dung báo cáo kế hoạch đầu tư công trung hạn trình cấp có
+36|102.1|thẩm quyền phê duyệt
+36|123.9|1. Tình hình triển khai và dự kiến kết quả thực hiện kế hoạch đầu tư công trung
+36|143.4|hạn giai đoạn trước.
+36|166.3|2. Phương hướng hoặc kế hoạch phát triển kinh tế - xã hội; mục tiêu, định hướng
+36|186.4|cơ cấu đầu tư theo ngành, lĩnh vực, chương trình đầu tư công trong trung hạn. Việc
+36|206.4|phân loại theo ngành, lĩnh vực được thực hiện theo quy định của Luật này.
+36|229.3|3. Khả năng huy động và cân đối các nguồn vốn; dự kiến tổng số vốn đầu tư để
+36|249.4|thực hiện các phương hướng, mục tiêu, nhiệm vụ phát triển kinh tế - xã hội, ngành,
+36|269.4|lĩnh vực trong trung hạn, bao gồm vốn bố trí cho nhiệm vụ quy hoạch, nhiệm vụ
+36|289.3|chuẩn bị đầu tư, chương trình, dự án, hoàn trả các khoản ứng trước, hoàn trả các
+36|309.4|khoản vốn vay khác của ngân sách địa phương để đầu tư.
+36|332.4|4. Tổng mức vốn kế hoạch đầu tư công trung hạn nguồn ngân sách nhà nước,
+36|352.3|bao gồm vốn ngân sách trung ương, vốn ngân sách địa phương; tổng mức vốn
+36|372.4|ngân sách trung ương chi tiết theo từng ngành, lĩnh vực, dự kiến mức vốn phân bổ
+36|392.4|cho từng Bộ, cơ quan trung ương và mức vốn ngân sách trung ương bổ sung có
+36|412.3|mục tiêu cho ngân sách địa phương đối với báo cáo trình Quốc hội. Tổng mức vốn
+36|432.4|của từng cơ quan, đơn vị, tổ chức được giao kế hoạch vốn đầu tư công sử dụng vốn
+36|452.4|ngân sách địa phương các cấp chi tiết theo từng ngành, lĩnh vực và mức vốn bổ
+36|472.3|sung có mục tiêu từ ngân sách cấp trên cho ngân sách cấp dưới đối với báo cáo
+36|492.4|trình Hội đồng nhân dân.
+36|515.4|5. Nguyên tắc, tiêu chí, định mức phân bổ vốn đầu tư công trung hạn.
+36|538.3|6. Sắp xếp thứ tự ưu tiên, lựa chọn danh mục dự án dự kiến và mức vốn bố trí
+36|558.4|cho từng chương trình, nhiệm vụ, dự án trong kế hoạch đầu tư công trung hạn phù
+36|578.4|hợp với khả năng cân đối vốn đầu tư công và khả năng huy động các nguồn vốn
+36|598.3|khác để thực hiện các mục tiêu, nhiệm vụ và phương hướng hoặc kế hoạch phát
+36|618.4|triển kinh tế - xã hội 05 năm.
+36|640.9|7. Giải pháp thực hiện và dự kiến kết quả đạt được.
+36|660.6|Điều 53. Nội dung báo cáo kế hoạch đầu tư công hằng năm trình cấp có
+36|676.6|thẩm quyền phê duyệt
+36|698.4|1. Tình hình thực hiện kế hoạch đầu tư công năm trước.
+36|720.9|2. Định hướng đầu tư công trong năm kế hoạch.
+36|743.4|3. Khả năng huy động và cân đối các nguồn vốn thực hiện trong năm kế hoạch.
+37|88.9|4. Lựa chọn danh mục dự án dự kiến và mức vốn bố trí cho từng chương trình,
+37|108.4|nhiệm vụ, dự án phù hợp với danh mục dự án thuộc kế hoạch đầu tư công trung
+37|127.9|hạn và khả năng cân đối nguồn vốn đầu tư công hằng năm.
+37|150.4|5. Giải pháp điều hành, tổ chức thực hiện và dự kiến kết quả đạt được.
+37|170.1|Điều 54. Nguyên tắc bố trí vốn kế hoạch đầu tư công trung hạn và hằng
+37|186.1|năm cho chương trình, dự án
+37|208.9|1. Nhằm thực hiện mục tiêu, định hướng phát triển trong chiến lược, phương
+37|229.5|hướng hoặc kế hoạch phát triển kinh tế - xã hội và quy hoạch đã được phê duyệt.
+37|253.2|2. Tuân thủ nguyên tắc, tiêu chí và định mức phân bổ vốn được cấp có thẩm
+37|273.9|quyền quyết định.
+37|297.5|3. Tập trung bố trí vốn đầu tư công để hoàn thành và đẩy nhanh tiến độ chương
+37|318.1|trình mục tiêu quốc gia, dự án quan trọng quốc gia, chương trình, dự án trọng điểm
+37|338.8|có ý nghĩa lớn đối với phát triển kinh tế - xã hội, dự án trọng điểm về công nghiệp
+37|359.4|quốc phòng, an ninh.
+37|383.1|4. Thứ tự ưu tiên bố trí vốn đầu tư công được quy định như sau:
+37|406.8|a) Dự án đầu tư công khẩn cấp;
+37|430.4|b) Chương trình mục tiêu quốc gia, dự án quan trọng quốc gia;
+37|454.0|c) Hoàn trả vốn ứng trước;
+37|477.7|d) Dự án đã hoàn thành và bàn giao đưa vào sử dụng nhưng chưa bố trí đủ vốn;
+37|501.3|đ) Chương trình, dự án sử dụng vốn ODA, vốn vay ưu đãi nước ngoài, bao
+37|522.0|gồm cả vốn đối ứng;
+37|545.7|e) Đầu tư của Nhà nước tham gia thực hiện dự án PPP theo quy định của pháp
+37|566.3|luật về đầu tư theo phương thức đối tác công tư; bồi thường, chấm dứt hợp đồng
+37|586.9|dự án PPP trước hạn được cấp có thẩm quyền quyết định, chi trả phần giảm doanh
+37|607.6|thu các dự án PPP thuộc trách nhiệm của Nhà nước, thanh toán theo hợp đồng dự
+37|628.2|án BT bằng tiền;
+37|651.9|g) Dự án chuyển tiếp hoàn thành trong kỳ kế hoạch;
+37|675.6|h) Dự án chuyển tiếp thực hiện theo tiến độ được phê duyệt;
+37|699.2|i) Nhiệm vụ quy hoạch, nhiệm vụ chuẩn bị đầu tư;
+37|722.8|k) Thanh toán nợ đọng xây dựng cơ bản phát sinh trước ngày 01 tháng 01 năm 2015
+37|743.5|(nếu có);
+38|88.9|l) Cấp bù lãi suất tín dụng ưu đãi, phí quản lý; cấp vốn điều lệ cho các ngân hàng
+38|108.4|chính sách, quỹ tài chính nhà nước ngoài ngân sách; hỗ trợ đầu tư cho các đối tượng
+38|127.9|khác theo quyết định của Chính phủ hoặc quyết định của Thủ tướng Chính phủ;
+38|150.4|m) Bố trí vốn ngân sách địa phương để thực hiện các chính sách tín dụng ưu
+38|169.9|đãi thông qua Ngân hàng Chính sách xã hội theo nghị quyết của Hội đồng nhân
+38|189.4|dân cấp tỉnh;
+38|211.9|n) Dự án khởi công mới đáp ứng yêu cầu quy định tại khoản 5 Điều này.
+38|234.4|5. Việc bố trí vốn kế hoạch cho chương trình, dự án khởi công mới phải đáp
+38|253.9|ứng các yêu cầu sau đây:
+38|276.4|a) Chương trình, dự án cần thiết, có đủ điều kiện được bố trí vốn kế hoạch theo
+38|295.9|quy định tại Điều 55 và Điều 56 của Luật này;
+38|318.4|b) Tuân thủ thứ tự ưu tiên theo quy định tại khoản 4 Điều này và bảo đảm bố trí
+38|337.9|đủ vốn để hoàn thành chương trình, dự án theo tiến độ đầu tư đã được phê duyệt.
+38|360.4|6. Trên cơ sở đánh giá giữa kỳ về tình hình triển khai kế hoạch đầu tư công
+38|379.9|trung hạn, Quốc hội xem xét, quyết định việc sử dụng dự phòng chung kế hoạch
+38|399.4|đầu tư công trung hạn vốn ngân sách trung ương.
+38|421.9|Căn cứ Nghị quyết của Quốc hội, Ủy ban Thường vụ Quốc hội xem xét, quyết
+38|441.4|định phân bổ dự phòng chung kế hoạch đầu tư công trung hạn vốn ngân sách trung
+38|460.9|ương cho các Bộ, cơ quan trung ương và địa phương để thực hiện các chương
+38|480.4|trình, dự án, nhiệm vụ, đối tượng đầu tư công khác khi bảo đảm nguồn vốn, báo
+38|499.9|cáo Quốc hội tại kỳ họp gần nhất.
+38|522.4|7. Hội đồng nhân dân các cấp quyết định phân bổ dự phòng chung kế hoạch
+38|541.9|đầu tư công trung hạn nguồn ngân sách cấp mình quản lý khi bảo đảm nguồn vốn.
+38|561.6|Điều 55. Điều kiện để chương trình, dự án, nhiệm vụ và đối tượng đầu tư
+38|577.6|công khác được đưa vào kế hoạch đầu tư công trung hạn
+38|599.4|Chương trình, dự án, nhiệm vụ và đối tượng đầu tư công khác được đưa vào kế
+38|618.9|hoạch đầu tư công trung hạn phải bảo đảm tuân thủ quy định của pháp luật về
+38|638.4|nguyên tắc, tiêu chí phân bổ vốn đầu tư công và đáp ứng một trong các điều kiện
+38|657.9|sau đây:
+38|680.4|1. Dự án chuyển tiếp thuộc danh mục của kế hoạch đầu tư công trung hạn giai
+38|699.9|đoạn trước;
+38|722.4|2. Chương trình, dự án đã được cấp có thẩm quyền quyết định chủ trương đầu tư;
+38|744.9|3. Nhiệm vụ, dự án thuộc đối tượng quy định tại khoản 6 Điều 19 của Luật này;
+39|88.9|4. Đối tượng quy định tại các khoản 4, 6 và 7 Điều 5 của Luật này;
+39|112.2|5. Đối tượng quy định tại khoản 8 Điều 5 của Luật này trong trường hợp đáp
+39|132.7|ứng điều kiện theo quy định của pháp luật có liên quan.
+39|152.6|Điều 56. Điều kiện để chương trình, dự án, nhiệm vụ và đối tượng đầu tư
+39|168.6|công khác được bố trí vốn kế hoạch đầu tư công hằng năm
+39|191.2|1. Chương trình, dự án, nhiệm vụ và đối tượng đầu tư công khác phải có trong
+39|211.7|kế hoạch đầu tư công trung hạn, trừ dự án đầu tư công khẩn cấp, dự án đầu tư sử
+39|232.2|dụng vốn ODA không hoàn lại.
+39|255.7|2. Chương trình, dự án, nhiệm vụ và đối tượng đầu tư công khác đã được cấp
+39|276.2|có thẩm quyền quyết định theo quy định của pháp luật.
+39|299.7|3. Nhiệm vụ chuẩn bị đầu tư, nhiệm vụ quy hoạch đã được cấp có thẩm quyền
+39|320.2|phê duyệt dự toán.
+39|342.9|Điều 57. Thời gian bố trí vốn thực hiện dự án
+39|366.2|1. Thời gian bố trí vốn thực hiện dự án được tính liên tục, từ kế hoạch năm đầu
+39|386.7|tiên dự án được bố trí vốn thực hiện dự án cho đến năm nghiệm thu, hoàn thành dự
+39|407.2|án, bàn giao đưa vào sử dụng, không bao gồm thời gian bố trí vốn thực hiện nhiệm
+39|427.7|vụ chuẩn bị đầu tư và thực hiện quyết toán dự án.
+39|451.2|2. Thời gian bố trí vốn thực hiện dự án được quy định như sau:
+39|474.7|a) Chương trình mục tiêu quốc gia, dự án quan trọng quốc gia thực hiện theo
+39|495.2|nghị quyết của Quốc hội;
+39|518.7|b) Dự án nhóm A không quá 06 năm;
+39|542.7|c) Dự án nhóm B không quá 04 năm;
+39|566.7|d) Dự án nhóm C không quá 03 năm.
+39|590.7|3. Trường hợp không đáp ứng thời hạn bố trí vốn quy định tại khoản 2 Điều
+39|611.7|này, việc gia hạn thời gian bố trí vốn như sau:
+39|635.7|a) Đối với Chương trình mục tiêu quốc gia, dự án quan trọng quốc gia, Chính
+39|656.7|phủ báo cáo Quốc hội xem xét, quyết định;
+39|680.7|b) Đối với dự án sử dụng vốn ngân sách trung ương, cấp có thẩm quyền quyết
+39|701.7|định chủ trương đầu tư dự án quyết định gia hạn thời gian bố trí vốn thực hiện dự
+39|722.6|án nhóm A, nhóm B, nhóm C không quá 01 năm, riêng dự án nhóm A có tổng mức
+39|743.6|đầu tư từ 10.000 tỷ đồng đến dưới 30.000 tỷ đồng không quá 02 năm;
+40|90.1|c) Đối với dự án sử dụng vốn ngân sách địa phương, Chủ tịch Ủy ban nhân dân
+40|111.1|các cấp quyết định gia hạn thời gian bố trí vốn thực hiện dự án nhóm A, nhóm B,
+40|132.1|nhóm C không quá 01 năm, riêng dự án nhóm A có tổng mức đầu tư từ 10.000 tỷ
+40|153.1|đồng đến dưới 30.000 tỷ đồng không quá 02 năm;
+40|178.1|d) Trường hợp dự án đã gia hạn theo quy định tại điểm b và điểm c của khoản
+40|199.2|này mà phải tiếp tục gia hạn, cơ quan chủ quản dự án kiểm điểm trách nhiệm, báo
+40|220.2|cáo Thủ tướng Chính phủ xem xét, quyết định gia hạn thời gian bố trí vốn thực
+40|241.2|hiện dự án đối với vốn ngân sách trung ương; Ủy ban nhân dân kiểm điểm trách
+40|262.2|nhiệm, báo cáo Hội đồng nhân dân cùng cấp xem xét, quyết định gia hạn thời gian
+40|283.2|bố trí vốn thực hiện dự án đối với vốn ngân sách địa phương.
+40|308.1|đ) Đối với các dự án không phải quyết định chủ trương đầu tư theo quy định
+40|329.1|tại khoản 6 Điều 19 của Luật này, cấp quyết định đầu tư dự án quyết định gia
+40|350.1|hạn thời gian bố trí vốn thực hiện dự án theo quy định tại điểm b, điểm c của
+40|371.1|khoản này.
+40|396.1|4. Đối với dự án sử dụng vốn từ nguồn thu hợp pháp của cơ quan nhà nước,
+40|417.1|đơn vị sự nghiệp công lập dành để đầu tư, thời gian bố trí vốn thực hiện dự án thực
+40|438.1|hiện theo quy định tại khoản 2 Điều này. Trường hợp phải gia hạn thời gian bố trí
+40|459.1|vốn thực hiện dự án, cấp quyết định chủ trương đầu tư dự án quyết định gia hạn và
+40|480.1|chịu trách nhiệm về quyết định của mình.
+40|503.9|5. Chính phủ quy định chi tiết Điều này.
+40|524.7|Điều 58. Vốn thực hiện nhiệm vụ chuẩn bị đầu tư, nhiệm vụ quy hoạch và
+40|540.6|vốn thực hiện dự án
+40|564.6|1. Vốn thực hiện nhiệm vụ chuẩn bị đầu tư được bố trí để lập đề xuất chương
+40|585.6|trình, dự án sử dụng vốn ODA, vốn vay ưu đãi nước ngoài; lập, thẩm định, quyết
+40|606.6|định chủ trương đầu tư dự án; lập, thẩm định, quyết định đầu tư dự án.
+40|631.6|2. Vốn thực hiện nhiệm vụ quy hoạch được bố trí để lập, công bố quy hoạch,
+40|652.6|lập điều chỉnh quy hoạch và công bố quy hoạch điều chỉnh theo quy định của Luật
+40|673.6|Quy hoạch.
+40|698.6|3. Vốn thực hiện dự án được bố trí để giải phóng mặt bằng, lập thiết kế kỹ
+40|719.6|thuật, lập thiết kế bản vẽ thi công, lập dự toán của dự án hoặc hạng mục của dự án,
+40|740.6|tổ chức thi công và thực hiện các công việc khác theo quyết định phê duyệt dự án.
+41|86.1|Điều 59. Trình tự lập, phê duyệt, giao kế hoạch đầu tư công trung hạn vốn
+41|102.1|ngân sách nhà nước
+41|124.7|1. Trước ngày 30 tháng 6 năm thứ tư của kế hoạch đầu tư công trung hạn, Thủ
+41|145.2|tướng Chính phủ ban hành chỉ thị về việc lập kế hoạch đầu tư công trung hạn giai
+41|165.7|đoạn sau.
+41|189.2|2. Trước ngày 31 tháng 7 năm thứ tư của kế hoạch đầu tư công trung hạn,
+41|209.7|Chính phủ trình Ủy ban Thường vụ Quốc hội phê duyệt nguyên tắc, tiêu chí, định
+41|230.2|mức phân bổ vốn đầu tư công trung hạn giai đoạn sau.
+41|253.7|3. Trước ngày 30 tháng 9 năm thứ tư của kế hoạch đầu tư công trung hạn, Thủ
+41|274.2|tướng Chính phủ thông báo tổng mức vốn đầu tư công dự kiến bằng tổng mức vốn
+41|294.7|đầu tư công của kế hoạch đầu tư công trung hạn giai đoạn trước cho các Bộ, cơ
+41|315.2|quan trung ương và địa phương để làm căn cứ quyết định chủ trương đầu tư
+41|335.7|chương trình, dự án giai đoạn sau.
+41|359.5|4. Trước ngày 31 tháng 12 năm thứ tư của kế hoạch đầu tư công trung hạn,
+41|380.2|Chính phủ dự kiến khả năng cân đối ngân sách nhà nước cho chi đầu tư phát triển
+41|401.1|trong giai đoạn sau cho từng Bộ, cơ quan trung ương và địa phương, Thủ tướng
+41|421.9|Chính phủ thông báo tổng mức vốn đầu tư công của giai đoạn sau cho các Bộ, cơ
+41|442.6|quan trung ương và địa phương.
+41|466.5|5. Trước ngày 31 tháng 01 năm thứ năm của kế hoạch đầu tư công trung hạn
+41|487.3|giai đoạn trước, Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cùng cấp cho ý
+41|508.0|kiến về các nội dung theo quy định tại Điều 52 của Luật này, gửi Bộ Kế hoạch và
+41|528.9|Đầu tư, Bộ Tài chính để tổng hợp, báo cáo cấp có thẩm quyền.
+41|552.7|6. Tại kỳ họp cuối năm của năm thứ năm nhiệm kỳ Quốc hội, Chính phủ trình
+41|573.4|Quốc hội dự kiến kế hoạch đầu tư công trung hạn giai đoạn sau để Quốc hội cho ý
+41|594.3|kiến về các nội dung theo quy định tại Điều 52 của Luật này.
+41|618.1|7. Trên cơ sở ý kiến của Quốc hội khóa trước, Chính phủ trình Quốc hội khóa mới
+41|638.8|tại kỳ họp thứ nhất các nội dung theo quy định tại Điều 52 của Luật này. Quốc hội xem
+41|659.7|xét, quyết định kế hoạch đầu tư công trung hạn bao gồm các nội dung sau đây:
+41|683.2|a) Mục tiêu, định hướng đầu tư công trung hạn vốn ngân sách nhà nước
+41|703.7|của cả nước;
+41|727.2|b) Tổng mức vốn kế hoạch đầu tư công trung hạn nguồn ngân sách nhà nước,
+41|747.7|bao gồm vốn ngân sách trung ương, vốn ngân sách địa phương;
+42|89.7|c) Tổng mức vốn kế hoạch đầu tư công trung hạn vốn ngân sách trung ương
+42|110.2|chi tiết theo từng ngành, lĩnh vực, dự kiến mức phân bổ cho từng Bộ, cơ quan
+42|130.7|trung ương và mức vốn bổ sung có mục tiêu từ ngân sách trung ương cho ngân
+42|151.2|sách từng địa phương.
+42|174.7|Đối với số vốn còn lại chưa phân bổ của kế hoạch đầu tư công trung hạn vốn
+42|195.2|ngân sách trung ương, Chính phủ báo cáo Ủy ban Thường vụ Quốc hội xem xét,
+42|215.7|quyết định, báo cáo Quốc hội tại kỳ họp gần nhất;
+42|239.2|d) Danh mục và mức vốn của các dự án quan trọng quốc gia, chương trình mục
+42|259.7|tiêu quốc gia;
+42|283.2|đ) Giải pháp, chính sách chủ yếu để thực hiện kế hoạch đầu tư công trung hạn.
+42|306.7|8. Thủ tướng Chính phủ giao kế hoạch đầu tư công trung hạn, bao gồm tổng số
+42|327.2|vốn và cơ cấu vốn ngân sách trung ương cho các Bộ, cơ quan trung ương và địa
+42|347.7|phương; danh mục, mức vốn của các chương trình, dự án đầu tư công, tổng mức
+42|368.2|vốn cho nhiệm vụ quy hoạch, tổng mức vốn cho nhiệm vụ chuẩn bị đầu tư, đối
+42|388.7|tượng đầu tư công khác sử dụng nguồn vốn ngân sách trung ương.
+42|412.2|9. Việc giao kế hoạch đầu tư công trung hạn vốn ngân sách địa phương thực
+42|432.7|hiện như sau:
+42|456.2|a) Căn cứ nghị quyết của Quốc hội về kế hoạch đầu tư công trung hạn giai
+42|476.7|đoạn mới và nghị quyết của Hội đồng nhân dân cấp tỉnh về kế hoạch phát triển
+42|497.2|kinh tế - xã hội 05 năm, Hội đồng nhân dân cấp tỉnh quyết định kế hoạch đầu tư
+42|517.7|công trung hạn của địa phương, bao gồm tổng mức vốn kế hoạch đầu tư công trung
+42|538.2|hạn, danh mục, mức vốn bố trí cho từng dự án, tổng mức vốn cho nhiệm vụ quy
+42|558.7|hoạch, tổng mức vốn cho nhiệm vụ chuẩn bị đầu tư, đối tượng đầu tư công khác sử
+42|579.2|dụng nguồn vốn ngân sách cấp tỉnh và mức vốn bổ sung có mục tiêu cho ngân sách
+42|599.7|cấp dưới, gửi báo cáo cho Bộ Kế hoạch và Đầu tư, Bộ Tài chính để tổng hợp, báo
+42|620.2|cáo Chính phủ;
+42|643.7|b) Căn cứ nghị quyết của Hội đồng nhân dân cấp tỉnh về kế hoạch đầu tư công
+42|664.2|trung hạn, Hội đồng nhân dân cấp huyện quyết định kế hoạch đầu tư công trung
+42|684.7|hạn của cấp mình, bao gồm tổng mức vốn kế hoạch đầu tư công trung hạn, danh
+42|705.2|mục, mức vốn ngân sách địa phương bố trí cho từng dự án, tổng mức vốn cho
+42|725.7|nhiệm vụ quy hoạch, tổng mức vốn cho nhiệm vụ chuẩn bị đầu tư, đối tượng đầu
+42|746.2|tư công khác và mức vốn bổ sung có mục tiêu cho ngân sách cấp dưới;
+43|88.9|c) Căn cứ nghị quyết của Hội đồng nhân dân cấp huyện về kế hoạch đầu tư
+43|108.4|công trung hạn, Hội đồng nhân dân cấp xã quyết định kế hoạch đầu tư công trung
+43|127.9|hạn của cấp mình, bao gồm tổng mức vốn kế hoạch đầu tư công trung hạn, danh
+43|147.4|mục và mức vốn ngân sách địa phương bố trí cho từng dự án, tổng mức vốn cho
+43|166.9|nhiệm vụ quy hoạch, tổng mức vốn cho nhiệm vụ chuẩn bị đầu tư, đối tượng đầu
+43|186.4|tư công khác;
+43|208.9|d) Trong thời hạn 30 ngày kể từ ngày Hội đồng nhân dân ban hành nghị quyết
+43|228.4|về kế hoạch đầu tư công trung hạn, Ủy ban nhân dân cùng cấp giao kế hoạch đầu
+43|247.9|tư công trung hạn cho các đơn vị thực hiện, bao gồm tổng mức vốn, danh mục
+43|267.4|chương trình, dự án và mức vốn bố trí cho từng dự án.
+43|289.9|10. Chính phủ quy định chi tiết Điều này.
+43|309.6|Điều 60. Trình tự lập, phê duyệt, giao kế hoạch đầu tư công hằng năm vốn
+43|325.6|ngân sách nhà nước
+43|347.8|1. Trước ngày 15 tháng 5 hằng năm, Thủ tướng Chính phủ ban hành quy định
+43|367.9|về việc lập kế hoạch phát triển kinh tế - xã hội và dự toán ngân sách nhà nước năm
+43|387.9|sau, bao gồm mục tiêu, định hướng chủ yếu và giao nhiệm vụ triển khai xây dựng
+43|407.8|kế hoạch đầu tư công năm sau.
+43|430.9|2. Trước ngày 15 tháng 8 hằng năm, Chính phủ dự kiến khả năng cân đối ngân
+43|450.9|sách nhà nước cho chi đầu tư phát triển năm sau cho từng Bộ, cơ quan trung ương
+43|470.8|và địa phương.
+43|494.1|3. Tại kỳ họp cuối năm của Hội đồng nhân dân, Ủy ban nhân dân trình Hội
+43|514.4|đồng nhân dân cùng cấp kế hoạch đầu tư công năm sau, bao gồm danh mục và
+43|534.7|mức vốn bố trí cho từng dự án.
+43|558.0|4. Tại kỳ họp cuối năm của Quốc hội, Chính phủ trình Quốc hội dự kiến kế
+43|578.3|hoạch đầu tư công năm sau để Quốc hội quyết định kế hoạch đầu tư công vốn ngân
+43|598.6|sách nhà nước năm sau.
+43|621.9|Đối với số vốn còn lại chưa phân bổ chi tiết, Chính phủ phân bổ, giao dự toán
+43|642.2|chi tiết, bảo đảm kịp thời, tiết kiệm, hiệu quả, tuân thủ đúng quy định của pháp
+43|662.5|luật, định kỳ hằng quý báo cáo Ủy ban Thường vụ Quốc hội và báo cáo Quốc hội
+43|682.8|tại kỳ họp gần nhất.
+43|706.1|5. Trước ngày 30 tháng 11 hằng năm, Thủ tướng Chính phủ giao kế hoạch đầu
+43|726.4|tư công vốn ngân sách nhà nước năm sau theo tổng mức vốn và cơ cấu vốn đã
+43|746.7|được Quốc hội quyết định cho các Bộ, cơ quan trung ương và địa phương.
+44|89.4|6. Trước ngày 31 tháng 12 hằng năm, các Bộ, cơ quan trung ương và địa
+44|109.3|phương phân bổ chi tiết mức vốn kế hoạch đầu tư vốn ngân sách trung ương năm
+44|129.4|sau, danh mục, mức vốn bố trí của từng nhiệm vụ, dự án, gửi phương án phân bổ
+44|149.4|chi tiết cho Bộ Kế hoạch và Đầu tư, Bộ Tài chính để tổng hợp, báo cáo Chính phủ
+44|169.3|và theo dõi thực hiện.
+44|194.4|7. Việc giao kế hoạch đầu tư công hằng năm vốn ngân sách địa phương thực
+44|214.3|hiện như sau:
+44|239.4|a) Tại kỳ họp cuối năm, Hội đồng nhân dân cấp tỉnh quyết định kế hoạch đầu tư
+44|259.3|công năm sau của cấp mình, bao gồm danh mục và mức vốn bố trí cho từng dự án;
+44|284.4|b) Tại kỳ họp cuối năm, Hội đồng nhân dân cấp huyện, cấp xã quyết định kế
+44|304.3|hoạch đầu tư công năm sau của cấp mình, bao gồm danh mục và mức vốn bố trí
+44|324.4|cho từng dự án;
+44|349.3|c) Trước ngày 31 tháng 12 hằng năm, Ủy ban nhân dân các cấp giao kế hoạch
+44|369.4|đầu tư công năm sau cho các đơn vị thực hiện.
+44|394.3|8. Riêng kế hoạch đầu tư công năm đầu tiên của giai đoạn sau, căn cứ vào dự
+44|414.4|toán chi ngân sách nhà nước cho đầu tư phát triển của năm đầu tiên, Chính phủ
+44|434.4|trình Quốc hội xem xét, quyết định tại kỳ họp cuối năm của năm thứ năm nhiệm kỳ
+44|454.3|Quốc hội. Đối với kế hoạch đầu tư công vốn ngân sách địa phương năm đầu tiên
+44|474.4|của giai đoạn sau, căn cứ vào dự toán chi ngân sách địa phương cho đầu tư phát
+44|494.4|triển, Ủy ban nhân dân trình Hội đồng nhân dân cùng cấp xem xét, quyết định.
+44|518.9|9. Chính phủ quy định chi tiết Điều này.
+44|540.7|Điều 61. Nguyên tắc lựa chọn danh mục dự án, dự kiến mức vốn bố trí cho
+44|556.6|từng chương trình, nhiệm vụ, dự án trong kế hoạch đầu tư công trung hạn và
+44|572.6|hằng năm vốn ngân sách nhà nước
+44|596.8|1. Thực hiện theo quy định tại các điều 54, 55, 56, 57 và 58 của Luật này.
+44|621.9|2. Phù hợp với khả năng cân đối vốn ngân sách nhà nước trong kế hoạch đầu
+44|641.8|tư công trung hạn và hằng năm, dự kiến khả năng huy động các nguồn vốn đầu tư
+44|661.9|khác đối với các dự án sử dụng nhiều nguồn vốn đầu tư. Đối với các dự án sử dụng
+44|681.9|vốn ODA, vốn vay ưu đãi nước ngoài, phù hợp với khả năng và tiến độ hoàn thành
+44|701.8|thủ tục đầu tư, đàm phán, ký kết điều ước quốc tế, thỏa thuận vay.
+44|726.9|3. Thuộc chương trình, nhiệm vụ chi đầu tư phát triển của ngân sách nhà nước
+44|746.8|đã được phê duyệt.
+45|88.9|4. Phù hợp nguyên tắc, tiêu chí, định mức phân bổ vốn đầu tư phát triển nguồn
+45|108.4|ngân sách nhà nước trong kỳ kế hoạch.
+45|130.9|5. Mức vốn bố trí cho từng chương trình, dự án không vượt quá tổng mức vốn
+45|150.4|của chương trình, dự án đã được phê duyệt.
+45|172.9|6. Đối với ngân sách địa phương, ngoài các nguyên tắc nêu trên, phải phù hợp
+45|192.4|với khả năng cân đối thu, chi ngân sách địa phương, kế hoạch đầu tư công trung
+45|211.9|hạn và hằng năm, khả năng huy động các nguồn vốn đầu tư khác đối với các dự án
+45|231.4|sử dụng nhiều nguồn vốn đầu tư và thuộc chương trình, nhiệm vụ chi đầu tư phát
+45|250.9|triển nguồn ngân sách địa phương đã được phê duyệt.
+45|270.6|Điều 62. Lập, thẩm định, phê duyệt, giao kế hoạch vốn trung hạn và hằng
+45|286.6|năm vốn từ nguồn thu hợp pháp của các cơ quan nhà nước, đơn vị sự nghiệp
+45|302.6|công lập dành để đầu tư
+45|324.4|1. Các cơ quan nhà nước, đơn vị sự nghiệp công lập sử dụng vốn từ nguồn thu
+45|343.9|hợp pháp dành để đầu tư phải lập kế hoạch đầu tư trung hạn và hằng năm báo cáo
+45|363.4|cơ quan chủ quản trực tiếp quản lý để trình Bộ, cơ quan trung ương, Ủy ban nhân
+45|382.9|dân các cấp.
+45|405.4|2. Các Bộ, cơ quan trung ương, Ủy ban nhân dân các cấp có trách nhiệm thẩm
+45|424.9|định, phê duyệt, giao kế hoạch vốn hằng năm, phê duyệt điều chỉnh kế hoạch hằng
+45|444.4|năm nguồn vốn từ nguồn thu hợp pháp của các cơ quan nhà nước, đơn vị sự nghiệp
+45|463.9|công lập dành để đầu tư phù hợp với khả năng thực tế cho đầu tư phát triển theo
+45|483.4|quy định của pháp luật có liên quan.
+45|505.9|3. Kế hoạch đầu tư trung hạn và hằng năm đối với vốn từ nguồn thu hợp pháp
+45|525.4|của các cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư không thuộc
+45|544.9|kế hoạch đầu tư công trung hạn và hằng năm từ nguồn vốn ngân sách nhà nước.
+45|567.4|4. Các Bộ, cơ quan trung ương, Ủy ban nhân dân cấp tỉnh có trách nhiệm tổng
+45|586.9|hợp kế hoạch trung hạn và hằng năm vốn từ nguồn thu hợp pháp của cơ quan nhà
+45|606.4|nước, đơn vị sự nghiệp công lập dành để đầu tư gửi Bộ Kế hoạch và Đầu tư,
+45|625.9|Bộ Tài chính để tổng hợp, báo cáo Chính phủ, Quốc hội.
+45|648.4|5. Chính phủ quy định chi tiết Điều này.
+45|736.5|(Xem tiếp Công báo số 1527 + 1528)
+47|84.6|VĂN BẢN QUY PHẠM PHÁP LUẬT
+47|122.1|CHỦ TỊCH NƯỚC - QUỐC HỘI
+47|156.7|Luật số 58/2024/QH15 ngày 29 tháng 11 năm 2024 Luật Đầu tư công
+47|187.2|(Tiếp theo Công báo số 1525 + 1526)
+47|222.6|Chương IV
+47|244.6|LẬP, THẨM ĐỊNH, QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, QUYẾT ĐỊNH
+47|263.6|ĐẦU TƯ CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG SỬ DỤNG VỐN ODA,
+47|282.6|VỐN VAY ƯU ĐÃI NƯỚC NGOÀI, QUẢN LÝ KẾ HOẠCH VỐN ĐẦU TƯ
+47|301.6|NGUỒN VỐN ODA, VỐN VAY ƯU ĐÃI NƯỚC NGOÀI
+47|337.2|Điều 63. Đề xuất chương trình, dự án đầu tư công sử dụng vốn ODA, vốn
+47|353.2|vay ưu đãi nước ngoài
+47|372.8|1. Đề xuất chương trình, dự án sử dụng vốn ODA, vốn vay ưu đãi nước ngoài
+47|390.9|áp dụng đối với:
+47|410.8|a) Chương trình, dự án đầu tư công sử dụng vốn vay ODA, vốn vay ưu đãi
+47|428.8|nước ngoài;
+47|448.8|b) Dự án đầu tư sử dụng vốn ODA không hoàn lại trong lĩnh vực quốc phòng,
+47|466.8|an ninh, tôn giáo;
+47|486.8|c) Chương trình đầu tư công sử dụng vốn ODA không hoàn lại.
+47|506.8|2. Dự án đầu tư sử dụng vốn ODA không hoàn lại không thuộc trường hợp quy
+47|524.8|định tại điểm b khoản 1 Điều này không phải lập đề xuất dự án.
+47|544.8|3. Trình tự, thủ tục lập, phê duyệt đề xuất chương trình, dự án đầu tư công sử
+47|562.8|dụng vốn ODA, vốn vay ưu đãi nước ngoài được quy định như sau:
+47|582.8|a) Các Bộ, cơ quan trung ương và địa phương tổ chức lập đề xuất chương trình
+47|600.9|đầu tư công hoặc đề xuất dự án, gửi Bộ Kế hoạch và Đầu tư, Bộ Tài chính.
+47|620.8|Trường hợp doanh nghiệp nhà nước hoặc doanh nghiệp thuộc doanh nghiệp
+47|638.8|nhà nước được Thủ tướng Chính phủ giao nhiệm vụ thực hiện dự án đầu tư công
+47|656.8|thì việc lập đề xuất chương trình, dự án đầu tư công sử dụng vốn ODA, vốn vay ưu
+47|674.8|đãi nước ngoài thực hiện theo quy định của Chính phủ;
+47|694.8|b) Bộ Tài chính chủ trì xác định thành tố ưu đãi, đánh giá tác động của khoản
+47|712.8|vay ODA và vay ưu đãi nước ngoài đối với các chỉ tiêu an toàn nợ công, xác định
+47|730.8|cơ chế tài chính trong nước, báo cáo Thủ tướng Chính phủ theo quy định của Luật
+47|748.8|Quản lý nợ công;
+48|87.4|c) Bộ Kế hoạch và Đầu tư tổng hợp ý kiến của các Bộ, cơ quan trung ương, địa
+48|105.0|phương có liên quan và đánh giá sự cần thiết của chương trình, dự án đầu tư công;
+48|122.7|phù hợp với định hướng thu hút, quản lý và sử dụng vốn ODA, vốn vay ưu đãi
+48|140.2|nước ngoài từng thời kỳ; phù hợp với chiến lược, kế hoạch phát triển kinh tế - xã
+48|157.8|hội, quy hoạch có liên quan; đánh giá sơ bộ tính khả thi, hiệu quả kinh tế - xã hội,
+48|175.5|sơ bộ tác động môi trường (nếu có), lựa chọn đề xuất chương trình, dự án đầu tư
+48|193.0|công phù hợp trình Thủ tướng Chính phủ xem xét, quyết định;
+48|212.6|d) Căn cứ báo cáo của Bộ Tài chính và Bộ Kế hoạch và Đầu tư, Thủ tướng
+48|230.2|Chính phủ xem xét, phê duyệt đề xuất chương trình, dự án đầu tư công sử dụng
+48|247.8|vốn ODA, vốn vay ưu đãi nước ngoài với các nội dung chính như sau: tên chương
+48|265.5|trình, dự án đầu tư công; nhà tài trợ; mục tiêu; dự kiến tổng vốn ODA, vốn vay ưu
+48|283.0|đãi nước ngoài; cơ chế tài chính trong nước (cấp phát toàn bộ, vay lại toàn bộ, cấp
+48|300.6|phát một phần và vay lại một phần); danh mục dự án đối với chương trình đầu tư
+48|318.3|công sử dụng vốn ODA, vốn vay ưu đãi nước ngoài (nếu có).
+48|337.8|4. Việc điều chỉnh đề xuất chương trình, dự án đầu tư công sử dụng vốn ODA,
+48|355.5|vốn vay ưu đãi nước ngoài được thực hiện trong các trường hợp sau:
+48|375.0|a) Phát sinh thay đổi liên quan đến các nội dung chính đã được Thủ tướng
+48|392.7|Chính phủ phê duyệt bao gồm: tên dự án, nhà tài trợ, mục tiêu, cơ chế tài chính của
+48|410.2|chương trình, dự án;
+48|429.8|b) Tăng tổng vốn vay ODA, vốn vay ưu đãi nước ngoài (theo nguyên tệ) của
+48|447.4|chương trình, dự án.
+48|467.0|5. Chính phủ quy định hồ sơ, nội dung, tiêu chí lựa chọn phê duyệt đề xuất dự
+48|484.6|án; trình tự, thủ tục điều chỉnh đề xuất chương trình, dự án sử dụng vốn ODA, vốn
+48|502.2|vay ưu đãi nước ngoài.
+48|520.6|Điều 64. Chủ trương đầu tư chương trình, dự án đầu tư công sử dụng vốn
+48|536.5|ODA, vốn vay ưu đãi nước ngoài
+48|556.1|1. Thẩm quyền quyết định chủ trương đầu tư chương trình, dự án thực hiện
+48|574.2|theo quy định tại Điều 18 của Luật này.
+48|594.1|2. Điều kiện quyết định chủ trương đầu tư bao gồm:
+48|614.1|a) Các điều kiện quy định tại các khoản 1, 2, 3, 4 và 5 Điều 19 của Luật này;
+48|634.1|b) Định hướng thu hút, quản lý và sử dụng vốn ODA, vốn vay ưu đãi nước
+48|652.2|ngoài từng thời kỳ;
+48|672.1|c) Phù hợp với quyết định phê duyệt đề xuất chương trình, dự án của Thủ
+48|690.1|tướng Chính phủ;
+48|710.1|d) Phù hợp với khả năng huy động vốn ODA, vốn vay ưu đãi tại thư quan tâm
+48|728.1|hoặc văn bản cam kết tài trợ của đối tác phát triển; các quy định của nhà tài trợ
+48|746.1|nước ngoài.
+49|87.6|3. Trình tự, thủ tục quyết định chủ trương đầu tư chương trình, dự án thực hiện
+49|105.4|theo quy định tại các điều 20, 23, 24, 25, 26, 27, 28, 29 và 30 của Luật này.
+49|125.7|4. Nội dung báo cáo nghiên cứu tiền khả thi, báo cáo đề xuất chủ trương đầu tư
+49|143.5|chương trình, dự án đầu tư công sử dụng vốn ODA, vốn vay ưu đãi nước ngoài bao gồm:
+49|163.8|a) Các nội dung quy định tại các điều 33, 34 và 35 của Luật này;
+49|184.1|b) Khả năng huy động vốn ODA, vốn vay ưu đãi nước ngoài;
+49|204.4|c) Cơ chế tài chính trong nước (cấp phát toàn bộ, vay lại toàn bộ, cấp phát một
+49|222.1|phần và vay lại một phần).
+49|242.5|5. Nguồn vốn và khả năng cân đối vốn:
+49|262.8|a) Đối với vốn ODA, vốn vay ưu đãi nước ngoài, cấp có thẩm quyền quyết
+49|280.6|định chủ trương đầu tư chương trình, dự án trên cơ sở ý kiến thẩm định nguồn vốn
+49|298.3|và khả năng cân đối vốn quy định tại khoản 5 Điều 36 của Luật này;
+49|318.7|b) Đối với vốn đối ứng, thực hiện theo quy định tại Điều 36 và khoản 4 Điều 54
+49|336.4|của Luật này.
+49|356.8|6. Hồ sơ, nội dung và thời gian thẩm định, quyết định chủ trương đầu tư dự án
+49|374.5|thực hiện theo quy định của Chính phủ.
+49|394.9|7. Điều chỉnh chủ trương đầu tư chương trình, dự án sử dụng vốn ODA, vốn
+49|412.6|vay ưu đãi nước ngoài:
+49|433.0|a) Thực hiện theo quy định tại Điều 37 của Luật này;
+49|453.3|b) Trường hợp điều chỉnh chủ trương đầu tư dự án dẫn đến điều chỉnh đề xuất
+49|471.1|dự án theo quy định tại khoản 4 Điều 63 của Luật này, thực hiện trình tự, thủ tục
+49|488.8|điều chỉnh đề xuất dự án trước khi trình cấp có thẩm quyền phê duyệt điều chỉnh
+49|506.7|chủ trương đầu tư dự án theo quy định.
+49|527.0|8. Thẩm quyền phê duyệt dự án hỗ trợ kỹ thuật để chuẩn bị dự án đầu tư và
+49|544.8|tham gia dự án hợp tác khu vực hoặc toàn cầu:
+49|565.1|a) Người đứng đầu Bộ, cơ quan trung ương phê duyệt dự án hỗ trợ kỹ thuật sử
+49|582.9|dụng vốn ODA, vốn vay ưu đãi nước ngoài để chuẩn bị dự án đầu tư do cơ quan,
+49|600.7|tổ chức mình quản lý;
+49|621.0|b) Ủy ban nhân dân cấp tỉnh phê duyệt dự án hỗ trợ kỹ thuật sử dụng vốn
+49|638.8|ODA, vốn vay ưu đãi nước ngoài để chuẩn bị dự án đầu tư do địa phương quản lý;
+49|659.1|c) Việc quyết định chủ trương tham gia dự án hợp tác khu vực hoặc toàn cầu
+49|676.9|thực hiện theo quy định của Chính phủ.
+49|695.2|Điều 65. Quyết định đầu tư chương trình, dự án sử dụng vốn ODA, vốn
+49|711.2|vay ưu đãi nước ngoài
+49|730.8|1. Thẩm quyền quyết định đầu tư chương trình, dự án thực hiện theo quy định
+49|748.8|tại Điều 38 của Luật này.
+50|87.7|2. Căn cứ lập, thẩm định, quyết định đầu tư bao gồm:
+50|108.2|a) Các nội dung quy định tại Điều 39 của Luật này;
+50|128.7|b) Đề xuất dự án và chủ trương đầu tư đã được cấp có thẩm quyền quyết định;
+50|149.2|c) Khả năng huy động vốn ODA, vốn vay ưu đãi nước ngoài trên cơ sở thư
+50|167.2|quan tâm hoặc văn bản cam kết của nhà tài trợ nước ngoài.
+50|187.7|3. Trình tự, thủ tục quyết định đầu tư chương trình, dự án:
+50|208.2|a) Thực hiện theo quy định tại các điều 40, 41, 42 và 43 của Luật này;
+50|228.7|b) Dự án khẩn cấp, dự án đầu tư sử dụng vốn ODA không hoàn lại thực hiện
+50|246.7|theo quy định tại Điều 45 của Luật này.
+50|267.2|4. Nội dung báo cáo nghiên cứu khả thi chương trình, dự án bao gồm:
+50|287.7|a) Nội dung báo cáo nghiên cứu khả thi chương trình, dự án quy định tại Điều 47
+50|305.7|của Luật này;
+50|326.2|b) Khả năng huy động vốn ODA, vốn vay ưu đãi nước ngoài;
+50|346.7|c) Cơ chế tài chính trong nước.
+50|367.2|5. Hồ sơ quyết định dự án, nội dung, thời gian thẩm định, quyết định chương
+50|385.2|trình, dự án thực hiện theo quy định của Chính phủ.
+50|405.7|6. Điều chỉnh chương trình, dự án sử dụng vốn ODA, vốn vay ưu đãi nước
+50|423.7|ngoài thực hiện theo quy định tại Điều 46 của Luật này.
+50|443.7|Điều 66. Trình tự, thủ tục dừng sử dụng vốn ODA, vốn vay ưu đãi nước ngoài
+50|464.2|1. Trình tự, thủ tục dừng sử dụng vốn ODA, vốn vay ưu đãi nước ngoài khi
+50|482.2|chương trình, dự án chưa thực hiện được quy định như sau:
+50|502.9|a) Chương trình, dự án đã được phê duyệt đề xuất chương trình, dự án, nhưng
+50|521.3|chưa phê duyệt chủ trương đầu tư, cơ quan chủ quản báo cáo Thủ tướng Chính phủ
+50|539.6|quyết định việc hủy đề xuất chương trình, dự án;
+50|560.4|b) Chương trình, dự án đã phê duyệt chủ trương đầu tư, nhưng chưa phê duyệt
+50|578.7|quyết định đầu tư, cấp có thẩm quyền quyết định chủ trương đầu tư dự án quyết
+50|597.0|định dừng dự án, chịu trách nhiệm về quyết định của mình và báo cáo Thủ tướng
+50|615.3|Chính phủ;
+50|636.0|c) Chương trình, dự án đã được phê duyệt quyết định đầu tư, cấp có thẩm
+50|654.4|quyền quyết định đầu tư chương trình, dự án có thẩm quyền quyết định dừng
+50|672.7|chương trình, dự án, chịu trách nhiệm về quyết định của mình, báo cáo cấp có
+50|691.0|thẩm quyền phê duyệt chủ trương đầu tư và Thủ tướng Chính phủ;
+50|711.7|d) Đối với dự án quan trọng quốc gia có sử dụng vốn ODA, vốn vay ưu đãi
+50|730.1|nước ngoài đã được Quốc hội quyết định chủ trương đầu tư, Chính phủ báo cáo
+50|748.4|Quốc hội xem xét, quyết định việc dừng dự án.
+51|88.2|2. Trình tự, thủ tục dừng sử dụng vốn ODA, vốn vay ưu đãi nước ngoài trong
+51|106.6|giai đoạn thực hiện được quy định như sau:
+51|127.7|a) Cơ quan chủ quản báo cáo Thủ tướng Chính phủ về việc dừng sử dụng vốn
+51|146.2|ODA, vốn vay ưu đãi nước ngoài với các nội dung sau: nguyên nhân, trách nhiệm
+51|164.7|đối với các chi phí phát sinh, khả năng thu xếp các nguồn vốn hợp pháp khác và
+51|183.1|các nội dung khác (nếu có);
+51|204.2|b) Thủ tướng Chính phủ xem xét, quyết định dừng sử dụng vốn ODA, vốn vay
+51|222.7|ưu đãi nước ngoài;
+51|243.7|c) Căn cứ quyết định của Thủ tướng Chính phủ, Bộ Tài chính thực hiện thủ tục
+51|262.2|dừng sử dụng vốn ODA, vốn vay ưu đãi nước ngoài với nhà tài trợ nước ngoài;
+51|283.2|d) Cơ quan chủ quản thực hiện nghiệm thu giá trị khối lượng đã hoàn thành từ
+51|301.6|nguồn vốn ODA, vốn vay ưu đãi nước ngoài và chịu trách nhiệm sử dụng nguồn
+51|320.2|vốn ODA, vốn vay ưu đãi nước ngoài (nếu còn), nguồn vốn ngân sách nhà nước
+51|338.7|hoặc nguồn vốn hợp pháp khác để thanh quyết toán;
+51|359.7|đ) Trường hợp cơ quan chủ quản thực hiện phê duyệt lại dự án sử dụng vốn
+51|378.1|trong nước để thực hiện các hạng mục đầu tư chưa triển khai của dự án sử dụng
+51|396.7|vốn ODA, vốn vay ưu đãi nước ngoài mà không phải thực hiện các điều kiện ràng
+51|415.2|buộc của nhà tài trợ trong điều ước quốc tế, thỏa thuận vay đối với các hạng mục
+51|433.6|đầu tư chưa triển khai thì trình tự, thủ tục lập, thẩm định, phê duyệt chủ trương đầu
+51|452.2|tư, quyết định đầu tư dự án thực hiện theo quy định của Luật này đối với dự án sử
+51|470.7|dụng vốn trong nước;
+51|491.7|e) Trường hợp cơ quan chủ quản thực hiện phê duyệt điều chỉnh dự án sử dụng
+51|510.1|vốn ODA, vốn vay ưu đãi nước ngoài, điều chỉnh cơ cấu nguồn vốn trong nước và
+51|528.7|nước ngoài để thực hiện các hạng mục đầu tư chưa triển khai của dự án thì trình tự,
+51|547.2|thủ tục lập, thẩm định, phê duyệt chủ trương đầu tư, quyết định đầu tư dự án thực
+51|565.6|hiện theo quy định của Luật này.
+51|586.7|3. Hồ sơ, nội dung, thời gian quyết định dừng sử dụng vốn ODA, vốn vay ưu
+51|605.2|đãi nước ngoài thực hiện theo quy định của Chính phủ.
+51|623.7|Điều 67. Nguyên tắc, điều kiện, trình tự, thủ tục lập, thẩm định, phê duyệt và
+51|639.6|giao kế hoạch đầu tư công; thời gian bố trí kế hoạch vốn; phương thức giải ngân
+51|655.6|đối với chương trình, dự án sử dụng vốn ODA, vốn vay ưu đãi nước ngoài
+51|675.2|1. Nguyên tắc, điều kiện, trình tự, thủ tục lập, thẩm định, phê duyệt và giao kế
+51|693.3|hoạch đầu tư công thực hiện theo quy định tại Chương III của Luật này.
+51|713.2|2. Thời hạn bố trí kế hoạch vốn nước ngoài và vốn đối ứng của dự án sử dụng
+51|731.2|vốn ODA, vốn vay ưu đãi nước ngoài, không bao gồm thời gian chuẩn bị đầu tư và
+51|749.2|thời gian quyết toán dự án, tối đa bằng thời hạn giải ngân quy định tại điều ước
+52|87.7|quốc tế, thỏa thuận về vốn ODA, vốn vay ưu đãi nước ngoài và quy định về thời
+52|105.7|hạn giải ngân của nhà tài trợ nước ngoài, bao gồm cả trường hợp được điều chỉnh
+52|123.7|hoặc gia hạn.
+52|143.7|3. Kế hoạch vốn nước ngoài của chương trình, dự án sử dụng vốn ODA, vốn
+52|161.7|vay ưu đãi nước ngoài do ngân sách trung ương cấp phát và khoản vay lại của ngân
+52|179.7|sách địa phương được giải ngân theo dự toán ngân sách nhà nước hằng năm, không
+52|197.7|phụ thuộc vào tỷ lệ cấp phát và cho vay lại.
+52|218.5|Chính phủ quy định chi tiết khoản này.
+52|250.0|Chương V
+52|267.0|THỰC HIỆN VÀ THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, GIÁM SÁT
+52|283.9|KẾ HOẠCH, CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
+52|310.0|Mục 1
+52|327.0|TRIỂN KHAI THỰC HIỆN KẾ HOẠCH ĐẦU TƯ CÔNG
+52|357.5|Điều 68. Tổ chức điều hành kế hoạch đầu tư công
+52|377.7|1. Căn cứ nghị quyết của Quốc hội về kế hoạch đầu tư công trung hạn và hằng
+52|395.7|năm, Chính phủ quy định các giải pháp tổ chức, thực hiện.
+52|415.6|2. Căn cứ nghị quyết của Quốc hội, quyết định giao kế hoạch của cấp có thẩm
+52|433.3|quyền, nghị quyết của Hội đồng nhân dân các cấp về kế hoạch đầu tư công trung hạn và
+52|451.2|hằng năm, Bộ, cơ quan trung ương và địa phương, Ủy ban nhân dân cấp huyện, cấp xã
+52|469.0|và các cơ quan, đơn vị sử dụng vốn đầu tư công quyết định các giải pháp tổ chức điều
+52|486.7|hành kế hoạch đầu tư công thuộc nguồn vốn do cấp mình quản lý.
+52|506.6|3. Thủ tướng Chính phủ điều phối, lồng ghép các nguồn vốn thực hiện các
+52|524.4|chương trình đầu tư sử dụng vốn ngân sách nhà nước của các Bộ, cơ quan trung
+52|542.2|ương và địa phương, cơ quan, đơn vị sử dụng vốn đầu tư công nhưng không làm
+52|559.9|thay đổi mục tiêu thực hiện của chương trình.
+52|579.8|4. Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định việc điều phối, lồng ghép các
+52|597.6|nguồn vốn thực hiện các chương trình, dự án sử dụng vốn ngân sách địa phương,
+52|615.4|các khoản vốn vay khác của ngân sách địa phương để đầu tư nhưng không làm
+52|633.1|thay đổi mục tiêu thực hiện của chương trình, dự án.
+52|653.0|Điều 69. Chấp hành kế hoạch đầu tư công
+52|672.8|1. Bộ, cơ quan trung ương và địa phương, Ủy ban nhân dân cấp huyện, cấp xã
+52|690.6|có trách nhiệm:
+52|710.4|a) Thông báo hoặc quyết định giao kế hoạch đầu tư công cho các cơ quan, đơn
+52|728.2|vị sử dụng vốn đầu tư công;
+52|748.1|b) Báo cáo cấp có thẩm quyền về việc giao kế hoạch đầu tư công.
+53|88.5|2. Cơ quan, đơn vị sử dụng vốn đầu tư công báo cáo cấp có thẩm quyền tình
+53|107.3|hình thực hiện kế hoạch theo quy định của Chính phủ.
+53|128.2|3. Bộ Kế hoạch và Đầu tư, cơ quan chuyên môn quản lý đầu tư công có trách
+53|147.1|nhiệm kiểm tra, đôn đốc để bảo đảm việc giao, chấp hành kế hoạch đầu tư công
+53|166.0|theo quyết định của cấp có thẩm quyền.
+53|186.9|Điều 70. Triển khai kế hoạch đầu tư công
+53|207.9|1. Bộ, cơ quan trung ương và địa phương, Ủy ban nhân dân cấp huyện, cấp xã,
+53|226.7|cơ quan, đơn vị sử dụng vốn đầu tư công có trách nhiệm:
+53|247.6|a) Tổ chức thực hiện kế hoạch đầu tư công đúng mục tiêu đã được cấp có thẩm
+53|266.5|quyền quyết định;
+53|287.4|b) Triển khai thực hiện dự án theo đúng tiến độ và kế hoạch vốn đã được cấp
+53|306.3|có thẩm quyền quyết định;
+53|327.3|c) Lập kế hoạch và tổ chức lựa chọn nhà thầu đối với gói thầu thuộc dự án
+53|346.1|được bố trí vốn theo kế hoạch đầu tư công đã được cấp có thẩm quyền quyết định;
+53|367.0|d) Tổ chức nghiệm thu và thanh toán, quyết toán theo đúng hợp đồng đối với
+53|385.9|gói thầu đã hoàn thành và bàn giao đưa vào sử dụng;
+53|406.8|đ) Cân đối các nguồn vốn để thanh toán nợ đọng xây dựng cơ bản theo quy
+53|425.7|định tại khoản 6 Điều 103 của Luật này;
+53|446.7|e) Bảo đảm phạm vi, quy mô đầu tư của từng dự án thực hiện theo đúng mục tiêu,
+53|465.5|lĩnh vực, chương trình đã được phê duyệt và theo kế hoạch vốn đã được bố trí;
+53|486.4|g) Theo dõi, kiểm tra, đánh giá việc thực hiện kế hoạch đầu tư công.
+53|507.3|2. Bộ Kế hoạch và Đầu tư hướng dẫn, theo dõi, kiểm tra việc thực hiện kế
+53|526.2|hoạch đầu tư công trung hạn và hằng năm của các Bộ, cơ quan trung ương và Ủy
+53|545.1|ban nhân dân cấp tỉnh.
+53|566.1|3. Bộ Tài chính bảo đảm thanh toán đủ vốn ngân sách trung ương theo kế
+53|584.9|hoạch đầu tư công đã được cấp có thẩm quyền quyết định.
+53|605.8|4. Chính phủ quy định chi tiết việc triển khai thực hiện kế hoạch đầu tư công.
+53|626.7|Điều 71. Điều chỉnh kế hoạch đầu tư công
+53|647.7|1. Quốc hội quyết định điều chỉnh tổng thể kế hoạch đầu tư công trung hạn và
+53|666.5|hằng năm vốn ngân sách nhà nước trong các trường hợp sau đây:
+53|687.4|a) Do điều chỉnh mục tiêu của chiến lược, kế hoạch phát triển kinh tế - xã hội
+53|706.3|của quốc gia;
+53|727.2|b) Do thay đổi đột biến về cân đối ngân sách nhà nước hoặc khả năng huy
+53|746.1|động các nguồn vốn.
+54|87.9|2. Ủy ban Thường vụ Quốc hội quyết định điều chỉnh kế hoạch đầu tư công
+54|105.9|hằng năm vốn ngân sách trung ương giữa các Bộ, cơ quan trung ương và địa
+54|124.0|phương trong trường hợp không thay đổi tổng mức vốn hằng năm đã được Quốc
+54|142.1|hội quyết định.
+54|162.3|3. Thủ tướng Chính phủ quyết định điều chỉnh kế hoạch đầu tư công trung hạn
+54|180.3|vốn ngân sách trung ương trong các trường hợp sau đây:
+54|200.4|a) Điều chỉnh kế hoạch đầu tư công trung hạn vốn ngân sách trung ương giữa
+54|218.5|các Bộ, cơ quan trung ương và địa phương trong trường hợp không vượt tổng mức
+54|236.6|vốn trung hạn đã được Quốc hội quyết định, bảo đảm hiệu quả sử dụng vốn và báo
+54|254.7|cáo Quốc hội tại kỳ họp gần nhất;
+54|274.8|b) Điều chỉnh kế hoạch đầu tư công trung hạn vốn ngân sách trung ương trong
+54|292.9|nội bộ và giữa các ngành, lĩnh vực, chương trình của các Bộ, cơ quan trung ương
+54|311.0|và địa phương trong tổng mức vốn trung hạn của từng Bộ, cơ quan trung ương và
+54|329.1|địa phương đã được Quốc hội quyết định.
+54|349.2|4. Bộ Kế hoạch và Đầu tư có trách nhiệm:
+54|369.3|a) Báo cáo Chính phủ trình Ủy ban Thường vụ Quốc hội xem xét, quyết định
+54|387.4|việc điều chỉnh kế hoạch đầu tư công hằng năm vốn ngân sách trung ương giữa các
+54|405.5|Bộ, cơ quan trung ương và địa phương;
+54|425.8|b) Báo cáo Thủ tướng Chính phủ xem xét, quyết định việc điều chỉnh kế hoạch
+54|444.1|đầu tư công trung hạn vốn ngân sách trung ương giữa các Bộ, cơ quan trung ương
+54|462.4|và địa phương; điều chỉnh kế hoạch đầu tư công trung hạn vốn ngân sách trung
+54|480.7|ương trong nội bộ và giữa các ngành, lĩnh vực, chương trình của các Bộ, cơ quan
+54|499.0|trung ương và địa phương.
+54|519.3|5. Người đứng đầu Bộ, cơ quan trung ương có thẩm quyền và trách nhiệm
+54|537.6|sau đây:
+54|557.8|a) Điều chỉnh kế hoạch đầu tư công hằng năm vốn ngân sách trung ương giữa
+54|576.2|các dự án thuộc danh mục kế hoạch đầu tư công trung hạn đã được cấp có thẩm
+54|594.5|quyền quyết định nhưng không vượt quá tổng mức vốn đã được cấp có thẩm quyền
+54|612.8|giao kế hoạch;
+54|633.1|b) Gửi báo cáo cho Bộ Kế hoạch và Đầu tư, Bộ Tài chính để tổng hợp, theo
+54|651.4|dõi đối với vốn ngân sách trung ương.
+54|671.7|6. Ủy ban nhân dân cấp tỉnh có thẩm quyền và trách nhiệm sau đây:
+54|691.9|a) Điều chỉnh kế hoạch đầu tư công hằng năm đối với vốn ngân sách trung
+54|710.3|ương bổ sung có mục tiêu thuộc quản lý của cấp mình nhưng không vượt quá tổng
+54|728.6|mức vốn đã được cấp có thẩm quyền giao kế hoạch đầu tư công trung hạn, báo cáo
+54|746.9|Hội đồng nhân dân cấp tỉnh tại kỳ họp gần nhất;
+55|87.4|b) Gửi báo cáo cho Bộ Kế hoạch và Đầu tư, Bộ Tài chính để tổng hợp, theo
+55|104.8|dõi đối với vốn ngân sách trung ương bổ sung có mục tiêu.
+55|124.3|7. Hội đồng nhân dân các cấp điều chỉnh kế hoạch đầu tư công trung hạn và
+55|141.8|hằng năm vốn ngân sách địa phương trong các trường hợp sau đây:
+55|161.4|a) Do điều chỉnh mục tiêu của kế hoạch phát triển kinh tế - xã hội của địa phương;
+55|180.9|b) Do thay đổi đột biến về cân đối thu ngân sách địa phương hoặc khả năng
+55|198.3|huy động các nguồn vốn của địa phương;
+55|217.9|c) Do thay đổi nhu cầu sử dụng hoặc khả năng triển khai thực hiện vốn kế
+55|235.3|hoạch hằng năm giữa các cơ quan, đơn vị của địa phương.
+55|254.8|8. Ủy ban nhân dân các cấp có thẩm quyền và trách nhiệm sau đây:
+55|274.3|a) Điều chỉnh kế hoạch đầu tư công trung hạn đối với vốn ngân sách địa
+55|291.8|phương giữa các cơ quan, đơn vị được giao kế hoạch vốn do cấp mình quản lý
+55|309.3|trong trường hợp không vượt tổng mức vốn trung hạn đã được Hội đồng nhân dân
+55|326.8|cùng cấp quyết định, báo cáo Hội đồng nhân dân cùng cấp tại kỳ họp gần nhất;
+55|346.3|b) Điều chỉnh kế hoạch đầu tư công trung hạn và hằng năm đối với vốn ngân
+55|363.8|sách địa phương giữa các nhiệm vụ, dự án trong nội bộ cơ quan, đơn vị được giao
+55|381.3|kế hoạch vốn do cấp mình quản lý trong tổng mức vốn đã được Hội đồng nhân dân
+55|398.8|cùng cấp quyết định.
+55|418.3|9. Chính phủ quy định chi tiết trình tự, thủ tục điều chỉnh kế hoạch đầu tư công
+55|435.8|trung hạn và hằng năm vốn ngân sách nhà nước.
+55|455.4|Điều 72. Thời gian thực hiện và giải ngân vốn kế hoạch đầu tư công hằng năm
+55|474.9|1. Thời gian thực hiện và giải ngân vốn kế hoạch đầu tư công hằng năm đến
+55|492.3|ngày 31 tháng 01 năm sau. Trường hợp được cấp có thẩm quyền bổ sung vốn cho
+55|509.8|Bộ, cơ quan trung ương, địa phương sau ngày 30 tháng 9 năm kế hoạch để thực
+55|527.3|hiện các nhiệm vụ, chương trình, dự án, thời gian thực hiện và giải ngân kế hoạch
+55|544.8|vốn được bổ sung đến hết ngày 31 tháng 12 năm sau.
+55|564.4|2. Thủ tướng Chính phủ quyết định đối với vốn ngân sách trung ương, Chủ
+55|581.8|tịch Ủy ban nhân dân các cấp quyết định đối với vốn ngân sách địa phương do cấp
+55|599.3|mình quản lý cho phép kéo dài thời gian thực hiện và giải ngân vốn kế hoạch đầu
+55|616.8|tư công hằng năm nhưng không quá ngày 31 tháng 12 năm sau trong các trường
+55|634.3|hợp sau:
+55|653.8|a) Dự án quan trọng quốc gia;
+55|673.3|b) Dự án bồi thường, hỗ trợ, tái định cư, giải phóng mặt bằng;
+55|692.8|c) Dự án được bố trí kế hoạch vốn để hoàn thành, đưa vào sử dụng trong năm
+55|710.3|kế hoạch nhưng không được bố trí vốn kế hoạch năm sau;
+55|729.8|d) Dự án bị ảnh hưởng tiến độ do thiên tai, thảm họa, dịch bệnh, nguyên nhân
+55|747.3|khách quan khác không thể lường trước được và không thể khắc phục được;
+56|87.7|đ) Dự án cơ quan đại diện và cơ quan khác của Việt Nam ở nước ngoài;
+56|107.7|e) Bộ, cơ quan trung ương và địa phương chỉ có duy nhất 01 dự án trong năm
+56|125.7|kế hoạch hoặc không thể thực hiện điều chỉnh kế hoạch;
+56|145.7|g) Các trường hợp cần thiết, cấp bách khác theo quyết định của Thủ tướng
+56|163.8|Chính phủ.
+56|183.7|3. Người đứng đầu đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên
+56|201.7|và chi đầu tư quyết định việc kéo dài thời gian thực hiện và giải ngân đối với
+56|219.7|vốn từ nguồn thu hợp pháp dành để đầu tư của đơn vị mình quản lý, báo cáo cơ
+56|237.7|quan chủ quản.
+56|257.7|4. Người đứng đầu Bộ, cơ quan trung ương, Chủ tịch Ủy ban nhân dân các cấp
+56|275.7|quyết định việc kéo dài thời gian thực hiện và giải ngân đối với vốn từ nguồn thu
+56|293.7|hợp pháp của cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư do Bộ,
+56|311.7|cơ quan trung ương, Ủy ban nhân dân cấp mình quản lý, trừ các đơn vị sự nghiệp
+56|329.7|công lập quy định tại khoản 3 Điều này.
+56|358.0|Mục 2
+56|375.0|THEO DÕI, KIỂM TRA, ĐÁNH GIÁ, GIÁM SÁT KẾ HOẠCH,
+56|391.9|CHƯƠNG TRÌNH, DỰ ÁN ĐẦU TƯ CÔNG
+56|422.4|Điều 73. Theo dõi, kiểm tra kế hoạch đầu tư công
+56|443.2|1. Cơ quan chuyên môn quản lý đầu tư công tổ chức theo dõi, kiểm tra kế
+56|461.2|hoạch đầu tư công thuộc cơ quan, đơn vị quản lý.
+56|482.2|2. Nội dung theo dõi, kiểm tra kế hoạch đầu tư công bao gồm:
+56|503.2|a) Tình hình thực hiện quy định của pháp luật về đầu tư công;
+56|524.2|b) Việc lập, phê duyệt, giao kế hoạch đầu tư công;
+56|545.2|c) Việc lập, thẩm định, phê duyệt và thực hiện các chương trình, dự án được bố
+56|563.7|trí trong kế hoạch đầu tư công;
+56|584.7|d) Tình hình thực hiện kế hoạch đầu tư công;
+56|605.7|đ) Tình hình nợ đọng xây dựng cơ bản, lãng phí, thất thoát trong đầu tư công.
+56|626.7|Điều 74. Đánh giá kế hoạch đầu tư công
+56|647.7|1. Kế hoạch đầu tư công trung hạn được đánh giá giữa kỳ và khi kết thúc
+56|666.1|kế hoạch.
+56|687.2|2. Kế hoạch đầu tư công hằng năm được đánh giá định kỳ hằng quý và
+56|705.7|hằng năm.
+56|726.7|3. Nội dung đánh giá kế hoạch đầu tư công bao gồm:
+56|747.2|a) Mức độ đạt được so với kế hoạch được cấp có thẩm quyền phê duyệt;
+57|87.4|b) Tác động của kế hoạch đầu tư công trong việc thu hút đầu tư từ các nguồn
+57|105.0|vốn khác và kết quả phát triển kinh tế - xã hội;
+57|125.2|c) Tính khả thi của kế hoạch đầu tư công;
+57|145.3|d) Tình hình quản lý đầu tư công;
+57|165.4|đ) Tồn tại, hạn chế; nguyên nhân của tồn tại, hạn chế trong việc thực hiện kế
+57|183.0|hoạch đầu tư công và các giải pháp xử lý;
+57|203.1|e) Tại báo cáo đánh giá giữa kỳ kế hoạch đầu tư công trung hạn: đánh giá tình
+57|220.6|hình thu, chi, cân đối ngân sách nhà nước để thực hiện kế hoạch đầu tư công và đề
+57|238.2|xuất phương án sử dụng dự phòng chung kế hoạch đầu tư công trung hạn nguồn
+57|255.9|ngân sách trung ương.
+57|276.0|Điều 75. Theo dõi, kiểm tra chương trình, dự án
+57|296.1|1. Cơ quan chủ quản, chủ chương trình và chủ đầu tư, người có thẩm quyền
+57|313.6|quyết định đầu tư chương trình, dự án và cơ quan quản lý nhà nước về đầu tư công
+57|331.2|thực hiện theo dõi, kiểm tra toàn bộ quá trình đầu tư chương trình, dự án theo nội
+57|348.9|dung và các chỉ tiêu đã được phê duyệt nhằm bảo đảm mục tiêu và hiệu quả đầu tư.
+57|369.0|2. Việc kiểm tra chương trình, dự án thực hiện như sau:
+57|389.1|a) Chủ chương trình, chủ đầu tư kiểm tra chương trình, dự án được giao quản lý;
+57|409.2|b) Cơ quan chủ quản, người có thẩm quyền quyết định đầu tư tổ chức kiểm tra
+57|426.7|ít nhất một lần đối với chương trình, dự án có thời gian thực hiện trên 12 tháng;
+57|446.8|c) Cơ quan chủ quản, người có thẩm quyền quyết định đầu tư tổ chức kiểm tra
+57|464.4|khi điều chỉnh chương trình, dự án làm thay đổi địa điểm, mục tiêu, cơ cấu nguồn
+57|482.1|vốn, tăng tổng mức đầu tư và trường hợp cần thiết khác;
+57|502.2|d) Cơ quan quản lý nhà nước về đầu tư công quyết định tổ chức kiểm tra
+57|519.7|chương trình, dự án theo kế hoạch hoặc đột xuất.
+57|539.8|Điều 76. Đánh giá chương trình, dự án
+57|559.9|1. Đánh giá chương trình, dự án bao gồm đánh giá ban đầu, đánh giá giữa kỳ
+57|577.5|hoặc giai đoạn, đánh giá kết thúc, đánh giá tác động và đánh giá đột xuất.
+57|597.7|2. Đối với chương trình đầu tư công, phải thực hiện đánh giá giữa kỳ hoặc giai
+57|615.3|đoạn, đánh giá kết thúc và đánh giá tác động.
+57|635.4|3. Đối với dự án quan trọng quốc gia, dự án nhóm A phải thực hiện đánh giá
+57|652.9|ban đầu, đánh giá giữa kỳ, đánh giá kết thúc và đánh giá tác động.
+57|673.0|4. Đối với dự án nhóm B, nhóm C phải thực hiện đánh giá kết thúc và đánh giá
+57|690.6|tác động.
+57|710.8|5. Ngoài quy định tại các khoản 2, 3 và 4 Điều này, cơ quan chủ quản, người
+57|728.4|có thẩm quyền quyết định đầu tư và cơ quan quản lý nhà nước về đầu tư công
+57|745.9|quyết định thực hiện đánh giá khác quy định tại khoản 1 Điều này khi cần thiết.
+58|87.7|Điều 77. Nội dung đánh giá chương trình, dự án
+58|107.7|1. Nội dung đánh giá ban đầu bao gồm:
+58|127.6|a) Công tác chuẩn bị, tổ chức, huy động các nguồn lực để thực hiện chương
+58|145.0|trình, dự án bảo đảm đúng mục tiêu, tiến độ đã được phê duyệt;
+58|164.9|b) Những vướng mắc, phát sinh mới xuất hiện so với thời điểm phê duyệt
+58|182.3|chương trình, dự án;
+58|202.2|c) Đề xuất các biện pháp giải quyết các vấn đề vướng mắc, phát sinh phù hợp
+58|219.6|với điều kiện thực tế.
+58|239.5|2. Nội dung đánh giá giữa kỳ hoặc đánh giá giai đoạn bao gồm:
+58|259.4|a) Sự phù hợp của kết quả thực hiện chương trình, dự án so với mục tiêu đầu tư;
+58|279.3|b) Mức độ hoàn thành khối lượng công việc đến thời điểm đánh giá so với kế
+58|296.7|hoạch được phê duyệt;
+58|316.6|c) Đề xuất các giải pháp cần thiết, kể cả việc điều chỉnh chương trình, dự án.
+58|336.5|3. Nội dung đánh giá kết thúc bao gồm:
+58|356.4|a) Quá trình thực hiện chương trình, dự án: hoạt động quản lý thực hiện
+58|373.8|chương trình, dự án; kết quả thực hiện các mục tiêu của chương trình, dự án; các
+58|391.2|nguồn lực đã huy động; các lợi ích do chương trình, dự án mang lại cho những đối
+58|408.6|tượng thụ hưởng; các tác động, tính bền vững của chương trình, dự án;
+58|428.5|b) Bài học rút ra sau quá trình thực hiện chương trình, dự án và đề xuất các
+58|445.9|khuyến nghị cần thiết; trách nhiệm của tổ chức tư vấn, cơ quan chủ quản, chủ
+58|463.3|chương trình, chủ đầu tư, người có thẩm quyền quyết định chủ trương đầu tư,
+58|480.7|quyết định đầu tư và cơ quan, tổ chức, cá nhân có liên quan.
+58|500.6|4. Nội dung đánh giá tác động của chương trình, dự án bao gồm:
+58|520.5|a) Thực trạng kinh tế - kỹ thuật vận hành;
+58|540.4|b) Tác động kinh tế - xã hội;
+58|560.3|c) Tác động môi trường, sinh thái;
+58|580.2|d) Tính bền vững của dự án;
+58|600.1|đ) Bài học rút ra từ chủ trương đầu tư, quyết định đầu tư, thực hiện, vận hành
+58|617.5|chương trình, dự án; trách nhiệm của tổ chức tư vấn, cơ quan chủ quản, chủ
+58|634.9|chương trình, chủ đầu tư, người có thẩm quyền quyết định chủ trương đầu tư,
+58|652.3|quyết định đầu tư và cơ quan, tổ chức, cá nhân có liên quan.
+58|672.2|5. Nội dung đánh giá đột xuất bao gồm:
+58|692.1|a) Sự phù hợp của kết quả thực hiện chương trình, dự án đến thời điểm đánh
+58|709.5|giá so với mục tiêu đầu tư;
+58|729.9|b) Mức độ hoàn thành khối lượng công việc đến thời điểm đánh giá so với kế
+58|747.9|hoạch được phê duyệt;
+59|87.7|c) Xác định những phát sinh ngoài dự kiến (nếu có), nguyên nhân phát sinh
+59|105.7|ngoài dự kiến và trách nhiệm của các cơ quan, tổ chức, cá nhân có liên quan;
+59|126.4|d) Ảnh hưởng và mức độ ảnh hưởng của những phát sinh ngoài dự án đến việc
+59|144.8|thực hiện chương trình, dự án, khả năng hoàn thành các mục tiêu của chương trình,
+59|163.1|dự án;
+59|183.9|đ) Đề xuất các giải pháp cần thiết.
+59|204.6|6. Chính phủ quy định phương pháp, tiêu chí đánh giá hiệu quả đầu tư các
+59|223.0|chương trình, dự án đầu tư công.
+59|243.7|Điều 78. Giám sát đầu tư của cộng đồng
+59|264.6|1. Các chương trình, dự án chịu sự giám sát của cộng đồng. Ủy ban Mặt trận
+59|282.9|Tổ quốc Việt Nam các cấp chủ trì tổ chức thực hiện giám sát đầu tư của cộng đồng
+59|301.2|và phản biện xã hội.
+59|321.9|2. Cơ quan chủ quản tham khảo, giải trình, tiếp thu ý kiến cộng đồng dân cư
+59|340.3|nơi thực hiện dự án đối với việc quyết định đầu tư dự án quan trọng quốc gia, dự
+59|358.6|án nhóm A, dự án có quy mô di dân, tái định canh, định cư lớn, dự án có nguy cơ
+59|376.9|tác động lớn đến môi trường, dự án có ảnh hưởng trực tiếp tới đời sống kinh tế - xã
+59|395.2|hội của cộng đồng dân cư nơi thực hiện dự án về chủ trương, chính sách đầu tư,
+59|413.5|xây dựng, đất đai, xử lý chất thải và bảo vệ môi trường, đền bù, giải phóng mặt
+59|431.8|bằng và phương án tái định canh, định cư theo quy định của pháp luật.
+59|452.5|3. Nội dung giám sát đầu tư của cộng đồng bao gồm:
+59|473.4|a) Việc chấp hành quy định của pháp luật về đầu tư, xây dựng, đất đai, xử lý
+59|491.7|chất thải và bảo vệ môi trường;
+59|512.4|b) Công tác đền bù, giải phóng mặt bằng và phương án tái định canh, định cư
+59|530.8|bảo đảm quyền lợi của Nhân dân;
+59|551.5|c) Các chương trình, dự án sử dụng một phần vốn đóng góp của người dân;
+59|572.4|d) Tình hình triển khai và tiến độ thực hiện các chương trình, dự án;
+59|593.1|đ) Việc thực hiện công khai, minh bạch trong đầu tư công theo quy định tại
+59|611.5|Điều 15 của Luật này;
+59|632.2|e) Phát hiện những việc làm tổn hại đến lợi ích của cộng đồng; những tác động
+59|650.6|tiêu cực của dự án đến môi trường sinh sống của cộng đồng trong quá trình thực
+59|668.9|hiện đầu tư và vận hành dự án; những việc làm gây lãng phí, thất thoát vốn, tài sản
+59|687.2|thuộc dự án.
+59|708.0|Điều 79. Trình tự, thủ tục, quy trình giám sát đầu tư của cộng đồng
+59|728.7|1. Ủy ban Mặt trận Tổ quốc Việt Nam chủ trì, phối hợp với các tổ chức chính
+59|747.1|trị - xã hội và các cơ quan liên quan thực hiện các nội dung sau đây:
+60|87.7|a) Lập kế hoạch giám sát đầu tư của cộng đồng đối với chương trình, dự án hằng
+60|105.7|năm trên địa bàn theo các nội dung quy định tại khoản 3 Điều 78 của Luật này;
+60|126.2|b) Thành lập Ban giám sát đầu tư của cộng đồng cho từng chương trình, dự án;
+60|146.7|c) Thông báo cho chủ chương trình, chủ đầu tư và Ban quản lý chương trình,
+60|164.7|dự án về kế hoạch giám sát và thành phần Ban giám sát đầu tư của cộng đồng
+60|182.7|chậm nhất 45 ngày trước ngày thực hiện.
+60|203.2|2. Chủ chương trình, chủ đầu tư và Ban quản lý chương trình, dự án có trách nhiệm:
+60|223.7|a) Cung cấp đầy đủ, trung thực, kịp thời tài liệu liên quan đến việc triển khai
+60|241.8|thực hiện chương trình, dự án quy định tại khoản 2 Điều 78 của Luật này cho Ban
+60|259.8|giám sát đầu tư của cộng đồng;
+60|280.2|b) Tạo điều kiện thuận lợi cho Ban giám sát đầu tư của cộng đồng thực hiện
+60|298.2|việc giám sát theo quy định của pháp luật;
+60|318.7|c) Tiếp thu ý kiến giám sát và tăng cường các biện pháp thực hiện dự án.
+60|337.2|Điều 80. Tổ chức thực hiện theo dõi, kiểm tra, đánh giá kế hoạch, chương
+60|353.1|trình, dự án
+60|373.2|1. Chủ chương trình và chủ đầu tư chịu trách nhiệm tổ chức thực hiện theo dõi,
+60|391.2|kiểm tra và đánh giá ban đầu, giữa kỳ và kết thúc chương trình, dự án.
+60|411.7|2. Cơ quan chủ quản, người quyết định đầu tư và cơ quan quản lý nhà nước về
+60|429.7|đầu tư công tổ chức thực hiện theo dõi, kiểm tra và đánh giá tác động, đánh giá đột
+60|447.7|xuất chương trình, dự án được giao quản lý.
+60|468.2|3. Cơ quan, tổ chức thực hiện đánh giá tự đánh giá hoặc thuê chuyên gia, tổ
+60|486.3|chức tư vấn có đủ điều kiện, năng lực để đánh giá.
+60|506.7|4. Chính phủ quy định chi tiết việc theo dõi, kiểm tra, đánh giá kế hoạch,
+60|524.7|chương trình, dự án và giám sát đầu tư của cộng đồng.
+60|559.0|Chương VI
+60|576.0|NHIỆM VỤ, QUYỀN HẠN, TRÁCH NHIỆM CỦA CƠ QUAN,
+60|592.9|TỔ CHỨC, CÁ NHÂN TRONG HOẠT ĐỘNG ĐẦU TƯ CÔNG
+60|630.7|Điều 81. Nhiệm vụ, quyền hạn của Quốc hội
+60|651.2|1. Ban hành luật, nghị quyết về đầu tư công.
+60|671.7|2. Quyết định chủ trương đầu tư chương trình mục tiêu quốc gia, dự án quan
+60|689.7|trọng quốc gia sử dụng vốn đầu tư công.
+60|710.2|3. Quyết định và điều chỉnh tổng thể kế hoạch đầu tư công trung hạn và
+60|728.2|hằng năm.
+60|748.7|4. Điều chỉnh tiêu chí phân loại dự án quan trọng quốc gia.
+61|87.4|5. Giám sát việc thực hiện kế hoạch đầu tư công, chương trình mục tiêu quốc
+61|105.1|gia, dự án quan trọng quốc gia; giám sát việc thực hiện pháp luật về đầu tư công.
+61|125.4|Điều 82. Nhiệm vụ, quyền hạn của Ủy ban Thường vụ Quốc hội
+61|145.6|1. Ban hành nguyên tắc, tiêu chí, định mức phân bổ vốn đầu tư công nguồn
+61|163.2|ngân sách nhà nước.
+61|183.4|2. Quyết định điều chỉnh tiêu chí phân loại dự án đầu tư công quy định tại các
+61|201.1|điều 9, 10 và 11 của Luật này.
+61|221.4|3. Quyết định điều chỉnh kế hoạch đầu tư công hằng năm vốn ngân sách trung
+61|239.1|ương giữa các Bộ, cơ quan trung ương và địa phương trong trường hợp không thay
+61|256.8|đổi tổng mức vốn hằng năm đã được Quốc hội quyết định.
+61|277.0|4. Quyết định bổ sung dự toán ngân sách nhà nước và phân bổ kế hoạch vốn
+61|294.6|đầu tư công hằng năm từ nguồn tăng thu, tiết kiệm chi ngân sách trung ương cho
+61|312.3|các Bộ, cơ quan trung ương và địa phương.
+61|332.5|5. Quyết định phân bổ số vốn còn lại chưa phân bổ của kế hoạch đầu tư công
+61|350.2|trung hạn vốn ngân sách trung ương.
+61|370.5|6. Quyết định việc phân bổ dự phòng chung kế hoạch đầu tư công trung hạn
+61|388.2|vốn ngân sách trung ương cho các nhiệm vụ, dự án, đối tượng đầu tư công khác
+61|405.9|khi bảo đảm nguồn vốn.
+61|426.1|Điều 83. Nhiệm vụ, quyền hạn của Chính phủ
+61|446.2|1. Thống nhất quản lý nhà nước về đầu tư công.
+61|466.5|2. Trình Quốc hội ban hành luật, nghị quyết; trình Ủy ban Thường vụ Quốc
+61|484.2|hội ban hành pháp lệnh, nghị quyết về đầu tư công.
+61|504.4|3. Ban hành văn bản pháp luật về quản lý đầu tư công theo thẩm quyền.
+61|524.5|4. Quy định việc quản lý thực hiện nhiệm vụ chuẩn bị đầu tư, nhiệm vụ quy
+61|542.2|hoạch và dự án đầu tư công không có cấu phần xây dựng; quy định việc quản lý
+61|559.9|thực hiện chương trình, dự án đầu tư công sử dụng vốn ODA, vốn vay ưu đãi
+61|577.6|nước ngoài.
+61|597.9|5. Trình Quốc hội quyết định chủ trương đầu tư chương trình mục tiêu quốc
+61|615.6|gia, dự án quan trọng quốc gia.
+61|635.8|6. Quyết định chủ trương đầu tư chương trình đầu tư công theo thẩm quyền
+61|653.4|quy định tại Luật này.
+61|673.7|7. Lập và trình Quốc hội quyết định, điều chỉnh tổng thể kế hoạch đầu tư công
+61|691.4|trung hạn và hằng năm.
+61|711.6|8. Lập và trình Ủy ban Thường vụ Quốc hội quyết định, điều chỉnh kế hoạch
+61|729.3|đầu tư công hằng năm trong trường hợp không thay đổi tổng mức vốn hằng năm đã
+61|747.0|được Quốc hội quyết định.
+62|87.6|9. Tổ chức thực hiện kế hoạch đầu tư công trung hạn và hằng năm. Quyết định
+62|105.6|phân bổ, giao dự toán chi tiết số vốn còn lại chưa phân bổ chi tiết của kế hoạch đầu
+62|123.5|tư công hằng năm vốn ngân sách trung ương.
+62|143.8|10. Báo cáo Quốc hội về tình hình thực hiện kế hoạch đầu tư công trung hạn và
+62|161.8|hằng năm, chương trình mục tiêu quốc gia, dự án quan trọng quốc gia.
+62|182.1|11. Tổ chức kiểm tra, thanh tra việc thực hiện kế hoạch đầu tư công trung hạn
+62|200.1|và hằng năm; kiểm tra thực hiện chương trình, dự án sử dụng vốn ngân sách trung
+62|218.0|ương, vốn từ nguồn thu hợp pháp của các cơ quan nhà nước, đơn vị sự nghiệp
+62|235.9|công lập dành để đầu tư, kiểm tra việc thực hiện các mục tiêu, chính sách đầu tư
+62|253.8|công của các địa phương.
+62|274.2|Điều 84. Nhiệm vụ, quyền hạn của Thủ tướng Chính phủ
+62|294.6|1. Quyết định chủ trương đầu tư, quyết định đầu tư dự án theo thẩm quyền quy
+62|312.5|định tại Luật này.
+62|332.8|2. Giao kế hoạch đầu tư công trung hạn và hằng năm vốn ngân sách nhà nước,
+62|350.8|giao dự toán ngân sách nhà nước và kế hoạch vốn đầu tư công từ nguồn tăng thu,
+62|368.7|tiết kiệm chi ngân sách trung ương cho các Bộ, cơ quan trung ương và địa phương.
+62|389.1|3. Quyết định giao một Ủy ban nhân dân cấp tỉnh là cơ quan chủ quản thực
+62|407.0|hiện dự án trên địa bàn từ 02 đơn vị hành chính cấp tỉnh trở lên.
+62|427.3|4. Quyết định điều chỉnh kế hoạch đầu tư công trung hạn vốn ngân sách trung
+62|445.3|ương giữa các Bộ, cơ quan trung ương và địa phương trong trường hợp không vượt
+62|463.2|tổng mức vốn trung hạn đã được Quốc hội quyết định.
+62|483.6|5. Quyết định điều chỉnh kế hoạch đầu tư công trung hạn vốn ngân sách trung
+62|501.5|ương trong nội bộ và giữa các ngành, lĩnh vực, chương trình của các Bộ, cơ quan
+62|519.4|trung ương và địa phương trong tổng mức vốn trung hạn của từng Bộ, cơ quan
+62|537.3|trung ương và địa phương đã được Quốc hội quyết định.
+62|557.7|Điều 85. Nhiệm vụ, quyền hạn của Bộ Kế hoạch và Đầu tư
+62|578.1|Bộ Kế hoạch và Đầu tư là cơ quan đầu mối giúp Chính phủ thực hiện quản lý
+62|596.0|nhà nước về đầu tư công và có nhiệm vụ, quyền hạn sau đây:
+62|616.3|1. Ban hành hoặc trình cấp có thẩm quyền ban hành văn bản pháp luật liên quan đến
+62|634.3|đầu tư công, các nguyên tắc, tiêu chí, định mức phân bổ và sử dụng vốn đầu tư công;
+62|654.6|2. Chủ trì, phối hợp với Bộ Tài chính báo cáo Chính phủ xác định vốn đầu tư
+62|672.6|ngân sách nhà nước chi cho đầu tư công của quốc gia theo từng ngành, lĩnh vực
+62|690.5|trong kế hoạch đầu tư công trung hạn và hằng năm;
+62|710.8|3. Tổng hợp trình Chính phủ, Thủ tướng Chính phủ kế hoạch đầu tư công
+62|728.8|trung hạn và hằng năm của quốc gia; trình Chính phủ, Thủ tướng Chính phủ giao
+62|746.7|kế hoạch đầu tư công nguồn ngân sách nhà nước;
+63|87.4|4. Tổng hợp trình Thủ tướng Chính phủ điều chỉnh kế hoạch đầu tư công trung
+63|105.0|hạn của quốc gia; trình Chính phủ, Thủ tướng Chính phủ xem xét, báo cáo Quốc
+63|122.7|hội, Ủy ban Thường vụ Quốc hội điều chỉnh kế hoạch đầu tư công trung hạn và
+63|140.2|hằng năm của quốc gia theo thẩm quyền quy định tại Điều 71 của Luật này;
+63|160.3|5. Chủ trì, phối hợp với các cơ quan liên quan thẩm định nguồn vốn và khả
+63|177.9|năng cân đối vốn theo quy định tại Điều 36 của Luật này;
+63|198.1|6. Trình cấp có thẩm quyền ban hành các quy định chung về quản lý các
+63|215.7|chương trình mục tiêu quốc gia; tổng hợp, trình cấp có thẩm quyền quyết định,
+63|233.2|giao mục tiêu, nhiệm vụ, kế hoạch đầu tư công trung hạn, hằng năm nguồn ngân
+63|250.8|sách trung ương của các chương trình mục tiêu quốc gia;
+63|271.0|7. Tổ chức thực hiện, theo dõi, kiểm tra, giám sát, đánh giá, thanh tra kế hoạch,
+63|288.6|chương trình, dự án và các nhiệm vụ quản lý nhà nước khác về đầu tư công.
+63|308.7|Điều 86. Nhiệm vụ, quyền hạn của Bộ Tài chính
+63|328.8|1. Phối hợp với Bộ Kế hoạch và Đầu tư thực hiện các nhiệm vụ, quyền hạn
+63|346.3|quy định tại Điều 85 của Luật này.
+63|366.4|2. Phối hợp với Bộ Kế hoạch và Đầu tư báo cáo Chính phủ xác định vốn đầu
+63|384.0|tư nguồn ngân sách nhà nước chi cho đầu tư công của quốc gia theo từng ngành,
+63|401.7|lĩnh vực trong kế hoạch đầu tư công trung hạn và hằng năm.
+63|421.8|3. Chủ trì trình cấp có thẩm quyền ban hành hoặc ban hành theo thẩm quyền
+63|439.3|quy định về quản lý, thanh toán, quyết toán dự án sử dụng vốn đầu tư công.
+63|459.4|4. Báo cáo Chính phủ tình hình giải ngân, quyết toán chương trình, dự án.
+63|479.5|Điều 87. Nhiệm vụ, quyền hạn của Bộ, cơ quan trung ương
+63|499.6|1. Thực hiện chức năng quản lý nhà nước về đầu tư công theo quy định của
+63|517.2|pháp luật.
+63|537.4|2. Ban hành, hướng dẫn, kiểm tra, giám sát việc thực hiện tiêu chuẩn, quy chuẩn, định
+63|555.0|mức kinh tế - kỹ thuật.
+63|575.1|3. Chủ trì, phối hợp với các cơ quan liên quan thẩm định nguồn vốn và khả
+63|592.6|năng cân đối vốn các dự án theo quy định tại Điều 36 của Luật này.
+63|612.7|4. Quyết định chủ trương đầu tư dự án theo quy định tại khoản 4 Điều 18 của
+63|630.3|Luật này và quyết định đầu tư dự án theo quy định tại khoản 2 Điều 38 của Luật này.
+63|650.5|5. Tổ chức lập kế hoạch đầu tư công.
+63|670.6|6. Theo dõi, đánh giá, giám sát, kiểm tra, thanh tra tình hình thực hiện kế
+63|688.2|hoạch, chương trình, dự án thuộc phạm vi quản lý.
+63|708.3|7. Báo cáo tình hình và kết quả thực hiện kế hoạch, chương trình, dự án.
+63|728.4|8. Phối hợp với Bộ, cơ quan trung ương và địa phương thực hiện kế hoạch,
+63|745.9|chương trình, dự án theo chức năng, nhiệm vụ được giao.
+64|87.7|Điều 88. Nhiệm vụ, quyền hạn của Hội đồng nhân dân các cấp
+64|108.1|1. Quyết định chủ trương đầu tư chương trình, dự án theo thẩm quyền quy định
+64|125.8|tại Luật này.
+64|146.2|2. Xem xét, cho ý kiến về dự kiến kế hoạch đầu tư công trung hạn và hằng năm
+64|163.9|của địa phương, bao gồm danh mục và mức vốn bố trí cho từng dự án sử dụng vốn
+64|181.8|ngân sách trung ương bổ sung có mục tiêu.
+64|202.1|3. Quyết định kế hoạch đầu tư công trung hạn và hằng năm của địa phương, bao
+64|219.9|gồm danh mục và mức vốn bố trí cho từng dự án sử dụng vốn ngân sách địa phương.
+64|240.2|4. Giám sát các dự án sử dụng vốn đầu tư công được giao cho địa phương quản
+64|258.0|lý, bao gồm vốn ngân sách trung ương, vốn ngân sách địa phương, vốn từ nguồn
+64|275.8|thu hợp pháp của các cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư
+64|293.5|do địa phương quản lý.
+64|313.9|Điều 89. Nhiệm vụ, quyền hạn của Ủy ban nhân dân cấp tỉnh
+64|334.2|1. Thực hiện quản lý nhà nước về đầu tư công trên địa bàn theo quy định của
+64|352.0|pháp luật.
+64|372.3|2. Trình Hội đồng nhân dân cấp tỉnh các nội dung sau đây:
+64|392.6|a) Quyết định chủ trương đầu tư chương trình, dự án theo thẩm quyền quy định
+64|410.4|của Luật này;
+64|430.7|b) Xem xét, có ý kiến về chủ trương đầu tư dự án thuộc thẩm quyền quyết định
+64|448.5|chủ trương đầu tư của Thủ tướng Chính phủ theo quy định của Luật này;
+64|468.8|c) Xem xét, quyết định kế hoạch đầu tư công trung hạn và hằng năm theo danh
+64|486.6|mục và mức vốn bố trí cho từng dự án do địa phương quản lý.
+64|506.9|3. Quyết định chủ trương đầu tư dự án thuộc thẩm quyền quản lý theo quy định
+64|524.7|tại Luật này, báo cáo Hội đồng nhân dân cấp tỉnh tại kỳ họp gần nhất.
+64|545.0|4. Điều chỉnh kế hoạch đầu tư công trung hạn đối với vốn ngân sách địa
+64|562.8|phương giữa các cơ quan, đơn vị được giao kế hoạch vốn do cấp mình quản lý
+64|580.6|trong trường hợp không vượt tổng mức vốn trung hạn đã được Hội đồng nhân dân
+64|598.3|cùng cấp quyết định, báo cáo Hội đồng nhân dân cùng cấp tại kỳ họp gần nhất.
+64|618.7|5. Điều chỉnh kế hoạch đầu tư công trung hạn và hằng năm đối với vốn ngân
+64|636.4|sách địa phương giữa các nhiệm vụ, dự án trong nội bộ cơ quan, đơn vị được giao
+64|654.3|kế hoạch vốn do cấp mình quản lý trong tổng mức vốn đã được Hội đồng nhân dân
+64|672.1|cùng cấp quyết định.
+64|692.4|6. Tổ chức thực hiện và theo dõi, đánh giá, giám sát, kiểm tra, thanh tra tình
+64|710.2|hình thực hiện kế hoạch, chương trình, dự án thuộc phạm vi quản lý; phối hợp với
+64|727.9|Bộ, cơ quan trung ương tổ chức thực hiện, theo dõi, kiểm tra, đánh giá chương
+64|745.8|trình, dự án trên địa bàn tỉnh.
+65|87.7|7. Chủ tịch Ủy ban nhân dân cấp tỉnh có các nhiệm vụ, quyền hạn sau đây:
+65|107.7|a) Quyết định đầu tư dự án theo thẩm quyền quy định tại Luật này;
+65|127.0|b) Được ủy quyền cho cấp phó, Chủ tịch Ủy ban nhân dân cấp huyện hoặc
+65|144.3|người đứng đầu cơ quan chuyên môn quyết định đầu tư đối với dự án nhóm B,
+65|161.6|nhóm C thuộc cấp tỉnh quản lý;
+65|180.9|c) Giao một Ủy ban nhân dân cấp huyện là cơ quan chủ quản thực hiện dự án
+65|198.2|trên địa bàn từ 02 đơn vị hành chính cấp huyện trở lên.
+65|217.5|Điều 90. Nhiệm vụ, quyền hạn của Ủy ban nhân dân cấp huyện, cấp xã
+65|236.8|1. Tổ chức lập kế hoạch đầu tư công trung hạn và hằng năm thuộc cấp mình
+65|254.1|quản lý.
+65|273.4|2. Tổ chức thẩm định chương trình, dự án thuộc cấp mình quản lý.
+65|292.7|3. Trình Hội đồng nhân dân cùng cấp các nội dung sau đây:
+65|312.0|a) Quyết định chủ trương đầu tư chương trình đầu tư công sử dụng vốn ngân
+65|329.3|sách địa phương, bao gồm vốn bổ sung có mục tiêu từ ngân sách cấp trên;
+65|348.6|b) Quyết định kế hoạch đầu tư công trung hạn và hằng năm vốn ngân sách địa
+65|365.9|phương do cấp mình quản lý.
+65|385.2|4. Quyết định chủ trương đầu tư dự án thuộc thẩm quyền quản lý theo quy định
+65|402.5|tại Luật này, báo cáo Hội đồng nhân dân cùng cấp tại kỳ họp gần nhất.
+65|421.8|5. Tổ chức thực hiện, theo dõi, đánh giá, kiểm tra, thanh tra kế hoạch, chương
+65|439.1|trình, dự án và các nhiệm vụ quản lý nhà nước khác về đầu tư công theo phân cấp
+65|456.4|quản lý; phối hợp với cơ quan, tổ chức có liên quan triển khai thực hiện, theo dõi,
+65|473.7|kiểm tra, đánh giá chương trình, dự án trên địa bàn.
+65|493.0|6. Chủ tịch Ủy ban nhân dân cấp huyện, cấp xã quyết định đầu tư dự án theo
+65|510.3|thẩm quyền quy định tại Luật này.
+65|529.6|Điều 91. Nhiệm vụ, quyền hạn của Ủy ban Mặt trận Tổ quốc Việt Nam
+65|548.9|1. Chủ trì tổ chức giám sát đầu tư của cộng đồng và phản biện xã hội đối với các
+65|566.2|chương trình, dự án theo quy định của Luật này, Luật Mặt trận Tổ quốc Việt Nam và
+65|583.5|quy định khác của pháp luật có liên quan.
+65|602.8|2. Tổ chức lấy ý kiến cộng đồng về chủ trương đầu tư các chương trình, dự án trên
+65|620.1|địa bàn theo quy định của Luật này và quy định của pháp luật về dân chủ ở cơ sở.
+65|638.4|Điều 92. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân trong việc
+65|654.3|đề xuất chủ trương đầu tư
+65|673.9|1. Đề xuất chương trình, dự án phù hợp với chiến lược, kế hoạch phát triển
+65|691.9|kinh tế - xã hội và quy hoạch có liên quan theo quy định của pháp luật về quy
+65|709.9|hoạch trong từng thời kỳ.
+65|729.9|2. Bảo đảm huy động và cân đối được nguồn lực để thực hiện chương trình, dự
+65|747.9|án hoàn thành đúng tiến độ, thời gian quy định.
+66|87.7|3. Đề xuất cấp có thẩm quyền xem xét, quyết định chủ trương đầu tư khi
+66|105.7|chương trình không trùng lặp với chương trình khác và với nhiệm vụ thường
+66|123.7|xuyên theo chức năng, nhiệm vụ được giao.
+66|143.7|4. Chịu trách nhiệm về thông tin, số liệu liên quan đến chương trình, dự án đề xuất.
+66|162.1|Điều 93. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân liên quan
+66|178.1|đến quyết định chủ trương đầu tư
+66|197.7|1. Cơ quan, tổ chức, cá nhân và người đứng đầu tổ chức quyết định chủ trương
+66|215.6|đầu tư chương trình, dự án đáp ứng quy định của Luật này.
+66|235.5|2. Trường hợp chương trình, dự án có thời gian thực hiện trong 02 kỳ kế hoạch
+66|253.4|đầu tư công trung hạn liên tiếp, ngoài quy định tại khoản 1 Điều này, cơ quan, tổ
+66|271.3|chức, cá nhân và người đứng đầu tổ chức quyết định chủ trương đầu tư chương
+66|289.2|trình, dự án có trách nhiệm sau đây:
+66|309.1|a) Quyết định chủ trương đầu tư chương trình, dự án bảo đảm tổng số giá trị tổng
+66|327.0|mức đầu tư của các chương trình, dự án phải thực hiện trong kế hoạch đầu tư công
+66|344.9|trung hạn giai đoạn sau không vượt quá 20% số vốn kế hoạch đầu tư công trung hạn
+66|362.8|giai đoạn trước theo từng nguồn vốn ngân sách trung ương và vốn ngân sách địa
+66|380.7|phương, trừ chương trình mục tiêu quốc gia, dự án quan trọng quốc gia, dự án sử
+66|398.6|dụng vốn ODA, vốn vay ưu đãi nước ngoài và dự án sử dụng vốn từ nguồn thu hợp
+66|416.5|pháp của cơ quan nhà nước, đơn vị sự nghiệp công lập dành để đầu tư;
+66|436.3|b) Đối với chương trình mục tiêu quốc gia, dự án quan trọng quốc gia, thực
+66|454.3|hiện theo nghị quyết của Quốc hội. Chính phủ trình Quốc hội xem xét, quyết định
+66|472.2|chủ trương đầu tư chương trình mục tiêu quốc gia, dự án quan trọng quốc gia trên
+66|490.1|cơ sở khả năng cân đối vốn, đánh giá tác động đến bội chi ngân sách nhà nước và
+66|508.0|bảo đảm an toàn nợ công;
+66|527.8|c) Đối với dự án sử dụng vốn từ nguồn thu hợp pháp của cơ quan nhà nước,
+66|545.8|đơn vị sự nghiệp công lập thực hiện theo quy định của Chính phủ;
+66|565.6|d) Đối với chương trình, dự án sử dụng vốn ODA, vốn vay ưu đãi nước ngoài,
+66|583.6|cấp có thẩm quyền quyết định chủ trương đầu tư chương trình, dự án phải thực hiện
+66|601.5|trong kế hoạch đầu tư công trung hạn giai đoạn sau không vượt quá 20% tổng số vốn
+66|619.4|nước ngoài của kế hoạch đầu tư công trung hạn giai đoạn trước của cả nước.
+66|639.3|3. Trường hợp các chương trình, dự án thực hiện qua 02 kỳ kế hoạch đầu tư
+66|657.2|công trung hạn liên tiếp quy định tại điểm a, điểm d khoản 2 Điều này thực hiện
+66|675.1|vượt quá mức 20%, cấp có thẩm quyền quyết định chủ trương đầu tư chương trình,
+66|693.0|dự án báo cáo Thủ tướng Chính phủ đối với vốn ngân sách trung ương, báo cáo
+66|710.9|Hội đồng nhân dân các cấp đối với vốn ngân sách địa phương do cấp mình quản lý
+66|728.8|cho phép phê duyệt nhưng không vượt quá mức 50% tương ứng với quy định tại
+66|746.7|điểm a, điểm d khoản 2 Điều này.
+67|86.1|Điều 94. Quyền và trách nhiệm của chủ chương trình, chủ đầu tư liên quan
+67|102.1|đến lập chương trình, dự án
+67|122.8|1. Chịu trách nhiệm trước pháp luật về nội dung của hồ sơ trình cấp có thẩm
+67|141.4|quyền thẩm định, thẩm tra, quyết định.
+67|162.6|2. Cung cấp các tài liệu cần thiết cho các cơ quan thẩm định, thẩm tra chương
+67|181.0|trình, dự án.
+67|202.3|3. Đề xuất các giải pháp huy động các nguồn vốn để thực hiện chương trình,
+67|220.8|dự án theo đúng tiến độ, thời gian quy định.
+67|241.1|4. Chịu trách nhiệm trước pháp luật về lập chương trình, dự án.
+67|260.1|Điều 95. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân quyết định
+67|276.1|đầu tư chương trình, dự án
+67|296.8|1. Quyết định đầu tư chương trình, dự án phù hợp với các nội dung về mục
+67|315.4|tiêu, địa điểm, cơ cấu nguồn vốn, tổng mức đầu tư tại chủ trương đầu tư đã được
+67|333.9|cấp có thẩm quyền quyết định, trừ nhiệm vụ, dự án không phải quyết định chủ
+67|352.3|trương đầu tư; phù hợp với khả năng cân đối vốn thuộc nguồn vốn cấp mình quản
+67|370.9|lý, theo đúng tiêu chuẩn áp dụng, quy chuẩn trong đầu tư và kết quả thẩm định.
+67|392.1|2. Tổ chức thẩm định chương trình, dự án trước khi phê duyệt, bao gồm thẩm
+67|410.5|định nguồn vốn và khả năng cân đối vốn.
+67|431.8|3. Cân đối vốn để thanh toán các chi phí lập, thẩm định chương trình, dự án
+67|450.3|thuộc cấp mình quản lý.
+67|471.4|4. Chỉ đạo chủ chương trình, chủ đầu tư thực hiện chương trình, dự án đúng
+67|490.0|tiến độ, bảo đảm chất lượng trong phạm vi kế hoạch đầu tư được duyệt.
+67|511.2|5. Quyết định việc điều chỉnh, tạm ngừng, hủy bỏ chương trình, dự án.
+67|532.3|6. Tổ chức theo dõi, kiểm tra, đánh giá chương trình, dự án và hoạt động của
+67|550.9|chủ chương trình, chủ đầu tư trong quá trình thực hiện chương trình, dự án.
+67|572.1|7. Chịu trách nhiệm trước pháp luật về hành vi vi phạm quy định về thẩm
+67|590.5|quyền trong quá trình lựa chọn chủ chương trình, chủ đầu tư.
+67|609.7|Điều 96. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân liên quan
+67|625.7|đến tư vấn thiết kế chương trình, dự án
+67|646.5|1. Tổ chức tư vấn thiết kế có quyền yêu cầu chủ chương trình, chủ đầu tư cung
+67|664.9|cấp thông tin, tài liệu liên quan đến việc thiết kế chương trình, dự án.
+67|686.2|2. Thiết kế chương trình, dự án theo đúng quy chuẩn, tiêu chuẩn áp dụng, định
+67|704.7|mức và giải pháp kỹ thuật bảo đảm chất lượng; không được thiết kế vượt quá tiêu
+67|723.1|chuẩn áp dụng, quy chuẩn, định mức quy định.
+67|743.7|3. Chịu trách nhiệm về kết quả thiết kế chương trình, dự án.
+68|86.2|Điều 97. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân liên quan
+68|102.1|đến thẩm định chương trình, dự án
+68|121.7|1. Cơ quan, tổ chức, cá nhân liên quan đến thẩm định chương trình, dự án thực
+68|139.8|hiện việc thẩm định theo quy định của pháp luật, chịu trách nhiệm về kết quả thẩm
+68|157.8|định và những kiến nghị của mình.
+68|177.7|2. Việc thẩm định cần bảo đảm tính độc lập, trung thực, khách quan, tuân thủ
+68|195.7|quy định của Luật này và quy định khác của pháp luật có liên quan.
+68|214.2|Điều 98. Quyền và trách nhiệm của chủ chương trình, chủ đầu tư trong
+68|230.1|quản lý, thực hiện chương trình, dự án
+68|249.7|1. Tổ chức quản lý, thực hiện chương trình, dự án bảo đảm đúng mục tiêu, tiến
+68|267.7|độ, chất lượng và hiệu quả của chương trình, dự án.
+68|287.7|2. Báo cáo, cung cấp thông tin cho các cơ quan quản lý, Ủy ban Mặt trận Tổ
+68|305.7|quốc Việt Nam các cấp về việc thực hiện chương trình, dự án theo quy định của
+68|323.7|Luật này và quy định khác của pháp luật có liên quan.
+68|343.7|Điều 99. Quyền và trách nhiệm của Ban quản lý chương trình, dự án
+68|363.7|1. Đề xuất các phương án, giải pháp và tổ chức quản lý, thực hiện chương
+68|381.7|trình, dự án bảo đảm đúng mục tiêu, tiến độ, chất lượng theo ủy quyền của chủ
+68|399.7|chương trình, chủ đầu tư.
+68|419.7|2. Báo cáo chủ chương trình, chủ đầu tư về tình hình triển khai thực hiện
+68|437.7|chương trình, dự án.
+68|456.1|Điều 100. Quyền và trách nhiệm của cơ quan, tổ chức, cá nhân thực hiện
+68|472.1|theo dõi, đánh giá và kiểm tra kế hoạch, chương trình, dự án
+68|492.6|1. Người đứng đầu Bộ, cơ quan trung ương và địa phương, Chủ tịch Ủy ban
+68|511.5|nhân dân cấp huyện, cấp xã, chủ chương trình, chủ đầu tư chịu trách nhiệm về hậu
+68|530.5|quả do không tổ chức thực hiện theo dõi, đánh giá, kiểm tra kế hoạch, chương
+68|549.5|trình, dự án hoặc không báo cáo theo quy định.
+68|570.6|2. Cơ quan, tổ chức, cá nhân được giao nhiệm vụ thực hiện theo dõi, kiểm tra,
+68|589.5|đánh giá kế hoạch, chương trình, dự án phải chịu trách nhiệm về nội dung các báo
+68|608.5|cáo của mình.
+68|629.5|3. Chủ chương trình, chủ đầu tư chịu trách nhiệm về nội dung báo cáo và chịu
+68|648.5|trách nhiệm theo quy định của pháp luật do báo cáo, cung cấp thông tin không
+68|667.5|chính xác về tình hình thực hiện đầu tư trong phạm vi quản lý.
+68|687.7|Điều 101. Hệ thống thông tin và cơ sở dữ liệu quốc gia về đầu tư công
+68|707.7|1. Hệ thống thông tin và cơ sở dữ liệu quốc gia về đầu tư công được xây dựng,
+68|725.7|triển khai thống nhất trên phạm vi cả nước phục vụ cho hoạt động quản lý nhà
+68|743.7|nước về đầu tư công, bao gồm việc tổng hợp, báo cáo, giao, điều chỉnh kế hoạch
+69|87.7|đầu tư công trung hạn và hằng năm; theo dõi, đánh giá chương trình, dự án đầu tư
+69|105.7|công; quản lý, lưu trữ, công khai dữ liệu theo quy định.
+69|125.7|2. Trách nhiệm xây dựng, quản lý, triển khai và ứng dụng Hệ thống thông tin
+69|143.7|và cơ sở dữ liệu quốc gia về đầu tư công được quy định như sau:
+69|163.7|a) Bộ Kế hoạch và Đầu tư tổ chức xây dựng, quản lý, triển khai Hệ thống
+69|181.8|thông tin và cơ sở dữ liệu quốc gia về đầu tư công;
+69|201.7|b) Bộ, cơ quan trung ương và địa phương triển khai ứng dụng Hệ thống thông
+69|219.7|tin và cơ sở dữ liệu quốc gia về đầu tư công trong phạm vi quản lý.
+69|239.7|3. Thông tin, dữ liệu thuộc Hệ thống thông tin và cơ sở dữ liệu quốc gia về đầu tư
+69|257.7|công là thông tin, dữ liệu gốc của các chương trình, dự án và kế hoạch đầu tư công.
+69|277.7|4. Chính phủ quy định chi tiết Điều này.
+69|304.8|Chương VII
+69|322.8|ĐIỀU KHOẢN THI HÀNH
+69|351.7|Điều 102. Hiệu lực thi hành
+69|372.2|1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2025.
+69|392.9|2. Luật Đầu tư công số 39/2019/QH14 đã được sửa đổi, bổ sung theo Luật
+69|411.1|số 64/2020/QH14, Luật số 72/2020/QH14, Luật số 03/2022/QH15, Luật số
+69|429.3|27/2023/QH15 và Luật số 38/2024/QH15 (sau đây gọi là Luật Đầu tư công số
+69|447.5|39/2019/QH14) hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành, trừ trường
+69|465.7|hợp quy định tại khoản 2 và khoản 3 Điều 103 của Luật này.
+69|486.4|3. Đối với các địa phương thực hiện thí điểm một số cơ chế, chính sách đặc thù
+69|504.6|hoặc áp dụng mô hình chính quyền đô thị, thực hiện theo quy định của Luật này và
+69|522.8|Nghị quyết của Quốc hội. Trường hợp có quy định khác nhau giữa Luật này và
+69|541.0|Nghị quyết của Quốc hội về cùng một vấn đề thì việc áp dụng do Hội đồng nhân
+69|559.2|dân cấp tỉnh quyết định.
+69|579.9|4. Sửa đổi, bổ sung điểm a khoản 4 Điều 67 của Luật Đất đai số 31/2024/QH15 đã
+69|598.1|được sửa đổi, bổ sung một số điều theo Luật số 43/2024/QH15 như sau:
+69|618.8|“a) Đã có quyết định đầu tư theo quy định của pháp luật về đầu tư công thuộc
+69|637.0|thẩm quyền quyết định chủ trương đầu tư của Quốc hội, Thủ tướng Chính phủ,
+69|655.2|người đứng đầu Bộ, cơ quan trung ương, Hội đồng nhân dân cấp tỉnh, Ủy ban nhân
+69|673.4|dân cấp tỉnh;”.
+69|694.1|5. Sửa đổi, bổ sung một số điều của Luật Tổ chức chính quyền địa phương
+69|712.3|số 77/2015/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2017/QH14,
+69|730.5|Luật số 47/2019/QH14, Luật số 31/2024/QH15, Luật số 34/2024/QH15 và Luật
+69|748.7|số 43/2024/QH15 như sau:
+70|87.7|a) Bổ sung khoản 9 vào sau khoản 8 Điều 21 như sau:
+70|108.2|“9. Quyết định chủ trương đầu tư dự án theo quy định của pháp luật về đầu
+70|126.3|tư công.”;
+70|146.7|b) Bổ sung khoản 7 vào sau khoản 6 Điều 28 như sau:
+70|167.2|“7. Quyết định chủ trương đầu tư dự án theo quy định của pháp luật về đầu
+70|185.2|tư công.”;
+70|205.7|c) Bổ sung khoản 4 vào sau khoản 3 Điều 35 như sau:
+70|226.2|“4. Quyết định chủ trương đầu tư dự án theo quy định của pháp luật về đầu
+70|244.2|tư công.”;
+70|264.7|d) Bổ sung khoản 6 vào sau khoản 5 Điều 49 như sau:
+70|285.2|“6. Quyết định chủ trương đầu tư dự án theo quy định của pháp luật về đầu
+70|303.3|tư công.”;
+70|323.7|đ) Bổ sung khoản 4 vào sau khoản 3 Điều 63 như sau:
+70|344.2|“4. Quyết định chủ trương đầu tư dự án theo quy định của pháp luật về đầu
+70|362.2|tư công.”;
+70|382.7|e) Bổ sung khoản 4 vào sau khoản 3 Điều 70 như sau:
+70|403.2|“4. Quyết định chủ trương đầu tư dự án theo quy định của pháp luật về đầu
+70|421.2|tư công.”.
+70|441.7|6. Sửa đổi, bổ sung một số điều của Luật Thủ đô số 39/2024/QH15 như sau:
+70|462.2|a) Sửa đổi điểm b khoản 2 Điều 37 như sau:
+70|482.7|“b) Dự án đầu tư công, dự án PPP không giới hạn tổng mức vốn đầu tư công, trừ
+70|500.7|dự án quy định tại điểm a khoản này, dự án ảnh hưởng lớn đến môi trường hoặc tiềm
+70|518.7|ẩn khả năng ảnh hưởng nghiêm trọng đến môi trường thuộc thẩm quyền quyết định
+70|536.7|chủ trương đầu tư của Quốc hội, dự án sản xuất chất độc hại, chất nổ thuộc thẩm
+70|554.7|quyền quyết định chủ trương đầu tư của Thủ tướng Chính phủ và các dự án thuộc
+70|572.7|thẩm quyền quyết định chủ trương đầu tư của Ủy ban nhân dân Thành phố theo quy
+70|590.7|định của pháp luật về đầu tư công và đầu tư theo phương thức đối tác công tư.”;
+70|611.2|b) Bỏ cụm từ “và điểm d” tại điểm a khoản 1 Điều 12;
+70|631.7|c) Bãi bỏ điểm b khoản 5 Điều 9, điểm d khoản 3 Điều 11.
+70|652.2|Điều 103. Quy định chuyển tiếp
+70|672.7|1. Đối với chương trình, dự án đầu tư công đã được cấp có thẩm quyền quyết
+70|690.7|định đầu tư trước ngày 01 tháng 01 năm 2015, đã được bố trí vốn nhưng chưa hoàn
+70|708.7|thành thì được tiếp tục thực hiện. Trường hợp điều chỉnh dự án thì thực hiện điều
+70|726.7|chỉnh dự án theo quy định của Luật này, không phải thực hiện việc quyết định
+70|744.7|hoặc điều chỉnh chủ trương đầu tư trước khi điều chỉnh dự án.
+71|87.7|Đối với dự án đầu tư sử dụng vốn ODA không hoàn lại đã được cấp có thẩm
+71|105.7|quyền quyết định chủ trương đầu tư trước ngày Luật này có hiệu lực thi hành,
+71|123.7|trường hợp điều chỉnh dự án, người đứng đầu Bộ, cơ quan trung ương, Ủy ban
+71|141.7|nhân dân cấp tỉnh có quyền và chịu trách nhiệm điều chỉnh quyết định đầu tư,
+71|159.7|không phải thực hiện điều chỉnh chủ trương đầu tư.
+71|180.2|2. Đối với các dự án đã được quyết định chủ trương đầu tư hoặc quyết định
+71|198.3|đầu tư trước ngày Luật này có hiệu lực thi hành, việc phân loại dự án áp dụng theo
+71|216.3|quy định tại Luật Đầu tư công số 39/2019/QH14.
+71|236.7|3. Chương trình, dự án đã hoàn thành thủ tục lập, thẩm định, đã trình cấp có
+71|254.7|thẩm quyền quyết định chủ trương đầu tư hoặc quyết định đầu tư trước ngày Luật
+71|272.7|này có hiệu lực thi hành thì cấp có thẩm quyền xem xét, quyết định theo quy định
+71|290.7|của Luật Đầu tư công số 39/2019/QH14.
+71|311.2|4. Đối với trường hợp điều chỉnh chủ trương đầu tư các dự án đã được quyết
+71|329.2|định chủ trương đầu tư trước ngày Luật này có hiệu lực thi hành, cấp có thẩm
+71|347.2|quyền quyết định chủ trương đầu tư theo phân cấp tại Luật này quyết định điều
+71|365.2|chỉnh chủ trương đầu tư dự án và chịu trách nhiệm về quyết định của mình, dự án
+71|383.2|quan trọng quốc gia đã được Quốc hội quyết định chủ trương đầu tư thì Quốc hội
+71|401.2|quyết định điều chỉnh chủ trương đầu tư dự án.
+71|421.7|5. Đối với các dự án đã được Thủ tướng Chính phủ hoặc Hội đồng nhân dân
+71|439.8|cấp tỉnh gia hạn thời gian bố trí vốn thực hiện dự án trước ngày Luật này có hiệu
+71|457.8|lực thi hành mà phải tiếp tục gia hạn thì thực hiện theo quy định tại điểm d khoản 3
+71|475.8|Điều 57 của Luật này.
+71|496.2|6. Chỉ bố trí vốn kế hoạch đầu tư công để thanh toán nợ đọng xây dựng cơ bản
+71|514.2|phát sinh trước ngày 01 tháng 01 năm 2015.
+71|534.7|Chính phủ rà soát nợ đọng xây dựng cơ bản theo quy định của Luật Đầu tư
+71|552.7|công số 39/2019/QH14, báo cáo Quốc hội xem xét, quyết định./.
+71|597.3|Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV,
+71|617.4|kỳ họp thứ 8 thông qua ngày 29 tháng 11 năm 2024.
+71|659.4|CHỦ TỊCH QUỐC HỘI
+71|691.6|Trần Thanh Mẫn

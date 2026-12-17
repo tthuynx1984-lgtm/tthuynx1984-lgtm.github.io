@@ -1,0 +1,1240 @@
+1|3.6|V G P:=: ký: CÔNG THÔNG TIN ĐIỆN TỬ CHÍNH PHỦ
+1|12.2|Email: thongtinchinhphu@0chinhphu.vn
+1|18.0|Cơ quan: VĂN PHÒNG CHÍNH PHỦ
+1|26.6|CHINHPHULI.VNThời sian ký: 16.07.2025 14:35:08 +07:00
+1|37.4|QUỐC HỘI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|53.6|Độc lập - Tự do - Hạnh phúc
+1|78.8|VĂN PHÒNG CHÍNH EMÑ tố: 25/2025/QH15 Than oanm
+1|90.4|CÔNG VĂN ĐẾN ĐUSNG SẮT ĐẾN BA Tang
+1|130.7|Giờ.....Í... Ngày.....á.“2z...../
+1|148.7|Kinh duyên... LIỄT.... ca, cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được sửa
+1|169.9|đổi, bỗ sung một số điều theo Nghị quyêt số 203/2025/QH15,
+1|190.1|Quốc hội ban hành Luật Đường sắt.
+1|232.6|Chương Ï
+1|247.0|NHỮNG QUY ĐỊNH CHUNG
+1|269.6|Điều 1. Phạm vi điều chỉnh
+1|285.5|g sắt; quyền, nghĩa vụ và trách nhiệm
+1|289.1|Luật này quy định về hoạt động đườn
+1|307.1|của tổ chức, cá nhân liên quan đền hoạt động đường sắt. :
+1|330.1|Điều 2. Đối tượng áp dụng
+1|344.9|Luật này áp dụng đối với tổ chức, cá nhân trong nước; tổ chức, cá nhân nước
+1|361.8|ngoài có liên quan đến hoạt động đường sắt trên lãnh thô nước Cộng hòa xã hội chủ
+1|387.7|nghĩa Việt Nam.
+1|403.9|Điều 3. Giải thích từ ngữ
+1|421.6|Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
+1|442.4|1. Hoạt động đường sất là hoạt động của tổ chức, cá nhân trong lĩnh vực:
+1|459.0|quy hoạch, đâu tư xây dựng, quản lý, bảo trì, bảo vệ kết câu hạ tâng đường sắt;
+1|474.5|vận tải đường sắt; công nghiệp đường sắt; an toàn giao thông đường sắt; kinh
+1|495.7|doanh đường sắt và các hoạt động khác có liên quan. -
+1|509.4|2. Chạy tàu là hoạt động để di chuyển phương tiện giao thông đường sắt.
+1|533.2|3. Công trình đường sắt là công trình xây dựng phục vụ giao thông vận tải
+1|549.0|đường sắt, bao gôm: đường, cầu, công, hầm, kè, tường chăn, ga, khu tập kết bảo
+1|564.8|dưỡng, sửa chữa tàu (đê-pô), hệ thống thông tin, hệ thông tín hiệu, hệ thông báo
+1|580.7|hiệu cô định, hệ thông cấp điện sức kéo đường sắt và các công trình, thiệt bị phụ
+1|603.4|trợ khác của đường sắt. ' ị
+1|615.2|A. Công trình hạ tầng kỹ thuật đầu nỗi với công trình đường sắt bao gồm:
+1|634.3|hệ thông câp điện từ lưới điện cho công trình đường sất; hệ thông cấp, thoát nước
+1|650.5|cho công trình đường sắt; đường bộ vào ga đường sắt; bãi đỗ xe cá nhân; điểm
+1|672.1|trung chuyên giữa đường bộ với đường sắt.
+1|687.6|5. Công trình công nghiệp đường sắt là công trình được xây đựng phục vụ cho
+1|702.0|các hoạt động sản xuất, lắp ráp, sửa chữa, hoán cải phương tiện giao thông đường
+1|721.8|sắt; sản xuất linh kiện, phụ tùng, vật tư, thiệt bị chuyên dùng cho đường sắt.
+1|742.0|6. Phát triển đô thị theo ãinh hướng giao thông công cộng (Transi-
+1|757.8|'Oriented Developmem, gọi tắt là TOP) là giải pháp quy hoạch, đầu tư cải tạo,
+2|44.3|chỉnh trang và phát triển đô thị, lấy điểm kết nối giao thông đường sắt làm điểm ^
+2|63.7|tập trung dân cư, kinh doanh dịch vụ thương mại, văn phòng.
+2|82.4|Dự án đường sắt địa phương theo mô hình TOD là dự án đầu tư được lập -
+2|95.0|IỆ, 9y
+2|96.5|cho toàn tuyến hoặc một phần tuyến đường sắt địa phương kết hợp với đầu tư phát
+2|113.0|triên đỗ TẾ] trong khu vực TOD.
+2|136.4|§: Dự án đường sắt là dự án đầu tư đường sắt quốc gia, đường sắt địa
+2|152.6|phương hoặc dự án đường sắt địa phương theo mô hình TOD.
+2|174.6|9. Đường ngang là đoạn đường bộ giao nhau đồng mức với đường sắt được
+2|190.4|cơ quan có thầm quyền cho phép xây dựng và khai thác.
+2|212.0|10. Œa đường sắt là nơi để phương tiện giao thông đường sắt dừng, tránh,
+2|228.2|vượt, đón, trả khách, xếp, dỡ hàng hoá, thực hiện tác nghiệp kỹ thuật và các dịch
+2|246.6|vụ khác.
+2|266.0|11. Hành lang an toàn giao thông đường sắt là dải đất đọc hai bên đường
+2|281.2|sắt, tính từ mép ngoài phần đất thuộc phạm vi bảo vệ đường sắt.
+2|302.4|12. Kết cấu hạ tầng đường sắt là công trình đường sắt, phạm vi bảo vệ công
+2|319.0|trình đường sắt và hành lang an toàn giao thông đường sắt.
+2|340.6|13. Ke ga (âường lên, xuống tàu) là công trình trong ga đường sắt để phục
+2|359.3|vụ hành khách lên, xuông tàu, xếp, dỡ hàng hóa.
+2|378.0|14. Khổ đường sắt là khoảng cách ngắn nhất giữa hai má trong của đường ray. `
+2|400.0|1§. Khu gian là đoạn đường sắt nối hai ga liền kề, được tính từ vị trí xác
+2|416.2|định tín hiệu vào ga của ga phía bên này đến vị trí xác định tín hiệu vào ga gần
+2|431.3|nhất của ga phía bên kia.
+2|453.2|16. Khu đoạn là tập hợp một số khu gian và ga đường sắt kế tiếp nhau phù
+2|471.2|hợp với tác nghiệp chạy tàu.
+2|490.3|17. Kinh doanh đường sắt bao gồm kinh doanh kết cấu hạ tầng đường sắt
+2|506.5|và kinh doanh vận tải đường sắt.
+2|527.4|18. Lối đi tự mở là đoạn đường bộ giao nhau đồng mức với đường sắt do tổ
+2|545.4|chức, cá nhân tự xây dựng, sử dụng, khai thác khi chưa được cơ quan có thâm
+2|559.4|quyền cho phép.
+2|581.4|19. Phạm vì bảo vệ công trình đường sắt là giới hạn được xác định bởi
+2|599.8|khoảng không, vùng đất, vùng nước xung quanh liên kê với công trình đường sắt.
+2|619.2|20. Phương tiện giao thông đường sắt là đầu máy, toa xe, phương tiện
+2|635.0|chuyên dùng đường sắt.
+2|656.6|21. Quy hoạch khu vực TOD là quy hoạch được phát triển chuyên biệt theo
+2|672.1|định hướng ưu tiên đi lại bằng giao thông công cộng cho khu vực bao gôm nhà ga
+2|690.5|và vùng phụ cận.
+2|708.8|22. Tàu được lập bởi đầu máy và toa xe hoặc đầu máy chạy đơn, phương
+2|725.0|tiện động lực chuyên dùng di chuyển trên đường sắt.
+2|745.2|Điều 4. Nguyên tắc cơ bản trong hoạt động đường sắt
+2|765.4|1. Bảo đảm hoạt động giao thông vận tải thông suốt, trật tự, an toàn, chính
+3|38.5|xác và hiệu quả; đáp ứng nhu cầu vận tải hàng hóa và hành khách; phát triển kinh
+3|59.0|tế - xã hội; bảo đảm quốc phòng, an ninh và bảo vệ môi trường.
+3|76.0|2. Phát triển đường sắt theo quy hoạch, kế hoạch, gắn với các loại hình giao
+3|94.3|thông vận tải khác và kết nỗi quốc tế, bảo đảm văn minh, hiện đại và đông bộ.
+3|112.3|3. Điều hành thống nhất, tập trung hoạt động giao thông vận tải đường sắt.
+3|136.1|4. Tách bạch giữa chức năng quản lý nhà nước của cơ quan nhà nước với
+3|152.3|hoạt động kinh doanh của doanh nghiệp, giữa kinh doanh kêt câu hạ tâng với kinh
+3|171.0|doanh vận tải trên đường sắt quốc gia do Nhà nước đâu tư.
+3|187.9|5, Bảo đảm cạnh tranh lành mạnh, bình đẳng giữa các tổ chức, cá nhân trong
+3|206.3|nước và nước ngoài thuộc mọi thành phân kinh tê tham gia kinh doanh đường sắt.
+3|223.6|6. Hợp tác quốc tế trong hoạt động đường sắt phải phù hợp với đường lối
+3|242.6|và chính sách đôi ngoại của Việt Nam; bảo đảm nguyên tắc hòa bình, hợp tác, hữu
+3|257.4|nghị cùng phát triên trên cơ sở tôn trọng độc lập, chủ quyên và toàn vẹn lãnh thô,
+3|275.0|bình đẳng, cùng có lợi, bảo đảm cao nhất lợi ích quốc gia, tuân thủ pháp luật Việt
+3|291.2|Nam và các điêu ước quốc tế có liên quan mà nước Cộng hòa xã hội chủ nghĩa
+3|313.9|Việt Nam là thành viên.
+3|325.1|Điều 5. Chính sách ưu đãi, hỗ trợ của Nhà nước về phát triển đường sắt
+3|348.1|1. Ưu tiên phân bổ ngân sách đề đầu tư phát triển, nâng cấp, bảo trì, bảo vệ
+3|365.4|kết cấu hạ tầng đường sắt quôc gia, đường sắt địa phương, phát triên công nghiệp
+3|382.0|đường sắt và đào tạo nguôn nhân lực để bảo đảm giao thông vận tải đường sắt
+3|397.8|đóng vai trò chủ đạo trong hệ thông giao thông vận tải cả nước, phục vụ nhiệm
+3|415.1|vụ phát triển kinh tê - xã hội găn với bảo đảm quốc phòng, an ninh.
+3|433.1|2. Huy động nguồn lực của địa phương tham gia bồi thường, hỗ trợ tái định
+3|451.1|cư, đầu tư xây dựng một số hạng mục thuộc kết câu hạ tầng đường sắt quốc gia
+3|470.9|trong phạm vi địa phương có dự án đường sắt đi qua.
+3|486.7|3. Ưu tiên dành quỹ đất để phát triển kết cấu hạ tầng đường sắt, công trình
+3|506.5|công nghiệp đường sắt trong quá trình quy hoạch sử dụng đất.
+3|525.2|4. Kinh doanh kết cấu hạ tầng đường sắt phục vụ cho. hoạt động vận tải
+3|541.4|đường sắt; kinh doanh vận tải đường sắt; công nghiệp đường sắt và đào tạo nguồn
+3|560.9|nhân lực đường sắt là các ngành, nghệ ưu đãi đầu tư.
+3|576.7|= Tổ chức tham gia kinh doanh kết cầu hạ tầng đường sắt được sử dụng
+3|594.0|dải tân số vô tuyên điện dành riêng cho công tác điêu hành giao thông vận tải
+3|613.1|đường sắt và hệ thông cập điện sức kéo phục vụ chạy tàu.
+3|629.6|6. Tổ chức, cá nhân tham gia hoạt động kinh doanh đường sắt được hưởng
+3|651.2|ưu đãi, hỗ trợ như sau: l
+3|666.7|a) Được miễn, giảm tiền sử dụng đất, tiền thuê đất đối với đất dành cho
+3|688.7|đường sắt theo quy định của pháp luật về đât đai;
+3|706.7|b) Được vay vốn tín dụng đầu tư của Nhà nước theo quy định của pháp luật
+3|723.2|về tín dụng đầu tư của Nhà nước hoặc được cấp bảo lãnh Chính phủ về vôn vay
+3|738.7|theo quy định của pháp luật về quản lý nợ công khi đầu tư phát triển kêt câu hạ
+3|754.9|tầng đường sắt quôc gia, đường sắt địa phương; mua sắm phương tiện giao thông
+4|40.0|đường sắt, máy móc, thiết bị phục vụ bảo trì kết cầu hạ tầng đường sắt; phát triển
+4|64.8|công nghiệp đường sắt;
+4|77.8|c) Nhà nước hỗ trợ một phần vốn ngân sách nhà nước và vốn tín dụng ưu
+4|95.8|đãi cho tổ chức tham gia hoạt động kinh doanh đường sắt tại địa bàn có điều kiện
+4|112.3|kinh tế - xã hội khó khăn; trợ giá cho hoạt động vận tải hành khách công cộng
+4|134.3|bằng đường sắt đô thị;
+4|149.8|d) Ưu tiên mua, sử dụng hàng hóa, dịch vụ trong nước hoặc phải mua, sử dụng
+4|165.6|hàng hóa, dịch vụ từ nhà sản xuất hoặc cung ứng dịch vụ trong nước, trừ dự án đầu
+4|182.5|tư xây dựng đường sắt và dự án mua săm, đóng mới đâu máy, toa xe đường sắt.
+4|200.5|7. Doanh nghiệp tham gia đầu tư, phát triển công nghiệp đường sắt, kinh
+4|219.2|doanh kết cấu hạ tầng đường sắt được hưởng ưu đãi vê thuê suât thuê thu nhập
+4|241.6|doanh nghiệp.
+4|254.9|8. Khuyến khích, hỗ trợ, tạo điều kiện và bảo vệ quyền, lợi ích hợp pháp
+4|272.5|của tổ chức, cá nhân trong nước và nước ngoài đầu tư, kinh doanh kêt câu hạ tâng
+4|288.4|đường sắt và kinh doanh vận tải đường sắt; kết nôi đường sắt với các phương thức
+4|304.2|vận tải khác; phát triển công nghiệp đường sắt, nghiên cứu, ứng dụng khoa học
+4|320.8|công nghệ, chuyên giao công nghệ, chuyên đôi sô và đào tạo, phát triên nguôn
+4|343.4|nhân lực. :
+4|355.7|Điều 6. Các hành vi bị nghiềm cấm trong hoạt động đường sắt
+4|376.6|1. Phá hoại công trình đường sắt, phương tiện giao thông đường sắt; gây
+4|399.2|rối trật tự an toàn giao thông đường sắt.
+4|414.7|2. Lấn, chiếm hành làng an toàn giao thông đường sắt, phạm vi bảo vệ công
+4|432.4|trình đường sắt; tự mở lối đi qua đường sắt khi chưa được cơ quan có thâm quyên
+4|455.0|cho phép.
+4|465.1|'3. Làm sai lệch, che lấp hệ thống báo hiệu, tín hiệu giao thông đường sắt.
+4|489.6|4. Tự ý báo hiệu hoặc sử dụng các thiết bị để đừng tàu, trừ trường hợp phát
+4|509.0|hiện có sự cô gây mất an toàn giao thông đường sắt.
+4|525.6|5. Tự ý để chướng ngại vật, chất dễ cháy, chất dễ nỗ, chất độc hại trong
+4|544.0|phạm vi bảo vệ công trình đường sắt và hành lang an toàn giao thông đường sắt.
+4|565.6|6. Điều khiển tàu chạy quá tốc độ quy định.
+4|585.4|r Nhân viên đường sắt trong khi làm nhiệm vụ mà trong máu hoặc hơi thở
+4|601.2|có nồng độ côn; trong cơ thể có chât ma túy hoặc có chất kích thích khác mà pháp
+4|623.5|luật câm sử dụng.
+4|636.8|Điều 7. Phân loại đường sắt và cấp kỹ thuật đường sắt
+4|659.5|1. Hệ thống đường sắt Việt Nam bao gồm:
+4|679.0|a) Đường sắt quốc gia là đường sắt phục vụ nhu cầu vận tải chung của cả
+4|701.3|nước và liên vận quốc tê;
+4|715.0|b) Đường sắt địa phương là đường sắt phục vụ nhu cầu vận tải của địa
+4|732.2|phương và vùng kinh tê. Đường sắt đô thị là một loại hình của đường sắt địa
+4|748.8|phương phục vụ nhu cầu vận tải hành khách ở khu vực đô thị và vùng phụ cận;
+5|41.8|c) Đường sắt chuyên dùng là đường sắt phục vụ nhu cầu vận tải riêng của
+5|48.6|_
+5|65.2|tô chức, cá nhân.
+5|77.8|2. Cấp kỹ thuật đường sắt được xác định theo tiêu chuẩn quốc gia; VIỆC tổ
+5|94.7|chức xây dựng, thầm định, công bô tiêu chuân về cập kỹ thuật đường sắt thực hiện
+5|113.0|theo quy định của pháp luật về tiêu chuẩn, quy chuân kỹ thuật. Câp kỹ thuật đường
+5|135.4|sắt bao gôm:
+5|147.6|a) Đường sắt có tốc độ thiết kế từ 200 kmưb trở lên là đường sắt tốc độ cao;
+5|168.1|b) Đường sắt có tốc độ thiết kế dưới 200 km/h được phân thành các cấp l,
+5|194.4|I, HI,1V.
+5|210.6|Điều 8. Khỗ đường sắt
+5|227.2|1. Khổ đường sắt có khổ đường tiêu chuẩn là 1435 mm và khổ đường hẹp
+5|253.1|là 1000 mm.
+5|265.7|2. Đường sắt quốc gia, đường sắt địa phương đầu tư xây dựng mới phải áp
+5|282.2|dụng khổ đường tiêu chuân, trừ trường hợp đường sắt kêt nội với đường sắt khô hẹp.
+5|306.0|3. Đối với đường sắt chuyên dùng:
+5|323.3|a) Đường sắt chuyên dùng nếi ray với đường sắt quốc gia do Bộ trưởng Bộ
+5|345.2|Xây dựng quyết định khô đường; :
+5|359.6|°— b} Đường sắt chuyên dùng không nối ray với đường sắt quốc gia do chủ
+5|383.4|đầu tư quyết định khô đường.
+5|397.4|Điều 9. Yêu cầu chung đối với kết cấu hạ tầng đường sắt
+5|420.1|1. Kết cấu hạ tầng đường sắt phải bảo đảm công năng sử dụng, khai thác,
+5|437.4|phát huy hiệu quả và phù hợp với quy hoạch mạng lưới giao thông.
+5|453.6|2. Việc đầu tư xây dựng mới, cải tạo, nâng cấp kết cấu hạ tầng đường sắt
+5|472.7|phải bảo đảm ôn định, bên vững, đông bộ, đáp ứng yêu câu kỹ thuật, bảo đảm yêu
+5|488.9|cầu về an toàn, môi trường, phòng, chống cháy, nô, thiên tai theo quy định của
+5|508.0|pháp luật, bảo đảm nhiệm vụ quôc phòng, an ninh.
+5|526.7|Điều 10. Quy tắc giao thông đường sắt
+5|544.3|1. Quy tắc giao thông đường sắt gồm chỉ huy chạy tàu, lập tàu, dồn tàu,
+5|566.3|chạy tàu, tránh tàu, vượt tàu, dừng tàu, lùi tàu.
+5|580.7|2. Tùy theo yêu cầu của từng loại hình đường sắt quốc gia, đường sắt địa
+5|599.8|phương, đường sắt chuyên dùng, quy tắc giao thông đường sắt có thê là một hoặc
+5|618.1|một số các nội dung được quy định tại khoản 1 Điều này.
+5|636.8|3. Bộ trưởng Bộ Xây dựng quy định chỉ tiết Điều này.
+5|658.1|Điều 11. Hệ thống tín hiệu giao thông đường sắt
+5|678.6|1. Hệ thống tín hiệu giao thông đường sắt bao gồm hiệu lệnh của người
+5|695.5|tham gia điêu khiên chạy tàu, hệ thống điều khiên chạy tàu, tín hiệu trên tàu, tín
+5|711.7|hiệu dưới mặt đât, biên báo hiệu, pháo hiệu phòng vệ, đuôc. Biêu thị của tín hiệu
+5|730.8|là mệnh lệnh và điêu kiện chạy tàu, dỗn tàu, dừng tàu.
+5|748.4|2. Hệ thống tín hiệu giao thông đường sắt phải đầy đủ, chính xác, rõ ràng,
+5|768.6|bảo đảm an toản và nâng cao năng lực chạy tàu.
+6|41.0|3. Nhân viên đường sắt và người tham gia giao thông phải chấp hành tín
+6|64.8|hiệu giao thông đường sắt. :
+6|81.0|4. Bộ trưởng Bộ Xây dựng quy định chỉ tiết Điều này.
+6|101.9|Điều 12. Hệ thống báo hiệu cố định trên đường sắt
+6|121.0|1. Hệ thống báo hiệu cố định trên đường sắt bao gồm: biển hiệu, mốc hiệu;
+6|141.8|biển báo; rào, chắn; cọc mốc chỉ giới; các báo hiệu khác.
+6|158.0|2. Hệ thống báo hiệu cố định trên đường sắt phải được xây dựng, lắp đặt
+6|177.1|đầy đủ phù hợp với cấp kỹ thuật đường sắt và loại đường sắt, bảo đảm thường
+6|199.1|xuyên hoạt động tôi.
+6|214.2|Điều 13. Hệ thống cấp điện sức kéo đường sắt
+6|234.0|1. Hệ thống cấp điện sức kéo đường sắt bao gồm: trạm biến áp, đường dây
+6|251.6|tải điện, trạm phân phôi điện, hệ thông cập điện cho phương tiện giao thông đường
+6|270.0|sắt; hệ thống điêu khiên; giám sát bảo vệ, an toàn điện.
+6|287.3|2. Hệ thống cấp điện sức kéo đường sắt phải được điều khiển, giám sát tập
+6|305.3|trung; được Nhà nước ưu tiên bảo đảm nguồn cấp điện ôn định, liên tục, không
+6|326.5|làm gián đoạn chạy tàu.
+6|343.4|Điều 14. Kết nối đường sắt
+6|360.4|1. Kết nối đường sắt là việc kết nối các tuyến đường sắt với nhau về kết nối
+6|379.4|kết cấu hạ tầng, điều hành giao thông vận tải đường sắt kết nôi đường sắt với
+6|395.6|đường bộ tại ga đường sắt hoặc kết nỗi giữa tuyến đường sắt với cảng hàng không,
+6|415.1|cảng biển, cảng cạn, cảng thuỷ nội địa.
+6|430.9|2. Việc đầu tư xây dựng đường sắt phải bảo đảm kết nối đồng bộ, hiệu quả
+6|452.5|với các phương thức vận tải khác.
+6|470.2|3. Cảng hàng không cổ công suất từ 30 triệu hành khách/năm trở lên, cảng
+6|486.0|biển loại I trở lên và cảng cạn có công suât từ 50.000 TEU/năm trở lên tại các
+6|502.6|tỉnh, thành phố có đường sắt quốc gia, đường sắt địa phương đi qua phải được quy
+6|518.4|hoạch kết nôi với đường sắt vào trong cảng để đáp ứng nhu câu vận tải, phát triên
+6|536.0|kinh tế - xã hội, quốc phòng, an ninh và bảo vệ môi trường.
+6|555.1|4. Khi lập, điều chỉnh quy hoạch, đầu tư xây dựng công trình cảng hàng
+6|571.0|không, cảng biên, cảng cạn quy định tại khoản 3 Điều này phải dành quỹ đất đề
+6|587.2|xây dựng công trình kêt nôi đường sắt. Chủ đầu tư công trình cảng có trách nhiệm
+6|603.0|chủ trì, phối hợp xây dựng đông bộ các công trình kết nỗi đường sắt theo kê hoạch
+6|622.4|thực hiện quy hoạch đã được phê duyệt.
+6|639.7|5. Kết nối ray giữa các tuyến đường sắt với nhau:
+6|658.4|a) Vị trí kết nối ray các tuyến đường sắt trong nước tại ga đường Sắt;
+6|679.7|b) Chỉ đường sắt quốc gia được phép kết nối ray với đường sắt nước ngoài;
+6|700.6|c) Chủ sở hữu đường sắt chuyên dùng quyết định việc kết nối ray đường
+6|720.4|sắt chuyên dùng với đường sắt chuyên dùng đo mình đầu tư.
+6|736.6|6. Bộ trưởng Bộ Xây dựng quyết định việc kết nối ray giữa đường sắt quốc
+6|755.3|gia với đường sắt nước ngoài; quy định điều kiện, trình tự, thủ tục thực hiện việc
+7|42.1|kết nôi Tay giữa các tuyến đường sắt trong nước, trừ trường hợp quy định tại điểm
+7|59.4|c khoản 5 Điều này.
+7|80.3|Điều 15. Tuyến đường sắt, ga đường sắt
+7|101.5|1. Tuyến đường sắt là một hoặc nhiều khu đoạn liên tiếp tính từ ga đường
+7|117.0|sắt đầu tiên đến ga đường sắt cuối cùng. Tuyến đường sắt phải bảo đảm phù hợp
+7|134.3|quy hoạch đường sắt quy định tại Điều 19 của Luật này, bảo đảm an toàn kỹ thuật,
+7|149.8|kết nối hiệu quả với các phương thức vận tải khác. Việc đặt tên, đưa vào khai thác,
+7|167.4|dừng khai thác, tháo dỡ tuyến đường sắt do người có thâm quyển quyết định.
+7|189.0|2. Phân loại ga đường sắt:
+7|209.5|a) Ga đường sắt được phân loại theo công năng sử dụng gồm: ga hành
+7|226.8|khách, ga hàng hóa, ga kỹ thuật và ga hỗn hợp;
+7|246.6|b) Ga đường sắt được phân loại theo tính chất kết nối vận tải gồm: ga liên
+7|262.4|vận quốc tế, ga biên giới, ga đầu mối, ga trong đô thị.
+7|283.7|3. Cấp kỹ thuật ga đường sắt:
+7|304.9|a) Ga đường sắt được phân thành các cấp kỹ thuật khác nhau gồm: nhà ga,
+7|323.3|quảng trường, kho, bãi hàng, ke ga, tường rào, khu dịch vụ phục vụ đón khách,
+7|338.4|trả khách, phòng chờ, quây bán vé, khu dịch vụ ăn uống, vệ sinh công cộng, trang
+7|353.2|thiết bị cần thiết và công trình khác có liên quan đến hoạt động đường sắt;
+7|375.8|b) Bộ trưởng Bộ Xây dựng quy định chỉ tiết khoản này.
+7|396.7|4. Các tỉnh, thành phố có đường sắt quốc gia đi qua phải bố trí ga hành
+7|413.3|khách tại khu vực trung tâm hoặc vị trí thuận lợi đề tiếp cận và kết nối các phương
+7|430.9|thức vận tải khác.
+7|449.6|5. Tại ga đường sắt biên giới, ga liên vận quốc tế, ga trên đường sắt quốc
+7|464.8|gia nằm tại trung tâm các tỉnh, thành phố phải bố trí nơi làm việc cho cơ quan
+7|477.0|quản lý nhà nước có liên quan hoạt động thường xuyên.
+7|503.6|6. Ga biên giới, ga liên vận quốc tế phải có nơi làm việc, lưu trú cho nhân
+7|518.4|viên đường sắt của nước láng giềng làm nhiệm vụ; bế trí không gian ‹ để đặt trang
+7|533.9|thiết bị kỹ thuật cần thiết liên quan đến xuất, nhập cảnh, kiểm dịch y tế, xuất khẩu,
+7|550.1|nhập khẩu hàng hóa.
+7|572.0|7. Tại ga đường sắt phải bố trí điểm đón, trả khách của xe buýt, phương
+7|589.7|tiện vận tải ô tô; tại ga được phép xây dựng công trình kinh doanh dịch vụ thương
+7|603.7|mại, văn phòng, điểm cung cập dịch vụ viên thông công cộng.
+7|627.1|8. Chính phủ quy định việc đặt tên, đưa vào khai thác, dừng khai thác, tháo
+7|640.4|dỡ tuyến đường sắt, ga đường sắt.
+7|661.3|Điều 16. Đường sắt giao nhau với đường sắt hoặc với đường bộ
+7|681.8|1. Đường sắt giao nhau với đường sắt phải giao khác mức, trừ trường hợp
+7|698.8|đường sắt chuyên dùng giao nhau với đường sắt chuyên dùng.
+7|720.4|2. Đường sắt giao nhau với đường bộ phải xây dựng nút giao khác mức đối
+7|738.7|với các trường hợp theo quy định của Bộ trưởng Bộ Xây dựng.
+7|757.4|3. Chủ đầu tư xây dựng đường sắt mới phải chịu trách nhiệm xây dựng nút
+8|20.9|§
+8|44.6|giao khác mức theo quy định tại khoản 1 và khoản 2 Điều này. Chủ đầu tư xây
+8|47.5|-
+8|62.6|dựng đường bộ mới phải chịu trách nhiệm xây dựng nút giao khác mức theo quy
+8|76.3|định tại khoản 2 Điều này.
+8|97.6|4. Khi cải tạo, nâng cấp đường ngang hiện hữu trên đường sắt quốc gia đối
+8|114.1|với các trường hợp quy định tại khoản 2 Điều này phải xây dựng nút giao khác
+8|130.0|mức. Trường hợp chưa đủ nguồn lực đê giải phóng mặt bằng, đầu tư xây dựng nút
+8|146.2|giao khác mức thì được phép tiếp tục giao đồng mức.
+8|167.8|5. Việc :. xây dựng, cải tạo, nâng cấp đường ngang phải được cơ quan có
+8|182.5|thấm quyển cấp, gia hạn giấy phép theo quy định tại khoản 8 Điều này.
+8|202.7|6. Đối với những vị trí đường sắt giao nhau đồng mức với đường sắt hiện
+8|220.3|hữu đang tồn tại trước thời điểm Luật này có hiệu lực mà chưa thực hiện được
+8|236.9|theo quy định tại khoản 2 Điều này thì doanh nghiệp kinh doanh kết cấu hạ tầng
+8|252.4|đường sắt phải có biện pháp bảo đảm an toàn chạy tàu tại những vị trí này.
+8|276.5|7. Bộ trưởng Bộ Xây dựng quy định:
+8|296.3|a) Đường ngang, giao thông tại khu vực đường ngang; cấp, gia hạn giấy
+8|313.2|phép xây dựng, cải tạo, nâng cấp, bãi bỏ đường ngang;
+8|331.6|b) Cầu có mặt cầu đường sắt dùng chung với đường bộ; giao thông trên khu
+8|347.4|vực cầu có mặt cầu đường sắt dùng chung với đường bộ, trong hằm;
+8|369.0|c) Kết nối tín hiệu đèn giao thông đường bộ với tín hiệu đèn báo hiệu trên
+8|387.0|đường bộ tại đường ngang, cung cập thông tin hễ trợ cảnh giới tại các điểm giao
+8|401.0|cắt đồng mức giữa đường bộ và đường sắt,
+8|421.9|8. Thâm quyền cấp, gia hạn giấy phép xây dựng, cải tạo, nâng cấp, bãi bỏ
+8|440.6|đường ngang:
+8|460.4|a) Bộ trưởng Bộ Xây dựng có thâm quyền đối với đường ngang do mình
+8|475.9|quản lý trên đường sắt quốc gia;
+8|497.5|b) Chủ tịch Ủy ban nhân dân cấp tỉnh có thẩm quyền đối với đường ngang
+8|513.7|do mình quản lý, đường ngang do doanh nghiệp đầu tư, quản lý trên đường sất
+8|528.1|quốc gia, đường sắt địa phương và đường ngang trên đường sắt chuyên dùng.
+8|551.9|9. Chính phủ quy định lộ trình, trách nhiệm xử lý các vị trí đường sắt giao
+8|565.6|nhau với đường sắt, đường sắt giao nhau với đường bộ không phù hợp với quy
+8|581.4|định tại Điều này.
+8|602.3|Điều 17. Đường sắt và đường bộ chạy song song
+8|623.9|1. Đường sắt và đường bộ chạy song song phải bảo đảm phạm vi bảo vệ
+8|640.1|công trình của đường sắt nằm ngoài phần đất để bảo vệ, bảo trì đường bộ.
+8|661.3|2. Trường hợp không thê bố trí được theo quy định tại khoản 1 Điều này, trên
+8|676.4|lề đường bộ phía giáp với đường sắt phải xây dựng công trình phòng hộ ngăn cách.
+8|698.4|3. Trường hợp đường sắt chạy song song phía trên đường bộ thì khoảng
+8|713.5|cách theo phương thẳng đứng từ điểm, cao nhất của mặt đường bộ đến điểm thấp
+8|729.0|nhất của kết cấu công trình đường sắt phía trên phải bảo đảm tĩnh không của
+8|747.4|đường bộ.
+9|40.0|4. Trường hợp đường bộ chạy song song phía trên đường sắt thì khoảng
+9|58.0|cách từ đỉnh ray đường sắt đên điềm thập nhất của kêt câu công trình đường bộ
+9|76.7|phải bảo đảm khô giới hạn tiệp giáp kiên trúc của đường sắt.
+9|94.7|Điều 18. Quản lý nhà nước về hoạt động đường sắt
+9|115.9|1. Nội dung quản lý nhà nước về hoạt động đường sẮt:
+9|137.9|a) Xây dựng, ban hành và tổ chức thực hiện văn bản quy phạm pháp luật,
+9|154.1|tiểu chuân, quy chuân kỹ thuật, định mức kinh tế - kỹ thuật chuyên ngành đường
+9|170.6|sắt; tuyên truyền, phố biên, giáo dục pháp luật và kiên thức vê hoạt động đường sắt;
+9|189.0|b) Xây dựng, tổ chức thực hiện quy hoạch mạng lưới đường sắt, quy hoạch
+9|207.4|tuyên đường sắt, ga đường sắt và quy hoạch khác có liên quan; xây dựng, tô chức
+9|226.4|thực hiện kế hoạch và chính sách phát triên đường sắt;
+9|240.1|c) Hướng dẫn, kiểm tra và đánh giá việc thực hiện công tác quản lý chất
+9|261.0|lượng công trình xây dựng, công tác quản lý, bảo trì kêt câu hạ tâng đường sắt;
+9|279.0|đ) Hướng dẫn, kiểm tra hoạt động vận tải đường sắt, hoạt động điều hành
+9|299.9|giao thông vận tải đường sắt và phương tiện giao thông đường sắt;
+9|316.4|đ) Kiểm tra công tác bảo đảm an ninh, an toàn cho hoạt động đường sắt;
+9|340.6|e) Hợp tác quốc tế trong hoạt động đường sắt;
+9|358.9|g) Quản lý giá, phí và lệ phí trong hoạt động đường sắt;
+9|382.3|h) Thanh tra, kiểm tra, giải quyết khiếu nại, tổ cáo và xử lý vi phạm pháp
+9|404.6|luật trong hoạt động đường sắt. : -
+9|417.2|2. Trách nhiệm của các cơ quan quản lý nhà nước đối với hoạt động đường sắt:
+9|439.2|a) Chính phủ thống nhất quản lý nhà nước về hoạt động đường sắt;
+9|462.2|b) Bộ Xây dựng là cơ quan đầu mối giúp Chính phủ thực hiện quản lý nhà
+9|484.2|nước về hoạt động đường sắt;
+9|498.2|c) Bộ, cơ quan ngang Bộ trong phạm vi nhiệm vụ, quyền hạn của mình có
+9|516.2|trách nhiệm chủ trì, phôi hợp thực hiện quản lý nhà nước về hoạt động đường sắt;
+9|535.3|d) Ủy ban nhân dân cấp tỉnh trong phạm vì nhiệm vụ, quyền hạn của mình có
+9|553.3|trách nhiệm tổ chức thực hiện quản lý nhà nước về hoạt động đường sắt tại địa phương.
+9|596.9|ChươngH :
+9|610.2|ĐÀU TƯ XÂY DỰNG ĐƯỜNG SÁT
+9|629.6|Mục 1
+9|639.0|QUY ĐỊNH CHUNG VẺ ĐẦU TƯ XÂY DỰNG ĐƯỜNG SẮT
+9|662.4|Điều 19. Quy hoạch đường sắt
+9|682.9|1. Quy hoạch mạng lưới đường sắt:
+9|701.6|ä) Quy hoạch mạng lưới đường sắt là quy hoạch ngành quốc gia; làm cơ sở
+9|720.4|định hướng đầu tư, phát triên, khai thác mạng lưới đường sắt quôc gia;
+9|740.5|b) Bộ trưởng Bộ Xây dựng tô chức lập, thâm định, phê duyệt quy hoạch
+9|763.6|mạng lưới đường sắt.
+10|42.5|2. Quy hoạch tuyến đường sắt, ga đường sắt:
+10|60.5|a) Quy hoạch tuyến đường sắt, ga đường sắt là quy hoạch có tính chất kỹ
+10|79.6|thuật, chuyên ngành, cụ thê hóa quy hoạch tông thê quốc gia, quy hoạch mạng
+10|95.4|lưới đường sắt, được lập cho tuyên đường sắt quốc gia, ga đường sắt quốc gia
+10|111.6|trong đô thị, ga đầu mỗi đường sắt quôc gia, ga liên vận quốc tê, ga biên giới bảo
+10|128.2|đảm phù hợp với quy hoạch câp quôc gia, quy hoạch vùng, quy hoạch tỉnh;
+10|147.2|b) Bộ trưởng Bộ Xây dựng tổ chức lập, thẩm định, phê duyệt quy hoạch
+10|169.6|tuyến đường sắt, ga đường sất;
+10|181.4|c) Việc công bố công khai quy hoạch tuyến đường sắt, ga đường sắt được
+10|201.2|thực hiện theo quy định của pháp luật về quy hoạch và pháp luật vê đường sắt;
+10|217.8|d) Chính phủ quy định chỉ tiết việc lập, thấm định, phê duyệt, công bố, tô
+10|237.2|chức thực hiện, đánh giá và điêu chỉnh quy hoạch tuyên đường sắt, ga đường sắt.
+10|255.2|3. Phương án phát triển đường sắt địa phương, đường sắt chuyên dùng là một
+10|273.2|nội dung trong quy hoạch vùng, quy hoạch tỉnh, quy hoạch đô thị và nông thôn.
+10|292.3|Điều 20. Đầu tư xây dựng công trình đường sắt
+10|311.8|1. Đường sắt quốc gia do Bộ Xây dựng, doanh nghiệp đầu tư xây đựng.
+10|330.1|2. Đường sắt địa phương do Ủy ban nhân dân cấp tỉnh, doanh nghiệp đầu
+10|356.4|tư xây dựng.
+10|367.9|3. Đường sắt chuyên dùng do tô chức, doanh nghiệp đầu tư xây dựng.
+10|386.6|4. Cơ quan, tổ chức, doanh nghiệp quy định tại các khoản 1,2 và 3 Điều
+10|406.1|này được phép đầu tư xây dựng, cải tạo, nâng cập công trình hạ tâng kỹ thuật đầu
+10|422.3|nối với công trình đường sắt Sau khi có sự thống nhất với tô chức, cá nhân quản
+10|443.2|lý công trình hạ tâng kỹ thuật.
+10|456.5|Ñ. Đối với việc đầu tư xây dựng công trình đường sắt quốc gia dùng chung
+10|474.1|với đường sắt địa phương, đường sắt dùng chung với đường bộ, các cơ quan quản
+10|490.7|lý công trình thống nhất đê xuất cập có thâm quyền quyết định chủ trương đầu tư
+10|510.8|để giao cho một cơ quan là chủ đầu tư.
+10|526.3|Điều 21. Đầu tư xây dựng công trình hạ tầng kỹ thuật sử dụng chung với
+10|550.1|đường sắt
+10|560.5|1. Công trình hạ tầng kỹ thuật sử dụng chung với đường sắt là công trinh
+10|578.5|được xây dựng đê bô trí, lắp đặt đường cáp thông tin, công trình viên thông, đường
+10|592.9|dây tải điện, dây dẫn điện, chiêu sáng công cộng; đường ông cập nước, thoát nước,
+10|617.8|câp năng lượng.
+10|627.5|2. Việc xây dựng công trình hạ tầng kỹ thuật sử dụng chung với đường sất
+10|650.2|phải đáp ứng các yêu cầu sau đây: ộ
+10|663.8|a) Phù hợp với quy hoạch, quy mô của dự án, cấp kỹ thuật của đường sắt;
+10|686.2|¬ Tiêu chuẩn, quy chuẩn kỹ thuật trong xây dựng; quy định của pháp luật
+10|702.0|về phòng cháy, chữa cháy và cứu nạn, cứu hộ; bảo đảm an toàn công trình; bảo
+10|723.6|đảm cảnh quan và môi trường;
+10|735.8|c) Tuân thủ quy định của Luật này, quy định của pháp luật về xây dựng và
+10|758.2|quy định khác của pháp luật có liên quan.
+11|39.6|3. Tổ chức, cá nhân khi xây dựng công trình hạ tầng kỹ thuật sử dụng chung
+11|56.2|với đường sắt phải được cơ quan có thẩm quyền cấp giấy phép theo quy định tại
+11|77.4|khoản 5 Điều 44 của Luật này.
+11|90.4|4. Tổ chức được giao quản lý, sử dụng tải sản kết cấu hạ tầng đường sắt
+11|109.4|khai thác, cho thuê hạ tầng kỹ thuật sử dụng chung theo quy định của pháp luật.
+11|149.8|Mục2 -
+11|159.5|ĐẦU TƯ XÂY DỰNG DỰ ÁN ĐƯỜNG SÁT QUAN TRỌNG QUỐC GIA,
+11|177.5|DỰ ÁN ĐƯỜNG SÁT DO QUỐC HỘI QUYẾT ĐỊNH
+11|191.9|CHỦ TRƯƠNG ĐẢU TƯ
+11|227.2|Điều 22. Điều chỉnh quy hoạch
+11|241.2|Trường hợp việc lập, thâm định, phê duyệt, điều chỉnh dự án đường sắt, dự
+11|259.9|án tái định cư phục vụ giải phóng mặt băng cho dự án đường sắt theo quy hoạch
+11|276.1|mạng lưới đường sắt, quy hoạch tỉnh nhưng có thay đổi so với quy hoạch khác có
+11|292.3|liên quan thì dự án được phê duyệt mà không phải thực hiện thủ tục điêu chỉnh
+11|308.2|quy hoạch; quy hoạch có liên quan phải được kịp thời cập nhật cho phù hợp và
+11|328.7|công bô theo quy định. l
+11|345.2|Điều 23. Phân chia dự án đường sắt
+11|361.8|1. Cấp có thẩm quyền quyết định đầu tư dự án đường sắt được quyết định
+11|380.5|phân chia dự án thành các dự án thành phân, dự án thành phân độc lập, tiêu dự án
+11|397.1|trong đó có dự án bôi thường, hễ trợ, tái định cư trong quá trình lập dự án đâu tư
+11|412.9|xây đựng, dự án thành phân được quản lý như dự án độc lập.
+11|429.8|2. Việc phân chia dự án thành phần không phải đáp ứng yêu cầu về vận
+11|451.4|hành độc lập như quy định của pháp luật về xây dựng.
+11|468.4|Điều 24. Đầu tư dự án đường sắt bằng nguồn vốn ngoài nhà nước
+11|487.4|1.Dựán đường sắt đầu tư theo quy định của pháp luật về đầu tư, pháp luật
+11|504.7|vệ đầu tư theo phương thức đối tác công tư được Nhà nước bảo đảm toàn bộ kinh
+11|520.9|phí bôi thường, hỗ trợ, tái định cư từ ngân sách nhà nước đôi với đâất dành cho
+11|536.8|đường sắt; việc bôi thường, hỗ trợ, tái định cư được tách thành dự án đầu tư công
+11|560.5|độc lập.
+11|569.2|‹ 2. Đôi với dự án đường sắt thực hiện theo phương thức đối tác công tư,
+11|588.6|phân kinh phí bôi thường, hỗ trợ, tái định cư không tính vảo tỷ lệ vôn nhà nước
+11|611.3|tham gia vào dự án.
+11|622.1|3. Đối với dự án đường sắt thực hiện theo quy định của pháp luật về đầu tư:
+11|642.2|a) Trường hợp. chỉ có một nhà đầu tư đề xuất, cấp có thâm quyền chấp thuận
+11|661.0|chủ trương đầu tư đồng thời chấp thuận nhà đầu tư theo quy định của pháp luật
+11|685.1|vệ đâu tư;
+11|695.9|b) Nhà đầu tư không được chuyển nhượng dự án, chuyển nhượng doanh
+11|713.9|nghiệp dự án, vôn, tài sản hình thành trong và sau đầu tư cho tô chức, cá nhân
+11|733.7|nước ngoài hoặc tô chức có vỗn nước ngoài;
+11|750.2|c) Nhà đầu tư chuyển giao không bồi hoàn cho Nhà nước toàn bộ tài sản
+12|42.1|hình thành từ dự án sau khi hết thời hạn hoạt động của dự ấn;
+12|59.8|đ) Bộ Xây dựng giao cơ quan chuyên môn trực thuộc thực hiện chức năng
+12|76.3|của cơ quan chuyên môn về xây dựng theo quy định của Luật Xây dựng đôi với
+12|92.5|đường sắt quốc gia; Ủy ban nhân dân câp tỉnh giao cơ quan chuyên môn trực thuộc
+12|108.7|thực hiện chức năng của cơ quan chuyên môn về xây dựng theo quy định của Luật
+12|129.2|Xây dựng đôi với đường sắt địa phương;
+12|143.3|đ) Bộ trưởng Bộ Xây dựng chấp thuận danh mục tiêu chuẩn áp dụng cho
+12|161.6|dự án trước khi người quyết định đầu tư phê duyệt dự án đôi với đường sắt quốc
+12|177.5|gia; Chủ tịch Ủy ban nhân dân câp tỉnh châp thuận danh mục tiêu chuân áp dụng
+12|193.7|cho dự án trước khi người quyết định đầu tư phê duyệt dự án đôi với đường sắt
+12|216.0|địa phương;
+12|226.8|e) Ủy ban nhân dân cấp tỉnh được quyết định việc chỉ định nhà đầu tư dự
+12|245.2|án đường sắt quốc gia do cơ quan có thâm quyên lựa chọn theo quy định của pháp
+12|261.0|luật để thực hiện đầu tư dự án phát triển đô thị theo mô hình TOD thuộc phạm vỉ
+12|284.4|dự án.
+12|294.5|4. Đối với dự án đường sắt thực hiện theo quy định của pháp luật về đầu tư
+12|313.9|theo phương thức đôi tác công tư, sau khi dự án đầu tư được phê duyệt:
+12|333.7|a) Người có thầm quyền phê duyệt dự án được lựa chọn áp dụng một trong
+12|349.6|các hình thức đâu thâu hạn chê, chỉ định thâu hoặc hình thức phù hợp khác theo
+12|369.0|quy định của pháp luật đề lựa chọn nhà đâu tư;
+12|382.7|b) Nhà đầu tư được chỉ định phải đủ năng lực và chứng minh năng lực về
+12|401.0|khả năng thu xếp vốn chủ sở hữu, huy động vôn vay, nguôn vôn hợp pháp khác;
+12|417.2|chứng minh có đủ kinh nghiệm hoặc có thỏa thuận hợp tác với đôi tác có kinh
+12|438.1|nghiệm thực hiện các dự án tương tự;
+12|451.4|¬- Trước khi quyết định áp dụng hình thức lựa chọn nhà đầu tư, cơ quan có
+12|469.4|thâm quyên phải lây ý kiên thông nhât bằng văn bản của Bộ Quôc phòng, Bệ
+12|485.6|Công an đối với yêu câu về bảo đảm quôc phòng, an ninh quốc gia, bảo vệ bí mật
+12|508.0|nhà nước.
+12|518.8|Điều 25. Phát triển đô thị theo mô hình TOD đối với đường sắt
+12|540.7|1. Ủy ban nhân dân cấp tỉnh tổ chức lập, thâm định, phê duyệt quy hoạch
+12|557.3|khu vực TOD đôi với đường sắt quôc gia, đường sắt địa phương, phương án tuyên
+12|573.5|công trình, vị trí công trình, tổng mặt bằng tuyên đôi với đường sắt địa phương và
+12|595.4|có thâm quyên:
+12|608.8|a) Quyết định điều chỉnh các chỉ tiêu kinh tế - kỹ thuật, chức năng sử dụng
+12|625.3|các khu đất, chỉ tiêu sử dụng đất quy hoạch xây đựng trong khu vực TOD khác
+12|641.5|với quy chuẩn kỹ thuật về quy hoạch xây dựng nhưng phải bảo đảm không vượt
+12|657.0|quá khả năng đáp ứng của hệ thông công trình hạ tầng kỹ thuật, hạ tâng xã hội
+12|676.8|trong khu vực TOD và vùng phụ cận;
+12|692.6|b) Quyết định phạm vi khu vực TOD và nội dung, trình tự, thủ tục thực hiện
+12|708.5|khác với quy hoạch đô thị và nông thôn, quy hoạch sử dụng đât, kê hoạch sử dụng
+12|724.3|đât đã được phê duyệt mà không phải thực hiện thủ tục điêu chỉnh kê hoạch sử
+12|740.5|dụng đât và các quy hoạch có liên quan. Sau khi phê duyệt quy hoạch khu vực
+12|756.4|TOD, kế hoạch sử dụng đất, các quy hoạch khác có liên quan phải được kịp thời
+13|44.6|cập nhật và công bế;
+13|63.0|©) Trường hợp quy hoạch chung của thành phố trực thuộc trung ương chưa
+13|79.6|được cấp có thâm quyên phê duyệt, Ủy ban nhân dân thành phô căn cứ quy hoạch
+13|92.9|tỉnh đã được phê duyệt đề tô chức lập, thâm định, phê duyệt phương án tuyến
+13|112.7|công trình, vị trí công trình, tông mặt bằng tuyến, quy hoạch khu vực TOD.
+13|132.5|2. Hội đồng nhân dân cấp tỉnh được quyết định sử dụng ngân sách địa
+13|146.5|phương để triển khai dự án đầu tư công độc lập thực hiện công tác bôi thường, hỗ
+13|164.9|trợ, tái định cư theo quy hoạch khu vực TOD tạo quỹ đất đâu giá theo quy định
+13|186.8|của pháp luật.
+13|202.0|3. Số tiền thu được từ khai thác quỹ đất khu vực TOD:
+13|221.8|8) Đối với đường sắt quốc gia, sau khi trừ đi chi phí tổ chức thực hiện công
+13|239.4|tác bồi thường, hỗ trợ, tái định cư khu vực TOD và chị phí khác có liên quan theo
+13|255.6|quy định của pháp luật, chính quyền địa phương cấp tỉnh được giữ lại 50% nộp
+13|273.6|vào ngân sách địa phương và 50% nộp vào ngân sách trung ương;
+13|289.8|b) Đối với đường sắt địa phương, chính quyền địa phương cấp tỉnh được
+13|310.7|giữ lại 100% nộp vào ngân sách địa phương.
+13|327.6|4. Hội đồng nhân dân cắp tỉnh quy định chỉ tiết khoản Điều này.
+13|349.6|Điều 26. Trình tự, thủ tục đầu tư đự án đường sắt địa phương, dự án
+13|370.4|đường sắt địa phương theo mô hình TƠD
+13|386.3|Khi thực biện trình tự, thủ tục đầu tư dự án đường sắt địa phương, dự án
+13|403.9|đường sắt địa phương theo mô hình TOD, Ủy ban nhân dân cấp tỉnh có thâm quyền:
+13|422.3|1. Tổ chức lập, thẩm định, quyết định đầu tư và quyết định điều chỉnh dự
+13|440.6|án theo trình tự, thủ tục tương tự như dự án nhóm Á do địa phương quản lý theo
+13|461.9|quy định của pháp luật có liên quan;
+13|476.3|2. Quyết định gia bạn thời gian thực hiện dự án trong trường hợp không
+13|494.3|làm tăng tông mức đầu tư và không phải thực hiện thủ tục điều chỉnh dự án;
+13|512.3|3. Quyết định lựa chọn tiêu chuẩn áp dụng cho tuyến đường sắt địa phương
+13|534.2|sau khi có ý kiến thông nhật của Bộ Xây dựng.
+13|552.2|Điều 27. Thiết kế kỹ thuật tổng thể
+13|570.2|1. Dự án đường sắt được lập thiết kế kỹ thuật tổng thể (FrontEnd
+13|588.6|Engineering Design, gọi tắt là thiệt kê FEED) thay thê cho thiết kê cơ sở trong
+13|604.1|Báo cáo nghiên cứu khả thi; việc lựa chọn nhà thâu theo hình thức hợp đông EPC,
+13|620.6|EC, EP được thực hiện trên cơ sở dự án đầu tư được phê duyệt; chủ đâu tư được
+13|637.9|quyết định việc phê duyệt đôi với các bước thiết kế sau thiệt kê FEED.
+13|658.4|2. Cho phép chủ đầu tư, tổ chức, cơ quan được giao nhiệm vụ lập báo cáo
+13|674.6|nghiên cứu khả thi tham vân các nhà thâu, tô chức trong nước và nước ngoài vê
+13|690.8|công nghệ, mức giá tham chiêu và các rủi ro tiêm ấn; việc tham vân phải được
+13|706.7|thực hiện minh bạch và không được mang lại lợi thê không công băng cho bât kỳ
+13|729.0|nhà cung câp nào.
+13|744.8|3. Chính phủ quy định chỉ tiết Điều này.
+14|41.4|Điều 28. Thi tuyển phương án kiến trúc
+14|59.0|Người quyết định đầu tư được quyết định việc thi tuyển hoặc không thi
+14|77.0|tuyên phương án kiên trúc đôi với các công trình nhà ga, nút giao, cầu, các hạng
+14|92.9|mục công trình liên quan thuộc dự án đường sắt nhưng phải bảo đảm yêu câu về
+14|111.2|lịch sử, văn hóa, thâm mỹ của công trình.
+14|126.7|Điều 29. Hoạt động thực hiện trước khi quyết định đầu tư đự án đường sắt
+14|147.2|1. Các hoạt động được thực hiện trước khi quyết định đầu tư dự án đường
+14|173.2|sắt gồm:
+14|183.6|a) Đào tạo nguồn nhân lực của cơ quan nhà nước, chủ đầu tư, đơn vị quản
+14|202.7|lý dự án, đơn vị vận hành khai thác, cơ sở đào tạo, cơ sở nghiên cứu;
+14|224.3|b) Dịch vụ tư vấn;
+14|241.2|c) Quy hoạch liên quan đến phương án tuyến công trình, vị trí công trình,
+14|258.1|tổng mặt bằng tuyên đường sắt địa phương và quy hoạch khu vực TOD;
+14|280.8|đ) Bi thường, hỗ trợ, tái định cư;
+14|296.3|đ) Truyền thông và công việc khác phục vụ chuẩn bị đầu tư dự án.
+14|315.0|2. Đối với dự án đầu tư xây dựng đường sắt quốc gia theo hình thức đầu tư
+14|333.7|công, sau khi được cấp có thâm quyên quyêt định chủ trương đâu tư, dự án được
+14|348.8|bộ sung danh mục trong kê hoạch đầu tư công trung hạn và bỗ trí vôn kê hoạch
+14|365.4|đầu tư công hằng năm để chỉ trả cho các hoạt động quy định tại các điểm a, b, d
+14|388.1|và đ khoản 1 Điêu này.
+14|400.7|3. Đối với dự án đường sắt địa phương, dự án đường sắt địa phương theo
+14|418.0|mô hình TOID theo hình thức đầu tư công, Ủy ban nhân dân cập tỉnh được quyết
+14|433.8|định bộ trí vôn từ ngân sách địa phương trong kế hoạch đầu tư công trung hạn và
+14|450.0|kê hoạch đầu tư công hằng năm để chỉ trả cho các hoạt động quy định tại khoản 1 -
+14|473.4|Điêu này.
+14|482.8|Điều 30. Thực hiện đồng thời một số công việc chuẩn bị dự án đường sắt
+14|503.3|1, Chủ đầu tư hoặc người đứng đầu đơn vị được giao nhiệm vụ chuẩn bị dự
+14|522.0|án đường sắt được triển khai thực hiện đông thời việc lập, thâm định, phê duyệt
+14|538.2|Báo cáo nghiên cứu khả thị, thiệt kê xây dựng triển khai sau thiết kê cơ sở hoặc
+14|557.6|thiết kế FEED, hồ sơ mời thâu, hô sơ yêu câu.
+14|570.6|2.Chủtịch Ủy ban nhân dân cắp tỉnh được quyết định triển khai thực hiện
+14|589.7|đông thời việc lập, thâm định, phê duyệt Báo cáo nghiên cứu khả thị, thiết kê xây
+14|605.5|dựng triển khai sau thiệt kê cơ sở của dự án bồi thường, hỗ trợ, tái định cư, di dời
+14|626.0|hạ tầng kỹ thuật phục vụ dự án đường sắt,
+14|643.3|Điều 31. Lựa chọn nhà thầu
+14|659.9|1. Người có thâm quyền quyết định đầu tư dự án đường sắt được lựa chọn
+14|675.4|áp dụng một trong các hình thức đầu thâu hạn chê, chỉ định thâu theo quy định
+14|693.0|của pháp luật về đầu thâu khi lựa chọn nhà đầu tư, nhà thâu cung cập hàng hóa,
+14|709.2|dịch vụ tư vẫn, địch vụ phi tư vần, nhà thầu xây lắp, nhà thâu thực hiện hợp đông
+14|725.0|EPC, EC, EP, chìa khóa trao tay; trình tự, thú tục thực hiện theo quy định của
+14|740.5|pháp luật về đâu thâu, quy định khác của pháp luật có liên quan và phù hợp với
+14|755.3|các điều ước quốc tê mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+15|42.1|2. Chủ đầu tư được quyết định sử dụng nhà thầu nước ngoài cho hoạt động
+15|61.6|tư vấn và hoạt động thực hiện trước cho dự án đường sắt.
+15|79.2|¬-. Chủ đầu tư không phải áp dụng quy định về bảo đảm cạnh tranh trong
+15|96.1|đâu thâu đôi với các nhà thầu tư vẫn lập Báo cáo nghiên cứu khả thị, thiệt kê
+15|112.0|FEED, thiết kê kỹ thuật trong trường hợp chỉ định thâu đề thực hiện các gói thâu
+15|127.8|xây lắp, EPC, EC, EP, chìa khóa trao tay nhưng vẫn phải bảo đảm tuân thủ các
+15|148.0|quy định khác của pháp luật về đầu thâu.
+15|163.1|Điều 32. Lập tổng mức đầu tư, dự toán xây dựng, dự toán gói thầu, chỉ phí
+15|186.5|vận hành và bảo trì công trình
+15|202.3|1. Đối với các hạng mục công việc có nhưng chưa phù. hợp hoặc chưa có
+15|218.5|trong hệ thông định mức, giá xây dựng công trình, suất vốn đâu tư, mức chi phí,
+15|234.0|dữ liệu về chỉ phí được cấp có thâm quyên ban hành, dự án đường sắt được sử
+15|250.2|dụng hệ thông định mức, giá xây dựng công trình, suất vốn đâu tư, mức chi phí
+15|266.8|do các tổ chức trong nước, nước ngoài công bỗ của hạng mục công việc tương tự
+15|282.6|hoặc của dự án đường sắt tương tự trong nước, nước ngoài và được quy đổi về
+15|305.3|thời điểm tính toán.
+15|317.9|2. Trường hợp không thể xác định chi phí theo khoản l Điều này thì được
+15|335.5|phép xác định chi phí theo suất vốn đầu tư của dự án tương tự trên thể giới và
+15|356.8|được quy đổi về thời điểm tính toán.
+15|370.1|3. Trường hợp hệ thống định mức, đơn giá vận hành và bảo trì do cấp có
+15|387.7|thâm quyên ban hành không có hoặc chưa phù hợp với công trình, dự án đường
+15|405.4|sắt được sử dụng hệ thông định mức, đơn giá vận hành và bảo trì do các tô chức
+15|421.6|trong nước, nước ngoài công bồ hoặc của dự án đường sắt tương tự trong nước,
+15|440.6|nước ngoài và được quy đổi về thời điềm tính toán.
+15|457.6|4. Chi phí vận hành thử, đào tạo, tiếp nhận chuyển giao công nghệ được
+15|477.4|tính trong tông mức đầu tư xây dựng công trình đường sắt.
+15|496.4|5, Trường hợp dự án đường sắt có các khoản mục chỉ phí chưa được quy
+15|511.6|định trong pháp luật Việt Nam hoặc chưa phù hợp, khi lập tông mức đâu tư, dự
+15|526.7|toán xây dựng, dự toán gói thâu, chỉ phí vận hành và bảo trì công trình được áp
+15|543.6|dụng các khoản mục chỉ phí của các dự án đường sắt có tính chất, điêu kiện triên
+15|564.8|khai tương tự trên thê giới. :
+15|583.2|Điều 33. Hợp đồng xây dựng
+15|600.8|Chủ đầu tư được quyết định và chịu trách nhiệm về việc lựa chọn áp dụng
+15|618.1|một số quy định của bộ mẫu điêu kiện hợp đồng của Hiệp hội Quốc tê các kỹ sư
+15|632.5|tư vận (Fédération Internationale Des Ingénieurs - Conseils, gọi tất là FIDIC) khi
+15|650.5|lập hồ sơ mời thâu, hỗ sơ yêu cầu, xác lập và thực hiện hợp đông xây dựng gôm:
+15|668.5|1. Được áp dụng quyền chỉ dẫn của tư vẫn giám sát theo nguyên tắc hợp
+15|694.1|đồng FIDIC;
+15|706.7|2. Được áp dụng cơ chế xử lý khiếu nại, giải quyết tranh chấp theo nguyên
+15|730.4|tắc của hợp đông FIDIC;
+15|744.5|3. Được giao Giám sát trưởng quyết định một số nội dung thuộc trách nhiệm
+15|760.7|của chủ đầu tư theo các điều kiện riêng của hợp đông đê đây nhanh tiến độ thực
+16|37.1|hiện, bảo đảm chất lượng, hiệu quả sử dụng vốn của dự án đối với một số hạng
+16|61.6|mục, công tác có yêu cầu kỹ thuật cao, kỹ thuật mới.
+16|78.5|Điều 34. Bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất
+16|97.9|1. Đối với dự án đường sắt đã được cấp có thẩm quyền quyết định chủ
+16|116.3|trương đâu tư, Ủy ban nhân dân cập tỉnh có dự án đổi qua được lập, thâm định,
+16|134.3|quyêt định đầu tư các dự án thành phân, dự án thành phân độc lập về bồi thường,
+16|150.1|hồ trợ, tái định cư trên CƠ SỞ hô sơ thiết kê sơ bộ trong Báo cáo nghiên cứu tiên
+16|166.7|khả thị, các dự án bồi thường, hỗ trợ, tái định cư không phải quyết định chủ trương
+16|182.5|đầu tư; bố trí tạm cư cho người có đất bị thu hỗi, bảo đảm ôn định đời sông của
+16|204.5|người dân.
+16|217.1|2. Cơ quan có thâm quyền được quyết định việc chỉ định thầu đối với các
+16|234.0|gói thâu tư vân, phi tự vân, xây lắp thực hiện bôi thường, hồ trợ, tái định cư. Trình
+16|252.4|tự, thủ tục chỉ định thâu thực hiện theo quy định của pháp luật về đâu thâu.
+16|271.1|3. Đối với dự án đường sắt địa phương, dự án đường sắt địa phương theo
+16|294.5|mô hình TOD:
+16|307.8|a) Ủy ban nhân dân cấp tỉnh quyết định tách nội dung bồi thường, hỗ trợ,
+16|325.8|tái định cư thành dự án thành phân, dự án thành phân độc lập trên cơ sở phương
+16|342.0|án tuyến công trình, vị trí công trình, tông mặt băng tuyên đường sắt địa phương
+16|358.9|hoặc quy hoạch khu vực TOD đã được cơ quan có thâm quyên phê duyệt;
+16|377.6|b)Dựán bồi thường, hỗ trợ, tái định cư không phải quyết định chủ trương
+16|395.3|đầu tư. Việc lập, thâm định, quyết định đầu tư đự án bôi thường, hồ trợ, tái định
+16|414.0|cư theo quy định của pháp luật về đầu tư công.
+16|432.7|Điều 35. Bảo đảm phòng, chống tham nhũng, lãng phí, tiêu cực
+16|450.7|1. Đối với việc lựa chọn nhà đầu tư, nhà thầu thực hiện các gói thầu EPC,
+16|469.8|EC, EP, gói thầu tư vẫn sử dụng nhà thâu nước ngoài, Bộ Quốc phòng, Bộ Công
+16|484.2|an, Bộ Xây dựng, Bộ Tài chính, Bộ Khoa học và Công nghệ, Thanh tra Chính
+16|501.8|phủ, Kiêm toán nhà nước có trách nhiệm cử đại diện tham gia tô thâm định hô sơ
+16|517.3|mời thầu, hồ sơ yêu câu, kết quả lựa chọn nhà thâu; thành viên tô thâm định là đại
+16|533.5|diện các cơ quan nêu trên không phải áp dụng điều kiện, năng lực, kinh nghiệm
+16|552.6|theo quy định của pháp luật về đầu thầu.
+16|567.7|2. Kiểm toán nhà nước có trách nhiệm kiểm toán hồ sơ tổng mức đầu tư đã
+16|586.4|được hoàn thiện theo báo cáo thâm định của câp quyêt định đầu tư đê làm cơ sở
+16|602.3|phê duyệt dự án và gửi kết quả kiếm toán cho cập quyết định đầu tư trong thời
+16|619.6|hạn 30 ngày kể từ khi nhận được đây đủ hô sơ đề nghị kiêm toán.
+16|663.1|Mục 3
+16|678.2|ĐẢU TƯ PHÁT TRIÊN CÔNG NGHIỆP ĐƯỜNG SÁT
+16|701.3|Điều 36. Công nghiệp đường sắt
+16|721.1|1. Công nghiệp đường sắt bao gồm:
+16|741.2|a) Sản xuất, lắp ráp, sửa chữa, hoán cải phương tiện giao thông đường sắt;
+17|41.4|b)§ản xuất, chế tạo linh kiện, thiết bị của hệ thống thông tin, tín hiệu đường
+17|61.9|sắt, hệ thông cấp điện sức kéo đường sắt;
+17|78.8|o) Chế tạo máy móc; sản xuất ray, ghi, phụ kiện liên kết, phụ tùng, vật tư,
+17|97.9|thiết bị có yêu cầu kỹ thuật đặc biệt chuyên dùng cho đường sắt.
+17|117.4|2. Sản phẩm, hàng hóa công nghiệp đường sắt gồm: phương tiện giao thông
+17|135.4|đường sắt, hệ thông thông tin, tín hiệu, hệ thông cập điện sức kéo đường sắt, ray,
+17|150.8|ghi, phụ kiện liên kết và phụ tùng, vật tư, thiết bị có yêu câu kỹ thuật đặc biệt
+17|166.7|thuộc Danh mục công nghệ cao được ưu tiên đầu tư phát triển theo quyết định của
+17|187.6|Thủ tướng Chính phủ.
+17|203.0|Điều 37. Yêu cầu về phát triển công nghiệp đường sắt
+17|223.6|1. Phù hợp với quy hoạch mạng lưới đường sắt, quy hoạch có tính chất kỹ
+17|243.0|thuật, chuyên ngành đường sắt và chiên lược phát triển công nghiệp Việt Nam
+17|264.2|theo từng thời kỳ.
+17|279.4|2. Đồng bộ với phát triển kết cấu hạ tầng đường sắt, dịch vụ vận tải đường
+17|297.0|sắt và bảo đảm an toàn, bảo vệ môi trường theo quy định của pháp luật.
+17|315.4|3. Đối với gói thầu thuộc dự án đường sắt được tổ chức đấu thầu quốc tế,
+17|334.4|tông thâu, nhà thâu phải cam kết việc chuyển giao công nghệ, đào tạo nguôn nhân
+17|351.0|lực cho đôi tác Việt Nam để làm chủ công tác quản lý, vận hành, bảo trì.
+17|369.7|#. Việc đầu tư, nhập khẩu dây chuyển công nghệ sản xuất, lắp ráp máy móc,
+17|388.4|thiết bị, phương tiện giao thông đường sắt phải bảo đảm tính đông bộ, tiên tiên,
+17|405.0|biện đại; phải thực hiện chuyên giao công nghệ một phân hoặc toàn bộ theo quy
+17|424.1|định của pháp luật về chuyên giao công nghệ.
+17|441.7|Điều 38. Đầu tư phát triển công nghiệp đường sắt
+17|461.5|1, Nhà nước hỗ trợ đầu tư xây dựng, bảo trì kết cấu hạ tầng đường sắt kết
+17|480.6|nối từ đường sắt quốc gia, đường sắt địa phương đên các cơ sở sản xuất, lắp ráp,
+17|499.3|sửa chữa, hoán cải phương tiện giao thông đường sắt.
+17|518.4|2. Thủ tướng Chính phủ quyết định ban hành danh mục dịch vụ, hàng hóa
+17|534.2|công nghiệp đường sắt được giao nhiệm vụ hoặc đặt hàng cho tô chức, doanh
+17|557.3|nghiệp Việt Nam.
+17|569.5|3. Chính phủ quy định việc giao nhiệm vụ, đặt hàng và tiêu chí lựa chọn tổ
+17|588.6|chức, doanh nghiệp Việt Nam được giao nhiệm vụ, đặt hàng cung cấp dịch vụ, hàng
+17|604.4|hóa công nghiệp đường sắt; nghiên cứu, ứng dụng, nhận chuyên giao công nghệ.
+17|626.4|4. Chủ đầu tư, nhà thầu phải ưu tiên sử dụng dịch vụ, hàng hóa công nghiệp
+17|643.0|đường sắt theo quy định tại khoản 2 Điêu này; ưu tiên sử dụng các sản phẩm, hàng
+17|661.3|hóa, dịch vụ mà trong nước có thê sản xuất, cung cập.
+17|679.0|5. Đối với đầu tư xây dựng dự án tổ hợp công nghiệp đường sắt:
+17|700.6|a) Tổ hợp công nghiệp đường sắt là hệ thống liên kết, hợp tác các cơ SỞ
+17|719.3|công nghiệp liên quan đên đường sắt nhằm nghiên cứu phát triên, thiệt kê, thử
+17|735.5|nghiệm, sản xuất, lắp ráp, bảo trì, vận hành và cung cấp sản phẩm công nghiệp
+17|755.3|chuyên dùng phục vụ cho hoạt động đường sắt;
+18|41.8|b) Dự án xây dựng tổ hợp công nghiệp đường sắt được áp dụng quy định
+18|61.2|tại Điều 22, khoản 1 Điều 31 và Điều 32 của Luật này.
+18|77.4|Điều 39. Nghiên cứu, ứng dụng khoa học, công nghệ, chuyển giao công
+18|96.5|nghệ và đào tạo nguồn nhân lực phát triển công nghiệp đường sắt
+18|115.2|1. Việc nghiên cứu, ứng dụng khoa học, công nghệ, chuyển giao công nghệ
+18|131.4|phải bảo đảm tiên tiên, hiện đại, đây mạnh ứng dụng công nghệ sô, trí tuệ nhân
+18|149.0|tạo, phù hợp với quy hoạch mạng lưới đường sắt, pháp luật về đường sắt, pháp
+18|164.9|luật về khoa học, công nghệ và đổi mới sáng tạo, pháp luật về chuyên giao công
+18|184.3|nghệ và quy định khác của pháp luật có liên quan.
+18|202.7|2. Doanh nghiệp tham gia đầu tư, nghiên cứu, ứng dụng khoa học, công
+18|218.5|nghệ, chuyên giao công nghệ, phát triên công nghiệp đường sắt được trích tôi đa
+18|234.4|20% thu nhập tính thuê thu nhập doanh nghiệp để lập Quỹ phát triển khoa học và
+18|250.6|công nghệ của doanh nghiệp. Việc sử dụng Quỹ này theo quy định của pháp luật
+18|266.0|về khoa học, công nghệ và đổi mới sáng tạo, pháp luật về thuê thu nhập doanh .
+18|285.1|nghiệp và quy định khác của pháp luật có liên quan.
+18|303.5|3: Tổ chức, cá nhân tham gia hoạt động khoa học, công nghệ phục vụ phát
+18|320.4|triển công nghiệp đường sắt được áp dụng các chính sách sau đây:
+18|340.6|a) Tổ chức, cá nhân chủ trì hoạt động khoa học, công nghệ phục vụ dự án
+18|356.4|được quyết định việc đấu thầu hạn chế, chỉ định thâu, đặt hàng, giao nhiệm vụ đề
+18|375.8|lựa chọn nhà cung cập dịch vụ, hàng hóa;
+18|392.4|b) Miễn thuế thu nhập doanh nghiệp, miễn thuế thu nhập cá nhân từ việc
+18|411.8|thực hiện nhiệm vụ khoa học, công nghệ phục vụ dự án;
+18|430.9|c) Doanh nghiệp được hưởng ưu đãi như doanh nghiệp công nghệ cao theo
+18|447.1|quy định của pháp luật vê công nghệ cao trong thời gian thực hiện nhiệm vụ khoa
+18|468.0|học, công nghệ;
+18|481.0|d) Nhận hỗ trợ từ ngân sách nhà nước đẻ mua sắm, vận hành máy móc, thiết bị
+18|499.7|phục vụ thực hiện nhiệm vụ theo quy định của pháp luật vê khoa học và công nghệ.
+18|519.1|A. Tổ chức, cá nhân tham gia đào tạo phát triển nguồn nhân lực công nghiệp
+18|536.8|đường sắt được hưởng các chính sách theo quy định của pháp luật về công nghệ cao.
+18|574.2|ò _ Chương I1 ` -
+18|588.2|QUẢN LÝ, KHAI THÁC ĐƯỜNG SẮT
+18|607.0|¬. Mục 1 ` :
+18|619.2|KẾT CÁU HẠ TẢNG ĐƯỜNG SÁT
+18|637.2|Điều 40. Tài sản kết cầu hạ tầng đường sắt
+18|655.2|1. Tài sản kết cầu hạ tầng đường sắt gồm tài sản kết cấu hạ tầng đường sắt
+18|675.7|quốc gia, đường sắt địa phương và đường sắt chuyên dùng.
+18|690.8|2. Trách nhiệm quản lý tài sản kết cấu hạ tầng đường sắt do Nhà nước đầu tư:
+18|710.6|a) Bộ Xây đựng thực hiện chức năng của đại diện chủ sở hữu, thống nhất
+18|726.5|quản lý tài sản kết câu hạ tâng đường sắt quốc gia theo quy định của pháp luật về
+18|749.2|quản lý, sử dụng tải sản công;
+19|42.5|¬- Ủy ban nhân dân cấp tỉnh thực hiện chức năng của đại diện chủ sở hữu,
+19|58.7|thống nhất quản lý tài sản kết cấu hạ tầng đường sắt địa phương theo quy định của
+19|76.7|pháp luật về quản lý, sử dụng tài sản công.
+19|93.2|3. Trách nhiệm quản lý tài sản kết cấu hạ tầng đường sắt do doanh nghiệp
+19|110.9|đâu tư: Doanh nghiệp tự quản lý, sử dụng, khai thác, bảo trì và bảo vệ tài sản kết
+19|129.6|cầu hạ tầng đường sắt theo quy định của pháp luật.
+19|145.8|4. Tổ chức được giao quản lý, cho thuê hoặc chuyển nhượng có thời hạn tài
+19|162.4|sản kết cấu hạ tầng đường sắt do Nhà nước đâu tư có trách nhiệm quản lý, sử
+19|178.9|dụng, khai thác, bảo trì và bảo vệ tài sản kêt cầu hạ tầng đường sắt theo quy định
+19|200.9|của pháp luật.
+19|213.8|Điều 41. Quản lý, bảo trì kết cấu hạ tầng đường sắt
+19|234.7|1. Kết cấu hạ tầng đường sắt đưa vào khai thác phải được quản lý, bảo trì.
+19|252.4|2. Trách nhiệm tổ chức quản lý, bảo trì kết cầu hạ tầng đường sắt:
+19|274.3|a) Cơ quan thực hiện chức năng của đại điện chủ sở hữu tài sản quy định
+19|290.9|tại khoản 2 Điêu 40 của Luật này có trách nhiệm tổ chức quản lý, bảo trì kêt câu
+19|308.2|hạ tầng đường sắt quôc gia, đường sắt địa phương do Nhà nước đầu tư;
+19|324.0|b) Tổ chức được giao quản lý, cho thuê, chuyên nhượng có thời hạn quyền
+19|342.7|khai thác tài sản kết câu hạ tâng đường sắt dọ Nhà nước đâu tư tô chức thực hiện
+19|360.0|quản lý, bảo trì kết cầu hạ tâng đường sắt theo quy định của pháp luật;
+19|376.2|c) Doanh nghiệp quản lý, bảo trì kết cấu hạ tầng đường sắt do mình đầu tư
+19|400.7|theo quy định của pháp luật.
+19|412.9|3. Thẩm quyền quy định quản lý, bảo trì kết cầu hạ tầng đường sắt:
+19|432.4|a) Bộ trưởng Bộ Xây dựng quy định việc quản lý, bảo trì kết cấu hạ tầng
+19|456.8|đường sắt quôc g1a;
+19|468.4|b) Ủy ban nhân dân cấp tỉnh quy định việc quản lý, bảo trì kết cấu hạ tầng
+19|490.7|đường sắt địa phương thuộc địa bàn quản lý.
+19|506.9|Điều 42. Quản lý, bảo trì công trình đường sắt dùng chung với đường bộ
+19|523.8|và công trình hạ tầng kỹ thuật đấu nối, sử đụng chung với công trình đường sắt
+19|540.4|1. Đối với công trình đường sắt quốc gia dùng chung với đường sắt địa
+19|559.1|phương, đường sắt dùng chung với đường bộ phải được tách riêng hạng mục công
+19|574.9|trình để giao cho tô chức quản lý, vận hành, khai thác và bảo trì. Việc tách các
+19|591.8|hạng mục phải bảo đảm công trình được khai thác an toàn, hiệu quả.
+19|608.8|2. Công trình hạ tầng kỹ thuật đầu nối với công trình đường sắt phải được
+19|627.5|các tổ chức quản lý tài sản thông nhất về phạm vi, trách nhiệm quản lý, bảo trì và
+19|650.5|khai thác.
+19|662.4|3. Tổ chức, cá nhân quản lý, bảo trì công trình hạ tầng kỹ thuật sử dụng
+19|681.1|chung với đường sắt do mình đầu tư theo quy định của pháp luật.
+19|700.6|4. Chính phủ quy định chỉ tiết Điều này.
+19|717.5|Điều 43. Kinh phí quản lý, bảo trì và bảo vệ tài sản kết cấu hạ tầng
+19|743.8|đường sắt
+19|753.8|1. Kinh phí quản lý, bảo trì và bảo vệ tài sản kết cầu hạ tầng đường sắt,
+20|40.3|công trình hạ tầng kỹ thuật đấu nối với công trình đường sắt, lập hồ sơ quản lý
+20|56.2|đất, cắm mốc, khôi phục mốc giới đất dành cho đường sắt do Nhà nước đầu tư
+20|73.4|được bảo đảm từ nguồn ngân sách nhà nước và các nguôn vốn hợp pháp khác.
+20|95.8|2. Cơ quan thực hiện chức năng của đại diện chủ sở hữu tài sản quy định
+20|109.1|tại điểm a khoản 2 Điều 40 của Luật này tổ chức quản lý nguồn kinh phí được bố
+20|125.3|trí cho công tác quản lý, bảo trì, bảo vệ tài sản kết cấu hạ tầng đường sắt quốc gia
+20|141.1|do Nhà nước đầu tư, công trình hạ tầng kỹ thuật đấu nối với công trình đường sắt
+20|157.7|quốc gia và các hạng mục công trình đường sắt quốc gia do Nhà nước đầu tư sử
+20|179.3|dụng chung với đường bộ do mình quản lý.
+20|195.5|3. Ủy ban nhân dân cấp tỉnh bề trí và quản lý, sử dụng nguôn kinh phí được
+20|210.6|bố trí cho công tác quần lý, bảo trì, bảo vệ tài sản kết cấu hạ tầng đường sắt địa
+20|227.5|phương do mình đầu tư hoặc tài sản kết cầu hạ tầng đường sắt được giao quản lý,
+20|243.7|công trình hạ tầng kỹ thuật đấu nối với công trình đường sắt địa phương do mình
+20|259.2|đầu tư và các hạng mục công trình đường sắt địa phương do mình đầu tư sử dụng
+20|282.2|chung với đường bộ.
+20|297.0|4. Doanh nghiệp có trách nhiệm bảo đảm kinh phí để quản lý, bảo trì, bảo
+20|312.1|vệ tài sản kết cầu hạ tầng đường sắt do mình đầu tư, công trình hạ tầng kỹ thuật
+20|328.0|đấu nối với công trình đường sắt và các hạng mục công trình đường sắt sử dụng
+20|349.2|chung với đường bộ khi được giao quản lý.
+20|367.2|Điều 44. Báo vệ kết cấu hạ tầng đường sắt
+20|386.3|1. Bảo vệ kết cầu hạ tầng đường sắt bao gồm: các hoạt động nhằm bảo đảm
+20|404.6|an toàn cho công trình đường sắt; phòng ngừa, ngăn chặn và xử lý hành vi xâm
+20|420.5|phạm, phá hoại công trình đường sắt; lắn, chiếm phạm vi bảo vệ công trình đường
+20|434.9|sắt, hành lang an toàn giao thông đường sắt.
+20|455.0|2. Tuyến đường sắt có tốc độ thiết kế trên 120 km/h, đường sắt đô thị phải
+20|473.4|xây dựng hàng rào bảo vệ, tránh mọi hành vi xâm nhập trái phép, trừ trường hợp
+20|486.4|đường sắt đã được cách ly riêng biệt đi trên cao hoặc trong hằm.
+20|510.5|3. Xây dựng công trình trong phạm vi bảo vệ công trình, hành lang an toàn
+20|528.1|giao thông đường sắt:
+20|546.8|a) Các công trình được phép xây dựng trong phạm vi bảo vệ công trình,
+20|560.2|hành lang an toàn giao thông đường sắt gồm: công trình thiết yếu phục vụ quốc
+20|577.1|phòng, an ninh, phòng, chống thiên tai, kinh tế - xã hội không thể bế trí ngoài
+20|592.9|phạm vi đất dành cho đường sắt; công trình dùng cho mục đích tuyên truyền theo
+20|614.5|yêu cầu của cơ quan nhà nước.
+20|630.0|Khi có yêu cầu của cơ quan có thâm quyền, chủ đầu tư công trình phải tự
+20|647.6|bế trí kinh phí và thực hiện tháo dỡ, di chuyển công trình xây dựng trong phạm vi
+20|661.0|bảo vệ công trình, hành lang an toàn giao thông đường sắt mà không được bồi
+20|683.6|thường công trình đã xây dựng;
+20|700.2|b) Được phép xây dựng đường gom trong phạm vi bảo vệ công trình, hành
+20|713.5|lang an toàn giao thông đường sắt của đường sắt quốc gia hiện có, đường sắt
+20|730.4|chuyên dùng trong trường hợp không thể bố trí ngoài phạm vi đất dành cho đường
+20|746.3|sắt, đồng thời phải xây dựng hàng rào ngăn cách giữa đường sắt với đường gom;
+21|41.8|c) Việc xây dựng công trình trong phạm vi bảo vệ công trình, hành lang an
+21|58.0|toàn giao thông đường sắt phải bảo đảm không làm ảnh hưởng đên an toàn công
+21|77.0|trình đường sắt, an toàn giao thông đường sắt.
+21|92.2|4. Xây dựng công trình, khai thác tài nguyên và tiến hành hoạt động khác
+21|112.7|ở vùng phụ cận phạm vi đât dành cho đường sắt:
+21|127.8|a) Việc xây dựng công trình, khai thác tài nguyên và tiến hành hoạt động
+21|145.4|khác ở vùng phụ cận phạm vi đât dành cho đường sắt không được làm ảnh hưởng
+21|163.1|đến an toàn của công trình đường sắt và an toàn giao thông đường sắt;
+21|179.3|b) Trường hợp xây dựng công trình, khai thác tài nguyên và tiến hành hoạt
+21|197.6|động khác ở vùng phụ cận phạm vi đất dành cho đường sắt nhưng có khả năng
+21|213.5|ảnh hưởng đến an toàn của công trình đường sắt hoặc an toàn giao thông đường
+21|229.3|sắt thì chủ đầu tư công trình, tô chức, cá nhân khai thác tải nguyên và tiên hành
+21|245.5|hoạt động khác phải có biện pháp bảo đảm an toàn cho công trình đường sắt và
+21|267.5|an toàn giao thông đường sắt;
+21|279.4|c) Chủ đầu tư công trình, tổ chức, cá nhân khai thác tài nguyên và tiền hành
+21|297.7|hoạt động khác phải bồi thường thiệt hại do lỗi của mình gây ra cho công trình
+21|314.6|đường sắt và an toàn giao thông đường sắt theo quy định của pháp luật.
+21|331.9|5. Trường hợp cần sử dụng đất đành cho đường sắt để xây dựng công trình
+21|349.6|thiết yếu phục vụ quốc phòng, an ninh, kinh tế - xã hội, công trình hạ tâng kỹ thuật
+21|365.8|sử dụng chung với đường sắt thì phải có biện pháp bảo đảm an toàn cho công trình
+21|382.0|đường sắt, an toàn giao thông đường sắt và phải được cấp giây phép xây dựng
+21|397.8|công trình thiệt yêu trong phạm vị đất dành cho đường sắt theo quy định của Bộ
+21|420.8|trưởng Bộ Xây dựng.
+21|432.4|6. Chính phủ quy định chỉ tiết các khoản 1, 2, 3 và 4 Điều này.
+21|451.1|Điều 45. Phòng, chống, khắc phục hậu quả thiên tai, sự cố đối với kết cấu
+21|475.6|hạ tầng đường sắt
+21|488.5|Ộ 1. Dự án đầu tư xây dựng công trình đường sắt phải được thiết kế, xây dựng
+21|506.2|bền vững, thích ứng với biên đôi khí hậu, tuân thủ các tiêu chuẩn, quy chuẩn kỹ
+21|522.4|thuật, bảo đảm yêu câu về phòng, chỗng thiên tai theo quy định của pháp luật.
+21|538.9|2. Trách nhiệm thực hiện phòng, chồng, khắc phục hậu quả thiên tai, sự cố
+21|562.0|đối với các tuyến đường sắt đang khai thác:
+21|575.6|a) Bộ Xây dựng, Ủy ban nhân dân cấp tỉnh, chủ sở hữu tài sản tổ chức thực
+21|592.6|hiện công tác phòng, chỗng, khăc phục hậu quả thiên tai, sự cô đôi với đường sắt
+21|610.2|thuộc phạm vi quản lý theo quy định của Luật này, pháp luật về phòng, chông
+21|631.1|thiên tai và pháp luật khác có liên quan;
+21|645.1|b} Tổ chức được giao quản lý, cho thuê hoặc chuyển nhượng có thời hạn
+21|662.8|quyền khai thác tài sản kết câu hạ tâng đường sắt do Nhà nước đầu tư có trách
+21|679.0|nhiệm thực hiện phòng, chông, khắc phục hậu quả thiên tai, sự cô theo quy định
+21|695.2|của pháp luật; sửa chữa, khắc phục ngay hư hỏng công trình đường sắt đôi với các
+21|711.7|trường hợp không bảo đảm an toàn cho người, phương tiện tham gia giao thông
+21|727.2|trên các đoạn, tuyên đường sắt; tô chức kiêm tra các công trình, vị trí xung yêu có
+21|745.2|nguy cơ mất an toàn công trình đường sắt, công trình liên kê;
+22|37.1|c) Tổ chức, cá nhân tham gia thực hiện phòng, chống, khắc phục hậu quả
+22|56.5|thiên tai, sự cố đối với kêt câu hạ tâng đường sắt theo sự phân công, phân cấp,
+22|72.4|phối hợp chặt chế giữa các lực lượng và phù hợp với các cấp độ rủi ro thiên tai
+22|91.1|theo quy định của pháp luật về phòng, chông thiên tai.
+22|109.4|3. Bộ trướng Bộ Xây dựng quy định chỉ tiết Điều này.
+22|130.7|Điều 46. Kinh doanh kết cầu hạ tầng đường sắt
+22|149.4|1. Kinh doanh kết cầu hạ tầng đường sắt là ngành, nghề kinh doanh có điều kiện.
+22|170.6|2. Giá dịch vụ điều hành giao thông vận tải đường sắt là khoản tiền phải trả
+22|189.7|khi sử dụng dịch vụ điều hành giao thông vận tải đường sắt đề chạy tàu trong ga,
+22|209.9|trên tuyến hoặc khu đoạn đường sắt.
+22|223.9|3,Phụ thu ngoài giá dịch vụ điều hành giao thông vận tải đường sắt là khoản
+22|242.3|tiền phải trả thêm cho doanh nghiệp cung cấp dịch vụ điêu hành giao thông vận
+22|265.7|tải đường sắt.
+22|276.5|4. Doanh nghiệp kinh doanh vận tải đường sắt trả phí sử dụng kết cầu hạ
+22|295.2|tầng đường sắt cho Nhà TIƯỚC khi sử dụng tài sản kết câu hạ tâng đường sắt quôc
+22|311.0|gia do Nhà nước đầu tư để kinh doanh vận tải đường sắt theo quy định của pháp
+22|333.7|luật về phí, lệ phí.
+22|347.4|‹ 5. Tổ chức, cá nhân được giao, cho thuê hoặc chuyển nhượng có thời hạn
+22|363.2|quyên khai thác tài sản trả một khoản tiên là giá sử dụng kết câu hạ tâng đường
+22|380.2|sắt cho Nhà nước khi sử dụng tài sản kêt câu hạ tâng đường sắt quốc gia do Nhà
+22|399.6|nước đầu tư theo quy định của pháp luật về giá.
+22|420.5|6. Thẩm quyền định giá được quy định như sau:
+22|438.5|a) Bộ Xây dựng định giá tối đa dịch vụ điều hành giao thông vận tải đường
+22|454.7|sắt trên kết câu hạ tâng đường sắt quốc gia do Nhà nước đầu tư theo quy định của
+22|476.6|pháp luật về giá;
+22|490.0|b) Ủy ban nhân dân cấp tỉnh định giá tối đa dịch vụ điều hành giao thông
+22|507.6|vận tải đường sắt trên kết câu hạ tầng đường sắt địa phương do mình đâu tư hoặc
+22|526.0|được giao quản lý theo quy định của pháp luật về giá;
+22|544.0|c) Tổ chức, cá nhân quyết định giá dịch vụ điều hành giao thông vận tải
+22|563.0|đường sắt trên kết cầu hạ tâng đường sắt do mình đâu tư.
+22|578.5|7. Bộ trưởng Bộ Xây dựng quy định giá, phụ thu ngoài giá dịch vụ điều
+22|602.3|hành giao thông vận tải đường sắt.
+22|615.2|8. Chính phủ quy định điều kiện kinh doanh kết cấu hạ tầng đường sắt;
+22|635.4|quyền, nghĩa vụ của doanh nghiệp kinh doanh kết câu hạ tâng đường sắt.
+22|674.3|Mục 2 -
+22|686.9|VẬN TẢI ĐƯỜNG SÁT
+22|705.2|Điều 47. Phương tiện giao thông đường sắt
+22|726.1|1. Phương tiện giao thông đường sắt khi tham gia giao thông phải bảo đảm
+22|742.3|tiêu chuẩn, quy chuẩn kỹ thuật, còn niên hạn sử dụng và có đăng ký, đăng kiêm
+22|763.6|phương tiện giao thông đường sắt.
+23|41.4|2. Chủ sở hữu phương tiện giao thông đường sắt, doanh nghiệp kinh doanh
+23|58.0|vận tải đường sắt chịu trách nhiệm bảo đảm an toàn của phương tiện trong quá
+23|79.6|trình khai thác, sử dụng.
+23|92.5|3. Thẩm quyền cấp giấy chứng nhận đăng ký phương tiện giao thông đường sắt:
+23|116.3|a) Bộ trưởng Bộ Xây dựng cấp giấy chứng nhận đăng ký phương tiện giao
+23|135.7|thông đường sắt trên đường sắt quôc gia;
+23|153.0|b) Chủ tịch Ủy ban nhân dân cấp tỉnh cấp giấy chứng nhận đăng ký phương
+23|169.9|tiện giao thông đường sắt trên đường sắt địa phương, đường sắt chuyên dùng.
+23|189.7|4. Bộ trưởng Bộ Xây dựng quy định chỉ tiết Điều này.
+23|212.8|Điều 48. Nhân viên đường sắt
+23|232.6|1. Nhân viên đường sắt là người điều khiển phương tiện giao thông đường
+23|251.3|sắt, người trực tiếp tham gia hoạt động chạy tàu. :
+23|267.1|2. Người điều khiển phương tiện giao thông đường sắt phải có giấy phép
+23|285.1|lái tàu theo quy định của Bộ trưởng Bộ Xây dựng và đủ sức khỏe theo quy định
+23|305.3|của Bộ trưởng Bộ Y tế. : '
+23|320.0|3. Bộ trưởng Bộ Xây dựng cấp giấy:phép lái tàu trên đường sắt quốc gia.
+23|340.6|4. Chủ tịch Ủy ban nhân dân cấp tỉnh cấp giấy phép lái tàu trên đường sắt
+23|364.0|địa phương, đường sắt chuyên dùng.
+23|379.1|5. Bộ trưởng Bộ Xây dựng quy định chỉ tiết khoản 1 Điều này.
+23|402.1|Điều 49. Kinh doanh vận tải đường sắt
+23|420.8|1, Kinh doanh vận tải đường sắt là ngành, nghề kinh đoanh có điều kiện,
+23|440.3|gồm kinh doanh vận tải hành khách, hành lý và hàng hóa trên đường sắt.
+23|459.0|2. Giá vận tải hành khách nội địa trên đường sắt quốc gia do doanh nghiệp
+23|475.9|kinh doanh vận tải đường sắt quyết định trên cơ sở mức giá tôi đa do Nhà nước
+23|492.1|định giá. Giá vận tải hành khách trên đường sắt địa phương do Ủy ban nhân dân
+23|513.4|cấp tỉnh định giá cụ thể.
+23|528.8|3. Phụ thu ngoài giá vận tải hành khách, hành lý, hàng hoá nội địa trên
+23|545.0|đường sắt quôc gia là khoản tiên phải trả thêm cho doanh nghiệp kinh doanh vận
+23|561.2|tải đường sắt; phụ thu ngoài giá do doanh nghiệp kinh doanh vận tải đường sắt
+23|581.4|quyết định và chịu trách nhiệm. :
+23|594.7|4. Doanh nghiệp kinh doanh vận tải hành khách phải mua bảo hiểm cho
+23|620.3|hành khách.
+23|635.4|5. Bộ trưởng Bộ Xây dựng quy định về vận tải hành khách, hành lý và hàng
+23|652.0|hóa trên đường sắt quốc gia và đường sắt chuyên dùng có nôi ray với đường sắt
+23|674.3|quốc gia.
+23|685.4|6. Ủy ban nhân dân cấp tỉnh quy định về vận tải đường sắt trên đường sắt
+23|707.4|địa phương do mình đâu tư hoặc được giao quản lý.
+23|723.6|7. Chính phủ quy định điều kiện kinh doanh vận tải đường sắt; quyền, nghĩa
+23|742.3|vụ của doanh nghiệp kinh doanh vận tải đường sắt, hành khách, người thuê vận
+23|758.5|tải; việc miễn, giảm giá vận tải hành khách cho đối tượng chính sách xã hội.
+24|34.9|Điều 50. Vận tải phục vụ nhiệm vụ đặc biệt, an sinh xã hội và vận tải hàng
+24|63.0|hoá nguy hiểm
+24|79.6|1, Vận tải phục vụ nhiệm vụ đặc biệt là vận tải người, hàng hoá và trang
+24|95.0|thiệt bị đê phòng, chông, khắc phục hậu quả thiên tai, tai nạn, dịch bệnh, thực hiện
+24|113.8|nhiệm vụ khẩn cấp về quốc phòng, an ninh.
+24|129.2|2. Vận tải phục vụ nhiệm vụ an sinh xã hội là vận tải hành khách trên tuyến,
+24|148.0|đoạn tuyên, khu đoạn đường sắt nhăm phục vụ cộng đông dân cư của một khu
+24|163.8|vực lãnh thô mà Nhà nước cân duy trì để bảo đảm lợi ích chung và việc vận tải
+24|183.2|này không có khả năng bù đắp chỉ phí.
+24|198.4|3. Vận tải hàng hóa nguy hiểm là vận tải hàng hóa có chứa các chất hoặc
+24|216.7|vật phẩm nguy hiểm khi vận chuyên trên đường sắt có khả năng gây nguy hại tới
+24|233.3|tính mạng, sức khỏe con người, môi trường, an toàn và an ninh quôc gia.
+24|252.7|n4. Doanh nghiệp kinh doanh vận tải đường sắt, doanh nghiệp kinh doanh
+24|270.0|kết câu hạ tâng đường sắt có trách nhiệm thực hiện vận tải phục vụ nhiệm vụ đặc
+24|286.2|biệt, an sinh xã hội theo yêu câu của cơ quan nhà nước có thâm quyên và được hỗ
+24|307.1|trợ theo quy định.
+24|320.8|5. Nhà nước hễ trợ cho doanh nghiệp kinh doanh đường sắt trong trường
+24|339.1|hợp vận tải phục vụ nhiệm vụ đặc biệt, an sinh xã hội theo nguyên tắc bảo đảm
+24|358.6|đủ chỉ phí hợp lý của doanh nghiệp.
+24|376.2|6. Chính phủ quy định chỉ tiết Điều này.
+24|416.2|Mục3 . -
+24|426.2|BẢO ĐÁM TRẬT TỰ, AN TOÀN GIAO THÔNG ĐƯỜNG SÁT
+24|445.3|Điều 51. Hoạt động bảo đảm trật tự, an toàn giao thông đường sắt
+24|466.6|1. Hoạt động bảo đảm trật tự, an toàn giao thông đường sắt bao gồm:
+24|488.2|a) Bảo đảm an toàn về người, phương tiện, tài sản của tổ chức, cá nhân khi
+24|509.8|tham gia giao thông vận tải đường sắt; ˆ
+24|526.3|b) Bảo đảm điều hành tập trung, thống nhất hoạt động giao thông vận tải
+24|548.6|trên đường sắt;
+24|563.0|c) Phòng ngừa, ngăn chặn, đấu tranh chống hành vi phá hoại công trình
+24|579.6|đường sắt và các hành vi vi phạm hành lang an toàn giao thông đường sắt, phạm
+24|600.1|vi bảo vệ công trình đường sất;
+24|614.5|d) Các biện pháp phòng ngừa tai nạn giao thông đường sắt.
+24|635.8|2. Hành vì vi phạm trật tự, an toàn giao thông đường sắt phải được phát
+24|655.2|hiện, ngăn chặn kịp thời, xử lý theo quy định pháp luật.
+24|674.3|3. Các chủ thể có trách nhiệm trong việc bảo đảm trật tự, an toàn giao thông
+24|696.2|đường sắt:
+24|707.0|a) Tổ chức, cá nhân tham gia hoạt động giao thông vận tải đường sắt;
+24|729.7|b) Lực lượng Công an, chính quyền địa phương các cấp có đường sắt đi qua;
+24|754.2|c) Các Bộ, cơ quan ngang Bộ, cơ quan, tô chức có liên quan.
+25|43.2|Điều 52. Quần lý an toàn đường sắt
+25|61.9|1. Biểu đồ chạy tàu là cơ sở để tổ chức chạy tàu, được xây dựng hằng năm
+25|80.3|bảo đảm nhu cầu đi lại của người dân, nhu câu vận tải hàng hóa và được điêu
+25|96.1|chỉnh khi cân thiết cho từng tuyên, toàn mạng lưới đường sắt. Việc thực hiện biểu
+25|116.3|đồ chạy tàu phải bảo đảm nguyên tắc:
+25|131.0|a) Tập trung, thống nhất, tuân thủ biểu đỗ chạy tàu đã công bố;
+25|154.1|b) An toàn, thông suốt theo đúng biểu đỗ chạy tàu;
+25|173.2|c) Bình đẳng giữa các doanh nghiệp kinh doanh vận tải đường sắt.
+25|194.0|2. Việc lập, phân bể và công bố biểu đồ chạy tàu phải chịu sự kiểm tra,
+25|214.2|giám sát của cơ quan quản lý nhà nước chuyên ngành đường sắt.
+25|230.4|3. Điều hành giao thông vận tải đường sắt là quá trình quản lý, điều phối,
+25|249.5|giám sát các hoạt động liên quan đến vận chuyền hành khách và hàng hóa nhằm
+25|265.3|bảo đảm vận tải đường sắt an toàn, hiệu quả, thông suốt và bình đăng giữa các
+25|285.1|doanh nghiệp kinh doanh vận tải đường sắt.
+25|302.0|4. Công lệnh tải trọng là quy định về tải trọng tối đa cho phép trên một trục
+25|318.6|và tải trọng rải đều tối đa cho phép theo chiêu dài của phương tiện giao thông
+25|341.6|đường sắt.
+25|355.3|5. Công lệnh tốc độ là quy định về tốc độ tối đa cho phép phương tiện giao
+25|375.5|thông đường sắt khi di chuyên trên đường sắt.
+25|393.5|6. Quản lý an toàn hệ thống đường sắt:
+25|412.9|a) Đường sắt tốc độ cao, đường sắt cấp I, đường sắt đô thị xây dựng mới
+25|430.2|hoặc nâng cập trước khi đưa vào khai thác phải được đánh giá, chứng nhận an
+25|444.6|toàn hệ thông. Chủ đầu tư dự án phải lựa chọn đơn vị tư vẫn độc lập với các đơn
+25|462.2|vị tư vẫn dự án, nhà thâu thi công xây dựng, cung cấp thiệt bị của dự án đề tô chức
+25|482.4|đánh giá, chứng nhận an toàn hệ thông;
+25|499.7|b) Đường sắt tốc độ cao thuộc đối tượng được bảo vệ như công trình quan
+25|515.5|trọng liên quan đến an ninh quốc gia, phải có quy trình vận hành, bảo trì hệ thông
+25|531.0|quản lý an toàn nghiêm ngặt do cơ quan quản lý, vận hành xây dựng, trình Bộ
+25|552.2|Xây dựng quyết định; .
+25|565.6|c) Tổ chức, doanh nghiệp quản lý, vận hành, khai thác đường sắt phải xây
+25|584.6|dựng, công bố công khai và duy trì hệ thông quản lý an toàn vận hành.
+25|604.4|7. Bộ trưởng Bộ Xây dựng quy định chỉ tiết Điều này.
+25|626.0|Điều 53. Trách nhiệm của tổ chức, cá nhân khi xảy ra tai nạn giao thông
+25|649.1|đường sắt l
+25|662.8|1. Khi xảy ra tai nạn giao thông đường sắt, tổ chức, cá nhân có liên quan
+25|683.6|phải thực hiện các công việc sau đây:
+25|698.8|a) Nhân viên đường sắt trên tàu thực hiện đừng tàu khẩn cấp và tổ chức cứu
+25|715.7|người bị nạn, bảo vệ tài sản của Nhà nước và của người bị nạn, đông thời phải
+25|733.7|báo ngay cho tổ chức điều hành giao thông vận tải đường sắt hoặc ga đường sắt
+25|755.6|gân nhât;
+26|18.7|26.
+26|35.6|b) Tế chức điều hành giao thông vận tải đường sắt hoặc ga đường sắt khi
+26|59.8|nhận được tin báo phải có trách nhiệm báo ngay cho cơ quan Công an và Ủy ban
+26|76.3|nhân dân nơi gần nhất để xử lý, giải quyệt tai nạn giao thông đường sắt;
+26|92.9|‹ c) Cơ quan Công an và Ủy ban nhân dân nơi gần nhất khi nhận được tin báo
+26|111.6|về tai nạn giao thông đường sắt có trách nhiệm đên ngay hiện trường đề giải quyết.
+26|130.7|2. Khi xảy ra tai nạn giao thông đường sắt mà phương tiện giao thông đường
+26|147.6|sắt, công trình đường sắt không bị hư hỏng thì được phép tiệp tục cho tàu chạy
+26|163.4|sau khi đã lập biên bản báo cáo vệ vụ tai nạn và cử nhân viên đường sắt khác thay
+26|179.6|mình ở lại làm việc với cơ quan nhà nước có thâm quyền.
+26|199.1|3. Người điều khiển phương tiện giao thông khác khi đi qua nơi xảy ra tai
+26|216.0|nạn giao thông đường sắt có trách nhiệm chở người bị nạn đi câp cứu, trừ trường
+26|235.4|hợp đang làm nhiệm vụ khẩn câp.
+26|249.5|4. Ủy ban nhân dân các cấp nơi xảy ra tai nạn giao thông đường sắt có trách
+26|267.8|nhiệm phối hợp với cơ quan Công an, doanh nghiệp kinh doanh đường sắt tô chức
+26|283.7|cứu giúp người bị nạn, bảo vệ tài sản của tổ chức, cá nhân. Trường hợp có người
+26|299.9|chêt không rõ tung tích, không có thân nhân hoặc thân nhân không có khả năng
+26|315.4|chôn cất thì Uy ban nhân dân cấp xã nơi xảy ra tai nạn có trách nhiệm tô chức
+26|337.3|chôn cất.
+26|351.7|5. Mọi tổ chức, cá nhân không được gây trở ngại cho việc khôi phục đường
+26|367.9|sắt và hoạt động giao thông vận tải đường sắt sau khi xảy ra tai nạn giao thông
+26|389.9|đường sắt.
+26|402.5|6. Bộ trưởng Bộ Xây dựng quy định chỉ tiết Điều này.
+26|421.6|Điều 54. Xử lý khi phát hiện sự cố, vi phạm trên đường sắt
+26|441.4|1. Người phát hiện hành vi, sự cô có khả năng gây cản trở, gây mất an toàn
+26|458.3|giao thông vận tải đường sắt có trách nhiệm kịp thời báo cho ga đường sắt, đơn Nội
+26|476.3|đường sắt, chính quyên địa phương hoặc cơ quan Công an nơi gân nhật biệt đề có
+26|491.8|biện pháp xử lý; trường hợp khân câp, phải thực hiện ngay các biện pháp báo hiệu
+26|513.7|đừng tàu.
+26|527.0|2. Tổ chức, cá nhân nhận được tin báo hoặc tín hiệu dừng tàu phải có ngay
+26|543.6|biện pháp xử lý bảo đảm an toàn giao thông vận tải đường sắt và thông báo cho
+26|559.4|đơn vị trực tiếp quản lý kết câu hạ tâng đường sắt biết đê chủ động phôi hợp với
+26|576.0|các đơn vị có liên quan nhanh chóng thực hiện các biện pháp khắc phục.
+26|592.6|3. Tổ chức, cá nhân có hành vi gây sự cố cản trở, mất an toàn giao thông
+26|611.3|vận tải đường sắt phải bị xử lý; nêu gây thiệt hại thì phải bôi thường theo quy định
+26|632.9|của pháp luật.
+26|644.8|Điều 55. Trách nhiệm báo vệ trật tự, an toàn trong hoạt động đường sắt
+26|665.6|1. Doanh nghiệp kinh doanh đường sắt có trách nhiệm tô chức bảo vệ trật
+26|683.6|tự, an toàn trong hoạt động đường sắt; chủ trì, phối hợp với các cơ quan, tô chức
+26|699.5|thực hiện các hoạt động bảo đảm trật tự, an toàn giao thông đường sắt theo quy
+26|718.2|định tại khoản 1 Điều 51 của Luật này.
+26|737.6|2. Lực lượng Công an có trách nhiệm:
+26|754.9|a) Kiểm tra, kiểm soát người, hàng hóa và phương tiện tham gia giao thông
+27|44.3|đường sắt theo quy định của pháp luật;
+27|59.0|b) Điều tra xác minh, giải quyết tai nạn giao thông đường sắt và xử lý hành
+27|80.6|vi vi phạm pháp luật về giao thông đường sắt;
+27|95.4|c) Chủ trì, phối hợp với cơ quan, tổ chức, cá nhân có liên quan để tổ chức
+27|116.6|bảo đảm an ninh, trật tự, an toàn trong hoạt động đường sẵt;
+27|135.7|d) Bộ Công an tổ chức huấn luyện nghiệp vụ bảo vệ trật tự, an toàn trong
+27|153.4|hoạt động đường sắt cho doanh nghiệp kinh doanh đường sắt;
+27|169.6|đ) Bộ trưởng Bộ Công an quy định trỉnh tự, nội dung kiểm tra, kiểm soát
+27|189.7|xử lý vi phạm và điều tra xác minh tai nạn giao thông đường sắt.
+27|208.4|3. Ủy ban nhân dân các cấp nơi có đường sắt đi qua có trách nhiệm:
+27|230.0|a) Khi giao đất, cho thuê đất dọc ngoài hành lang an toàn giao thông đường
+27|245.9|sắt phải bố trí đất đề xây dựng đường gom, cầu vượt, hầm chui, hàng rào đê bảo
+27|266.8|đảm an toàn giao thông đường sắt;
+27|281.9|b) Thực hiện các biện pháp bảo vệ, chống lắn chiếm hành lang an toàn giao
+27|300.6|thông đường sắt và bảo đảm trật tự, an toàn giao thông đường sắt;
+27|317.9|c) Quản lý, tăng cường các điều kiện an toàn giao thông tại lối đi tự mở;
+27|335.9|giảm, xóa bỏ các lôi đi tự mở hiện có theo lộ trình do Chính phủ quy định; chịu
+27|355.3|trách nhiệm trong việc phát sinh lôi đi tự mở;
+27|373.0|đ) Bảo đảm kinh phí để thực hiện công tác bảo đảm an toàn giao thông
+27|392.8|trong phạm vi trách nhiệm của địa phương; ï
+27|406.8|đ) Tham gia giải quyết tai nạn giao thông đường sắt theo quy định tại Điều
+27|428.8|53 của Luật này; :
+27|443.5|e) Người đứng đầu địa phương có đường sắt phải chịu trách nhiệm khi để
+27|462.6|xảy ra tai nạn giao thông đường sắt trên địa bàn mình quản lý theo quy định của
+27|486.0|pháp luật.
+27|519.1|Chương IV
+27|534.2|ĐIẾU KHOAN THỊ HÀNH
+27|552.2|Điều 56. Sửa đối, bổ sung, bãi bỏ một số điều, phụ lục của các luật có
+27|576.0|liên quan
+27|586.1|1. Sửa đổi, bỗ sung, bãi bỏ một số điều, khoản, điểm của Luật Xây dựng số
+27|605.5|30/2014/QHI 3 đã được sửa đối, bồ sung một sô điêu theo Luật số 03/2016/QH14,
+27|621.4|Luật số 35/2018/QH14, Luật sô 40/2019/QH14, Luật số 62/2020/QH14, Luật số
+27|637.9|45/2024/QH15, Luật sô 47/2024/QH15, Luật "số 55/2024/QH15, Luật sô
+27|654.8|61/2024/QH15, Luật số 84/2025/QH15 và Luật sô 93/2025/QHI5 như sau:
+27|674.6|a) Bồ sung điểm d vào sau điểm c khoản 1 Điều 78 như sau:
+27|693.7|“đ) Đối với dự án đường sắt được lập thiết kế kỹ thuật tổng thể (FEED)
+27|712.4|thay thê cho thiết kê cơ sở trong Báo cáo nghiên cứu khả thi; việc lựa chọn nhà
+27|729.0|thầu xây lắp, nhà thâu thực hiện hợp đông EPC, EC, EP, chìa khóa trao tay được
+27|744.8|thực hiện trên cơ sở dự án đầu tư được phê duyệt; chủ đầu tư được quyết định việc
+27|763.6|phê duyệt đối với các bước thiệt kê sau thiết kề FEED.”;
+28|41.4|b) Sửa đổi, bổ sung điểm b khoản 2 Điều 78 như sau:
+28|60.8|“b) Thiết kế bai bước bao gồm thiết kế cơ sở và thiết kế bản vẽ thi công;
+28|78.8|thiệt kê FEED và thiệt kê bản vẽ thi công đối với trường hợp quy định tại điềm d
+28|99.7|khoản 1 Điều này;”;
+28|115.2|c) Sửa đối, bổ sung điểm h khoản 2 Điều 89 như sau:
+28|136.8|"h) Công trình thuộc dự án đầu tư xây dựng đã được cơ quan chuyên môn
+28|152.6|về xây dựng thâm định Báo cáo nghiên cứu khả thi đầu tư xây dựng tại khu vực
+28|168.8|có quy hoạch chỉ tiết tỷ lệ 1/500 hoặc thiết kê đô thị đã được cơ quan có thâm
+28|189.7|quyên phê duyệt;”;
+28|205.9|đ) Sửa đổi, bỗ sung khoản l Điều 159 như sau:
+28|223.9|“1, Tổ chức tham gia hoạt động xây dựng tự công khai thông tin về năng
+28|246.6|lực hoạt động xây dựng.”;
+28|263.5|đ) Sửa đổi, bổ sung khoản 3 Điều 159 như sau:
+28|281.5|“3, Sở Xây dựng có trách nhiệm kiểm tra, xử lý vi phạm trong việc chấp
+28|300.2|hành các quy định về điêu kiện năng lực hoạt động của chủ đầu tư, tô chức, cả
+28|317.2|nhân tham gia hoạt động xây dựng trên địa bàn do mình quán lý.”;
+28|336.6|e) Bồ sung khoản 3a vào sau khoản 3 Điều 166 như sau:
+28|357.1|“3a, Công trình xây dựng đã được cấp giấy phép xây dựng trước ngày 01
+28|374.4|tháng 7 năm 2025 nhưng thuộc đôi tượng được miễn giây phép xây dựng theo quy
+28|391.0|định của Luật này thì không phải điêu chỉnh giây phép xây dựng.”;
+28|410.4|ø) Bãi bỏ khoản 4 Điều 148 và khoản 2 Điều 159.
+28|430.2|2. Sửa đổi, bổ sung tiểu mục 3 mục V phần A Phụ lục số 01 của Luật Phí
+28|448.2|và lệ phí số 97/2015/QH13 đã được sửa đối, bô sung một số điêu theo Luật số
+28|464.0|09/2017/QH14, Luật sô 23/2018/QH14, Luật sô 72/2020/QH14, Luật sô
+28|479.9|16/2023/QH15, Luật số 20/2023/QHI5, Luật số 24/2023/QH15, Luật sô
+28|496.1|33/2024/QH15, Luật sô 35/2024/QH15, Luật sô 47/2024/QH15, Luật sô
+28|511.9|60/2024/QH15, Luật số 74/2025/QH15, Luật sô 89/2025/QH15 và Luật sô
+28|532.4|94/2025/QHI5 như sau: :
+28|553.7|3 Phí thuộc lĩnh vực đường sắt
+28|578.5|Phí sử dụng kết cầu hạ tâng đường sắt quôc Bộ Tài chính
+28|589.7|34.1
+28|595.4|gia do Nhà nước đầu tư
+28|614.2|3.2 / Phí sát hạch lái tàu -_/ Bộ Tài chính
+28|634.0|3. Sửa đổi, bổ sung một số mục tại Phụ lục số 02 của Luật Giá số
+28|653.0|16/2023/QH1 5 đã được sửa đỗi, bô sung một số điêu theo Luật sô 44/2024/QHI5
+28|672.1|và Luật số 61/2024/QH15 như sau:
+28|689.0|a) Sửa đổi, bố sung mục 3 và bổ sung mục 3a vào sau mục 3 như sau:
+28|715.3|Dịch vụ điều hành giao thông vận tải đường
+28|731.5|3 lsặt trên kết cấu hạ tầng đường sắt do Nhà
+28|749.2|nước đầu tư, quản lý
+29|43.9|Dịch vụ điều hành giao thông vận tải đường :
+29|61.2|3.1 / sắt trên kết câu hạ tâng đường sắt quốc gia/Bộ Xây dựng định giá tôi đa
+29|81.7|do Nhà nước đâu tư, quản lý
+29|99.7|Dịch vụ điều hành giao thông vận tải đường / AC HAC SÁU .
+29|104.8|3.2 lsắt trên kết câu hạ tầng đường sắt địa Ủy ban nhân dân cập tỉnh định
+29|120.2|giá tối đa
+29|134.3|phương do mỉnh đâu tư
+29|152.3|m. vụ vận chuyên hành khách nội địa trên Bộ Xây dựng định giá tối đa
+29|172.4|ường sắt quốc 81a
+29|187.2|b) Sửa đổi, bỗ sung mục 17 và bổ sung mục 17a vào sau mục 17 như sau:
+29|214.2|Sản phẩm, dịch vụ công (dịch vụ sự nghiệp
+29|230.8|công và sản phâm, dịch vụ công ích) trong
+29|246.6|danh mục được cấp có thấm quyền ban/ bo Tài chính định giá tối đa
+29|263.2|hành (không bao gồm dịch vụ sự nghiệp Cá ả chức ẻ
+29|271.4|công quản lý, bảo trì kết câu hạ tầng đường r ~4c định gi tô " vuc g trung
+29|288.4|sắt), sử dụng ngân sách nhà nước và thuộc tương định giả cụ thể
+29|311.8|thẩm quyền đặt hàng của cơ quan, tô chức
+29|326.2|17
+29|331.6|ở trung ương
+29|346.0|Sản phẩm, dịch vụ công (dịch vụ sự nghiệp
+29|364.0|công và sản phâm, dịch vụ công ích) trong/„ „
+29|376.6|danh mục được cấp có thấm quyên ban/ Ủy ban nhân dân cập tỉnh định
+29|393.5|hành, sử dụng ngân sách nhà nước và thuộc / giá cụ thê
+29|412.2|thẩm quyền đặt hàng của cơ quan, tô chức
+29|431.3|ở địa phương
+29|446.4|Sản phẩm, dịch vụ sự nghiệp công quản lý,
+29|460.4|bảo trì kết cấu hạ tầng đường sắt sử dụng Ì„- 2 +; . ` Ạ
+29|469.4|ngân sách nhà nước và thuộc thẩm quyển Bộ Xây dựng định giá cụ thể
+29|477.0|17a
+29|498.2|đặt hàng của Bộ Xây dựng
+29|516.6|c) Sửa đổi, bể sung mục 36 như sau:
+29|540.4|Dịch vụ vận chuyển hành khách trên đường /Ủy ban nhân dân cấp tỉnh định
+29|557.6|36
+29|560.2|sắt địa phương giá cụ thê
+29|576.7|4. Sửa đổi, bổ sung một số khoản của Điều 209 của Luật Đất đai số
+29|595.8|31/2024/QHI 5 đã được sửa đôi, bỗ sung một sô điều theo Luật số 43/2024/QH15,
+29|611.6|Luật số 47/2024/QH15, Luật số 58/2024/QH15, Luật số 71/2025/QH15, Luật sô
+29|631.1|84/2025/QH15 và Luật số 93/2025/QH15 như sau:
+29|650.9|a) Sửa đôi, bổ sung điểm a khoản 1 như sau:
+29|667.4|“a) Đất xây dựng kết cấu hạ tầng đường sắt quốc gia, đường sắt địa phương, đất
+29|686.9|xây dựng trụ sở cơ quan nhà nước cho hoạt động thường xuyên trong ga đường sắt;”;
+29|711.0|b) Bồ sung khoản 5 vào sau khoản 4 như sau:
+29|726.5|“s, Chính phủ quy định việc quản lý, sử dụng đất dành cho đường sắt.”
+29|747.0|5. Sửa đổi, bổ sung khoản 2 Điều 34 của Luật Quy hoạch số 21/2017/QH12
+29|763.6|đã được sửa đôi, bỗ sung một sô điều theo Luật số 15/2023/QH15, Luật số
+30|38.9|16/2023/QH15, Luật số 28/2023/QH15, Luật số 31/2024/QH15, Luật số
+30|57.6|35/2024/QH15, Luật số 38/2024/QH15, Luật số 43/2024/QH15, Luật số
+30|78.5|57/2024/QH15 và Luật sô 94/2025/QH15 như sau:
+30|95.4|“2, Thủ tướng Chính phủ phê duyệt quy hoạch ngành quốc gia, quy hoạch
+30|114.1|vùng, quy hoạch tỉnh, trừ quy hoạch mạng lưới đường sắt đo Bộ trưởng Bộ Xây
+30|134.6|dựng phê duyệt.”.
+30|152.6|Điều 57. Điều khoản áp dụng
+30|170.3|1. Trường hợp có quy định khác nhau về cùng một vấn đề giữa Luật này
+30|188.6|với luật, nghị quyết khác của Quôc hội thì áp dụng quy định của Luật này, trừ
+30|204.5|trường hợp luật, nghị quyết của Quốc hội ban hành sau ngày Luật này có hiệu lực
+30|220.3|thi hành có quy định ưu đãi hoặc thuận lợi hơn thì được áp dụng theo quy định
+30|240.8|của luật, nghị quyết đó.
+30|255.2|2. Việc phát triển hệ thống mạng lưới đường sắt đô thị tại thành phó Hà Nội
+30|273.6|được áp dụng theo quy định của Luật này mà không phải thực hiện theo quy định tại
+30|289.8|khoản 2 và khoản 3 Điều 31, điểm a khoản 2 và khoản 3 Điêu 37 của Luật Thủ đô.
+30|309.6|3, Định kỳ 03 năm, Chính phủ báo cáo kết quả triên khai thực hiện các cơ
+30|327.2|chế, chính sách đầu tư xây dựng các dự án đường sắt được quy định tại Mục 2
+30|343.1|Chương II của Luật này. Quôc hội, Ủy ban Thường vụ Quốc hội thực hiện giám
+30|359.6|sát theo quy định. Hội đồng nhân dân cấp tỉnh thực hiện giám sát việc đầu tư các
+30|375.5|dự án đường sắt địa phương, dự án đường sắt địa phương theo mô hình TOD và
+30|395.3|dự án phát triển đô thị theo mô hình TOD.
+30|416.2|Điều 58. Hiệu lực thi hành
+30|433.8|1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026, trừ trường
+30|454.0|hợp quy định tại khoản 2 Điêu này.
+30|471.2|2. Khoản 1, điểm b khoản 3 Điều 56 và Mục 2, Mục 3 Chương II của Luật
+30|488.2|này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025.
+30|505.4|3. Luật Đường sắt số 06/2017/QH14 đã được sửa đổi, bổ sung một số điều
+30|524.2|theo Luật sô 35/2018/QH14, Luật sô 16/2023/QH15, Luật sô 3 1/2024/QHI15, Luật
+30|540.4|số 43/2024/QH15 và Luật sô 47/2024/QH15 hệt hiệu lực kế từ ngày Luật này có
+30|557.6|hiệu lực thi hành, trừ trường hợp quy định tại Điều 59 của Luật này.
+30|578.5|Điều 59. Quy định chuyên tiếp
+30|597.6|1. Dự án đường sắt đã được quyết định chủ trương đầu tư trước ngày Luật
+30|614.9|này có hiệu lực thi hành thì người quyết định dâu tư quyết định việc áp dụng các
+30|630.7|quy định theo quyết định chủ trương đâu tư đã được phê duyệt hoặc theo quy định
+30|650.5|của Luật này đối với các bước tiệp theo.
+30|667.1|2. Đối với các tuyến đường sắt đô thị triển khai xây dựng trước ngày Luật
+30|682.6|này có hiệu lực thì hành mà chủ đâu tư đã gửi hô sơ đề nghị thâm định an toàn hệ
+30|699.8|thông thì cơ quan có thâm quyên tiếp tục thực hiện thâm định và cập giây chứng
+30|717.1|nhận thâm định hồ sơ an toàn hệ thông đường sắt đô thị.
+30|734.4|3. Trường hợp Ủy ban nhân dân cấp tỉnh nơi có đường sắt địa phương,
+30|750.6|đường sắt chuyên dùng chưa đủ điều kiện thực hiện các nhiệm vụ theo quy định
+31|42.5|tại điểm b khoản 3 Điều 47, khoản 4 Điều 48 của Luật này thi Bộ trưởng Bộ Xây
+31|58.7|dựng tiếp tục thực hiện thẩm quyền cấp giấy chứng nhận đăng ký phương tiện
+31|73.1|giao thông đường sắt quy định tại điểm b khoản 3 Điều 47 và thầm quyển cấp
+31|90.4|giầy phép lái tàu trên đường sắt địa phương, đường sắt chuyên dùng quy định tại
+31|105.8|khoản 4 Điều 48 của Luật này. Trong thời hạn 24 tháng kế từ ngày Luật này có
+31|121.3|hiệu lực thi hành, Ủy ban nhân dân cấp tỉnh có trách nhiệm kiện toàn tô chức,
+31|140.4|nhân sự để thực hiện cấp giấy chứng nhận đăng ký phương tiện giao thông đường
+31|155.9|sắt và cấp giấy phép lái tàu trên đường sắt địa phương, đường sắt chuyên dùng
+31|176.0|theo quy định của LAlật này.
+31|215.3|Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa X,
+31|229.3|Kỳ họp thứ 9 thông qua ngày 27 tháng 6 năm 2025. 25 I2
+31|248.8|ñ CH QUÓC HỘI
+31|355.0|Trận Thanh Mẫn
+31|357.5|—

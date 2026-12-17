@@ -1,0 +1,1168 @@
+1|3.6|à Người ký: CÔNG 'THÔNG TIN ĐIỆN TỬ CHÍNH PHỦ
+1|7.6|( Ä) mai: thonctincninhphu/ochinhphu.vn
+1|17.3|cơ quan: VẤN PHÒNG CHÍNH PHÙ
+1|21.2|Thời gian ký: 03.02.2026 17:20:13 +07:00 “4
+1|59.0|CHÍNH PHỦ CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|76.7|Độc lập - Tự do - Hạnh phúc
+1|106.2|Số: 50/2026/NĐ-CP Hà Nội, ngày 31 tháng 01 năm 2026
+1|121.3|GỐNG THÔNG TIN ĐIỆN TỪ CHNHPHÙ
+1|142.6|Giờ....(................ xe,
+1|145.8|ĐẾN Ngày. .03/0212026 NGHỊ ĐỊNH
+1|171.4|Quy dính chỉ tiết một số điều của Nghị quyết số 254/2025/QH15
+1|186.1|ngày 11 tháng 12 năm 2025 của Quốc hội quy định một số cơ chế,
+1|203.4|chính sách tháo gỡ khó khăn, vướng mắc trong tô chức thi hành
+1|219.2|Luật Đất đai về tiền sử dụng đất, tiền thuê đất
+1|261.0|Căn cứ Luật Tổ chức Chính phủ số 63/2025/QH15;
+1|287.6|Căn cứ Luật TỔ chức chính quyền địa phương số 72/2025/QH15,
+1|313.9|Căn cứ Luật Đất đại số 3 1⁄2024/QH15; được sửa đổi, bổ sung một số điều
+1|330.1|bởi các Luật số 43/2024/QH15. số. 47/2024/QH15, số 58/2024/QHI5, số
+1|346.7|71/2025/QH15, số 84/2025/QH15, số 93/2025/QH15 và số 95/2025/QH15,
+1|373.7|Căn cứ Nghị quyết số 190/2025/QH15 của Quốc hội quy định về việc xử lý
+1|391.0|một số vấn đề liên quan đến sắp xếp tô chức bộ máy nhà nước;
+1|416.9|Căn cứ Nghị quyết số 254/2025/QHi15 của Quốc hội quy định một số cơ
+1|432.7|chế, chính sách tháo gỡ khó khăn, vướng mắc trong tổ chức thi hành Luật Đất đai;
+1|458.3|Theo đề nghị của Bộ trưởng Bộ Tài chính;
+1|481.7|Chính phủ ban hành Nghị định quy định chỉ tiết một số điều của Nghị quyết số
+1|503.6|254/2025⁄QH15 ngày 11 tháng 12 năm 2025 của Quốc hội quy định một số cơ. chế
+1|519.8|chính sách tháo gỡ khó khăn, vướng mắc trong tô chức thi hành Luật Đất đại về tiền
+1|536.8|sử dụng đất, tiền thuê đẤT.
+1|573.1|Chượng I
+1|590.0|QUY ĐỊNH CHUNG
+1|621.7|Điều 1. Phạm vi điều chỉnh
+1|644.8|Nghị định này quy định chỉ tiết một số điều của Nghị quyết số 254/2025/QH15
+1|662.0|ngày 11 tháng 12 năm 2025 của Quốc hội quy định một số cơ chế, chính sách tháo gỡ
+1|678.6|khó khăn, vướng mắc trong tổ chức thi hành Luật Đất đai về tiền sử dụng đất, tiên
+1|695.9|thuê đất; gồm:
+1|718.9|1. Căn cứ tính tiền sử dụng đất, tiền thuê đất quy định tại các khoản 1, 2 và 6
+1|735.8|Điều 5 Nghị quyết số 254/2025/QH15.
+1|759.2|2. Tính tiền sử dụng đất, tiền thuê đất khi chuyển mục đích sử dụng đất quy
+2|72.0|định tại điểm b khoản 2 và điểm d khoản 13 Điều 3, khoản 10 Điều 4, khoản 2 và
+2|94.0|điểm b khoản 3 Điều 10 Nghị quyết số 254/2025/QH15.
+2|118.1|3. Xử lý tiền thuê đất, tiền chậm nộp tiền thuê đất quy định tại điểm c khoản
+2|132.5|9 Điều 4 Nghị quyết số 254/2025/QH15 đối với đơn vị sự nghiệp công lập chuyển
+2|150.1|hình thức thuê đất sang hình thức giao đất không thu tiền sử dụng đất theo quy
+2|166.0|định của Luật Đất đai 2024.
+2|190.4|4. Tính tiền sử đụng đất, tiền thuê đất đã được miễn, giảm quy định tại khoản
+2|206.3|7 Điều 7 Nghị quyết số 254/2025/QH15 đối với trường hợp quy định tại điểm b
+2|222.1|khoản 3 Điều 33 của Luật Đất đai 2024.
+2|246.6|5, Xử lý tiền bồi thường, hỗ trợ, gái định cư mà nhà đầu tư đã ứng trước quy
+2|262.4|định tại khoản 8 Điều 3 Nghị quyết số 254/2025/QHI15.
+2|286.9|6. Tính tiền thuê đất phải nộp đối với nhà đầu tư mới thay thế cho nhà đầu tư
+2|302.8|đã giải thể, phá sản; nhà đầu tư nhận chuyển nhượng dự án đầu tư có sử dụng đất
+2|319.3|quy định tại khoản 7 Điều 4 Nghị quyết số 254/2025/QH15.
+2|343.4|7. Miễn, giảm tiền sử dụng đất, tiền thuê đất đối với các trường hợp khác quy
+2|358.6|định tại điểm a khoản 3 Điều 10 Nghị quyết số 254/2025/NĐ-CP,
+2|383.0|§. Miễn tiền thuê đất một số năm, giảm tiền thuê đất hằng năm quy định tại
+2|398.5|khoản 1 Điều 10 Nghị quyết số 254/2025/NĐ-CP.
+2|423.4|9. Quy định xử lý chuyển tiếp về tiền sử dụng đất, tiền thuê đất,
+2|446.8|Điều 2. Đối tượng áp dụng
+2|472.3|Nghị định này áp dụng đổi với cơ quan nhà nước, người sử dụng đất, tổ chức,
+2|487.8|cá nhân có liên quan đến thực hiện quy định tại Điều 1 Nghị định này.
+2|518.4|Chương IT
+2|537.8|QUY ĐỊNH CỤ THẺ
+2|555.8|Điều 3. Căn cứ tính tiền sử dụng đất quy định tại khoản 1 Điều 5 Nghị
+2|572.0|quyết số 254/2025/QH15
+2|595.4|1. Diện tích đất tính tiền sử dụng đất theo quy định tại Điều 4 Nghị định số
+2|613.4|103/2024/NĐ-CP ngày 30 tháng 7 năm 2024 của Chính phủ quy định về tiền sử
+2|627.5|dụng đất, tiền thuê đất (được sửa đổi, bổ sung bởi Nghị định số 291/2025/NĐ- -CP).
+2|650.5|2. Giá đất tính tiền sử dụng đất là giá đất được xác định theo quy định tại
+2|666.0|Điều 7 và Điều § Nghị quyết số 254/2025/QHI15, quy định của Chính phủ về giá
+2|682.6|đất và quy định tại khoản 1 Điều 13 Nghị định này.
+2|706.7|3. Chính sách miễn, giảm tiền sử dụng đất theo quy định tại các Điều 17, 18
+2|722.5|và 19 Nghị định số 103/2024/NĐ-CP (được sửa đổi, bổ sung tại các khoản 5,6,7
+2|738.4|và điểm b khoản 22 Điều I Nghị định số 291/2025/NĐ- -CP).
+3|81.4|4, Chi phí xây dựng hạ tầng:
+3|104.8|a) Chi phí xây dựng hạ tầng được xác định theo quy định của pháp luật về
+3|124.2|xây dựng.
+3|145.4|b) Cơ quan có chức năng quản lý về xây dựng xác định chỉ phí xây dựng hạ
+3|162.7|tầng tính trên Im2 đất thuộc phạm vi dự án (nếu có) và chuyển cho Văn phòng
+3|180.4|đăng ký đất đai hoặc bộ phận một cửa liên thông hoặc cơ quan ký hợp đồng BT
+3|198.4|(trong trường hợp giao đất, cho thuê đất để thanh toán hợp đồng BT) hoặc cơ
+3|215.3|quan, người có thâm quyền được giao nhiệm vụ lập Phiếu chuyển thông tin để
+3|232.9|ghí trong Phiếu chuyển thông tin chuyển cho cơ quan thuế.
+3|256.0|c) Trường hợp giá đất tính tiền sử dụng đất là giá đất cụ thể hoặc trường hợp
+3|273.2|hệ số điều chỉnh giá đất hoặc bảng giá đất được xác định chưa bao gồm chỉ phí
+3|290.9|xây dựng hạ tầng thì căn cứ tính tiền sử dụng đất không bao gồm chỉ phí xây dựng
+3|306.7|hạ tầng của dự án.
+3|331.6|5. Tỷ lệ tính thu tiền sử dụng đất là 100%, trừ các trường hợp được quy định
+3|348.5|cụ thể tại điểm e khoản 2 Điều 10 Nghị quyết số 254/2025/QH15, khoản 4 Điều
+3|366.1|6, các Điều 9, 10, 11 và 12 Nghị định số 103/2024/NĐ-CP (được sửa đổi, bỗ sung
+3|383.8|tại các điểm d, đ và e khoản 22 Điều 1 Nghị định số 291/2025/NĐ-CP). :
+3|406.8|Điều 4. Căn cứ tính tiền thuê đất quy định tại khoăn 2 Điều 5 Nghị quyết
+3|424.1|số 254/2025/QH15
+3|447.1|1. Diện tích tính tiền thuê đất theo quy định tại Điều 24 Nghị định số
+3|464.4|103/2024/NĐ-CP (được sửa đổi, bổ sung bởi Nghị định số 291/2025/NĐ-CP).
+3|487.1|2. Thời hạn cho thuê đất, thời hạn gia hạn sử dụng đất theo quy định tại Điều
+3|504.4|25 Nghị định số 103/2024/NĐ-CP (được sửa đổi, bổ sung bởi Nghị định số
+3|523.8|291/2025/NĐ-CP).
+3|544.7|3. Đơn giá thuê đất theo quy định tại Điều 26 Nghị định số 103/2024/NĐ-CP
+3|561.6|(được sửa đổi, bể sung tại khoản 14 Điều 13 Nghị định này).
+3|585.0|4. Hình thức Nhà nước cho thuê đất trả tiền thuê đất hằng năm hoặc cho thuê
+3|601.2|đất trả tiền thuê đất một lần cho cả thời gian thuê.
+3|625.3|5. Chính sách miễn, giảm tiền thuê đất của Nhà nước.
+3|648.7|6. Chỉ phí xây dựng hạ tầng theo quy định tại điểm a, điểm b khoản 4 Điều 3
+3|667.8|Nghị định này.
+3|689.0|Trường hợp giá đất tính tiền thuê đất là giá đất cụ thể hoặc trường hợp hệ số
+3|706.0|điều chỉnh giá đất hoặc bảng giá đất được xác định chưa bao gồm chỉ phí xây dựng
+3|723.6|hạ tầng thì căn cứ tính tiền thuê đất không bao gồm chỉ phí xây dựng hạ tầng của
+3|743.4|dự án.
+4|78.1|Điều 5. Tính tiền sử dụng đắt, tiền thuê đất đối với trường hợp sử dụng
+4|95.0|đất quy định tại điểm b khoản 2 và điểm đ khoản 13 Điều 3 Nghị quyết số
+4|114.1|254/2025/QI15
+4|131.4|Trường hợp sử dụng đất quy định tại điểm a khoản 3 và điểm d khoản 13
+4|147.2|Điều 3 Nghị quyết số 254/2025/QH15 và được cơ quan nhà nước có thấm quyền
+4|163.8|giao đất, cho thuê đất hoặc cho phép chuyển mục đích sử dụng đất để thực hiện
+4|180.0|dự án đầu tư mà có phần diện tích đất được Nhà nước thu hồi và giao cho người
+4|195.8|sử dụng đất để thực hiện dự án thì tính tiền sử đụng đất, tiền thuê đất theo quy định
+4|212.0|tại khoản 4 Điều 7, khoản 3 Điều 34 Nghị định số 103/2024/NĐ-CP; trong đó, tiền
+4|228.2|sử dụng đất, tiền thuê đất của loại đất sau khi chuyển mục đích sử dụng đất và tiền
+4|244.1|sử dụng đất, tiền thuê đất của loại đất trước khi chuyển mục đích sử dụng đất (sau
+4|259.9|đây gọi là tiền đất trước khi chuyển mục đích sử dụng đất) được tính trên toàn bộ
+4|276.1|điện tích đất của đự án (bao gồm diện tích đất do nhà đầu tư tự nhận thỏa thuận
+4|292.0|nhận chuyển nhượng và diện tích đất Nhà nước thu hồi và giao cho nhà đầu tư,
+4|308.2|phần diện tích đất khác (nếu có)). Đối với điện tích đất Nhà nước thu hỗi và giao
+4|323.6|cho nhà đầu tư thì tiền đất trước khi chuyển mục đích sử dụng đất của diện tích
+4|339.5|đất Nhà nước thu hồi là chỉ phí bồi thường, hỗ trợ và tái định cư theo phương án
+4|355.3|được cơ quan nhà nước có thấm quyền phê duyệt theo quy định của pháp luật. Đối
+4|371.2|với phần diện tích đất khác mà nhà đầu tư được giao đất, cho thuê đất theo pháp luật
+4|387.0|đất đai (nếu có) thì tiền đất trước khi chuyển mục đích sử dụng đất bằng không (=0).
+4|408.6|Điều 6. Tính tiền sử dụng đất đối với hộ gia đình, cá nhân khi chuyến
+4|424.4|mục đích sử dụng đất từ đất vườn, a0, đất nông nghiệp sang đất ở quy định
+4|439.9|tại điểm e khoán 2 Điều 10 Nghị quyết số 254/2025/QH15
+4|461.9|1. Việc tính tiền sử dụng đất quy định tại Điều này được áp đụng một lần cho
+4|478.4|một hộ gia đình, cá nhân và được tính trên 01 thửa đất do hộ gia đình, cá nhân lựa
+4|493.2|chọn; lần chuyển mục đích sau trên thửa đất đó hoặc chuyển mục đích của thửa
+4|508.7|đất khác thì tính tiền sử dụng đất bằng 100% chênh lệch giữa tiền sử dụng đất tính
+4|523.4|theo giá đất ở và tiền sử dụng đất tính theo giá đất nông nghiệp tại thời điểm có quyết
+4|541.1|định cho phép chuyển mục đích sử dụng đất của cơ quan nhà nước có thẩm quyên.
+4|563.4|2. Trường hợp hộ gia đình, cá nhân có nhiều thửa đất (kể cả nhiều thửa đất
+4|578.2|trong phạm vi nhiều tỉnh, thành phố trực thuộc trung ương) được phép chuyển mục
+4|593.6|đích sử dụng đất theo quy định tại Nghị định này thì hộ gia đình, cá nhân đó được
+4|609.8|lựa chọn 01 (một) thửa đất để áp dụng tính tiền sử dụng đất theo quy định tại Nghị
+4|626.0|định này. Hộ gia đình, cá nhân cam kết về nội dung này và chịu trách nhiệm về cam
+4|640.8|kết của mình, thể hiện tại đơn đề nghị chuyển mục đích sử dụng đất.
+4|663.8|Trường hợp cơ quan, người có thẳm quyền phát hiện hộ gia đình, cá nhân đã
+4|680.0|được áp dụng việc tính tiền sử dụng đất theo quy định tại điểm c khoản 2 Điều 10
+4|695.9|Nghị quyết số 254/2025/QH15 nhưng vẫn đề nghị lựa chọn thửa đất để tiếp tục
+4|713.5|được hưởng chính sách này thì chuyên thông tin đến cơ quan thuế để cơ quan thuế
+4|729.0|tính lại tiền sử dụng đất bằng mức 100% chênh lệch giữa tiền sử dụng đất tính theo
+4|745.6|giá đất ở và tiền sử dụng đất tính theo giá đất nông nghiệp tại thời điểm có quyết
+5|60.1|b
+5|80.3|định chuyển mục đích sử dụng đất; số tiền sử dụng đất hộ gia đình, cá nhân đã nộp
+5|96.8|(nếu có) được trừ vào số tiên sử dụng đất tính lại; đồng thời, hộ gia đình, cá nhân
+5|114.1|phải nộp khoản tiền tương đương với mức chậm nộp tiền sử dụng đất được tính từ
+5|130.7|thời điểm có quyết định chuyển mục đích sử dụng đất đến thời điểm cơ quan,
+5|147.2|người có thẩm quyền có văn bản chuyển vi phạm đến cơ quan thuế theo pháp luật
+5|164.2|về quản lý thuế.
+5|185.8|3. Việc tính số lần chuyển mục đích sử dụng đất, xác định hạn mức giao đất
+5|203.4|ở, lựa chọn thửa đất chuyển mục đích sử dụng đất để áp dụng theo quy định tại
+5|220.0|Điều này được tính từ ngày 01 tháng 8 năm 2024.
+5|242.3|4. Giá đất ở và giá đất nông nghiệp để tính tiền sử dụng đất ở, tiền sử dụng
+5|258.8|đất nông nghiệp là giá đất trên bảng giá đất theo quy định tại Điều § Nghị định của
+5|275.4|Chính phủ quy định chỉ tiết và hướng dẫn một số điều của Nghị quyết số
+5|292.3|254/2025/QHI15 của Quốc hội quy định một số cơ chế, chính sách tháo gỡ khó
+5|308.9|khăn, vướng mắc trong tổ chức thi hành Luật Đất đai tại thời điểm có quyết định
+5|325.4|của cơ quan nhà nước cho thẫm quyền cho phép chuyển mục đích sử dụng đất.
+5|347.8|5. Hạn mức giao đất ở để tính tiền sử dụng đất khi chuyển mục đích sử dụng
+5|364.7|đất được xác định như sau:
+5|387.0|a) Hạn mức giao đất ở để tính tiền sử dụng đất theo quy định tại Điều này là
+5|403.6|hạn mức giao đất ở do cơ quan nhà nước có thẩm quyền quy định theo quy định
+5|420.1|của pháp luật về đất đai được áp dụng tại thời điểm có quyết định cho phép chuyển
+5|436.7|mục đích sử dụng đất của cơ quan nhà nước có thẩm quyền. Hạn mức này được xác
+5|455.4|định cho từng hộ gia đình, cá nhân. Trường hợp hộ gia đình, cá nhân được hình
+5|470.2|thành do tách hộ theo quy định của pháp luật thì được tính là 01 đối tượng sử dụng
+5|486.0|đất để được áp dụng chính sách tính tiền sử dụng đất theo quy định tại Điều này.
+5|508.3|b) Trường hợp nhiều hộ gia đình, cá nhân có chung quyền sử dụng đất của 01
+5|525.2|thửa đất thì diện tích trong hạn mức giao đất ở được xác định như sau:
+5|548.3|Trường hợp các hộ gia đình, cá nhân được cơ quan nhà nước có thầm quyền
+5|563.4|cho phép tách thửa đất cho mỗi hộ gia đình, cá nhân thì việc xác định diện tích
+5|579.6|trong hạn mức để tính tiền sử dụng đất được tính theo từng thửa đất được cấp giấy
+5|596.2|chứng nhận quyền sử dụng đất, quyền sở hữu tải sản gắn liền với đất và theo
+5|612.7|nguyên tắc mỗi hộ gia đình, cá nhân được tách thửa chỉ được xác định điện tích
+5|628.9|đất theo hạn mức giao đất ở để tính tiền sử dụng đất một lần theo quy định tại Nghị
+5|648.4|định này.
+5|670.3|Trường hợp các hộ gia đình, cá nhân có chung quyền sử dụng đất của 01 thửa
+5|683.6|đất mà không thực hiện hoặc không được cơ quan nhà nước có thẳm quyền cho
+5|699.8|phép tách thửa đất thì việc xác định điện tích theo hạn mức giao đất ở được tính
+5|716.8|theo hạn mức. của hộ gia đình hoặc cá nhân được cử là đại điện của những người
+5|731.5|có chung quyền sử dụng đất.
+6|76.0|e) Hạn mức giao đất ở tại địa phương đối với hộ gia đình khi tính tiền sử dụng
+6|92.9|đất theo quy định tại Nghị định này được tính theo hạn mức giao đất ở cho cá nhân
+6|108.4|tại thời điểm có quyết định cho phép chuyển mục đích sử dụng đất mà không phụ
+6|123.8|thuộc vào số thành viên trong hộ gia đình có chung quyền sử dụng đất.
+6|145.1|6. Việc tính tiền sử dụng phải nộp đối với tường hợp chuyển mục đích sử
+6|161.6|dụng đất quy định tại Điều này thực hiện theo quy định tại Điều 20 Nghị định số
+6|179.6|103/2024/NĐ-CP.
+6|198.4|7. Việc thu, nộp, kiểm tra, quản lý số tiền sử dụng ‹ đất tính theo quy định tại
+6|214.2|Nghị định này thực hiện theo quy định tại Nghị định số 103/2024/NĐ-CP (được
+6|229.3|sửa đổi, bổ sung tại Nghị định số 291/2025/NĐ-CP), quy định tại Nghị định này
+6|245.2|và pháp luật về quản lý thuế,
+6|266.0|Điều 7. Tính tiền sử dụng đất, tiền thuê đất đã được miễn, giảm quy định
+6|281.5|tại khoản 7 Điều 7 Nghị quyết số 254/2025/QH15
+6|302.8|Tổ chức trong nước được Nhà nước giao đất có thu tiền sử dụng đất, cho thuê
+6|318.2|đất thu tiền thuê đất một lần cho cả thời gian thuê để thực hiện dự án đầu tư có
+6|334.4|mục đích kinh doanh, đã được miễn, giảm tiền sử dụng đất, tiền thuê đất mà nay
+6|349.2|chuyển nhượng, góp vốn bằng quyển sử đụng đất theo quy định tại điểm b khoản
+6|364.7|3 Điều 33 Luật Đất đai năm 2024 thì phải nộp cho Nhà nước:
+6|385.9|1. Khoản tiền tương ứng với số tiền sử dụng đất, tiền thuê đất đã được miễn,
+6|403.6|giảm (trừ trường hợp pháp luật có liên quan có quy định khác) theo quy định tại
+6|416.5|điểm b khoản 3 Điều 33 của Luật Đất đai năm 2024 được tính theo chính sách tại
+6|432.4|thời điểm cơ quan nhà nước có thẳm quyền ban hành quyết định giao đất, cho thuê
+6|446.4|đất, cho phép chuyển mục đích sử dụng đất (như trường hợp không được miễn,
+6|462.6|giảm tiền sử dụng đất, tiền thuê đất); riêng giá đất để tính khoản tiền này là giá đất
+6|477.7|trong bảng. giá đất, hệ số điều chỉnh giá đất (nếu có) tại thời điểm cơ quan nhà
+6|494.3|nước có thắm quyền ban hành quyết định giao đất, cho thuê đất, cho phép chuyển
+6|510.1|mục đích sử dụng đất.
+6|524.9|2. Khoản tiền bố sung tính trên khoản tiền phải nộp quy định tại khoản 1 Điều
+6|546.1|này đối với thời gian kể từ ngày được miễn, giảm tiền sử dụng đất, tiền thuê đất
+6|561.6|đến ngày chuyển nhượng, góp vốn bằng quyền sử dụng đất (theo hợp đồng chuyển
+6|577.8|nhượng, góp vốn) theo mức quy định tại điểm d khoản 2 Điều 257 Luật Đất đai
+6|593.3|năm 2024, khoản 2 Điều 50, khoản 3 Điều 5I Nghị định số 103/2024/NĐ-CP
+6|608.8|(được sửa đỗi, bỗ sung tại Nghị định số 291/2025/NĐ- -CP).
+6|629.6|Điều 8. Xứ lý tiền bồi thường, hỗ trợ, tái định cư mà nhà đầu tư đã ứng
+6|645.8|trước quy định tại khoản 8 Điều 3 Nghị quyết số 254/2025/QH15
+6|666.4|1. Trường hợp cơ quan, người có thẩm quyền giao đất có thu tiền sử dụng
+6|681.5|đất, cho thuê đất theo quy định của pháp luật về đất đai, nếu người thực hiện dự
+6|698.4|án tự nguyện ứng trước kinh phí bồi thường, hỗ trợ, tái định cư theo phương án
+6|712.1|bồi thường, hỗ trợ, tái định cư đã được cơ quan có thầm quyền phê duyệt theo quy
+6|728.3|định tại khoản 2 Điều 94 của Luật Đất đai năm 2024 thì việc khấu trừ kinh phí bồi
+6|744.1|thường, hễ trợ, tái định cư mà nhà đầu tư đã ứng trước vào tiền sử dụng đất, tiền
+7|76.7|thuê đất phải nộp được tính cho toàn bộ dự án theo quy định tại Điều 16, Điều 31
+7|95.8|Nghị định số 103/2024/NĐ-CP (được sửa đổi, bỗ sung tại khoản 4, điểm ¡ khoản
+7|113.8|22 Điều 1 Nghị định số 291/2025/NĐ-CP).
+7|134.6|2. Trường hợp cơ quan, người có thẩm quyền giao đất, cho thuê đất quyết định
+7|150.8|việc giao đất, cho thuê đất theo tiến độ của đự án đầu tư hoặc theo tiến độ thu hồi
+7|167.4|đất, bồi thường, hỗ trợ, tái định cư theo quy định tại khoản 1 Điều 4 Nghị quyết số
+7|183.6|254/2025/QH15 (dự án có nhiều quyết định giao đất, cho thuê đất) thì việc tính tiền
+7|200.2|sử dụng đất, tiền thuê đất, xử lý kinh phí bồi thường, hỗ trợ, tái định cư của dự án
+7|216.4|được thực hiện đối với từng quyết định giao đất, cho thuê đất theo quy định tại
+7|232.9|khoản 2 Điều 6, khoản 7 Điều 30 Nghị định số 103/2024/NĐ-CP. Trường hợp trong
+7|249.1|một quyết định giao đất, cho thuê đất có nhiều hình thức sử dụng đất thì xử lý kinh
+7|265.7|phí bồi thường, hỗ trợ, tái định cư theo quy định tại Điều 16, Điều 31 Nghị định số
+7|281.9|103/2024/NĐ-CP (được sửa đổi, bổ sung tại khoản 4, điểm b, k và l khoản 22 Điều
+7|298.4|1 Nghị định số 291/2025/NĐ-CP).
+7|322.6|3. Việc khấu trừ kinh phí bồi thường, hỗ trợ, tái định cư mà nhà đầu tư đã
+7|338.8|ứng trước theo phương án bồi thường, hỗ trợ, tái định cư được cơ quan có thâm
+7|355.3|quyền phê duyệt theo quy định tại khoản 2 Điều 94 của Luật Đất đai năm 2024 và
+7|371.5|khoản 8 Điều 3 Nghị quyết số 254/2025/QH15 vào tiền sử dụng đất, tiền thuê đất
+7|387.7|phải nộp không áp dụng đối với thời gian sử dụng đất tăng thêm do được gia hạn,
+7|403.9|điều chỉnh thời gian sử dụng đất.
+7|427.0|Điều 9. Tính tiền thuê đất phải nộp đối với nhà đầu tư mới thay thế cho
+7|443.5|nhà đầu tư đã giải thể, phá sản; nhà đầu tư nhận chuyển nhượng dự án đầu
+7|459.7|tư có sử dụng đất được phép điều chỉnh thời hạn sử dụng đất quy định tại
+7|475.9|khoản 7 Điều 4 Nghị quyết số 254/2025/QH15
+7|500.0|Trường hợp nhà đầu tư mới thay thế cho nhà đầu tư đã giải thể, phá sản; nhà
+7|515.5|đầu tư nhận chuyển nhượng dự án đầu tư có sử dụng đất mà được cơ quan, người
+7|532.1|có thâm quyên cho phép điều chỉnh thời hạn sử dụng đất của dự án theo quy định
+7|548.3|pháp luật thì việc tính tiền thuê đất khi điều chỉnh thời hạn sử dụng đất của dự án
+7|564.8|thực hiện theo quy định tại khoản 2 Điều 35 Nghị định số 103/2024/NĐ-CP theo
+7|580.7|chính sách và giá đất tại thời điểm cơ quan, người có thẩm quyền quyết định điều
+7|596.9|chỉnh thời hạn sử dụng đất của dự án.
+7|620.3|Điều 10. Miễn, giảm tiền sử dụng đất, tiền thuê đất đối với các trường
+7|637.2|hợp khác quy định tại điểm a khoản 3 Điều 10 Nghị quyết số 254/2025/QH15
+7|661.7|1. Căn cứ giải pháp điều hành kinh tế - xã hội hằng năm của Chính phủ, Bộ
+7|676.1|Tài chính chủ trì, phối hợp với các Bộ, cơ quan liên quan trình Chính phủ xem xét,
+7|694.1|quy định việc giảm tiền thuê đất hằng năm.
+7|719.6|2. Các trường hợp khác được miễn, giảm tiền sử dụng đất, tiền thuê đất quy
+7|734.4|định tại điểm a khoản 3 Điều 10 Nghị quyết số 254/2025/QH15 bao gồm:
+8|78.8|a) Các trường hợp được miễn, giảm tiền sử dụng đất, tiền thuê đất theo quy
+8|96.1|định tại Nghị định số 230/2025/NĐ-CP ngày 19/8/2025 của Chính phủ quy định
+8|112.0|các trường hợp khác được miễn, giảm tiền sử đụng đất, tiền thuê đất theo quy định
+8|128.9|tại khoản 2 Điều 157 Luật Đất đai năm 2024.
+8|152.6|b) Miễn tiền thuê đất cho cả thời gian thuê đối với:
+8|177.1|Đất xây dựng kết cấu hạ tầng hàng hải (trừ tài sản kết cầu hạ tầng hàng hải
+8|193.3|quy định tại điểm a và điểm b khoản 1 Điều 3 Nghị định số 84/2025/NĐ-CP ngày
+8|212.0|04 tháng 4 năm 2025 của Chính phủ quy định việc quản lý, sử dụng và khai thác
+8|226.1|tài sản kết cầu hạ tầng hàng hải) và các khu hậu cứ sửa chữa, bảo dưỡng phao, tiêu
+8|241.9|báo hiệu hàng hái do doanh nghiệp nhà nước quản lý, khai thác để cung cấp địch
+8|261.0|vụ sự nghiệp công bảo đảm an toàn hàng hải; thông tin duyên hải;
+8|282.2|Đất xây dựng các công trình cung cấp dịch vụ bảo đảm hoạt động bay nằm
+8|300.6|ngoài cảng hàng không, sân bay;
+8|322.2|Đất không phải là đất an ninh của đơn vị công an có chức năng cung cấp dịch
+8|341.3|vụ công theo mô hình đơn vị sự nghiệp công lập.
+8|362.9|c) Giảm 30% tiền sử dụng đất hằng năm đối với các trường hợp sử dụng
+8|379.1|đất an ninh kết hợp với hoạt động lao động sản xuất, xây dựng kinh tế quy định
+8|395.6|tại khoản 2 Điều 201 Luật Đất đai năm 2024, Nghị định số 102/2024/NĐ-CP
+8|413.3|ngày 30 tháng 7 năm 2024 của Chính phủ quy định chỉ tiết thi hành một số điều
+8|428.0|của Luật Đất đai; cụ thể như sau:
+8|449.6|Bộ trưởng Bệ Công an có trách nhiệm phân công cơ quan chức năng tính số
+8|464.4|tiền sử dụng đất được giảm và ghi vào trong thông báo nghĩa vụ tài chính của Bộ
+8|483.5|Công an gửi đơn vị, doanh nghiệp nhà nước do Bộ Công an được giao quản lý; phân
+8|498.6|công cơ quan chức năng hướng dẫn việc thu, nộp tiền sử dụng đất hằng năm theo
+8|514.1|quy định tại Nghị định số 102/2024/NĐ-CP và Nghị định này với đơn vị, doanh
+8|531.7|nghiệp nhà nước do Bộ Công an được giao quản ly.
+8|551.2|Trường hợp qua kiểm tra, cơ quan chức năng phát hiện đối tượng sử dụng
+8|566.3|đất an ninh kết hợp với hoạt động lao động sản xuất, xây dựng kinh tế không
+8|583.2|sử dụng đất đúng với phương án sử dụng đất đã được cấp có thẳm quyền phê
+8|600.5|duyệt thì phái thực hiện việc nộp lại số tiền sử dụng đất hằng năm đã được giảm
+8|617.8|theo quy định.
+8|640.8|3. Ngoài các trường hợp quy định tại khoản 1 và khoản 2 Điều này, trường hợp
+8|655.6|cần thiết phải có chính sách ưu đãi về tiền sử dụng đất, tiền thuê đất, các Bộ, cơ quan
+8|673.6|ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp tỉnh đề xuất gửi Bộ Tài
+8|688.0|chính để tổng hợp trình Chính phủ quyết định. Đề xuất của Bộ, cơ quan ngang Bộ,
+8|705.2|cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp tỉnh phải xác định rõ cơ sở chính trị,
+8|721.8|CƠ SỞ pháp lý, cơ sở thực tiễn, để xuất cụ thể đối tượng, mức miễn, giảm tiền sử đụng
+8|736.6|đất, tiền thuê đất và đánh giá đầy đủ tác động của nội dung đề xuất.
+9|79.9|Điều 11. Miễn tiền thuê đất một số năm, giảm tiền thuê đất hằng năm
+9|96.5|quy định tại khoản 1 Điều 10 Nghị quyết số 254/2025/QH15
+9|120.6|1. Người được Nhà nước cho thuê đất phải làm thủ tục để được miễn tiền
+9|136.8|thuê đất một số năm theo quy định.
+9|160.6|Trình tự, thủ tục, thâm quyền miễn tiền thuê đất một số năm quy định tại
+9|175.7|khoản 1 Điều này được thực hiện theo trình tự, thủ tục, thâm quyền miễn tiền thuê
+9|193.0|đất quy định tại khoản 2 Điều 41 Nghị định số 103/2024/NĐ-CP (được sửa đổi,
+9|209.5|bố sung tại khoản 15, điểm b khoản 22 Điều 1 Nghị định số 291/2025/NĐ-CP và
+9|226.4|khoản 18 Điều 13 Nghị định này).
+9|250.2|Trường hợp thuộc đối tượng được miễn tiền thuê đất một số năm nhưng người
+9|266.8|được Nhà nước cho thuê đất không làm thủ tục để được miễn tiền thuê đất thì phải
+9|283.0|nộp tiền thuê đất theo quy định của pháp luật. Trường hợp chậm làm thủ tục để
+9|299.5|được miễn tiền thuê đất thì người sử dụng đất chỉ được miễn tiền thuê đất cho thời
+9|315.7|gian ưu đãi miễn tiền thuê đất còn lại tính từ thời điểm nộp hồ sơ hợp lệ để được
+9|331.9|miễn tiền thuê đất theo quy định; khoảng thời gian chậm làm thủ tục không được
+9|348.1|miễn tiền thuê đất.
+9|372.2|2. Trường hợp giảm tiền thuê đất hằng năm theo quy định của Chính phủ
+9|388.4|trong thực tiễn điều hành kinh tế - xã hội hằng năm thì người sử dụng đất không
+9|405.0|phải thực hiện thủ tục đề nghị giảm tiền thuê đất của năm đó.
+9|428.8|Điều 12. Xử lý chuyến tiếp về tiền sử dụng đất, tiền thuê đất khi Nghị
+9|444.6|quyết số 254/2025/QH15 có hiệu lực thi hành
+9|468.7|1. Việc xử lý chuyển tiếp về tiền thuê đất của đơn vị sự nghiệp công lập quy định
+9|484.9|tại điểm c khoản 9 Điều 4 Nghị quyết số 254/2025/QH15 được thực hiện như sau:
+9|508.7|a) Đối với diện tích đất xây dựng công trình sự nghiệp của đơn vị sự nghiệp
+9|525.2|công lập (trừ trường hợp quy định tại điểm b khoản này); nay thuộc trường hợp
+9|540.7|chuyển từ hình thức thuê đất sang hình thức giao đất không thu tiền sử dụng đất
+9|556.9|theo quy định của Luật Đất đai năm 2024 và cơ quan thuế chưa ban hành thông
+9|572.8|báo nộp tiền thuê đất hoặc đã ban hành thông báo nộp tiền thuê đất và tiền chậm
+9|589.0|nộp tiền thuê đất (nếu có) mà đơn vị sự nghiệp công lập chưa nộp hoặc chưa nộp
+9|605.2|đủ tiền theo thông báo thì không phải nộp tiền thuê đất và tiền chậm nộp tiền thuê
+9|621.7|đất (nếu có) đối với thời hạn đã sử dụng đất trước ngày 01 tháng 01 năm 2026 cho
+9|637.9|đến khi hoàn thành các thủ tục chuyên hình thức sử dụng đất; trường hợp đã : nộp
+9|654.1|tiền thuê đất và tiền chậm nộp tiền thuê đất (nếu có) trước ngày Nghị quyết số
+9|672.8|254/2015⁄QHI5 có hiệu lực thi hành thì Nhà nước không hoàn trả số tiền đã nộp.
+9|695.2|b) Đối với diện tích đất đơn vị sự nghiệp công lập sử dụng vào mục đích sản
+9|711.0|xuất, kinh doanh, cho thuê, liên doanh, liên kết thuộc trường hợp được Nhà nước
+9|728.3|cho thuê đất theo quy định của Luật Đất đai năm 2013; nay thuộc trường hợp
+9|744.8|chuyến từ hình thức thuê đất sang hình thức giao đất không thu tiền sử dụng đất
+10|76.3|theo quy định của Luật Đất đai 2024 và không lựa chọn hình thức thuê đất trả tiền
+10|92.9|thuê đất hằng năm theo quy định tại khoản 3 Điều 30 Luật Đất đai năm 2024 thì
+10|109.8|đơn vị sự nghiệp công lập không phải nộp tiền thuê đất từ ngày 01 tháng 8 năm
+10|126.4|2024 đến khi hoàn thành các thủ tục chuyển hình thức sử dụng đất.
+10|150.1|c) Ủy ban nhân dân cấp tỉnh chỉ đạo Thuế tỉnh, thành phố trực thuộc Trung
+10|165.2|ương khẩn trương rà soát và thực hiện điều chỉnh thông báo nộp tiền thuê đất và
+10|182.5|tiền chậm nộp tiền thuê đất đã ban hành trước đó trên cơ sở văn bản đề nghị của
+10|199.8|đơn vị sự nghiệp công lập theo quy định của pháp luật về quản lý thuế; hoàn
+10|217.4|thành trước ngày 01 tháng 01 năm 2027.
+10|239.4|2. Xử lý chuyển tiếp đối với trường hợp hộ gia đình, cá nhân đã được cơ quan
+10|255.6|nhà nước có thẩm quyền có quyết định cho phép chuyển mục đích sử dụng đất
+10|272.5|thuộc các trường hợp quy định tại Điều 6 Nghị định này từ ngày 01 tháng § năm
+10|288.0|2024 đến trước ngày 01 tháng 01 năm 2026 theo quy định tại khoản 10 Điều 4
+10|304.6|Nghị quyết số 254/2025/QH15:
+10|328.7|a) Trường hợp cơ quan thuế chưa ban hành thông báo nộp tiền sử dụng đất thì
+10|345.6|cơ quan thuế thực hiện tính tiền sử dụng đất theo quy định tại Điều 6 Nghị định này,
+10|371.5|b) Trường hợp cơ quan thuế đã ban hành thông báo nộp tiền sử dụng đất
+10|388.8|nhưng hộ gia đình, cá nhân chưa nộp tiền sử dụng đất theo thông báo của cơ quan
+10|405.0|thuế thì hộ gia đình, cá nhân được đề nghị cơ quan thuế tính lại tiền sử dụng đất
+10|423.0|phải nộp theo quy định tại Điều 6 Nghị định này; cơ quan thuế tính lại và điều
+10|439.9|chỉnh Thông báo số tiền sử dụng đất phải nộp theo quy định của pháp luật về quán
+10|456.8|lý thuế. Hộ gia đình, cá nhân phải nộp khoản tiền chậm nộp tiền sử dụng đất (nếu
+10|474.1|có) tính trên số tiền tính lại theo quy định của pháp luật về quản lý thuế.
+10|501.1|c) Trường hợp hộ gia đình, cá nhân đã nộp một phần tiền sử đụng đất theo
+10|517.0|thông báo của cơ quan thuế thì được đề nghị cơ quan thuế tính lại tiền sử dụng đất
+10|535.3|theo quy định tại Nghị định này; cơ quan thuế tính lại tiền sử dụng đất và thông
+10|551.5|báo cho người sử dụng đất. Việc xử lý đối với số tiền sử dụng đất đã nộp được
+10|570.2|thực hiện như sau:
+10|593.6|Trường hợp số tiền sử đụng đất sau khi tính lại thấp hơn số tiền sử dụng đất
+10|612.0|phải nộp nhưng cao hơn so với số tiền đã nộp thì người sử dụng đất phải nộp số
+10|627.5|tiền sử dụng đất còn thiếu so với số tiền sử dụng đất tính lại; đồng thời, người sử
+10|645.5|dụng đất phải nộp số tiền chậm nộp tính trên số tiền còn thiếu sau khi tính lại từ
+10|662.4|thời điểm phái nộp tiền theo thông báo thu tiền đến thời điểm nộp đủ số tiền còn thiếu;
+10|687.6|Trường hợp số tiền sử dụng đất sau khi tính lại thấp hơn so với số tiền đã nộp
+10|704.9|thì người sử dụng đất được Nhà nước hoàn trả số tiền chênh lệch bằng cách trừ
+10|722.2|vào nghĩa vụ về tiền sử dụng đất, tiền thuê đất; trường hợp không phát sinh nghĩa
+10|739.1|vụ tiền sử dụng đất, tiền thuê đất thì trừ vào nghĩa vụ tài chính khác theo quy định
+11|59.4|lãi
+11|79.6|của pháp luật về quản lý thuế; trường hợp không còn nghĩa vụ tài chính nảo khác
+11|96.8|để trừ thì hoàn trả bằng tiền theo quy định của pháp luật về ngân sách nhà nước,
+11|115.2|pháp luật về quản lý thuế hoặc pháp luật khác có liên quan.
+11|139.7|đ) Trường hợp hộ gia đình, cá nhân đã nộp đủ tiền sử dụng đất theo thông báo
+11|157.3|của cơ quan thuế thì được đề nghị cơ quan thuế tính lại tiền sử dụng đất theo quy định
+11|175.0|tại Nghị định này; cơ quan thuế tính lại tiền sử dụng đất và thông báo cho người sử
+11|192.2|dụng đất. Trường hợp số tiền sử dụng đất sau khi tính lại thấp hơn so với số tiền đã
+11|209.5|nộp thì người sử dụng đất được Nhà nước hoàn trả số tiền chênh lệch bằng cách trừ
+11|227.5|vào nghĩa vụ về tiền sử dụng đất, tiền thuê đất; trường hợp không phát sinh nghĩa vụ
+11|245.2|tiền sử dụng đất, tiền thuê đất thì trừ vào nghĩa vụ tài chính khác theo quy định của
+11|262.1|pháp luật về quản lý thuế; trường hợp không còn nghĩa vụ tài chính nào khác để trừ
+11|279.7|thì hoàn trả bằng tiền theo quy định của pháp luật về ngân sách nhà nước, pháp luật
+11|297.7|về quản lý thuế và pháp luật khác có liên quan.
+11|321.8|đ) Trình tự, thủ tục tính tiền sử dụng đất hoặc tính lại tiền sử dụng đất theo
+11|339.8|quy định tại các điểm a, b, e và đ khoản này như sau:
+11|364.3|Hộ gia đình, cá nhân nộp văn bản thể hiện đề nghị tính hoặc tính lại tiền sử
+11|382.3|dụng đất theo quy định tại Nghị định này chậm nhất trước ngày 01 tháng 01 năm
+11|399.2|2027 đến bộ phận một cửa liên thông: bộ phận một cửa liên thông cắp giấy tiếp
+11|416.9|nhận hồ sơ và hẹn trả kết quả; chuyển văn bản này đến Ủy ban nhân dân cấp xã
+11|434.2|nơi có đất để thực hiện việc xác định hạn mức giao đất ở của thửa đất được lựa
+11|451.4|chọn để tính hoặc tính lại tiền sử dụng đất; chuyển thông tin đến cơ quan thuế.
+11|468.7|Không áp dụng tính tiền sử dụng đất theo quy định tại Điều này đối với trường
+11|486.4|hợp người sử dụng đất nộp văn bản đẻ nghị từ ngày 01 tháng 01 năm 2027 trở về sau.
+11|511.2|Cơ quan thuế thực hiện việc tính hoặc tính lại tiền sử dụng đất theo quy định
+11|528.5|tại Nghị định này; ban hành thông báo nộp tiền sử dụng đất hoặc thông báo điều
+11|545.4|chỉnh thông báo nộp tiền sử dụng đất gửi cho người sử dụng đất; đồng thời gửi
+11|562.3|thông tin đến Ủy ban nhân đân cấp xã theo quy định.
+11|586.8|3. Xử lý chuyên tiếp đối với trường hợp quy định tại khoản 4 Điều 7 Nghị quyết
+11|604.1|số 254/2025/QH15
+11|630.0|Trường hợp Ủy ban nhân dân cấp tỉnh quyết định việc áp dụng xác định giá
+11|646.9|đất theo quy định của Nghị quyết số 254/2025/QH15 để tính tiền sử dụng đất, tiền
+11|664.6|thuê đất đối với các trường hợp áp dụng giá đất cụ thể quy định tại Điều 160 Luật
+11|681.8|Đất đai năm 2024 nhưng đến ngày 01 tháng 01 năm 2026, cơ quan, người có thẳm
+11|699.5|quyền chưa ban hành quyết định giá đất cụ thể thì thực hiện theo quy định tại
+11|717.5|khoản 4 Điều 7 Nghị quyết số 254/2025/QH15.
+12|82.1|ChươngIHI -
+12|94.7|ĐIỂU KHOẢN THỊ HÀNH
+12|126.0|Điều 13. Sửa đối, bỗ sung một số điều của Nghị định số 103/2024/NĐ-CP
+12|140.0|(được sửa đối, bỗ sung tại Nghị định số 291/2025/NĐ-CP) của Chính phủ quy
+12|156.6|định về tiền sử dụng đất, tiền thuê đất
+12|177.5|1. Sửa đổi, bổ sung Điều 5 như sau:
+12|197.6|“1, Giá đất tính tiền sử dụng đất được tính theo giá đất trong Bảng giá đất,
+12|212.8|hệ số điều chỉnh giá đất theo quy định tại Điều 7, Điều 8 “Nghị quyết số
+12|228.6|254/2025/QH15, quy định của Chính phủ về giá đất và hướng dẫn tại Nghị định
+12|243.7|của Chính phủ quy định chỉ tiết và hướng dẫn một số điều của Nghị quyết số
+12|257.4|254/2025/QH15 của Quốc hội quy định một số cơ chế, chính sách tháo gỡ khó
+12|274.3|khăn, vướng mặc trong tổ chức thi hành Luật Đất đai, trừ trường hợp quy định tại
+12|289.4|khoản 2, khoản 3 Điều này.
+12|310.0|2. Giá đất tính tiền sử dụng đất là giá đất cụ thể theo quy định của Luật Đắc
+12|325.8|đai năm 2024, quy định của Chính phủ về giá đất được áp dụng để tính tiền sử
+12|340.2|dụng đất đối với trường hợp giao đất để thực hiện dự án đầu tư lấn biển hoặc dự án
+12|355.0|đầu tư có hạng mục lấn biển và các trường hợp không áp dụng được bảng giá đất.
+12|376.2|3. Giá đất tính tiền sử dụng đất là giá trúng đấu giá áp dụng trong trường hợp
+12|391.0|đấu giá quyền sử dụng đất.
+12|411.8|4. Giá đất tính tiền sử dụng đất quy định tại các khoản 1, 2 và 3 Điều này
+12|427.3|được xác định theo đơn vị đồng/mét vuông (đồng/m?).”,
+12|447.5|2. Sửa đổi, bố sung Điều 6 như sau:
+12|468.4|a) Sửa đổi, bổ sung khoản 1 như sau:
+12|488.9|“1, Tiền sử dụng đất khi Nhà nước giao đất có thu tiền sử dụng đất được tính
+12|506.2|như sau:
+12|525.6|a) Trường hợp tại Phiếu chuyển thông tin của Văn phòng đăng ký đất đai
+12|541.8|hoặc bộ phận một cửa liên thông hoặc cơ quan ký hợp đồng BT (trong trường
+12|555.1|hợp giao đất, cho thuê đất để thanh toán hợp đồng BT) hoặc cơ quan, người có
+12|569.5|thâm quyền được giao nhiệm vụ lập Phiếu chuyển thông tin chuyển cho cơ quan
+12|584.6|thuế không có chỉ phí xây đựng hạ tầng:
+12|612.4|Tiền Sử: _ _ Điệntích đất tính tiễn v Giá đất tính tần sử
+12|630.0|dụng đất Sử dụng đát dụng đất
+12|651.2|Trong đó:
+12|669.6|Diện tích đất tính tiền sử dụng đất được xác định theo quy định tại Điều 4
+12|686.5|Nghị định này.
+12|704.9|Giá đất tính tiền sử dụng đất được xác định theo quy định tại Điều 5 Nghị
+12|721.8|định nảy.
+13|78.8|Thời điểm tính tiền sử dụng đất được thực hiện theo quy định tại khoản 3
+13|94.0|Điều 155 Luật Đất đai. Riêng trường hợp giao đất ở tái định cư thì thời điểm xác
+13|108.7|định giá đất và tính tiền sử dụng đất là thời điểm cơ quan, người có thẩm quyền
+13|124.6|quyết định phê duyệt phương án bồi thường, hỗ trợ, tái định cư theo quy định tại
+13|139.7|khoản 3 Điều 111 Luật Đất đai.
+13|159.8|b) Trường hợp tại Phiếu chuyển thông tin của Văn phòng đăng ký đất đai
+13|175.3|hoặc bộ phận một cửa liên thông hoặc cơ quan ký hợp đồng BT (trong trường
+13|191.2|hợp giao đất, cho thuê đất để thanh toán hợp đồng BT) hoặc cơ quan, người có
+13|205.6|thâm quyền được giao nhiệm vụ lập Phiếu chuyển thông tin chuyển cho cơ quan
+13|221.4|thuế có chỉ phí xây dựng hạ tầng:
+13|249.5|¬.x. Chỉ phí xây dựng
+13|258.8|VÀ y SÀ cự Âu Giá đấi tính hạ tầng tính trên
+13|270.4|Tiên Sử _— Điện tích đái tính x / Hền sử dựng _ 0] m2 đắt chỉ trên
+13|283.0|dụng đát tiên sử dụng đát đất Phiếu c juyễn
+13|310.0|thông tin
+13|337.7|Trong đó:
+13|354.6|Diện tích đất tính tiền sử dụng đất được xác định theo quy định tại Điều 4
+13|373.3|Nghị định này.
+13|390.6|Giá đất tính tiền sử dụng đất được xác định theo quy định tại Điều 5 Nghị
+13|409.3|định này.
+13|427.3|Thời điểm tính tiền sử dụng đất được thực hiện theo quy định tại khoản 3
+13|440.6|Điều 155 Luật Đất đai. Riêng trường hợp giao đất ở tái định cư thì thời điểm xác
+13|456.5|định giá đất và tính tiền sử dụng đất là thời điểm cấp có thâm quyền quyết định
+13|471.6|phê duyệt phương án bổi thường, hỗ trợ, tái định cư theo quy định tại khoản 3 Điều
+13|487.1|111 Luật Đất đai.
+13|507.2|Chỉ phí xây dựng hạ tầng tính trên 01 m2 đất được ghi trong Phiếu chuyển
+13|522.7|thông tin do Văn phòng đăng ký đất đai hoặc bộ phận một cửa liên thông hoặc
+13|537.8|cơ quan ký hợp đông BT (trong trường hợp giao đất, cho thuê đất đề thanh toán
+13|552.6|hợp đồng B1) hoặc cơ quan, người có thắm quyển được giao nhiệm vụ lập Phiếu
+13|567.4|chuyến thông tin chuyển cho cơ quan thuế.”
+13|588.2|b) Sửa đổi, bổ sung điểm b khoản 4 như sau:
+13|608.8|“b) Giá đất để tính tiền sử dụng đất là giá đất trong bảng giá đất, hệ số điều
+13|623.9|chỉnh giá đất (nếu có).”.
+13|641.9|3. Sửa đổi, bổ sung một số điểm, khoản của Điều 7 như sau:
+13|662.8|a) Sửa đổi, bổ sung khoản 1 như sau:
+13|684.4|“1, Khi được cơ quan nhà nước có thẩm quyền cho phép chuyển mục đích sử
+13|699.1|dụng đất để thực hiện đự án nhà ở thương mại đáp ứng đủ điều kiện quy định
+13|714.2|tại khoản 3 Điều 122 của Luật Đất đai, dự án á đầu tư hạ tầng nghĩa trang để chuyển
+13|729.7|nhượng quyền sử dụng đất gắn với hạ tầng, xây dựng cơ sở lưu giữ tro cốt quy
+13|745.2|định tại khoản 2 Điều 119 của Luật Đất đai mà phải nộp tiền sử dụng đất theo quy
+14|78.5|định tại khoản 1 và khoản 2 Điều 121, Điều 156 của Luật Đất đai thì tiền sử dụng
+14|95.0|đất được tính như sau:
+14|117.0|Tiền sử dụng đất, tiền thuê đất
+14|127.8|Tiên sử đụng đất Tiên h , g đấu của các loại đất thuộc phạm vi
+14|146.2|khi chuyỂn mục  = thị Dmn 2P S00 - thục hiện dự án trước khi „
+14|161.3|đích sử dụng đất MA 2000101: chuyên mục đích sử dụng đất
+14|173.2|địch sử dụng đất đ¡ếu có)
+14|202.0|Trong đó:
+14|220.3|a) Tiền sử dụng đất của loại đất sau khi chuyển mục đích sử dụng đất được
+14|238.0|tính như sau:
+14|261.7|T Yên sử dựng. Diện tích đất tính tiền Giá đất tính „ Chỉ phí xã
+14|276.1|đất của loại đát Sử dụng đát sau khi tiền sử dụng đát d P ?
+14|288.4|2 h Ũ ựng hạ tầng
+14|293.0|sau khi chun = chuyến mục đích theo x / theo quy định - „ ^
+14|303.5|¬.  nIÀ . tĩnh trên 0l m2
+14|309.6|mục đích sử quy định tại Điều 4 tại Điêu 5 Nghị đát (n ấu có )
+14|324.4|dụng đát Nghị định này định này
+14|363.2|b) Tiền sử dụng đất, tiền thuê đất của các loại đất thuộc phạm vi thực hiện dự
+14|378.4|án trước khi chuyển mục đích sử dụng đất (sau đây gọi là tiền đất trước khi chuyển
+14|393.5|mục đích sử dụng đất) được tính theo quy định tại khoản 2, khoản 3 Điều này.
+14|414.4|©) Trường hợp. tiền sử dụng đất của loại đất sau khi chuyển mục đích sử dụng
+14|429.1|đất nhỏ hơn hoặc bằng tiền đất trước khi chuyển mục đích sử đụng đất thì tiền sử
+14|444.2|dụng đất khi chuyển mục đích sử dụng đất bằng không (=0).”.
+14|465.1|b) Sửa đổi, bổ sung điểm b khoản 2 như sau:
+14|485.6|“b) Đối với đất trước khi chuyển. mục đích có nguồn gốc là đất nông nghiệp,
+14|500.0|đất phi nông nghiệp không phải là đất ở được Nhà nước giao đất có thu tiên sử
+14|515.2|dụng đất có thời hạn sử dụng đất hoặc được Nhà nước cho thuê đất trả tiền thuê
+14|529.9|đất một lần cho cả thời gian thuê và người sử dụng đất đã hoàn thành nghĩa vụ tài
+14|545.4|chính về tiền sử dụng đất, tiền thuê đất thì tiền đất trước khi chuyển mục đích sử
+14|560.5|dụng đất được tính như sau:
+14|587.5|VÀ Diện tích đất có thu tiền sử dụng đất, thu tiền thuê
+14|595.1|Tiên đát `
+14|601.9|trước khi đất nhân (x) giá đất tương ứng với thời hạn giao đất, Thời
+14|617.8|chuyển mạc = cho thuê đất của đất trước khi chuyển mục đích hạn sử
+14|631.4|địch sử dụn 4 4 , Ủ đựng đất
+14|644.0|đất. ế Thời hạn giao đái, cho thuê đất của đâi trước khi còn lại
+14|663.1|chuyên mục đích
+14|682.6|Trong đó:
+14|700.6|Giá đất tương ứng với thời hạn giao đất, cho thuê đất của đất trước khi chuyển
+14|715.7|mục đích là giá đất để tính tiền thuê đất trả một lần cho cả thời gian thuê quy định
+14|730.4|tại Điều 5 Nghị định này.
+15|60.5|1l§
+15|81.0|Thời hạn sử dụng đất còn lại được xác định bằng (=) thời hạn giao đất, cho
+15|96.5|thuê đất trước khi chuyển mục đích sử dụng đất trừ (-) thời gian đã sử dụng đất
+15|114.1|trước khi chuyên mục đích.
+15|132.8|Trường hợp thời hạn sử dụng đất còn lại được xác định theo công thức quy
+15|148.0|định tại điểm này không tròn năm thì tính theo tháng; thời gian không tròn tháng
+15|165.2|thi thời gian không tròn tháng từ 15 ngày trở lên được tính tròn 01 tháng, dưới 15
+15|176.4|ngày thì không tính tiền đất trước khi chuyển mục đích sử dụng đất đối với số ngày
+15|196.2|này.
+15|213.8|Trường hợp đất trước khi chuyển mục đích là đất nông nghiệp có nguồn gốc
+15|229.0|nhận chuyển nhượng hợp pháp của hộ gia đình, cá nhân được Nhà nước giao đất
+15|243.7|không thu tiền sử dụng đất thì tiền đất trước khi chuyển mục đích sử dụng đất được
+15|262.1|tính như sau:
+15|285.5|Giá đất tính tiền sử dụng đất
+15|293.4|Tiên đất trước Diện tích đất nông
+15|301.0|của loại đất nông nghiệp tương
+15|311.4|khi chuyên mục =_ nghiệp được chuyên
+15|316.1|ứng theo quy định tại Điều 5
+15|326.5|đích sử dụng đất mục đích sử dụng đát
+15|333.7|Nghị định này
+15|352.1|c) Sửa đỗi, bổ sung khoản 3 như sau:
+15|372.6|“3, Giá đất để tính tiền đất trước khi chuyển mục đích sử dụng đất đối với
+15|387.7|trường hợp quy định tại khoản 2 Điều này là giá đất quy định tại Điều 5 Nghị định
+15|401.4|này được tính tại thời điểm cơ quan nhà nước có thầm quyền ban hành quyết định
+15|418.0|cho phép chuyển mục đích sử dụng đất.”.
+15|438.5|đ) Bồ sung khoản 5 như sau:
+15|459.4|“5. Trường hợp sử dụng đất quy định tại điểm a khoản 3 và điểm d khoản 13
+15|474.1|Điều 3 Nghị quyết số 254/2025/QHI5 và được cơ quan nhà nước có thâm quyền
+15|489.2|giao đất có thu tiền sử dụng đất hoặc cho phép chuyên mục đích sử dụng đất để
+15|504.4|thực hiện dự án đầu tư mà có phần diện tích đất được Nhà nước thu hồi và giao
+15|519.5|cho người sử dụng đất để thực hiện dự án thì tính tiền sử dụng đất theo quy định
+15|534.6|tại Điêu 5 Nghị định của Chính phủ về quy định chỉ tiết một số điều của Nghị quyết
+15|549.0|số 254/2025/QH15 ngày 11 tháng 12 năm 2025 của Quốc hội quy định một số cơ chế,
+15|564.8|chính sách tháo gỡ khó khăn, vướng mắc trong tổ chức thi hành Luật Đất đai về tiền
+15|579.2|sử dụng đất, tiền thuê đất.”
+15|599.4|4. Sửa đôi, bỗ sung Điều 8 như sau:
+15|620.3|a) Sửa đổi, bỗ sung tiêu đề Điều § như sau:
+15|640.8|“Điều 8. Tính tiền sử dụng đất khi chuyên \ mục đích sử dụng đất đối với hộ
+15|657.4|gia đình, cá nhân, trừ trường hợp quy định tại điểm c khoản 2 Điều 10 Nghị quyết
+15|673.9|sô 254/2025/QH15.”.
+15|692.6|b) Sửa đổi, bỗ sung điểm a, điểm b khoản 2 như sau:
+15|713.5|“a) Đối với đất trước khi chuyên mục đích là đất nông nghiệp của hộ gia đình,
+15|729.7|cá nhân được Nhà nước giao đất không thu tiền sử dụng đất hoặc là đất nông
+15|744.5|nghiệp có nguồn gốc nhận chuyển nhượng hợp pháp của hộ gia đình, cá nhân khác
+16|77.0|được Nhà nước giao đất không thu tiền sử dụng đất thì tiền đất trước khi chuyển
+16|92.2|mục đích sử dụng đất được tính bằng (=) diện tích đất nhân (x) với giá đất tính tiền
+16|107.6|sử dụng đất của loại đất nông nghiệp tương ứng quy định tại Điều 5 Nghị định này.
+16|128.9|b) Đối với đất trước khi chuyên mục đích là đất nông nghiệp được Nhà nước
+16|143.6|cho thuê đất trả tiền thuê đất một lần cho cả thời gian thuê thì tiền đất trước khi
+16|159.5|chuyên mục đích sử dụng đất được tính như sau:
+16|187.2|Diện tích đất có thu tiền thuê đất nhân (x)
+16|204.5|giá đất tương ứng với thời hạn cho thuê
+16|209.9|Tiền đất trước
+16|212.0|l ' , Thời hạn sử
+16|223.9|đát của đât tước khi chuyên mục đích
+16|226.8|x dụng đất còn
+16|226.8|khi chuyển mục =
+16|243.4|đích sử dụng đất
+16|245.9|Thời hạn cho thuê đất của đất trước khi lại
+16|268.2|Chuyên mục địch
+16|288.4|Trong đó:
+16|305.3|Giá đất tương ứng với thời hạn cho thuê đất của đất trước khi chuyển mục
+16|324.4|đích là giá đât theo quy định tại Điều 5 Nghị định này.
+16|342.7|Thời hạn sử dụng đất còn lại được xác định bằng (=) thời hạn giao đất, thuê
+16|357.5|đất trước khi chuyển mục đích sử dụng đất trừ (-) thời gian đã sử dụng đất trước
+16|373.0|khi chuyển mục đích.
+16|393.8|Trường hợp thời gian sử dụng đất còn lại được xác định theo công thức quy
+16|408.6|định tại điểm này không tròn năm thì tính theo tháng: thời gian không tròn tháng
+16|425.2|thì thời gian không tròn tháng từ 15 ngày trở lên được tính tròn 01 tháng, dưới 15
+16|438.8|ngày thì không tính tiền sử dụng đất đối với số ngày này.”
+16|459.4|©) Sửa đối, bỗ sung điểm e khoản 3 như sau:
+16|480.2|“e) Đất trước khi chuyển mục đích là đất phi nông nghiệp theo hình thức
+16|495.4|được Nhà nước giao đất có thu tiền sử dụng đất có thời hạn hoặc được Nhà nước
+16|509.8|cho thuê đất trả tiền thuê đất một lần cho cả thời gian thuê thì tiền đất trước khi
+16|524.9|chuyên mục đích sử dụng đất được tính như sau:
+16|552.6|¬ Diện tích đất nhân (x) giá đất tương
+16|568.4|Tiên đÃI trước ứng với thời hạn giao đất, cho thuê đất
+16|583.2|khi chuyển -_ của đất trước khi chuyển mục đích x Thời hạn sử dụng
+16|602.3|mục đích sử - - đát còn lại
+16|616.7|dụng đất Thời hạn giao đất, cho thuê đất của
+16|631.4|đất trước khi chuyên mục đích
+16|659.5|Trong đó:
+16|677.5|Giá đất tương ứng với thời hạn giao đất, cho thuê đất của đất trước khi chuyên
+16|693.0|mục đích là giá đất để tính tiền thuê đất trả tiền một lần cho cả thời gian thuê theo
+16|707.8|quy định tại Điều 5 Nghị định này.
+17|78.5|Thời hạn sử dụng đất còn lại được xác định bằng (=) thời hạn giao đất, cho
+17|96.1|thuê đất trước khi chuyển mục đích sử đụng đất trừ (-) thời gian đã sử dụng đất
+17|113.8|trước khi chuyển mục đích.
+17|136.4|Trường hợp thời gian sử dụng đất còn lại được xác định theo công thức quy
+17|154.1|định tại điểm này không tròn năm thì tính theo tháng: thời gian không tròn tháng
+17|173.2|thì thời gian không tròn tháng từ 15 ngày trở lên được tính tròn 01 tháng, đưới 15
+17|188.6|ngày thì không tính tiền sử dụng đất đối với số ngày này.”.
+17|212.0|5. Sửa đổi, bổ sung khoản 5 Điều 10 như sau:
+17|235.1|“5, Giá đất tính tiền sử dụng đất đối với các trường hợp quy định tại các khoản
+17|252.4|1, 2, 3, và 4 Điều này là giá đất theo quy định tại Điều 5 Nghị định này.”.
+17|275.4|6. Sửa đổi, bố sung khoản 5 Điều I1 như sau:
+17|298.4|“5, Giá đất tính tiền sử dụng đất đối với các trường hợp quy định tại các khoản
+17|315.7|1,2, 3, và 4 Điều này là giá đất theo quy định tại Điều 5 Nghị định này.”.
+17|339.1|7. Sửa đôi, bố sung một số điều, khoản của Điều 12 như sau:
+17|360.4|a) Sửa đổi, bổ sung điểm c khoản 3 như sau:
+17|383.4|“œ) Đối với phần diện tích còn lại theo quy định tại điểm c khoản 3 Điều 140
+17|401.8|Luật Đất đai năm 2024, trường hợp được công nhận vào mục đích đất ở (nếu có)
+17|419.0|và được cấp Giấy chứng nhận thì thu tiền sử đụng đất bằng 100% tiền sử dụng đất
+17|436.0|tính theo chính sách và giá đất ở theo quy định tại Điều 5 Nghị định này tại thời
+17|452.9|điểm nộp đủ hồ sơ hợp lệ đề nghị cấp Giấy chứng nhận.”
+17|476.3|b) Sửa đổi, bỗ sung khoản 6 như sau:
+17|499.3|“6, Giá đất tính tiền sử dụng đất đối với các trường hợp quy định tại các khoản
+17|516.2|1, 2, 3, và 4 Điều này là giá đất theo quy định tại Điều 5 Nghị định này tại thời
+17|531.7|điểm người sử dụng đất nộp đủ hồ sơ hợp lệ theo quy định. ”.
+17|556.2|§. Sửa đổi, bổ sung khoản 1 Điều 15 như sau:
+17|579.2|#1. Trường hợp chủ đầu tư được gia hạn sử dụng đất của dự án theo quy định
+17|596.5|tại khoản 8 Điều 81 Luật Đất đai năm 2024 thì ngoài số tiền sử dụng đất phải nộp
+17|613.4|còn phải nộp bê sung cho Nhà nước một khoản tiền được tính như sau:
+17|644.4|Giá đất tính tiền sử
+17|655.2|h l , Thời gian gia
+17|658.4|Diện tích đâi tính — dụng đái tại thời điểm Ẽ „ ỹ
+17|671.4|Khoản VÀ cờ ở hạn (tháng)
+17|680.4|2 + _ thu tiên sử dụng cơ quan nhà nước có
+17|688.7|tiên b = „ . Xu, Ñ x 25⁄4 x
+17|696.2|sung đất được gia hạn ˆ thâm quyên ban hành
+17|712.8|sử dụng đái quyết định gia hạn sử 12
+17|731.2|dụng đất
+18|81.4|Trong đó:
+18|99.0|Giá đất tính tiền sử dụng đất tại thời điểm cơ quan nhả nước có thấm quyền
+18|114.1|ban hành quyết định gia hạn sử dụng đất là giá đất theo quy định tại Điều 5 Nghị
+18|132.8|định này.
+18|152.6|Trường hợp thời gian gia hạn không tròn tháng thì từ 15 ngày trở lên được
+18|165.2|tính tròn 01 tháng, dưới 15 ngày thì không tính khoản tiền bổ sung đối với số ngày
+18|184.0|này.”
+18|202.0|9, Sửa đổi, bỗ sung tiêu để khoán 2 Điều 16 như sau:
+18|223.2|“2, Việc khẩu trừ kinh phí bồi thường, hỗ trợ, tái định cư trong trường hợp
+18|238.0|được Nhà nước giao đất có thu tiền sử dụng đất mà người thực hiện dự án tự
+18|253.1|nguyện ứng trước kinh phí bồi thường, hỗ trợ, tái định cư cho đơn vị, tổ chức thực
+18|267.8|hiện nhiệm vụ bồi thường, hỗ trợ, tái định cư quy định tại khoản 2 Điều 94 Luật
+18|283.0|Đất đai năm 2024; không áp đụng đối với thời gian sử dụng đất tăng thêm do được
+18|298.1|gia hạn, điều chỉnh thời gian sử dụng đất và được thực hiện như sau:”.
+18|318.6|10. Sửa đôi, bổ sung một số điểm, khoản của Điều 17 như sau:
+18|339.5|a) Sửa đổi, bổ sung điểm a khoản 10 như sau:
+18|360.4|a) Tổ chức trong nước đã được miễn, giảm tiền sử dụng đất theo quy định
+18|375.5|của pháp luật mà nay chuyển nhượng, góp vốn bằng quyền sử dụng đất theo đúng
+18|390.6|quy định của pháp luật thì phải nộp cho Nhà nước khoản tiền tương ứng với số
+18|405.4|tiền sử dụng đất đã được miễn, giảm tại thời điểm giao. đất, cho phép chuyển mục
+18|420.8|đích sử dụng đất theo quy định tại điểm b khoản 3 Điều 33 Luật Đắt đai và phải
+18|435.2|nộp khoản tiền bỗ sung đối với thời gian kế từ ngày được miễn, giảm tiền sử dụng
+18|450.0|đất đến ngày chuyển nhượng, góp vôn bằng quyên sử dụng đất theo mức quy định
+18|465.1|tại điểm d khoản 2 Điều 257 Luật Đất đai năm 2024, khoản 2 Điều 50, khoản 9
+18|475.9|Điều 51 Nghị định số 103/2024/NĐ-CP (được sửa đổi, bổ sung tại điểm b khoản
+18|495.4|18, điểm đ khoản 19 Điều 1 Nghị định số 291/2025/NĐ-CP).
+18|515.9|Việc tính số tiền sử dụng đất đã được miễn, giảm phải trả cho Nhà nước thực
+18|531.0|hiện theo quy định tại Điều 6, Điều 7 Nghị định này theo chính sách tại thời điểm
+18|545.4|cơ quan nhà nước có thẩm quyền ban hành quyết định giao đất, cho phép chuyển
+18|561.2|mục dích sử dụng đất (như trường hợp không được miễn, giảm tiền sử dụng đất);
+18|576.0|riêng giá đất đề tính khoản tiền này là giá đất trong bảng giá đất, hệ số điều chỉnh
+18|591.1|giá đất (nếu có) tại thời điểm cơ quan nhà nước có thấm quyền ban hành quyết
+18|606.2|định giao đất, cho phép chuyên mục đích sử dụng đất theo quy định tại khoản 7
+18|621.0|Điều 7 Nghị quyết số 254/2025/QH15.”.
+18|642.2|b) Sửa đôi, bổ sung điểm a, b và c khoán 6 như sau:
+18|662.4|“a) Số tiền sử dụng đất được miễn, giảm phải thu hồi được tính như sau:
+18|682.6|a1) Số tiền sử dụng đất được miễn, giảm phải thu hồi (bao gồm cả trường hợp
+18|698.0|người sử dụng đất đã được miễn, giám tiền sử dụng đất theo quy định của pháp
+18|712.1|luật trước ngày Luật Đắt đai năm 2024 có hiệu lực thi hành nhưng đến nay, cơ
+18|728.6|quan, người có thâm quyền phát hiện người sử dụng đất không đáp ứng các điều
+18|743.4|kiện để được miễn, giảm tiền sử dụng đất (nếu có) theo quy định) được tính theo
+19|58.3|I9
+19|78.1|chính sách tại thời điểm cơ quan nhà nước có thẳm quyền ban hành quyết định
+19|93.2|giao đất, cho phép chuyên mục đích sử dụng đất; riêng giá đất tính theo giá đất
+19|109.1|trong bảng, giá đất, hệ sô điều chỉnh giá đất (nếu có) tại thời điểm cơ quan nhà
+19|123.8|nước có thẩm quyền ban hành quyết định giao đất, cho phép chuyển mục đích sử
+19|138.6|dụng đất cộng (+) với khoản tiền tương đương với tiền chậm nộp tiền sử dụng đất
+19|154.8|theo quy định của pháp luật về quản lý thuế từng thời kỳ.
+19|175.7|Trường hợp người sử dụng đất để nghị không áp dụng ưu đãi do không còn
+19|189.7|đáp ứng các ‹ điều kiện để được miễn, giảm (tự nguyện hoàn trả số tiền sử dụng đất
+19|204.8|đã được miễn, giảm) thì số tiền sử dụng đất được miễn, giảm phải thu hồi được
+19|220.0|tính theo chính sách tại thời điểm cơ quan nhà nước có thầm quyền ban hành quyết
+19|235.8|định giao đất, cho phép chuyển mục đích sử dụng đất; riêng giá đất tính theo giá
+19|250.9|đất trong bảng BIÁ ( đất, hệ số điều chỉnh giá đất (nếu có) tại thời điểm cơ quan nhà
+19|266.0|nước có thẩm quyền ban hành quyết định giao đất, cho phép chuyển mục đích sử
+19|281.2|dụng đất cộng (+) với khoản thu bổ sung tính trên số tiền sử dụng đất được miễn,
+19|295.9|giảm phải thu hồi theo như quy định tại điểm d khoản 2 Điều 257 Luật Đất đai
+19|312.5|năm 2024, khoản 2 Điều 50 Nghị định này.
+19|332.3|Người sử dụng đất không phải hoàn trả số tiền được miễn, giảm theo địa bàn
+19|346.7|ưu đãi đầu tư nếu trong quá trình sử dụng đất có sự thay đổi quy định về Danh
+19|362.5|mục địa bàn ưu đãi đầu tư theo quy định của pháp luật về đầu tư. l
+19|382.3|a2) Thời gian tính khoản tiền tương đương ` với tiền chậm nộp, khoản thu bỗ
+19|397.1|sung quy định tại tiết a1 điểm này tính từ thời. điểm được miễn, giảm tiền sử dụng
+19|413.3|đất đến thời điểm cơ quan, người có thâm quyền quyết định thu hỏi số tiền sử dụng
+19|429.8|đất đã được miễn, giảm.
+19|448.2|b) Cơ quan, người có thấm quyền quyết định đi giao đất, cho phép chuyển mục
+19|464.0|đích sử dụng đất thì có thẩm quyền thu hôi số tiền sử dụng đất đã được miễn, giảm.
+19|485.3|€) Trình tự, thủ tục tính, thu hồi số tiền sử đụng đất đã được miễn, giảm:
+19|504.4|cl) Trong quá trình thực hiện trình tự, thủ tục để giao đất, cấp Giấy chứng
+19|520.9|nhận cho người sử dụng đất, cơ quan có chức năng quản lý đất đai có trách nhiệm
+19|534.6|thống kê, tông hợp các trường hợp được giao đất, cấp Giấy chứng nhận mà thuộc
+19|550.8|đối tượng được miễn, giảm tiền sử dụng đất, chuyển cơ quan thuê và các cơ quan
+19|565.9|liên quan để theo đối theo quy định.
+19|586.1|Trong quá trình thực hiện, cơ quan, người có thâm quyền phát hiện người đã
+19|601.2|được miễn, giảm tiền sử dụng đất không đáp ứng điều kiện để được miễn, giảm
+19|616.7|tiền sử dụng đất (nếu có) tại thời điểm miễn, giảm hoặc sử dụng đất không đúng
+19|632.2|mục đích đã được ghí tại quyết định giao đất nhưng không thuộc trường hợp bị
+19|646.9|thu hồi đất theo quy định của pháp luật về đất đai thì cơ quan, người có thâm quyền
+19|662.8|gửi cơ quan có chức năng quản lý đất đai để chủ trì, phối hợp với các cơ quan chức
+19|680.0|năng kiêm tra, rà soát.
+19|698.8|Trường hợp sau khi kiểm tra, rà soát, xác định người đã được miễn, giảm tiền
+19|713.5|sử dụng đất không đáp ứng điều kiện để được miễn, giảm tiền sử dụng đất (tại thời
+19|729.0|điểm miễn, giảm) hoặc sử dụng đất không đúng mục đích đã được ghỉ tại quyết
+19|744.8|định giao đất nhưng không thuộc trường hợp bị thu hồi đất theo quy định của pháp
+20|78.8|luật về đất đai thì cơ quan có chức năng quản lý đất đai báo cáo Chủ tịch Ủy ban
+20|94.0|nhân dân cùng cấp quyết định thu hồi việc miễn, giảm tiền sử dụng đất và chuyên
+20|109.4|thông tin cho cơ quan thuế để tính, thu số tiền sử dụng đất phải nộp (không được
+20|124.9|miễn, giảm), khoản tiền tương đương với tiền chậm nộp tiền sử dụng đất theo quy
+20|140.4|định tại điểm a khoản nảy.
+20|161.3|c2) Trường hợp người sử dụng đất đề nghị không áp dụng ưu đãi do không
+20|176.4|còn đáp ứng các điều kiện để được miễn, giảm (tự nguyện hoàn trả số tiền sử dụng
+20|191.2|đất đã được miễn, giảm) thì có văn bản để nghị gửi cơ quan có chức năng quản lý
+20|206.3|đất đai để báo cáo Chủ tịch Ủy ban nhân dân cùng cấp quyết định thu hồi việc
+20|220.0|miễn, giảm tiền sử dụng đất và chuyển thông tin cho cơ quan thuế để tính, thu số
+20|236.2|tiền sử dụng đất phải nộp (hông được miễn, giảm), khoản thu bỗ sung theo quy
+20|251.3|định tại điểm a khoản này.”
+20|272.2|11. Sửa đổi, bễ sung khoản 6 Điều 19 như sau:
+20|293.4|“6, Căn cứ vào Phiếu chuyển thông tin do Văn phòng đăng ký đất đai hoặc
+20|308.9|bộ phận một cửa liên thông hoặc cơ quan ký hợp đồng BT (trong trường hợp
+20|323.3|giao đất, cho thuê đất để thanh toán hợp đồng B1) hoặc cơ quan, người có thâm
+20|338.8|quyên được giao nhiệm vụ lập Phiếu chuyển thông tin chuyên đến, trong đó có
+20|353.5|thông tin về: giá đất tính tiền sử dụng đất, đối tượng, diện tích, mức giảm tiền sử
+20|368.3|dụng đất, cơ quan thuế tính số tiền sử dụng đất phải nộp và số tiền sử dụng đất
+20|384.1|được giảm. Việc giảm tiền sử dụng đất được thực hiện cùng với việc tính tiên sử
+20|398.2|dụng đất phải nộp theo quy định tại Điều 20 Nghị định này.”
+20|419.0|12. Sửa đỗi, bỗ sung Điều 21 như sau:
+20|439.6|a) Sửa đổi, bễ sung điểm a khoản 1 như sau:
+20|460.4|“a) Căn cứ quyết định giao đất, quyết định chuyển mục đích sử dụng đất,
+20|473.4|quyết ‹ định điều chỉnh quy hoạch chỉ tiết, quyết định chuyên hình thức sử dụng đất,
+20|490.0|nhu cầu công nhận quyên sử đụng đất và hồ sơ mà ¡ người sử dụng đất nộp tại cơ
+20|505.4|quan có thẩm quyền theo quy định của pháp luật về đất đai, Văn phòng đăng ký
+20|520.2|đất đai hoặc bộ phận một cửa liên thông hoặc cơ quan ký hợp đồng BT (trong
+20|536.0|trường hợp giao đất, cho thuê đất để thanh toán hợp đồng BT) hoặc cơ quan,
+20|550.4|người có thâm quyền được giao nhiệm vụ lập Phiếu chuyển thông tin chuyển
+20|565.2|Phiếu chuyển hông tin cho cơ quan thuế để tính tiền sử dụng đất theo quy định
+20|582.5|của pháp luật.
+20|590.8|b) Sửa đi, bổ sung điểm b khoản 1 như sau:
+20|622.4|“b) Cơ quan thuế căn cứ các hồ sơ do Văn phòng đăng ký đất đai boặc bộ
+20|639.0|phận một cửa liên thông hoặc cơ quan ký hợp đồng BT (trong trường hợp giao
+20|651.6|đất, cho thuê đất để thanh toán hợp đồng BT) hoặc cơ quan, người có thẩm
+20|666.7|quyền được giao nhiệm vụ lập Phiếu chuyển thông tin chuyển đến, gôm:
+20|687.6|b1) Phiếu chuyển thông tín (thông tin về người sử dụng đất, diện tích đắt, vị trí
+20|702.0|đất, mục đích sử dụng đất, nguồn gÔc sử dụng đất và giá đất tính tiền sử đụng đất; đối
+20|718.6|tượng, diện tích, mức giảm tiền sử dụng đất; chỉ phí xây dựng hạ tầng (nếu có) đo
+21|81.4|cơ quan có chức năng quản lý về xây dựng xác định theo quy định của pháp luật
+21|96.8|về xây dựng).
+21|117.0|b2) Quyết định giao đất, quyết định cho phép chuyển. mục đích sử dụng đất,
+21|132.5|quyết định về phê duyệt giá đất cụ thể tính tiền sử dụng đất của dự án hoặc bảng
+21|148.7|giá đất, hệ số điều chỉnh giá đất.
+21|167.4|b3) Văn bản của Chủ tịch Ủy ban nhân đân cấp xã xác nhận số kinh phí bồi
+21|184.7|thường, hỗ trợ, tái định cư được trừ vào tiền sử dụng đất (trong trường hợp người
+21|200.2|thực hiện dự án ứng trước kinh phí bôi thường, hỗ trợ, tái định cư). Đối với trường
+21|215.3|hợp này thì hỗ sơ thực hiện theo quy định tại khoản 2 Điều 16 Nghị định này.
+21|235.8|Trong thời hạn 07 ngày làm việc, kể từ ngày nhận được đầy đủ hồ sơ quy
+21|251.3|định tại khoản này,.cơ quan thuế tính tiền sử dụng đất phải nộp, ban hành thông
+21|266.0|báo nộp tiền sử dụng đất theo quy định (Thông báo nộp tiền sử đụng đất thực hiện
+21|280.4|theo Mẫu số 01a hoặc Mẫu số 01b tại Phụ lục I ban hành kèm theo Nghị định này).
+21|302.8|Thông báo nộp tiền sử dụng đất được gửi đồng thời cho Kho bạc Nhà nước
+21|320.4|cùng câp đề theo dõi, hạch toán theo quy định.”.
+21|338.8|e) Sửa đổi, bỗ sung điểm a và điểm b khoản 2 như sau:
+21|359.3|“a) Căn cứ quyết định giao đất, quyết định cho phép chuyển mục đích sử
+21|374.8|dụng đất, quyết định chuyển hình thức sử dụng đất, đơn đề nghị (văn bản) công
+21|390.2|nhận quyền sử dụng đất của hộ gia đình, cá nhân và các hồ sơ khác theo quy định
+21|405.7|của pháp luật về đất đai, Văn phòng đăng ký đất đai hoặc bộ phận một cửa liên
+21|420.8|thông hoặc cơ quan ký hợp đồng BT (trong trường hợp giao đất, cho thuê đất
+21|435.2|để thanh toán hợp đồng BT) hoặc cơ quan, người có thâm quyền được giao nhiệm vụ
+21|447.8|lập Phiếu chuyển thông tin chuyển Phiếu chuyển thông tin cho cơ quan thuế để
+21|465.5|tính tiền sử dụng đất theo quy định của pháp luật về cấp giấy chứng nhận.
+21|486.0|b) Căn cứ Phiếu chuyển thông tin (thông tin về người sử dụng đất, điện tích
+21|501.1|đắt, vị trí đắt, mục đích sử dụng đất, nguôn gộc sử dụng đất; đối tượng, điện tích,
+21|516.2|mức giảm tiền sử dụng đất; giá đất tính tiền sử đụng đất) do Văn phòng đăng ký
+21|531.4|đất đai hoặc bộ phận một cửa liên thông hoặc cơ quan ký hợp đồng BT (trong
+21|546.5|trường hợp giao đất, cho thuê đất để thanh toán hợp đồng. BT) hoặc cơ quan,
+21|561.2|người có thâm quyền được giao nhiệm vụ lập Phiếu chuyên thông tin chuyển
+21|576.0|đến: trong thời hạn 05 ngày làm việc, kể từ ngày nhận đủ hồ sơ hợp lệ, cơ quan
+21|590.8|thuế thực hiện: tính số tiễn sử dụng đất phải nộp, số tiền sử dụng đất được giảm;
+21|606.2|ban hành thông báo nộp tiền sử đụng đất; gửi ... báo cho người sử dụng đất, cơ
+21|621.0|quan chuyển Phiếu chuyển thông tin theo quy định.”
+21|642.2|d) Sửa đổi, bổ sung khoản 5 như sau:
+21|663.8|“5. Trường hợp tính tiền sử dụng đất theo giá đất trong bảng giá đất hoặc giá
+21|678.2|đất trong bảng giá đất và hệ số điều chỉnh giá đât thì thời hạn nộp tiền sử dụng đất
+21|694.1|được thực hiện theo quy định của pháp luật về quản lý thuế. Quá thời hạn nộp tiền
+21|708.8|sử dụng đất thì người sử dụng đất phải nộp tiền chậm nộp tiền sử dụng đất theo
+21|724.7|quy định của pháp luật về quản lý thuế, trừ Trường hợp ghi nợ tiền sử dụng đất quy
+21|739.4|định tại khoản 2 Điều 22 Nghị định này.”
+22|81.0|đ) Sửa đôi, bố sung khoản 6 như sau:
+22|101.5|“6, Việc tính, thu số tiền sử dụng đất đã được miễn, giảm và khoản tiền tương
+22|117.4|đương tiền chậm nộp hoặc khoản thu bổ sung (nếu có) trong trường hợp phải hoàn
+22|132.5|trả tiền sử dụng đất đã được miễn, giảm thực hiện theo quy định tại khoản 6, khoản
+22|150.1|7 Điều 17 Nghị định này.”.
+22|168.5|13. Sửa đổi, bổ sung khoản 1, khoản 2 Điều 26 như sau:
+22|189.7|“1. Trường hợp thuê đất trả tiền thuê đất hằng năm không thông qua hình
+22|207.4|thức đầu giá:
+22|227.5|Đơn giá Tỷ lệ phân _ Chỉ phí xây dựng
+22|245.5|b „ Giá đất hạ táng tính trên
+22|253.4|thuê đát trăm (2ô) tính Aw ẤT D1 vua
+22|262.1|š = cày cà tínhiiên  - 01 m2 đái ghi trên
+22|270.4|hãng ẩơn giá thuê v .# 2
+22|279.0|š Làm thuê đát Phiêu chuyên
+22|287.3|năm đất nhân +
+22|295.9|thông tin
+22|315.4|a) Tỷ lệ phần trăm (%) tính đơn giá thuê đất một năm là từ 0,25% đến 3%.
+22|336.2|Căn cứ vào thực tế địa phương, Ủy ban nhân dân cấp tỉnh quy định mức tỷ lệ
+22|350.3|phần trăm (%) tính đơn giá thuê đất theo từng khu VỰc, tuyến đường tương ứng
+22|366.5|với từng mục đích sử dụng đất (có xem xét đến yếu tố diện tích đất được phép xây
+22|383.8|dựng, điện tích không được phép xây dựng mà chỉ sử dụng vào mục đích làm cảnh
+22|397.1|quan, phụ trợ) sau khi xin ý kiến của Hội đồng nhân dân cùng cấp.
+22|418.0|b) Giá đất để tính tiền thuê đất là giá đất theo quy định tại Điều 5 Nghị định
+22|435.6|này; được xác định theo đơn vị đông/mét vuông (đông/m2).
+22|454.0|2. Trường hợp thuê đất trả tiền thuê đất một lần cho cả thời gian thuê không
+22|469.1|thông qua hình thức đấu giá, giá đất để tính tiền thuê đất là giá đất theo quy định
+22|483.8|tại Điều 5 Nghị định này; được xác định theo đơn vị đồng/mét vuông (đồng/m2);
+22|499.0|cụ thê như sau:
+22|520.2|a) Trường hợp tại Phiếu chuyển thông tin của Văn phòng đăng ký đất đai
+22|536.0|hoặc bộ phận một cửa liên thông hoặc cơ quan ký hợp đồng BT (trong trường
+22|550.4|hợp giao đất, cho thuê đất để thanh toán hợp đồng BT) hoặc cơ quan, người có
+22|565.6|thâm quyền được giao nhiệm vụ lập Phiếu chuyển thông tin chuyển cho cơ quan
+22|580.7|thuế không có chỉ phí xây dựng hạ tầng:
+22|622.8|Đơn giá thuê Giá đất theo mục đích sử dụng đất thuê
+22|638.3|đất trỏ tiên l °
+22|647.6|thuê đất một - = Thời hạn
+22|661.0|thuê đất
+22|666.4|lần cho cả thời Thời hạn sử dụng đất của giá đất trong
+22|681.8|gian thuê Bảng giá đất (theo quy định của Chính
+22|697.3|phủ về giá đái)
+22|717.8|b) Trường hợp tại Phiếu chuyển thông tin của Văn phòng đăng ký đất đai
+22|733.7|hoặc bộ phận một cửa liên thông hoặc cơ quan ký hợp đồng BT (trong trường
+22|747.4|hợp giao đất, cho thuê đất để thanh toán hợp đồng BT) hoặc cơ quan, người có
+23|80.6|thâm quyền được giao nhiệm vụ lập Phiếu chuyển thông tin chuyển cho cơ quan
+23|96.1|thuế có chỉ phí xây dựng hạ tầng:
+23|126.7|Đơn giá thuê đÁ Đơn giá thuê đái Chỉ phí xây dựng hạ tầng
+23|143.6|trả tiên thuê đát một _ — tính theo quy định „ ˆ x1 ĂẮ
+23|151.9|À TH . . - _ tính trên 01 m2 đâi ghi trên
+23|161.3|lần cho cả thời gian tại điêm a khoản > TA có,
+23|170.3|l / Phiêu chuyên thông tin
+23|178.2|thuê này
+23|206.3|©) Trường hợp giá đất tính tiền thuê đất là giá đất cụ thể theo quy định của
+23|221.4|Luật Đất đai năm 2024 hoặc trường hợp hệ số điều chỉnh giá đất hoặc bảng giá đất
+23|236.9|được xác định chưa bao gồm chỉ phí xây đựng hạ tầng thì căn cứ tính tiền thuê đất
+23|252.0|không bao gồm chỉ phí xây dựng hạ tầng của dự án.”.
+23|272.9|14. Sửa đỗi, bổ sung khoản 1 Điều 29 như sau:
+23|294.1|“1, Trường hợp cho thuê đất không thông qua hình thức đấu giá quyền sử
+23|309.2|dụng đất, căn cứ giá đất cụ thể do Chủ tịch Ủy ban nhân dân cấp có thâm quyền
+23|324.4|quyết định, giá đất tại Bảng giá đất, hệ số điều chỉnh giá đất, chỉ phí xây dựng hạ
+23|339.8|tầng (nếu có), mức tỷ lệ phân trăm (%) để tính đơn giá thuê đất, mức đơn giá thuê
+23|355.0|đất đối với công trình ngầm, mức đơn giá thuê đất có mặt nước, Phiếu chuyển
+23|370.1|thông tin do Văn phòng đăng ký đất đai hoặc bộ phận một cửa liên thông hoặc
+23|385.2|cơ quan ký hợp đông BT (trong trường hợp giao đất, cho thuê đất để thanh toán
+23|400.0|hợp đồng BT) hoặc cơ quan, người có thâm quyên được giao nhiệm vụ lập. Phiếu
+23|415.4|chuyên thông tin chuyển đến, Thuế tỉnh, thành phố (đối với tổ chức, người gốc Việt
+23|430.9|Nam định cư ở nước ngoài, tổ chức có vốn đầu tư nước ngoài), Thuế cơ sở (đối với
+23|446.0|các trường hợp còn lại) xác định đơn giá thuê đất trả tiên thuê đất hằng năm, đơn
+23|460.8|giá thuê đất trả tiền thuê đất một lần cho cả thời gian thuê.”.
+23|481.7|15. Sửa đôi, bỗ sung điểm a khoản 4 Điều 30 như sau:
+23|502.6|a) Trường hợp chủ đầu tư được gia hạn sử dụng đất của dự án theo quy định
+23|517.3|tại khoản § Điều 81 Luật Đất đai năm 2024 thì ngoài số tiền thuê đất phải nộp, chủ
+23|531.7|đầu tư còn phải nộp bễ sung cho Nhà nước một khoản tiền được tính như sau:
+23|563.4|? jê (9 ~ -
+23|563.4|Điện tích Giá đất tính tiền thuê „ở “ „ Thời gian
+23|578.5|Khoản — đất tính thư 1á đất tính tiên thuê ính đơn giá gia hạn
+23|593.6|đất tại thời điểm cơ thuê đất do (tháng)
+23|600.1|tiền __ tiền thuê đất cua ñ .
+23|613.4|= x quan có thẩm quên x UWban x
+23|617.0|b F4 đi , 1
+23|623.2|658” ban hành Quyết định — nhân dân
+23|637.9|sung hạn sử dụng - : ⁄ Ấy
+23|647.3|đất gia hạn sử dụng đái cấp tỉnh quy 12
+23|665.3|định
+23|684.0|Trong đó:
+23|700.9|Giá đất tính tiền thuê đất nêu trên là giá đất theo quy định tại Điều 5 "Nghị
+23|719.6|định này.
+24|81.0|Giá đất và tỷ lệ (%) tính đơn giá thuê đất được xác định tương ứng với mục
+24|98.3|đích sử dụng đất được Nhà nước cho thuê;
+24|119.9|Trường hợp thời gian gia hạn không tròn tháng thì từ 15 ngày trở lên được
+24|135.0|tính tròn 01 tháng, dưới 15 ngày thì không tính khoản tiên bô sung đôi với sô ngày
+24|148.3|này.”.
+24|168.8|16. Bố sưng khoản 4a vào Điều 34 như sau:
+24|190.1|4a. Trường hợp sử dụng đất quy định tại điểm a khoản 3 và điểm d khoản
+24|205.6|13 Điều 3 Nghị quyết số 254/2025/QH15 và được cơ quan nhà nước có thâm quyền
+24|220.7|cho thuê đất hoặc cho phép chuyển mục đích sử dụng đất để thực hiện dự án đầu
+24|235.8|tư mà có phân diện tích đất được Nhà nước thu hồi và giao cho người sử dụng đất
+24|250.9|để thực hiện dự án thì tính tiền thuê đất theo quy định tại Điều 5 Nghị định của
+24|266.0|Chính phủ về quy định chỉ tiết một số điều của Nghị quyết số 254/2025/QH15 ngày
+24|281.2|11 tháng 12 năm 2025 của Quốc hội quy định một số cơ chế, chính sách tháo gỡ khó
+24|296.3|khăn, vướng mắc trong tổ chức thi hành Iuật Đất đai về tiền sử dụng đất, tiên thuê
+24|311.4|đất.”.
+24|331.9|17. Sửa đôi, bỗ sung điểm a khoản 2 Điều 37 như sau:
+24|353.2|“2. Trường hợp thuê đất trả tiền thuê đất một lần cho cả thời gian thuê.
+24|374.0|a) Đối với trường hợp được miễn tiền thuê đất theo quy định tại Điều 39 Nghị
+24|391.3|định này: :
+24|425.9|¬ Đơn giá thuê đất trả tiền thuê đất một
+24|437.0|Tiên thuê
+24|443.2|¬ lần của thời hạn thuê sau khi đã trừ đi Diện tích phải
+24|454.0|đái phải  = X 2y :T ; co Ấ  IÀ ^ x4
+24|463.0|nồ thời gian được miên theo quy định tại nộp tiên thuê đất
+24|478.1|Điều 39 Nghị định này
+24|501.8|Trong đó:
+24|520.2|Trường hợp giá đất tính thu tiền thuê đất là giá đất trong bảng giá đất thì:
+24|552.6|Đơn giá thuê đất
+24|560.9|ơn giá thuê đá Thời hạn thuê
+24|571.0|trả tiễn thuê đất Giá đất theo mục đích sử dụng đết khi đã
+24|586.4|một lần của thời đất thuê _——
+24|598.7|hạn thuê sau khi tự đi thời
+24|614.2|đã trừ đi thời — = gian được
+24|630.0|gian được miễn Thời hạn sử dụng đất của giá mới theo quy
+24|645.1|theo quy định tại đất trong Bảng giá đất (theo định lại Điễu
+24|661.0|Điểu 39 Nghị quy định của Chính phủ về giá » Nghị định
+24|678.2|định này đất) nay
+24|701.3|Trường hợp giá đất tính thu tiền thuê đất là giá đất trong bảng giá đất, hệ số
+24|717.5|sử dụng đất thì:
+25|89.6|b4 ng Thời hạn thuê
+25|108.7|lát trả tiên thuê , £ _
+25|112.0|đất một lần của Giá đất theo mục đích sử đẩt sau khi đã
+25|127.4|thời hạn thuê đụng đất thuê lai lêN Z Hệ số
+25|146.2|sau khi đã trừẩi = h _. * điêu
+25|161.6|thời gian được Thời hạn sử dụng đất của đình tại Đi W chỉnh
+25|177.1|miễn theo quy giá đái trong bảng giá đất 30 Nghị định giá đất
+25|193.0|định tại Điểu 39 (theo quy định của Chính MỸ :
+25|208.4|Nghị định này phủ vê giá đá) ?
+25|231.8|18. Sửa đổi, bổ sung một số khoản, điểm của Điều 38 như sau:
+25|253.8|a) Sửa đổi, bổ sung khoản 1 như sau:
+25|274.0|“1. Người được Nhà nước cho thuê đất phải làm thủ tục để được miễn tiền
+25|292.7|thuê đât một sô năm, giảm tiên thuê đât theo quy định:
+25|311.4|a) Trường hợp thuộc đối tượng được miễn tiền thuê đất một số năm hoặc
+25|327.2|giảm tiền thuê đất nhưng người được Nhà nước cho thuê đất không làm thủ tục đễ
+25|343.4|được miễn, giảm tiền thuê đất thì phải nộp tiền thuê đất theo quy định của pháp
+25|358.9|luật. Trường hợp chậm làm thủ tục để được miễn, giảm tiền thuê đất thì người sử
+25|374.4|dụng đất chỉ được miễn, giảm tiền thuê đất cho thời gian ưu đãi miễn, giảm tiền
+25|389.9|thuê đất còn lại tính từ thời điểm làm thủ tục hợp lệ đề được miễn, giảm tiền thuê
+25|405.4|đất theo quy định; khoảng thời gian chậm làm thủ tục không được miễn, giảm tiền.
+25|423.7|thuê đất.
+25|442.1|b) Trường hợp tại thời điểm làm thủ tục để được miễn tiền thuê đất mà đã hết
+25|458.6|thời gian được miễn tiền thuê đất theo quy định tại Điều 39 Nghị định này thì
+25|473.8|người sử đụng đất không được miễn tiền thuê đất.”.
+25|494.6|b) Sửa đổi, bỗ sung điểm a khoản 7 như sau:
+25|516.2|“a) Trường hợp được Nhà nước cho thuê đất trả tiền thuê đất một lần cho cả
+25|531.4|thời gian thuê đã được miễn, giảm tiền thuê đất theo quy định của pháp luật mà
+25|546.5|nay chuyên nhượng, góp vốn bằng quyền sử dụng đất theo đúng quy định của pháp
+25|562.3|luật thì phải nộp cho Nhà nước khoản tiền tương ứng với số tiền thuê đất đã được
+25|577.4|miễn, giảm tại thời điểm cho thuê đất, cho phép chuyển mục đích sử dụng đất theo
+25|592.6|quy định tại điểm b khoản 3 Điều 33 Luật Đất đai và phải nộp khoản tiền bổ sung
+25|608.0|đối với thời gian kế từ ngày được miễn, giảm tiền thuê đất đến ngày chuyển
+25|624.2|nhượng, góp vôn bằng quyền sử dụng đất theo mức quy định tại điểm đ khoản 2
+25|639.4|Điều 257 Luật Đất đai năm 2024, khoản 2 Điều 50, khoản 9 Điều 51 Nghị định số
+25|655.6|103/2024/NĐ-CP (được sửa đổi, bỗ sung tại điểm b khoản 18, điểm đ khoản 19
+25|670.7|Điều 1 Nghị định số 291/2025/NĐ-CP).
+25|692.3|Việc tính số tiền thuê đất đã được miễn phải trả cho Nhà nước thực hiện theo
+25|707.4|quy định tại khoản 2 Điều 30, Điều 34 Nghị định này theo chính sách tại thời điểm
+25|724.3|cơ quan nhà nước có thẩm quyền ban hành quyết định cho thuê đất, cho phép
+25|739.4|chuyển mục đích sử dụng đất (như trường hợp không được miễn, giảm tiền thuê
+26|79.6|đất); riêng giá đất đề tính khoản tiền này là giá đất trong bảng giá đất, hệ số điều
+26|96.1|chỉnh giá đất (nếu có) tại thời điểm cơ quan nhà nước có thâm quyển ban hành
+26|111.6|quyết định cho thuê đất, cho phép chuyển mục đích sử dụng đất theo quy định tại
+26|127.4|khoản 7 Điều 7 Nghị quyết số 254/2025/QH15.”.
+26|149.0|19. Sửa đổi, bổ sung Điều 41 như sau:
+26|170.6|“Điều 41. Trình tự, thủ tục, thẩm quyền miễn, giảm tiền thuê đất
+26|192.2|1. Trường hợp được miễn tiền thuê đất cho cá thời gian thuê thì không thực
+26|208.1|hiện thủ tục xác định giá đất, tính tiền thuê đất được miễn theo quy định tại khoản
+26|223.6|3 Điều 157 Luật Đất đai năm 2024. Người sử dụng đất được miễn tiền thuê đất
+26|239.4|không phải thực hiện thủ tục đề nghị miễn tiền thuê đất.
+26|260.6|Trường hợp được Nhà nước cho thuê đất trả tiền thuê đất hằng năm và được
+26|276.1|miễn tiền thuê đất một số năm theo quy định tại Điều 39 Nghị định này (hoặc được
+26|291.6|trừ kinh phí bồi thường, hỗ trợ, tái định cư theo hình thức quy đổi thành số năm,
+26|307.1|tháng hoàn thành nghĩa vụ tài chính về tiền thuê đất) thì trước thời điểm hết thời
+26|322.6|hạn được miễn tiền thuê đất (hoặc thời điểm kết thúc thời gian hoản thành nghĩa
+26|338.8|vụ tài chính do được trừ kinh phí bồi thường, hỗ trợ, tái định cư) tối thiểu 06 tháng,
+26|354.6|người sử dụng đất phải đi làm thủ tục kê khai nộp tiền thuê đất theo quy định tại
+26|369.7|Nghị định này. Trường hợp người sử dụng đất chậm làm thủ tục kê khai nộp tiền
+26|385.6|thuê đất theo quy định thì phải nộp số tiền thuê đất truy thu hằng năm theo chính
+26|401.0|sách và giá đất của từng năm; đồng thời, phái nộp số tiền tương đương tiền chậm
+26|416.5|nộp tiền thuê đất theo quy định của pháp luật về quản lý thuế tính trên số tiền thuê
+26|432.4|đất phải nộp đối với thời gian chậm làm thủ tục kê khai nộp tiền thuê đất.
+26|453.6|Văn phòng đăng ký đất đai hoặc bộ phận một cửa liên thông hoặc cơ quan
+26|469.4|ký hợp đồng BT (trong trường hợp giao đất, cho thuê đất để thanh toán hợp
+26|484.6|đồng BT) hoặc cơ quan, người có thấm quyền được giao nhiệm vụ lập Phiếu
+26|500.0|chuyển thông tin phải chuyển Phiếu chuyển thông tin sang cơ quan thuế để tính
+26|515.5|tiền sử dụng đất, tiền thuê đất theo quy định tại Điều 42 và 43 Nghị định này.
+26|537.1|2. Trường hợp được miễn tiền thuê đất một số năm, người thuê đất nộp hồ
+26|552.6|sơ đề nghị miễn tiền thuê đất theo cơ chế một cửa liên thông. Văn phòng đăng
+26|568.1|ký đất đai hoặc bộ phận một cửa liên thông hoặc cơ quan ký hợp đồng BT (trong
+26|583.9|trường hợp giao đất, cho thuê đất để thanh toán hợp đồng BT) hoặc cơ quan,
+26|599.4|người có thâm quyền được giao nhiệm vụ lập Phiếu chuyên thông tin; trong đó
+26|615.2|có thông tin về: giá đất tính tiền thuê đất, đối tượng, điện tích, thời gian được
+26|630.7|miễn tiền thuê đất; chuyển Phiến chuyển thông tin cho người sử dụng đất và cơ
+26|646.2|quan thuế để theo đõi và thực hiện thủ tục tính tiền thuê đất trả tiền thuê hằng
+26|661.7|năm khi hết thời gian được miễn hoặc để cơ quan thuế tính và thông báo tiền
+26|677.2|thuê đất nộp một. lần cho cả thời gian thuê sau khi trừ đi thời gian được miễn
+26|692.3|tiền thuê đất một số năm theo quy định tại điểm a khoản 2 Điều 37 Nghị định này.
+26|714.2|3. Trường hợp được giảm tiền thuê đất thì người thuê đất phải nộp hồ sơ
+26|729.0|để nghị giảm tiền thuê đất theo cơ chế một cửa liên thông. Văn phòng đăng ký
+26|744.5|đất đai hoặc bộ phận một cửa liên thông hoặc cơ quan ký hợp đồng BT (trong
+27|81.4|trường hợp giao đất, cho thuê đất để thanh toán hợp đồng BT) hoặc cơ quan,
+27|97.2|người có thâm quyền được giao nhiệm vụ lập Phiếu chuyển, thông tin; trong đó
+27|112.7|ngoài nội dung về thông tin địa chính, có thông tin về: giá đất tính tiền thuê đất,
+27|128.5|đối tượng, điện tích, mức giảm tiền thuê đất; chuyển Phiếu chuyển thông tin
+27|139.7|cho người sử dụng đất và cơ quan thuế. Cơ quan thuế tính số tiền thuê đât được
+27|159.8|giảm, số tiền thuê đất phải nộp và ban hành Thông báo thu tiền thuê đất theo
+27|178.6|quy định.”.
+27|197.3|20. Sửa đỗi, bổ sung tiêu đề khoản 1 Điều 42 như sau:
+27|218.9|“1. Căn cứ Phiếu chuyên thông tin (trong đó có thông tin diện tích, vị trí, mục
+27|234.4|đích, hình thức thuê đất, thời hạn thuê đất; đối tượng, điện tích miễn tiền thuê đất
+27|250.2|một số năm, giảm tiền thuê đất; thời gian miễn một số năm, thời gian giảm, mức
+27|266.0|giảm tiên thuê đất, chỉ phí xây dựng hạ tầng (nếu có) do cơ quan có chức năng
+27|280.1|quản lý về xây dựng xác định theo quy định của pháp luật về xây dựng); quyết định
+27|297.4|giá đất, đơn giá cho thuê đất xây dựng công trình ngầm của Ủy ban nhân dân cấp
+27|312.8|tỉnh; bảng giá đất, hệ số điều chỉnh giá đất, mức tỷ lệ (%) để tính tiền thuê đất do
+27|328.3|Ủy ban nhân dân cấp tỉnh quy định; cơ quan thuế tổ chức việc tính, thu, nộp tiền
+27|344.2|thuê đất như sau:”
+27|354.6|21. Sửa đỗi, bổ sung Điều 44 như sau:
+27|387.4|a) Sửa đổi, bổ sung điểm a khoản 2 như sau:
+27|409.3|“a) Xác định địa điểm, vị trí, diện tích, loại đất, mục đích sử đụng đất, thời
+27|425.2|điểm tính tiền sử dụng đất, tiền thuê đất (bao gồm thời điểm bàn giao đất thực tế
+27|441.7|đối với trường hợp tính tiền nộp bễổ sung quy định tại khoản 2 Điều 50, khoản 9
+27|457.9|Điều 51 Nghị định này), thời hạn thuê đất, đơn giá thuê đất theo quy định tại khoản
+27|474.1|2 Điều 29 Nghị định này, giá đất cụ thể, giá đất tại bảng giá đất, hệ số điều chỉnh
+27|490.3|giá đất trong các trường hợp phát sinh nghĩa vụ về tiền sử dụng đất, tiền thuê đất,
+27|506.2|tiền nộp bổ sung theo quy định tại Nghị định này (bao gồm cả trường hợp xác định
+27|522.7|khoản tiền sử dụng đất, tiền thuê đất của loại đất trước khi chuyển mục đích, trước
+27|538.6|khi điều chỉnh quy hoạch chỉ tiết, điều chỉnh quyết định giao đất, cho thuê đất);
+27|554.4|Phiếu chuyển thông tin (hông: tin về người sử dụng đất, diện tích đất, vị trí đất,
+27|569.5|mục đích sử dụng đất, nguồn gốc sử dụng đất và giá đất; đối tượng, điện tích miễn
+27|586.1|tiền thuê đất một số năm, giảm tiền sử dụng đất, tiền thuê đất; thời gian miễn một
+27|602.3|số năm, thời gian giảm, mức giảm tiền sử dụng đất, tiền thuê đất, chỉ phí xây dựng
+27|618.8|hạ tầng (nếu có) do Cơ quan có chức năng quản lý về xây dựng xác định theo quy
+27|635.8|định của pháp luật về xây dựng).”.
+27|657.4|b) Sửa đổi, bể sung điểm a khoản 3 như sau:
+27|681.1|“a) Căn cứ quy định tại Nghị định này và Phiếu chuyển thông tin do Văn
+27|695.9|phòng đăng ký đất đai hoặc bộ phận một của liên thông hoặc cơ quan ký hợp
+27|711.4|đồng BT (trong trường hợp giao đất, cho thuê đất để thanh toán hợp đồng BT)
+27|729.4|hoặc cơ quan, người có thâm quyền được giao nhiệm vụ lập Phiếu chuyển thông
+27|744.8|tin chuyển đến, cơ quan thuế thực hiện tính tiền sử dụng đất, tiền thuê đất (bao
+28|80.3|gồm cả tiền thuê đất có mặt nước, tiền thuê đất để xây dựng công trình ngầm, công
+28|96.8|trình ngầm nằm ngoài phần không gian sử dụng đất theo quy định tại khoản 3 Điều
+28|113.8|27 Nghị định này); tiền đất trước khi chuyển mục đích sử đụng đất theo quy định
+28|130.0|tại Điều 7, Điều 8, Điều 34; khoản tiền bổ sung theo quy định tại Điều 15, khoản
+28|146.5|4 Điều 30, khoản 2 Điều 50, khoản 9 Điều 51; số tiền sử dụng đất, tiền thuê đất
+28|163.1|được miễn, giảm phải thu hồi theo quy định tại Điều 17, Điều 38 Nghị định này,
+28|178.9|Nghị định của Chính phủ quy định chỉ tiết một số điều của Nghị quyết số
+28|195.5|254/2025/QH15 ngày 11 tháng 12 năm 2025 của Quốc hội quy định một số cơ chế,
+28|211.7|chính sách tháo gỡ khó khăn, vướng mắc trong tổ chức thi hành Luật Đất đai về tiền
+28|227.9|sử dụng đất, tiền thuê đất; số tiền sử dụng đất, tiền thuê đất được giảm và thông báo
+28|244.4|cho người sử dụng đất theo quy định tại Nghị định này.”.
+28|266.4|22. Sửa đổi, bổ sung khoản 6 Điều 48 như sau:
+28|288.4|“6. Quy định quy trình luân chuyển hồ sơ xác định nghĩa vụ tài chính về
+28|304.9|đất đai trong quy định về thủ tục hành chính về đất đai.
+28|326.5|Quy trình luân chuyển hồ sơ xác định nghĩa vụ tài chính về đất đai được
+28|342.7|quy định căn cứ quy định về trình tự, thủ tục giao đất, cho thuê đất, cho phép
+28|357.5|chuyển mục đích sử dụng đất, công nhận quyền sử dụng đất, gia hạn sử dụng
+28|375.5|đất, điều chính thời hạn sử đụng đất, chuyển hình thức sử dụng đất, đăng ký
+28|391.7|biến động đất đai, xác định giá đất tính tiền sử dụng đất, tiền thuê đất và quy
+28|407.9|định về trình tự, thủ tục tính, thu, nộp tiền sử dụng đất, tiền thuê đất theo quy
+28|424.1|định tại Nghị định này; trong đó quy định cụ thể thời hạn kể từ thời điểm có
+28|439.9|quyết định giao đất, cho thuê đất, cho phép chuyển mục đích sử dụng đất, gia
+28|456.1|hạn sử dụng đất, điều chỉnh thời hạn sử dụng đất, chuyển hình thức sử dụng đất,
+28|472.7|hoặc kể từ thời điểm nộp hồ sơ công nhận quyền sử dụng đất, đăng ký biến động
+28|488.9|đất đai, Văn phòng đăng ký đất đai hoặc bộ phận một của liên thông hoặc cơ
+28|505.4|quan ký hợp đồng BT (trong trường hợp giao đất, cho thuê đất để thanh toán
+28|521.6|hợp đồng BT) hoặc cơ quan, người có thâm quyền được giao nhiệm vụ phải
+28|537.5|chuyển Phiếu chuyên thông tin sang cơ quan thuế để tính tiền sử dụng đất, tiền
+28|554.0|thuê đất; quy định rõ thời hạn cơ quan nhà nước có thâm quyền phải xác định
+28|569.9|và quyết định giá đất tính tiền sử dụng đất, tiền thuê đất.
+28|591.8|Khi Ủy ban nhân dân cấp tỉnh quy định trình tự, thủ tục hành chính về đất đai
+28|608.4|phải quy định rõ trách nhiệm của cơ quan, người có thâm quyển tại địa phương
+28|625.0|trong từng bước thực hiện thủ tục; thời gian tối đa thực hiện các thủ tục; thành phần
+28|640.8|hồ sơ phải nộp, trong đó có giấy tờ chứng minh thuộc đối tượng được miễn, giảm
+28|657.0|nghĩa vụ tài chính (nếu có); các mẫu thực hiện thủ tục hành chính phải quy định rõ
+28|673.2|các thông tin bắt buộc làm cơ sở xác định nghĩa vụ tài chính về đất đai (trong đó có
+28|689.0|thông tin về giảm tiền sử dụng đất, tiền thuê đất, thời gian miễn một số năm; các
+28|705.6|khoản được trừ vào nghĩa vụ tải chính; thông tin về biến động quyền sử dụng đất,
+28|721.1|tài sản gắn liền với đất).
+29|77.8|Trong thời gian chưa ban hành quy định về trình tự, thủ tục hành chính về đất
+29|94.0|đai quy định tại khoản này thì Ủy ban nhân dân cấp tỉnh quyết định việc áp dụng
+29|110.5|trình tự, thủ tục hành chính về đất đai theo quy định của pháp luật trước ngày Nghị
+29|127.1|định này có hiệu lực thi hành hoặc quyết định trình tự, thủ tục hành chính về đất
+29|143.3|đai đối với - „trường bọn cụ thể.”,
+29|159.5|23. Sửađỗi, thả sung khềàm 3 Điều 50 như sau:
+29|180.0|“Trường) hớp hộ gia đình, vá nhân đã được ghi nợ tiền sử dụng đất trên Giấy
+29|200.9|chứng nhận theo quy định của pháp luật từng thời kỳ nhưng đến trước ngày Nghị
+29|218.2|định này cổ hiệu lực thi hành mà chưa thanh toán hết nợ tiền sử đụng đất thì tiếp
+29|233.3|tục thanh toần. điền sử 7 dụng đ đất còn nợ theo chính sách và giá đất tại thời điểm cấp
+29|250.6|Giấy chứng nhật" (hoặc. .thếo số tiền ghi trên Giấy chứng nhận đã được xác định
+29|271.4|theo đúng quy định của pháp luật).
+29|290.5|Thời hạn thanh toán nợ tiền sử dụng đất thực hiện theo quy định tại Nghị định
+29|306.7|của Chính phủ về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất; Nghị
+29|322.9|định của Chính phủ về điều tra cơ bản đất đai; đăng ký, cấp giấy chứng nhận quyền
+29|339.1|sử dụng đất, quyền sở hữu tài sản gắn liền với đất và hệ thống thông tin đất đai và
+29|355.3|Điều 22 Nghị định này.”.
+29|377.6|24. Thay thế, bãi bỏ một số từ, cụm từ như sau:
+29|399.2|a) Thay thế các cụm từ: “Giá đất ở quy định tại Bảng giá đất” tại điểm a khoản
+29|415.4|1, điểm a khoản 2, điểm a, điểm b khoản 3, điểm a, điểm b khoản 4 Điều 10; điểm
+29|431.6|a, điểm b khoản 1, điểm a, điểm b khoản 2, điểm a, điểm b khoản 3, điểm a khoản
+29|447.5|4 Điều 11; điểm a khoản 3 Điều 12 và cụm từ “Giá đất của loại đất được công
+29|464.0|nhận quy định tại bảng giá đất” tại điểm b khoản 1, điểm b khoản 2, điểm c, điểm
+29|480.2|d khoản 3, điểm c, điểm d khoản 4 Điều 10; điểm c khoản 1, điểm c khoản 2, điểm
+29|496.4|c khoản 3, điểm b khoản 4 Điều 11 thành “Giá đất tính tiền sử dụng đất”.
+29|518.0|Thay thể cụm từ “Ủy ban nhân dân cấp xã” tại khoản 2 Điều 52 Nghị định số
+29|534.6|103/2024/NĐ-CP (được sửa đổi, bỗ sung tại điểm a khoản 2 Điều 1 Nghị định số
+29|550.4|291/2025/NĐ-CP) thành “Chủ tịch Ủy ban nhân dân cấp xã”.
+29|572.4|b) Bỏ cụm từ “, dịch vụ phi hàng không” tại điểm a khoản 1 Điều 40.
+29|592.6|Điều 14. Điều khoản thi hành
+29|617.4|1. Nghị định này có hiệu lực thi hành từ ngày 31 tháng 01 năm 2026.
+29|638.6|2. Trong trường hợp các văn bản quy phạm pháp luật dẫn chiếu tại Nghị định
+29|653.4|này được sửa đổi, bỗ sung, thay thế thì thực hiện theo quy định tương ứng tại văn
+29|669.2|bản sửa đôi, bố sung, thay thế đó.
+29|691.2|3. Bãi bỏ Điều 3, khoản 4 Điều 18, khoản 7 và khoản 8 Điều 19, Điều 23,
+29|708.1|khoản 6 Điều 39, khoản 4 Điều 40 Nghị định số 103/2024/NĐ-CP.
+29|729.7|Bãi bỏ Quyết định về việc giảm tiền thuê đất thực hiện theo Mẫu số 02 tại
+29|747.0|Phụ lục H ban hành kèm theo Nghị định số 103/2024/NĐ-CP.
+30|52.2|4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan
+30|66.2|thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung
+30|82.8|ương trong phạm vỉ chức năng, nhiệm vụ của mình chịu trách nhiệm hướng dẫn
+30|104.8|và thi hành Nghị định này.
+30|122.4|TM. CHÍNH PHỦ
+30|134.3|Nơi nhận:
+30|136.4|KT, ., THỦ TƯỚNG
+30|147.2|Ban Bí thư Trung ương Đảng;
+30|159.5|Thủ tướng, các Phó Thủ tướng Chính phủ;
+30|171.7|Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, ,
+30|183.2|HĐND, UBND các tỉnh, thành phố trực thuộc trung
+30|197.6|Văn phòng Trung ương và các Ban của Đảng;
+30|209.5|Văn phòng Tổng Bí thư;
+30|223.9|Văn phòng Chủ tịch nước;
+30|233.6|Hội đồng Dân tộc và các Ủy ban của Quốc hội;
+30|247.3|Văn phòng Quốc hội,
+30|259.6|Tòa án nhân dân tối cao;
+30|271.8|Viện kiểm sát nhân dân tối cao;
+30|285.5|Kiểm toán nhà nước;
+30|297.0|Ủy ban Trung ương Mặt trận Tô quốc Việt Nam;
+30|308.5|Cơ quan trung ương của các tổ chức chính trị - xã hội;
+30|321.8|VPCP: BTCN; các PCN, Trợ lý TTg, TGĐÐ Cổng TTĐT,
+30|337.3|các Vụ, Cục, đơn vị trực thuộc, Công báo;
+30|350.6|Lưu: VT, NN (2b).K©

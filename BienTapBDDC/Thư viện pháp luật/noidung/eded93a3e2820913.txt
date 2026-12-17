@@ -1,0 +1,1407 @@
+1|53.6|QUÓC HỘI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|71.6|Độc lập - Tự do - Hạnh phúc
+1|83.5|Luật số: 116/2025/QH15
+1|133.9|LUẬT
+1|151.9|AN NINH MẠNG
+1|187.2|Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được
+1|203.0|sửa đổi, bổ sung một số điều theo Nghị quyết số 203/2025/QH15;
+1|225.4|Quốc hội ban hành Luật An ninh mạng.
+1|267.5|Chương I
+1|282.2|NHỮNG QUY ĐỊNH CHUNG
+1|318.6|Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng
+1|344.2|1. Luật này quy định về an ninh mạng, bảo vệ an ninh mạng; quyên, nghĩa
+1|360.0|vụ, trách nhiệm của cơ quan, tô chức, cá nhân có liên quan.
+1|380.5|2. Luật này áp dụng đối với:
+1|402.5|a) Cơ quan, tổ chức, cá nhân Việt Nam;
+1|425.5|b) Cơ quan, tổ chức, cá nhân nước ngoài tại Việt Nam và người gốc Việt
+1|441.4|Nam chưa xác định được quốc tịch đang sinh sống tại Việt Nam đã được cấp
+1|457.6|giấy chứng nhận căn cước;
+1|480.6|c) Cơ quan, tổ chức, cá nhân nước ngoài trực tiếp tham gia hoặc có liên
+1|497.2|quan đến hoạt động bảo vệ an ninh mạng, kinh doanh sản phẩm, dịch vụ an ninh
+1|516.2|mạng tại Việt Nam.
+1|535.0|Điều 2. Giải thích từ ngữ
+1|558.4|Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
+1|580.7|1. An ninh mạng là sự ôn định, an ninh, an toàn của không gian mạng: bảo
+1|596.5|vệ hệ thống thông tin và bảo đảm thông tin, dữ liệu, hoạt động trên không gian
+1|613.8|mạng không gây phương hại đến an ninh quốc gia, trật tự, an toàn xã hội, quyền
+1|630.0|và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân.
+1|655.2|2. An ninh thông tin mạng là sự bảo đảm tính nguyên vẹn, tính bảo mật,
+1|670.7|tính khả dụng của thông tin trên không gian mạng, tránh bị truy cập, sử dụng,
+1|684.7|tiết lộ, sửa đối trái phép, phá hoại hoặc hành vi khác đe dọa hoặc gây phương
+1|701.3|hại đến an ninh quốc gia, trật tự, an toàn xã hội.
+1|724.0|3. An ninh đữ liệu là sự bảo đảm chất lượng đữ liệu và các hoạt động xử
+1|740.9|lý, sử dụng dữ liệu trên không gian mạng phục vụ phát triển kinh tế - xã hội,
+1|756.4|chuyên đổi số quốc gia, tránh bị truy cập, sử dụng, tiết lộ, sửa đổi trái phép, phá
+2|54.4|hoại hoặc hành vi khác đe dọa hoặc gây phương hại đến an ninh quốc gia, trật
+2|73.8|tự, an toàn xã hội.
+2|96.5|4. Bảo vệ an ninh mạng là phòng ngừa, phát hiện, ngăn chặn, xử lý hành
+2|112.0|vi xâm phạm an ninh mạng.
+2|132.1|5. Không gian mạng là môi trường được hình thành bởi hệ thống mạng
+2|147.6|lưới kết nối của cơ sở hạ tầng công nghệ thông tin, bao gồm mạng viễn thông,
+2|163.8|mạng Internet, mạng máy tính, hệ thống thông tin, hệ thống xử lý và điều khiển
+2|182.2|thông tin, cơ sở đữ liệu; là nơi con người thực hiện các hành vi xã hội không bị
+2|198.0|giới hạn bởi không gian và thời gian.
+2|217.8|6. Không gian mạng quốc gia là phần không gian mạng thuộc chủ quyền,
+2|232.9|quyền tài phán và quyền kiểm soát của Nhà nước Cộng hòa xã hội chủ nghĩa
+2|251.6|Việt Nam.
+2|271.1|7. Hệ thống thông tin là tập hợp phần cứng, phần mềm và dữ liệu được
+2|286.6|thiết lập phục vụ mục đích tạo lập, cung câp, truyền đưa, thu thập, xử lý, lưu trữ
+2|302.8|và trao đôi thông tin trên không gian mạng.
+2|325.4|8. Chủ quản hệ thống thông tin là cơ quan, tổ chức, cá nhân có thẩm
+2|340.9|quyền quản lý trực tiếp đối với hệ thống thông tin.
+2|363.6|9. Phần mêềm độc hại là phần mềm có khả năng gây ra hoạt động không
+2|380.5|bình thường cho một phân hoặc toàn bộ hệ thông thông tin hoặc thực hiện sao
+2|397.8|chép, sửa đôi, xóa bỏ trái phép thông tin lưu trữ trong hệ thông thông tin.
+2|417.6|10. Phân cứng độc hại là các bộ phận vật lý được thiết kế có chủ đích
+2|434.2|hoặc được gắn thêm ngoài cấu thành của phần cứng tiêu chuẩn nhằm thu thập
+2|452.5|thông tin, dữ liệu trái phép hoặc can thiệp, gây ngừng trệ, tê liệt, phá hoại hệ
+2|465.8|thống máy tính, hệ thống thông tin.
+2|488.5|11. Nhật ký hệ thống là tập hợp các bản ghi phản ánh thời gian, người
+2|506.9|dùng, hoạt động, trạng thái của hệ thông phục vụ cho quản lý, giám sát và bảo
+2|522.7|mật hệ thông.
+2|542.2|12. Tôi phạm mạng là hành vị nguy hiểm cho xã hội được quy định trong
+2|558.4|Bộ luật Hình sự, do cá nhân hoặc tô chức thực hiện trên không gian mạng bằng
+2|577.1|việc sử dụng công nghệ thông tin hoặc phương tiện điện tử.
+2|596.5|13. Tấn công mạng là hành vi thực hiện trên không gian mạng bằng việc
+2|612.7|sử dụng công nghệ thông tin hoặc phương tiện điện tử đê chiếm đoạt thông tin,
+2|628.9|gây rôi loạn, gián đoạn, tê liệt hoạt động, phá hoại hoặc kiểm soát hệ thống
+2|644.8|mạng viễn thông, mạng Internet, mạng máy tính, hệ thống thông tin, hệ thống xử
+2|661.0|lý và điều khiển thông tin, cơ sở dữ liệu, phương tiện điện tử.
+2|682.9|14. Khủng bó mạng là hành vi thực hiện trên không gian mạng bằng việc
+2|699.5|sử dụng công nghệ thông tin hoặc phương tiện điện tử nhăm gây hoảng sợ trong
+2|715.7|công chúng hoặc làm mất ôn định chính trị.
+2|737.6|15. Gián điệp mạng là hành vi thực hiện trên không gian mạng bằng việc
+2|753.5|sử dụng công nghệ thông tin hoặc phương tiện điện tử bí mật xâm nhập để
+3|54.4|chiếm đoạt, thu thập, sao chép thông tin thuộc phạm vi bí mật nhà nước, dữ liệu
+3|70.9|quan trọng của cơ quan, tổ chức, cá nhân nhằm mục đích gây phương hại đến an
+3|89.6|ninh quôc gia, trật tự, an toàn xã hội.
+3|109.8|16. Nguy cơ đe dọa an ninh mạng là trạng thái không gian mạng xuất hiện
+3|124.9|dấu hiệu đe dọa xâm phạm an ninh quôc gia, gây tổn hại nghiêm trọng đến trật
+3|144.0|tự, an toàn xã hội, quyên và lợi ích hợp pháp của cơ quan, tô chức, cá nhân.
+3|163.4|17. Sự có an ninh mạng là sự việc bất ngờ xảy ra trên không gian mạng
+3|179.6|xâm phạm an ninh quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp
+3|195.5|của cơ quan, tổ chức, cá nhân.
+3|217.4|18. Tình huống gu hiểm về an ninh mạng là trạng thái hoặc diễn biến trên
+3|232.9|không gian mạng khi có yếu tố tấn công, xâm nhập, kích động, làm lộ, mất thông
+3|250.2|tin hoặc hành vi khác đe dọa xâm phạm nghiêm trọng đến an ninh quốc gia, trật
+3|265.7|tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân.
+3|287.3|19. Tài khoản số là thông tin dùng để chứng thực, xác thực, phân quyền
+3|305.6|sử dụng các ứng dụng, dịch vụ trên không gian mạng.
+3|326.2|20. Mật mã dân sự là kỹ thuật mật mã và sản phẩm mật mã được sử dụng
+3|340.9|để bảo mật hoặc xác thực đối với thông tin không thuộc phạm vi bí mật nhà
+3|356.8|nước nhằm bảo đảm an ninh thông tin cho cơ quan, tổ chức, cá nhân.
+3|379.1|21. Sản phẩm an ninh mạng là phần cứng, phần mềm có chức năng bảo vệ
+3|397.8|an ninh mạng, an ninh thông tin mạng, an ninh dữ liệu, thông tin, dữ liệu, hệ
+3|411.5|thống thông tin, cơ sở hạ tầng công nghệ thông tin.
+3|434.9|22. Dịch vụ an ninh mạng là dịch vụ được cung cấp để bảo vệ an ninh
+3|450.7|mạng, an ninh thông tin mạng, an ninh dữ liệu, thông tin, dữ liệu, hệ thống thông
+3|466.2|tin, cơ sở hạ tầng công nghệ thông tin.
+3|488.2|23. Hệ thống thông tin cơ yếu là hệ thống thông tin dùng mật mã cơ yếu
+3|504.0|để bảo vệ thông tin thuộc phạm vi bí mật nhà nước để phục vụ hoạt động chuyên
+3|520.2|môn nghiệp vụ cơ yếu do tổ chức cơ yếu trực tiếp quản lý, vận hành.
+3|541.8|Điều 3. Chính sách của Nhà nước về an ninh mạng
+3|564.5|1. Xây dựng không gian mạng lành mạnh, không gây phương hại đến an
+3|579.6|ninh quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ
+3|598.7|chức, cá nhân.
+3|618.8|2. Ưu tiên bảo vệ an ninh mạng trong các lĩnh vực quốc phòng, an ninh,
+3|637.2|cơ yêu, phát triên kinh tê - xã hội, khoa học, công nghệ và đôi ngoại.
+3|656.6|3. Ưu tiên bố trí nguồn lực xây dựng, phát triển lực lượng chuyên trách
+3|673.6|bảo vệ an ninh mạng, bảo đảm nguồn nhân lực chất lượng cao phục vụ bảo vệ an
+3|689.8|ninh mạng; nâng cao năng lực cho lực lượng bảo vệ an ninh mạng và tổ chức, cá
+3|705.2|nhân tham gia bảo vệ an ninh mạng; ưu tiên đầu tư cho hoạt động nghiên cứu,
+3|720.7|phát triển khoa học, công nghệ hiện đại phục vụ bảo vệ an ninh mạng; có cơ chế
+3|736.9|đặc thù, chính sách ưu đãi để huy động, thu hút, đào tạo và sử dụng nhân tài
+3|755.6|trong lĩnh vực an ninh mạng.
+4|54.4|4. Đây mạnh liên kết, đầu tư theo phương thức đối tác công tư trong bảo
+4|71.3|vệ an ninh mạng; khuyến khích, tạo điều kiện để cơ quan, tổ chức, cá nhân tham
+4|90.0|gia bảo vệ an ninh mạng, xử lý các nguy cơ đe dọa an ninh mạng; nghiên cứu,
+4|103.7|phát triển công nghệ, sản phẩm, dịch vụ, ứng dụng nhằm bảo vệ an ninh mạng;
+4|120.2|sử dụng sản phâm, dịch vụ an ninh mạng của Việt Nam.
+4|142.9|Š. Mở rộng hợp tác quốc tế về an ninh mạng để tăng cường khả năng bảo
+4|159.1|vệ an ninh mạng; phòng, chống tội phạm mạng và các mối đe dọa về an ninh
+4|175.0|mạng xuyên quôc gia; tiếp thu công nghệ hiện đại nhằm nâng cao năng lực tự
+4|193.3|chủ an ninh mạng quốc gia.
+4|212.8|Điều 4. Nguyên tắc bảo vệ an ninh mạng
+4|235.1|1. Tuân thủ Hiến pháp và pháp luật; bảo đảm an ninh, chủ quyền và lợi
+4|250.9|ích quốc gia trên không gian mạng.
+4|275.0|2. Đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam; sự quản lý thống
+4|289.4|nhất của Nhà nước; huy động sức mạnh tổng hợp của hệ thống chính trị và
+4|306.4|toàn dân tộc; phát huy vai trò nòng cốt của lực lượng chuyên trách bảo vệ an
+4|324.4|ninh mạng.
+4|344.2|3. Kết hợp chặt chế giữa bảo vệ an ninh mạng với phát triển kinh tế - xã
+4|360.4|hội, bảo đảm quyền con người, quyền công dân, bảo vệ dữ liệu cá nhân, tạo điều
+4|376.9|kiện cho cơ quan, tổ chức, cá nhân hoạt động hợp pháp trên không gian mạng.
+4|399.2|4. Áp dụng các biện pháp để bảo vệ không gian mạng quốc gia; chủ động
+4|416.5|phòng ngừa, phát hiện, ngăn chặn, đấu tranh làm thất bại mọi hoạt động trên
+4|433.1|không gian mạng xâm phạm an ninh quốc gia, trật tự, an toàn xã hội, quyền và
+4|448.2|lợi ích hợp pháp của cơ quan, tổ chức, cá nhân; xử lý kịp thời, nghiêm minh các
+4|464.8|hành vi vi phạm pháp luật về an ninh mạng.
+4|486.7|5. Triển khai hoạt động bảo vệ an ninh mạng thường xuyên, liên tục đối
+4|503.3|với cơ sở hạ tầng không gian mạng quốc gia; chủ động áp dụng các biện pháp
+4|519.1|bảo vệ hệ thống thông tin quan trọng về an ninh quôc gia.
+4|541.4|Điều 5. Biện pháp bảo vệ an ninh mạng
+4|562.7|1. Biện pháp bảo vệ an ninh mạng bao gồm:
+4|585.7|a) Thầm định an ninh mạng;
+4|608.0|b) Đánh giá điều kiện an ninh mạng:
+4|630.4|c) Kiểm tra an ninh mạng:
+4|655.9|đ) Giám sát an ninh mạng:
+4|675.4|đ) Ứng phó, khắc phục sự cố an ninh mạng:
+4|697.7|e) Đấu tranh bảo vệ an ninh mạng;
+4|720.0|ø) Sử dụng mật mã để bảo vệ thông tin mạng:
+4|742.3|h) Sử dụng giải pháp kỹ thuật đề bảo vệ an ninh thông tin mạng, an ninh
+4|761.0|đữ liệu, hệ thông thông tin; ngăn chặn thông tin vi phạm pháp luật;
+5|54.4|¡) Ngăn chặn, yêu cầu tạm ngừng, ngừng cung cấp thông tin mạng; đình
+5|71.3|chỉ, tạm đình chỉ các hoạt động thiết lập, cung câp và sử dụng mạng viễn thông,
+5|87.1|mạng Internet, sản xuất và sử dụng thiết bị phát, thu phát sóng vô tuyến theo quy
+5|105.5|định của pháp luật;
+5|125.3|k) Yêu cầu xóa bỏ, truy cập xóa bỏ thông tin trái pháp luật hoặc thông tin
+5|142.6|sai sự thật, tin giả trên không gian mạng xâm phạm an ninh quốc gia, trật tự, an
+5|158.0|toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân;
+5|180.0|l) Thu thập dữ liệu điện tử liên quan đến hoạt động xâm phạm an ninh
+5|195.1|quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức,
+5|213.8|cá nhân trên không gian mạng;
+5|233.6|m) Phong tỏa, hạn chế hoạt động của hệ thống thông tin; đình chỉ, tạm
+5|249.1|đình chỉ hoặc yêu cầu ngừng hoạt động của hệ thống thông tin, thu hồi tên miền
+5|267.5|theo quy định của pháp luật;
+5|286.9|n) Khởi tố, điều tra, truy tố, xét xử theo quy định của Bộ luật Tố tụng hình sự;
+5|309.6|o) Biện pháp khác theo quy định của pháp luật về an ninh quốc gia, pháp
+5|327.6|luật vê xử lý vi phạm hành chính.
+5|347.8|2. Chính phủ quy định chỉ tiết nội dung, trình tự, thủ tục, thẩm quyền áp
+5|364.3|dụng biện pháp bảo vệ an ninh mạng, trừ biện pháp quy định tại điểm n và điểm
+5|378.7|o khoản 1 Điều này.
+5|401.0|Điều 6. Họp tác quốc tế về an ninh mạng
+5|423.7|1. Hợp tác quốc tế về an ninh mạng được thực hiện trên cơ sở tôn trọng
+5|438.1|độc lập, chủ quyền, toàn vẹn lãnh thổ, không can thiệp vào công việc nội bộ của
+5|454.3|nhau, bình đăng, cùng có lợi và tuân thủ Hiến pháp, pháp luật Việt Nam, điều
+5|472.0|ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+5|494.3|2. Nội dung hợp tác quốc tế về an ninh mạng bao gồm:
+5|516.6|a) Chia sẻ thông tin, dữ liệu và cảnh báo sớm về nguy cơ, sự cố, tấn công
+5|531.7|mạng ảnh hưởng đến an ninh mạng;
+5|554.0|b) Xây dựng khuôn khổ pháp lý, chính sách và cơ chế hợp tác, phối hợp
+5|570.2|trong bảo vệ an ninh mạng; đàm phán, ký kết, tham gia thực hiện điều ước quốc
+5|585.7|tế, thỏa thuận quốc tế về an ninh mạng:
+5|608.4|c) Đào tạo, tư vấn, chia sẻ kinh nghiệm và nâng cao năng lực chuyên
+5|627.1|môn, kỹ thuật trong lĩnh vực an ninh mạng;
+5|646.6|đ) Phòng, chống tội phạm mạng, tội phạm sử dụng công nghệ cao; phối
+5|662.4|hợp điều tra, xử lý vi phạm pháp luật, tội phạm mạng và tội phạm sử dụng công
+5|681.5|nghệ cao;
+5|701.3|đ) Nghiên cứu, phát triển, chuyển giao công nghệ, sản phẩm, giải pháp kỹ
+5|720.0|thuật phục vụ công tác bảo vệ an ninh mạng;
+5|739.1|e) Tổ chức hội nghị, hội thảo quốc tế và triển khai các chương trình, dự án
+5|754.9|hợp tác quốc tế về an ninh mạng:
+6|54.7|ø) Hoạt động hợp tác quốc tế khác về an ninh mạng.
+6|77.4|3. Trách nhiệm hợp tác quốc tế về an ninh mạng được quy định như sau:
+6|100.1|a) Bộ Công an chịu trách nhiệm trước Chính phủ chủ trì, phối hợp thực
+6|114.5|hiện hợp tác quốc tế về an ninh mạng:
+6|136.1|b) Bộ Quốc phòng chịu trách nhiệm trước Chính phủ thực hiện hợp tác
+6|151.2|quốc tế về an ninh mạng trong phạm vi quản lý;
+6|174.6|c) Bộ Ngoại giao có trách nhiệm phối hợp với Bộ Công an, Bộ Quốc
+6|190.1|phòng trong hoạt động hợp tác quốc tế về an ninh mạng;
+6|211.7|d) Trường hợp hợp tác quốc tế về an ninh mạng có liên quan đến trách
+6|226.8|nhiệm của nhiều Bộ, ngành do Thủ ĐIỆNG Chính phủ quyết định;
+6|248.8|đ) Hoạt động hợp tác quốc tế về an ninh mạng của Bộ, ngành khác, của địa
+6|265.0|phương phải có văn bản tham gia ý kiến của Bộ Công an trước khi triển khai.
+6|285.8|Điều 7. Các hành vi bị nghiêm cấm về an ninh mạng
+6|310.3|1. Đăng tải, phát tán thông tin có nội dung sau trên không gian mạng:
+6|328.0|4) Tuyên truyền chống Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam
+6|345.2|bao gôm: tuyên truyền xuyên tạc, phỉ báng chính quyền nhân dân; chiến tranh
+6|361.1|tâm lý, kích động chiến tranh xâm lược, chia rẽ, gây thù hận giữa các dân tộc,
+6|377.3|tôn giáo và nhân dân các nước; xúc phạm dân tộc, quốc kỳ, quốc huy, quốc ca,
+6|394.6|vĩ nhân, lãnh tụ, danh nhân, anh hùng dân tộc;
+6|416.2|b) Xuyên tạc lịch sử, phủ nhận thành tựu cách mạng, phá hoại khối đại
+6|430.6|đoàn kết toàn dân tộc, xúc phạm tôn giáo, phân biệt đối xử về giới, phân biệt
+6|448.2|chủng tộc;
+6|468.0|c) Bịa đặt, vu khống, thông tin sai sự thật, xâm phạm nhân phẩm, danh
+6|486.4|dự, uy tín của người khác hoặc gây thiệt hại đên quyên và lợi ích hợp pháp của
+6|502.2|cơ quan, tô chức, cá nhân khác;
+6|524.2|d) Sai sự thật gây hoang mang trong Nhân dân, gây thiệt hại cho hoạt
+6|536.8|động kinh tế - xã hội, gây khó khăn cho hoạt động bình thường của cơ quan nhà
+6|553.7|nước hoặc người thi hành công vụ, xâm phạm quyền và lợi ích hợp pháp của cơ
+6|568.4|quan, tổ chức, cá nhân khác; thông tin bịa đặt, sai sự thật về sản phẩm, hàng hóa,
+6|584.3|tiền, trái phiếu, tín phiếu, công trái, séc và các loại giấy tờ có giá khác; thông tin
+6|602.6|bịa đặt, sai sự thật trong lĩnh vực tài chính, ngân hàng, thương mại điện tử, kinh
+6|616.7|doanh theo phương thức đa cấp, chứng khoán.
+6|641.2|2. Thực hiện hành vi sau trên không gian mạng:
+6|659.9|a) Tổ chức, hoạt động, câu kết, xúi giục, mua chuộc, lừa gạt, lôi kéo, đào
+6|675.7|tạo, huấn luyện người chống Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam;
+6|699.5|b) Kích động, kêu gọi, vận động, xúi giục, đe dọa, gây chia rẽ, tiến hành
+6|715.0|hoạt động vũ trang hoặc dùng bạo lực nhằm chống chính quyền nhân dân; kêu
+6|730.1|gọi, vận động, xúi giục, đe dọa, lôi kéo tụ tập đông người gây TÔI, chống người
+6|745.6|thi hành công vụ, cản trở hoạt động của cơ quan, tổ chức gây mắt ồn định về an
+6|761.4|ninh, trật tự;
+7|54.4|c) Chiếm đoạt, mua bán, thu giữ, cố ý làm lộ thông tin thuộc bí mật nhà
+7|72.7|nước, bí mật công tác, bí mật kinh doanh; chiếm đoạt, mua bán, thu giữ, cố ý
+7|88.9|làm lộ bí mật cá nhân, bí mật gia đình và đời sống riêng tư gây ảnh hưởng đến
+7|104.8|danh dự, uy tín, nhân phẩm, quyển và lợi ích hợp pháp của cơ quan, tổ chức, cá
+7|121.3|nhân; cô ý nghe lén, ghi âm, _øhi hình trái phép các cuộc đàm thoại trên không
+7|138.6|gian mạng: tiết lộ thông tin về sản phẩm mật mã dân sự, thông tin về khách hàng
+7|155.2|sử dụng hợp pháp sản phẩm mật mã dân sự; sử dụng, kinh doanh các sản phẩm
+7|171.7|mật mã dân sự không rõ nguồn gốc;
+7|195.5|đ) Hoạt động mại dâm, tệ nạn xã hội, mua bán người, các bộ phận cơ thể
+7|210.2|người; tuyên truyền văn hóa phẩm dâm ô, đồi trụy; kích động, cổ xúy bạo lực,
+7|226.1|lỗi sống trụy lạc, lệch chuẩn, phá hoại thuần phong, mỹ tục của dân tộc, đạo đức
+7|243.7|xã hội, sức khỏe của cộng đồng:
+7|266.0|đ) Lừa đảo chiếm đoạt tài sản; tổ chức đánh bạc, đánh bạc qua mạng
+7|282.2|Internet; trộm cắp cước viễn thông quốc tế trên nền Internet; tuyên truyền, quảng
+7|299.9|cáo, mua bán hàng hóa, dịch vụ thuộc danh mục cấm theo quy định của pháp
+7|315.7|luật; vi phạm bản quyền và sở hữu trí tuệ trên không gian mạng;
+7|338.8|e) Giả mạo trang thông tin điện tử của cơ quan, tổ chức, cá nhân; làm
+7|355.3|giả, lưu hành, trộm cắp, mua bán, thu thập, trao đồi trái phép thông tin thẻ tín
+7|372.2|dụng, tài khoản ngân hàng, tài sản mã hóa, tài sản số của người khác; phát
+7|387.7|hành, cung cấp, sử dụng trái phép các phương tiện thanh toán; giả mạo giây tờ
+7|404.6|của cơ quan, tổ chức;
+7|428.8|ø) Sử dụng trí tuệ nhân tạo hoặc công nghệ mới để giả mạo video, hình
+7|446.0|ảnh, giọng nói của người khác trái quy định của pháp luật; tạo lập, đăng tải, phát
+7|463.0|tán thông tin quy định tại khoản 1 Điêu này;
+7|482.4|h) Thu thập, sử dụng, phát tán, trao đổi, chuyển nhượng, kinh doanh trái
+7|502.2|pháp luật thông tin, dữ liệu cá nhân của người khác;
+7|522.7|1) Hướng dẫn, xúi giục, lôi kéo, kích động người khác phạm tội hoặc thực
+7|541.1|hiện hành vi vi phạm pháp luật;
+7|562.0|k) Thực hiện hành vi khác trên không gian mạng bằng VIỆC SỬ dụng công
+7|578.5|nghệ thông tin, phương tiện điện tử để vi phạm pháp luật về an ninh quốc gia,
+7|597.6|trật tự, an toàn xã hội.
+7|617.8|3. Thực hiện tấn công mạng, khủng bố mạng, gián điệp mạng, tội phạm
+7|634.7|mạng, tội phạm sử dụng công nghệ cao; gây sự cố, tấn công, xâm nhập, chiếm
+7|650.5|quyên điều khiển, làm sai lệch, gián đoạn, ngưng trệ, tê liệt hoặc phá hoại hệ
+7|667.4|thống thông tin.
+7|689.8|4. Sản xuất, đưa vào sử dụng công cụ, phương tiện, phần mềm hoặc có
+7|706.7|hành vi cản trở, gây rối loạn hoặc phát tán thư rác, tin nhắn rác, cuộc gọi rác,
+7|723.2|chương trình tin học gây hại đến hoạt động của mạng viễn thông, mạng
+7|739.8|Internet, mạng máy tính, hệ thống thông tin, hệ thống xử lý và điều khiển
+7|758.5|thông tin, phương tiện điện tử.
+8|31.7|§
+8|54.0|5. Xâm nhập trái phép vào mạng viễn thông, mạng máy tính, hệ thống
+8|69.8|thông tin, hệ thống xử lý và điều khiển thông tin, cơ sở dữ liệu, phương tiện điện
+8|88.6|tử của người khác.
+8|108.0|6. Chống lại hoặc cản trở hoạt động của lực lượng bảo vệ an ninh mạng; tấn
+8|126.7|công, vô hiệu hóa trái pháp luật làm mât tác dụng biện pháp bảo vệ an ninh mạng.
+8|146.9|7. Lợi dụng hoặc lạm dụng hoạt động bảo vệ an ninh mạng để xâm phạm
+8|159.8|chủ quyền, lợi ích, an ninh quôc gia, trật tự, an toàn xã hội, quyên và lợi ích hợp
+8|177.8|pháp của cơ quan, tô chức, cá nhân hoặc đề trục lợi.
+8|202.7|S. Hành vi khác vi phạm quy định của Luật này.
+8|249.1|Chương H - `
+8|262.8|BẢO VỆ AN NINH MẠNG ĐÓI VỚI HỆ THÔNG THÔNG TIN
+8|302.8|Điều 8. Phân loại cấp độ hệ thống thông tin
+8|325.1|1. Hệ thống thông tin được phân loại theo Š cấp độ căn cứ vào mức độ tốn
+8|341.3|hại tới an ninh quôc gia, trật tự, an toàn xã hội, quyên, lợi ích hợp pháp của tô
+8|356.8|chức, cá nhân, lợi ích công cộng khi bị sự cố hoặc có hành vi vi phạm pháp luật
+8|372.2|về an ninh mạng như sau:
+8|393.8|a) Cấp độ 1 có thể làm tổn hại tới quyền và lợi ích hợp pháp của tổ chức,
+8|413.3|cá nhân;
+8|433.1|b) Cấp độ 2 có thể làm tồn hại nghiêm trọng tới quyên và lợi ích hợp pháp
+8|448.6|của tô chức, cá nhân hoặc làm tổn hại tới lợi ích công cộng;
+8|470.5|c) Cấp độ 3 có thê làm tổn hại đặc biệt nghiêm trọng tới quyền và lợi ích
+8|486.7|hợp pháp của tổ chức, cá nhân; tôn hại nghiêm trọng tới lợi ích công cộng; tồn
+8|502.6|hại hoặc tổn hại nghiêm trọng tới trật tự, an toàn xã hội hoặc làm tổn hại tới an
+8|518.4|ninh quốc gia;
+8|540.0|d) Cấp độ 4 có thể làm tổn hại đặc biệt nghiêm trọng tới lợi ích công
+8|556.2|cộng, trật tự, an toàn xã hội hoặc làm tổn hại nghiêm trọng tới an ninh quốc gia;
+8|577.8|đ) Cấp độ 5 có thê làm tồn hại đặc biệt nghiêm trọng tới an ninh quốc gia.
+8|600.1|2. Chính phủ quy định chỉ tiết tiêu chí xác định cấp độ hệ thống thông tin;
+8|614.2|quy định thâm quyền, trình tự, thủ tục xác định cấp độ hệ thống thông tin và
+8|631.8|biện pháp, trách nhiệm, nghĩa vụ bảo đảm an ninh mạng theo từng cấp độ của hệ
+8|648.0|thống thông tin.
+8|670.0|Điều 9. Hệ thống thông tin quan trọng về an ninh quốc gia
+8|692.3|1. Hệ thống thông tin quan trọng về an ninh quốc gia là hệ thống thông tin
+8|708.5|có vai trò chiến lược, đặc biệt quan trọng đối với chính trị, quốc phòng, an ninh,
+8|723.6|ngoại giao, kinh tế, xã hội khi bị sự cô hoặc có hành vi vi phạm pháp luật về an
+8|739.1|ninh mạng có thể gây tổn hại tới an ninh quốc gia, tổn hại nghiêm trọng đến trật
+8|756.0|tự, an toàn xã hội, thuộc danh mục do Thủ tướng Chính phủ quyết định.
+9|54.0|2. Hệ thống thông tin quan trọng về an ninh quốc gia thuộc các lĩnh vực
+9|73.1|sau đây:
+9|92.2|a) Hệ thống thông tin quân sự, an ninh, ngoại giao, cơ yếu;
+9|114.1|b) Hệ thống thông tin lưu trữ, xử lý thông tin thuộc bí mật nhà nước;
+9|136.4|c) Hệ thống thông tin phục vụ lưu giữ, bảo quản hiện vật, tài liệu có giá trị
+9|154.8|đặc biệt quan trọng;
+9|173.9|d) Hệ thống thông tin phục vụ bảo quản vật liệu, chất đặc biệt nguy hiểm
+9|189.4|đối với con người, môi trường;
+9|211.7|đ) Hệ thống thông tin phục vụ bảo quản, chế tạo, quản lý cơ sở vật chất
+9|227.9|đặc biệt quan trọng khác liên quan đến an ninh quốc gia;
+9|248.8|e) Hệ thống thông tin quan trọng phục vụ hoạt động của cơ quan, tổ chức
+9|267.5|ở trung ương;
+9|286.9|ø) Hệ thống thông tin quốc gia thuộc lĩnh vực năng lượng, tài chính, ngân
+9|305.3|hàng, viên thông, giao thông vận tải, nông nghiệp, tải nguyên và môi trường,
+9|321.1|hóa chât, y tê, văn hóa;
+9|340.6|h) Hệ thống điều khiển và giám sát tự động tại công trình quan trọng liên
+9|356.0|quan đến an ninh quốc gia, mục tiêu quan trọng về an ninh quốc gia.
+9|378.0|3. Hệ thống thông tin quan trọng về .an ninh quốc gia phải được thâm định
+9|394.6|an ninh mạng, chứng nhận đủ điều kiện về an ninh mạng trước khi đưa vào vận
+9|411.1|hành, sử dụng; thường xuyên kiểm tra an ninh mạng, giám sát an ninh mạng
+9|427.7|trong quá trình sử dụng và kịp thời ứng phó, khắc phục sự cố an ninh mạng.
+9|448.6|4. Bộ Công an chủ trì, phối hợp với các Bộ, ngành, cơ quan, tổ chức, cá
+9|465.5|nhân có liên quan lập, trình Thủ tướng Chính phủ xem xét, quyết định danh mục
+9|479.9|hệ thống thông tin quan trọng về an ninh quốc gia.
+9|502.9|5. Chính phủ quy định chi tiết tiêu chí xác định hệ thống thông tin quan
+9|520.9|trọng về an ninh quôc gia.
+9|539.6|Điều 10. Nhiệm vụ, biện pháp bảo vệ an ninh mạng đối với hệ thống
+9|558.0|thông tin
+9|578.2|1. Nhiệm vụ bảo vệ an ninh mạng đối với hệ thống thông tin bao gồm:
+9|599.4|a) Xác định cấp độ an ninh mạng của hệ thống thông tin và hệ thống
+9|616.3|thông tin quan trọng về an ninh quốc gia;
+9|638.6|b) Đánh giá và quản lý rủi ro an ninh mạng hệ thống thông tin;
+9|659.9|c) Đôn đốc, giám sát, kiểm tra công tác bảo vệ an ninh mạng hệ thống
+9|678.6|thông tin;
+9|697.7|d) Tổ chức triển khai các biện pháp bảo vệ an ninh mạng hệ thống
+9|716.4|thông tin;
+9|735.1|đ) Thực hiện chế độ báo cáo theo quy định;
+9|757.1|e) Tổ chức tuyên truyền, nâng cao nhận thức về an ninh mạng.
+10|54.4|2. Biện pháp bảo vệ an ninh mạng đối với hệ thống thông tin bao gồm:
+10|77.4|a) Ban hành quy định về bảo đảm an ninh mạng trong thiết kế, xây dựng,
+10|96.8|quản lý, vận hành, sử dụng, nâng câp, hủy bỏ hệ thông thông tin;
+10|116.6|b) Thẩm định an ninh mạng đối với hồ sơ, thiết kế của hệ thống thông tin;
+10|139.7|c) Đánh giá điều kiện an ninh mạng đối với hệ thống thông tin;
+10|162.0|đ) Áp dụng biện pháp quản lý theo tiêu chuẩn, quy chuẩn kỹ thuật về an
+10|179.3|ninh mạng, nghiên cứu xây dựng hệ thống tường lửa quốc gia để phòng, chống
+10|195.5|nguy cơ, khắc phục sự cố an ninh mạng:
+10|217.8|đ) Tổ chức triển khai các biện pháp lưu trữ, sao lưu bảo vệ an ninh thông
+10|236.9|tin mạng và an ninh của các thành tô câu thành hệ thông thông tin;
+10|257.0|€) Kiểm tra, giám sát việc tuân thủ quy định và đánh giá hiệu quả của các
+10|276.1|biện pháp quản lý và kỹ thuật được áp dụng;
+10|298.8|ø) Thực hiện giám sát an ninh mạng;
+10|319.3|h) Ứng phó, khắc phục sự cố an ninh mạng đối với hệ thống thông tin.
+10|342.0|3. Chủ quản hệ thống thông tin thuộc Cấp độ 1, Cấp độ 2 thực hiện đầy đủ
+10|361.1|các nhiệm vụ quy định tại khoản 1 Điêu này và theo nhu câu, khả năng thực tê
+10|377.6|lựa chọn áp dụng biện pháp quy định tại khoản 2 Điêu này.
+10|398.2|4. Chủ quản hệ thống thông tin thuộc Cấp độ 3, Cấp độ 4 không thuộc
+10|415.1|danh mục hệ thống thông tin quan trọng về an ninh quốc gia thực hiện đầy đủ
+10|432.7|các nhiệm vụ quy định tại khoản 1 Điều này, các biện pháp quy định tại các
+10|447.8|điểm a, d, đ, e, ø và h khoản 2 Điều này và theo nhu cầu, khả năng thực tế lựa
+10|465.8|chọn áp dụng biện pháp quy định tại điểm b và điểm c khoản 2 Điều này.
+10|488.5|B_ Chủ quản hệ thống thông tin thuộc danh mục hệ thống thông tin quan
+10|504.7|trọng về an ninh quốc gia thực hiện đầy đủ các nhiệm vụ, biện pháp quy định tại
+10|521.6|khoản 1 và khoản 2 Điều này.
+10|544.3|6. Chính phủ quy định chỉ tiết khoản 1 và khoản 2 Điều này.
+10|566.6|Điều 11. Trách nhiệm bảo vệ an ninh mạng đối với hệ thống thông tin
+10|583.6|quan trọng về an ninh quốc gia
+10|606.6|1. Chủ quản hệ thống thông tin quan trọng về an ninh quốc gia có trách
+10|625.7|nhiệm sau đây:
+10|646.2|a) Thực hiện quy định tại khoản 5 Điều 10 của Luật này;
+10|668.9|b) Khi thiết lập, mở rộng hoặc nâng cấp hệ thống thông tin quan trọng về
+10|685.4|an ninh quốc gia phải thực hiện kiểm tra an ninh mạng trước khi đi vào vận
+10|702.7|hành, khai thác; định kỳ hằng năm, tự kiểm tra an ninh mạng, đánh giá điều kiện
+10|719.6|an ninh mạng hệ thống thông tin quan trọng về an ninh quốc gia và thông báo
+10|735.8|kết quả kiểm tra bằng văn bản trước tháng 10 hằng năm cho lực lượng chuyên
+10|753.1|trách bảo vệ an ninh mạng có thẩm quyền;
+11|32.0|lại
+11|54.0|c) Chủ trì, phối hợp với lực lượng chuyên trách bảo vệ an ninh mạng có
+11|70.9|thẩm quyền trong việc thường xuyên thực hiện giám sát an ninh mạng; xây dựng
+11|87.8|cơ chế tự cảnh báo và tiếp nhận cảnh báo về nguy cơ đe dọa an ninh mạng: để ra
+11|105.1|phương án ứng phó, khắc phục khẩn cấp;
+11|126.7|đ) Xây dựng phương án ứng phó, khắc phục sự cố an ninh mạng: triển
+11|142.9|khai phương án ứng phó, khắc phục khi sự cố an ninh mạng Xây ra và kịp thời
+11|162.7|báo cáo với lực lượng chuyên trách bảo vệ an ninh mạng có thâm quyên;
+11|184.0|đ) Phối hợp với lực lượng chuyên trách bảo vệ an ninh mạng trong việc
+11|200.5|thực hiện kiểm tra an ninh mạng đột xuất.
+11|224.3|2. Bộ Công an có trách nhiệm sau đây đối với hệ thống thông tin quan
+11|239.4|trọng về an ninh quốc gia, trừ hệ thống thông tin quân sự và hệ thống thông tin
+11|258.8|cơ yêu thuộc Ban Cơ yêu Chính phủ theo quy định của pháp luật:
+11|279.0|a) Thâm định an ninh mạng đối với hệ thống thông tin quan trọng về an
+11|295.6|ninh quốc gia;
+11|319.3|b) Đánh giá, chứng nhận đủ điều kiện an ninh mạng đối với hệ thống
+11|335.9|thông tin quan trọng về an ninh quốc gia;
+11|357.5|c) Kiểm tra an ninh mạng đột xuất đối với hệ thống thông tin quan trọng
+11|373.7|về an ninh quốc gia;
+11|398.5|đ) Thực hiện giám. sát an ninh mạng; cảnh báo và phối hợp với chủ quản
+11|413.6|hệ thống thông tin để khắc phục, xử lý các nguy cơ đe dọa an ninh mạng, sự cô
+11|431.3|an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia;
+11|453.6|đ) Chủ trì điều phối hoạt động ứng phó, khắc phục sự cố an ninh mạng
+11|469.8|xây ra đối với hệ thông thông tin quan trọng về an ninh quốc gia; thông: báo
+11|487.4|cho chủ quản hệ thống thông tin khi phát hiện có tấn công mạng, sự cố an
+11|506.5|ninh mạng;
+11|526.0|e) Chủ trì, phối hợp Ban Cơ yếu Chính phủ trong triển khai các biện
+11|542.9|pháp bảo vệ hệ thống thông tin quan trọng về an ninh quốc gia có sử dụng
+11|559.8|giải pháp, sản phẩm mật mã do Ban Cơ yếu Chính phủ cung cấp để bảo vệ bí
+11|579.2|mật nhà nước.
+11|599.4|3. Bộ Quốc phòng chủ trì thẩm định an ninh mạng, đánh giá điều kiện an
+11|615.6|ninh mạng, kiểm tra an ninh mạng đột xuất, giám sát an ninh mạng và điều phối
+11|633.2|hoạt động ứng phó, khắc phục sự cố an ninh mạng đối với hệ thống thông tin
+11|649.8|quân sự do Bộ Quốc phòng quản lý.
+11|673.2|4. Ban Cơ yếu Chính phủ chủ trì tổ chức triển khai giải pháp dùng mật mã
+11|689.4|cơ yếu để bảo vệ thông, tin bí mật nhà nước trong hệ thống thông tin quan trọng
+11|706.3|về an ninh quốc gia; thâm định an ninh mạng, đánh giá điều kiện an ninh mạng,
+11|722.2|kiểm tra an ninh mạng đột xuất, giám sát an ninh mạng và điều phối hoạt động
+11|739.4|ứng phó, khắc phục sự cô an ninh mạng đối với hệ thống thông tin cơ yếu thuộc
+11|756.0|Ban Cơ yếu Chính phủ.
+12|53.3|Điều 12. Kiểm tra an ninh mạng đối với hệ thống thông tin của cơ
+12|69.8|quan, tô chức không thuộc danh mục hệ thống thông tin quan trọng về an
+12|85.3|ninh quốc gia
+12|107.3|1. Kiểm tra an ninh mạng đối với hệ thống thông tin của cơ quan, tổ chức
+12|123.8|không thuộc danh mục hệ thống thông tin quan trọng về an ninh quốc gia trong
+12|141.8|trường hợp sau đây:
+12|163.4|a) Khi có hành vi được quy định tại các khoản 12, 13, 14 và 15 Điều 2 của
+12|179.6|Luật này;
+12|198.4|b) Khi có đề nghị của chủ quản hệ thống thông tin.
+12|219.6|2. Đối tượng kiểm tra an ninh mạng bao gồm:
+12|241.2|a) Phần cứng, phần mềm, thiết bị số được sử dụng trong hệ thống thông tin;
+12|264.2|b) Thông tin được lưu trữ, xử lý, truyền đưa trong hệ thống thông tin;
+12|286.6|c) Biện pháp bảo vệ bí mật nhà nước và phòng, chống lộ, mất bí mật nhà
+12|303.5|nước qua các kênh kỹ thuật.
+12|322.6|3. Chủ quản hệ thống thông tin có trách nhiệm thông báo cho lực lượng
+12|340.2|chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an khi phát hiện hành vi vi
+12|353.9|phạm pháp luật về an ninh mạng trên hệ thống thông tin thuộc phạm vi quản lý.
+12|378.0|4. Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an tiến
+12|391.3|hành kiểm tra an ninh mạng đối với hệ thống thông tin của cơ quan, tổ chức
+12|409.0|trong các trường hợp quy định tại khoản 1 Điêu này. Kết quả kiểm tra an ninh
+12|426.2|mạng được bảo mật theo quy định của pháp luật.
+12|446.0|5. Chính phủ quy định trình tự, thủ tục kiểm tra an ninh mạng quy định tại
+12|460.4|Điều này.
+12|506.5|Chương II
+12|518.0|PHÒNG NGỪA, XỬ LÝ HÀNH VI XÂM PHẠM AN NINH MẠNG
+12|559.4|Điều 13. Các thông tin và hành vi sử dụng công nghệ thông tin,
+12|576.7|phương tiện điện tử xâm phạm an ninh quốc gia, trật tự, an toàn xã hội
+12|593.6|trên không gian mạng
+12|612.4|1. Thông tin có nội dung tuyên truyền chống Nhà nước Cộng hòa xã hội
+12|630.4|chủ nghĩa Việt Nam, kích động gây bạo loạn, phá rôi an ninh, gây rôi trật tự
+12|647.3|công cộng bao gôm:
+12|665.6|a) Tuyên. truyền thông tin, tài liệu có nội dung xuyên tạc, bôi nhọ, phi
+12|684.7|báng chính quyên nhân dân;
+12|704.5|b) Chiến tranh tâm lý, kích động chiến tranh xâm lược, chia rẽ, gây thù
+12|721.8|hận giữa các dân tộc, tôn giáo và nhân dân các nước;
+12|742.0|c) Xúc phạm dân tộc, quốc kỳ, quốc huy, quốc ca, vĩ nhân, lãnh tụ, danh
+12|760.0|nhân, anh hùng dân tộc;
+13|54.4|d) Kêu gọi, vận động, xúi giục, đc dọa, gây chia rẽ, tiến hành hoạt động
+13|69.8|vũ trang hoặc dùng bạo lực nhằm chống chính quyền nhân dân;
+13|92.9|đ) Kêu gọi, vận động, xúi giục, đe dọa, lôi kéo tụ tập đông người gây rối,
+13|106.6|chống người thi hành công vụ, cản trở hoạt động bình thường của cơ quan, tô
+13|122.0|chức gây mất ồn định về an ninh, trật tự;
+13|144.7|©) Phản ánh sai lệch, không chính xác về đường biên giới quốc gia, chủ
+13|158.8|quyền quốc gia Việt Nam; đăng tải, truyền đưa hình ảnh sai lệch, không chính
+13|175.0|xác, không đầy đủ về bản đồ Việt Nam hoặc thể hiện sai chủ quyền quốc gia
+13|193.0|Việt Nam.
+13|213.8|2. Thông tin có nội dung phá hoại chính sách đoàn kết, chính sách kinh
+13|225.7|tế - xã hội nước Cộng hòa xã hội chủ nghĩa Việt Nam bao gồm:
+13|249.8|a) Gây mâu thuẫn, chia rẽ giữa các tầng lớp nhân dân, giữa nhân dân với
+13|266.8|chính quyên nhân dân, lực lượng vũ trang nhân dân hoặc các tổ chức chính trị -
+13|282.6|xã hội;
+13|304.2|b) Kích động, gây hận thù, kỳ thị, chia rẽ, ly khai dân tộc, xâm phạm
+13|317.2|quyền bình đẳng trong cộng đồng các dân tộc Việt Nam;
+13|339.8|c) Kích động, gây mâu thuẫn, chia rẽ người theo tôn giáo với người không
+13|356.0|theo tôn giáo, giữa người theo các tôn giáo khác nhau, chia rẽ các tín đồ tôn giáo
+13|371.5|với chính quyên nhân dân, lực lượng vũ trang nhân dân hoặc các tổ chức chính
+13|387.4|trị - xã hội;
+13|408.6|d) Phá hoại, cản trở việc thực hiện chính sách đoàn kết quốc tế;
+13|428.0|đ) Tuyên truyền gây tôn hại trực tiếp hoặc gián tiếp đến quyền, lợi ích hợp
+13|445.7|pháp của Nhà nước về chính trị, kinh tế, xã hội, uy tín quốc tế;
+13|468.4|e) Kêu gọi, kích động phá hoại việc thực hiện các chính sách kinh tế - xã
+13|484.2|hội, gây cản trở việc thực thi các chính sách;
+13|504.7|ø) Kêu gọi, kích động phá hoại cơ sở vật chất - kỹ thuật của nước Cộng
+13|521.3|hòa xã hội chủ nghĩa Việt Nam.
+13|541.1|3. Thông tin có nội dung xâm phạm quyên, lợi ích hợp pháp của tổ chức,
+13|558.7|cá nhân bao gôm:
+13|577.4|a) Lan truyền thông tin xuyên tạc, bịa đặt, sai sự thật, gây ảnh hưởng đến
+13|593.6|uy tín, hoạt động bình thường của tổ chức;
+13|615.2|b) Kêu gọi, vận động, xúi giục tây chay sản phẩm, dịch vụ, hàng hóa,
+13|631.1|nhãn hàng, thương hiệu của tô chức, doanh nghiệp, gây thiệt hại về vật chất, uy
+13|649.1|tín của tô chức, doanh nghiệp;
+13|667.8|c) Mạo danh, giả mạo thông tin, hình ảnh, làm nhái sản phẩm, nhãn hiệu
+13|684.0|hàng hóa, thương hiệu của tổ chức, doanh nghiệp bằng cách sử dụng các tiện ích
+13|699.8|công nghệ, gây ảnh hưởng đến uy tín của tổ chức, doanh nghiệp;
+13|721.8|d) Xúc phạm danh dự, uy tín, nhân phâm của người khác;
+13|743.0|đ) Xuyên tạc sự thật, gây ảnh hưởng đến danh dự, uy tín, nhân phẩm của
+13|760.3|người khác;
+14|53.6|e) Bịa đặt hoặc lan truyền thông tin biết rõ là sai sự thật gây thiệt hại đến
+14|68.0|quyền, lợi ích hợp pháp của người khác;
+14|92.5|ø) Bịa đặt người khác phạm tội và tố cáo họ trước cơ quan có thâm quyền;
+14|115.9|h) Mạo danh, giả mạo thông tin, hình ảnh, giọng nói của cá nhân, gây ảnh
+14|129.6|hưởng đến uy tín, danh dự, nhân phẩm của cá nhân.
+14|153.0|4. Các hành vi thực hiện trên không gian mạng bằng việc sử dụng công
+14|169.9|nghệ thông tin, phương tiện điện tử xâm phạm an ninh quôc gia và trật tự, an
+14|186.1|toàn xã hội bao gôm:
+14|207.7|a) Đăng tải, phát tán thông tin trên không gian mạng có nội dung quy định
+14|221.0|tại các khoản 1, 2 và 3 Điều này;
+14|243.7|b) Thực hiện hành vi quy định tại khoản 1 Điều 15 của Luật này;
+14|264.2|©) Chiếm đoạt tài sản; tô chức đánh bạc, đánh bạc qua mạng Internet;
+14|280.8|trộm cắp cước viễn thông quốc tế trên nền Internet; vi phạm bản quyền Và SỞ
+14|298.4|hữu trí tuệ trên không gian mạng;
+14|319.7|d) Giả mạo trang thông tin điện tử của cơ quan, tổ chức, cá nhân; làm
+14|335.2|giả, lưu hành, trộm cắp, mua bán, thu thập, trao đôi trái phép thông tin thẻ tín
+14|351.7|dụng, tài khoản ngân hàng của người khác; phát hành, cung cấp, sử dụng trái
+14|366.5|phép các phương tiện thanh toán; làm giả con dấu, tài liệu hoặc giấy tờ khác
+14|381.6|của cơ quan, tổ chức;
+14|402.1|đ) Tuyên truyền, quảng cáo, mua bán trái phép vũ khí, vật liệu nỗ, công
+14|420.1|cụ hỗ trợ, pháo nỗ; ma túy, tiền chất ma túy, chất gây nghiện, chất hướng thần;
+14|436.7|động vật hoang dã, nguy cấp, quý, hiếm và các hàng hóa, dịch vụ khác thuộc
+14|453.2|danh mục câm theo quy định của pháp luật; môi giới mại dâm; truyền bá văn
+14|467.3|hóa phẩm đồi trụy; lạm dụng tình dục trẻ em; quấy rối tình dục;
+14|489.6|e) Thiết lập, cung cấp dịch vụ hoặc hỗ trợ vận hành, kinh doanh, giao
+14|506.2|dịch, mua bán, tiếp thị trực tuyến cho sàn giao dịch, trang thông tin điện tử, ứng
+14|523.8|dụng trái phép trên không gian mạng, bao gộm: sàn thương mại điện tử, trang
+14|539.6|thông tin điện tử, ứng dụng bán hàng, cung câp dịch vụ thương mại điện tử; sàn
+14|554.8|giao dịch dựa trên chỉ sô các loại hàng hóa; sàn giao dịch tài sản số, kinh doanh
+14|569.2|theo phương thức đa cấp;
+14|591.5|ø) Sử dụng danh tính giả, giấy tờ, hồ sơ giả hoặc sử dụng trái phép thông
+14|607.0|tin của người khác đề thành lập doanh nghiỆp,, thiết lập, đăng ký tài khoản ngân
+14|623.9|hàng, tài khoản chứng khoán, tài khoản bảo hiểm, tài khoản thuế và tài khoản số
+14|639.7|khác; thu thập, tàng trữ, trao đổi, mua bán, tặng cho, công khai trái phép dữ liệu,
+14|658.1|thông tin tài khoản ngân hàng, thẻ ngân hàng, tài khoản ví điện tử, tài khoản
+14|671.8|chứng khoán, tài khoản bảo hiểm, tài khoản thuế và các loại tài khoản số khác;
+14|693.4|l h) Quảng cáo, buôn bán hàng giả, hàng hóa nhập lậu, không rõ nguồn gốc,
+14|710.3|xuât xứ; hàng hóa lưu thông trong nước bị áp dụng biện pháp khẩn cấp; hàng
+14|727.2|hóa quá hạn sử dụng;
+14|747.7|1) Hướng dẫn người khác thực hiện hành vi vi phạm pháp luật;
+15|55.4|k) Hành vi khác thực hiện trên không gian mạng bằng việc sử dụng
+15|73.8|công nghệ thông tin, phương tiện điện tử vi phạm pháp luật về an ninh quôc
+15|90.0|gia, trật tự, an toàn xã hội.
+15|109.4|Điều 14. Phòng ngừa, xử lý thông tin và hành vi sử dụng công nghệ
+15|128.2|thông tin, phương tiện điện tử xâm phạm an ninh quốc gia, trật tự, an toàn
+15|144.4|xã hội trên không gian mạng
+15|164.9|1, Chủ quản hệ thống thông tin, doanh nghiệp trong nước và nước ngoài
+15|180.4|cung cấp dịch vụ trên mạng viên thông, mạng Internet, các dịch vụ gia tăng trên
+15|197.6|không gian mạng có trách nhiệm triển khai biện pháp quản lý, kỹ thuật để
+15|215.3|phòng ngừa, phát hiện, ngăn chặn, gỡ bỏ thông tin có nội dung quy định tại các
+15|229.3|khoản 1, 2 và 3 Điều 13 của Luật này trên hệ thống thông tin thuộc phạm vi
+15|240.1|quản lý hoặc khi có yêu cầu của lực lượng chuyên trách bảo vệ an ninh mạng.
+15|270.0|2. Lực lượng chuyên trách bảo vệ an ninh mạng và cơ quan có thâm
+15|283.3|quyền áp dụng biện pháp quy định tại khoản 1 Điều 5 của Luật này để xử lý
+15|302.0|thông tin trên không gian mạng có nội dung quy định tại các khoản 1, 2 và 3
+15|315.7|Điều 13 của Luật này và đấu tranh, phòng, chống hành vi sử dụng công nghệ
+15|333.7|thông tin, phương tiện điện tử xâm phạm an ninh quốc gia, trật tự, an toàn xã hội
+15|351.0|trên không gian mạng.
+15|372.6|3. Doanh nghiệp trong nước và nước ngoài cung cấp dịch vụ trên mạng
+15|387.4|viễn thông, mạng Internet, các dịch vụ gia tăng trên không gian mạng và chủ
+15|403.9|quản hệ thống thông tin phối hợp với lực lượng chuyên trách bảo vệ an ninh
+15|423.0|mạng xử lý thông tin trên không gian mạng có nội dung quy định tại các khoản
+15|436.3|1, 2 và 3 Điều 13 của Luật này và phòng, chống hành vi sử dụng công nghệ
+15|446.8|thông tin, phương tiện điện tử xâm phạm an ninh quốc gia, trật tự, an toàn xã hội
+15|471.6|trên không gian mạng.
+15|491.4|4. Tổ chức, cá nhân soạn thảo, đăng tải, phát tán thông tin trên không gian
+15|509.0|mạng có nội dung quy định tại các khoản 1, 2 và 3 Điều 13 của Luật này phải gỡ
+15|523.8|bỏ thông tin khi có yêu cầu của lực lượng chuyên trách bảo vệ an ninh mạng và
+15|542.2|chịu trách nhiệm theo quy định của pháp luật.
+15|562.3|5. Chính phủ quy định chỉ tiết Điều này.
+15|584.3|Điều 15. Phòng, chống gián điệp mạng; bảo vệ thông tin thuộc bí mật
+15|601.9|nhà nước, bí mật công tác, bí mật kinh doanh, bí mật cá nhân, bí mật gia
+15|617.4|đình và đời sống riêng tư trên không gian mạng
+15|642.6|1. Hành vi gián điệp mạng; xâm phạm bí mật nhà nước, bí mật công tác,
+15|657.0|bí mật kinh doanh, bí mật cá nhân, bí mật gia đình và đời sống riêng tư trên
+15|672.5|không gian mạng bao gồm:
+15|694.4|a) Chiếm đoạt, mua bán, thu giữ, cố ý làm lộ thông tin thuộc bí mật nhà
+15|713.5|nước, bí mật công tác, bí mật kinh doanh; chiêm đoạt, mua bán, thu giữ, cô ý
+15|727.9|làm lộ bí mật cá nhân, bí mật gia đình và đời sống riêng tư gây ảnh hưởng
+15|743.0|đến danh dự, uy tín, nhân phâm, quyền và lợi ích hợp pháp của cơ quan, tổ
+15|762.1|chức, cá nhân;
+16|32.0|l6
+16|53.3|b) Cố ý xóa, làm hư hỏng, thất lạc, thay đổi thông tin thuộc bí mật nhà
+16|72.4|nước, bí mật công tác, bí mật kinh doanh, bí mật cá nhân, bí mật gia đình và đời
+16|87.8|sông riêng tư được truyên đưa, lưu trữ trên không gian mạng:
+16|106.2|c) Cô ý thay đổi, hủy bỏ hoặc làm vô hiệu hóa biện pháp kỹ thuật được
+16|122.0|xây dựng, áp dụng để bảo vệ thông tin thuộc bí mật nhà nước, bí mật công tác,
+16|139.0|bí mật kinh doanh, bí mật cá nhân, bí mật gia đình và đời sống riêng tư;
+16|161.3|d) Đưa lên không gian mạng những thông tin thuộc bí mật nhà nước, bí
+16|176.8|mật công tác, bí mật kinh doanh, bí mật cá nhân, bí mật gia đình và đời sống
+16|191.9|riêng tư trái quy định của pháp luật;
+16|211.0|đ) Cố ý nghe, ghi âm, ghi hình trái phép các cuộc đàm thoại;
+16|232.9|e) Hành vi khác cỗ ý xâm phạm bí mật nhà nước, bí mật công tác, bí mật
+16|249.5|kinh doanh, bí mật cá nhân, bí mật gia đình và đời sống riêng tư.
+16|269.6|2. Chủ quản hệ thống thông tin có trách nhiệm sau đây:
+16|290.5|a) Kiểm tra an ninh mạng nhằm phát hiện, loại bỏ mã độc, phần cứng độc
+16|306.0|hại, khắc phục điểm yếu, lỗ hông bảo mật; phát hiện, ngăn chặn và xử lý các
+16|321.8|hoạt động xâm nhập bắt hợp pháp hoặc nguy cơ khác đe dọa an ninh mạng;
+16|342.7|b) Triển khai biện pháp quản lý, kỹ thuật để phòng ngừa, phát hiện, ngăn
+16|360.0|chặn hành vi gián điệp mạng, xâm phạm bí mật nhà nước, bí mật công tác, bí
+16|375.5|mật kinh doanh, bí mật cá nhân, bí mật gia đình và đời sống riêng tư trên hệ
+16|388.1|thống thông tin và kịp thời gỡ bỏ thông tin liên quan đến hành vi này;
+16|410.8|c) Phối hợp, thực hiện yêu cầu của lực lượng chuyên trách bảo vệ an ninh
+16|426.2|mạng về phòng, chống gián điệp mạng, bảo vệ thông tin thuộc bí mật nhà nước,
+16|443.9|bí mật công tác, bí mật kinh doanh, bí mật cá nhân, bí mật gia đình và đời sống
+16|457.6|riêng tư trên hệ thống thông tin.
+16|479.2|3. Cơ quan, tổ chức soạn thảo, lưu trữ thông tin, tài liệu thuộc bí mật nhà
+16|496.8|nước có trách nhiệm bảo vệ bí mật nhà nước được soạn thảo, lưu giữ trên máy
+16|509.8|tính, thiết bị khác hoặc trao đổi trên không gian mạng theo quy định của pháp
+16|524.5|luật về bảo vệ bí mật nhà nước.
+16|549.4|4. Bộ Công an có trách nhiệm sau đây, trừ trường hợp quy định tại khoản
+16|562.3|5 và khoản 6 Điều này:
+16|583.6|a) Kiểm tra an ninh mạng đối với hệ thống thông tin quan trọng về an ninh
+16|599.0|quốc gia nhằm phát hiện, loại bỏ mã độc, phần cứng độc hại, khắc phục điểm yếu,
+16|614.2|lỗ hồng bảo mật; phát hiện, ngăn chặn, xử lý hoạt động xâm nhập bắt hợp pháp;
+16|636.1|b) Kiểm tra an ninh mạng đối với thiết bị, sản phẩm, dịch vụ thông tin liên
+16|651.6|lạc, thiết bị kỹ thuật SỐ, thiết bị điện tử trước khi đưa vào sử dụng trong hệ thống
+16|667.8|thông tin quan trọng về an ninh quốc gIA;
+16|689.8|c©) Giám sát an ninh mạng đối với hệ thống thông tin quan trọng về an
+16|704.9|ninh quốc gia nhằm phát hiện, xử lý hoạt động thu thập trái phép thông tin thuộc
+16|722.2|bí mật nhà nước;
+16|742.7|d) Phát hiện, xử lý các hành vi đăng tải, lưu trữ, trao đổi trái phép thông
+16|758.5|tin, tài liệu có nội dung thuộc bí mật nhà nước trên không gian mạng:
+17|54.7|đ) Tham gia nghiên cứu, sản xuất sản phẩm lưu trữ, truyền đưa thông
+17|72.7|tin, tài liệu có nội dung thuộc bí mật nhà nước theo quy định của pháp luật và
+17|85.3|sản phẩm mã hóa thông tin trên không gian mạng theo chức năng, nhiệm vụ
+17|103.7|được giao;
+17|123.5|e) Thanh tra, kiểm tra công tác bảo vệ bí mật nhà nước trên không gian
+17|141.5|mạng của cơ quan nhà nước và bảo vệ an ninh mạng của chủ quản hệ thống
+17|155.2|thông tin quan trọng về an ninh quốc gia;
+17|176.0|ø) Tổ chức đào tạo, tập huấn nâng cao nhận thức và kiến thức về bảo vệ bí
+17|193.0|mật nhà nước trên không gian mạng, phòng, chống tấn công mạng, bảo vệ an
+17|207.0|ninh mạng đối với lực lượng bảo vệ an ninh mạng quy định tại khoản 1 Điều 30
+17|225.0|của Luật này.
+17|243.7|5. Bộ Quốc phòng có trách nhiệm thực hiện nội dung quy định tại khoản 4
+17|259.2|Điều này đối với hệ thống thông tin quân sự.
+17|281.2|6. Ban Cơ yếu Chính phủ có trách nhiệm thực hiện các nội dung quy định
+17|297.0|tại khoản 4 Điều này đối với hệ thống thông tin cơ yếu thuộc Ban Cơ yêu Chính
+17|312.5|phủ; có trách nhiệm tổ chức thực hiện các quy định của pháp luật trong việc sử
+17|328.0|dụng mật mã để bảo vệ thông tin thuộc bí mật nhà nước được lưu trữ, trao đổi
+17|346.0|trên không gian mạng.
+17|364.7|Điều 16. Phòng, chống xâm hại trẻ em trên không gian mạng
+17|386.6|1. Trẻ em có quyền được tiếp cận thông tin, tham gia hoạt động xã hội,
+17|404.6|vui chơi, giải trí, bảo vệ bí mật cá nhân, đời sống riêng tư và các quyền khác trên
+17|420.5|không gian mạng theo quy định của pháp luật.
+17|442.1|2. Trẻ em sử dụng dịch vụ giá trị gia tăng trên không gian mạng thì cha,
+17|457.6|mẹ hoặc người giám hộ theo quy định của pháp luật vê dân sự đăng ký tài khoản
+17|470.2|bằng thông tin của cha, mẹ hoặc người giám hộ và có trách nhiệm giám sát,
+17|488.9|quản lý nội dung trẻ em truy cập, đăng tải và chia sẻ thông tin trên các nền tảng
+17|505.1|dịch vụ đó.
+17|523.8|3. Chủ quản hệ thống thông tin, doanh nghiệp cung cấp dịch vụ trên mạng
+17|538.9|viễn thông, mạng Internet, các dịch vụ giá trị gia tăng trên không gian mạng có
+17|556.9|các trách nhiệm sau đây:
+17|576.4|a) Kiểm soát nội dung thông tin trên hệ thống thông tin hoặc trên dịch vụ
+17|592.6|do doanh nghiệp cung câp để không gây nguy hại cho trẻ em hoặc xâm hại trẻ
+17|610.6|em hoặc xâm phạm quyên trẻ em;
+17|632.2|b) Ngăn chặn việc chia sẻ và xóa bỏ thông tin có nội dung gây nguy hại
+17|646.6|cho trẻ em hoặc xâm hại trẻ em hoặc xâm phạm quyền trẻ em;
+17|667.1|c) Xây dựng, triển khai các hệ thống kỹ thuật hỗ trợ hoạt động ngăn chặn
+17|684.7|nội dung xâm hại trẻ em trên không gian mạng:
+17|703.8|3) Phối hợp với các cơ quan, tổ chức, doanh nghiệp thực hiện ngăn chặn
+17|721.8|các nguôn phát tán thông tin xâm hại trẻ em trên không gian mạng;
+17|739.8|đ) Kịp thời thông báo, phối hợp với lực lượng chuyên trách bảo vệ an
+17|757.1|ninh mạng thuộc Bộ Công an đề xử lý.
+18|53.3|4. Cơ quan, tổ chức, cá nhân tham gia hoạt động trên không gian mạng có
+18|69.5|trách nhiệm phối hợp với cơ quan có thẩm quyền trong bảo đảm quyền của trẻ
+18|86.0|em trên không gian mạng; phòng, chống xâm hại trẻ em trên không gian mạng.
+18|107.6|5. Cơ quan, tổ chức, cha mẹ, người giám hộ, giáo viên, người chăm sóc
+18|124.9|trẻ em và cá nhân khác liên quan có trách nhiệm bảo đảm quyền của trẻ em, bảo
+18|141.1|vệ trẻ em khi tham gia không gian mạng theo quy định của pháp luật về trẻ em
+18|157.3|và quy định của Luật này.
+18|179.6|6. Lực lượng chuyên trách bảo vệ an ninh mạng và các cơ quan chức năng
+18|194.0|có trách nhiệm áp dụng biện pháp để phòng ngừa, phát hiện, ngăn chặn, xử lý
+18|211.3|nghiêm hành vi sử dụng không gian mạng gây nguy hại cho trẻ em, xâm hại trẻ
+18|227.9|em, xâm phạm quyên trẻ em.
+18|246.6|Điều 17. Phòng ngừa, phát hiện, ngăn chặn và xử lý phần mềm độc hại
+18|268.6|1. Cơ quan, tổ chức, cá nhân có trách nhiệm chủ động phòng ngừa, phát
+18|284.4|hiện, ngăn chặn phần mềm độc hại và thực hiện theo hướng dẫn, yêu câu của cơ
+18|300.2|quan nhà nước có thâm quyền.
+18|322.6|2. Chủ quản hệ thống thông tin quan trọng về an ninh quốc gia triển khai
+18|337.7|hệ thống kỹ thuật nhằm phòng ngừa, phát hiện, ngăn chặn và xử lý kịp thời phần
+18|353.5|mềm độc hại.
+18|375.5|3. Tổ chức, doanh nghiệp cung cấp. dịch vụ thư điện tử, truyền đưa, lưu
+18|392.0|trữ thông tin phải có hệ thông lọc phần mềm độc hại trong quá trình gửi, nhận,
+18|408.2|lưu trữ thông tin trên hệ thống của mình và báo cáo cơ quan nhà nước có thẩm
+18|423.7|quyền theo quy định của pháp luật.
+18|446.4|4. Doanh nghiệp cung cấp dịch vụ Internet có biện pháp quản lý, phòng
+18|463.0|ngừa, phát hiện, ngăn chặn phát tán phần mềm độc hại và xử lý theo yêu câu của
+18|478.4|cơ quan nhà nước có thấm quyền.
+18|500.8|5. Bộ Công an chủ trì, phối hợp với Bộ Quốc phòng và Bộ, ngành có liên
+18|511.9|quan tổ chức phòng ngừa, phát hiện, ngăn chặn và xử lý phần mềm độc hại gây
+18|533.9|tôn hại tới an ninh quôc gia.
+18|553.0|Điều 18. Phòng, chống tấn công mạng
+18|575.3|1. Hành vi tấn công mạng và hành vi có liên quan đến tấn công mạng bao gồm:
+18|599.4|a) Phát tán chương trình tin học gây hại cho mạng viễn thông, mạng
+18|613.8|Internet, mạng máy tính, hệ thống thông tin, hệ thống xử lý và điều khiển thông
+18|631.4|tin, cơ sở dữ liệu, phương tiện điện tử;
+18|651.6|b) Gây cản trở, rồi loạn, làm tê liệt, gián đoạn, ngưng trệ hoạt động, ngăn
+18|667.4|chặn trái phép việc truyền đưa dữ liệu của không gian mạng;
+18|689.8|c) Xâm nhập, làm tôn hại, chiếm đoạt đữ liệu được lưu trữ, truyền đưa
+18|706.3|qua mạng viễn thông, mạng Internet, mạng máy tính, hệ thống thông tin, hệ
+18|720.7|thống xử lý và điều khiển thông tin, cơ sở dữ liệu, phương tiện điện tử;
+18|743.0|d) Xâm nhập, tạo ra hoặc khai thác điểm yếu, lỗ hổng bảo mật và dịch vụ
+18|757.4|hệ thống để chiếm đoạt thông tin, thu lợi bắt chính;
+19|53.6|đ) Sản xuất, mua bán, trao đổi, tặng cho công cụ, thiết bị, phần mềm có
+19|71.6|tính năng gây hại mạng viễn thông, mạng Internet, mạng máy tính, hệ thống
+19|87.1|thông tin, hệ thống xử lý và điều khiển thông tin, cơ sở dữ liệu, phương tiện điện
+19|103.0|tử đề sử dụng vào mục đích trái pháp luật;
+19|126.7|e) Hành vi khác gây ảnh hưởng đến hoạt động bình thường của mạng viễn
+19|142.9|thông, mạng Internet, mạng máy tính, hệ thống thông tin, hệ thống xử lý và điều
+19|157.7|khiển thông tin, cơ sở dữ liệu, phương tiện điện tử.
+19|180.7|2. Chủ quản hệ thống thông tin có trách nhiệm áp dụng biện pháp kỹ thuật
+19|196.2|để phòng ngừa, ngăn chặn hành vi quy định tại các điểm a, b, c, d và e khoản I
+19|212.4|Điều này đối với hệ thống thông tin thuộc phạm vi quản lý.
+19|235.1|3. Khi xảy ra tấn công mạng xâm phạm hoặc đe dọa xâm phạm chủ
+19|250.9|quyền, lợi ích, an ninh quốc gia, gây tổn hại nghiêm trọng trật tự, an toàn xã hội,
+19|268.6|lực lượng chuyên trách bảo vệ an ninh mạng chủ trì, phối hợp với chủ quản hệ
+19|283.0|thống thông tin và tổ chức, cá nhân có liên quan áp dụng biện pháp xác định
+19|299.5|nguồn gốc tấn công mạng, thu thập chứng cứ; yêu câu doanh nghiệp cung cấp
+19|318.2|dịch vụ trên mạng viễn thông, mạng Internet, các dịch vụ gia tăng trên không
+19|333.0|gian mạng chặn lọc thông tin để ngăn chặn, loại trừ hành vi tấn công mạng và
+19|348.5|cung cấp đầy đủ, kịp thời thông tin, tài liệu liên quan.
+19|371.5|4. Trách nhiệm phòng, chống tấn công mạng được quy định như sau:
+19|393.5|a) Bộ Công an chủ trì, phối hợp với Bộ, ngành, địa phương có liên quan
+19|411.5|thực hiện công tác phòng ngừa, phát hiện, xử lý hành vi quy định tại khoản 1
+19|425.2|Điều này xâm phạm hoặc đe dọa xâm phạm chủ quyền, lợi ích, an ninh quốc gia,
+19|441.4|gây tổn hại nghiêm trọng trật tự, an toàn xã hội trên phạm vi cả nước, trừ trường
+19|458.3|hợp quy định tại điểm b và điểm c khoản này;
+19|480.6|b) Bộ Quốc phòng chủ trì, phối hợp với Bộ, ngành có liên quan thực hiện
+19|499.7|công tác phòng ngừa, phát hiện, xử lý hành vi quy định tại khoản 1 Điều này đối
+19|515.9|với hệ thông thông tin quân sự;
+19|535.3|c) Ban Cơ yếu Chính phủ chủ trì, phối hợp với Bộ, ngành có liên quan
+19|554.0|thực hiện công tác phòng ngừa, phát hiện, xử lý hành vi quy định tại khoản I
+19|567.7|Điều này đối với hệ thống thông tin cơ yếu thuộc Ban Cơ yếu Chính phủ.
+19|590.0|Điều 19. Phòng, chống khủng bố mạng
+19|613.1|1. Cơ quan nhà nước có thẩm quyền . có trách nhiệm áp dụng biện pháp
+19|630.0|theo quy định của Luật này và pháp luật về phòng, chống khủng bố đề xử lý
+19|644.8|khủng bố mạng.
+19|667.8|2. Chủ quản hệ thống thông tin thường xuyên rà soát, kiểm tra hệ thống
+19|684.4|thông tin thuộc phạm vi quản lý nhằm loại trừ nguy cơ khủng bố mạng.
+19|706.7|3. Khi phát hiện dấu hiệu, hành vi khủng bố mạng, cơ quan, tô chức, cá
+19|723.6|nhân phải kịp thời báo cho lực lượng bảo vệ an ninh mạng. Cơ quan tiếp nhận
+19|739.1|tin báo có trách nhiệm tiếp nhận đầy đủ tin báo về khủng bố mạng và kịp thời
+19|757.4|thông báo cho lực lượng chuyên trách bảo vệ an ninh mạng.
+20|55.1|4. Bộ Công an chủ trì, phối hợp với Bộ, ngành có liên quan triển khai công
+20|70.6|tác phòng, chống khủng bố mạng, áp dụng biện pháp vô hiệu hóa nguồn khủng bô
+20|86.4|mạng, xử lý khủng bố mạng, hạn chế đến mức thấp nhất hậu quả Xảy ra đối với
+20|101.9|hệ thống thông tin, trừ trường hợp quy định tại khoản 5 và khoản 6 Điều này.
+20|123.1|5. Bộ Quốc phòng chủ trì, phối hợp với Bộ, ngành có liên quan triển khai
+20|139.0|công tác phòng, chống khủng bố mạng, áp dụng biện pháp, vô hiệu hóa nguồn
+20|154.4|khủng bố mạng, xử lý khủng bố mạng, hạn chế đến mức thấp nhất hậu quả xảy
+20|169.9|ra đối với hệ thông thông tin quân sự.
+20|192.2|6. Ban Cơ yếu Chính phủ chủ trì, phối hợp với Bộ, ngành có liên quan
+20|207.0|triển khai công tác phòng, chông khủng, bố mạng, áp dụng biện pháp vô hiệu hóa
+20|222.5|nguồn khủng bố mạng, xử lý khủng bố mạng, hạn chế đến: mức thấp nhất hậu
+20|238.0|quả xảy ra đối với hệ thống thông tin cơ yếu thuộc Ban Cơ yếu Chính phủ.
+20|259.6|Điều 20. Phòng ngừa, xử lý tình huống nguy hiểm về an ninh mạng
+20|281.2|1. Tình huống nguy hiểm về an ninh mạng bao gồm:
+20|302.8|a) Xuất hiện thông tin kích động trên không gian mạng có nguy cơ xảy ra
+20|318.2|bạo loạn, phá rối an ninh, khủng bố;
+20|339.5|b) Tấn công vào hệ thống thông tin quan trọng về an ninh quốc gia;
+20|361.4|c) Tấn công nhiều hệ thống thông tin trên quy mô lớn, cường độ cao;
+20|382.3|d) Tấn công mạng nhằm phá hủy công trình quan trọng về an ninh quốc
+20|398.9|gia, mục tiêu quan trọng về an ninh quốc gia;
+20|420.5|đ) Tấn công mạng xâm phạm nghiêm trọng chủ quyên, lợi ích, an ninh
+20|436.0|quốc gia; gây tổn hại đặc biệt nghiêm trọng trật tự, an toàn xã hội, quyền và lợi
+20|452.2|ích hợp pháp của cơ quan, tổ chức, cá nhân.
+20|474.5|2. Trách nhiệm phòng ngừa tình huống nguy hiểm về an ninh mạng được
+20|491.4|quy định như sau:
+20|510.5|a) Lực lượng chuyên trách bảo vệ an ninh mạng phối hợp với chủ quản hệ
+20|525.2|thống thông tin quan trọng về an ninh quốc gia triên khai các giải pháp kỹ thuật,
+20|541.1|nghiệp vụ để phòng ngừa, phát hiện, xử lý tình huống nguy hiểm về an ninh mạng;
+20|563.8|b) Doanh nghiệp viễn thông, Internet, công nghệ thông tin, doanh nghiệp
+20|581.0|cung cập dịch vụ trên mạng viên thông, mạng Internet, các dịch vụ gia tăng trên
+20|594.7|không gian mạng và cơ quan, tổ chức, cá nhân có liên quan có trách nhiệm phối
+20|612.0|hợp với lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an trong
+20|626.4|phòng ngừa, phát hiện, xử lý tình huống nguy hiểm về an ninh mạng.
+20|647.6|3. Biện pháp xử lý tình huống nguy hiểm về an ninh mạng bao gồm:
+20|668.9|a) Triển khai ngay phương án phòng ngừa, ứng phó khẩn cấp về an ninh
+20|686.2|mạng, ngăn chặn, loại trừ hoặc giảm nhẹ thiệt hại do tình huống nguy hiểm về
+20|703.1|an ninh mạng gây ra;
+20|722.5|b) Thông báo đến cơ quan, tổ chức, cá nhân có liên quan;
+20|744.5|c) Thu thập thông tin liên quan; theo dõi, giám sát liên tục đối với tình
+20|758.2|huống nguy hiểm về an ninh mạng;
+21|55.8|d) Phân tích, đánh giá thông tin, dự báo khả năng, phạm vi ảnh hưởng và
+21|70.6|mức độ thiệt hại do tình huống nguy hiểm về an ninh mạng gây ra;
+21|92.9|đ) Ngừng cung cấp thông tin mạng tại khu vực cụ thể hoặc ngắt cổng kết
+21|108.0|nối mạng quôc tế;
+21|130.7|e) Bố trí lực lượng, phương tiện ngăn chặn, loại bỏ tình huống nguy hiểm
+21|146.9|về an ninh mạng:
+21|171.7|ø) Biện pháp khác theo quy định của Luật An ninh quốc gia.
+21|192.2|4. Việc xử lý tình huống nguy hiểm về an ninh mạng được quy định như sau:
+21|214.6|a) Khi phát hiện tình huống nguy hiểm về an ninh mạng, cơ quan, tổ chức,
+21|231.8|cá nhân kịp thời thông báo cho lực lượng chuyên trách bảo vệ an ninh mạng và
+21|247.3|áp dụng ngay các biện pháp quy định tại điểm a và điểm b khoản 3 Điều này;
+21|269.6|b) Thủ tướng Chính phủ xem xét, quyết định hoặc ủy quyền cho Bộ trưởng
+21|285.1|Bộ Công an xem xét, quyết định, xử lý tình huống nguy hiểm về an ninh mạng
+21|302.8|trong phạm vi cả nước hoặc từng địa phương hoặc đối với một mục tiêu cụ thể.
+21|324.4|Thủ tướng Chính phủ xem xét, quyết định hoặc ủy quyền cho Bộ trưởng
+21|338.8|Bộ Quốc phòng xem xét, quyết định, xử lý tình huống nguy hiểm về an ninh
+21|355.0|mạng đối với hệ thống thông tin quân sự và hệ thống thông tin cơ yếu thuộc Ban
+21|373.7|Cơ yêu Chính phủ;
+21|396.0|©) Lực lượng chuyên trách bảo vệ an ninh mạng chủ trì, phối hợp với cơ
+21|410.0|quan, tô chức, cá nhân có liên quan áp dụng các biện pháp quy định tại khoản 3
+21|426.6|Điều này đề xử lý tình huống nguy hiểm về an ninh mạng;
+21|448.9|d) Cơ quan, tổ chức, cá nhân có liên quan có trách nhiệm phối hợp với lực
+21|466.2|lượng chuyên trách bảo vệ an ninh mạng thực hiện biện pháp nhằm ngăn chặn,
+21|481.7|xử lý tình huống nguy hiểm về an ninh mạng.
+21|504.0|Điều 21. Đấu tranh bảo vệ an ninh mạng
+21|525.6|1. Đấu tranh bảo vệ an ninh mạng là hoạt động có tổ chức do lực lượng
+21|544.0|chuyên trách bảo vệ an ninh mạng thực hiện trên không gian mạng nhằm bảo vệ
+21|558.0|an ninh quốc gia và bảo đảm trật tự, an toàn xã hội.
+21|581.0|2. Nội dung đấu tranh bảo vệ an ninh mạng bao gồm:
+21|604.4|a) Giám sát thông tin mạng và phòng ngừa, đấu tranh, xử lý tổ chức, cá
+21|621.4|nhân có hoạt động sử dụng không gian mạng xâm phạm an ninh quốc gia, trật
+21|638.3|tự, an toàn xã hội;
+21|659.2|b) Sử dụng giải pháp kỹ thuật để ngăn chặn thông tin vi phạm pháp luật;
+21|680.8|c) Phòng, chống tấn công và bảo vệ hoạt động ô ồn định của hệ thống thông
+21|699.5|tin quan trọng về an ninh quốc gia;
+21|720.4|d) Làm tê liệt hoặc hạn chế hoạt động sử dụng không gian mạng nhằm
+21|735.1|gây phương hại an ninh quốc gia hoặc gây tồn hại đặc biệt nghiêm trọng trật tự,
+21|753.5|an toàn xã hội;
+22|53.6|đ) Chủ động tấn công vô hiệu hóa mục tiêu trên không gian mạng nhằm
+22|72.4|bảo vệ an ninh quôc gia và bảo đảm trật tự, an toàn xã hội.
+22|92.9|3. Bộ Công an chủ trì, phối. hợp với Bộ, ngành có liên quan thực hiện đấu
+22|109.1|tranh bảo vệ an ninh mạng; Bộ Quốc phòng chủ trì, phối hợp với Bộ, ngành có liên
+22|124.2|quan thực hiện đấu tranh bảo vệ an ninh mạng đối với hệ thông thông tin quân sự.
+22|146.2|Điều 22. Ngăn chặn xung đột thông tin trên không gian mạng
+22|169.6|1. Xung đột thông tin là việc hai hoặc nhiều tổ chức trong nước và nước
+22|186.1|ngoài sử dụng biện pháp công nghệ, kỹ thuật thông tin gây tổn hại đến thông tin,
+22|199.4|hệ thống thông tin trên không gian mạng làm ảnh hưởng đến an ninh quốc gia,
+22|218.2|trật tự, an toàn xã hội.
+22|239.8|2. Ngăn chặn xung đột thông tin trên không gian mạng là việc thực hiện
+22|254.2|các biện pháp công nghệ, kỹ thuật để giám sát, phát hiện, cảnh báo, xác định
+22|268.2|nguồn gốc, chặn lọc, gỡ bỏ, phản bác, định hướng dư luận, khắc phục, xử phạt
+22|287.3|và các biện pháp khác loại trừ xung đột thông tin trên không gian mạng.
+22|306.7|3. Tổ chức, cá nhân trong phạm vi nhiệm vụ, quyền hạn của mình có trách
+22|325.1|nhiệm sau đây:
+22|347.0|a) Ngăn chặn xung đột thông tin trên không gian mạng từ hệ thống thông
+22|362.2|tin của mình; hợp tác xác định nguôn, đây lùi, khắc phục hậu quả tấn công mạng
+22|377.6|được thực hiện thông qua hệ thống thông tin của tổ chức, cá nhân trong nước và
+22|394.9|nước ngoài;
+22|415.4|b) Ngăn chặn hoạt động của tổ chức, cá nhân trong nước và nước ngoài có
+22|433.1|mục đích tạo xung đột thông tin trên không gian mạng;
+22|452.9|c) Loại trừ việc tổ chức thực hiện đăng tải, phát tán thông tin trên không
+22|469.8|gian mạng có ảnh hưởng nghiêm trọng đến quốc phòng, an ninh quốc gia, trật
+22|487.4|tự, an toàn xã hội của tô chức, cá nhân trong nước và nước ngoài.
+22|507.6|4. Chính phủ quy định chỉ tiết Điều này.
+22|553.7|Chương IV
+22|567.7|HOẠT ĐỘNG BẢO VỆ AN NINH MẠNG
+22|609.5|Điều 23. Triển khai hoạt động bảo vệ an ninh mạng trong cơ quan nhà
+22|625.3|nước, tô chức chính trị, tổ chức chính trị - xã hội ở trung ương và địa phương
+22|648.0|1. Nội dung triển khai hoạt động bảo vệ an ninh mạng bao gồm:
+22|671.0|a) Xây dựng, hoàn thiện quy định, quy chế sử dụng mạng máy tính nội bộ,
+22|685.8|mạng máy tính có kết nối mạng Internet; phương án bảo đảm an ninh mạng đối
+22|702.0|với hệ thông thông tin; phương án ứng phó, khắc phục sự cố an ninh mạng:
+22|724.0|b) Ứng dụng, triển khai phương án, biện pháp, công nghệ bảo vệ an ninh
+22|739.1|mạng đối với hệ thống thông tin và thông tin, tài liệu được lưu trữ, soạn thảo,
+22|753.1|truyền đưa trên hệ thống thông tin thuộc phạm vi quản lý;
+23|53.6|c) Tổ chức bồi dưỡng kiến thức về an ninh mạng cho cán bộ, công chức,
+23|72.4|viên chức, người lao động; nâng cao năng lực bảo vệ an ninh mạng cho lực
+23|88.2|lượng bảo vệ an ninh mạng;
+23|108.7|d) Bảo vệ an ninh mạng trong hoạt động cung cấp dịch vụ công trên
+23|123.5|không gian mạng, cung cấp, trao đồi, thu thập thông tin với cơ quan, tổ chức, cá
+23|141.8|nhân, chia sẻ thông tin trong nội bộ và với cơ quan khác hoặc trong hoạt động
+23|157.7|khác theo quy định của Chính phủ;
+23|177.1|đ) Đầu tư, xây dựng hạ tầng cơ sở vật chất phù hợp với điều kiện bảo đảm
+23|192.6|triển khai hoạt động bảo vệ an ninh mạng đối với hệ thống thông tin;
+23|214.6|e) Kiểm tra an ninh mạng đối với hệ thống thông tin; phòng, chống hành
+23|230.8|vi vi phạm pháp luật về an ninh mạng; ứng phó, khắc phục sự cố an ninh mạng.
+23|252.7|2. Người đứng đầu cơ quan, tổ chức có trách nhiệm triển khai hoạt động
+23|270.7|bảo vệ an ninh mạng thuộc quyền quản lý.
+23|290.2|Điều 24. Bảo vệ an ninh mạng đối với cơ sở hạ tầng không gian mạng
+23|305.3|quốc gia, công kết nối mạng quốc tế
+23|328.3|1. Bảo vệ an ninh mạng đối với cơ sở hạ tầng không gian mạng quốc gia,
+23|343.1|cổng kết nối mạng quốc tế phải bảo đảm kết hợp chặt chẽ giữa yêu cầu bảo vệ
+23|358.6|an ninh mạng với yêu câu phát triển kinh tế - xã hội; khuyến khích công kết nối
+23|374.8|quốc tế đặt trên lãnh thổ Việt Nam; khuyến khích tổ chức, cá nhân tham gia đầu
+23|391.7|tư xây dựng cơ sở hạ tầng không gian mạng quốc gia.
+23|413.6|2. Cơ quan, tổ chức, cá nhân quản lý, khai thác cơ sở hạ tầng không gian
+23|429.5|mạng quốc gia, cổng kết nối mạng quốc tế có trách nhiệm sau đây:
+23|452.2|a) Bảo vệ an ninh mạng thuộc quyền quản lý; chịu sự quản lý, thanh tra,
+23|466.9|kiểm tra và thực hiện các yêu cầu về bảo vệ an ninh mạng của cơ quan nhà nước
+23|483.1|có thâm quyền;
+23|505.8|b) Tạo điều kiện, thực hiện các biện pháp kỹ thuật, nghiệp vụ cần thiết để
+23|521.6|cơ quan nhà nước có thẩm quyền thực hiện nhiệm vụ bảo vệ an ninh mạng khi
+23|536.4|có đề nghị.
+23|559.1|Điều 25. Bảo đảm an ninh tông tin mạng
+23|581.4|1. Trang thông tin điện tử, cổng thông tin điện tử hoặc chuyên trang trên
+23|597.2|mạng xã hội của cơ quan, tổ chức, cá nhân không được cung cấp, đăng tải,
+23|612.7|truyền đưa đhông tin có nội dung quy định tại các khoản I1, 2, 3 Điều 13 và
+23|628.9|khoản I Điều 15 của Luật này và thông tin khác có nội dung xâm phạm an ninh
+23|645.1|quốc gia.
+23|667.8|2. Doanh nghiệp trong nước và nước ngoài khi cung cấp dịch vụ trên
+23|684.0|mạng viễn thông, mạng Internet, các dịch vụ gia tăng trên không gian mạng tại
+23|701.6|Việt Nam có trách nhiệm sau đây:
+23|721.8|a) Xác thực thông tin khi người dùng đăng ký tài khoản số; bảo mật
+23|737.3|thông tin, tài khoản của người dùng: cung cấp thông tin người dùng cho lực
+23|754.6|lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an chậm nhất là 24
+24|53.3|giờ kê từ thời điểm có yêu cầu bằng văn bản hoặc thư điện tử, điện thoại hoặc
+24|70.2|hình thức trao đổi khác đã được xác nhận để phục vụ xác minh, điều tra, xử lý
+24|86.8|hành vi vi phạm pháp luật về an ninh mạng; trường hợp khẩn cấp đc dọa xâm
+24|103.7|hại an ninh quôc gia, đe dọa tính mạng con người, yêu cầu cung cấp thông tin
+24|118.8|chậm nhất là 03 giờ;
+24|142.9|b) Ngăn chặn việc chia sẻ thông tin, xóa bỏ thông tin, gỡ bỏ dịch vụ, ứng
+24|157.7|dụng có nội dung vi phạm quy định của Luật này chậm nhất là 24 giờ kế từ thời
+24|172.1|điểm có yêu cầu của lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ
+24|189.0|Công an và lưu nhật ký hệ thống để phục vụ xác minh, điều tra, xử lý hành vi vi
+24|204.5|phạm pháp luật về, an ninh mạng trong thời gian theo quy định của pháp luật;
+24|220.7|trường hợp khân cấp đe dọa xâm hại an ninh quốc gia, yêu cầu ngăn chặn, xóa
+24|236.9|bỏ thông tin chậm nhất là 06 giờ;
+24|258.8|c) Không cung cấp hoặc ngừng cung cấp dịch vụ trên mạng viễn thông,
+24|275.4|mạng Internet, các dịch vụ gia tăng cho tô chức, cá nhân đăng tải trên không
+24|290.5|gian mạng đối với thông tin có nội dung quy định tại các khoản 1, 2 và 3 Điều
+24|307.1|13, khoản 1 và khoản 2 Điều 14 của Luật này khi có yêu cầu của lực lượng
+24|325.4|chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an;
+24|347.4|d) Lưu trữ thông tin cá nhân của người sử dụng dịch vụ, dữ liệu do người
+24|361.1|sử dụng dịch vụ tạo ra, bao gồm: tên tài khoản, thời gian sử dụng dịch vụ, thông
+24|379.1|tin thanh toán phí sử dụng dịch vụ, địa chỉ IP truy cập và các dữ liệu liên quan
+24|394.6|khác trong thời gian theo quy định của pháp luật sau khi người dùng kết thúc
+24|411.5|việc sử dụng dịch vụ.
+24|432.7|3. Doanh nghiệp trong nước và ngoài nước cung cấp dịch vụ trên mạng
+24|447.1|viễn thông, mạng Internet, các dịch vụ gia tăng trên không gian mạng tại Việt
+24|465.8|Nam có hoạt động thu thập, khai thác, phân tích, xử lý dữ liệu về thông tin cá
+24|479.5|nhân, dữ liệu về mối quan hệ của người sử dụng dịch vụ, dữ liệu do người sử
+24|498.2|dụng dịch vụ tại Việt Nam tạo ra phải áp dụng các biện pháp bảo vệ đữ liệu theo
+24|514.8|quy định của pháp luật và lưu trữ dữ liệu này tại Việt Nam trong thời gian theo
+24|529.9|quy định của Chính phủ.
+24|552.6|Doanh nghiệp ngoài nước quy định tại khoản này phải đặt chỉ nhánh hoặc
+24|568.4|văn phòng đại diện tại Việt Nam.
+24|588.2|4. Chính phủ quy định chỉ tiết khoản 2 và khoản 3 Điều này.
+24|609.8|Điều 26. Bảo đảm an nỉnh dữ liệu
+24|632.5|1. Bảo đảm an ninh dữ liệu là tổng thể các biện pháp kỹ thuật, tổ chức và
+24|648.4|pháp lý nhằm bảo vệ dữ liệu, phòng, chống xâm phạm an ninh dữ liệu.
+24|671.4|2. Nội dung bảo đảm an ninh dữ liệu bao gồm:
+24|693.0|a) Xây dựng chính sách, thiết lập quy trình về bảo đảm an ninh dữ liệu;
+24|715.0|b) Áp dụng biện pháp, tiêu chuẩn, quy chuẩn kỹ thuật theo quy định của
+24|733.0|pháp luật về an ninh mạng;
+24|752.8|c) Sử dụng mật mã cơ yếu, mật mã dân sự để bảo đảm an ninh dữ liệu;
+25|53.6|d) Triển khai cơ chế kiểm soát chặt chẽ nhân sự trực tiếp tham gia xử lý
+25|72.7|đữ liệu;
+25|91.4|đ) Kiểm tra, đánh giá rủi ro định kỳ nhằm phát hiện, ngăn chặn và xử lý
+25|109.8|kịp thời các nguy cơ đe dọa an ninh dữ liệu;
+25|128.5|e) Kiểm tra, đánh giá việc chuyền dữ liệu xuyên biên giới; điều kiện bảo
+25|144.7|đảm an ninh dữ liệu trong hệ thống thông tin quan trọng về an ninh quốc Ø1a, các
+25|160.6|cơ sở dữ liệu, trung tâm dữ liệu, hệ thống lưu trữ đữ liệu;
+25|184.7|ø) Các nội dung khác theo quy định của pháp luật.
+25|203.8|3. Chính phủ quy định chỉ tiết khoản 2 Điều này; quy định trách nhiệm
+25|221.0|bảo đảm an ninh đữ liệu.
+25|264.6|Chương V
+25|276.8|TIỂU CHUẦN, QUY CHUẢN KỸ THUẬT,
+25|292.7|SẢN PHÁM, DỊCH VỤ AN NINH MẠNG
+25|335.5|Điều 27. Tiêu chuẩn, quy chuẩn kỹ thuật an ninh mạng
+25|356.8|1. Tiêu chuẩn an ninh mạng, quy chuẩn kỹ thuật an ninh mạng được áp
+25|372.2|dụng đối với hệ thống, thông tin, phần cứng, phần mềm, hệ thống quản lý, vận
+25|390.6|hành an ninh mạng, sản phâm, dịch vụ an ninh mạng, công nghệ thông tin và
+25|403.9|thiết bị kết nối mạng.
+25|426.6|2. Việc chứng nhận hợp quy về an ninh mạng, công bố hợp quy về an ninh
+25|441.4|mạng, chứng nhận hợp chuẩn về an ninh mạng, công bô hợp chuẩn về an ninh
+25|457.6|mạng thực hiện theo quy định của pháp luật về tiêu chuân và quy chuẩn kỹ thuật.
+25|477.4|3. Việc đánh giá hợp chuẩn, hợp quy về an ninh mạng phục vụ hệ thông
+25|495.0|thông tin quan trọng về an ninh quốc gia và phục vụ hoạt động quản lý nhà nước
+25|511.2|về an ninh mạng được thực hiện tại tô chức chứng nhận hợp chuẩn, hợp quy do
+25|528.1|Bộ trưởng Bộ Công an chỉ định.
+25|550.1|4. Bộ Công an có trách nhiệm sau đây:
+25|569.2|a) Xây dựng dự thảo tiêu chuẩn quốc gia về an ninh mạng:
+25|589.0|b) Quản lý chất lượng sản phẩm, dịch vụ an ninh mạng, trừ sản phẩm,
+25|608.8|dịch vụ mật mã dân sự;
+25|627.8|©) Đăng ký, chỉ định và quản lý hoạt động của tô chức chứng nhận sự phù
+25|644.0|hợp về an ninh mạng, trừ trường hợp quy định tại khoản 6 Điều này.
+25|665.3|5. Bộ trưởng Bộ Công an ban hành quy chuẩn kỹ thuật quốc gia về an
+25|683.6|ninh mạng.
+25|702.0|6. Bộ Quốc phòng đăng ký, chỉ định và quản lý hoạt động của tổ chức
+25|720.4|chứng nhận sự phù hợp vê an ninh mạng trong lĩnh vực quân sự.
+25|739.1|Ban Cơ yếu. Chính phủ giúp Bộ trưởng Bộ Quốc phòng thực hiện quản lý
+25|753.1|chất lượng sản phẩm, dịch vụ mật mã dân sự; đăng ký, chỉ định và quản lý hoạt
+26|52.9|động của tổ chức chứng nhận sự phù hợp về an ninh mạng đối với sản phẩm,
+26|73.4|dịch vụ mật mã dân sự.
+26|92.5|Điều 28. Sản phẩm, dịch vụ an ninh mạng
+26|115.2|1. Sản phẩm an ninh mạng bao gồm:
+26|137.9|a) Sản phẩm mật mã dân sự;
+26|159.8|b) Sản phẩm kiểm tra, đánh giá an ninh mạng;
+26|182.2|e) Sản phẩm giám sát an ninh mạng:
+26|204.1|d) Sản phẩm chống tắn công, xâm nhập;
+26|226.4|đ) Sản phẩm an ninh mạng khác.
+26|247.7|2. Dịch vụ an ninh mạng bao gồm:
+26|271.1|a) Dịch vụ kiểm tra, đánh giá an ninh mạng;
+26|295.9|b) Dịch vụ bảo mật thông tin không sử dụng mật mã dân sự;
+26|318.2|c) Dịch vụ mật mã dân sự;
+26|338.0|đ) Dịch vụ tư vấn an ninh mạng;
+26|363.2|đ) Dịch vụ giám sát an ninh mạng;
+26|383.0|e) Dịch vụ ứng cứu sự cố an ninh mạng;
+26|408.2|ø) Dịch vụ khôi phục dữ liệu;
+26|428.4|h) Dịch vụ phòng ngừa, chống tắn công mạng;
+26|452.5|1) Dịch vụ an ninh mạng khác.
+26|472.7|3. Chính phủ quy định chỉ tiết Điều này.
+26|495.4|Điều 29. Kinh doanh sản phẩm, dịch vụ an ninh mạng
+26|518.0|1. Doanh nghiệp kinh doanh sản phẩm, dịch vụ an ninh mạng phải có giấy
+26|536.0|phép kinh doanh sản phâm, dịch vụ an ninh mạng.
+26|556.2|2. Doanh nghiệp kinh doanh sản phẩm, dịch vụ an ninh mạng có trách
+26|574.9|nhiệm sau đây:
+26|594.7|a) Thực hiện đúng giấy phép kinh doanh sản phẩm, dịch vụ an ninh mạng:
+26|610.9|tuân thủ quy định của pháp luật về an ninh mạng và quy định khác của pháp luật
+26|630.4|có liên quan;
+26|650.2|b) Bảo đảm về chất lượng sản phẩm, dịch vụ an ninh mạng đúng với tiêu
+26|666.4|chuân công bố áp dụng, quy chuẩn kỹ thuật tương cứng theo quy định của pháp
+26|682.9|luật về chất lượng sản phâm, hàng hóa, pháp luật về tiêu chuẩn và quy chuẩn kỹ
+26|702.7|thuật trước khi lưu thông trên thị trường;
+26|722.2|©) Lập, lưu giữ và bảo mật thông tin của khách hàng, quản lý . hồ sơ, tài
+26|738.4|liệu về giải pháp kỹ thuật, công nghệ của sản phâm, hoạt động cung cấp dịch vụ
+26|757.8|theo quy định của pháp luật;
+27|52.6|d) Từ chối cung cấp sản phẩm, dịch vụ an ninh mạng khi phát hiện tổ
+27|69.1|chức, cá nhân vi phạm pháp luật vê sử dụng sản phẩm, dịch vụ an ninh mạng, vi
+27|86.8|phạm cam kết đã thỏa thuận về sử dụng sản phẩm, dịch vụ do doanh nghiệp
+27|102.6|cung cấp;
+27|124.6|đ) Phối hợp, tạo điều kiện, thực hiện yêu cầu của lực lượng chuyên trách
+27|142.9|bảo vệ an ninh mạng đê thực hiện các biện pháp bảo vệ an ninh mạng.
+27|162.0|3. Chính phủ quy định việc cấp, tạm đình chỉ, thu hồi giấy ,phép kinh
+27|178.2|doanh sản phâm, dịch vụ an ninh mạng: quy định việc nhập khẩu, xuất khẩu sản
+27|194.0|phẩm an ninh mạng; quy định việc kinh doanh sản phẩm, dịch vụ an ninh mạng.
+27|240.8|Chương VỊ -
+27|254.9|LỰC LƯỢNG, ĐIÊU KIỆN BẢO ĐẢM AN NINH MẠNG
+27|297.0|Điều 30. Lực lượng bảo vệ an ninh mạng
+27|319.3|1. Lực lượng bảo vệ an ninh mạng bao gồm:
+27|341.3|a) Lực lượng chuyên trách bảo vệ an ninh mạng được bồ trí tại Bộ Công
+27|359.6|an, Bộ Quôc phòng;
+27|378.7|b) Lực lượng bảo vệ an ninh mạng được bố trí tại Bộ, ngành, Ủy ban nhân
+27|394.2|dân cấp tỉnh, cơ quan, tô chức quản lý trực tiếp hệ thống thông tin quan trọng về
+27|410.8|an ninh quốc gia;
+27|433.1|c) Tổ chức, cá nhân được huy động tham gia bảo vệ an ninh mạng.
+27|455.0|2. Chính phủ quy định chỉ tiết khoản 1 Điều này; quy định việc phối hợp
+27|473.8|giữa các lực lượng bảo vệ an ninh mạng.
+27|492.8|Điều 31. Bảo đảm nguồn nhân lực bảo vệ an ninh mạng
+27|514.8|1. Nhà nước đào tạo, phát triển nguồn nhân lực bảo vệ an ninh mạng bảo
+27|529.6|đảm số lượng, chất lượng, đáp ứng yêu câu năng lực bảo vệ an ninh mạng quốc gia.
+27|552.2|2. Lực lượng chuyên trách bảo vệ an ninh mạng được ưu tiên bồ trí nhân
+27|568.1|lực theo vị trí việc làm, tiêu chuẩn chức danh, được áp dụng cơ chế tuyển dụng,
+27|584.3|xét tuyển, sử dụng, đào tạo, bồi dưỡng, đãi ngộ và thu hút nhân tài theo chính
+27|602.6|sách đặc thù do Chính phủ quy định.
+27|622.1|3. Chủ quản hệ thống thông tin quan trọng về an ninh quốc gia có trách
+27|640.8|nhiệm sau đây:
+27|660.2|a) Bồ trí bộ phận hoặc nhân sự chuyên trách phù hợp với cấp độ bảo vệ
+27|679.3|của hệ thông;
+27|698.0|b) Bảo đảm người thực hiện nhiệm vụ an ninh mạng đáp ứng tiêu chuẩn
+27|717.1|chuyên môn, nghiệp vụ;
+27|735.5|c©) Thường xuyên bồi dưỡng, cập nhật kỹ năng cho đội ngũ nhân sự liên
+27|751.7|quan đến vận hành, giám sát, ứng cứu và xử lý sự cô mạng.
+28|54.4|Điều 32. Tuyển chọn, đào tạo, phát triển lực lượng bảo vệ an ninh mạng
+28|77.4|1. Công dân Việt Nam có đủ tiêu chuẩn về phẩm chất đạo đức, sức khỏe,
+28|93.6|trình độ, kiến thức về an ninh mạng, công nghệ thông tin, có nguyện vọng thì có
+28|109.1|thể được tuyển chọn vào lực lượng bảo vệ an ninh mạng.
+28|132.1|2. Ưu tiên đào tạo, phát triển lực lượng bảo vệ an ninh mạng có chất
+28|148.3|lượng cao; phát hiện tài năng trẻ về an ninh mạng, công nghệ thông tin để định
+28|163.8|hướng học tập, tuyển chọn, thu hút và sử dụng trong lĩnh vực an ninh mạng.
+28|185.8|3. Ưu tiên phát triển cơ sở đào tạo an ninh mạng đạt tiêu chuẩn quốc tế;
+28|201.2|khuyến khích liên kết, tạo cơ hội hợp tác về an ninh mạng giữa khu vực nhà
+28|220.0|nước và khu vực tư nhân, trong nước và nước ngoài.
+28|239.4|Điều 33. Giáo dục, bồi dưỡng kiến thức, nghiệp vụ an ninh mạng
+28|262.1|1. Nội dung giáo dục, bồi dưỡng kiến thức an ninh mạng được đưa vào
+28|279.0|môn học giáo dục quôc phòng và an ninh trong nhà trường, chương trình bồi
+28|293.4|dưỡng kiến thức quốc phòng và an ninh theo quy định của Luật Giáo dục quốc
+28|312.1|phòng và an ninh.
+28|331.9|2. Bộ Công an chủ trì, phối hợp với Bộ, ngành có liên quan tổ chức bồi
+28|349.9|dưỡng nghiệp vụ an ninh mạng cho lực lượng bảo vệ an ninh mạng và công
+28|366.1|chức, viên chức, người lao động tham gia bảo vệ an ninh mạng.
+28|385.6|Bộ Quốc phòng, Ban Cơ yêu Chính phủ tổ chức bồi dưỡng nghiệp vụ an
+28|404.6|ninh mạng cho đôi tượng thuộc phạm vi quản lý.
+28|424.1|Điều 34. Tập huấn kiến thức, kỹ năng chuyên sâu về an ninh mạng
+28|445.0|1. Lực lượng bảo vệ an ninh mạng quy định tại điểm a và điểm b khoản ]
+28|461.9|Điều 30 của Luật này phải đáp ứng yêu cầu kiến thức, kỹ năng chuyên sâu về an
+28|481.3|ninh mạng.
+28|501.1|2. Người trực tiếp quản trị, vận hành hệ thống thông tin Cấp độ 3, Cấp độ
+28|517.3|4, Cấp độ 5 trong cơ quan, tổ chức, doanh nghiệp Nhà nước phải được tập huấn
+28|532.4|kiến thức, kỹ năng chuyên sâu về an ninh mạng và được cấp chứng nhận, trừ các
+28|551.2|cá nhân đã được đào tạo chuyên ngành an ninh mạng.
+28|570.6|3. Bộ Công an chủ trì, phối hợp với các Bộ, ngành liên quan tổ chức tập
+28|586.4|huấn về kiến thức, kỹ năng chuyên sâu về an ninh mạng, trừ trường hợp quy
+28|603.0|định tại khoản 4 Điều này.
+28|625.0|4. Bộ Quốc phòng, Ban Cơ yếu Chính phủ tổ chức tập huấn kiến thức, kỹ
+28|641.5|năng chuyên sâu về an ninh mạng đối với đối tượng thuộc phạm vi quản lý.
+28|663.8|5. Chính phủ quy định về chuân kiến thức, kỹ năng chuyên sâu về an ninh
+28|679.7|mạng; chương trình, nội dung, việc chứng nhận tập huấn kiến thức, kỹ năng
+28|698.4|chuyên sâu về an ninh mạng.
+28|717.8|Điều 35. Phổ biến kiến thức về an ninh mạng
+28|739.8|1. Nhà nước có chính sách phổ biến kiến thức về an ninh mạng trong
+28|758.2|phạm vi cả nước, khuyên khích cơ quan nhà nước phôi hợp với tô chức tư nhân,
+29|55.1|cá nhân thực hiện chương trình giáo dục và nâng cao nhận thức về an ninh
+29|69.8|mạng; ưu tiên phổ biến, hướng dẫn trẻ em, người cao tuôi, người khó khăn trong
+29|87.1|nhận thức để nâng cao khả năng tự bảo vệ quyền và lợi ích hợp pháp của mình
+29|105.8|trên không gian mạng.
+29|125.6|2. Bộ, ngành, cơ quan, tô chức có trách nhiệm xây dựng và triển khai hoạt
+29|141.1|động phô biến kiến thức về an ninh mạng cho cán bộ, công chức, viên chức,
+29|158.0|người lao động trong Bộ, ngành, cơ quan, tô chức.
+29|179.3|SẮ Ủy ban nhân dân cấp tỉnh có trách nhiệm xây dựng và triển khai hoạt
+29|195.1|động phổ biến kiến thức, nâng cao nhận thức về an ninh mạng cho cơ quan, tổ
+29|213.1|chức, cá nhân của địa phương.
+29|232.6|Điều 36. Nghiên cứu, phát triển an ninh mạng
+29|254.9|1. Nội dung nghiên cứu, phát triển an ninh mạng bao gồm:
+29|276.5|a) Xây dựng hệ thống phần mềm, trang thiết bị bảo vệ an ninh mạng;
+29|298.4|b) Phương pháp. thâm định phần mềm, trang thiết bị bảo vệ an ninh mạng
+29|313.6|đạt chuẩn và hạn chế tồn tại điểm yếu, lỗ hổng bảo mật, phần mềm độc hại;
+29|336.2|c) Phương pháp kiểm tra phần cứng, phần mềm được cung cấp thực hiện
+29|354.2|đúng chức năng;
+29|376.2|d) Phương pháp bảo vệ bí mật nhà nước, bí mật công tác, bí mật kinh
+29|390.2|doanh, bí mật cá nhân, bí mật gia đình và đời sống riêng tư; khả năng bảo mật
+29|405.4|khi truyền đưa thông tin trên không gian mạng;
+29|426.6|đ) Xác định nguồn gốc của thông tin được truyền đưa trên không gian mạng;
+29|449.6|e) Giải quyết nguy cơ đe dọa an ninh mạng;
+29|474.5|ø) Xây dựng thao trường mạng, môi trường thử nghiệm an ninh mạng;
+29|493.6|h) Sáng kiến kỹ thuật nâng cao nhận thức, kỹ năng về an ninh mạng;
+29|518.4|1) Dự báo an ninh mạng;
+29|537.1|k) Nghiên cứu thực tiễn, phát triển lý luận an ninh mạng.
+29|559.1|2. Cơ quan, tổ chức, cá nhân có liên quan có quyền nghiên cứu, phát triển
+29|577.8|an ninh mạng.
+29|596.9|Điều 37. Nâng cao năng lực tự chủ về an ninh mạng
+29|619.2|1. Nhà nước khuyến khích, tạo điều kiện để cơ quan, tổ chức, cá nhân
+29|637.9|nâng cao năng lực tự chủ về an ninh mạng và nâng cao khả năng sản xuât, kiêm
+29|654.1|tra, đánh giá, kiêm định thiệt bị sô, dịch vụ mạng, ứng dụng mạng.
+29|673.9|2. Chính phủ thực hiện các biện pháp sau đây để nâng cao năng lực tự chủ
+29|689.4|về an ninh mạng cho cơ quan, tổ chức, cá nhân:
+29|711.7|a) Chỉ đạo xây dựng chính sách, chiến lược, quy hoạch phát triển công
+29|727.2|nghiệp an ninh mạng; tiêu chuẩn, quy chuẩn kỹ thuật đối với các sản phẩm phần
+29|742.3|cứng, phần mềm nhằm chủ động loại bỏ các nguy cơ về an ninh mạng ngay từ
+29|758.5|khi hình thành sản phẩm;
+30|54.0|b) Thúc đây chuyền giao, nghiên cứu, làm chủ và phát triển công nghệ,
+30|73.1|sản phâm, dịch vụ công nghiệp an ninh mạng;
+30|92.9|c) Thúc đầy ứng dụng công nghệ mới, công nghệ tiên tiễn liên quan đến
+30|111.6|an ninh mạng;
+30|131.0|d) Tổ chức đào tạo, phát triển, tối ưu hóa sử dụng nguồn nhân lực an ninh
+30|148.0|mạng chất lượng cao;
+30|170.6|đ) Tăng cường môi trường kinh doanh, cải thiện điều kiện cạnh tranh, hỗ
+30|188.6|trợ doanh nghiệp nghiên cứu, sản xuât sản phâm, dịch vụ, ứng dụng để bảo vệ
+30|204.5|an ninh mạng.
+30|224.6|3. Hoạt động đầu tư, thu hút nguồn lực phát triển hạ tầng công nghiệp an
+30|243.4|ninh mạng bao gôm:
+30|263.2|a) Hoạt động đầu tư xây dựng hạ tầng công nghiệp an ninh mạng là
+30|279.0|ngành, nghề đặc biệt ưu đãi đầu tư, được hưởng ưu đãi, hỗ trợ theo quy định của
+30|295.6|pháp luật về đầu tư, thuế, đất đai và pháp luật khác có liên quan;
+30|317.5|b) Nhà nước ưu tiên bố trí nguồn vốn ngân sách để đầu tư xây dựng hạ
+30|333.4|tầng công nghiệp an ninh mạng gôm: Cơ sở nghiên cứu, thiết kế, sản xuất, thử
+30|349.9|nghiệm sản phẩm, dịch vụ an ninh mạng: Phòng thí nghiệm trọng điểm quốc gia
+30|366.8|về an ninh mạng; Cơ sở đo kiểm, thử nghiệm, đánh giá sản phẩm, dịch vụ an
+30|383.8|ninh mạng; Trung tâm dữ liệu lớn; Khu công nghiệp an ninh mạng tập trung; Tổ
+30|401.4|hợp công nghiệp an ninh mạng;
+30|421.6|c) Hạ tầng công nghiệp an ninh mạng được nhà nước đầu tư quy định tại
+30|437.0|điểm b khoản này là một loại tài sản kết cấu hạ tầng và được quản lý, khai thác,
+30|454.0|vận hành theo quy định của pháp luật về quản lý, sử dụng tài sản công:
+30|476.3|d) Tổ chức, doanh nghiệp được nhập khẩu dây chuyền công nghệ, thiết bị,
+30|493.9|máy móc, công cụ phục vụ hoạt động đào tạo, nghiên cứu và phát triển sản
+30|509.0|phẩm, dịch vụ an ninh mạng;
+30|531.0|đ) Các cơ quan, tổ chức, doanh nghiệp nhà nước ưu tiên sử dụng các sản
+30|546.8|phẩm, dịch vụ an ninh mạng được sản xuất trong nước.
+30|570.2|4. Bộ Công an tham mưu, giúp Chính phủ xây dựng, phát triển hạ tầng
+30|586.1|công nghiệp an ninh mạng nhằm nâng cao năng lực tự chủ về an ninh mạng.
+30|608.0|Điều 38. Kinh phí bảo vệ an ninh mạng
+30|630.7|1. Cơ quan, tổ chức, doanh nghiệp nhà nước, tổ chức chính trị, tổ chức
+30|649.8|chính trị - xã hội và các đơn vị sự nghiệp công lập do ngân sách nhà nước bảo
+30|662.8|đảm phải bố trí kinh phí bảo vệ an ninh mạng trong dự toán chỉ thực hiện nhiệm
+30|679.3|vụ chuyên đổi số, ứng dụng công nghệ thông tin hàng năm của cơ quan, tổ chức,
+30|695.9|đơn vị mình; bồ trí tối thiểu 15% tông kinh phí thực hiện chương trình, đề án, dự
+30|712.1|án đầu tư chuyền đổi số, ứng dụng công nghệ thông tin để bảo vệ an ninh mạng.
+30|734.0|2. Cơ quan, tô chức, đơn vị không thuộc quy định tại khoản 1 Điều này tự
+30|753.1|bảo đảm kinh phí bảo vệ an ninh mạng cho cơ quan, tô chức, đơn vị mình.
+31|56.9|Chương VH
+31|69.5|TRÁCH NHIỆM CỦA CƠ QUAN, TỎ CHỨC, CÁ NHÂN
+31|86.8|VỀ AN NINH MẠNG
+31|130.3|Điều 39. Trách nhiệm quản lý nhà nước về an ninh mạng
+31|150.8|1. Chính phủ thống nhất quản lý nhà nước về an ninh mạng.
+31|174.2|2. Bộ Công an là cơ quan đầu mối giúp Chính phủ thực hiện quản lý nhà
+31|190.8|nước về an ninh mạng; chịu trách nhiệm trước Chính phủ thực hiện các nội dung
+31|206.6|quản lý nhà nước về an ninh mạng sau đây, trừ nội dung quy định tại khoản 3 và
+31|222.5|khoản 4 Điều này:
+31|243.4|a) Ban hành hoặc trình cơ quan nhà nước có thẩm quyền ban hành văn
+31|259.9|bản quy phạm pháp luật về an ninh mạng;
+31|280.8|b) Xây dựng, đề xuất chiến lược, chủ trương, chính sách, kế hoạch và
+31|297.0|phương án bảo vệ an ninh mạng; nghiên cứu, xây dựng, phát triển, sử dụng mật
+31|313.6|mã an ninh để bảo vệ an ninh dữ liệu thuộc phạm vi quản lý của Bộ Công an;
+31|334.8|c) Phối hợp với các cơ quan liên quan tổ chức tuyên truyền, phản bác
+31|351.4|thông tin có nội dung chống Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam quy
+31|367.2|định tại khoản 1 Điều 13 của Luật này;
+31|388.8|d) Yêu cầu doanh nghiệp cung cấp dịch vụ trên mạng viễn thông, mạng
+31|404.3|Internet, các dịch vụ gia tăng trên không gian mạng, chủ quản hệ thống thông tin
+31|423.4|loại bỏ thông tin có nội dung vi phạm pháp luật về an ninh mạng trên dịch vụ, hệ
+31|437.0|thống thông tin do doanh nghiệp, cơ quan, tổ chức trực tiếp quản lý;
+31|459.4|đ) Phòng ngừa, đấu tranh với hoạt động sử dụng không gian mạng xâm
+31|474.1|phạm chủ quyên, lợi ích, an ninh quốc gia, trật tự, an toàn xã hội và phòng,
+31|491.4|chống tội phạm mạng;
+31|515.5|e) Bảo đảm an ninh thông tin trên không gian mạng, an ninh dữ liệu; xây
+31|528.8|dựng cơ chế quản lý định danh địa chỉ IP; xác thực thông tin đăng ký tài khoản
+31|545.4|số; cảnh báo, chia sẻ thông tin an ninh mạng, nguy cơ đe dọa an ninh mạng;
+31|565.6|ø) Tham mưu, đề xuất Chính phủ, Thủ tướng Chính phủ xem xét, quyết
+31|582.5|định việc phân công, phối hợp thực hiện các biện pháp bảo vệ an ninh mạng,
+31|600.1|phòng ngừa, xử lý hành vi xâm phạm an ninh mạng trong trường hợp nội dung
+31|613.8|quản lý nhà nước liên quan đến phạm vi quản lý của nhiều Bộ, ngành;
+31|638.3|h) Huy động chuyên gia, nhà khoa học, cán bộ chuyên sâu và trưng dụng
+31|651.6|hệ thống, phương tiện, thiết bị trong trường hợp khẩn cấp để bảo vệ an ninh
+31|670.7|quôc gia, bảo đảm trật tự, an toàn xã hội trên không gian mạng;
+31|690.1|¡) Tổ chức diễn tập phòng, chống tấn công mạng; diễn tập ứng phó,
+31|706.3|khắc phục sự cố an ninh mạng đối với hệ thống thông tin quan trọng về an
+31|725.8|ninh quôc ø1a;
+31|743.8|k) Kiểm tra, thanh tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm pháp
+31|763.2|luật về an ninh mạng.
+32|54.4|3. Bộ Quốc phòng chịu trách nhiệm trước Chính phủ thực hiện quản lý
+32|73.4|nhà nước về an ninh mạng thuộc phạm vi quản lý như sau:
+32|92.9|a) Ban hành hoặc trình cơ quan nhà nước có thẩm quyền ban hành văn
+32|112.0|bản quy phạm pháp luật về an ninh mạng trong phạm vi quản lý;
+32|131.4|b) Xây dựng, đề xuất chiến lược, chủ trương, chính sách, kế hoạch và
+32|151.2|phương án bảo vệ an ninh mạng trong phạm vi quản lý;
+32|171.0|c) Phòng ngừa, đấu tranh với các hoạt động sử dụng không gian mạng
+32|190.1|xâm phạm an ninh quôc gia trong phạm vi quản lý;
+32|209.2|d) Phối hợp với Bộ Công an tổ chức diễn tập phòng, chống tấn công
+32|225.4|mạng, diễn tập ứng phó, khắc phục sự cố an ninh mạng đối với hệ thống
+32|241.9|thông tin quan trọng về an ninh quôc g1a, triển khai thực hiện công tác bảo vệ
+32|261.4|an ninh mạng;
+32|280.4|đ) Kiểm tra, thanh tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm pháp
+32|299.9|luật vê an ninh mạng trong phạm vi quản lý.
+32|319.0|4. Ban Cơ yếu Chính phủ giúp Bộ trưởng Bộ Quốc phòng thực hiện quản
+32|338.0|lý nhà nước về mật mã dân sự và an ninh mạng thuộc phạm vi quản lý theo quy
+32|355.3|định của pháp luật.
+32|376.6|5. Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, trong phạm vi chức
+32|393.1|năng, nhiệm vụ, quyên hạn của mình, thực hiện công tác bảo vệ an ninh mạng;
+32|410.0|phôi hợp với Bộ Công an thực hiện quản lý nhà nước về an ninh mạng.
+32|430.6|6. Ủy ban nhân dân cấp tỉnh thực hiện công tác bảo vệ an ninh mạng
+32|445.7|tại địa phương; phối hợp với Bộ Công an thực hiện quản lý nhà nước về an
+32|466.2|ninh mạng.
+32|484.9|Điều 40. Trách nhiệm của chủ quản hệ thống thông tin trong bảo vệ
+32|505.4|an ninh mạng
+32|523.8|1. Chủ quản hệ thống thông tin có trách nhiệm sau đây:
+32|546.1|a) Thực hiện bảo vệ hệ thống thông tin theo quy định tại Luật này;
+32|567.7|b) Kết nối hệ thống giám sát an ninh mạng, hệ thống phòng chống mã độc
+32|586.4|tập trung về Trung tâm An ninh mạng quốc gia của Bộ Công an hoặc Trung tâm
+32|603.4|An ninh mạng của tỉnh, thành phô đê hồ trợ giám sát an ninh mạng;
+32|624.2|c) Báo cáo sự cố an ninh mạng với cơ quan chuyên trách của Bộ Công an
+32|643.7|hoặc Bộ Quôc phòng.
+32|663.1|2. Chủ quản hệ thống thông tin có sử dụng ngân sách nhà nước ngoài
+32|681.8|trách nhiệm quy định tại khoản 1 Điêu này thì có trách nhiệm sau đây:
+32|700.6|a) Có phương án bảo đảm an ninh mạng được cơ quan nhà nước có thẩm
+32|717.1|quyền thâm định an ninh mạng khi thiết lập, mở rộng hoặc nâng cấp hệ thống
+32|737.3|thông tin;
+32|756.4|b) Chỉ định cá nhân, bộ phận phụ trách về an ninh mạng.
+33|51.8|Điều 41. Trách nhiệm của doanh nghiệp cung cấp dịch vụ trên không
+33|72.7|gian mạng
+33|90.7|1. Tuân thủ quy định của pháp luật về an ninh mạng.
+33|113.0|2. Cảnh báo khả năng mất an ninh mạng trong việc sử dụng dịch vụ trên
+33|128.2|không gian mạng do mình cung cấp và hướng dẫn biện pháp phòng ngừa đôi với
+33|144.4|người sử dụng dịch vụ; xây dựng phương án ứng cứu khẩn cấp bảo đảm an ninh
+33|160.2|mạng để chủ động xử lý điểm yếu, rủi ro và sự cô an ninh mạng.
+33|181.4|3. Khi xảy ra sự cố an ninh mạng, ngay lập tức triển khai phương á án ứng
+33|197.6|cứu khẩn cấp bảo đảm an ninh mạng, đồng thời báo cáo ngay với lực lượng
+33|216.0|chuyên trách bảo vệ an ninh mạng theo quy định của Luật này.
+33|234.7|4. Áp dụng các biện pháp, giải pháp kỹ thuật để bảo đảm an ninh mạng
+33|253.1|cho hoạt động xử lý dữ liệu, xử lý đữ liệu cá nhân theo quy định của Luật này,
+33|266.8|pháp luật về dữ liệu, pháp luật về bảo vệ đữ liệu cá nhân và quy định khác của
+33|285.5|pháp luật có liên quan.
+33|303.8|5. Có trách nhiệm định danh địa chỉ IP của tổ chức, cá nhân sử dụng dịch
+33|322.2|vụ Internet; cung câp thông tin định danh địa chỉ IP cho lực lượng chuyên trách
+33|338.0|bảo vệ an ninh mạng đề thực hiện biện pháp bảo vệ an ninh mạng.
+33|357.8|6. Phối hợp thực hiện theo hướng dẫn của lực lượng chuyên trách bảo vệ
+33|372.6|an ninh mạng thuộc Bộ Công an đê thiết lập hệ thống kết nôi, đầu nối đường
+33|388.4|truyền kỹ thuật, truyền tải đữ liệu và đáp ứng các điều kiện cần thiết khác đê
+33|404.3|triên khai các giải pháp, biện pháp bảo vệ an ninh mạng khi có yêu cầu đề phục
+33|421.6|vụ điều tra, xác minh, xử lý hành vi vi phạm pháp luật về an ninh mạng.
+33|442.4|7. Doanh nghiệp cung cấp dịch vụ trên mạng viễn thông, mạng Internet,
+33|460.4|các dịch vụ gia tăng trên không gian mạng tại Việt Nam có trách nhiệm thực
+33|474.5|hiện quy định tại Điều này, khoản 2 và khoản 3 Điều 25 của Luật này.
+33|496.4|Điều 42. Trách nhiệm của cơ quan, tô chức, cá nhân sử dụng không
+33|515.9|gian mạng
+33|533.5|1. Tuân thủ quy định của pháp luật về an ninh mạng.
+33|557.3|2. Có trách nhiệm bảo mật thông tin đăng ký, mở, quản lý, sử dụng tài
+33|570.6|khoản số của mình. Trường hợp sử dụng tài khoản số để thực hiện hành vi vi
+33|586.1|phạm pháp luật, tùy theo tính chất, mức độ của hành vi vị phạm, chủ tài khoản
+33|603.4|số, người sử dụng tài khoản số bị xử lý kỷ luật, xử phạt vi phạm hành chính
+33|618.5|hoặc bị truy cứu trách nhiệm hình sự; nêu gây thiệt hại đến lợi ích của Nhà
+33|634.3|nước, quyên và lợi ích hợp pháp của tổ chức, cá nhân thì phải bồi thường thiệt
+33|653.8|hại theo quy định pháp luật.
+33|672.1|3. Kịp thời cung cấp thông tin liên quan đến bảo vệ an ninh mạng, nguy
+33|690.5|cơ đe dọa an ninh mạng, hành vi xâm phạm an ninh mạng cho cơ quan có thâm
+33|707.8|quyên, lực lượng bảo vệ an ninh mạng.
+33|725.0|4. Thực hiện yêu cầu và hướng dẫn của cơ quan có thâm quyền trong bảo
+33|741.6|vệ an ninh mạng; giúp đỡ, tạo điều kiện cho cơ quan, tổ chức và người có trách
+33|758.2|nhiệm tiến hành các biện pháp bảo vệ an ninh mạng.
+34|57.6|ChươngVII
+34|71.3|ĐIỀU KHOẢN THỊ HÀNH
+34|118.4|Điều 43. Sửa đôi, bô sung một số điều của các luật có liên quan
+34|137.9|1. Thay thế một số cụm từ, bãi bỏ một số khoản của Luật Lưu trữ số
+34|157.0|33/2024/QHI5 như sau:
+34|176.8|a) Thay thế cụm từ “an toàn thông tin” tại điểm b khoản 1 Điều 35, cụm
+34|195.8|từ “an toàn thông tin mạng” tại điêm b khoản 2 Điêu 36 và cụm từ “an toàn, an
+34|212.0|ninh thông tin” tại khoản 3 Điêu 60 bắng cụm từ “an ninh mạng”;
+34|231.1|b) Bãi bỏ khoản 4 Điều 58.
+34|252.7|2. Thay thế, bãi bỏ một số cụm từ của Luật Bảo vệ quyền lợi người tiêu
+34|271.8|dùng sô 19/2023/QH15 như sau:
+34|291.6|a) Thay thế cụm từ “an toàn thông tin” bằng cụm từ “an ninh thông tin”
+34|310.7|tại điêm d khoản I Điêu 16; cụm từ “an toàn, an ninh thông tin” bắng cụm từ
+34|326.9|“an ninh mạng” tại khoản 1 Điều 15, tên Điêu 19, khoản 1 và khoản 3 Điêu 19;
+34|346.3|b) Bãi bỏ cụm từ “an toàn thông tin mạng,” tại khoản 3 Điều 19.
+34|368.3|3. Thay thế một số cụm từ của Luật Phí và lệ phí số 97/2015/QH13 đã
+34|384.5|được sửa đổi, bổ sung một số điều theo Luật số 09/2017/QH14, Luật số
+34|401.0|23/2018/QH14, Luật số 72/2020/QH14, Luật số 16/2023/QHI5, Luật số
+34|417.6|20/2023/QH15, Luật số 24/2023/QHI5, Luật số 33/2024/QH15, Luật số
+34|434.2|35/2024/QH15, Luật số 47/2024/QH15, Luật số 60/2024/QH15, Luật số
+34|450.0|74/2025/QH15, Luật số 89/2025/QH15, Luật số 94/2025/QH15, Luật số
+34|466.6|95/2025/QH15 và Luật số 118/2025/QH15như sau:
+34|488.5|8) Thay thế cụm từ “an toàn thông tin” bằng cụm từ “an ninh mạng” tại
+34|507.6|tiêu mục 10 mục VỊ thuộc phân A và tiêu mục 16 mục III thuộc phân B Phụ lục
+34|523.8|sô 01 - Danh mục phí và lệ phí;
+34|542.9|b) Thay thế cụm từ “an toàn thông tin mạng” bằng cụm từ “an ninh mạng”
+34|562.0|tại tiêu mục I1 mục VI thuộc phân A Phụ lục sô 01 - Danh mục phí và lệ phí.
+34|581.4|4, Thay thế, bãi bỏ một số cụm từ của Luật Công nghiệp công nghệ số
+34|601.2|sô 71/2025/QH15 như sau:
+34|620.6|a) Thay thế cụm từ “an toàn thông tin” bằng cụm từ “an ninh mạng” tại
+34|639.7|điêm a khoản 1 Điêu 25;
+34|659.2|b) Bãi bỏ cụm từ “an toàn thông tin mạng,” tại Điều 10.
+34|681.5|5. Thay thế, bãi bỏ một số cụm từ của Luật Dữ liệu số 60/2024/QHI5 như sau:
+34|704.2|a) Thay thế cụm từ “an toàn, an ninh dữ liệu” bằng cụm từ “an ninh dữ
+34|722.9|liệu” tại khoản 4 Điều 25;
+34|741.6|b) Thay thế cụm từ “an ninh, an toàn thông tin” bằng cụm từ “an ninh
+34|761.4|mạng” tại khoản 2 Điêu 33;
+35|53.3|c) Bãi bỏ cụm từ “, an toàn thông tin” tại khoản 4 Điều 25:
+35|76.0|đ) Bãi bỏ cụm từ “an toàn thông tin mạng,” tại khoản 4 Điều 39;
+35|97.9|đ) Bãi bỏ cụm từ “pháp luật về an toàn thông tin mạng,” tại khoản 4 Điều 43.
+35|119.9|6. Thay thế, bãi bỏ một số cụm từ của Luật Di sản văn hoá số
+35|136.4|45/2024/QH15 đã được sửa đổi, bổ sung một số điều theo Luật số 84/2025/QH15
+35|155.9|như sau:
+35|174.2|a) Thay thế cụm từ “an toàn thông tin mạng” bằng cụm từ “an ninh mạng”
+35|193.3|tại khoản 4 Điêu 59;
+35|211.7|b) Bãi bỏ cụm từ “an toàn thông tin mạng,” tại điểm c khoản 2 Điều 86.
+35|233.3|7. Thay thế, bãi bỏ một số cụm từ của Luật Viễn thông số 24/2023/QH15
+35|252.0|đã được sửa đôi, bô sung một sô điêu theo Luật sô 47/2024/QH15 như sau:
+35|271.4|a) Thay thế cụm từ “an toàn thông tin mạng” bằng cụm từ “an ninh thông
+35|290.5|tin” tại khoản 8 Điêu 5;
+35|309.2|b) Bãi bỏ cụm từ “, an toàn thông tin mạng” tại tên Điều 5 và khoản 1
+35|328.3|Điêu 5, điềm c khoản 2 Điêu 38;
+35|346.3|e) Bãi bỏ cụm từ “an toàn thông tin mạng,” tại khoản 2 Điều 21 và điểm b
+35|366.1|khoản 2 Điêu 29.
+35|384.1|§. Thay thế, bãi bỏ một số cụm từ của Luật Giao dịch điện tử số
+35|400.3|20/2023/QH15 đã được sửa đổi, bổ sung một số điều theo Luật số
+35|420.5|60/2024/QH15 như sau:
+35|438.8|a) Bãi bỏ cụm từ “an toàn thông tin mạng và” tại tên Điều 5;
+35|460.1|b) Bãi bỏ cụm từ “pháp luật về an toàn thông tin mạng,” tại khoản 1 Điều 5;
+35|482.8|c) Thay thế cụm từ “an toàn thông tin mạng) ° bằng cụm từ “an ninh mạng”
+35|498.6|tại điểm c khoản 1 Điều 20, khoản 2 Điều 21, điểm e khoản 1 Điều 29, khoản 6
+35|514.4|Điều 30, khoản 4 Điều 44, điểm a khoản 4 Điều 46 và điểm c khoản 1 Điều 47;
+35|535.7|đ) Bãi bỏ cụm từ “an toàn thông tin mạng,” tại điểm d khoản 1 Điều 42 và
+35|555.5|điêm a khoản 1 Điêu 47.
+35|573.8|9. Thay thế cụm từ “an toàn thông tin mạng” ° bằng cụm từ “an ninh mạng”
+35|589.7|tại điểm b khoản 2 Điều 12 của Luật Thuế thu nhập doanh nghiệp số
+35|604.8|67/2025/QH15; tại khoản l Điều 169 của Luật Đất đai số 31/2024/QH15 đã
+35|621.4|được sửa đổi, bổ sung một số điều theo Luật số 43/2024/QHI5, Luật số
+35|637.6|47/2024/QH15, Luật "số 58/2024/QHI5, Luật số 71/2025/QH15, Luật số
+35|654.5|84/2025/QH15, Luật số 93/2025/QH15 và Luật số 95/2025/QH15.
+35|676.4|10. Thay thế cụm từ “an ninh, an toàn thông tin” bằng cụm từ “an ninh
+35|691.9|mạng” tại điểm a khoản 3 Điều 7 của Luật Tài nguyên nước số 28/2023/QH15
+35|708.8|đã được sửa đổi, bổ sung một số điều theo Luật số 84/2025/QH15.
+35|729.0|11. Bãi bỏ cụm từ “an toàn thông tin mạng;” tại điểm đ khoản Ì Điều 24
+35|748.4|của Luật Xử lý vi phạm hành chính sô 15/2012/QH13 đã được sửa đôi, bô sung
+36|53.3|một số điều theo Luật số 54/2014/QH13, Luật số 18/2017/QH14, Luật số
+36|74.5|67/2020/QH14, Luật số 09/2022/QHI5, Luật số 11/2022/QH15, Luật số
+36|91.1|56/2024/QH15 và Luật số 88/2025/QH15.
+36|112.0|12. Bãi bỏ cụm từ “an toàn thông tin mạng,” tại khoản 6 Điều l6 của Luật
+36|127.4|Công an nhân dân số 37/2018/QH14 đã được sửa đôi, bỗ sung một số điều theo
+36|143.6|Luật số 21/2023/QH15, Luật số 30/2023/QHI5, Luật số 38/2024/QH15, Luật
+36|159.8|số 52/2024/QH15 và Luật số 86/2025/QH15; tại khoản I Điều 66 của Luật Bầu
+36|176.8|cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân số 85/2015/QH13 đã được
+36|193.3|sửa đôi, bỗ sung một số điều theo Luật số 83/2025/QH15.
+36|217.1|13. Bãi bỏ cụm từ “ , an toàn thông tin” tại khoản 3 Điều 136 của Luật Tổ
+36|227.2|chức Tòa án nhân dân số 34/2024/QH15 đã được sửa đổi, bổ sung một số điều
+36|248.4|theo Luật số 81/2025/QH15; tại khoản 1 Điều 26 của Luật Điện lực số
+36|265.3|61/2024/QH15 đã được sửa đôi, bổ sung một số điều theo Luật số 94/2025/QH15.
+36|288.0|14. Bãi bỏ cụm từ “an toàn thông tin,” tại khoản 8 Điều 29; cụm từ “an
+36|306.0|toàn thông tin và” tại khoản 2 và khoản 7 Điêu 29 của Luật Hóa chât số
+36|322.9|69/2025/QH15.
+36|343.4|15. Bãi bỏ cụm từ “an toàn thông tin,” tại khoản 3 Điều 51, khoản 1 và
+36|358.9|khoản Š Điều 52 của Luật Đấu thầu số 22/2023/QH15 đã được sửa đổi, bổ sung
+36|375.1|một số điều theo Luật số 57/2024/QH15 và Luật số 90/2025/QHI5; tại điểm e
+36|391.3|khoản 1 Điều 23 của Luật Phòng thủ dân sự số 18/2023/QHI5 đã được sửa đổi,
+36|407.9|bổ sung một số điều theo Luật số 98/2025/QH15.
+36|431.3|16. Bãi bỏ cụm từ “, pháp luật về bảo đảm an toàn thông tin” tại khoản 4
+36|449.6|Điêu 7 của Luật Năng lượng nguyên tử sô 94/2025/QH15.
+36|470.2|17. Bãi bỏ khoản 3 Điều 49 của Luật Thư viện số 46/2019/QH14.
+36|492.5|Điều 44. Hiệu lực thi hành
+36|517.7|1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.
+36|537.1|2. Luật An toàn thông tin mạng số 86/2015/QH13 đã được sửa đổi, bổ
+36|556.2|sung một sô điêu theo Luật sô 35/2018/QH14; Luật An ninh mạng số
+36|570.2|24/2018/QH14 hết hiệu lực kề từ ngày Luật này có hiệu lực thi hành.
+36|592.2|Điều 45. Điều khoản chuyền tiếp
+36|614.9|1. Hệ thống thông tin đã được xác định cấp độ theo quy định của Luật An
+36|631.1|toàn thông tin mạng số 86/2015/QH13 đã được sửa đổi, bỗ sung một số điều
+36|648.0|theo Luật số 35/2018/QH14 thì tiếp tục giữ cấp độ đã được xác định kể từ ngày
+36|664.6|Luật này có hiệu lực thi hành; trong thời hạn 12 tháng kê từ ngày Luật này có
+36|681.5|hiệu lực thi hành thì phải bảo đảm điều kiện, tiêu chuẩn, biện pháp bảo vệ an
+36|697.7|ninh mạng tương ứng với cấp độ theo quy định của Luật này.
+36|720.4|2. Các loại giấy phép kinh doanh sản phẩm, dịch vụ an toàn thông tin
+36|736.6|mạng, mật mã dân sự theo quy định của Luật An toàn thông tin mạng số
+36|752.8|86/2015/QH13 đã được sửa đôi, bổ sung một số điều theo Luật số 35/2018/QH14
+37|51.8|đã được cấp trước ngày Luật này có hiệu lực thi hành có giá trị sử dụng đến hết
+37|70.2|thời hạn được ghi trên giấy phép.
+37|92.5|3. Các sản phẩm, dịch vụ, giải pháp, phương tiện kỹ thuật bảo đảm an
+37|107.6|toàn thông tin mạng theo quy định của Luật An toàn thông tin mạng số
+37|124.6|86/2015/QH13 đã được sửa đôi, bổ sung một số điều theo Luật số 35/2018/QH14
+37|141.5|đã được đưa vào sử dụng trước ngày Luật này có hiệu lực thi hành tiếp tục được
+37|158.4|sử dụng; trong thời hạn 12 tháng kể từ ngày Luật này có hiệu lực thi hành thì
+37|175.0|phải bảo đảm các điều kiện an ninh mạng theo quy định của Luật này.
+37|209.5|Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa X,
+37|229.0|Kỳ họp thứ 10 thông qua ngày 10 tháng 12 năm 2025.
+37|367.6|Eiân Thanh Mẫn

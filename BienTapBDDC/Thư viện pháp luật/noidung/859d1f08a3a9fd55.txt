@@ -1,0 +1,63 @@
+1|86.3|QUỐC HỘI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|101.3|Độc lập - Tự do - Hạnh phúc
+1|116.2|Luật số: 43/2024/QH15
+1|151.7|LUẬT
+1|177.2|SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU
+1|194.2|CỦA LUẬT ĐẤT ĐAI SỐ 31/2024/QH15, LUẬT NHÀ Ở SỐ 27/2023/QH15,
+1|211.3|LUẬT KINH DOANH BẤT ĐỘNG SẢN SỐ 29/2023/QH15 VÀ
+1|228.2|LUẬT CÁC TỔ CHỨC TÍN DỤNG SỐ 32/2024/QH15
+1|270.8|Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
+1|293.7|Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật Đất đai số
+1|312.8|31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật Kinh doanh bất động sản số
+1|331.9|29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15.
+1|354.8|Điều 1. Sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15
+1|377.7|1. Sửa đổi, bổ sung khoản 2 Điều 251 như sau:
+1|400.8|“2. Bãi bỏ Nghị quyết số 132/2020/QH14 ngày 17 tháng 11 năm 2020 của
+1|419.9|Quốc hội thí điểm một số chính sách để tháo gỡ vướng mắc, tồn đọng trong quản
+1|438.8|lý, sử dụng đất quốc phòng, an ninh kết hợp với hoạt động lao động sản xuất, xây
+1|457.9|dựng kinh tế từ ngày 01 tháng 01 năm 2025.”.
+1|480.8|2. Sửa đổi, bổ sung khoản 1 Điều 252 như sau:
+1|503.7|“1. Luật này có hiệu lực thi hành từ ngày 01 tháng 8 năm 2024, trừ trường hợp
+1|522.8|quy định tại khoản 2 và khoản 3 Điều này.”.
+1|545.7|3. Sửa đổi, bổ sung khoản 10 Điều 255 như sau:
+1|568.8|“10. Các dự án đầu tư thuộc trường hợp giao đất, cho thuê đất không thông qua
+1|587.9|hình thức đấu giá quyền sử dụng đất theo quy định của Luật Đất đai số
+1|606.9|45/2013/QH13, pháp luật có liên quan và phù hợp với quy hoạch, kế hoạch sử
+1|625.9|dụng đất mà chưa được giao đất, cho thuê đất thì được tiếp tục thực hiện các bước
+1|644.9|tiếp theo trong trình tự, thủ tục giao đất, cho thuê đất để giao đất, cho thuê đất cho
+1|663.9|nhà đầu tư, chủ đầu tư theo quy định của Luật này nếu thuộc một trong các trường
+1|682.9|hợp sau đây:
+1|705.9|a) Dự án đã lựa chọn được nhà đầu tư, chủ đầu tư theo đúng quy định của pháp
+1|724.9|luật về đầu tư, pháp luật về nhà ở, pháp luật về đấu thầu từ ngày 01 tháng 7 năm
+1|743.9|2014 đến trước ngày 01 tháng 8 năm 2024;
+2|88.5|b) Dự án mà nhà đầu tư đã nộp hồ sơ hợp lệ để thực hiện thủ tục lựa chọn nhà
+2|107.6|đầu tư, chủ đầu tư trước ngày 01 tháng 8 năm 2024 và đã lựa chọn được nhà đầu
+2|126.5|tư, chủ đầu tư trước ngày 01 tháng 01 năm 2025.
+2|149.5|Việc lựa chọn nhà đầu tư, chủ đầu tư đối với dự án quy định tại điểm này được
+2|168.5|thực hiện theo quy định của pháp luật về đầu tư, pháp luật về nhà ở, pháp luật về
+2|187.5|đấu thầu có hiệu lực tại thời điểm nộp hồ sơ.”.
+2|210.4|4. Sửa đổi, bổ sung khổ đầu khoản 4 Điều 260 như sau:
+2|233.5|“4. Phương án sử dụng đất, phương án xử lý, phương án sắp xếp lại, xử lý nhà,
+2|252.6|đất đã được cấp có thẩm quyền phê duyệt theo quy định tại Nghị quyết số
+2|271.5|132/2020/QH14 của Quốc hội thí điểm một số chính sách để tháo gỡ vướng mắc,
+2|290.6|tồn đọng trong quản lý, sử dụng đất quốc phòng, an ninh kết hợp với hoạt động lao
+2|309.6|động sản xuất, xây dựng kinh tế trước ngày 01 tháng 01 năm 2025 thì thực hiện
+2|328.5|theo phương án đã phê duyệt.”.
+2|350.0|Điều 2. Sửa đổi, bổ sung khoản 1 Điều 197 của Luật Nhà ở số 27/2023/QH15
+2|372.4|Sửa đổi, bổ sung khoản 1 Điều 197 như sau:
+2|395.5|“1. Luật này có hiệu lực thi hành từ ngày 01 tháng 8 năm 2024.”.
+2|417.0|Điều 3. Sửa đổi, bổ sung khoản 1 Điều 82 của Luật Kinh doanh bất động
+2|434.0|sản số 29/2023/QH15
+2|456.5|Sửa đổi, bổ sung khoản 1 Điều 82 như sau:
+2|479.5|“1. Luật này có hiệu lực thi hành từ ngày 01 tháng 8 năm 2024.”.
+2|501.0|Điều 4. Sửa đổi, bổ sung khoản 2 Điều 209 của Luật Các tổ chức tín dụng
+2|518.0|số 32/2024/QH15
+2|540.5|Sửa đổi, bổ sung khoản 2 Điều 209 như sau:
+2|563.5|“2. Khoản 3 Điều 200 và khoản 15 Điều 210 của Luật này có hiệu lực thi hành
+2|582.6|từ ngày 01 tháng 8 năm 2024.”.
+2|605.5|Điều 5. Hiệu lực thi hành
+2|628.6|Luật này có hiệu lực thi hành từ ngày 01 tháng 8 năm 2024./.
+2|655.6|Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV,
+2|674.7|kỳ họp thứ 7 thông qua ngày 29 tháng 6 năm 2024.
+2|699.4|CHỦ TỊCH QUỐC HỘI
+2|730.6|Trần Thanh Mẫn

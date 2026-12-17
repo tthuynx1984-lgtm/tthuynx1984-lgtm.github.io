@@ -1,0 +1,1434 @@
+1|58.7|CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|81.0|Độc lập —- Tự do - Hạnh phúc
+1|122.4|LUẬT
+1|142.9|ĐO ĐẠC VÀ BẢN ĐÒ
+1|184.7|Luật Đo đạc và bản đồ số 27/2018/QH14 ngày 14 tháng 6 năm 2018 của Quốc
+1|205.2|hội, có hiệu lực kê từ ngày 01 tháng 01 năm 2019, được sửa đôi, bô sung bởi:
+1|223.2|1. Luật Thanh tra số 84/2025/QH15 ngày 25 tháng 6 năm 2025 của Quốc
+1|244.1|hội, có hiệu lực kê từ ngày 01 tháng 7 năm 2025;
+1|262.1|2, Luật số 146/2025/QHI5 ngày II tháng 12 năm 2025 của Quốc hội sửa
+1|281.2|đôi, bô sung một sô điêu của 15 luật trong lĩnh vực nông nghiệp và môi trường,
+1|298.1|có hiệu lực kê từ ngày 01 tháng 01 năm 2026.
+1|339.1|Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
+1|360.7|Quốc hội ban hành Luật Đo đạc và bản đồi.
+1|420.5|! Luật Thanh tra só 84/2025/QH15 có căn cứ ban hành như sau:
+1|433.4|“Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được sửa đổi, bố sung
+1|448.2|một số điều theo Nghị quyết số 203. 20235/QH15:
+1|462.2|Quốc hội ban hành Luật Thanh tra.
+1|471.2|Luật số 146/2025/QHI5 sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông
+1|491.4|nghiệp và môi trường có căn cứ ban hành như sau:
+1|501.8|“Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được sửa đổi, bỏ sung
+1|516.2|một số điều theo Nghị quyết số 203/2025⁄QH15,
+1|529.6|Quốc hội ban hành Luật sửa đổi, bố sung một số điều của 15 luật trong lĩnh vực nông
+1|542.9|nghiệp và môi trường gốm Luật Bảo vệ môi tr: tròng số 72/2020/QH14 đã được sửa đổi, bổ sung
+1|556.6|một số điều theo Luật số 11/2022/QH15, Luật số 16/2023/QH15, Luật số 18/2023/QH15, Luật
+1|570.2|số 47/2024/QH15 và Luật số 34/2024/QH15; Luật Bảo vệ và kiếm dịch thực vật số
+1|584.6|41⁄2013⁄QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 35/2018/QH14; Luật Chăn
+1|598.0|nuôi số 32/2018/QH14: Luật Đa dạng sinh học số 20/2008/QH12 đã được sửa đổi, bổ sung
+1|611.3|một số điều theo Luật số 35/2018/QH14: Luật Đê điều số 79/2006/QH11 đã được sửa đổi, bồ
+1|625.0|sung một số điều theo Luật số 15/2008/QH12, Luật số 33⁄2018⁄QHI4. Luật số 60/2020/QH14,
+1|639.4|Luật sỐ 18/2023/QH15. Luật số 47/2024/QH15 và Luật số 84/2025/QH15; Luật Đo đạc và bản
+1|652.7|đô số 27/2018/QH14 đã được sửa đôi, bồ sung một số điều theo Luật số 84/2025/QH15; Luật
+1|665.6|Khí tượng thủy văn số 90/2015/QH13 đã được sửa đổi, bổ sung một sô điều theo Luật số
+1|681.8|35/2018/QH14 và Luật số 64/2020/QH14; Luật Lâm nghiệp số 16/2017/0H14 đã được sửa
+1|693.4|đổi, bổ sung một số điều theo Luật só 16/2023/QH15 và Luật số 31⁄2024/0HI5; Luật Phòng,
+1|706.7|chống thiên tai số 33/2013/QH13 dã dược sửa đổi, bổ sung một số điều theo Luật số
+1|720.7|60/2020/QH14, Luật số 18/2023/QH15, Luật số 47/2024/QH15 và Luật số 33/2024/QH15;
+1|734.0|Luật Tài nguyên nước số 28/2023/QH15 đã được sửa đổi, bồ sung một số điểu theo Luật số
+1|748.1|84/2025/QH15 và Luật số 116/2025/QH15; Luật Tài nguyên, môi trường biển và hải đảo số
+1|761.8|82/2015/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 35/2018/QH14, Luật số
+2|64.4|Chương I
+2|84.2|NHỮNG QUY ĐỊNH CHUNG
+2|105.5|Điều 1. Phạm vi điều chỉnh
+2|128.9|Luật này quy định về hoạt động đo đạc và bản đồ cơ bản; hoạt động đo đạc
+2|145.4|và bản đồ chuyên ngành; chất lượng sản phẩm đo đạc và bản đồ; công trình hạ
+2|161.6|tầng đo đạc; thông tin, dữ liệu, sản phẩm đo đạc và bản đô; hạ tầng dữ liệu không
+2|178.6|gian địa lý quốc gia; điều kiện kinh doanh dịch vụ đo đạc và bản đồ; quyền, nghĩa
+2|195.5|vụ của tổ chức, cá nhân hoạt động đo đạc và bản đô; quản lý nhà nước về đo đạc
+2|212.4|và bản đề.
+2|235.1|Điều 2. Đối tượng áp dụng
+2|258.8|Luật này áp dụng đối với cơ quan, tô chức, cá nhân hoạt động đo đạc và bản
+2|275.4|đỗ; khai thác, sử dụng thông tin, dữ liệu, sản phẩm đo đạc và bản đồ hoặc hoạt
+2|292.3|động khác có liên quan đến đo đạc và bản đồ trên lãnh thổ nước Cộng hòa xã hội
+2|311.8|chủ nghĩa Việt Nam.
+2|331.9|Điều 3. Giải thích từ ngữ
+2|355.3|Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
+2|377.3|1. Đối tượng đ¡a lý là sự vật, hiện tượng trong thế giới thực hoặc sự mô tả
+2|394.2|đối tượng, hiện tượng không tồn tại trong thế giới thực tại vị trí địa lý xác định ở
+2|411.1|mặt đất, lòng đất, mặt nước, lòng nước, đáy nước, khoảng không.
+2|434.9|2. Đo đạc là việc thu nhận, xử lý thông tin, dữ liệu để xác định vị trí, hình
+2|453.6|dạng, kích thước và thông tin thuộc tính của đôi tượng địa lý.
+2|474.1|3. Bản đô là mô hình khái quát thê hiện các đối tượng địa lý ở tỷ lệ nhất định,
+2|494.3|theo quy tắc toán học, băng hệ thông ký hiệu quy ước, dựa trên kết quả xử lý thông
+2|510.8|tin, dữ liệu từ quá trình đo đạc.
+2|531.0|4. Hoạt động đo đạc và bản đề là việc đo đạc các đối tượng địa lý; xây dựng,
+2|547.6|vận hành công trình hạ tầng đo đạc, cơ sở dữ liệu địa lý; thành lập bản đồ, sản xuất
+2|564.1|sản phẩm đo đạc và bản đồ khác. Hoạt động đo đạc và bản đồ bao gồm hoạt động
+2|581.0|đo đạc và bản đồ cơ bản và hoạt động đo đạc và bản đồ chuyên ngành.
+2|603.7|5. Mốc đo đạc là mốc được xây dựng có định trên mặt đất theo quy chuẩn kỹ
+2|623.5|thuật dùng đê thê hiện vị trí điêm đo đạc. Môc đo đạc bao gôm môc đo đạc quôc
+2|637.6|gia và mốc đo đạc cơ sở chuyên ngành.
+2|659.9|6. Hệ tọa độ quốc gia là hệ tọa độ toán học trong không gian và trên mặt
+2|699.5|18/2023/QH15 và Luật số 61/2024/QH15; Luật Thú y số 79/2015/QH13 đã được sửa đổi, bổ
+2|713.2|sung mội sô điều theo Luật số 21/2017/QH14; Luật Thủy lợi số 08/2017/QH14 đã được sửa
+2|726.5|đổi, bố sung một số điều theo Luật sô 35/2018/QH14, Luật số 39/2020/QH14, Luật số
+2|740.2|72/2020/QH14, Luật số 16/2023/QH15, Luật số 28/2023/QH15 và Luật sô 54/2024/QH15,
+2|754.2|Luật Thủy sản số 18/2017/QH14 dã được sửa đôi, bồ sung một số điều theo Luật số
+2|768.2|31/2024/QH15 và Luật số 43/2024/QH15; Luật Trồng trọt số 31⁄2018/OHI4.".
+3|52.6|phẳng, được thiết lập theo mốc thời gian xác định và sử dụng thống nhất trong cả
+3|72.4|nước đề biêu thị kêt quả đo đạc và bản đô.
+3|92.2|1. Hệ tọa độ quốc tế là hệ tọa độ toán học trong không gian và trên mặt
+3|111.2|phăng, được thiệt lập theo mốc thời gian xác định và sử dụng phô biên trên thê
+3|128.2|giới đề biêu thị kêt quả đo đạc và bản đô.
+3|148.0|§. Hệ độ cao quóc gia là hệ độ cao được thiết lập theo mốc thời gian xác định
+3|165.6|và sử dụng thống nhất trong cả nước đề xác định giá trị độ cao của đối tượng địa lý.
+3|187.9|9, Hệ trọng lực quốc gia là hệ trọng lực được thiết lập theo mốc thời gian
+3|207.4|xác định và sử dụng thông nhât trong cả nước đê xác định các giá trị trọng trường
+3|224.6|Trái Đât trên lãnh thô nước Cộng hòa xã hội chủ nghĩa Việt Nam.
+3|245.2|10. Trạm định vị vệ tỉnh là trạm cô định trên mặt đất dùng đề thu nhận tín hiệu
+3|265.0|định vị từ vệ tĩnh, xử lý, truyền thông tin phục vụ hoạt động đo đạc và bản đô.
+3|284.8|11. Hành lang bảo vệ công trình hạ tầng đo đạc là khoảng không, diện tích
+3|301.3|mặt đất, dưới mặt đất, mặt nước, dưới mặt nước cần thiết để bảo đảm công trình
+3|320.4|hạ tâng đo đạc hoạt động đúng tiêu chuân, quy chuân kỹ thuật khi xây dựng.
+3|341.3|12. Bản đồ địa hình là bản đồ thê hiện đặc trưng địa hình, địa vật và địa danh
+3|361.4|theo hệ tọa độ, hệ độ cao, ở tỷ lệ xác định.
+3|380.9|S13. Hệ thông bản đồ địa hình quốc gia là tập hợp bản đồ địa hình trên đất
+3|399.2|liên, đảo, quân đảo và bản đô địa hình đáy biên được xây dựng theo tiêu chuân,
+3|417.2|quy chuân kỹ thuật quôc gia, dãy tỷ lệ quy định, trong hệ tọa độ quôc gia và hệ
+3|434.9|độ cao quôc gia đề sử dụng thông nhât trong cả nước.
+3|454.7|14. Dữ liệu không gian địa lý là dữ liệu về vị trí địa lý và thuộc tính của đối
+3|474.8|tượng địa lý.
+3|494.6|15. Dữ liệu nên địa jý là dữ liệu không gian địa lý làm cơ sở để xây dựng dữ
+3|514.1|liệu không gian địa lý khác.
+3|533.9|16. Cơ sở đữ liệu địa lý là tập hợp có tô chức các dữ liệu không gian địa lý.
+3|556.6|17. Địa danh là tên của đôi tượng địa lý là sự vật trong thể giới thực gắn với
+3|576.4|vị trí địa lý xác định.
+3|596.5|18. Bản đồ biên giới là bản đồ thê hiện biên giới quốc gia trên đất liền, trên
+3|613.4|biên, trong lòng đất và trên không được xác định theo điều ước quốc tế mà nước
+3|632.9|Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên hoặc do pháp luật Việt Nam
+3|649.8|quy định.
+3|669.6|19. Bản đồ hành chính là bản đồ thê hiện sự phân chia lãnh thô theo đơn vị
+3|689.4|hành chính.
+3|709.6|20. Bản đô chuẩn biên giới quốc gia là bản đồ biên giới được thành lập trong
+3|729.4|hệ tọa độ quôc gia và hệ độ cao quôc gia.
+4|60.1|21. Hải đồ là bản đồ thê hiện độ sâu đáy biền, địa vật, địa danh và thông tin
+4|77.8|liên quan đến hoạt động hàng hải và hoạt động khác trên biển.
+4|99.4|22. Bản đô hàng không dân dụng là bản đồ thể hiện địa hình, địa vật, địa
+4|118.8|danh và thông tin liên quan đên hoạt động bay dân dụng.
+4|138.6|23. Bản đồ công trình ngắm là bản đồ thể hiện quy hoạch, phân vùng, hiện
+4|158.4|trạng công trình dưới mặt đât, dưới mặt nước.
+4|177.1|24. Xuất bản phẩm bản đồ là bản đồ được xuất bản, xuất bản phẩm khác có
+4|197.6|sử dụng hình ảnh bản đô dưới mọi hình thức.
+4|217.8|Điều 4. Nguyên tắc cơ bản trong hoạt động đo đạc và bản đồ
+4|239.4|1. Bảo đảm chủ quyền quốc gia, g thông nhất, toàn vẹn lãnh thô, quốc phòng,
+4|258.5|an ninh, trật tự, an toàn xã hội; đáp ứng yêu cầu hội nhập quốc tế; phù hợp với
+4|274.7|điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên; kịp
+4|292.0|thời ứng dụng tiến bộ khoa học và công nghệ.
+4|314.6|2. Thông tin, dữ liệu, sản phẩm đo đạc và bản đồ phải được cập nhật, cung
+4|330.1|cấp đầy đủ, chính xác, kịp thời, đáp ứng yêu cầu phát triển kinh tế - xã hội, quốc
+4|348.5|phòng, an ninh, quản lý nông nghiệp và môi trường”, phòng, chống thiên tai, cứu
+4|364.7|hộ, cứu nạn, ứng phó với biến đôi khí hậu, nâng cao dân trí.
+4|387.7|3. Công trình hạ tầng đo đạc, thông tin, dữ liệu, sản phẩm đo đạc và bản đỗ
+4|407.9|được quản lý và bảo vệ theo quy định của Luật này và quy định khác của pháp
+4|422.3|luật có liên quan; công trình hạ tầng đo đạc, thông tin, dữ liệu, sản phẩm đo đạc
+4|438.8|và bản đồ được xây dựng bằng ngân sách nhà nước là tài sản công, phải được kế
+4|458.6|thừa, sử dụng chung.
+4|479.2|4. Hoạt động đo đạc và bản đồ chuyên ngành phải sử dụng thông tin, dữ liệu,
+4|498.6|sản phâm từ hoạt động đo đạc và bản đô cơ bản.
+4|518.4|5. Cơ sở dữ liệu đo đạc và bản đồ cơ bản phải được sử dụng làm nền tảng
+4|538.2|của dữ liệu không gian địa lý quôc gia.
+4|557.6|Điều 5. Chính sách của Nhà nước về đo đạc và bản đồ
+4|580.7|1. Đầu tư phát triển hoạt động đo đạc và bản đồ đáp ứng yêu cầu quản lý nhà
+4|597.6|nước, phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh.
+4|620.3|2. Ưu tiên đầu tư hoạt động đo đạc và bản đồ phục vụ phòng, chống thiên
+4|637.2|tai, cứu hộ, cứu nạn, khắc phục sự cố môi trường, ứng phó với biến đổi khí hậu;
+4|654.1|phát triển và ứng dụng hạ tầng dữ liệu không gian địa lý quốc gia; nghiên cứu,
+4|670.7|ứng dụng, phát triển công nghệ đo đạc và bản đồ theo hướng tiên tiền, hiện đại.
+4|691.6|cẺ Khuyến khích tô chức, cá nhân đầu tư, nghiên cứu, ứng dụng khoa học,
+4|725.0|? Cụm từ “tài nguyên và môi trường” được thay thế bằng cụm từ “nông nghiệp và môi
+4|740.2|trường ” theo quy định tại điểm c khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đồi, bổ sung
+4|753.8|một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường. có hiệu lực kề từ ngày 01
+4|770.4|tháng 01 năm 2026.
+5|36.0|Š
+5|52.6|công nghệ cao, công nghệ tiên tiền, công nghệ mới; đào tạo, phát triền nguồn nhân
+5|72.7|lực trình độ cao trong lĩnh vực đo đạc và bản đô.
+5|91.8|4. Tạo điều kiện thuận lợi cho tô chức, cá nhân tiếp cận, khai thác, sử dụng
+5|110.5|thông tin, dữ liệu, sản phâm đo đạc và bản đô, hạ tâng dữ liệu không gian địa lý
+5|127.1|quôc gia; tham gia hoạt động đo đạc và bản đô.
+5|145.8|Điều 6. Các hành vi bị nghiêm cắm trong hoạt động đo đạc và bản đồ
+5|169.6|1. Giả mạo, làm sai lệch số liệu, kết quả đo đạc và bản đồ.
+5|191.9|2. Phá hủy, làm hư hỏng công trình hạ tầng đo đạc; vi phạm hành lang bảo
+5|211.7|vệ công trình hạ tâng đo đạc.
+5|230.4|3. Hoạt động đo đạc và bản đồ khi không đủ điều kiện theo quy định của
+5|251.3|pháp luật.
+5|269.3|4. Xuất bản, lưu hành sản phẩm đo đạc và bản đồ, xuất bản phẩm bản đồ liên
+5|289.8|quan đến chủ quyên lãnh thô quôc gia mà không thê hiện hoặc thê hiện không
+5|306.0|đúng chủ quyên, biên giới quôc gia.
+5|324.4|5. Cản trở hoạt động đo đạc và bản đỗ hợp pháp của cơ quan, tổ chức, cá nhân.
+5|347.0|6. Lợi dụng hoạt động đo đạc và bản đồ để xâm phạm lợi ích quốc gia, dân
+5|367.2|tộc, quyên và lợi ích hợp pháp của tô chức, cá nhân.
+5|386.6|7. Phát tán, làm lộ thông tin, dữ liệu, sản phẩm đo đạc và bản đồ thuộc danh
+5|406.8|mục bí mật nhà nước.
+5|425.5|Điều 7. Hoạt động khoa học và công nghệ về đo đạc và bản đồ
+5|448.2|1. Hoạt động khoa học và công nghệ về đo đạc và bản đồ được thực hiện
+5|468.0|theo quy định của Luật này và pháp luật vê khoa học và công nghệ.
+5|487.4|s. Hoạt động khoa học và công nghệ về đo đạc và bản đồ được Nhà nước ưu
+5|507.2|tiên bao gôm:
+5|526.3|a) Nghiên cứu cơ sở khoa học để hoàn thiện thể ché, pháp luật về đo đạc và
+5|546.1|bản đô;
+5|565.2|b) Nghiên cứu phát triển, ứng dụng, chuyên giao công nghệ cao, công nghệ
+5|584.3|tiên tiên, công nghệ mới trong hoạt động đo đạc và bản đô cơ bản; hoạt động đo
+5|600.5|đạc và bản đô chuyên ngành phục vụ quốc phòng, an ninh, phòng, chông thiên tai,
+5|617.0|cứu hộ, cứu nạn, khắc phục sự cô môi trường, ứng phó với biên đôi khí hậu;
+5|636.5|e) Nghiên cứu phát triển hạ tầng dữ liệu không gian địa lý quốc gia;
+5|658.8|đ) Nghiên cứu cơ bản về Trái Đất bằng phương pháp đo đạc và bản đồ tiên
+5|678.2|tiên, hiện đại.
+5|698.0|3. Khuyến khích, tạo điều kiện thuận lợi cho tô chức, cá nhân thực hiện hoạt
+5|717.5|động khoa học và công nghệ quy định tại khoản 2 Điều này.
+5|736.9|Điều 8. Hợp tác quốc tế về đo đạc và bản đồ
+5|759.6|1. Nguyên tắc trong hợp tác quốc tế về đo đạc và bản đồ bao gồm:
+6|58.7|a) Tôn trọng độc lập, chủ quyên, thống nhất và toàn vẹn lãnh thổ;
+6|82.8|b) Tuân thủ điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam
+6|101.9|là thành viên và pháp luật Việt Nam;
+6|122.0|c) Bình đẳng và các bên cùng có lợi.
+6|144.7|2. Nội dung cơ bản trong hợp tác quốc tế về đo đạc và bản đồ bao gồm:
+6|166.3|a) Ký kết và tô chức thực hiện điều ước quốc tế, thỏa thuận quốc tế về đo
+6|186.1|đạc và bản đô;
+6|207.7|b) Thực hiện chương trình, dự án hợp tác quốc tẾ;
+6|228.2|c) Trao đổi chuyên gia; đào tạo, bồi dưỡng nguồn nhân lực đo đạc và bản đồ;
+6|253.1|d) Nghiên cứu khoa học, ứng dụng và chuyên giao công nghệ đo đạc và bản đồ;
+6|275.4|đ) Trao đồi thông tin, dữ liệu, sản phẩm đo đạc và bản đồ:
+6|298.8|e) Tham gia, tô chức hội nghị, hội thảo, tọa đàm quốc tế,
+6|321.5|Điều 9. Tài chính cho hoạt động đo đạc và bản đồ
+6|344.5|1. Ngân sách trung ương bảo đảm cho yêu cầu quản lý nhà nước do Bộ, cơ
+6|362.9|quan ngang Bộ, cơ quan thuộc Chính phủ tô chức thực hiện đôi với hoạt động đo
+6|380.2|đạc và bản đô, xây dựng và phát triên hạ tâng dữ liệu không gian địa lý quốc gia.
+6|400.7|2. Ngân sách địa phương bảo đảm cho yêu cầu quản lý nhà nước do Ủy ban
+6|420.5|nhân dân các câp tô chức thực hiện đôi với hoạt động đo đạc và bản đô, xây dựng
+6|434.9|và phát triển hạ tầng đữ liệu không gian địa lý quốc gia thuộc phạm vi quản lý.
+6|457.6|3. Tổ chức, cá nhân bảo đảm kinh phí cho hoạt động đo đạc và bản đồ phục
+6|477.4|vụ nhu câu của mình.
+6|516.2|Chương II
+6|532.1|HOẠT ĐỘNG ĐO ĐẠC VÀ BẢN ĐỎ CƠ BẢN
+6|554.4|Điều 10. Nội dung hoạt động đo đạc và bản đồ cơ bản
+6|577.1|1. Thiết lập hệ thống số liệu gốc đo đạc quốc gia, hệ tọa độ quốc gia, hệ độ
+6|593.6|cao quốc gia và hệ trọng lực quốc gia.
+6|616.3|2. Thiết lập hệ thống số liệu các mạng lưới đo đạc quốc gia.
+6|639.0|3. Xây dựng hệ thống dữ liệu ảnh hàng không và hệ thống dữ liệu ảnh viễn thám.
+6|661.7|4. Xây dựng, vận hành, cập nhật cơ sở dữ liệu nên địa lý quốc gia; thành lập
+6|681.5|và cập nhật hệ thông bản đô địa hình quôc gia.
+6|701.3|5. Ðo đạc và bản đồ về biên giới quốc gia.
+6|724.3|6. Đo đạc và bản đồ về địa giới hành chính.
+6|747.0|7. Chuẩn hóa địa danh.
+7|54.4|§. Xây dựng, vận hành công trình hạ tầng đo đạc cơ bản.
+7|77.0|Điều 11. Hệ thống số liệu gốc đo đạc quốc gia, hệ tọa độ quốc gia, hệ độ
+7|94.3|cao quốc gia và hệ trọng lực quốc gia
+7|115.9|1. Hệ thống số liệu gốc đo đạc quốc gia bao gồm số liệu gốc của hệ tọa độ
+7|132.8|quốc gia, hệ độ cao quốc gia, hệ trọng lực quốc gia, độ sâu quốc gia, được xác
+7|149.4|định thông nhất trong cả nước theo quy chuẩn kỹ thuật quốc gia. Mỗi số liệu gốc
+7|167.0|đo đạc quôc gia được gắn với một điểm có dấu mốc cố định, lâu dải được gọi là
+7|184.7|điểm góc đo đạc quốc gia.
+7|207.4|2. Hệ tọa độ quốc gia, hệ độ cao quốc gia, hệ trọng lực quốc gia và độ sâu
+7|224.3|quốc gia được sử dụng để thể hiện kết quả đo đạc và bản đỗ trên lãnh thô nước
+7|244.1|Cộng hòa xã hội chủ nghĩa Việt Nam.
+7|263.2|3. Việc sử dụng hệ tọa độ quốc tế được thực hiện theo quy định của điều ước
+7|281.5|quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+7|303.5|4. Bộ Nông nghiệp và Môi trường) thiết lập, tổ chức xây dựng và! công bố
+7|320.0|hệ thống số liệu gôc đo đạc quốc gia, hệ tọa độ quốc gia, hệ độ cao quốc gia, hệ
+7|336.2|trọng lực quốc gia để sử dụng thống nhất trong cả nước; thiết lập và công bố các
+7|353.9|tham số tính chuyền giữa hệ tọa độ quốc gia và hệ tọa độ quốc tế.
+7|376.9|Điều 12. Hệ thống số liệu các mạng lưới đo đạc quốc gia
+7|399.6|1.Hệ thống số liệu các mạng lưới đo đạc quốc gia bao gồm số liệu của mạng
+7|419.4|lưới tọa độ quốc gia, mạng lưới độ cao quốc gia, mạng lưới trọng lực quôc gia,
+7|436.7|mạng lưới trạm định vị vệ tỉnh quốc gia được thiệt lập và sử dụng đê thực hiện
+7|454.3|các hoạt động đo đạc và bản đô trong cả nước.
+7|474.1|2. Hệ thông số liệu các mạng lưới đo đạc quốc gia được thiết lập theo quy
+7|492.1|chuẩn kỹ thuật quốc gia. Bộ Nông nghiệp và Môi trường? có trách nhiệm thiết lập
+7|510.1|và công bô sô liệu các mạng lưới đo đạc quôc gia đê sử dụng thông nhât trong cả nước.
+7|530.6|3. Chính phủ quy định chỉ tiết Điều này.
+7|553.7|Điều 13. Dữ liệu ảnh hàng không
+7|578.5|1. Dữ liệu ảnh hàng không được thu nhận từ tàu bay. Việc thu nhận dữ liệu
+7|593.3|ảnh hàng không phải được Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy
+7|627.1|3 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng. cụm từ “Bộ Nông nghiệp
+7|640.4|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đôi,
+7|654.1|bổ sung một só điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kề từ
+7|670.3|ngày 01 tháng 01 năm 2026.
+7|680.8|Cụm từ “trình Thủ tướng Chính phủ” được bỏ theo quy định tại điểm b khoản 5 Điều 6
+7|694.8|của Luật số 146/2025/QH15 sửa đồi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp
+7|708.8|và môi trường, có hiệu lực kẻ từ ngày 01 tháng 01 năm 2026.
+7|722.5|Ỷ Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng. cụm từ “Bộ Nông nghiệp
+7|735.8|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đổi,
+7|749.9|bể sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kê từ
+7|767.2|ngày 01 tháng 01 năm 2026.
+8|40.3|§
+8|60.1|ban nhân dân cấp tỉnh phê duyệt theo thẩm quyền trước khi thực hiện để bảo
+8|79.6|đảm không chông chéo; không thu nhận dữ liệu ảnh hàng không khi đã có dữ
+8|96.1|liệu phù hợp.
+8|119.2|2. Việc quản lý hoạt động bay dân dụng phục vụ thu nhận dữ liệu ảnh hàng
+8|134.3|không được thực hiện theo quy định của pháp luật về hàng không dân dụng.
+8|157.0|3. Bộ Nông nghiệp và Môi trường” xây dựng và tô chức triển khai kế hoạch
+8|176.0|bay chụp ảnh hàng không thuộc phạm vi quản lý của Bộ; xây dựng cơ sở dữ liệu
+8|193.0|ảnh hàng không trong cả nước.
+8|213.1|4. Bộ Quốc phòng xây dựng và tổ chức triển khai kế hoạch bay chụp ảnh
+8|233.3|hàng không phục vụ mục đích quốc phòng, an ninh và mục đích khác do Chính
+8|250.9|phủ giao.
+8|269.3|5. Bộ, cơ quan ngang Bộ, Cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp
+8|287.6|tỉnh xây dựng và tô chức triển khai kế hoạch -08ÿ chụp ảnh hàng không sau khi
+8|304.9|thống nhất với Bộ Nông nghiệp và Môi trường”; cung cập cho Bộ Nông nghiệp vả
+8|323.3|Môi trường? một bộ bản sao dữ liệu ảnh hàng không trong thời hạn 15 ngày kê từ
+8|342.4|ngày hoàn thành kê hoạch bay chụp.
+8|362.2|Điều 14. Dữ liệu ảnh viễn thám
+8|386.3|1. Dữ liệu ảnh viễn thám được thu nhận từ vệ tỉnh viễn thám thông qua trạm
+8|402.8|thu đữ liệu viễn thám, trạm điều khiển vệ tỉnh viễn thám của Việt Nam và từ
+8|420.5|nguôn của nước ngoài; được lưu trữ, xử lý, cung câp đáp ứng yêu cầu khai thác,
+8|439.9|sử dụng chung.
+8|459.7|2. Bộ Nông nghiệp và Môi trường? chủ trì tổ chức triển khai việc thu nhận,
+8|478.1|lưu trữ, xử lý, cung cấp dữ liệu ảnh viễn thám; xây dựng cơ sở dữ liệu ảnh viễn
+8|494.6|thám quốc gia.
+8|517.7|3. Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp
+8|563.4|° Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng. cụm từ “Bộ Nông nghiệp
+8|577.1|và Môi trường” theo quy định tại điểm a khoán 6 Điều 6 cúa Luật số 146/2025/QH15 sửa đôi,
+8|590.4|bồ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi tr ường, có hiệu lực kể từ
+8|607.0|ngày 01 tháng 01 năm 2026.
+8|618.1|7 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng. cụm từ “Bộ Nông nghiệp
+8|631.8|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đôi,
+8|645.1|bồ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kề từ
+8|661.0|ngày th tháng 01 năm 2026.
+8|672.5|® Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng. cụm từ “Bộ Nông nghiệp
+8|686.2|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đồi,
+8|699.8|bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường. có hiệu lực kể từ
+8|715.3|ngày 01 tháng 01 năm 2026.
+8|726.8|? Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+8|740.5|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đổi,
+8|753.8|bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kể từ
+8|770.4|ngày 01 tháng 01 năm 2026.
+9|54.4|tỉnh đề xuất nhu cầu sử dụng dữ liệu ảnh viễn thám, gửi Bộ Nông nghiệp và Môi
+9|71.3|trường!? đề thống nhất việc thu nhận.
+9|94.0|4. Chính phủ quy định chỉ tiết Điều này.
+9|115.9|Điều 15. Cơ sở dữ liệu nền địa lý quốc gia và hệ thống bản đồ địa hình
+9|133.9|quốc gia
+9|155.5|1. Cơ sở dữ liệu nền địa lý quốc gia và hệ thống bản đồ địa hình quốc gia
+9|173.2|được xây dựng đồng bộ, thống nhất trong cả nước.
+9|195.1|2. Cơ sở dữ liệu nền địa lý quốc gia và hệ thống bản đồ địa hình quốc gia
+9|216.0|được quy định như sau:
+9|235.1|a) Cơ sở dữ liệu nền địa lý quốc gia và bản đồ địa hình quốc gia tỷ lệ lớn bao
+9|253.8|gồm 1:2.000, 1:5.000 và 1:10.000;
+9|275.8|b) Cơ sở dữ liệu nền địa lý quốc gia và bản đồ địa hình quốc gia tỷ lỆ trung
+9|295.6|bình bao gôm 1:25.000, 1:50.000 và 1:100.000;
+9|314.3|c) Cơ sở dữ liệu nền địa lý quốc gia và bản đô địa hình quốc gia tỷ lệ nhỏ
+9|334.8|bao gôm 1:250.000, 1:500.000 và 1:1.000.000.
+9|354.2|3. Cơ sở dữ liệu nền địa lý quốc gia và bản đỏ địa hình quốc gia trên đất liền
+9|374.4|tỷ lệ ]:2.000 và 1:5.000 được thành lập cho khu vực đô thị, khu vực phát triên đô
+9|389.2|thị, khu chức năng đặc thù, khu vực cần lập quy hoạch phân khu và quy hoạch
+9|407.9|nông thôn; cơ sở dữ liệu nên địa lý quôc gia và bản đô địa hình quôc gia tỷ lệ
+9|425.5|1:10.000 và tỷ lệ nhỏ hơn được thành lập phủ kín đât liên Việt Nam.
+9|445.7|4. Cơ sở dữ liệu nền địa lý quốc gia, bản đồ địa hình quốc gia, bản đồ địa
+9|465.5|hình đáy biên tỷ lệ lớn được thành lập cho khu vực đảo, quân đảo, cửa sông, cảng
+9|479.9|biển. Cơ sở dữ liệu nền địa lý quốc gia và bản đồ địa hình đáy biên tỷ lệ trung
+9|499.0|bình được thành lập phủ kín nội thủy, lãnh hải. Cơ sở dữ liệu nên địa lý quôc gia
+9|513.0|và bản đồ địa hình đáy biển tỷ lệ nhỏ được thành lập phủ kín vùng biên Việt Nam.
+9|535.7|Điều 16. Xây dựng, vận hành, cập nhật cơ sở dữ liệu nền địa lý quốc gia
+9|553.0|và thành lập, cập nhật hệ thống bản đồ địa hình quốc gia
+9|577.1|1. Bộ Nông nghiệp và Môi trường!! có trách nhiệm sau đây:
+9|598.3|a) Xây dựng, cập nhật cơ sở dữ liệu nền địa lý quốc gia trên đất liền tỷ lệ
+9|618.1|1:10.000 và tỷ lệ nhỏ hơn;
+9|667.1|!9 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+9|680.8|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đồi,
+9|694.4|bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kể từ
+9|710.3|ngày 01 tháng 01 năm 2026.
+9|721.4|!' Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+9|735.1|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đồi.
+9|749.2|bồ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kể từ
+9|766.4|ngày 01 tháng 01 năm 2026.
+10|60.1|b) Thành lập, cập nhật hệ thống bản đồ địa hình quốc gia trên đất liền tỷ lệ
+10|79.2|1:10.000 và tỷ lệ nhỏ hơn;
+10|99.0|c) Xây dựng, cập nhật cơ sở dữ liệu và bản đồ địa hình quốc gia khu vực đảo,
+10|118.4|quân đảo, bản đô địa hình đáy biên tỷ lệ 1:10.000 và tỷ lệ nhỏ hơn;
+10|138.6|d) Vận hành cơ sở đữ liệu nền địa lý quốc gia thuộc phạm vi quản lý.
+10|160.9|2. Ủy ban nhân dân cấp tỉnh có trách nhiệm sau đây:
+10|184.3|a) Xây dựng, cập nhật cơ sở dữ liệu nền địa lý quốc gia tỷ lệ 1:2.000 và
+10|200.9|1:5.000 đôi với phân đât liên, khu vực đảo, quân đảo, cửa sông, cảng biển thuộc
+10|220.3|phạm vi quản lý;
+10|240.5|b) Thành lập. cập nhật bản đồ địa hình quốc gia tỷ lệ 1:2.000 và 1:5.000 đối
+10|257.4|VỚI phần đất liền, khu vực đảo, quần đảo, cửa sông, cảng biển thuộc phạm vi
+10|277.2|quản lý;
+10|297.7|c) Vận hành cơ sở dữ liệu nền địa lý quốc gia thuộc phạm vi quản lý;
+10|320.4|d) Gửi Bộ Nông nghiệp và Môi trường)? thẩm định về! * phạm vi, giải pháp
+10|339.5|kỹ thuật công nghệ của dự án, nhiệm vụ xây dựng cơ sở dữ liệu nên địa lý quôc
+10|353.5|gia, thành lập bản đỗ địa hình quốc gia quy định tại điểm a và điểm b khoản này
+10|373.3|trước khi triên khai;
+10|393.5|đ) Gửi một bộ dữ liệu nền địa lý quốc gia, bản đồ địa hình quốc gia quy định
+10|412.2|tại điểm a và điểm b khoản này cho Bộ Nông nghiệp và Môi trường!!.
+10|433.8|3. Cơ sở dữ liệu nền địa lý quốc gia và hệ thống bản đồ địa hình quốc gia
+10|453.2|phải được cập nhật đây đủ, chính xác và kịp thời theo quy định của Chính phủ.
+10|473.8|Điều 17. Đo đạc và bản đồ về biên giới quốc gia
+10|496.4|1. Ðo đạc và bản đồ về biên giới quốc gia là hoạt động đo đạc và bản đồ phục
+10|513.4|vụ việc hoạch định, phân giới, căm mốc và quản lý biên giới quốc gia theo quy
+10|530.3|định của pháp luật về biên giới quốc gia.
+10|552.6|2. Nội dung đo đạc và bản đồ về biên giới quốc gia bao gồm:
+10|575.3|a) Thành lập bản đỗ địa hình để hoạch định, phân giới, cắm mốc biên giới
+10|595.4|quôc g1a;
+10|631.1|!2 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+10|644.8|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đồi,
+10|658.1|bồ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường. có hiệu lực kể từ
+10|675.0|ngày 01 tháng 0I năm 2026.
+10|685.4|!3 Cụm từ “sự cần thiết,” được bỏ theo quy định tại điểm e khoản 5 Điều 6 của Luật số
+10|699.5|146/2025/QH15 sửa đồi. bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi
+10|713.5|trường, có hiệu lực kê từ ngày 01 tháng 01 năm 2026.
+10|726.5|! Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+10|740.2|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đổi,
+10|753.8|bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kể từ
+10|770.4|ngày 01 tháng 01 năm 2026.
+11|34.2|lãi
+11|53.3|b) Đo đạc, chuyền kết quả phân giới, cắm mốc lên bản đồ địa hình;
+11|75.2|c) Xây dựng, cập nhật cơ sở dữ liệu đo đạc và bản đồ về biên giới quốc gia;
+11|97.6|d) Đo đạc, thành lập, cập nhật bộ bản đồ chuẩn biên giới quốc gia;
+11|119.2|đ) Hoạt động đo đạc và bản đồ phục vụ quản lý biên giới quốc gia.
+11|140.8|3. Bộ Nông nghiệp và Môi trường)” chủ trì, phối hợp với Bộ Ngoại giao, Bộ
+11|159.5|Quốc phòng, Bộ Công an và Ủy ban nhân dân câp I tỉnh nơi có biên giới quôc gia
+11|175.7|tô chức thực hiện đo đạc và bản đồ về biên giới quốc gia.
+11|196.9|Điều 18. Thế hiện biên giới quốc gia, chủ quyền lãnh thổ
+11|219.6|1. Đường biên giới quốc gia, chủ quyền lãnh thổ phải được thể hiện chính
+11|236.2|xác trên sản phẩm đo đạc và bản đồ, xuất bản phẩm bản đồ.
+11|258.8|2. Tổ chức, cá nhân phải sử dụng bản đồ chuẩn biên giới quốc gia hoặc bản
+11|268.9|đồ biên giới do Bộ Nông nghiệp và Môi trường!” cung cấp đối với khu vực chưa
+11|292.0|có bản đồ chuẩn biên giới quôc gia để thể hiện chính xác đường biên giới quốc
+11|307.8|gia, chủ quyền lãnh thô trên sản phẩm đo đạc và bản đồ, xuất bản phẩm bản đồ.
+11|331.6|3. Bộ Nông nghiệp và Môi trường!” có trách nhiệm sau đây:
+11|351.4|a) Chủ trì, phối hợp với Bộ Ngoại giao, Bộ Quốc phòng trình Thủ tướng
+11|369.0|Chính phủ công bố bộ bản đồ chuẩn biên giới quốc gia;
+11|391.3|b) Hướng dẫn việc thể hiện đường biên giới quốc gia, chủ quyền lãnh thổ
+11|410.4|trên sản phâm đo đạc và bản đô, xuât bản phâm bản đô.
+11|430.2|4. Trường hợp đường biên giới quốc gia chưa được phân định, Bộ Ngoại
+11|447.5|giao có trách nhiệm chủ trì, phối hợp với Bộ Nông nghiệp và Môi trường, Bộ
+11|461.9|Quốc phòng trình cơ quan nhà nước có thâm quyền quyết định việc thể hiện đường
+11|479.9|biên giới quốc gia trên các loại bản đồ.
+11|502.2|Điều 19. Đo đạc và bản đồ về địa giới hành chính
+11|524.2|1. Đo đạc và bản đồ về địa giới hành chính là hoạt động đo đạc và bản đồ
+11|557.6|'Š Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+11|571.3|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đôi,
+11|585.0|bồ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kế từ
+11|601.2|ngày 01 tháng 01 năm 2026.
+11|612.4|!5 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thể bằng cụm từ “Bộ Nông nghiệp
+11|625.7|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đôi,
+11|639.4|bồ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kể từ
+11|655.6|ngày 01 tháng 01 năm 2026.
+11|667.1|!” Cụm từ “Bộ Tài nguyên và Môi trường” được thay thể bằng cụm từ “Bộ Nông nghiệp
+11|680.0|và Môi trường” theo quy định tại điêm a khoản 6 Điều 6 của Luật só 146/2025/QHI15 sửa đồi.
+11|693.7|bổ sung một số điều của ¡5 luật trong lĩnh vực nông nghiệp và môi trường. có hiệu lực kể từ
+11|710.6|ngày 01 tháng 01 năm 2026.
+11|721.8|!# Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+11|735.1|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đổi.
+11|748.8|bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kể từ
+11|766.4|ngày 01 tháng 01 năm 2026.
+12|60.5|phục vụ thành lập, giải thể, nhập, chia, điều chỉnh địa giới đơn vị hành chính, giải
+12|79.2|quyết tranh châp liên quan đên địa giới đơn vị hành chính và xác định địa giới
+12|95.4|hành chính.
+12|115.2|2. Nội dung đo đạc và bản đồ về địa giới hành chính bao gồm:
+12|138.2|a) Đo đạc, thành lập bản đồ phục vụ lập hồ sơ địa giới hành chính các cấp;
+12|160.2|b) Đo đạc, chỉnh lý, bổ sung bản đồ địa giới hành chính theo Nghị quyết của
+12|176.0|Quốc hội, Ủy ban Thường vụ Quốc hội về thành lập, giải thể, nhập, chia, điều
+12|194.4|chỉnh địa giới đơn vị hành chính; đo đạc, điều chỉnh địa giới đơn vị hành chính
+12|211.7|do tác động của tự nhiên và quá trình phát triển kinh tế - xã hội;
+12|234.0|c) Xây dựng, cập nhật cơ sở dữ liệu đo đạc và bản đỗ về địa giới hành chính;
+12|257.0|đ) Đo đạc phục vụ giải quyết tranh chấp liên quan đến địa giới đơn vị hành
+12|276.5|chính các câp.
+12|297.0|3. Bộ Nông nghiệp và Môi trường'? chủ trì, phối hợp với Bộ Nội vụ và Ủy
+12|316.8|ban nhân dân câp tỉnh tô chức thực hiện nội dung sau đây:
+12|337.3|a) Nội dung quy định tại điểm b và điêm d khoản 2 Điều này đối với đơn vị
+12|356.0|hành chính câp tỉnh;
+12|376.2|b) Nội dung quy định tại điểm c khoản 2 Điều này.
+12|398.9|4. Ủy ban nhân dân cấp tỉnh tổ chức thực hiện nội dung sau đây:
+12|422.3|a) Nội dung quy định tại điểm a khoản 2 Điều này;
+12|444.6|b) Nội dung quy định tại điểm b và điểm d khoản 2 Điều này đối với đơn vị
+12|463.3|hành chính”? câp xã.
+12|485.3|Điều 20. Yêu cầu, nguyên tắc và các trường hợp chuẩn hóa địa danh
+12|508.0|1. Chuẩn hóa địa danh là việc xác minh và thông nhất cách đọc, cách viết
+12|527.8|tiêng, Việt của địa danh.
+12|547.6|2. Các địa danh Việt Nam và địa danh quốc tế phải được chuẩn hóa để sử
+12|567.4|dụng thông nhât.
+12|587.2|3. Nguyên tắc chuẩn hóa địa danh bao gồm:
+12|609.8|a) Mỗi đối tượng địa lý chỉ gắn với một địa danh;
+12|632.5|b) Bảo đảm tính kế thừa, tính phổ thông, tính hội nhập, tôn trọng tín ngưỡng,
+12|652.3|tập quán và phù hợp với quy tắc ngôn ngữ học;
+12|686.9|!? Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+12|700.2|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đôi,
+12|713.9|bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kê từ
+12|730.1|ngày 01 tháng 0I năm 2026. :
+12|741.2|?0 Cụm từ “cấp huyện,” được bỏ theo quy định tại điểm d khoản 5 Điều 6 của Luật số
+12|755.3|146/2025/QH15 sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi
+12|769.0|trường, có hiệu lực kê từ ngày 01 tháng 01 năm 2026.
+13|56.2|c) Phù hợp với địa danh được pháp luật quy định hoặc địa danh được sử dụng
+13|70.9|trong điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+13|93.2|4. Các trường hợp phải chuẩn hóa địa danh bao gồm:
+13|115.6|a) Địa danh tại một vị trí địa lý có nhiều tên, nhiều cách đọc, cách viết
+13|136.1|khác nhau;
+13|155.2|b) Xuất hiện hoặc thay đôi đối tượng địa lý dẫn đến sự thay đồi địa danh.
+13|178.9|5. Địa danh đã được chuẩn hóa phải được xây dựng thành cơ sở dữ liệu, cập
+13|198.7|nhật và công bô đê sử dụng.
+13|219.2|Điều 21. Trách nhiệm chuẩn hóa địa danh, sử dụng địa danh đã được
+13|239.4|chuân hóa
+13|258.5|1. Bộ Nông nghiệp và Môi trường”" chủ trì, phối hợp với Bộ, cơ quan ngang
+13|274.7|Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp tỉnh tổ chức triển khai việc
+13|291.6|chuẩn hóa địa danh, thông nhất và ban hành danh mục địa danh đã được chuẩn
+13|308.9|hóa; xây dựng, cập nhật, công bố cơ sở dữ liệu địa danh đã được chuẩn hóa.
+13|331.2|2. Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh đề xuất yêu cầu chuẩn
+13|343.4|hóa đụn danh, cung, cấp thông tin vê địa danh thuộc phạm vi quản lý cho Bộ Nông
+13|367.6|nghiệp và Môi trường”.
+13|388.4|3, Đối với địa danh đã được chuẩn hóa, tô chức, cá nhân phải sử dụng và thể
+13|407.9|hiện chính xác, thông nhât trong hoạt động đo đạc và bản đô, bảo đảm phù hợp
+13|425.9|với từng giai đoạn lịch sử.
+13|471.6|Chương IH
+13|491.0|HOẠT ĐỘNG ĐO ĐẠC VÀ BẢN ĐÒ CHUYÊN NGÀNH
+13|514.1|Điều 22. Nội dung hoạt động đo đạc và bán đồ chuyên ngành
+13|537.1|1. Thiết lập hệ thông số liệu các mạng lưới đo đạc cơ sở chuyên ngành.
+13|559.8|2. Đo đạc và bản đồ quốc phòng.
+13|582.8|3. Đo đạc, thành lập bản đồ địa chính.
+13|605.9|4. Thành lập bản đồ hành chính.
+13|628.6|5. Ðo đạc, thành lập hải đồ.
+13|667.4|?! Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+13|681.1|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QHI15 sửa đôi.
+13|694.4|bồ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kế từ
+13|711.4|ngày bộ tháng 01 năm 2026.
+13|722.5|?? Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+13|735.8|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đổi.
+13|749.9|bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kê từ
+13|766.8|ngày 01 tháng 01 năm 2026.
+14|61.6|6. Đo đạc, thành lập bản đồ hàng không dân dụng.
+14|84.6|7. Đo đạc, thành lập bản đồ công trình ngầm.
+14|106.6|§. Đo đạc, thành lập bản đồ phục vụ phòng, chống thiên tai, cứu hộ, cứu nạn,
+14|123.8|khắc phục sự cố môi trường, ứng phó với biến đồi khí hậu.
+14|146.5|9. Thành lập tập bản đồ; đo đạc, thành lập bản đồ chuyên ngành không thuộc
+14|163.4|quy định tại các khoản 2, 3, 4, 5, 6. 7 và 8 Điều này.
+14|186.1|10. Xây dựng, vận hành công trình hạ tầng đo đạc chuyên ngành.
+14|208.4|Điều 23. Hệ thống số liệu các mạng lưới đo đạc cơ sở chuyên ngành
+14|231.1|1. Hệ thống số liệu các mạng lưới đo đạc cơ sở chuyên ngành được thiết lập
+14|250.9|theo yêu câu của hoạt động đo đạc và bản đô chuyên ngành.
+14|271.8|2. Hệ thống số liệu các mạng lưới đo đạc cơ sở chuyên ngành phải được thiết
+14|288.7|lập trong hệ tọa độ quốc gia, hệ độ cao quốc gia, hệ trọng lực quôc gia, trên cơ sở
+14|305.3|các mạng lưới đo đạc quốc gia và theo quy chuân kỹ thuật do Bộ, cơ quan ngang
+14|325.1|Bộ ban hành.
+14|344.9|Điều 24. Đo đạc và bản đồ quốc phòng
+14|367.6|1. Nội dung đo đạc và bản đồ quốc phòng bao gồm:
+14|391.3|a) Xây dựng, quản lý, khai thác hệ tọa độ quân sự; hệ thống điểm tọa độ,
+14|407.9|điểm độ cao quân sự; hệ thông định vị dẫn đường, hệ thống dữ liệu ảnh hàng
+14|424.8|không, hệ thống dữ liệu ảnh viên thám dùng cho quân sự;
+14|447.5|b) Xây dựng các loại bản đồ chuyên ngành dùng cho quân sự; cơ sở dữ liệu
+14|467.3|địa lý phục vụ mục đích quân sự, quôc phòng;
+14|487.8|c) Đo đạc, khảo sát, nghiên cứu biển phục vụ mục đích quốc phòng;
+14|510.5|d) Các hoạt động đo đạc và bản đồ khác bảo đảm cho nhiệm vụ quân sự,
+14|527.4|quốc phòng theo phân công của Chính phủ.
+14|550.1|2. Bộ Quốc phòng chịu trách nhiệm tổ chức triển khai hoạt động đo đạc và
+14|567.0|bản đồ quốc phòng.
+14|589.7|Điều 25. Đo đạc, thành lập bản đồ địa chính
+14|612.4|1.23 Bản đồ địa chính là bản đỏ thể hiện các thửa đất và đối tượng địa lý liên
+14|632.2|quan, thành lập theo đơn vị hành chính câp xã được cơ quan nhà nước có thâm
+14|649.1|quyên xác nhận.
+14|668.9|2. Nội dung đo đạc, thành lập bản đồ địa chính bao gồm:
+14|691.6|a) Đo đạc, xác định ranh giới thửa đất và đối tượng địa lý liên quan;
+14|742.7|?3 Khoản này được sửa đổi, bỗ sung theo quy định tại khoản ] Điều 6 của Luật số
+14|756.4|146/2025/QH15 sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi
+14|770.4|trường, có hiệu lực kế từ ngày 01 tháng 01 năm 2026.
+15|33.8|L5
+15|52.9|b) Thu thập thông tin, dữ liệu về thửa đất và đối tượng địa lý liên quan;
+15|76.0|c) Thành lập bản đồ địa chính;
+15|99.0|d) Chỉnh lý biến động bản đồ địa chính;
+15|123.8|đ) Xây dựng, cập nhật cơ sở dữ liệu địa chính.
+15|144.4|3. Việc đo đạc, thành lập bản đỗ địa chính, xây dựng, cập nhật cơ sở dữ liệu
+15|164.2|địa chính được thực hiện theo quy định của pháp luật vê đât đai.
+15|184.3|Điều 26. Thành lập bản đồ hành chính
+15|207.0|1. Bản đồ hành chính bao gồm:
+15|230.0|a) Bản đồ hành chính Việt Nam;
+15|252.7|b) Bản đồ hành chính cấp tỉnh;
+15|276.1|e) Bản đồ hành chính cấp xã”!.
+15|298.8|2. Bộ Nông nghiệp và Môi trường” ban hành quy chuẩn kỹ thuật quốc gia về
+15|306.4|THônh' lập bản đồ hành chính; tô chức thành lập, cập nhật bản đồ hành chính Việt
+15|331.9|Nam khi có sự thay đổi liên quan đến đơn vị hành chính.
+15|354.6|3. -Ủy ban nhân dân cấp tỉnh tô chức thành lập, cập nhật bản đồ hành chính cấp
+15|371.9|tỉnh, cấp xã thuộc phạm vi quản lý khi có sự thay đổi liên quan đến đơn VỊ hành
+15|388.8|chính; gửi Bộ Nông nghiệp và Môi trường? một bộ bản sao dữ liệu dạng số và một
+15|407.2|bộ bản đồ hành chính câp tỉnh, cập xã” in trên giây trong thời hạn 15 ngày kê từ
+15|425.9|ngày phát hành.
+15|446.0|4. Việc thành lập bản đồ hành chính phải thực hiện theo quy chuẩn kỹ thuật
+15|465.5|quôc g1a.
+15|485.6|Điều 27. Đo đạc, thành lập hái đồ
+15|508.7|1. Hải đồ được thành lập cho vùng nước cảng biển và luồng, tuyến hàng hải,
+15|528.1|vùng biên.
+15|548.3|2. Nội dung đo đạc, thành lập hải đồ bao gồm:
+15|584.6|? Cụm từ “cấp huyện” được thay thế bằng cụm từ “cấp xã” theo quy định tại điểm d
+15|598.3|khoản 6 Điều 6 của Luật số 146/2025/QHI15 sửa đổi, bổ sung một số điều của 15 luật trong lĩnh
+15|612.4|vực nông nghiệp và môi trường. có hiệu lực kề từ ngày 01 tháng 01 năm 2026.
+15|626.0|3 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+15|639.4|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QHI5 sửa đồi,
+15|653.0|bô sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kể từ
+15|668.9|ngày 01 tháng 01 năm 2026.
+15|680.4|?° Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+15|694.1|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QHI15 sửa đồi.
+15|707.4|bồ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kế từ
+15|724.0|ngày 01 tháng 01 năm 2026.
+15|735.5|?7 Cụm từ “cấp huyện” dược thay thế bằng. cụm từ “cấp xã” theo quy định tại điểm d
+15|749.2|khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đôi, bồ sung một số điều của 15 luật trong lĩnh
+15|763.6|vực nông nghiệp và môi trường. có hiệu lực kề từ ngày 01 tháng 01 năm 2026.
+16|61.9|a) Đo đạc, cập nhật tọa độ. độ sâu đáy biển, các đối tượng địa lý trên mặt
+16|80.3|biên, trong lòng biên, đáy biên;
+16|100.1|b) Thu thập, cập nhật thông tin, dữ liệu về các đối tượng địa lý trên mặt biền,
+16|116.3|trong lòng biển, đáy biển;
+16|139.0|c) Thành lập, cập nhật hải đồ:
+16|160.9|d) Xây dựng, cập nhật cơ sở dữ liệu hải đồ.
+16|183.6|3. Việc đo đạc, thành lập hải đồ được thực hiện theo tiêu chuẩn, quy chuẩn kỹ
+16|203.4|thuật quôc gia và phù hợp tiêu chuân quôc tê.
+16|223.2|4. Bộ Quốc phòng tổ chức thực hiện đo đạc, thành lập hải đồ vùng biển Việt
+16|241.9|Nam và liên kê.
+16|262.1|°.BộXây dựng” tô chức thực hiện đo đạc, thành lập hải đồ vùng nước cảng
+16|281.5|biên và luông, tuyên hàng hải.
+16|301.7|6. Bộ, cơ quan ngang Bộ có liên quan tham gia đo đạc, thành lập hải đồ theo
+16|321.1|sự phân công của Chính phủ.
+16|340.9|Điều 28. Đo đạc, thành lập bản đồ hàng không dân dụng
+16|362.2|1. Bản đồ hàng không dân dụng được thành lập cho khu vực bay, vùng trời
+16|382.0|sân bay, đường hàng không.
+16|402.1|2. Nội dung đo đạc, thành lập bản đồ hàng không dân dụng bao gồm:
+16|425.2|a) Ðo đạc, cập nhật tọa độ. độ cao các đối tượng địa lý trên mặt đất, trên không:
+16|447.5|b) Thu thập, cập nhật thông tin, dữ liệu về các đối tượng địa lý trên mặt đất,
+16|467.3|trên không;
+16|487.4|c) Thành lập, cập nhật bản đồ hàng không dân dụng:
+16|509.8|d) Xây dựng, cập nhật cơ sở dữ liệu bản đồ hàng không dân dụng.
+16|532.1|3. Việc đo đạc, thành lập bản đồ hàng không dân dụng được thực hiện theo
+16|551.5|tiêu chuân, quy chuân kỹ thuật quôc gia và phù hợp tiêu chuân quôc tê.
+16|571.3|4. Bộ Xây dựng”? chủ trì, phối. hợp với Bộ Quốc phòng và các Bộ có liên
+16|587.5|quan xây dựng và ban hành quy chuẩn kỹ thuật quốc gia về đo đạc, thành lập bản
+16|604.1|đồ hàng không dân dụng; tổ chức thực hiện đo đạc, thành lập bản đồ hàng không
+16|623.5|dân dụng.
+16|643.3|Điều 29. Đo đạc, thành lập bản đồ công trình ngầm
+16|665.3|1. Nội dung đo đạc, thành lập bản đồ công trình ngầm bao gồm:
+16|701.6|?8 Cụm từ “Bộ Giao thông vận tải” được thay thế bằng cụm từ “Bộ Xây dựng” theo quy
+16|715.0|định tại điểm b khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đổi. bố sung một số điều của
+16|729.0|15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kề từ ngày 01 tháng 01 năm 2026.
+16|742.7|?? Cụm từ “Bộ Giao thông vận tải” được thay thế bằng cụm từ “Bộ Xây dựng” theo quy
+16|756.0|định tại điểm b khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đồi, bồ sung một số điều của
+16|770.4|15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kê từ ngày 01 tháng 01 năm 2026.
+17|33.5|JÑƒ/
+17|52.6|a) Đo đạc, thành lập, cập nhật bản đồ hiện trạng công trình ngầm;
+17|75.2|b) Đo đạc, thành lập bản đồ phục vụ quy hoạch không gian ngầm;
+17|97.9|c) Xây dựng, cập nhật cơ sở dữ liệu bản đồ công trình ngầm.
+17|119.9|2. Việc đo đạc, thành lập bản đồ công trình ngầm phải tuân thủ quy chuẩn
+17|138.6|kỹ thuật quốc gia.
+17|160.9|3. Bộ Xây dựng chủ trì, phối hợp với các Bộ có liên quan xây dựng và ban
+17|180.4|hành quy chuân kỹ thuật quôc gia về đo đạc, thành lập bản đô công trình ngâm.
+17|200.5|4. Chủ đầu tư khi triển khai xây dựng công trình ngầm phải tiến hành đồng
+17|217.1|thời đo đạc, thành lập bản đồ của công trình ngâm và nộp một bộ bản đồ số hiện
+17|235.1|trạng công trình ngâm cho Ủy ban nhân dân cấp tỉnh theo thời hạn như sau:
+17|257.0|a) Trong thời hạn 90 ngày kề từ ngày hoàn thành xây dựng công trình ngầm;
+17|280.8|b) Định kỳ hằng năm đối với công trình ngầm phục vụ khai thác khoáng sản
+17|298.1|trong nhiều năm.
+17|320.0|5. Ủy ban nhân dân cấp tỉnh có trách nhiệm tô chức thực hiện hoạt động đo
+17|339.5|đạc, thành lập bản đô công trình ngâm phục vụ công tác quản lý.
+17|359.6|Điều 30. Đo đạc, thành lập bản đồ phục vụ phòng, chống thiên tai, cứu
+17|377.3|hộ, cứu nạn, khắc phục sự cố môi trường, ứng phó với biến đổi khí hậu
+17|399.2|1. Ðo đạc, thành lập bản đồ phục vụ phòng, chống thiên tai, cứu hộ, cứu nạn,
+17|419.0|khắc phục sự cô môi trường, ứng phó với biên đôi khí hậu phải thực hiện kịp thời
+17|437.0|khi có yêu câu của cơ quan nhà nước có thâm quyền.
+17|456.5|2. Đo đạc, thành lập bản đồ phục vụ công tác dự báo, cảnh báo, phòng, chống
+17|475.9|thiên tai, ứng phó với biên đôi khí hậu được thực hiện theo chương trình, kê hoạch
+17|493.2|của Chính phủ, Bộ, cơ quan ngang Bộ và Ủy ban nhân dân câp tỉnh.
+17|512.6|3. Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp
+17|529.9|tỉnh có trách nhiệm cung cấp kịp thời thông tin, dữ liệu, sản phẩm đo đạc và bản
+17|546.8|đồ khi cơ quan nhà nước có thẩm quyền yêu cầu để thành lập bản đồ phục vụ
+17|564.1|phòng, chống thiên tai, cứu hộ, cứu nạn, khắc phục sự cố môi trường, ứng phó với
+17|581.0|biến đổi khí hậu.
+17|603.7|4. Tổ chức, cá nhân cung cấp kịp thời thông tin, dữ liệu, sản phẩm đo đạc và
+17|620.6|bản đồ đề phục vụ cứu hộ, cứu nạn, khắc phục hậu quả thiên tai, Sự cô môi trường,
+17|635.8|ứng phó với biến đổi khí hậu khi cơ quan nhà nước có thầm quyên yêu cầu.
+17|659.9|Điều 31. Thành lập tập bản đồ; đo đạc, thành lập các loại bản đồ chuyên
+17|680.0|ngành khác
+17|699.8|1. Tập bản đồ là tập hợp các bản đồ, biểu đồ, hình ảnh được thành lập theo
+17|718.9|nguyên tặc, bô cục thông nhât thê hiện điều kiện tự nhiên, kinh tê - xã hội của địa
+17|735.8|phương, khu vực, quôc gia và ngành theo từng giai đoạn phát triên.
+18|61.2|2. Bộ Nông nghiệp và Môi trường?? tổ chức triển khai thành lập tập bản đề
+18|80.3|quôc gia.
+18|100.1|3. Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh tổ chức triển khai thành
+18|119.5|lập tập bản đô của địa phương, khu vực và ngành; đo đạc, thành lập các loại bản
+18|136.4|đô chuyên ngành khác phục vụ quản lý nhà nước.
+18|155.9|4. Đo đạc, thành lập bản đồ chuyên ngành quy định tại khoản 9 Điều 22 của
+18|173.5|Luật này được thực hiện theo yêu cầu, nội dung, tiêu chuẩn, quy chuẩn kỹ thuật
+18|192.6|của từng chuyên ngành và quy định khác của pháp luật có liên quan.
+18|212.8|5. Tổ chức, cá nhân được thành lập tập bản đồ của địa phương, khu vực, quốc
+18|232.6|gia và ngành; đo đạc, thành lập các loại bản đô chuyên ngành quy định tại khoản
+18|247.3|9 Điều 22 của Luật này.
+18|295.9|Chương IV
+18|315.7|CHÁT LƯỢNG SẢN PHÁM ĐO ĐẠC VÀ BẢN ĐÒ
+18|337.0|Điều 32. Tiêu chuẩn, quy chuẩn kỹ thuật về đo đạc và bản đề
+18|361.1|Việc xây dựng, công 3 bó, ban hành và áp dụng tiêu chuẩn quốc gia, quy chuẩn
+18|378.0|kỹ thuật quốc gia, quy chuẩn kỹ thuật địa phương về đo đạc và bản đồ được thực
+18|394.9|hiện theo quy định của pháp luật về tiêu chuẩn và quy chuẩn kỹ thuật, bảo đảm đồng
+18|411.8|bộ, thông nhất, phù hợp với xu hướng phát triền công nghệ.
+18|435.2|Điều 33. Kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo sử dụng
+18|454.3|trong hoạt động đo đạc và bản đồ
+18|475.2|1. Phương tiện đo được sử dụng trong hoạt động do đạc và bản đồ phải được
+18|492.1|kiêm định, hiệu chuẩn, thử nghiệm theo quy định của pháp luật vẻ đo lường; tiêu
+18|507.6|chuẩn, quy. chuẩn kỹ thuật quốc gia về đo đạc và bản đồ; tài liệu chính thức của
+18|525.6|nhà sản xuất phương tiện đo.
+18|548.6|2. Tổ chức, cá nhân thực hiện kiểm định, hiệu chuẩn, thử nghiệm phương
+18|565.2|tiện đo được sử dụng trong hoạt động đo đạc và bản đồ phải có đủ điều kiện, năng
+18|582.1|lực theo quy định của pháp luật về đo lường.
+18|607.7|3. Bộ trưởng Bộ Khoa học và Công nghệ ban hành Danh mục phương tiện
+18|621.4|đo được sử dụng trong hoạt động đo đạc và bản đồ phải được kiểm định theo để
+18|638.6|xuất của Bộ Nông nghiệp và Môi trường?!
+18|673.6|30 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+18|686.9|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đồi,
+18|700.6|bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kê từ
+18|717.1|ngày 01 tháng 01 năm 2026.
+18|727.9|3! Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+18|742.0|và Môi trường” theo quy định tại điểm a khoán 6 Điều 6 của Luật số 146/2025/QH15 sửa đôi,
+18|755.6|bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường. có hiệu lực kể từ
+18|771.8|ngày 01 tháng 01 năm 2026.
+19|53.3|Điều 34. Quản lý chất lượng sản phẩm đo đạc và bản đồ
+19|75.6|1. Việc quản lý chất lượng sản phẩm đo đạc và bản đồ được thực hiện theo
+19|95.8|quy định của Luật này và pháp luật vê chât lượng sản phâm, hàng hóa.
+19|114.1|2. Việc kiểm tra chất lượng sản phâm đo đạc và bản đồ trong sản xuất được
+19|135.4|thực hiện theo tiêu chuân, quy chuân kỹ thuật vê đo đạc và bản đô và thiệt kê kỹ
+19|152.6|thuật được phê duyệt.
+19|172.1|3. Sản phẩm đo đạc và bản đồ sản xuất trong nước, nhập khẩu lưu thông trên
+19|189.0|thị trường phải bảo đảm chất lượng phù hợp với tiêu chuẩn công bố áp dụng, quy
+19|206.6|chuẩn kỹ thuật và quy định của pháp luật.
+19|229.3|4. Trách nhiệm của tổ chức, cá nhân về chất lượng sản phâm đo đạc và bản
+19|249.8|đô được quy định như sau:
+19|269.6|a) Tổ chức, cá nhân chịu trách nhiệm về chất lượng sản phẩm đo đạc và bản
+19|289.1|đô do mình tạo ra;
+19|308.5|b) Tổ chức, cá nhân chịu trách nhiệm về kết quả giám sát, kiểm tra chắt
+19|328.3|lượng, nghiệm thu sản phâm đo đạc và bản đô;
+19|348.5|c) Chủ đầu tư dự án, đề án đo đạc và bản đồ chịu trách nhiệm về chất lượng
+19|369.0|sản phâm do mình quản lý.
+19|391.7|Š. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc
+19|407.9|Chính phủ ban hành quy định, tiêu chí vê chât lượng sản phâm do đạc và bản đô
+19|425.5|thuộc phạm vi quản lý.
+19|445.7|6. Bộ trưởng Bộ Nông nghiệp và Môi trường”? quy định về kiểm tra, thâm
+19|462.6|định, nghiệm thu chât lượng sản phâm đo đạc và bản đồ.
+19|511.2|Chương V
+19|530.6|CÔNG TRÌNH HẠ TÀNG ĐO ĐẠC
+19|553.7|Điều 35. Các loại công trình hạ tầng đo đạc
+19|576.0|1. Công trình hạ tầng đo đạc bao gồm công trình hạ tầng đo đạc cơ bản và
+19|596.2|công trình hạ tâng đo đạc chuyên ngành.
+19|616.3|2. Công trình hạ tầng đo đạc cơ bản bao gồm:
+19|639.0|a) Điểm gốc đo đạc quốc gia;
+19|661.7|b) Mốc đo đạc quốc gia;
+19|684.7|c) Trạm định vị vệ tỉnh quốc gia;
+19|722.2|3 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ *Bộ Nông nghiệp
+19|736.2|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QHI15 sửa đôi,
+19|749.5|bồ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kê từ
+19|766.8|ngày 01 tháng 01 năm 2026.
+20|60.5|d) Trạm thu đữ liệu viễn thám quốc gia.
+20|82.8|3. Công trình hạ tầng đo đạc chuyên ngành bao gồm:
+20|105.5|a) Mốc đo đạc cơ sở chuyên ngành;
+20|131.0|b) Trạm định vị vệ tinh chuyên ngành;
+20|151.6|c) Trạm thu dữ liệu viễn thám chuyên ngành.
+20|173.9|Điều 36. Xây dựng, vận hành, bảo trì công trình hạ tầng đo đạc
+20|196.6|1. Việc xây dựng công trình hạ tầng đo đạc bằng ngân sách nhà nước phải
+20|213.1|thực hiện theo kế hoạch, nhiệm vụ được cơ quan nhà nước có thâm quyền phê
+20|232.9|duyệt và quy định của pháp luật.
+20|253.1|2. Nhà nước giao đất, cho thuê đất để tổ chức, cá nhân xây dựng công trình
+20|272.9|hạ tâng đo đạc theo quy định của pháp luật về đât đai.
+20|294.5|3.33 Bộ Nông nghiệp và Môi trường phê duyệt, xây dựng, vận hành, bảo trì
+20|313.2|công trình quy định tại khoản 2 Điêu 35 của Luật này.
+20|333.0|4.3 Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp
+20|349.9|tỉnh phê duyệt dự án, nhiệm vụ xây dựng, vận hành công trình quy định tại điểm
+20|364.7|a và điểm b khoản 3 Điều 35 của Luật này sau khi thống nhất với Bộ Nông nghiệp
+20|383.8|và Môi trường; tổ chức xây dựng, vận hành, bảo trì công trình thuộc thầm quyên
+20|403.6|phê duyệt.
+20|424.1|5.3 Bộ, cơ quan ngang Bộ. cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp
+20|440.3|tỉnh phê duyệt dự án, nhiệm vụ xây dựng, vận hành công trình quy định tại điểm
+20|457.6|c khoản 3 Điều 35 của Luật này sau khi có ý kiến của các bộ có liên quan; tổ chức
+20|474.8|xây dựng, vận hành, bảo trì công trình thuộc thâm quyền phê duyệt.
+20|497.5|6. Tổ chức, cá nhân được tham gia đầu tư, xây dựng, quản lý, vận hành, khai
+20|514.1|thác, bảo trì công trình hạ tầng đo đạc theo quy định của Luật này và quy định
+20|533.9|khác của pháp luật có liên quan.
+20|554.0|7. Sau khi hoàn thành xây dựng mốc đo đạc, chủ đầu tư phải làm biên bản
+20|570.6|bàn giao hiện trạng mốc đo đạc kèm theo sơ đồ vị trí tại thực địa cho Ủy ban nhân
+20|587.5|dân câp xã với sự có mặt của người sử dụng đất; bàn giao danh sách kèm theo hồ
+20|604.4|sơ vị trí mốc đo đạc cho Ủy ban nhân dân cấp tỉnh.
+20|627.1|§. Chính phủ quy định chỉ tiết Điều này.
+20|659.5|33 Khoản này được sửa đổi, bố sung theo quy định tại khoản 2 Điều 6 của Luật số
+20|673.2|146/2025/QHI15 sửa đồi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi
+20|686.9|HaSN, có hiệu lực kê từ ngày 01 tháng 01 năm 2026.
+20|700.2|Khoản này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 6 của Luật số
+20|713.5|146/2025/QH15 sửa đổi. bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi
+20|727.2|trường, có hiệu lực kê từ ngày 01 tháng 0I năm 2026.
+20|741.2|3 Khoản này được sửa đôi, bổ sung theo quy định tại khoản 2 Điều 6 của Luật số
+20|754.9|146/2025/QH15 sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi
+20|769.0|trường, có hiệu lực kê từ ngày 01 tháng 01 năm 2026.
+21|53.3|Điều 37. Sử dụng mốc đo đạc
+21|75.6|1. Trước khi sử dụng mốc đo đạc, tổ chức, cá nhân phải báo cáo Ủy ban nhân
+21|95.4|dân câp xã nơi có môc đo đạc; trong quá trình sử dụng môc đo đạc, phải giữ gìn,
+21|110.2|bảo vệ, không làm hư hỏng mốc đo đạc.
+21|132.1|2. Người sử dụng đất, chủ sở hữu tài sản nơi có mốc đo đạc không được cản
+21|151.2|trở tô chức, cá nhân sử dụng môc đo đạc khi thực hiện hoạt động đo đạc hợp pháp.
+21|172.4|Điều 38. Bảo vệ công trình hạ tầng đo đạc
+21|195.5|1. Tổ chức, cá nhân có trách nhiệm giữ gìn, bảo vệ công trình hạ tầng đo đạc,
+21|215.3|thông báo kịp thời với chính quyên địa phương hoặc cơ quan, tô chức, cá nhân có
+21|231.5|thâm quyên khi phát hiện công trình hạ tâng đo đạc bị hư hỏng, phá hoại hoặc có
+21|249.1|nguy cơ bị hư hỏng, phá hoại.
+21|268.6|2. Công trình hạ tầng đo đạc được xác lập hành lang bảo vệ, quyên sử dụng
+21|285.5|đất trong hành lang bảo vệ công trình thực hiện theo quy định của pháp luật về
+21|303.1|đất đai.
+21|325.1|Trong phạm vi hành lang bảo vệ công trình hạ tầng đo đạc, khi xây dựng
+21|341.6|mới, sửa chữa, cải tạo công trình kiến trúc làm ảnh hưởng đến công trình hạ tầng
+21|358.9|đo đạc, chủ sở hữu công trình kiến trúc, người sử dụng đất phải báo cáo với cơ
+21|376.6|quan nhà nước có thâm quyền.
+21|398.9|3. Việc di dời hoặc phá đỡ công trình hạ tầng đo đạc do yêu cầu phát triển
+21|419.0|kinh tê - xã hội, quôc phòng, an ninh phải được sự châp thuận của cơ quan quản
+21|436.0|lý công trình hạ tâng đo đạc và tô chức, cá nhân yêu câu di dời hoặc phá dỡ phải
+21|453.2|bôi thường thiệt hại theo quy định của pháp luật.
+21|473.4|4. Trách nhiệm bảo vệ công trình hạ tầng đo đạc được quy định như sau:
+21|494.3|a) Bộ Nông nghiệp và Môi tr ường 9 tổ chức bảo vệ công trình hạ tầng đo đạc
+21|513.0|quy định tại các điểm a, e và d khoản 2 Điều 35 của Luật này;
+21|535.7|b) Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ tô chức bảo vệ công trình
+21|555.1|hạ tâng đo đạc chuyên ngành thuộc phạm vi quản lý;
+21|575.3|c) Ủy ban nhân dân cấp tỉnh tô chức bảo vệ công trình hạ tầng đo đạc thuộc
+21|595.1|phạm vi quản lý và công trình hạ tâng đo đạc quy định tại điêm b khoản 2 Điêu
+21|609.5|35 của Luật này; phối hợp bảo vệ công trình hạ tầng đo đạc khác trên địa bàn;
+21|632.2|d) Tổ chức, cá nhân tô chức bảo vệ công trình hạ tầng đo đạc do mình quản lý.
+21|654.8|5. Chính phủ quy định chỉ tiết Điều này.
+21|722.2|3 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+21|735.5|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đồi.
+21|749.5|bồ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kế từ
+21|766.4|ngày 01 tháng 01 năm 2026.
+22|63.0|Chương VI
+22|79.9|THÔNG TIN, DỮ LIỆU, SÁN PHẨM ĐO ĐẠC VÀ BẢN ĐÒ;
+22|99.0|HẠ TÀNG DỮ LIỆU KHÔNG GIAN ĐỊA LÝ QUỐC GIA
+22|122.4|Mục I
+22|138.6|THÔNG TIN, DỮ LIỆU, SẢN PHẨM ĐO ĐẠC VÀ BẢN ĐỎ
+22|160.6|Điều 39. Hệ thống thông tin, dữ liệu, sản phẩm đo đạc và bản đồ
+22|183.6|1. Hệ thống thông tin, dữ liệu, sản phẩm đo đạc và bản đồ bao gồm:
+22|207.0|a) Thông tin, dữ liệu, sản phẩm của hoạt động đo đạc và bản đồ cơ bản;
+22|230.0|b) Thông tin, dữ liệu, sản phẩm của hoạt động đo đạc và bản đồ chuyên ngành;
+22|253.4|€) Kết quả nghiên cứu khoa học và phát triển công nghệ về đo đạc và bản đỗ;
+22|275.8|d) Văn bản quy phạm pháp luật về đo đạc và bản đồ;
+22|298.8|đ) Tiêu chuẩn, quy chuẩn kỳ thuật về đo đạc và bản đô.
+22|321.8|2. Thông tin, dữ liệu, sản phẩm của hoạt động đo đạc và bản đỗ cơ bản bao gồm:
+22|344.5|a) Thông tin, dữ liệu về hệ thống các điềm gốc đo đạc quốc gia, các mạng
+22|363.6|lưới đo đạc quôc gia;
+22|383.8|b) Hệ thống dữ liệu ảnh hàng không và hệ thống dữ liệu ảnh viễn thám;
+22|406.8|c) Dữ liệu nền địa lý quốc gia; dữ liệu, sản phẩm bản đồ địa hình quốc gia;
+22|430.2|đ) Dữ liệu, sản phẩm đo đạc và bản đồ về biên giới quốc gia;
+22|452.9|đ) Dữ liệu. sản phâm đo đạc và bản đô về địa giới hành chính;
+22|479.2|e) Dữ liệu, danh mục địa danh.
+22|499.3|3. Thông tin, dữ liệu, sản phẩm của hoạt động đo đạc và bản đồ chuyên ngành
+22|519.1|bao gôm:
+22|538.9|a) Thông tn, dữ liệu, sản phẩm về mạng lưới đo đạc cơ sở chuyên ngành;
+22|561.6|b) Thông tin, dữ liệu, sản phâm đo đạc và bản đồ quốc phòng;
+22|583.9|c) Thông tin, dữ liệu, sản phẩm đo đạc, thành lập bản đồ địa chính;
+22|605.5|d) Thông tin, dữ liệu, sản phẩm, thành lập bản đồ hành chính;
+22|630.0|đ) Thông tin, dữ liệu, sản phâm đo đạc, thành lập hải đồ;
+22|652.7|e) Thông tin, dữ liệu, sản phẩm đo đạc, thành lập bản đồ hàng không dân dụng:
+22|675.4|ø) Thông tin, đữ liệu, sản phâm đo đạc, thành lập bản đồ công trình ngầm;
+22|697.7|h) Thông tin, dữ liệu, sản phâm đo đạc và bản đồ phục vụ phòng, chống thiên
+22|717.5|tai, cứu hộ, cứu nạn, khăc phục sự cô môi trường. ứng phó với biên đôi khí hậu;
+22|736.6|1) Thông tin, dữ liệu, sản phâm tập bản đồ: thông tin, dữ liệu, sản phẩm đo
+22|757.4|đạc và bản đô chuyên ngành khác.
+23|53.3|Điều 40. Cơ sở dữ liệu đo đạc và bản đồ
+23|75.6|1. Cơ sở dữ liệu đo đạc và bản đồ quốc gia bao gồm cơ sở dữ liệu đo đạc và
+23|94.7|bản đô cơ bản và cơ sở dữ liệu đo đạc và bản đô chuyên ngành, được xây dựng,
+23|109.1|cập nhật thống nhất trong cả nước và kết nối với Cổng thông tin không gian địa
+23|128.2|lý Việt Nam.
+23|148.0|2. Cơ sở dữ liệu đo đạc và bản đỗ cơ bản được xây dựng từ thông tin, dữ liệu,
+23|167.4|sản phâm quy định tại khoản 2 Điêu 39 của Luật này.
+23|186.1|3. Cơ sở dữ liệu đo đạc và bản đồ chuyên ngành được xây dựng từ thông tin,
+23|203.0|dữ liệu, sản phẩm quy định tại khoản 3 Điều 39 của Luật này.
+23|225.7|4. Bộ Nông nghiệp và Môi trường ”” chủ trì xây dựng, vận hành, cập nhật cơ
+23|244.8|sở đữ liệu đo đạc và bản đô quốc gia và thực hiện nhiệm vụ sau đây:
+23|264.6|a) Xây dựng, vận hành, cập nhật cơ sở dữ liệu đo đạc và bản đồ cơ bản, cơ
+23|284.8|sở đữ liệu đo đạc và bản đô chuyên ngành thuộc phạm vi quản lý;
+23|303.8|b) Tích hợp cơ sở dữ liệu đo đạc và bản đồ chuyên ngành của Bộ, cơ quan
+23|322.6|ngang Bộ, cơ quan thuộc Chính phủ, Uy ban nhân dân câp tỉnh.
+23|342.0|5. Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp
+23|359.3|tỉnh xây dựng, vận hành, cập nhật cơ sở dữ liệu đo đạc và bản đồ chuyên ngành
+23|375.5|thuộc phạm vi quản lý và cung cấp cho Bộ Nông nghiệp và Môi trường đề tích
+23|393.1|hợp vào cơ sở dữ liệu đo đạc và bản đồ quốc gia.
+23|415.1|Điều 41. Lưu trữ, bảo mật, cung cấp, trao đối, khai thác, sứ dụng thông
+23|432.0|tin, dữ liệu, sản phẩm đo đạc và bản đồ
+23|454.3|1. Việc lưu trữ thông tin, dữ liệu, sản phẩm đo đạc và bản đồ được thực hiện
+23|473.4|theo quy định của pháp luật vê lưu trừ. Bộ, cơ quan ngang Bộ, cơ quan thuộc
+23|489.6|Chính phủ, Ủy ban nhân dân cấp tỉnh tô chức việc lưu trữ thông tin, dữ liệu, sản
+23|506.5|phâm đo đạc và bản đô thuộc phạm vi quản lý.
+23|526.0|2. Thông tin, dữ liệu, sản phẩm đo đạc và bản đỗ thuộc danh mục bí mật nhà
+23|545.0|nước phải được bảo mật, bảo đám an ninh, an toàn theo quy định của pháp luật.
+23|564.5|3. Việc cung cấp thông tin, dữ liệu, sản phẩm đo đạc và bản đồ được thực
+23|584.3|hiện như sau:
+23|603.4|a) Bộ, cơ quan ngang Bộ. cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp
+23|622.8|tỉnh cung câp thông tin, dữ liệu, sản phâm đo đạc và bản đô là tài sản công thuộc
+23|639.4|phạm vi quản lý;
+23|667.8|3” Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+23|681.5|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật só 146/2025/QH15 sửa đồi.
+23|694.8|bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kế từ
+23|711.0|ngày 01 tháng 01 năm 2026.
+23|722.5|3 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thể bằng cụm từ “Bộ Nông nghiệp
+23|735.8|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QHI15 sửa đổi,
+23|749.9|bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kề từ
+23|767.2|ngày 01 tháng 01 năm 2026.
+24|59.8|b) Tổ chức, cá nhân cung cấp thông tin, dữ liệu, sản phâm đo đạc và bản đồ
+24|79.6|do tô chức, cá nhân tự bảo đảm kinh phí thực hiện;
+24|99.4|c) Cơ quan, tổ chức, cá nhân chịu trách nhiệm trước pháp luật về nguồn góc,
+24|116.6|độ chính xác của thông tin, dữ liệu, sản phâm do đạc và bản đỗ do mình cung cấp;
+24|139.7|d) Cơ quan, tổ chức, cá nhân phải xác nhận bản sao thông tin, dữ liệu, sản
+24|158.8|phâm đo đạc và bản đô dạng sô do mình cung cấp. Bản sao thông tin, dữ liệu, sản
+24|173.2|phâm đo đạc và bản đô dạng sô đã được xác nhận thì có giá trị như bản gốc;
+24|197.3|đ) Thông tin, dữ liệu, sản phâm đo đạc và bản đồ được cung cấp rộng rãi bao
+24|214.6|gồm danh mục thông tin, dữ liệu, sản phẩm đo đạc và bản đồ; ghi chú điêm về
+24|232.9|môc đo đạc; bộ bản đô chuân biên giới quốc gia; dữ liệu về địa giới hành chính,
+24|250.6|thủy văn, giao thông, dân cư, phủ thực vật, địa danh, bản đô hành chính và các
+24|267.5|thông tin, dữ liệu, sản phâm đo đạc và bản đô khác không thuộc danh mục bí mật
+24|284.8|nhà nước.
+24|306.4|4. Việc cung cấp, trao đôi thông tin, dữ liệu, sản phẩm đo đạc và bản đồ với
+24|325.8|tô chức quôc tê, tô chức, cá nhân nước ngoài được thực hiện như sau:
+24|346.0|a) Thông tin, dữ liệu, sản phẩm đo đạc và bản đỗ không thuộc danh mục
+24|365.0|bí mật nhà nước được cung câp, trao đôi với tô chức quốc tế, tô chức, cá nhân
+24|382.3|nước ngoài;
+24|403.2|b) Thông tin, dữ liệu, sản phẩm đo đạc và bản đồ thuộc danh mục bí mật nhà
+24|423.0|nước được cung câp, trao đôi với tô chức quốc tê, tô chức, cá nhân nước ngoài
+24|439.9|theo điêu ước quôc tê mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên
+24|457.2|hoặc khi được cơ quan nhà nước có thâm quyên cho phép.
+24|478.1|5. Việc khai thác, sử dụng thông tin, dữ liệu, sản phẩm đo đạc và bản đồ
+24|497.5|được thực hiện như sau:
+24|517.7|a) Tổ chức, cá nhân khai thác, sử dụng thông tin, dữ liệu, sản phẩm đo đạc
+24|535.0|và bản đồ phải tuân thủ quy định của pháp luật;
+24|558.0|b) Thông tin, dữ liệu, sản phẩm đo đạc và bản đồ sử dụng trong các chương
+24|574.9|trình, quy hoạch, kế hoạch, dự án phát triển kinh tế - xã hội phải có nguồn gốc
+24|595.1|rÕ ràng:
+24|614.5|c) Tổ chức, cá nhân khai thác, sử dụng thông tin, dữ liệu, sản phẩm đo đạc
+24|631.8|và bản đồ thuộc tài sản công thì phải trả chỉ phí theo quy định của pháp luật;
+24|648.7|trường hợp phục vụ cho mục đích quốc phòng, an ninh, phòng, chống thiên tai thì
+24|666.0|được miễn, giảm theo quy định của pháp luật.
+24|688.3|6. Khuyến khích tổ chức, cá nhân trong quá trình khai thác, sử dụng cung
+24|705.6|cấp lại thông tin, dữ liệu, sản phẩm đo đạc và bản đô mới được cập nhật cho cơ
+24|723.2|quan, tổ chức, cá nhân đã cung cấp.
+24|745.9|7. Chính phủ quy định chỉ tiết Điều nảy.
+25|52.2|Điều 42. Quyền sở hữu trí tuệ đối với thông tin, dữ liệu, sản phẩm đo
+25|71.3|đạc và bản đồ
+25|92.5|1. Thông tin, dữ liệu, sản phẩm đo đạc và bản đồ được thực hiện bằng ngân
+25|112.7|sách nhà nước thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu.
+25|131.8|2. Quyền tác giả đối với thông tin, dữ liệu, sản phẩm đo đạc và bản đồ được
+25|152.3|thực hiện theo quy định của pháp luật vê sở hữu trí tuệ.
+25|199.1|Mục 2
+25|218.2|HẠ TẢNG DỮ LIỆU KHÔNG GIAN ĐỊA LÝ QUỐC GIA
+25|241.6|Điều 43. Quy định chung về hạ tầng dữ liệu không gian địa lý quốc gia
+25|263.5|1. Hạ tầng dữ liệu không gian địa lý quốc gia là tập hợp chính sách, thê chế,
+25|283.3|tiêu chuân, công nghệ, dữ liệu và nguôn lực nhăm chia sẻ, sử dụng hiệu quả dữ
+25|301.3|liệu RDk gian địa lý trong cả nước.
+25|320.4|Hạ tầng dữ liệu không gian địa lý quốc gia phải bảo đảm dữ liệu không
+25|332.3|gian địa I ý được chuẩn hóa, tập hợp đây đủ từ Bộ, ngành, địa phương, tổ chức, cá
+25|355.0|nhân; được cập nhật thường xuyên để đáp ứng yêu cầu quản lý nhà nước, phát
+25|371.2|triển kinh tế - xã hội, bảo đảm quôc phòng, an ninh; phòng, chống thiên tai, cứu
+25|388.4|hộ, cứu nạn, khắc phục sự cố môi trường, ứng phó với biến đồi khí hậu; nâng cao
+25|404.3|dân trí; thuận lợi cho cung cấp các dịch vụ công; bảo đảm khả năng kết nội liên
+25|421.6|thông với hạ tầng dữ liệu không gian địa lý các nước trong khu vực và quốc tế.
+25|444.6|3. Việc cung cấp, trao đối, khai thác, sử dụng dữ liệu không gian địa lý không
+25|461.9|được xâm phạm lợi ích quốc gia, dân tộc, quyền và lợi ích hợp pháp của tô chức,
+25|483.1|cá nhân.
+25|501.8|Điều 44. Xây dựng hạ tầng dữ liệu không gian địa lý quốc gia
+25|524.5|1. Nội dung xây dựng hạ tầng dữ liệu không gian địa lý quốc gia bao gồm:
+25|547.2|a) Xây dựng chiến lược phát triển, kế hoạch triền khai thực hiện hạ tầng dữ
+25|567.7|liệu không gian địa lý quôc gia;
+25|587.5|b) Xây dựng cơ chế, chính sách, nguồn lực để tổ chức triển khai thực hiện
+25|604.4|chiên lược phát triển, kê hoạch triên khai thực hiện hạ tầng dữ liệu không gian địa
+25|625.0|lý quôc g1a;
+25|643.7|c) Lựa chọn và phát triển công nghệ, xây dựng tiêu chuẩn, quy chuẩn kỹ
+25|661.0|thuật về hạ tâng dữ liệu không gian địa lý quốc gia;
+25|686.5|d) Xây dựng, tích hợp dữ liệu không gian địa lý;
+25|706.7|đ) Xây dựng. vận hành Cổng thông tin không gian địa lý Việt Nam và các
+25|726.8|ứng dụng, dịch vụ dữ liệu không gian địa lý.
+26|60.5|2. Thủ tướng Chính phủ chỉ đạo, điều phôi việc xây dựng hạ tầng dữ liệu
+26|79.2|không gian địa lý quôc gia.
+26|101.2|3. Trách nhiệm của Bộ Nông nghiệp và Môi trường”? được quy định như sau:
+26|122.0|a) Chủ trì, phối hợp với Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ,
+26|141.8|Ủy ban nhân dân câp tỉnh xây dựng chiên lược phát triền, kê hoạch triên khai thực
+26|158.0|hiện hạ tâng dữ liệu không gian địa lý quôc gia trình Chính phủ phê duyệt;
+26|178.2|b) Chủ trì, phối hợp với Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ,
+26|194.8|Ủy ban nhân dân cấp tỉnh tích hợp dữ liệu không ø gian địa lý quốc gia; xây dựng,
+26|212.0|vận hành Công thông tin không gian địa lý Việt Nam.
+26|236.2|4. Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp
+26|253.1|tỉnh tô chức triên khai chiên lược phát triên, kê hoạch thực hiện hạ tầng dữ liệu
+26|272.2|không gian địa lý quôc gia theo thâm quyên.
+26|292.3|5. Tổ chức, cá nhân tham gia xây dựng, phát triển dữ liệu không gian địa lý
+26|311.4|theo quy định của pháp luật.
+26|331.6|6. Chính phủ quy định chỉ tiết Điều này.
+26|354.2|Điều 45. Dữ liệu không gian địa lý quốc gia
+26|377.3|1. Dữ liệu không gian địa lý quốc gia bao gồm dữ liệu khung và dữ liệu
+26|397.1|chuyền ngành.
+26|417.6|2. Dữ liệu khung là dữ liệu nền tảng đề xây dựng dữ liệu không gian địa lý
+26|434.5|quốc gia. Dữ liệu khung bao gồm:
+26|457.2|a) Dữ liệu về hệ thống các điểm gốc đo đạc quốc gia, các mạng lưới đo đạc
+26|477.4|quôc ø1a;
+26|497.5|b) Dữ liệu nền địa lý quốc gia, dữ liệu bản đồ địa hình quốc gia;
+26|520.9|e) Dữ liệu ảnh hàng không, dữ liệu ảnh viễn thám;
+26|542.9|d) Dữ liệu bản đồ chuẩn biên giới quốc gia;
+26|565.9|đ) Dữ liệu bản đồ địa giới hành chính;
+26|591.5|e) Dữ liệu địa danh;
+26|611.3|ø) Dữ liệu quy định tại khoản 3 Điều này do Chính phủ quy định.
+26|636.8|3. Dữ liệu chuyên ngành là dữ liệu được sử dụng chung. Dữ liệu chuyên
+26|653.8|ngành bao gồm các nhóm cơ bản sau đây:
+26|676.4|a) Dữ liệu địa chính;
+26|696.2|b) Dữ liệu bản đồ hiện trạng sử dụng đất;
+26|727.6|3 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+26|741.2|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QHI15 sửa đổi,
+26|754.9|bổ sung một sô điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kể từ
+26|771.8|ngày 01 tháng 01 năm 2026.
+27|34.6|7Í
+27|54.0|c) Dữ liệu bản đồ điều tra, đánh giá tài nguyên nước;
+27|75.2|d) Dữ liệu bản đồ địa chất, khoáng sản;
+27|100.1|đ) Dữ liệu bản đồ thổ nhưỡng:
+27|122.4|e) Dữ liệu bản đồ hiện trạng rừng;
+27|144.0|ø) Dữ liệu bản đồ hiện trạng công trình ngầm;
+27|169.6|h) Dữ liệu bản đồ hàng không dân dụng;
+27|190.8|¡) Dữ liệu hải đồ vùng nước cảng biển và luồng, tuyến hàng hải, vùng biên;
+27|214.2|k) Dữ liệu bản đồ về phòng, chống thiên tai, cứu hộ, cứu nạn, khắc phục sự
+27|234.7|cô mồi trường, ứng phó với biên đôi khí hậu;
+27|255.6|l) Dữ liệu bản đỗ giao thông;
+27|279.0|m) Dữ liệu bản đồ quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh, quy
+27|296.6|hoạch đơn vị hành chính - kinh tế đặc biệt, quy hoạch đô thị, quy hoạch nông thôn;
+27|318.2|n) Các nhóm dữ liệu bản đồ chuyên ngành khác do Chính phủ quy định bảo
+27|335.9|đảm sự đồng bộ của dữ liệu không gian địa lý quốc gia, đáp ứng yêu câu quản lý
+27|356.0|nhà nước theo từng giai đoạn.
+27|375.8|4. Dữ liệu khung và dữ liệu chuyên ngành được mô tả bằng siêu dữ liệu. Siêu
+27|396.0|dữ liệu bao gôm các nhóm thông tin sau đây:
+27|416.2|a) Phạm vị, thời gian, tô chức, cá nhân xây dựng, cập nhật, lưu trữ dữ liệu;
+27|437.8|b) Sự phù hợp với tiêu chuẩn, quy chuẩn kỹ thuật tương ứng;
+27|463.0|e) Chất lượng và giá trị pháp lý của dữ liệu;
+27|485.3|d) Phương thức truy cập, trao đồi, sử dụng dữ liệu và dịch vụ về dữ liệu
+27|505.4|không gian địa lý.
+27|525.6|Điều 46. Dịch vụ về dữ liệu không gian địa lý quốc gia
+27|548.3|1. Dịch vụ về dữ liệu không gian địa lý quốc gia bao gồm chia sẻ, chuyên
+27|568.8|đôi, phân tích, tích hợp, tra cứu và tải dữ liệu.
+27|588.6|2. Các dịch vụ về dữ liệu không gian địa lý quốc gia được thực hiện thông
+27|608.8|qua Công thông tin không gian địa lý Việt Nam.
+27|628.6|Điều 47. Sử dụng dữ liệu không gian địa lý quốc gia
+27|651.6|1. Cơ quan, tổ chức, cá nhân phải sử dụng dữ liệu không gian địa lý quốc gia
+27|668.9|khi sử dụng ngân sách nhà nước đê hoạch định chính sách, xây dựng chiến lược.
+27|686.2|quy hoạch, kế hoạch, chương trình, dự án phát triển kinh tế - xã hội, quốc phòng,
+27|706.3|an ninh và các hoạt động khác phục vụ quản lý của Nhà nước. l
+27|726.1|2. Khuyến khích tô chức, cá nhân sử dụng dữ liệu không gian địa lý quốc gia
+27|744.1|vào sản xuất, kinh doanh và các hoạt động khác.
+28|59.4|Điều 48. Công thông tin không gian địa lý Việt Nam
+28|81.7|1. Cổng thông tin không gian địa lý Việt Nam là công thông tin điện tử cho
+28|98.3|phép truy cập dữ liệu không gian địa lý quốc gia và cung cấp thông tỉn, dịch vụ
+28|116.6|liên quan trên môi trường mạng.
+28|136.4|2.Cổng thông tin không gian địa lý Việt Nam phải được xây dựng, vận hành
+28|146.9|đề báo đảm cho tô chức, cá nhân truy cập dễ dàng, thuận tiện; dữ liệu không gian
+28|168.1|địa lý quốc gia đã công bồ phải có sẵn đề sử dụng.
+28|191.9|3. Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phú, Ủy ban nhân dân cấp
+28|207.7|tỉnh phải kết nói dữ liệu không gian địa lý quốc gia quy định tại Điều 45 của Luật
+28|224.3|này với Công thông tin không gian địa lý Việt Nam.
+28|250.2|Mục 3
+28|269.6|XUẤT BẢN BẢN ĐÒ
+28|292.7|Điều 49. Yêu cầu đối với xuất bản bản đồ
+28|315.0|1. Việc xuất bản bản đô và sản phẩm có sử dụng hình ảnh bản đồ phải tuân
+28|332.6|thủ quy định của Luật này, pháp luật về xuất bản và quy định khác của pháp luật
+28|351.4|có liên quan.
+28|370.4|2. Xuất bản phẩm bản đồ phải thể hiện đúng chủ quyền lãnh thổ, biên giới
+28|390.2|quôc gia, địa giới hành chính.
+28|410.0|Điều 50. Hoạt động xuất bản bản đồ
+28|433.4|1. Bộ Nông nghiệp và Môi trường"° tổ chức xuất bản hệ thống bản đồ địa
+28|452.2|hình quôc gia và bản đô chuyên ngành phục vụ quản lý nhà nước theo quy định.
+28|472.7|2. Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp
+28|491.8|tỉnh tô chức xuât bản các loại bản đô phục vụ quản lý nhà nước theo quy định.
+28|511.6|3. Tô chức, cá nhân xuất bản sản phâm bản đồ không thuộc quy định tại
+28|531.0|khoản I và khoản 2 Điêu này.
+28|559.1|Chương VH
+28|576.0|ĐIÊU KIỆN KINH DOANH DỊCH VỤ ĐO ĐẠC VÀ BẢN ĐÒ;
+28|595.8|QUYẺN, NGHĨA VỤ CỦA TỎ CHỨC, CÁ NHÂN HOẠT ĐỘNG
+28|616.0|ĐO ĐẠC VÀ BẢN ĐỎ
+28|638.3|Điều 51. Giấy phép hoạt động đo đạc và bản đồ
+28|661.0|1. Giấy phép hoạt động đo đạc và bản đỗ cấp cho tô chức kinh doanh dịch
+28|677.9|vụ đo đạc và bản đồ thuộc Danh mục hoạt động đo đạc và bản đồ phải có giấy
+28|697.3|phép theo quy định của Chính phủ.
+28|727.6|30 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+28|741.6|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QI115 sửa đôi,
+28|755.3|bồ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kể từ
+28|771.5|ngày 01 tháng 01 năm 2026.
+29|34.2|20)
+29|53.3|2. Mỗi tổ chức được cấp một giấy phép hoạt động đo đạc và bản đồ cho một
+29|70.2|hoặc một số nội dung kinh doanh dịch vụ đo đạc và bản đồ thuộc Danh mục hoạt
+29|86.8|động đo đạc và bản đồ phải có giấy phép. Giấy phép hoạt động đo đạc và bản đỗ
+29|104.4|có giá trị trong cả nước, có thời hạn ít nhất là 05 năm và được gia hạn.
+29|126.4|Giấy phép cấp cho nhà thầu nước ngoài phải thê hiện địa bàn hoạt động và có
+29|142.9|thời hạn theo thời gian thực hiện nội dung về đo đạc và bản đồ trong gói thầu.
+29|167.0|Tổ chức trong nước và nhà thầu nước ngoài được cơ quan nhà nước có
+29|185.4|thấm quyên cập giây phép hoạt động đo đạc và bản đô khi có đủ các điêu kiện quy
+29|203.8|định tại Điêu 52 của Luật này.
+29|222.8|4. Nội dung hoạt động đo đạc và bản đổ được bổ sung vào giấy phép hoạt
+29|240.8|động đo đạc và bản đồ đã được cấp khi tô chức có nhu cầu và có đủ điêu kiện.
+29|263.2|S. . Giấy phép hoạt động đo đạc và bản đồ được cấp lại trong trường hợp bị
+29|280.4|mất; cấp đôi trong trường hợp bị rách nát, hư hỏng không thê sử dụng được hoặc
+29|297.4|khi tổ chức có yêu cầu thay đồi thông tin được ghi trong giấy phép.
+29|319.3|6. Giấy phép hoạt động đo đạc và bản đỗ bị thu hồi khi thuộc một trong các
+29|340.2|trường hợp sau đây:
+29|359.6|a) Tẩy xóa, sửa chữa làm sai lệch nội dung giấy phép;
+29|382.7|b) Giả mạo nội dung trong hồ sơ đề nghị cấp giấy phép:
+29|405.0|c) Thực hiện hành vi bị nghiêm cấm trong hoạt động đo đạc và bản đồ quy
+29|425.9|định tại các khoản I, 4, 6 và 7 Điêu 6 của Luật này;
+29|445.7|d) Không bảo đảm được các điều kiện theo quy định tại Điều 52 của Luật
+29|463.3|này và đã bị xử phạt vi phạm hành chính mà vẫn tái phạm;
+29|488.2|đ) Các trường hợp khác theo quy định của pháp luật.
+29|508.0|7. CƠ BI” quản lý chuyên ngành về đo đạc và bản đồ thuộc Bộ Nông nghiệp
+29|524.9|và Môi trường”! cập, gia hạn, bổ sung, cấp lại, cấp đổi, thu hồi giấy phép hoạt
+29|542.5|động đo đạc và bản đồ.
+29|564.1|§. Chính phủ quy định thời hạn, hỗ sơ, trình tự, thủ tục cấp, gia hạn, bồ sung,
+29|580.0|cấp lại, cấp đôi, thu hồi giấy phép hoạt động đo đạc và bản đồ.
+29|604.1|Điều 52. Điều kiện cấp giấy phép hoạt động đo đạc và bản đồ
+29|627.1|1. Tổ chức được cấp giấy phép hoạt động đo đạc và bản đồ khi có đủ các
+29|647.3|điêu kiện sau đây:
+29|669.2|a)Là doanh nghiệp hoặc đơn vị sự nghiệp có chức năng, nhiệm vụ hoạt động
+29|686.5|đo đạc và bản đô;
+29|722.5|#! Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+29|735.8|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QHI5 sửa đồi.
+29|749.5|bổ sung một só điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kể từ
+29|767.2|ngày 01 tháng 01 năm 2026.
+30|60.8|b) Người phụ trách kỹ thuật về đo đạc và bản đồ phải có trình độ từ đại học
+30|77.4|trở lên thuộc chuyên ngành về đo đạc và bản đỗ; có thời gian hoạt động thực tế Ít
+30|93.2|nhất là 05 năm phù hợp với ít nhất một nội dung hoạt động đo đạc và bản đỗ của
+30|110.2|tổ chức đề nghị cập giấy phép hoặc có chứng chỉ hành nghề đo đạc và bản đồ hạng,
+30|127.1|I quy định tại Điều 53 của Luật này; không được đồng thời là người phụ trách kỹ
+30|143.6|thuật về đo đạc và bản đô của tổ chức khác;
+30|166.3|c) Có số lượng nhân viên Kỳ thuật được đảo tạo về đo đạc và bản đồ đáp ứng
+30|184.0|yêu cầu thực hiện các nội dung đề nghị cấp giấy phép theo quy định của Chính phủ;
+30|207.0|d) Có phương tiện, thiết bị, công nghệ đo đạc và bản đồ phù hợp với quy
+30|223.9|định trong định mức kinh tế - kỹ thuật đo đạc và bản đồ để thực hiện một sản
+30|242.6|phâm đo đạc và bản đô thuộc nội dung đề nghị câp giây phép.
+30|261.4|2. Nhà thầu nước ngoài được cơ quan quần lý chuyên ngành về đo đạc và
+30|279.7|bản đồ thuộc Bộ Nông nghiệp và Môi trường!? câp giây phép hoạt động đo đạc và
+30|297.0|bản đồ khi có đủ các điều kiện sau đây:
+30|320.0|a) Có quyết định trúng thầu hoặc được chọn thầu của chủ đầu tư, trong đó có
+30|339.8|hoạt động đo đạc và bản đô;
+30|359.6|b) Có lực lượng kỹ thuật, phương tiện, thiết bị, công nghệ đo đạc và bản đồ
+30|376.2|phù hợp với hồ sơ dự thầu đã trúng thầu hoặc hồ sơ được chọn thâu.
+30|399.2|Điều 53. Chứng chỉ hành nghề đo đạc và bản đồ
+30|422.6|1, Chứng chỉ hành nghề đo đạc và bản đồ là văn bản xác nhận năng lực hành
+30|442.1|nghề, do cơ quan có thâm quyên câp cho cá nhân có đủ điêu kiện theo quy định
+30|459.0|tại khoản 3 Điêu này và có giá trị trong cả nước.
+30|479.9|2. Mỗi chứng chỉ hành nghề đo đạc và bản đỗ cấp cho một hoặc một số nội
+30|499.3|dung hành nghê theo Danh mục hành nghê đo đạc và bản đô; công dân Việt Nam
+30|513.7|hành nghề đo đạc và bản đồ độc lập phải có chứng chỉ hành nghề phù hợp với
+30|532.8|công việc thực hiện; chứng chỉ có thời hạn ít nhât là 05 năm và được gia hạn.
+30|553.0|3. Cá nhân được cấp chứng chỉ hành nghề đo đạc và bản đồ phải đáp ứng đủ
+30|572.4|các điêu kiện sau đây:
+30|595.4|a) Có đủ năng lực hành vi dân sự theo quy định của pháp luật;
+30|618.1|b) Có trình độ chuyên môn được đào tạo, thời gian và kinh nghiệm tham gia
+30|632.5|công việc phù hợp với nội dung đề nghị cấp chứng chỉ hành nghề;
+30|654.8|e) Đã qua sát hạch kinh nghiệm nghề nghiệp và kiến thức pháp luật liên quan
+30|671.4|đến nội dung đề nghị cấp chứng chỉ hành nghề.
+30|694.4|4. Chứng chỉ hành nghề đo đạc và bản đồ được phân thành 02 hạng sau đây:
+30|727.9|Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+30|741.6|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QHI5 sửa đồi,
+30|755.3|bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kể từ
+30|771.5|ngày 01 tháng 01 năm 2026.
+31|54.4|a) Hạng I được cấp cho cá nhân có trình độ từ đại học trở lên, có thời gian ít
+31|72.0|nhất là 05 năm liên tục tham gia hoạt động đo đạc và bản đồ và đáp ứng điều kiện
+31|91.4|quy định tại khoản 3 Điều này;
+31|111.6|b) Hạng II được cấp cho cá nhân có trình độ từ đại học trở lên, có thời gian
+31|127.8|ít nhất là 02 năm liên tục tham gia hoạt động đo đạc và bản đô; cá nhân có trình
+31|146.5|độ trung câp hoặc cao đăng, có thời gian ít nhât là 03 năm liên tục tham gia hoạt
+31|164.2|động đo đạc và bản đô và đáp ứng điêu kiện quy định tại khoản 3 Điêu này.
+31|183.2|5. Thâm quyền sát hạch, cấp, gia hạn, cấp lại, cấp đổi, thu hồi chứng chỉ hành
+31|204.1|nghê đo đạc và bản đô được quy định như sau:
+31|223.9|a) Cơ „= quản lý chuyên ngành về đo đạc và bản đồ thuộc Bộ Nông nghiệp
+31|240.8|và Môi trường?® sát hạch, cấp, gia hạn, cấp lại, cấp đồi, thu hồi chứng chỉ hành
+31|258.1|nghề đo đạc và bản đồ hạng I;
+31|281.2|b) Cơ quan chuyên môn về nông nghiệp và môi trường! thuộc Ủy ban nhân
+31|298.4|dân cấp tỉnh sát hạch, cấp, gia hạn, cấp lại, cấp đổi, thu hồi chứng chỉ hành nghề
+31|317.5|đo đạc và bản đô hạng II.
+31|337.0|6. Việc thừa nhận chứng chỉ hành nghề đo đạc và bản đồ giữa Việt Nam với
+31|356.8|các nước được thực hiện theo quy định của thỏa thuận quôc tê hoặc điều ước quôc
+31|374.0|tê mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+31|394.6|7. Chứng chỉ hành nghề đo đạc và bản đồ được cấp lại trong trường hợp bị
+31|413.6|mât; câp đôi trong trường hợp bị rách nát, hư hỏng không thê sử dụng được hoặc
+31|431.6|khi cá nhân có yêu câu thay đôi thông tin trong chứng chỉ.
+31|451.4|8. Chứng chỉ hành nghề đo đạc và bản đồ bị thu hồi trong trường hợp người
+31|468.4|được cấp chứng chỉ hành nghề thực hiện hành vi bị nghiêm cắm trong hoạt động
+31|487.8|đo đạc và bản đô quy định tại Điêu 6 của Luật này.
+31|507.6|9. Chính phủ ban hành Danh mục hành nghề đo đạc và bản đỗ: quy định về
+31|524.9|việc sát hạch kinh nghiệm nghề nghiệp và kiến thức pháp luật; quy định thời hạn.
+31|541.4|hồ sơ. trình tự, thủ tục cấp, gia hạn, cấp lại, cấp đồi, thu hồi chứng chỉ hành nghè
+31|559.1|đo đạc và bản đô.
+31|581.8|Điều 54. Thông tin về tố chức, cá nhân tham gia hoạt động đo đạc và
+31|598.3|bản đồ
+31|620.6|1. Thông tin về tổ chức được cấp giấy phép hoạt động đo đạc và bản đồ, cá
+31|668.2|® Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cựm từ “Bộ Nêng nghiệp
+31|681.5|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đổi.
+31|694.8|bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kể từ
+31|711.7|ngày 01 tháng 01 năm 2026.
+31|723.2|Cụm từ “tài nguyên và môi trường” được thay thế bằng cụm từ “nông nghiệp và môi
+31|735.1|trường” theo quy định tại điểm e khoản 6 Điều 6 của Luật số 46/2025/QH15 sửa đổi. bô sung
+31|750.2|một số điều của 15 luật trong lĩnh vực nêng nghiệp và môi trường, có hiệu lực kề từ ngày 0ï
+31|767.9|tháng 01 năm 2026.
+32|60.5|nhân được cấp chứng chỉ hành nghẻ đo đạc và bản đồ được đăng tải trên công
+32|78.8|thông tin điện tử của Bộ Nông nghiệp và Môi trường.
+32|99.4|2. Thông tin về tô chức được cấp giấy phép hoạt động đo đạc và bản đồ có
+32|118.8|trụ sở chính trên địa bàn tỉnh, thành phô trực thuộc trung ương, thông tin về cá
+32|135.0|nhân được cơ quan chuyên môn về nông nghiệp và môi trường!" thuộc Ủy ban
+32|150.5|nhân dân cấp tỉnh cấp chứng chỉ hành nghề đo đạc và bản đồ được đăng tải trên
+32|168.8|công thông tin điện tử của Ủy ban nhân dân cập tỉnh.
+32|189.7|3. Chính phủ quy định nội dung, thời điểm đăng tải thông tin về tổ chức được
+32|207.0|cấp giấy phép hoạt động đo đạc và bản đồ, cá nhân được cấp chứng chỉ hành nghề
+32|223.2|đo đạc và bản đồ.
+32|245.9|Điều 55. Quyền và nghĩa vụ cúa tổ chức hoạt động đo đạc và bản đồ
+32|268.9|1. Tổ chức hoạt động đo đạc và bản đô có quyên sau đây:
+32|292.0|a) Hoạt động đo đạc và bản đồ theo quy định của Luật này;
+32|315.0|b) Tham gia xây dựng chính sách, pháp luật về đo đạc và bản đồ;
+32|338.0|c) Hợp tác về đo đạc và bản đồ với tổ chức, cá nhân trong nước, nước ngoài
+32|357.1|theo quy định của pháp luật;
+32|376.9|d) Các quyền khác theo quy định của pháp luật.
+32|400.0|2. Tổ chức hoạt động đo đạc và bản đồ có nghĩa vụ sau đây:
+32|426.2|a) Báo cáo theo quy định của Chính phủ;
+32|446.0|b) Chấp hành yêu cầu của cơ quan nhà nước có thâm quyền về kiểm tra,
+32|466.2|thanh tra;
+32|489.2|c) Tuân thủ quy định của Luật này và quy định khác của pháp luật có liên quan.
+32|509.4|Điều 56. Quyền và nghĩa vụ của cá nhân hành nghề độc lập về đo đạc và
+32|526.3|bản đồ
+32|548.6|I. Cá nhân hành nghề độc lập về đo đạc và bản đồ có quyền sau đây:
+32|571.7|a) Hành nghề đo đạc và bản đồ theo quy định của Luật này;
+32|594.4|b) Tham gia xây dựng chính sách, pháp luật về đo đạc và bản đồ;
+32|617.0|c) Hợp tác về đo đạc và bản đồ với tổ chức, cá nhân trong nước, nước ngoài
+32|636.8|theo quy định của pháp luật;
+32|672.8|!* Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+32|686.5|và Môi trường” theo quy dịnh tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đồi,
+32|700.2|bồ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường. có hiệu lực kể từ
+32|716.8|ngày 01 tháng 01 năm 2026.
+32|727.6|36 Cụm từ “tài nguyền và môi trường” được thay thế bằng cụm từ “nông nghiệp và môi
+32|740.9|trường” theo quy định tại điểm c khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đổi, bổ sung
+32|754.9|một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kể từ ngày 01
+32|771.5|tháng 01 năm 2026.
+33|55.8|d) Các quyền khác theo quy định của pháp luật.
+33|77.0|2. Cá nhân hành nghề độc lập về đo đạc và bản đỗ có nghĩa vụ sau đây:
+33|99.4|a) Chấp hành yêu cầu của cơ quan nhà nước có thâm quyền về kiểm tra,
+33|121.0|thanh tra;
+33|141.8|b) Tuân thủ quy định của Luật này và quy định khác của pháp luật có liên quan.
+33|188.6|Chương VIH
+33|207.7|QUẢN LÝ NHÀ NƯỚC VÈ ĐO ĐẠC VÀ BẢN ĐÒ
+33|232.6|Điều 57. Trách nhiệm của Chính phủ, Bộ và cơ quan ngang Bộ
+33|254.5|1. Chính phủ thống nhất quản lý nhà nước về đo đạc và bản đồ trong cả nước.
+33|276.8|2. Bộ Nông nghiệp và Môi trường! là cơ quan đầu mối giúp Chính phủ
+33|295.9|thực hiện quản lý nhà nước về đo đạc và bản đồ trong cả nước và có trách nhiệm
+33|314.3|sau đây:
+33|334.4|a) Chủ trì, phối hợp với Bộ, cơ quan ngang Bộ xây dựng, trình cơ quan nhà
+33|350.3|nước có thâm quyền ban hành hoặc ban hành theo thầm quyên và hướng dẫn tô
+33|367.6|chức thực hiện văn bản quy phạm pháp luật, chiến lược, kế hoạch, chương trình,
+33|385.6|dự án về đo đạc và bản đỗ;
+33|406.8|b) Xây dựng, ban hành quy chuẩn kỹ thuật quốc gia, định mức kinh tế - kỹ
+33|427.3|thuật về đo đạc và bản đồ cơ bản, đo đạc và bản đô chuyên. ngành thuộc phạm vi:
+33|441.7|quản lý; xây dựng tiêu chuẩn quốc gia về đo đạc và bản đồ thuộc phạm vi quản
+33|458.6|lý, gửi Bộ Khoa học và Công nghệ thâm định và công bó;
+33|482.0|c) Tuyên truyền, phô biến, giáo dục pháp luật, theo dõi tình hình thi hành
+33|499.0|pháp luật về đo đạc và bản đồ;
+33|520.9|d) Tổ chức triển khai các nhiệm vụ về đo đạc và bản đồ theo quy định của
+33|541.4|Luật này;
+33|560.5|đ) Xây dựng, quản lý, vận hành công trình hạ tầng đo đạc thuộc phạm vi
+33|581.0|quản lý;
+33|600.5|e) Chủ trì tổ chức triển khai xây dựng và quản lý hạ tầng dữ liệu không gian
+33|621.0|địa lý quôc g1a;
+33|640.1|ø) Quản lý chất lượng sản phẩm đo đạc và bản đỗ; quản lý chất lượng phương
+33|659.5|tiện đo được sử dụng trong hoạt động đo đạc và bản đô theo quy định của pháp luật;
+33|724.0|Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+33|737.6|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đôi.
+33|750.6|bồ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kế từ
+33|768.2|ngày 01 tháng 01 năm 2026.
+34|60.5|h)*8 Thâm định về sự cần thiết, phạm vi, giải pháp kỹ thuật công nghệ của
+34|79.9|nội dung đo đạc và bản đô trong các dự án, nhiệm vụ có sử dụng ngân sách trung
+34|95.0|ương do Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ tô chức thực hiện; thâm
+34|110.5|định về phạm vi, giải pháp kỹ thuật công nghệ đối với dự án, nhiệm vụ đo đạc và
+34|127.1|bản đồ cơ bản do Ủy ban nhân dân cấp tỉnh tổ chức thực hiện;
+34|150.5|1) Quán lý, lưu trữ, cung cấp thông tin, dữ liệu, sản phẩm đo đạc và bản đồ;
+34|173.2|k) Quản lý việc cấp chứng chỉ hành nghề đo đạc và bản đồ, giấy phép hoạt
+34|190.1|động đo đạc và bản đô; quản lý hoạt động đo đạc và bản đồ của tổ chức, cá nhân
+34|209.2|trong cả nước;
+34|229.3|Ù® Kiểm tra, xử lý vi phạm pháp luật, giải quyết khiếu nại, tổ cáo về đo đạc
+34|249.1|và bản đô theo thâm quyên;
+34|269.3|m) Xây dựng và tổ chức thực hiện chương trình, kế hoạch đảo tạo, tập huấn,
+34|289.4|bôi dưỡng kiên thức trong lĩnh vực đo đạc và bản đồ;
+34|310.0|n) Quản lý hoạt động nghiên cứu khoa học và phát triển công nghệ; đảo tạo,
+34|325.8|bồi dưỡng, phát triển nguôn nhân lực về đo đạc và bản đồ;
+34|349.2|o) Chủ trì, phối hợp hoạt động hợp tác quốc tế về đo đạc và bản đồ:
+34|371.5|p) Hằng năm, báo cáo Chính phủ về hoạt động đo đạc và bản đồ trong cả nước.
+34|394.9|3. Bộ Quốc phòng có trách nhiệm sau đây:
+34|418.3|a) Chủ trì xây dựng, trình Chính phủ ban hành hoặc ban hành theo thâm
+34|435.2|quyền văn bản quy phạm pháp luật về đo đạc và bản đồ quốc phòng;
+34|457.6|b) Quản lý hoạt động đo đạc và bản đồ quốc phòng:
+34|481.0|c) Quản lý, vận hành công trình hạ tầng đo đạc phục vụ quốc phòng: quản
+34|500.4|lý, bảo mật thông tin, dữ liệu, sản phâm đo đạc và bản đô bảo đảm cho quôc
+34|517.3|phòng, an ninh;
+34|540.4|d) Quản lý, giám sát hoạt động bay chụp ảnh, thu nhận dữ liệu ảnh hàng
+34|556.9|không phục vụ mục đích đo đạc và bản đô; giám sát hoạt động đo đạc và bản đô
+34|573.8|trong khu vực quản lý của Bộ Quốc phòng;
+34|593.6|đ) Cung cấp thông tin, dữ liệu cho các cơ quan, tô chức phục vụ phát triển
+34|610.6|kinh tế - xã hội theo quy định của pháp luật;
+34|632.9|e) Thực hiện nhiệm vụ đo đạc và bản đồ khác do Chính phủ giao;
+34|714.2|8 Điểm này được sửa đổi. bổ sung theo quy định tại khoản 3 Điều 6 của Luật số
+34|727.9|146/2025/QH15 sửa đồi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi
+34|742.0|trường, có hiệu lực kể từ ngảy 01 tháng 01 năm 2026.
+34|756.0|% Cụm từ “Thanh tra,” được bỏ theo quy định tại điểm o khoản 1 Điều 62 của Luật Thanh
+34|770.0|tra số 84/2025/QI115, có hiệu lực kề từ ngày 01 tháng 7 năm 2025.
+35|54.7|s) Hằng năm, báo cáo về hoạt động đo đạc và bản đồ thuộc phạm vi quản lý
+35|73.4|gửi Bộ Nông nghiệp và Môi trường”? đê tông hợp báo cáo Chính phủ.
+35|97.2|4. Bộ, cơ quan ngang Bộ khác có trách nhiệm sau đây:
+35|115.9|a) Xây dựng, ban hành quy chuẩn kỹ thuật quốc gia, định mức kinh tẾ - kỹ
+35|132.8|thuật về đo đạc và bản đồ chuyên ngành thuộc phạm vi quản lý sau khi có ý kiến
+35|150.1|thống nhất của Bộ Nông nghiệp và Môi trường”!: xây dựng tiêu chuẩn quốc gia về
+35|167.4|đo đạc và bản đồ thuộc phạm vi quản lý, gửi Bộ Khoa học và Công nghệ thầm
+35|185.8|định, công bố và tô chức hướng dẫn, kiểm tra việc thực hiện;
+35|206.6|b) Quản lý, tổ chức triển khai thực hiện các hoạt động đo đạc và bản đồ
+35|226.8|chuyên ngành trong phạm vi nhiệm vụ, quyên hạn được quy định tại Luật này và
+35|245.2|quy định khác của pháp luật có liên quan;
+35|265.0|c) Tổ chức triển khai xây dựng và quản lý hạ tầng dữ liệu không gian địa lý
+35|280.8|quốc gia theo thâm quyên;
+35|303.8|đ) Quản lý, lưu trữ, cung cấp thông tin, dữ liệu, sản phẩm đo đạc và bản đồ
+35|324.0|thuộc phạm vi quản lý;
+35|343.4|đ)1 lằng năm, báo cáo về hoạt động đo đạc và bản đồ thuộc phạm vi quản lý
+35|362.9|gửi Bộ Nông nghiệp và Môi trường”? đề tông hợp báo cáo Chính phủ.
+35|383.8|Điều 58. Trách nhiệm của Ủy ban nhân dân các cấp
+35|406.4|1. Ủy ban nhân dân cấp tỉnh, trong phạm vi nhiệm vụ, quyền hạn của mình,
+35|427.7|có trách nhiệm sau đây:
+35|447.1|a)"` Thực hiện quản lý nhà nước về hoạt động đo đạc và bản đồ thuộc phạm
+35|463.3|vi quản lý; ban hành theo thâm quyền hoặc trình cơ quan nhà nước có thầm
+35|480.6|quyền ban hành văn bản quy phạm pháp luật về đo đạc và bản đồ; chỉ đạo tô
+35|497.5|chức triển khai thực hiện các nhiệm vụ về đo đạc và bản đồ theo quy định của
+35|514.4|Luật này và pháp luật có liên quan; tuyên truyền, phổ biến, giáo dục pháp luật;
+35|573.1|$9 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+35|586.8|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa dôi,
+35|600.1|bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kể từ
+35|617.0|ngày 01 tháng 01 năm 2026.
+35|627.8|5! Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+35|640.8|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QHI15 sửa đổi,
+35|654.8|bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kê từ
+35|672.1|ngày _ tháng 01 năm 2026.
+35|682.6|Š2? Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+35|695.5|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đổi.
+35|709.6|bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kể từ
+35|726.8|ngày 01 tháng 01 năm 2026.
+35|737.3|33 Điễm này được sửa đồi, bổ sung theo quy định tại điểm a khoản 4 Điều 6 của Luật số
+35|752.0|146/2025/QH15 sửa đổi, bố sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi
+35|768.6|trường. có hiệu lực kê từ ngày 01 tháng 01 năm 2026.
+36|60.5|tổ chức hướng dẫn, kiểm tra, theo dõi tình hình thi hành pháp luật về đo đạc và
+36|77.4|bản đồ trên địa bàn;
+36|99.7|al)°t Thâm định các dự án, nhiệm vụ đo đạc và bản đồ cơ bản do Ủy ban
+36|116.6|nhân dân cấp tỉnh tổ chức thực hiện, trừ nội dung về phạm vi, giải pháp kỹ thuật
+36|133.9|công nghệ; thâm định các dự án, nhiệm vụ đo đạc và bản đồ chuyên ngành do địa
+36|153.4|phương tô chức thực hiện;
+36|173.5|b) Quản lý công trình hạ tầng đo đạc theo phân cấp;
+36|196.2|c) Tổ chức triển khai xây dựng và quản lý hạ tầng dữ liệu không gian địa lý
+36|216.4|quôc gia và cơ sở dữ liệu đo đạc và bản đô thuộc phạm vi quản lý;
+36|236.2|d) Quản lý chất lượng sản phẩm đo đạc và bản đồ thuộc phạm vi quản lý;
+36|259.2|đ) Quản lý lưu trữ, cung cấp, sử dụng thông tin, dữ liệu, sản phẩm đo đạc và
+36|278.6|bản đô thuộc phạm vi quản lý;
+36|298.8|e) Quản lý việc cấp chứng chỉ hành nghề đo đạc và bản đỗ; quản lý tô chức,
+36|318.6|cá nhân hoạt động đo đạc và bản đô trên địa bàn;
+36|339.1|8) Thanh tra, kiểm tra, xử lý vi phạm pháp luật, øiải quyết khiếu nại, tố cáo
+36|357.8|về đo đạc và bản đô theo thâm quyên;
+36|378.0|h) Hằng năm, báo cáo về hoạt động đo đạc và bản đồ thuộc phạm vi quản lý
+36|397.1|gửi Bộ Nông nghiệp và Môi trường”? đề tông hợp báo cáo Chính phủ.
+36|419.8|2.9 (được bãi bỏ)
+36|441.4|S1 Ủy ban nhân dân cấp xã, trong phạm vi nhiệm vụ, quyền hạn của mình,
+36|461.2|có trách nhiệm sau đây:
+36|481.7|a) Tuyên truyền, phổ biến, giáo dục pháp luật, theo dõi tình hình thi hành
+36|498.6|pháp luật về đo đạc và bản đồ trên địa bàn;
+36|520.9|b) Kiểm tra, xử lý vì phạm pháp luật, giải quyết khiếu nại, tố cáo về đo đạc
+36|537.8|và bản đồ theo thầm quyền;
+36|560.9|c) Tham gia quản lý mốc đo đạc theo phân cấp của Ủy ban nhân dân cấp tỉnh;
+36|606.2|Điểm này được bổ sung theo quy định tại điêm b khoản 4 Điêu 6 của Luật số
+36|619.6|146/2025/QH15 sửa đôi. bô sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi
+36|633.2|trường, có hiệu lực kê từ ngày 01 tháng 01 năm 2026.
+36|647.3|33 Cụm từ “Bộ Tài nguyên và Môi trường” được thay thế bằng cụm từ “Bộ Nông nghiệp
+36|661.0|và Môi trường” theo quy định tại điểm a khoản 6 Điều 6 của Luật số 146/2025/QH15 sửa đồi.
+36|673.9|bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường. có hiệu lực kể từ
+36|690.1|ngày 01 tháng 01 năm 2026.
+36|701.6|3 Khoản này được bãi bỏ theo quy định tại điểm a khoản 5 Điều 6 của Luật số
+36|715.0|146/2025/QH15 sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi
+36|728.6|trường, có hiệu lực kể từ ngày 01 tháng 01 năm 2026.
+36|742.3|37 Khoản này được sửa đổi, bổ sung theo quy định tại điểm c khoản 4 Điều 6 của Luật số
+36|756.4|146/2025/QH15 sửa đồi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi
+36|770.4|trường, có hiệu lực kế từ ngày 01 tháng 01 năm 2026.
+37|34.9|S)Y/
+37|53.6|đ) Bảo vệ mốc đo đạc theo phân cấp của Ủy ban nhân dân cấp tỉnh;
+37|76.3|đ) Thực hiện nhiệm vụ quản lý nhà nước về đo đạc và bản đồ khác theo phân
+37|94.0|cấp hoặc ủy quyền của cơ quan quản lý nhà nước cấp trên.
+37|115.6|Điều 59. 3° Xử lý vi phạm pháp luật về đo đạc và bản đồ
+37|142.2|1.” (được bãi bỏ)
+37|162.4|2. Xử lý vi phạm pháp luật về đo đạc và bản đồ được quy định như sau:
+37|184.0|a) Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Chủ tịch Ủy ban nhân dân cấp
+37|203.8|tỉnh tổ chức kiểm tra, xử lý vi phạm trong việc châp hành quy định của pháp luật
+37|220.7|về điều kiện năng lực hoạt động của tô chức, cá nhân tham gia hoạt động đo đạc
+37|240.1|và bản đô theo thâm quyên;
+37|258.5|b) Tổ chức, cá nhân có hành vi vi phạm pháp luật về đo đạc và bản đồ thì tùy
+37|277.9|theo tính chất, mức độ vi phạm mà bị xử phạt hành chính, xử lý kỷ luật hoặc bị
+37|294.1|truy cứu trách nhiệm hình sự, nếu gây thiệt hại thì phải bồi thường theo quy định
+37|313.9|của pháp luật.
+37|335.9|Chương IX
+37|355.7|ĐIÊU KHOẢN THỊ HÀNH°°
+37|392.8|3# Cụm từ “Thanh tra,” được bỏ theo quy định tại điểm đ khoản 5 Điều 6 của Luật số
+37|407.9|146/2025/QH15 sửa đổi. bố sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi
+37|422.6|trường, có hiệu lực kể từ ngày 01 tháng 01 năm 2026.
+37|434.5|Khoản này được bãi bỏ theo quy định tại điểm a khoản 5 Điều 6 của Luật số
+37|449.6|146/2025/QH15 sửa đồi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi
+37|464.0|trường, có hiệu lực kể từ ngày 01 tháng 01 năm 2026.
+37|476.3|50 Điều 63 của Luật Thanh tra số 84/2025/QH15, có hiệu lực kể từ ngày 01 tháng 7 năm
+37|493.6|2025 quy định như sau:
+37|505.1|“Điều 63. Hiệu lực thi hành
+37|520.2|1. Luật này có hiệu lực thỉ hành từ ngày 01 tháng 7 năm 2025.
+37|532.1|2. Luật Thanh tra số 11⁄2022/9H15 hết hiệu lực kế từ ngày Luật này có hiệu lực thi hành,
+37|545.8|trừ quy định tại khoản 1 và khoản 3 Điễu 64 của Luật này.
+37|558.7|3. Chính phủ quy định chỉ tiết các điều, khoản được giao và hướng dẫn thực hiện Luật này.
+37|570.6|Khoản 1 Điều 16, các khoản I, 2, 3. 4, 5 và 14 Điều 17 của Luật số 146/2025/QH15 sửa
+37|585.4|đổi. bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường, có hiệu lực kê
+37|602.6|từ ngày 01 tháng 01 năm 2026 quy định như sau:
+37|614.5|Điều Ió. Điều khoản thi hành
+37|628.9|1. Luật này có hiệu lực thỉ hành từ ngày 01 tháng 01 năm 2026, trừ trường hợp quy định
+37|641.2|tại khoản 2, khoản 3 Điều này và các quy định có liên quan tại Điểu 17 của Luật này.
+37|655.6|Điều 17. Điều khoán chuyển tiếp
+37|667.8|1. Văn bản quy phạm pháp luật, văn bản hành chính của cơ quan nhà nước, người có thẩm
+37|681.8|quyên ban hành trước ngày 01 tháng 0ï năm 2026 tiếp tục có hiệu lực thi hành đến khi cơ quan
+37|696.2|nhà nước, người có thẩm quyên ban hành quy định thay thế theo quy định của Luật này.
+37|709.6|2. Các quy định về thủ tục hành chính đang được thực hiện theo các luật được sửa đổi,
+37|723.2|bổ sung bởi Luật này tiếp tục được thực hiện đến khi cơ quan nhà nước, người có thẩm quyền
+37|738.0|ban hành quy định thay thế theo quy định của Luật này.
+37|751.3|3. Văn bản, giáy phép, giáy chứng nhận là kết quả giải quyết thủ tục hành chính đã được
+37|764.6|cơ quan, người có thẩm quyên ban hành trước ngày 01 tháng 01 năm 2026 và chưa hết hiệu
+38|60.8|Điều 60. Hiệu tực thi hành
+38|86.4|Luuật này có hiệu lực thi hành từ ngày O1 tháng 01 năm 2019.
+38|105.5|Điều 61. Điều khoản chuyển tiếp
+38|128.5|1. Giấy phép hoạt động đo đạc và bản đồ đã được cấp trước ngày Luật
+38|146.2|này có hiệu lực thi hành thì được tiếp tục sử dụng cho đến khi hết thời hạn
+38|164.2|ghi trên giây phép.
+38|184.3|2. Tổ chức đã được cấp giấy phép hoạt động đo đạc và bản đỏ trước ngày
+38|203.0|Luật này có hiệu lực thi hành nêu có nhu cầu bổ sung nội dung hoạt động hoặc
+38|218.5|gia hạn giấy phép thì đề nghị cấp giấy phép theo quy định của Luật này.
+38|241.2|3. Hồ sơ đề nghị cấp giấy phép hoạt động z đo đạc và bản đề đã được CƠ quan
+38|258.8|nhà nước có thâm quyền tiếp nhận đề giải quyết theo thủ tục hành chính về do đạc
+38|275.8|và bản đồ trước ngày Luật này có hiệu lực thi hành thì được xem xét, giải quyết
+38|295.2|theo quy định của pháp luật tạt thời điềm tiếp nhận.
+38|316.1|4. Quy chuẩn kỹ thuật, định mức kinh tế - kỹ thuật về đo đạc và bản đồ được
+38|335.5|ban hành trước ; ngày Luật này có hiệu lực thi hành mà không trái với quy định của
+38|349.2|Luật này thì tiếp tục được áp dụng cho đến khi bị bãi bỏ hoặc thay thế.
+38|370.8|VĂN PHÒNG QUÓC HỘI XÁC THỰC VĂN BẢN HỢP NHÁT
+38|391.7|Số: 70/VBIIN-VPQH Hà Nội, ngày 24 tháng 3 năm 2026
+38|412.6|CHỦ NHIỆM
+38|424.8|Nơi nhận:
+38|436.0|Văn phòng Chính phủ (đề đăng Công báo);
+38|450.4|Cục KTVB và Quản lý xử lý VPHC, Bộ Tư pháp
+38|461.2|(để đăng trên CSDL, Quốc gia về VBPI, lệ
+38|474.8|Cục Quản trị, VPQH (đề đăng trên trang thông
+38|487.1|tin điện tử của Quốc hội):
+38|499.3|Vụ Chuyển dồi số, VPQJ (để đăng trên trang
+38|513.7|nội bộ Intranet);
+38|519.8|Quang Mạnh
+38|526.3|Lưu: HC,
+38|538.6|&
+38|605.5|lực hoặc chưa hết thời hạn thì tiếp tục được áp dụng, sử dụng theo thời hạn ghỉ trên văn bản,
+38|618.8|giáy phép. giấy chứng nhận ấó.
+38|633.2|Trường hợp tô chức, cá nhân có nhu câu được sửa đối, bồ sung. cáp lại, gia hạn văn bản,
+38|646.6|giáy phép. giấy chứng nhận thì gửi văn bản đè nghị đến cơ quan, người có thấm quyên theo
+38|660.6|quy định tại Luật này giải quyết.
+38|673.9|34, Tả chức, cá nhân đã được cơ quan nhà nước, người có thẳm quyền tiện nhận hồ sơ để
+38|688.0|giải quyết thủ tục hành chính trước ngày 01 tháng 01 năm 2026 mà chưa có kết quả thì tiếp tực
+38|701.6|được giải quy! ết theo quy định của pháp luật tại thời điểm tiếp nhận. trừ trường hợp tổ chức, cá
+38|717.5|nhân đề nghị thực hiện theo quy định của Luật này.
+38|729.7|3. Trước ngày 30 tháng 6 năm 206, cơ quan, người có thấm quy ên có trách nhiệm chuyển
+38|743.0|giao hồ sơ hoặc dữ liệu đã hoàn hành, đang giải quyết liên quan đến các thủ tục hành chính
+38|756.7|cho cơ quan, người có thẩm qwJ: ên được phân quyền theo quy định tại Luật này.
+38|770.4|14. Chính phủ quy định các trường hợp chuyển tiếp khác theo quy định của Luật này.
+38|773.6|»

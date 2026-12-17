@@ -1,0 +1,1703 @@
+1|86.2|QUỐC HỘI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|101.2|Độc lập - Tự do - Hạnh phúc
+1|116.0|Luật số: 47/2024/QH15
+1|149.6|LUẬT
+1|167.6|QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
+1|201.6|Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
+1|222.6|Quốc hội ban hành Luật Quy hoạch đô thị và nông thôn.
+1|250.6|Chương I
+1|268.6|NHỮNG QUY ĐỊNH CHUNG
+1|298.2|Điều 1. Phạm vi điều chỉnh
+1|320.5|Luật này quy định về hệ thống quy hoạch đô thị và nông thôn; lập, thẩm định,
+1|338.6|phê duyệt, rà soát, điều chỉnh, tổ chức quản lý quy hoạch đô thị và nông thôn; quản
+1|356.6|lý nhà nước về quy hoạch đô thị và nông thôn.
+1|378.6|Điều 2. Giải thích từ ngữ
+1|400.5|Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
+1|422.5|1. Đô thị là nơi tập trung dân cư sinh sống có mật độ cao và chủ yếu hoạt động
+1|440.6|trong lĩnh vực phi nông nghiệp; là trung tâm chính trị, hành chính, kinh tế, văn hóa
+1|458.6|hoặc chuyên ngành, có vai trò thúc đẩy phát triển kinh tế - xã hội của quốc gia
+1|476.6|hoặc một vùng lãnh thổ.
+1|498.6|2. Đô thị mới là đô thị dự kiến hình thành trong tương lai theo định hướng
+1|516.6|được xác định tại quy hoạch tổng thể hệ thống đô thị và nông thôn hoặc quy hoạch
+1|534.6|vùng hoặc quy hoạch tỉnh hoặc quy hoạch chung thành phố trực thuộc Trung ương,
+1|552.6|được đầu tư xây dựng từng bước đồng bộ theo các tiêu chí phân loại đô thị, tiêu
+1|570.6|chuẩn của đơn vị hành chính theo quy định của pháp luật.
+1|592.5|3. Nông thôn là nơi sinh sống của cộng đồng dân cư và chủ yếu hoạt động
+1|610.6|trong lĩnh vực nông nghiệp.
+1|632.5|4. Khu dân cư nông thôn là nơi cư trú tập trung của các hộ gia đình gắn kết với
+1|650.6|nhau trong sản xuất, sinh hoạt và các hoạt động xã hội khác trong phạm vi một khu
+1|668.6|vực nhất định ở nông thôn, được hình thành do điều kiện tự nhiên, điều kiện kinh
+1|686.6|tế - xã hội, điều kiện hạ tầng kỹ thuật và các yếu tố khác.
+1|708.6|5. Khu chức năng là một khu vực tại đô thị, nông thôn gồm khu kinh tế, khu du
+1|726.6|lịch, khu công nghiệp, khu chế xuất, khu công nghệ cao, khu nông nghiệp ứng
+1|744.6|dụng công nghệ cao, khu lâm nghiệp ứng dụng công nghệ cao, khu công nghệ
+2|87.7|thông tin tập trung, khu nghiên cứu, đào tạo, khu thể dục thể thao, khu văn hóa,
+2|105.7|khu phức hợp y tế, khu đầu mối hạ tầng kỹ thuật và các khu vực phát triển theo
+2|123.7|chức năng khác được định hướng tại quy hoạch vùng hoặc quy hoạch tỉnh hoặc
+2|141.7|quy hoạch chung theo quy định của Luật này.
+2|164.5|6. Quy hoạch đô thị và nông thôn là việc xác định, tổ chức không gian, kiến
+2|183.5|trúc cảnh quan, tổ chức hệ thống công trình hạ tầng kỹ thuật, công trình hạ tầng xã
+2|202.5|hội, nhà ở nhằm tạo lập môi trường sống thích hợp cho người dân tại thành phố, thị
+2|221.5|xã, thị trấn, đô thị mới, huyện, xã, khu chức năng.
+2|244.5|7. Không gian đô thị, nông thôn là không gian trên mặt đất, dưới mặt đất, dưới
+2|263.5|nước tại đô thị, nông thôn.
+2|286.5|8. Kiến trúc đô thị, nông thôn là tổ hợp các vật thể trong đô thị, nông thôn gồm
+2|305.5|các công trình kiến trúc, kỹ thuật, nghệ thuật, quảng cáo và các công trình khác mà
+2|324.5|sự tồn tại, hình ảnh, kiểu dáng có chi phối, ảnh hưởng trực tiếp đến cảnh quan của
+2|343.5|đô thị, nông thôn.
+2|365.7|9. Cảnh quan là không gian được xem xét nhiều hướng khác nhau gồm không
+2|383.7|gian xung quanh công trình kiến trúc, không gian cây xanh, mặt nước, tuyến đường
+2|401.7|và không gian tự nhiên sử dụng chung khác.
+2|423.7|10. Nhiệm vụ quy hoạch là các yêu cầu về nội dung nghiên cứu, tổ chức thực
+2|441.7|hiện lập quy hoạch đô thị và nông thôn.
+2|463.7|11. Quy hoạch chung là việc xác định mục tiêu, định hướng phát triển tổng
+2|481.8|thể, kế hoạch phát triển dài hạn; tổ chức không gian, hệ thống công trình hạ tầng
+2|499.8|kỹ thuật, công trình hạ tầng xã hội, nhà ở cho một thành phố, thị xã, thị trấn, đô thị
+2|517.8|mới hoặc một huyện, một xã hoặc một khu chức năng.
+2|539.7|12. Quy hoạch phân khu là việc phân chia và xác định chức năng, chỉ tiêu sử
+2|557.7|dụng đất quy hoạch và bố trí hệ thống công trình hạ tầng kỹ thuật, công trình hạ
+2|575.7|tầng xã hội, nhà ở cho một khu vực, cụ thể hóa nội dung của quy hoạch chung
+2|593.7|hoặc quy hoạch tỉnh.
+2|615.7|13. Quy hoạch chi tiết là việc phân chia và xác định chỉ tiêu sử dụng đất quy
+2|633.7|hoạch, yêu cầu về quản lý kiến trúc cảnh quan cho từng lô đất xây dựng công trình,
+2|651.7|bố trí công trình hạ tầng kỹ thuật, công trình hạ tầng xã hội, nhà ở để cụ thể hóa
+2|669.7|nội dung của quy hoạch phân khu hoặc quy hoạch chung hoặc quy hoạch không
+2|687.7|gian ngầm hoặc quy hoạch chuyên ngành hạ tầng kỹ thuật.
+2|709.7|14. Quy hoạch chuyên ngành hạ tầng kỹ thuật là việc xác định hệ thống hạ
+2|727.8|tầng kỹ thuật gồm công trình hạ tầng kỹ thuật theo tuyến và công trình hạ tầng kỹ
+2|745.8|thuật không theo tuyến.
+3|87.0|15. Hạ tầng kỹ thuật khung là hệ thống các công trình hạ tầng kỹ thuật chính
+3|103.9|của đô thị, nông thôn và khu chức năng, được xác định trong nội dung quy hoạch
+3|121.0|chung, quy hoạch phân khu, gồm các trục giao thông, tuyến truyền tải năng lượng,
+3|138.0|tuyến truyền dẫn cấp nước, thoát nước, tuyến thông tin viễn thông, các công trình
+3|154.9|hạ tầng kỹ thuật không theo tuyến, công trình thủy lợi.
+3|176.7|16. Khu đầu mối hạ tầng kỹ thuật là khu vực bố trí, xây dựng các công trình hạ
+3|194.7|tầng kỹ thuật không theo tuyến.
+3|216.0|17. Quy hoạch không gian ngầm là việc xác định, tổ chức không gian dưới
+3|232.9|mặt đất, dưới nước để sử dụng cho mục đích xây dựng công trình công cộng
+3|250.0|ngầm được hình thành theo dự án độc lập, công trình giao thông ngầm và xác
+3|267.0|định không gian xây dựng công trình trên mặt đất để sử dụng cho mục đích kết
+3|283.9|nối công trình ngầm.
+3|305.7|18. Chỉ tiêu kinh tế - kỹ thuật là chỉ tiêu được dự báo, xác định, lựa chọn trong
+3|323.7|quy hoạch làm cơ sở đề xuất các phương án, giải pháp quy hoạch gồm quy mô dân
+3|341.7|số, lao động, quy mô đất đai, các chỉ tiêu về hạ tầng kỹ thuật, hạ tầng xã hội và
+3|359.7|môi trường.
+3|381.0|19. Chỉ tiêu sử dụng đất quy hoạch là chỉ tiêu để quản lý phát triển không gian,
+3|397.9|kiến trúc cảnh quan cho một khu vực, ô phố hoặc một lô đất được xác định tại quy
+3|415.0|hoạch phân khu, quy hoạch chi tiết hoặc quy hoạch chung trong trường hợp không
+3|432.0|quy định lập quy hoạch phân khu, gồm mật độ xây dựng, chiều cao hoặc tầng cao
+3|448.9|tối đa, tối thiểu xây dựng công trình, hệ số sử dụng đất, khoảng lùi của công trình,
+3|466.0|chiều sâu xây dựng tối đa.
+3|487.7|20. Thời hạn quy hoạch đô thị và nông thôn là khoảng thời gian được xác định
+3|505.8|để làm cơ sở dự báo, tính toán, lựa chọn các chỉ tiêu kinh tế - kỹ thuật cho việc lập
+3|523.8|quy hoạch.
+3|545.0|21. Thời hạn hiệu lực của quy hoạch đô thị và nông thôn là khoảng thời gian
+3|562.0|được tính từ khi quy hoạch được phê duyệt đến khi hết thời hạn quy hoạch hoặc
+3|579.0|quy hoạch được điều chỉnh tổng thể hoặc hết hiệu lực theo quy định của Luật này.
+3|600.7|22. Hoạt động quy hoạch đô thị và nông thôn gồm việc lập, thẩm định, phê
+3|618.7|duyệt, rà soát, điều chỉnh, tổ chức quản lý quy hoạch đô thị và nông thôn.
+3|640.0|23. Cơ quan chuyên môn về quy hoạch đô thị và nông thôn là cơ quan, đơn vị
+3|657.0|trực thuộc cơ quan có thẩm quyền phê duyệt nhiệm vụ quy hoạch, quy hoạch đô thị
+3|673.9|và nông thôn, được giao nhiệm vụ tham mưu thực hiện quản lý nhà nước về quy
+3|691.0|hoạch đô thị và nông thôn.
+3|712.0|24. Cơ sở dữ liệu quy hoạch đô thị và nông thôn là tập hợp các dữ liệu điện tử
+3|729.0|thể hiện nội dung cơ bản về quy hoạch đô thị và nông thôn, được sắp xếp, tổ chức
+3|745.9|để truy cập, khai thác, chia sẻ, quản lý và cập nhật thông qua phương tiện điện tử.
+4|87.7|Điều 3. Hệ thống quy hoạch đô thị và nông thôn
+4|109.0|1. Quy hoạch tổng thể hệ thống đô thị và nông thôn là quy hoạch ngành quốc
+4|126.0|gia. Việc lập, thẩm định, phê duyệt, công bố, thực hiện, đánh giá, điều chỉnh quy
+4|142.9|hoạch tổng thể hệ thống đô thị và nông thôn thực hiện theo quy định của pháp luật
+4|160.0|về quy hoạch.
+4|181.0|2. Các loại quy hoạch đô thị và nông thôn bao gồm:
+4|202.0|a) Quy hoạch đô thị đối với thành phố trực thuộc Trung ương, thành phố thuộc
+4|219.0|tỉnh, thành phố thuộc thành phố trực thuộc Trung ương, thị xã, thị trấn, đô thị mới;
+4|240.0|b) Quy hoạch nông thôn đối với huyện, xã;
+4|261.0|c) Quy hoạch khu chức năng đối với khu chức năng;
+4|282.0|d) Quy hoạch không gian ngầm đối với thành phố trực thuộc Trung ương;
+4|303.0|đ) Quy hoạch chuyên ngành hạ tầng kỹ thuật đối với thành phố trực thuộc
+4|319.9|Trung ương.
+4|341.0|3. Các cấp độ quy hoạch đô thị và nông thôn bao gồm quy hoạch chung, quy
+4|358.0|hoạch phân khu, quy hoạch chi tiết.
+4|379.0|4. Quy hoạch chung được lập cho thành phố, thị xã, thị trấn, đô thị mới,
+4|396.0|huyện, xã và khu chức năng là khu kinh tế, khu du lịch quốc gia được xác định
+4|412.9|trong quy hoạch vùng hoặc quy hoạch tỉnh hoặc quy hoạch chung thành phố
+4|430.0|trực thuộc Trung ương.
+4|451.7|5. Quy hoạch phân khu được lập cho các trường hợp sau đây:
+4|473.7|a) Khu vực theo yêu cầu quản lý, phát triển do Chính phủ quy định trong đô thị
+4|491.7|loại đặc biệt, đô thị loại I, đô thị loại II và đô thị mới có quy mô dân số dự báo
+4|509.7|tương đương đô thị loại I, đô thị loại II;
+4|531.7|b) Khu chức năng không phải là khu kinh tế, khu du lịch quốc gia, có quy mô
+4|549.7|diện tích, yêu cầu quản lý, phát triển do Chính phủ quy định;
+4|571.7|c) Khu vực cần phải lập quy hoạch phân khu để đấu thầu lựa chọn nhà đầu tư
+4|589.8|thực hiện dự án đầu tư có sử dụng đất theo quy định của pháp luật về đất đai.
+4|611.7|6. Quy hoạch chi tiết được lập cho các trường hợp sau đây:
+4|633.7|a) Khu vực có quy mô diện tích, yêu cầu quản lý, phát triển do Chính phủ quy
+4|651.7|định thuộc quy hoạch phân khu đã được phê duyệt hoặc thuộc quy hoạch chung đã
+4|669.7|được phê duyệt trong trường hợp không thuộc quy định tại khoản 5 Điều này;
+4|691.7|b) Cụm công nghiệp; khu vực được xác định để đấu giá quyền sử dụng đất
+4|709.8|theo pháp luật về đất đai; khu chức năng dịch vụ hỗ trợ phát triển kinh tế nông
+4|727.8|thôn được xác định, hình thành theo chương trình mục tiêu quốc gia xây dựng
+4|745.8|nông thôn mới hoặc chương trình mục tiêu quốc gia khác.
+5|87.7|7. Đối với các ô phố, tuyến đường đáp ứng các điều kiện sau đây thì không lập
+5|105.7|quy hoạch chi tiết mà thực hiện lập thiết kế đô thị riêng, trừ trường hợp phải lập
+5|123.7|quy chế quản lý kiến trúc theo quy định của pháp luật về kiến trúc:
+5|145.7|a) Thuộc khu vực đô thị đã cơ bản ổn định chức năng sử dụng của các lô đất,
+5|163.8|được định hướng bảo tồn, hạn chế phát triển và có quy hoạch phân khu đã được
+5|181.8|phê duyệt hoặc quy hoạch chung đã được phê duyệt trong trường hợp không thuộc
+5|199.8|quy định tại khoản 5 Điều này;
+5|221.7|b) Không thuộc trường hợp quy định tại điểm b khoản 6 Điều này.
+5|243.7|Điều 4. Loại đô thị và đơn vị hành chính
+5|265.7|1. Đô thị được phân thành 06 loại gồm loại đặc biệt, loại I, loại II, loại III, loại IV
+5|283.8|và loại V theo quy định của pháp luật về phân loại đô thị.
+5|305.7|2. Việc xác định tiêu chuẩn và phân loại đơn vị hành chính đô thị và đơn vị
+5|323.7|hành chính nông thôn thực hiện theo quy định của pháp luật về tổ chức chính
+5|341.7|quyền địa phương.
+5|363.7|3. Căn cứ vào tình hình phát triển kinh tế - xã hội của từng giai đoạn, Chính
+5|381.7|phủ trình Ủy ban Thường vụ Quốc hội quy định cụ thể về phân loại đô thị bảo đảm
+5|399.7|các xu hướng phát triển đô thị xanh, thông minh, hiện đại, bền vững và thích ứng
+5|417.7|với biến đổi khí hậu.
+5|439.7|Điều 5. Các trường hợp lập quy hoạch đô thị và nông thôn liên quan đến
+5|457.8|phạm vi quy hoạch và địa giới đơn vị hành chính
+5|479.7|1. Trường hợp địa giới hành chính của thành phố, thị xã, thị trấn, huyện, xã
+5|497.7|nằm hoàn toàn trong phạm vi quy hoạch của khu kinh tế, khu du lịch quốc gia thì
+5|515.7|khi lập quy hoạch chung khu kinh tế, khu du lịch quốc gia phải thể hiện đầy đủ nội
+5|533.7|dung định hướng phát triển của thành phố, thị xã, thị trấn, huyện, xã mà không
+5|551.7|phải lập riêng quy hoạch chung đối với từng thành phố, thị xã, thị trấn, huyện, xã.
+5|573.7|2. Trường hợp địa giới hành chính của thành phố, thị xã, thị trấn, huyện, xã và
+5|591.7|phạm vi quy hoạch của khu kinh tế, khu du lịch quốc gia có khu vực bị chồng lấn
+5|609.7|thì khi lập quy hoạch chung thành phố, thị xã, thị trấn, huyện, xã, khu kinh tế, khu
+5|627.7|du lịch quốc gia phải đáp ứng yêu cầu về tính đồng bộ, thống nhất giữa nội dung
+5|645.7|các loại quy hoạch tại khu vực chồng lấn.
+5|667.7|3. Trường hợp khu kinh tế, khu du lịch quốc gia có phạm vi quy hoạch nằm
+5|685.8|hoàn toàn trong địa giới hành chính của thành phố, thị xã thì khi lập quy hoạch
+5|703.8|chung thành phố, thị xã phải thể hiện đầy đủ nội dung của quy hoạch chung khu
+5|721.8|kinh tế, khu du lịch quốc gia mà không phải lập riêng quy hoạch chung khu kinh
+5|739.8|tế, khu du lịch quốc gia.
+6|88.5|4. Trường hợp khu kinh tế, khu du lịch quốc gia có phạm vi quy hoạch nằm
+6|107.5|hoàn toàn trong địa giới hành chính của huyện thì lập quy hoạch chung khu kinh
+6|126.5|tế, khu du lịch quốc gia mà không phải lập riêng quy hoạch chung huyện. Phần
+6|145.5|diện tích còn lại của huyện (nếu có) được lập quy hoạch chung xã, thị trấn.
+6|168.6|5. Trường hợp thành phố là đô thị loại I, đô thị mới có quy mô dân số dự báo
+6|187.5|tương đương đô thị loại I thuộc thành phố trực thuộc Trung ương thì khi lập quy
+6|206.5|hoạch chung thành phố trực thuộc trung ương phải thể hiện đầy đủ nội dung quy
+6|225.5|hoạch chung đô thị loại I, đô thị mới có quy mô dân số dự báo tương đương đô thị
+6|244.5|loại I mà không phải lập riêng quy hoạch chung đô thị loại I, đô thị mới có quy mô
+6|263.5|dân số dự báo tương đương đô thị loại I thuộc thành phố trực thuộc Trung ương.
+6|286.5|6. Trường hợp thành phố, thị xã, thị trấn, huyện, xã được định hướng điều
+6|305.5|chỉnh địa giới đơn vị hành chính tại quy hoạch tỉnh hoặc quy hoạch chung thành
+6|324.5|phố trực thuộc Trung ương thì thực hiện lập quy hoạch chung thành phố, thị xã, thị
+6|343.5|trấn, huyện, xã theo địa giới đơn vị hành chính dự kiến điều chỉnh.
+6|366.6|7. Trường hợp huyện, xã được định hướng là đô thị mới thì không lập quy
+6|385.5|hoạch chung huyện, quy hoạch chung xã mà lập quy hoạch chung đô thị phù hợp
+6|404.5|với đơn vị hành chính đô thị được định hướng thành lập.
+6|426.7|8. Trường hợp huyện thuộc thành phố trực thuộc trung ương có trên 50% diện
+6|444.7|tích tự nhiên đã được định hướng phát triển đô thị theo quy hoạch chung thành phố
+6|462.7|trực thuộc Trung ương thì không lập quy hoạch chung huyện mà lập quy hoạch
+6|480.7|phân khu đối với phần diện tích đã được định hướng phát triển đô thị phù hợp với
+6|498.7|quy hoạch chung thành phố trực thuộc Trung ương. Phần diện tích còn lại của huyện
+6|516.7|được lập quy hoạch chung xã.
+6|538.7|Điều 6. Yêu cầu đối với quy hoạch đô thị và nông thôn
+6|560.7|1. Cụ thể hóa, phù hợp với quy hoạch cấp quốc gia, quy hoạch vùng, quy
+6|578.7|hoạch tỉnh; phù hợp với mục tiêu phát triển kinh tế - xã hội, bảo đảm quốc phòng,
+6|596.7|an ninh; bảo đảm tính thống nhất với quy hoạch phát triển các ngành trong phạm vi
+6|614.7|lập quy hoạch; bảo đảm công khai, minh bạch, hài hòa lợi ích giữa Nhà nước,
+6|632.7|người dân và doanh nghiệp.
+6|654.7|2. Dự báo chỉ tiêu kinh tế - kỹ thuật bảo đảm cơ sở khoa học, đáp ứng yêu cầu
+6|672.7|thực tế và phù hợp với xu thế phát triển của đô thị, nông thôn, khu chức năng; tuân
+6|690.7|thủ quy chuẩn về quy hoạch đô thị và nông thôn, khai thác và sử dụng hợp lý tài
+6|708.7|nguyên thiên nhiên, đất đai; đáp ứng yêu cầu phát triển xanh, thông minh, hiện đại,
+6|726.7|bền vững, thích ứng với biến đổi khí hậu, phòng ngừa hiểm họa, ảnh hưởng đến
+6|744.7|cộng đồng.
+7|87.7|3. Bảo đảm phát triển đô thị có tính đến định hướng giao thông công cộng,
+7|105.7|khai thác hiệu quả quỹ đất để thực hiện xây dựng khu vực đầu mối giao thông công
+7|123.7|cộng kết hợp với việc phát triển mới, cải tạo, chỉnh trang đô thị.
+7|146.5|4. Bảo đảm tính đồng bộ về không gian kiến trúc cảnh quan, hệ thống công
+7|165.5|trình hạ tầng kỹ thuật, công trình hạ tầng xã hội và không gian ngầm; phát triển hài
+7|184.5|hòa giữa đô thị, nông thôn và khu chức năng; bảo đảm gắn kết chặt chẽ, đồng bộ
+7|203.5|giữa khu vực phát triển mới và khu vực hiện hữu; giữ gìn, phát huy bản sắc; bảo
+7|222.5|tồn, bảo vệ, phát huy các giá trị văn hóa truyền thống, các di tích lịch sử văn hóa,
+7|241.5|giá trị các công trình kiến trúc đặc trưng của từng địa phương.
+7|263.7|5. Đáp ứng nhu cầu về nhà ở, nhà ở xã hội và hệ thống công trình hạ tầng xã
+7|281.7|hội, bảo đảm khả năng tiếp cận của người dân.
+7|303.7|6. Đáp ứng nhu cầu về hạ tầng kỹ thuật; bảo đảm sự kết nối đồng bộ, thống
+7|321.7|nhất giữa các hệ thống công trình hạ tầng kỹ thuật trong khu vực quy hoạch với
+7|339.7|các công trình hạ tầng kỹ thuật ngoài khu vực quy hoạch.
+7|361.7|7. Bảo đảm tính kế thừa các quy hoạch đã được phê duyệt; nghiên cứu, đề xuất
+7|379.8|các giải pháp phù hợp đối với khu vực hiện trạng, khu dân cư hiện hữu hợp pháp,
+7|397.8|đã ổn định.
+7|419.7|8. Khi lập, điều chỉnh quy hoạch để cải tạo, chỉnh trang đô thị phải đánh giá
+7|437.7|đầy đủ về pháp lý, hiện trạng sử dụng đất, công trình hạ tầng kỹ thuật, công trình
+7|455.7|hạ tầng xã hội và không gian ngầm (nếu có), các yếu tố về văn hóa - xã hội, môi
+7|473.7|trường, giá trị kiến trúc cảnh quan của khu vực lập quy hoạch để có giải pháp hợp
+7|491.7|lý nhằm khai thác, sử dụng tiết kiệm, hiệu quả đất đô thị, bảo đảm yêu cầu sử dụng
+7|509.7|về hạ tầng kỹ thuật và hạ tầng xã hội, giữ gìn, phát huy được bản sắc, không gian
+7|527.7|kiến trúc và cảnh quan đô thị.
+7|549.7|9. Thời hạn quy hoạch chung đô thị và nông thôn được phân kỳ theo các giai
+7|567.7|đoạn phù hợp với thời kỳ quy hoạch theo quy định của Luật Quy hoạch.
+7|589.7|Điều 7. Nguyên tắc trong hoạt động quy hoạch đô thị và nông thôn
+7|611.7|1. Các quy hoạch đô thị và nông thôn phải được lập, thẩm định, phê duyệt bảo
+7|629.7|đảm tính đồng bộ, phù hợp giữa các loại và cấp độ quy hoạch theo các nguyên tắc
+7|647.7|sau đây:
+7|669.7|a) Các quy hoạch chung có thể được lập đồng thời với nhau; trường hợp quy
+7|687.7|hoạch chung khác cấp thẩm quyền phê duyệt thì quy hoạch chung có cấp thẩm
+7|705.7|quyền phê duyệt cao hơn phải được phê duyệt trước; trường hợp quy hoạch chung
+7|723.7|có cùng cấp thẩm quyền phê duyệt thì quy hoạch chung được lập, thẩm định xong
+7|741.7|trước được phê duyệt trước;
+8|87.7|b) Quy hoạch phân khu cụ thể hóa quy hoạch chung về: mục tiêu phát triển;
+8|105.7|chỉ tiêu kinh tế - kỹ thuật; định hướng phát triển, tổ chức không gian và phân khu
+8|123.7|chức năng; định hướng phát triển hệ thống công trình hạ tầng kỹ thuật, công trình
+8|141.7|hạ tầng xã hội và không gian ngầm (nếu có). Nội dung, yêu cầu và nguyên tắc bảo
+8|159.7|đảm cụ thể hóa phải được xác định, quy định rõ trong quy hoạch;
+8|181.7|c) Quy hoạch chi tiết cụ thể hóa quy hoạch phân khu hoặc quy hoạch chung
+8|199.8|đối với trường hợp không quy định lập quy hoạch phân khu về: mục tiêu, yêu cầu
+8|217.8|đầu tư phát triển; phương án và yêu cầu tổ chức không gian, kiến trúc cảnh quan;
+8|235.8|chỉ tiêu kinh tế - kỹ thuật; chức năng, chỉ tiêu sử dụng đất quy hoạch; giải pháp
+8|253.8|quy hoạch hệ thống công trình hạ tầng kỹ thuật, công trình hạ tầng xã hội. Nội
+8|271.8|dung, yêu cầu và nguyên tắc bảo đảm cụ thể hóa phải được xác định, quy định rõ
+8|289.8|trong quy hoạch;
+8|311.7|d) Quy hoạch không gian ngầm và quy hoạch chuyên ngành hạ tầng kỹ thuật
+8|329.7|đối với một thành phố trực thuộc Trung ương phải đồng bộ với nhau; cụ thể hóa
+8|347.7|mục tiêu phát triển, định hướng quy hoạch không gian ngầm và hệ thống công
+8|365.7|trình hạ tầng kỹ thuật khung; thống nhất và đồng bộ với định hướng phát triển
+8|383.7|không gian, kiến trúc cảnh quan tại quy hoạch chung thành phố trực thuộc Trung
+8|401.7|ương. Nội dung, yêu cầu và nguyên tắc bảo đảm cụ thể hóa phải được xác định,
+8|419.7|quy định rõ trong quy hoạch.
+8|441.7|2. Cơ quan, tổ chức, cá nhân khi thực hiện các chương trình, kế hoạch đầu tư
+8|459.7|xây dựng, quản lý thực hiện các dự án đầu tư xây dựng tại đô thị, nông thôn, thực
+8|477.7|hiện quản lý không gian, kiến trúc cảnh quan hoặc thực hiện các hoạt động khác có
+8|495.7|liên quan đến quy hoạch đô thị và nông thôn phải tuân thủ quy hoạch đô thị và
+8|513.7|nông thôn, thiết kế đô thị riêng đã được phê duyệt; tuân thủ quy định quản lý theo
+8|531.7|quy hoạch đã được ban hành.
+8|553.7|Điều 8. Bảo đảm sự phù hợp của dự án đầu tư xây dựng với quy hoạch đô
+8|571.8|thị và nông thôn
+8|593.7|1. Quy hoạch đô thị và nông thôn là cơ sở để lập dự án đầu tư xây dựng, bảo
+8|611.7|đảm sự phù hợp của dự án đầu tư xây dựng đối với từng loại, cấp độ quy hoạch đô
+8|629.7|thị và nông thôn, thiết kế đô thị riêng. Chính phủ quy định chi tiết khoản này.
+8|651.7|2. Việc xác định quy hoạch được thực hiện để bảo đảm sự phù hợp của dự án
+8|669.7|đầu tư xây dựng với quy hoạch trong trường hợp có sự mâu thuẫn giữa các quy
+8|687.7|hoạch đô thị và nông thôn thực hiện theo quy định sau đây:
+8|709.7|a) Khi có sự mâu thuẫn giữa các quy hoạch đô thị và nông thôn cùng cấp độ,
+8|727.8|cùng cấp thẩm quyền phê duyệt quy hoạch thì cơ quan có thẩm quyền phê duyệt
+8|745.8|quy hoạch quyết định quy hoạch được thực hiện; trường hợp cùng cấp độ, khác cấp
+9|87.7|thẩm quyền phê duyệt quy hoạch thì cơ quan có thẩm quyền phê duyệt quy hoạch
+9|105.7|cao hơn quyết định quy hoạch được thực hiện. Các nội dung đã được cấp có thẩm
+9|123.7|quyền phê duyệt quy hoạch quyết định thực hiện phải được cập nhật và thể hiện
+9|141.7|trong hồ sơ quy hoạch;
+9|163.7|b) Khi có sự mâu thuẫn giữa các quy hoạch đô thị và nông thôn khác nhau về
+9|181.8|cấp độ thì các cơ quan tổ chức lập quy hoạch thực hiện rà soát, báo cáo cấp có
+9|199.8|thẩm quyền phê duyệt quy hoạch để thực hiện việc điều chỉnh quy hoạch theo quy
+9|217.8|định tại Chương III của Luật này;
+9|239.7|c) Trình tự, thủ tục báo cáo, quyết định quy hoạch được thực hiện trong trường
+9|257.7|hợp quy định tại điểm a khoản này thực hiện theo quy định của Chính phủ, bảo
+9|275.7|đảm yêu cầu đối với quy hoạch đô thị và nông thôn và nguyên tắc trong hoạt động
+9|293.7|quy hoạch đô thị và nông thôn quy định tại Điều 6 và Điều 7 của Luật này.
+9|315.7|Điều 9. Yêu cầu về bảo vệ môi trường trong quy hoạch đô thị và nông thôn
+9|337.7|1. Yêu cầu về bảo vệ môi trường là một nội dung của quy hoạch đô thị và
+9|355.8|nông thôn.
+9|377.7|2. Yêu cầu về bảo vệ môi trường trong quy hoạch đô thị và nông thôn bao gồm
+9|395.7|các nội dung sau đây:
+9|417.7|a) Đánh giá hiện trạng môi trường đô thị, nông thôn và khu chức năng về điều
+9|435.7|kiện khí tượng thủy văn, chất lượng nước, không khí, hệ sinh thái, địa chất, xói
+9|453.7|mòn đất; chất thải rắn, nước thải, tiếng ồn; khai thác và sử dụng tài nguyên, thay
+9|471.7|đổi khí hậu;
+9|493.7|b) Dự báo các nguồn gây ô nhiễm, diễn biến môi trường trong quá trình tổ
+9|511.8|chức lập và thực hiện quy hoạch đô thị và nông thôn;
+9|533.7|c) Đề ra các giải pháp về bảo vệ môi trường.
+9|555.7|Điều 10. Kinh phí cho hoạt động quy hoạch đô thị và nông thôn
+9|577.7|1. Nhà nước bảo đảm kinh phí cho hoạt động quy hoạch đô thị và nông thôn
+9|595.8|theo quy định của pháp luật về ngân sách nhà nước.
+9|617.7|2. Nguồn kinh phí phục vụ cho hoạt động quy hoạch đô thị và nông thôn
+9|635.7|bao gồm:
+9|657.7|a) Kinh phí chi thường xuyên từ ngân sách nhà nước;
+9|679.7|b) Kinh phí của tổ chức được lựa chọn làm chủ đầu tư;
+9|701.7|c) Nguồn kinh phí hợp pháp khác.
+9|723.7|3. Kinh phí cho hoạt động quy hoạch đô thị và nông thôn được sử dụng đối với
+9|741.7|các công việc sau đây:
+10|87.7|a) Khảo sát địa hình phục vụ lập quy hoạch đô thị và nông thôn;
+10|109.0|b) Lập và điều chỉnh, lấy ý kiến, thẩm định, phê duyệt nhiệm vụ quy hoạch,
+10|126.0|quy hoạch đô thị và nông thôn;
+10|147.0|c) Quản lý nghiệp vụ công tác lập quy hoạch đô thị và nông thôn;
+10|168.0|d) Công bố, công khai quy hoạch đô thị và nông thôn;
+10|189.0|đ) Cắm mốc theo quy hoạch đô thị và nông thôn;
+10|210.0|e) Lập báo cáo rà soát quy hoạch; tổ chức đấu thầu; tổ chức thi tuyển ý tưởng
+10|226.9|quy hoạch;
+10|248.7|g) Xây dựng, quản lý, vận hành cơ sở dữ liệu quy hoạch đô thị và nông thôn;
+10|270.7|h) Công việc khác liên quan đến hoạt động quy hoạch đô thị và nông thôn.
+10|292.7|4. Việc quản lý kinh phí cho hoạt động quy hoạch đô thị và nông thôn thực
+10|310.8|hiện theo pháp luật về ngân sách nhà nước, pháp luật về quy hoạch và pháp luật có
+10|328.8|liên quan. Chính phủ quy định chi tiết khoản này.
+10|350.7|5. Bộ trưởng Bộ Xây dựng ban hành định mức, phương pháp lập và quản lý
+10|368.7|chi phí cho hoạt động quy hoạch đô thị và nông thôn.
+10|390.7|Điều 11. Nguồn lực hỗ trợ hoạt động quy hoạch đô thị và nông thôn
+10|412.7|1. Nguồn lực hỗ trợ hoạt động quy hoạch đô thị và nông thôn bao gồm:
+10|434.0|a) Kinh phí tài trợ của các tổ chức, cá nhân trong nước và nước ngoài cho hoạt
+10|451.0|động quy hoạch đô thị và nông thôn. Kinh phí tài trợ được thu vào ngân sách nhà
+10|468.0|nước và sử dụng theo quy định của pháp luật về ngân sách nhà nước;
+10|489.0|b) Kết quả nghiên cứu của cơ quan, tổ chức, chuyên gia, được cơ quan, tổ chức
+10|505.9|có trách nhiệm tổ chức lập quy hoạch đô thị và nông thôn tiếp nhận;
+10|527.0|c) Nguồn tài trợ giải thưởng cho các tổ chức, cá nhân có ý tưởng quy hoạch đô
+10|544.0|thị và nông thôn được lựa chọn trên cơ sở kết quả thi tuyển ý tưởng quy hoạch do
+10|561.0|cơ quan, tổ chức có trách nhiệm tổ chức lập quy hoạch tổ chức;
+10|582.7|d) Tổ chức hội nghị, hội thảo, tập huấn, nghiên cứu, khảo sát, đào tạo trong
+10|600.7|nước và nước ngoài.
+10|622.7|2. Nguyên tắc hỗ trợ và sử dụng nguồn lực hỗ trợ hoạt động quy hoạch đô thị
+10|640.8|và nông thôn của tổ chức, cá nhân trong nước và nước ngoài bao gồm:
+10|662.7|a) Bảo đảm khách quan, công khai, minh bạch, đúng mục tiêu, mục đích, tiết
+10|680.7|kiệm, hiệu quả;
+10|702.7|b) Tự nguyện, vì lợi ích chung của cộng đồng và xã hội, không vụ lợi;
+10|724.7|c) Tổ chức, cá nhân trong nước và tổ chức, cá nhân nước ngoài không tài trợ,
+10|742.8|thanh toán kinh phí trực tiếp cho tổ chức tư vấn lập quy hoạch.
+11|87.7|3. Chính phủ quy định việc tiếp nhận, quản lý, sử dụng nguồn lực hỗ trợ hoạt
+11|105.7|động quy hoạch đô thị và nông thôn.
+11|127.7|Điều 12. Trách nhiệm của cơ quan quản lý nhà nước về quy hoạch đô thị
+11|145.8|và nông thôn
+11|167.7|1. Chính phủ thống nhất quản lý nhà nước về quy hoạch đô thị và nông thôn
+11|185.7|trong phạm vi cả nước.
+11|207.7|2. Bộ Xây dựng là cơ quan đầu mối giúp Chính phủ thống nhất quản lý nhà
+11|225.7|nước về quy hoạch đô thị và nông thôn.
+11|247.7|3. Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, có
+11|265.8|trách nhiệm phối hợp với Bộ Xây dựng thực hiện quản lý nhà nước về quy hoạch
+11|283.8|đô thị và nông thôn.
+11|305.7|4. Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình,
+11|323.7|thực hiện quản lý nhà nước về quy hoạch đô thị và nông thôn trong địa bàn do
+11|341.7|mình quản lý theo quy định.
+11|363.7|Điều 13. Hợp tác quốc tế trong hoạt động quy hoạch đô thị và nông thôn
+11|385.7|1. Việc hợp tác quốc tế trong hoạt động quy hoạch đô thị và nông thôn được
+11|403.8|thực hiện trên cơ sở bình đẳng, cùng có lợi, tôn trọng độc lập, chủ quyền, toàn vẹn
+11|421.8|lãnh thổ, pháp luật của mỗi bên và pháp luật quốc tế.
+11|443.7|2. Nội dung hợp tác quốc tế trong hoạt động quy hoạch đô thị và nông thôn
+11|461.7|bao gồm:
+11|483.7|a) Nghiên cứu khoa học, ứng dụng, chuyển giao công nghệ và trao đổi thông
+11|501.7|tin về quy hoạch đô thị và nông thôn;
+11|523.7|b) Đào tạo, bồi dưỡng, nâng cao trình độ nguồn nhân lực cho hoạt động quy
+11|541.8|hoạch đô thị và nông thôn;
+11|563.7|c) Khảo sát, chia sẻ kinh nghiệm trong hoạt động quy hoạch đô thị và nông thôn;
+11|585.7|d) Hỗ trợ kỹ thuật trong hoạt động quy hoạch đô thị và nông thôn; xây dựng cơ
+11|603.7|sở dữ liệu quy hoạch đô thị và nông thôn;
+11|625.7|đ) Hỗ trợ nguồn lực trong hoạt động quy hoạch đô thị và nông thôn.
+11|647.7|Điều 14. Các hành vi bị nghiêm cấm trong hoạt động quy hoạch đô thị và
+11|665.7|nông thôn
+11|687.7|1. Can thiệp trái pháp luật vào hoạt động quy hoạch đô thị và nông thôn.
+11|709.7|2. Cố ý công bố, cung cấp sai hoặc không công bố, không cung cấp thông tin
+11|727.8|quy hoạch đô thị và nông thôn theo quy định của Luật này; hủy hoại, làm giả hoặc
+11|745.8|làm sai lệch hồ sơ, giấy tờ, tài liệu.
+12|87.7|3. Phá hoại, cố ý làm sai lệch mốc quy hoạch đô thị và nông thôn.
+12|109.7|4. Tiếp nhận, quản lý, sử dụng nguồn kinh phí hỗ trợ hoạt động quy hoạch đô
+12|127.8|thị và nông thôn không đúng quy định tại Luật này.
+12|162.7|Chương II
+12|180.7|LẬP, THẨM ĐỊNH, PHÊ DUYỆT
+12|198.7|QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
+12|233.7|Mục 1
+12|251.7|CĂN CỨ, TRÌNH TỰ VÀ TRÁCH NHIỆM
+12|269.7|TỔ CHỨC LẬP QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
+12|308.7|Điều 15. Căn cứ lập quy hoạch đô thị và nông thôn
+12|330.7|1. Quy hoạch đô thị và nông thôn được lập theo các căn cứ sau đây:
+12|353.5|a) Cơ sở dữ liệu nền địa lý quốc gia, hệ thống bản đồ địa hình quốc gia được
+12|372.5|thành lập theo quy định pháp luật về đo đạc và bản đồ;
+12|395.5|b) Tài liệu, số liệu về điều kiện tự nhiên, kinh tế - xã hội của địa phương,
+12|414.5|ngành liên quan;
+12|437.5|c) Kết quả việc thực hiện quy hoạch đô thị và nông thôn giai đoạn trước;
+12|460.5|d) Quy chuẩn về quy hoạch đô thị và nông thôn và quy chuẩn, tiêu chuẩn
+12|479.5|ngành có liên quan.
+12|502.5|2. Các cấp độ quy hoạch được lập theo căn cứ quy định tại khoản 1 Điều này
+12|521.5|và các quy định sau đây:
+12|544.5|a) Quy hoạch chung được lập căn cứ vào chiến lược phát triển kinh tế - xã hội,
+12|563.5|quốc phòng, an ninh, quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh;
+12|586.5|b) Quy hoạch phân khu được lập căn cứ vào một trong các quy hoạch chung
+12|605.5|đô thị loại đặc biệt, đô thị loại I, đô thị loại II, đô thị mới có quy mô dân số dự báo
+12|624.5|tương đương đô thị loại I, đô thị loại II hoặc quy hoạch chung huyện hoặc quy
+12|643.5|hoạch tỉnh hoặc quy hoạch vùng (nếu có);
+12|666.6|c) Quy hoạch chi tiết được lập căn cứ vào một trong các quy hoạch chung đô
+12|685.5|thị loại III, đô thị loại IV, đô thị loại V, đô thị mới có quy mô dân số dự báo tương
+12|704.5|đương đô thị loại III, đô thị loại IV, đô thị loại V hoặc quy hoạch chung huyện
+12|723.5|hoặc quy hoạch chung xã hoặc quy hoạch chung khu kinh tế hoặc quy hoạch chung
+12|742.5|khu du lịch quốc gia hoặc quy hoạch phân khu.
+13|87.7|3. Quy hoạch không gian ngầm, quy hoạch chuyên ngành hạ tầng kỹ thuật
+13|105.7|được lập theo căn cứ quy định tại khoản 1 Điều này và căn cứ vào quy hoạch
+13|123.7|chung thành phố trực thuộc Trung ương, quy hoạch tỉnh.
+13|145.7|Điều 16. Trình tự lập, thẩm định, phê duyệt nhiệm vụ quy hoạch, quy
+13|163.8|hoạch đô thị và nông thôn
+13|185.7|1. Trình tự lập, thẩm định, phê duyệt nhiệm vụ quy hoạch, quy hoạch đô thị và
+13|203.7|nông thôn bao gồm:
+13|225.0|a) Lựa chọn tổ chức tư vấn lập nhiệm vụ quy hoạch (nếu có);
+13|246.0|b) Lập nhiệm vụ quy hoạch;
+13|267.0|c) Thẩm định nhiệm vụ quy hoạch;
+13|288.0|d) Phê duyệt nhiệm vụ quy hoạch;
+13|309.0|đ) Lựa chọn tổ chức tư vấn lập quy hoạch;
+13|330.0|e) Lập quy hoạch;
+13|351.7|g) Thẩm định quy hoạch;
+13|373.7|h) Phê duyệt quy hoạch.
+13|395.7|2. Trường hợp lập quy hoạch chi tiết đối với khu công nghiệp, khu chế xuất,
+13|413.7|khu công nghệ cao, khu nông nghiệp ứng dụng công nghệ cao, khu lâm nghiệp ứng
+13|431.7|dụng công nghệ cao, khu công nghệ thông tin tập trung, khu đầu mối hạ tầng kỹ
+13|449.7|thuật và cụm công nghiệp tại khu vực đã có quy hoạch chung hoặc quy hoạch phân
+13|467.7|khu đã được phê duyệt thì không phải thực hiện việc lập, thẩm định, phê duyệt
+13|485.7|nhiệm vụ quy hoạch quy định tại các điểm a, b, c và d khoản 1 Điều này.
+13|507.7|3. Chính phủ quy định chi tiết trình tự, thủ tục lập, thẩm định, phê duyệt nhiệm
+13|525.7|vụ quy hoạch, quy hoạch đô thị và nông thôn.
+13|547.7|4. Bộ trưởng Bộ Xây dựng quy định chi tiết hồ sơ nhiệm vụ quy hoạch, hồ sơ
+13|565.8|quy hoạch đô thị và nông thôn.
+13|587.7|Điều 17. Trách nhiệm tổ chức lập nhiệm vụ quy hoạch, quy hoạch đô thị
+13|605.7|và nông thôn
+13|627.7|1. Bộ Xây dựng tổ chức lập nhiệm vụ quy hoạch, quy hoạch đô thị và nông
+13|645.7|thôn sau đây:
+13|667.7|a) Quy hoạch chung đô thị mới có phạm vi quy hoạch liên quan đến địa giới
+13|685.8|đơn vị hành chính của từ 02 tỉnh trở lên;
+13|707.7|b) Quy hoạch đô thị, quy hoạch khu chức năng do Thủ tướng Chính phủ giao.
+13|729.7|2. Cơ quan, tổ chức do Thủ tướng Chính phủ thành lập được giao quản lý khu
+13|747.7|chức năng tổ chức lập nhiệm vụ quy hoạch, quy hoạch khu chức năng đó.
+14|88.9|3. Cơ quan, tổ chức trực thuộc Ủy ban nhân dân cấp tỉnh được giao quản lý
+14|108.4|khu chức năng tổ chức lập nhiệm vụ quy hoạch, quy hoạch khu chức năng đó.
+14|131.9|4. Trừ trường hợp quy định tại các khoản 1, 2 và 3 Điều này, Ủy ban nhân dân
+14|151.5|cấp tỉnh tổ chức lập nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn thuộc
+14|171.0|phạm vi địa giới đơn vị hành chính do mình quản lý trong các trường hợp sau đây:
+14|193.7|a) Quy hoạch chung thành phố trực thuộc Trung ương, quy hoạch chung khu
+14|212.2|kinh tế, quy hoạch chung khu du lịch quốc gia;
+14|234.7|b) Quy hoạch chung đô thị mới có quy mô dân số dự báo tương đương đô thị
+14|253.2|loại I; quy hoạch chung đô thị mới có phạm vi quy hoạch liên quan đến địa giới
+14|271.6|đơn vị hành chính của từ 02 đơn vị hành chính cấp huyện trực thuộc trở lên;
+14|294.2|c) Quy hoạch không gian ngầm, quy hoạch chuyên ngành hạ tầng kỹ thuật đối
+14|312.7|với thành phố trực thuộc Trung ương;
+14|335.2|d) Quy hoạch phân khu, quy hoạch chi tiết của khu vực có phạm vi quy hoạch
+14|353.7|liên quan đến địa giới đơn vị hành chính của từ 02 đơn vị hành chính cấp huyện
+14|372.1|trực thuộc trở lên;
+14|394.7|đ) Quy hoạch chung, quy hoạch phân khu, quy hoạch chi tiết khu vực có ý
+14|413.2|nghĩa quan trọng quốc gia về chính trị, văn hóa, lịch sử, an ninh, quốc phòng được
+14|431.7|xác định trong quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch chung thành
+14|450.1|phố trực thuộc Trung ương do Thủ tướng Chính phủ giao.
+14|472.7|5. Trừ trường hợp quy định tại các khoản 2, 3, 4, 7 và 8 Điều này, Ủy ban nhân
+14|491.2|dân cấp huyện tổ chức lập nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
+14|509.7|thuộc phạm vi địa giới đơn vị hành chính do mình quản lý trong các trường hợp
+14|528.1|sau đây:
+14|550.7|a) Quy hoạch chung thành phố thuộc tỉnh, quy hoạch chung thành phố thuộc
+14|569.2|thành phố trực thuộc Trung ương, quy hoạch chung thị xã, quy hoạch chung thị
+14|587.7|trấn; quy hoạch chung đô thị mới có phạm vi quy hoạch thuộc địa giới hành chính
+14|606.1|của huyện; quy hoạch chung huyện;
+14|628.7|b) Quy hoạch phân khu, quy hoạch chi tiết thuộc phạm vi địa giới đơn vị hành
+14|647.2|chính do mình quản lý hoặc có phạm vi liên quan đến địa giới đơn vị hành chính
+14|665.7|của từ 02 đơn vị hành chính cấp xã trực thuộc trở lên.
+14|688.2|6. Trừ trường hợp quy định tại các khoản 5, 7 và 8 Điều này, Ủy ban nhân dân
+14|706.6|cấp xã tổ chức lập nhiệm vụ quy hoạch, quy hoạch chung xã, quy hoạch chi tiết
+14|725.2|khu dân cư nông thôn và các khu vực xây dựng thuộc phạm vi địa giới đơn vị hành
+14|743.7|chính do mình quản lý.
+15|88.5|7. Cơ quan, tổ chức có chức năng quản lý đầu tư xây dựng, đất đai tổ chức lập
+15|107.5|nhiệm vụ quy hoạch, quy hoạch phân khu hoặc quy hoạch chi tiết khu vực để đấu
+15|126.5|giá quyền sử dụng đất hoặc đấu thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư có
+15|145.5|sử dụng đất khi được Ủy ban nhân dân cấp tỉnh, Ủy ban nhân dân cấp huyện giao.
+15|168.6|8. Nhà đầu tư theo quy định của pháp luật về đầu tư và pháp luật có liên quan
+15|187.5|đã được lựa chọn để thực hiện dự án đầu tư tổ chức lập nhiệm vụ quy hoạch, quy
+15|206.5|hoạch phân khu khu chức năng, quy hoạch chi tiết tại khu vực đã được xác định để
+15|225.5|thực hiện dự án đầu tư.
+15|247.7|9. Cơ quan tổ chức lập quy hoạch đô thị và nông thôn quy định tại Điều này
+15|265.8|được giao cơ quan, đơn vị trực thuộc tổ chức lập hoặc lựa chọn tổ chức tư vấn có
+15|283.8|đủ năng lực chuyên môn, phù hợp với yêu cầu của nội dung công việc theo quy
+15|301.8|định tại khoản 1 Điều 18 của Luật này để thực hiện lập nhiệm vụ quy hoạch hoặc
+15|319.8|hồ sơ điều chỉnh cục bộ quy hoạch.
+15|341.7|10. Cơ quan tổ chức lập quy hoạch là Bộ Xây dựng, Ủy ban nhân dân cấp tỉnh,
+15|359.7|Ủy ban nhân dân cấp huyện được giao trách nhiệm lập nhiệm vụ quy hoạch, quy
+15|377.7|hoạch đô thị và nông thôn cho cơ quan, đơn vị trực thuộc trên nguyên tắc bảo đảm
+15|395.7|tính độc lập giữa việc lập và thẩm định nhiệm vụ quy hoạch, quy hoạch đô thị và
+15|413.7|nông thôn.
+15|435.7|Điều 18. Điều kiện của tổ chức tư vấn, cá nhân tham gia lập nhiệm vụ quy
+15|453.7|hoạch, quy hoạch đô thị và nông thôn
+15|475.7|1. Tổ chức tư vấn trong nước, tổ chức tư vấn nước ngoài lập nhiệm vụ quy
+15|493.8|hoạch, quy hoạch đô thị và nông thôn phải đáp ứng đủ điều kiện năng lực theo quy
+15|511.8|định của pháp luật. Tổ chức tư vấn nước ngoài lập nhiệm vụ quy hoạch, quy hoạch
+15|529.8|đô thị và nông thôn tại Việt Nam nếu không đăng ký hoạt động thì phải được cơ
+15|547.8|quan quản lý nhà nước có thẩm quyền cấp giấy phép hoạt động.
+15|569.7|2. Cá nhân trong nước, cá nhân nước ngoài tham gia lập nhiệm vụ quy hoạch,
+15|587.7|quy hoạch đô thị và nông thôn phải đáp ứng đủ điều kiện năng lực theo quy định
+15|605.7|của pháp luật hoặc theo thỏa thuận thừa nhận lẫn nhau về chuyên môn, hành nghề
+15|623.7|giữa Việt Nam và các nước.
+15|645.7|3. Chính phủ quy định chi tiết Điều này.
+15|667.7|Điều 19. Lựa chọn tổ chức tư vấn lập nhiệm vụ quy hoạch, quy hoạch đô
+15|685.8|thị và nông thôn; thi tuyển ý tưởng quy hoạch đô thị và nông thôn
+15|707.7|1. Việc lựa chọn tổ chức tư vấn lập nhiệm vụ quy hoạch, quy hoạch đô thị và
+15|725.7|nông thôn sử dụng vốn ngân sách nhà nước thực hiện theo quy định của Luật này
+15|743.7|và pháp luật về đấu thầu.
+16|87.7|2. Cơ quan, tổ chức có trách nhiệm tổ chức lập quy hoạch đô thị và nông thôn
+16|105.7|quyết định hình thức lựa chọn tổ chức tư vấn lập nhiệm vụ quy hoạch, quy hoạch
+16|123.7|đô thị và nông thôn theo một trong các hình thức sau đây:
+16|145.7|a) Tổ chức lựa chọn tổ chức tư vấn theo một trong các hình thức lựa chọn nhà
+16|163.8|thầu theo quy định của pháp luật về đấu thầu;
+16|185.7|b) Tổ chức thi tuyển ý tưởng quy hoạch đô thị và nông thôn theo quy định của
+16|203.7|Luật này và pháp luật về đấu thầu.
+16|225.0|3. Khuyến khích cơ quan, tổ chức có trách nhiệm tổ chức lập quy hoạch đô thị
+16|241.9|và nông thôn tổ chức thi tuyển ý tưởng quy hoạch đối với quy hoạch chung các đô
+16|259.0|thị là thành phố trực thuộc Trung ương, quy hoạch chung các đô thị có vai trò là
+16|276.0|trung tâm hành chính, chính trị, kinh tế của tỉnh; quy hoạch phân khu, quy hoạch
+16|292.9|chi tiết các khu vực được Ủy ban nhân dân cấp tỉnh xác định có ý nghĩa quan trọng
+16|310.0|trong đô thị.
+16|331.7|4. Thi tuyển ý tưởng quy hoạch đô thị và nông thôn là việc cơ quan, tổ chức có
+16|349.8|trách nhiệm tổ chức lập quy hoạch tổ chức thi tuyển phương án ý tưởng quy hoạch
+16|367.8|tối ưu để lập quy hoạch. Việc thi tuyển ý tưởng quy hoạch được thực hiện theo các
+16|385.8|quy định sau đây:
+16|407.7|a) Việc tổ chức thi tuyển ý tưởng quy hoạch được đề xuất và xác định trong
+16|425.7|nhiệm vụ quy hoạch đô thị và nông thôn đã được cấp có thẩm quyền phê duyệt;
+16|447.7|b) Cơ quan, tổ chức có trách nhiệm tổ chức lập quy hoạch quyết định thành lập
+16|465.7|Hội đồng thi tuyển ý tưởng quy hoạch;
+16|487.7|c) Đối tượng tham gia thi tuyển ý tưởng quy hoạch là các tổ chức tư vấn có tư
+16|505.8|cách pháp nhân, bảo đảm điều kiện năng lực theo quy định, phù hợp với yêu cầu
+16|523.8|của quy hoạch;
+16|545.7|d) Thông tin về thi tuyển, Hội đồng thi tuyển ý tưởng quy hoạch và kết quả của
+16|563.7|cuộc thi phải được công khai trên phương tiện thông tin đại chúng;
+16|585.7|đ) Tổ chức tư vấn có phương án ý tưởng quy hoạch trúng tuyển thông qua thi
+16|603.7|tuyển được lựa chọn để cung cấp dịch vụ tư vấn lập quy hoạch đô thị và nông thôn
+16|621.7|theo hình thức chỉ định thầu theo quy định của pháp luật về đấu thầu.
+16|643.7|5. Chính phủ quy định chi tiết việc thi tuyển, lựa chọn tổ chức tư vấn lập
+16|661.8|nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn quy định tại Điều này.
+16|683.7|Điều 20. Trách nhiệm của tổ chức tư vấn lập quy hoạch đô thị và nông thôn
+16|705.7|1. Bảo đảm tiến độ lập quy hoạch và chất lượng của quy hoạch.
+16|727.7|2. Bảo đảm hồ sơ quy hoạch đáp ứng quy định nội dung kỹ thuật về cơ sở dữ
+16|745.8|liệu quy hoạch đô thị và nông thôn.
+17|87.7|3. Chịu trách nhiệm về nguồn gốc, tính xác thực của số liệu, tài liệu được thu
+17|105.7|thập và công bố trong nội dung quy hoạch đô thị và nông thôn đã được phê duyệt.
+17|127.7|4. Tham gia ý kiến khi cơ quan nhà nước yêu cầu trong quá trình thực hiện quy
+17|145.8|hoạch đô thị và nông thôn do mình lập.
+17|167.7|Điều 21. Nhiệm vụ quy hoạch đô thị và nông thôn
+17|189.7|1. Nhiệm vụ quy hoạch đô thị và nông thôn bao gồm các nội dung chủ yếu
+17|207.7|sau đây:
+17|230.5|a) Xác định lý do và sự cần thiết lập quy hoạch; căn cứ lập quy hoạch; định
+17|249.5|hướng, yêu cầu của quy hoạch thuộc hệ thống quy hoạch quốc gia, quy hoạch đô
+17|268.5|thị và nông thôn cấp độ trên đối với khu vực lập quy hoạch;
+17|291.6|b) Phạm vi, ranh giới lập quy hoạch; thời hạn của quy hoạch; quan điểm, mục
+17|310.5|tiêu phát triển;
+17|333.6|c) Yêu cầu về nội dung quy hoạch; hồ sơ quy hoạch; dự kiến chi phí và xác
+17|352.5|định nguồn vốn cho công tác lập, thẩm định, phê duyệt và công bố quy hoạch;
+17|375.6|d) Tiến độ lập quy hoạch; yêu cầu về nội dung, hình thức và đối tượng lấy ý
+17|394.5|kiến về quy hoạch; trách nhiệm của các cơ quan liên quan trong việc tổ chức lập
+17|413.5|quy hoạch.
+17|436.5|2. Trường hợp các xã thuộc huyện cần phải lập quy hoạch chung xã theo quy
+17|455.5|định tại điểm c khoản 1 Điều 29 của Luật này thì Ủy ban nhân dân cấp huyện trình
+17|474.5|Ủy ban nhân dân cấp tỉnh quyết định trong nhiệm vụ quy hoạch chung huyện.
+17|510.7|Mục 2
+17|528.7|LẬP QUY HOẠCH ĐÔ THỊ
+17|564.7|Điều 22. Quy hoạch chung thành phố trực thuộc Trung ương
+17|586.7|1. Quy hoạch chung thành phố trực thuộc Trung ương bao gồm các nội dung
+17|604.8|chủ yếu sau đây:
+17|626.7|a) Xác định yêu cầu, nội dung theo quy hoạch cấp quốc gia, quy hoạch vùng,
+17|644.7|quy hoạch tỉnh đã được phê duyệt;
+17|666.7|b) Đánh giá điều kiện tự nhiên và hiện trạng về kinh tế - xã hội, dân số, lao
+17|684.7|động, sử dụng đất đai; hiện trạng về xây dựng cơ sở hạ tầng kỹ thuật, hạ tầng xã
+17|702.7|hội, nhà ở, môi trường;
+17|724.7|c) Xác định quan điểm, mục tiêu, tính chất và tiền đề phát triển; dự báo, xác
+17|742.8|định chỉ tiêu kinh tế - kỹ thuật của quy hoạch theo các giai đoạn phát triển;
+18|88.5|d) Xác định mô hình, cấu trúc không gian, phạm vi ranh giới và định hướng
+18|107.5|phát triển khu vực đô thị và nông thôn phù hợp với định hướng sắp xếp đơn vị
+18|126.5|hành chính tại quy hoạch tỉnh; định hướng hệ thống trung tâm đô thị; thiết kế đô
+18|145.5|thị và yêu cầu đối với các khu vực cần bảo tồn, phát huy giá trị truyền thống;
+18|168.6|đ) Xác định các khu vực theo yêu cầu quản lý, phát triển; định hướng kiến trúc
+18|187.5|cảnh quan đô thị; xác định quy mô sử dụng đất quy hoạch cho các chức năng theo
+18|206.5|từng giai đoạn, trong đó có nhu cầu sử dụng đất phát triển nhà ở, nhà ở xã hội; khu
+18|225.5|vực có ý nghĩa quan trọng quốc gia về chính trị, văn hóa, lịch sử, an ninh, quốc
+18|244.5|phòng (nếu có);
+18|267.6|e) Định hướng quy hoạch không gian ngầm và hệ thống hạ tầng kỹ thuật
+18|286.5|khung; yêu cầu về bảo vệ môi trường;
+18|308.7|g) Xác định các giai đoạn thực hiện quy hoạch phù hợp với thời kỳ quy hoạch
+18|326.7|cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh.
+18|348.7|2. Các bản vẽ thể hiện nội dung quy hoạch chung thành phố trực thuộc Trung
+18|366.7|ương được lập theo tỷ lệ 1/25.000 hoặc tỷ lệ 1/10.000 đối với nội dung hiện trạng,
+18|384.7|định hướng phát triển không gian, sử dụng đất, hạ tầng kỹ thuật, hạ tầng xã hội,
+18|402.7|định hướng phát triển không gian và phát triển hạ tầng kỹ thuật khu vực đô thị theo
+18|420.7|quy định của Bộ trưởng Bộ Xây dựng. Các bản vẽ thể hiện nội dung khác được lập
+18|438.7|theo tỷ lệ do Bộ trưởng Bộ Xây dựng quy định.
+18|460.7|3. Thời hạn quy hoạch chung thành phố trực thuộc Trung ương từ 20 đến 25
+18|478.8|năm, tầm nhìn đến 50 năm.
+18|502.0|Điều 23. Quy hoạch chung thành phố thuộc tỉnh, thành phố thuộc thành
+18|519.0|phố trực thuộc Trung ương, thị xã và quy hoạch chung đô thị mới dự kiến trở
+18|535.9|thành thị xã, thành phố thuộc tỉnh, thành phố thuộc thành phố trực thuộc
+18|553.0|Trung ương
+18|574.7|1. Quy hoạch chung thành phố thuộc tỉnh, thành phố thuộc thành phố trực
+18|592.8|thuộc Trung ương, thị xã, đô thị mới dự kiến trở thành thị xã, thành phố thuộc tỉnh,
+18|610.8|thành phố thuộc thành phố trực thuộc Trung ương bao gồm các nội dung chủ yếu
+18|628.8|sau đây:
+18|650.7|a) Xác định yêu cầu, nội dung theo quy hoạch cấp quốc gia, quy hoạch vùng,
+18|668.7|quy hoạch tỉnh hoặc quy hoạch chung thành phố trực thuộc Trung ương đã được
+18|686.7|phê duyệt;
+18|708.7|b) Đánh giá điều kiện tự nhiên và hiện trạng về kinh tế - xã hội, dân số, lao
+18|726.7|động, sử dụng đất đai; hiện trạng về xây dựng cơ sở hạ tầng kỹ thuật, hạ tầng xã
+18|744.7|hội, nhà ở, môi trường;
+19|88.5|c) Xác định quan điểm, mục tiêu, tính chất và tiền đề phát triển; dự báo, xác
+19|107.5|định chỉ tiêu kinh tế - kỹ thuật của quy hoạch theo các giai đoạn phát triển;
+19|130.5|d) Xác định cấu trúc, phạm vi ranh giới và định hướng phát triển không gian
+19|149.5|đô thị và nông thôn; định hướng hệ thống trung tâm đô thị; thiết kế đô thị và yêu
+19|168.5|cầu đối với các khu vực cần bảo tồn, phát huy giá trị truyền thống;
+19|191.5|đ) Xác định các khu vực theo yêu cầu quản lý, phát triển; định hướng kiến trúc
+19|210.5|cảnh quan đô thị; xác định quy mô sử dụng đất quy hoạch cho các chức năng theo
+19|229.5|từng giai đoạn, trong đó có nhu cầu sử dụng đất phát triển nhà ở, nhà ở xã hội;
+19|252.6|e) Định hướng quy hoạch không gian ngầm đối với đô thị loại III trở lên và hệ
+19|271.5|thống hạ tầng kỹ thuật khung; yêu cầu về bảo vệ môi trường;
+19|294.6|g) Xác định kế hoạch thực hiện theo các giai đoạn phát triển phù hợp với thời
+19|313.5|kỳ quy hoạch tỉnh.
+19|336.6|2. Nội dung quy hoạch chung đối với đô thị mới dự kiến trở thành thành phố,
+19|355.5|thị xã phải phân tích và làm rõ cơ sở hình thành, phát triển của đô thị về quy mô đô
+19|374.5|thị, phạm vi ranh giới phù hợp với định hướng sắp xếp đơn vị hành chính tại quy
+19|393.5|hoạch tỉnh, thống nhất, đồng bộ với quy định về tiêu chí phân loại đô thị, tiêu
+19|412.5|chuẩn của đơn vị hành chính đô thị tương ứng; đề xuất mô hình quản lý phát triển
+19|431.5|đô thị.
+19|454.5|3. Các bản vẽ thể hiện nội dung quy hoạch chung thành phố thuộc tỉnh, thành
+19|473.5|phố thuộc thành phố trực thuộc Trung ương, thị xã, đô thị mới dự kiến trở thành
+19|492.5|thành phố thuộc tỉnh, thành phố thuộc thành phố trực thuộc Trung ương, thị xã
+19|511.5|được lập theo tỷ lệ 1/10.000 hoặc 1/5.000 đối với nội dung hiện trạng, định hướng
+19|530.5|phát triển không gian, sử dụng đất, hạ tầng kỹ thuật, hạ tầng xã hội theo quy định
+19|549.5|của Bộ trưởng Bộ Xây dựng. Các bản vẽ thể hiện nội dung khác được lập theo tỷ lệ
+19|568.5|do Bộ trưởng Bộ Xây dựng quy định.
+19|590.7|4. Thời hạn quy hoạch chung thành phố thuộc tỉnh, thành phố thuộc thành phố
+19|608.7|trực thuộc Trung ương, thị xã, đô thị mới dự kiến trở thành thành phố thuộc tỉnh,
+19|626.7|thành phố thuộc thành phố trực thuộc Trung ương, thị xã từ 20 đến 25 năm.
+19|648.7|Điều 24. Quy hoạch chung thị trấn, quy hoạch chung đô thị mới dự kiến
+19|666.7|trở thành thị trấn
+19|688.7|1. Quy hoạch chung thị trấn, quy hoạch chung đô thị mới dự kiến trở thành thị
+19|706.8|trấn bao gồm các nội dung chủ yếu sau đây:
+19|728.7|a) Xác định yêu cầu, nội dung theo quy hoạch cấp quốc gia, quy hoạch vùng,
+19|746.7|quy hoạch tỉnh, quy hoạch chung huyện đã được phê duyệt;
+20|87.0|b) Đánh giá điều kiện tự nhiên và hiện trạng về kinh tế - xã hội, dân số, lao
+20|103.9|động, sử dụng đất đai; hiện trạng về xây dựng cơ sở hạ tầng kỹ thuật, hạ tầng xã
+20|121.0|hội, nhà ở, môi trường;
+20|142.0|c) Xác định quan điểm, mục tiêu, tính chất và tiền đề phát triển; dự báo, xác
+20|159.0|định chỉ tiêu kinh tế - kỹ thuật của quy hoạch theo các giai đoạn phát triển;
+20|180.0|d) Xác định quy mô sử dụng đất quy hoạch cho các chức năng theo từng giai
+20|196.9|đoạn; tổ chức không gian, thiết kế đô thị và yêu cầu đối với các khu vực cần bảo
+20|214.0|tồn, phát huy giá trị truyền thống;
+20|235.7|đ) Định hướng hệ thống công trình hạ tầng kỹ thuật, hệ thống công trình hạ
+20|253.8|tầng xã hội; xác định các khu vực theo yêu cầu quản lý, phát triển; định hướng
+20|271.8|kiến trúc cảnh quan đô thị; yêu cầu về bảo vệ môi trường;
+20|293.7|e) Xác định kế hoạch thực hiện theo các giai đoạn phát triển, phù hợp với thời
+20|311.7|kỳ quy hoạch tỉnh.
+20|333.7|2. Nội dung quy hoạch chung đối với đô thị mới dự kiến trở thành thị trấn phải
+20|351.7|phân tích và làm rõ cơ sở hình thành, phát triển của đô thị về quy mô đô thị, phạm
+20|369.7|vi ranh giới phù hợp với định hướng sắp xếp đơn vị hành chính tại quy hoạch tỉnh,
+20|387.7|thống nhất, đồng bộ với quy định về tiêu chí phân loại đô thị, tiêu chuẩn của đơn vị
+20|405.7|hành chính là thị trấn; đề xuất mô hình quản lý phát triển đô thị.
+20|427.7|3. Các bản vẽ thể hiện nội dung quy hoạch chung thị trấn, đô thị mới dự kiến
+20|445.8|trở thành thị trấn được lập theo tỷ lệ 1/5.000 đối với nội dung hiện trạng, định
+20|463.8|hướng phát triển không gian, sử dụng đất, hạ tầng kỹ thuật, hạ tầng xã hội. Các bản
+20|481.8|vẽ thể hiện nội dung khác được lập theo tỷ lệ do Bộ trưởng Bộ Xây dựng quy định.
+20|503.7|4. Thời hạn quy hoạch chung thị trấn, đô thị mới dự kiến trở thành thị trấn từ
+20|521.7|20 đến 25 năm.
+20|543.7|Điều 25. Quy hoạch phân khu đô thị
+20|565.7|1. Quy hoạch phân khu đô thị bao gồm các nội dung chủ yếu sau đây:
+20|587.7|a) Xác định chỉ tiêu kinh tế - kỹ thuật đối với phạm vi lập quy hoạch;
+20|609.7|b) Xác định nguyên tắc, giải pháp tổ chức không gian, kiến trúc cảnh quan cho
+20|627.7|toàn khu vực lập quy hoạch;
+20|649.7|c) Xác định chỉ tiêu về dân số, sử dụng đất quy hoạch, hạ tầng kỹ thuật đối với
+20|667.8|từng ô phố theo cấp đường phân khu vực;
+20|689.7|d) Bố trí công trình hạ tầng kỹ thuật, công trình hạ tầng xã hội, nhà ở, nhà ở
+20|707.7|xã hội (nếu có) phù hợp với nhu cầu sử dụng; bố trí không gian ngầm (nếu có)
+20|725.7|đến các trục đường phố phù hợp với các giai đoạn phát triển của toàn khu vực lập
+20|743.7|quy hoạch;
+21|87.7|đ) Giải pháp về bảo vệ môi trường.
+21|109.7|2. Các bản vẽ thể hiện nội dung quy hoạch phân khu đô thị được lập theo tỷ lệ
+21|127.8|1/5.000 hoặc 1/2.000.
+21|149.7|3. Thời hạn quy hoạch phân khu được xác định trên cơ sở thời hạn quy hoạch
+21|167.7|chung và theo yêu cầu quản lý, phát triển.
+21|189.7|4. Thời hạn hoàn thành việc lập, phê duyệt quy hoạch phân khu thực hiện theo
+21|207.7|quy định của Chính phủ.
+21|229.7|Điều 26. Quy hoạch chi tiết đô thị
+21|251.7|1. Quy hoạch chi tiết đô thị bao gồm các nội dung chủ yếu sau đây:
+21|273.7|a) Xác định chỉ tiêu kinh tế - kỹ thuật đối với phạm vi lập quy hoạch;
+21|295.7|b) Tổ chức không gian, kiến trúc cảnh quan, thiết kế đô thị và quy định về các
+21|313.8|công trình cần bảo tồn;
+21|335.7|c) Bố trí công trình hạ tầng kỹ thuật, công trình hạ tầng xã hội, nhà ở, nhà ở xã
+21|353.7|hội (nếu có);
+21|375.7|d) Bố trí công trình công cộng ngầm, công trình giao thông ngầm (nếu có);
+21|397.7|đ) Quy định chức năng, chỉ tiêu sử dụng đất quy hoạch đối với từng lô đất;
+21|419.7|e) Giải pháp về bảo vệ môi trường.
+21|442.5|2. Khi lập quy hoạch chi tiết đối với trục đường mới trong đô thị phải xác định
+21|461.5|rõ phạm vi lập quy hoạch tối thiểu mỗi bên tính từ phía ngoài chỉ giới đường đỏ
+21|480.5|của tuyến đường, đáp ứng yêu cầu quản lý, phát triển, phù hợp với điều kiện hiện
+21|499.5|trạng, kiến trúc cảnh quan và tổ chức không gian đô thị.
+21|522.6|3. Các bản vẽ thể hiện nội dung quy hoạch chi tiết đô thị được lập theo tỷ lệ 1/500.
+21|544.7|4. Thời hạn quy hoạch chi tiết được xác định trên cơ sở thời hạn quy hoạch
+21|562.8|phân khu hoặc quy hoạch chung đối với trường hợp không lập quy hoạch phân khu
+21|580.8|và theo yêu cầu quản lý, phát triển.
+21|602.7|5. Trường hợp dự án đầu tư xây dựng đã được cơ quan có thẩm quyền chấm
+21|620.7|dứt theo quy định của pháp luật có liên quan thì quy hoạch chi tiết của dự án đầu tư
+21|638.7|xây dựng hết hiệu lực.
+21|660.7|Điều 27. Thiết kế đô thị
+21|682.7|1. Thiết kế đô thị là một nội dung của quy hoạch đô thị; trường hợp quy định
+21|700.8|tại khoản 7 Điều 3 của Luật này thì thực hiện lập thiết kế đô thị riêng.
+21|722.7|2. Thiết kế đô thị trong quy hoạch phải được thể hiện phù hợp theo từng cấp độ
+21|740.7|quy hoạch như sau:
+22|87.7|a) Nội dung thiết kế đô thị trong quy hoạch chung đô thị gồm việc xác định các
+22|105.7|vùng kiến trúc, cảnh quan trong đô thị; đề xuất tổ chức không gian trong các khu
+22|123.7|trung tâm, khu vực cửa ngõ đô thị, trục không gian chính, quảng trường lớn, công
+22|141.7|viên, cây xanh, mặt nước và điểm nhấn trong đô thị;
+22|163.7|b) Nội dung thiết kế đô thị trong quy hoạch phân khu đô thị gồm việc xác định
+22|181.8|chỉ tiêu khống chế về khoảng lùi, cảnh quan đô thị dọc các trục đường chính, khu
+22|199.8|trung tâm; các khu vực không gian mở, các công trình điểm nhấn và từng ô phố
+22|217.8|cho khu vực thiết kế, công viên, cây xanh, mặt nước;
+22|239.7|c) Nội dung thiết kế đô thị trong quy hoạch chi tiết đô thị gồm việc xác định
+22|257.7|các công trình điểm nhấn tầng cao xây dựng công trình cho từng lô đất và cho toàn
+22|275.7|khu vực; khoảng lùi của công trình trên từng đường phố và nút giao nhau; công
+22|293.7|viên, cây xanh, mặt nước, không gian mở.
+22|315.7|3. Thiết kế đô thị riêng được quy định như sau:
+22|337.7|a) Việc tổ chức lập, thẩm định và phê duyệt, rà soát, điều chỉnh thiết kế đô thị
+22|355.8|riêng được thực hiện theo quy định đối với quy hoạch chi tiết đô thị;
+22|377.7|b) Nội dung thiết kế đô thị riêng gồm việc xác định phạm vi lập thiết kế đô thị
+22|395.7|riêng; nguyên tắc xác định tầng cao xây dựng cho từng công trình; khoảng lùi của
+22|413.7|công trình trên từng đường phố và nút giao nhau; nguyên tắc xác định màu sắc, vật
+22|431.7|liệu của các công trình và các vật thể kiến trúc khác; tổ chức cây xanh sử dụng
+22|449.7|công cộng, công viên, mặt nước; quy định quản lý theo thiết kế đô thị riêng;
+22|471.7|c) Các bản vẽ thể hiện nội dung thiết kế đô thị riêng được lập theo tỷ lệ 1/500.
+22|493.7|4. Bộ trưởng Bộ Xây dựng quy định chi tiết về nội dung và hồ sơ thiết kế đô
+22|511.8|thị riêng.
+22|529.8|Mục 3
+22|547.8|LẬP QUY HOẠCH NÔNG THÔN
+22|583.8|Điều 28. Quy hoạch chung huyện
+22|605.7|1. Quy hoạch chung huyện bao gồm các nội dung chủ yếu sau đây:
+22|627.7|a) Xác định nội dung theo quy hoạch tỉnh hoặc quy hoạch chung thành phố
+22|645.7|trực thuộc Trung ương đã được phê duyệt;
+22|667.7|b) Đánh giá điều kiện tự nhiên và hiện trạng về kinh tế - xã hội, dân số, lao
+22|685.8|động, sử dụng đất đai; hiện trạng về xây dựng cơ sở hạ tầng kỹ thuật, hạ tầng xã
+22|703.8|hội, nhà ở, môi trường;
+22|725.7|c) Xác định mục tiêu, động lực phát triển; dự báo, xác định chỉ tiêu kinh tế - kỹ
+22|743.7|thuật của quy hoạch theo các giai đoạn phát triển;
+23|87.0|d) Định hướng phát triển không gian các khu vực đô thị hóa, các khu vực sản
+23|103.9|xuất nông nghiệp, công nghiệp, tiểu thủ công nghiệp, làng nghề, dịch vụ của
+23|121.0|huyện, xã và các khu vực theo yêu cầu quản lý, phát triển; định hướng kiến trúc
+23|138.0|cảnh quan;
+23|159.0|đ) Xác định mạng lưới đô thị và khu dân cư nông thôn đến địa bàn xã; hệ
+23|175.9|thống trung tâm cấp huyện, liên xã;
+23|197.0|e) Định hướng hệ thống hạ tầng kỹ thuật khung và không gian ngầm (nếu có);
+23|214.0|yêu cầu về bảo vệ môi trường.
+23|235.0|2. Các bản vẽ thể hiện nội dung của quy hoạch chung huyện được lập theo tỷ
+23|252.0|lệ từ 1/25.000 đến 1/5.000 tương ứng với tỷ lệ bản đồ quy hoạch sử dụng đất cấp
+23|268.9|huyện theo quy định của pháp luật về đất đai.
+23|290.0|3. Thời hạn quy hoạch chung huyện từ 20 đến 25 năm.
+23|311.7|Điều 29. Quy hoạch chung xã
+23|333.7|1. Không phải lập quy hoạch chung xã, trừ các trường hợp đặc biệt sau đây:
+23|355.7|a) Xã thuộc phần diện tích còn lại của huyện trong trường hợp quy định tại
+23|373.8|khoản 4 Điều 5 của Luật này;
+23|395.7|b) Xã thuộc phần diện tích còn lại của huyện trong trường hợp quy định tại
+23|413.7|khoản 8 Điều 5 của Luật này;
+23|435.7|c) Xã có đặc thù về phân bố dân cư, diện tích, điều kiện tự nhiên, cảnh quan,
+23|453.7|yêu cầu phát triển kinh tế - xã hội, quốc phòng, an ninh, văn hóa, đặc biệt cần thiết
+23|471.7|phải lập riêng quy hoạch chung xã do Ủy ban nhân dân cấp tỉnh quyết định trong
+23|489.7|nhiệm vụ quy hoạch chung huyện.
+23|511.7|2. Quy hoạch chung xã bao gồm các nội dung chủ yếu sau đây:
+23|533.7|a) Xác định yêu cầu, nội dung theo quy hoạch tỉnh hoặc quy hoạch chung thành
+23|551.7|phố trực thuộc trung ương, quy hoạch chung huyện (nếu có) đã được phê duyệt;
+23|573.7|b) Đánh giá điều kiện tự nhiên, xã hội, tài nguyên thiên nhiên; hiện trạng về
+23|591.7|xây dựng cơ sở hạ tầng kỹ thuật, hạ tầng xã hội, nhà ở, môi trường; xác định tiềm
+23|609.7|năng, động lực phát triển;
+23|631.7|c) Dự báo, xác định chỉ tiêu kinh tế - kỹ thuật và chỉ tiêu sử dụng đất quy
+23|649.8|hoạch, mạng lưới khu dân cư nông thôn;
+23|671.7|d) Định hướng tổ chức không gian tổng thể, kiến trúc cảnh quan;
+23|693.7|đ) Định hướng phát triển hệ thống trung tâm xã, khu dân cư nông thôn, các
+23|711.7|khu vực cần bảo tồn, các khu chức năng sản xuất nông nghiệp, công nghiệp, tiểu
+23|729.7|thủ công nghiệp, làng nghề, dịch vụ và hệ thống công trình hạ tầng kỹ thuật; yêu
+23|747.7|cầu về bảo vệ môi trường.
+24|87.7|3. Các bản vẽ thể hiện nội dung quy hoạch chung xã được lập theo tỷ lệ 1/10.000
+24|105.7|hoặc 1/5.000 do Bộ trưởng Bộ Xây dựng quy định.
+24|127.7|4. Thời hạn quy hoạch quy hoạch chung xã từ 10 đến 20 năm.
+24|149.7|Điều 30. Quy hoạch chi tiết khu vực xây dựng được xác định trong quy
+24|167.7|hoạch chung huyện, quy hoạch chung xã
+24|189.7|1. Quy hoạch chi tiết các khu vực xây dựng được xác định trong quy hoạch
+24|207.7|chung huyện, quy hoạch chung xã bao gồm các nội dung chủ yếu sau đây:
+24|229.7|a) Xác định vị trí, chức năng và diện tích, quy mô xây dựng công trình;
+24|251.0|b) Xác định các chỉ tiêu kinh tế - kỹ thuật đối với phạm vi lập quy hoạch; yêu
+24|268.0|cầu về bố cục không gian, kiến trúc cảnh quan đối với khu vực xây dựng các công
+24|285.0|trình nhà ở, trụ sở làm việc của cơ quan hành chính, công trình giáo dục, y tế, văn
+24|301.9|hóa, thể dục thể thao, thương mại, dịch vụ (nếu có);
+24|323.7|c) Xác định các công trình cần bảo tồn, phát huy giá trị truyền thống (nếu có);
+24|345.7|d) Quy hoạch hạ tầng kỹ thuật và hạ tầng phục vụ sản xuất;
+24|367.7|đ) Giải pháp về bảo vệ môi trường.
+24|389.7|2. Các bản vẽ thể hiện nội dung quy hoạch chi tiết các khu vực xây dựng trong
+24|407.7|huyện, trong xã được lập theo tỷ lệ 1/500.
+24|429.7|3. Thời hạn quy hoạch chi tiết được xác định trên cơ sở quy hoạch chung và
+24|447.7|theo yêu cầu quản lý, phát triển.
+24|469.0|4. Trường hợp dự án đầu tư xây dựng đã được cơ quan có thẩm quyền chấm
+24|486.0|dứt theo quy định của pháp luật có liên quan thì quy hoạch chi tiết của dự án đầu tư
+24|502.9|xây dựng hết hiệu lực.
+24|538.8|Mục 4
+24|556.8|LẬP QUY HOẠCH KHU CHỨC NĂNG
+24|592.8|Điều 31. Quy hoạch chung khu kinh tế, khu du lịch quốc gia
+24|614.7|1. Quy hoạch chung khu kinh tế, khu du lịch quốc gia bao gồm các nội dung
+24|632.7|chủ yếu sau đây:
+24|654.7|a) Xác định yêu cầu, nội dung theo quy hoạch cấp quốc gia hoặc quy hoạch
+24|672.7|vùng hoặc quy hoạch tỉnh hoặc quy hoạch chung của thành phố trực thuộc Trung
+24|690.7|ương đã được phê duyệt;
+24|712.7|b) Đánh giá các điều kiện tự nhiên và hiện trạng về kinh tế - xã hội, dân số, lao
+24|730.8|động, sử dụng đất đai; hiện trạng về xây dựng cơ sở hạ tầng kỹ thuật, hạ tầng xã
+24|748.8|hội, nhà ở, môi trường;
+25|87.7|c) Xác định mục tiêu, động lực phát triển; dự báo, xác định chỉ tiêu kinh tế - kỹ
+25|105.7|thuật theo các giai đoạn phát triển;
+25|128.5|d) Định hướng phát triển không gian kiến trúc cảnh quan các khu vực trong
+25|147.5|khu chức năng; yêu cầu đối với các khu vực cần bảo tồn, phát huy giá trị truyền
+25|166.5|thống (nếu có);
+25|189.6|đ) Định hướng phát triển khu vực đô thị, khu dân cư nông thôn;
+25|212.5|e) Xác định hệ thống trung tâm; hệ thống hạ tầng kỹ thuật khung và không
+25|231.5|gian ngầm (nếu có); yêu cầu về bảo vệ môi trường;
+25|254.5|g) Xác định quy mô sử dụng đất quy hoạch cho các chức năng; chỉ tiêu sử
+25|273.5|dụng đất quy hoạch cho từng ô phố theo cấp đường phân khu vực;
+25|296.5|h) Xác định kế hoạch thực hiện theo các giai đoạn phát triển.
+25|319.5|2. Các bản vẽ thể hiện nội dung quy hoạch chung khu kinh tế, khu du lịch quốc
+25|338.5|gia được lập theo tỷ lệ 1/10.000 hoặc 1/5.000 do Bộ trưởng Bộ Xây dựng quy định.
+25|360.7|3. Thời hạn quy hoạch chung khu kinh tế, khu du lịch quốc gia từ 20 đến 25 năm.
+25|382.7|Điều 32. Quy hoạch phân khu khu chức năng
+25|404.7|1. Quy hoạch phân khu khu chức năng bao gồm các nội dung chủ yếu sau đây:
+25|426.7|a) Xác định chỉ tiêu kinh tế - kỹ thuật; nguyên tắc, giải pháp tổ chức không
+25|444.7|gian, kiến trúc cảnh quan; yêu cầu bảo tồn, phát huy giá trị truyền thống (nếu có)
+25|462.7|cho toàn khu vực lập quy hoạch;
+25|484.7|b) Xác định chức năng, chỉ tiêu về dân số, sử dụng đất quy hoạch cho từng khu
+25|502.8|đất trong khu vực lập quy hoạch;
+25|524.7|c) Bố trí hệ thống công trình hạ tầng xã hội phù hợp với nhu cầu sử dụng;
+25|546.7|d) Bố trí công trình hạ tầng kỹ thuật; bố trí không gian ngầm (nếu có) đến các
+25|564.7|trục đường chính khu vực phù hợp với các giai đoạn phát triển, đầu tư xây dựng
+25|582.7|của khu chức năng;
+25|604.7|đ) Giải pháp về bảo vệ môi trường.
+25|626.7|2. Bản vẽ thể hiện nội dung quy hoạch phân khu khu chức năng được lập theo
+25|644.7|tỷ lệ 1/2.000.
+25|666.7|3. Thời hạn của quy hoạch phân khu khu chức năng được xác định trên cơ sở
+25|684.7|thời hạn quy hoạch chung đô thị hoặc quy hoạch chung huyện và theo yêu cầu
+25|702.7|quản lý, phát triển.
+25|724.7|Điều 33. Quy hoạch chi tiết khu chức năng
+25|746.7|1. Quy hoạch chi tiết khu chức năng bao gồm các nội dung chủ yếu sau đây:
+26|87.0|a) Xác định chỉ tiêu kinh tế - kỹ thuật và chức năng, chỉ tiêu sử dụng đất quy
+26|103.9|hoạch đối với từng lô đất;
+26|125.0|b) Nguyên tắc tổ chức không gian, kiến trúc cảnh quan, yêu cầu về bảo tồn
+26|142.0|(nếu có) cho khu vực quy hoạch;
+26|163.0|c) Bố trí công trình hạ tầng kỹ thuật, công trình hạ tầng xã hội, nhà ở, nhà ở xã
+26|180.0|hội (nếu có) phù hợp với nhu cầu sử dụng; yêu cầu về thiết kế đô thị;
+26|201.0|d) Bố trí công trình công cộng ngầm, công trình giao thông ngầm (nếu có);
+26|222.0|đ) Giải pháp về bảo vệ môi trường.
+26|243.0|2. Bản vẽ thể hiện nội dung quy hoạch chi tiết khu chức năng được lập theo tỷ
+26|259.9|lệ 1/500.
+26|281.0|3. Thời hạn của quy hoạch chi tiết khu chức năng được xác định trên cơ sở quy
+26|298.0|hoạch chung hoặc quy hoạch phân khu và theo yêu cầu quản lý, phát triển.
+26|319.0|4. Trường hợp dự án đầu tư xây dựng đã được cơ quan có thẩm quyền chấm
+26|336.0|dứt theo quy định của pháp luật có liên quan thì quy hoạch chi tiết của dự án đầu tư
+26|352.9|xây dựng hết hiệu lực.
+26|384.7|Mục 5
+26|402.7|LẬP QUY HOẠCH KHÔNG GIAN NGẦM
+26|420.7|VÀ QUY HOẠCH CHUYÊN NGÀNH HẠ TẦNG KỸ THUẬT
+26|438.7|ĐỐI VỚI THÀNH PHỐ TRỰC THUỘC TRUNG ƯƠNG
+26|470.7|Điều 34. Quy hoạch không gian ngầm đối với thành phố trực thuộc trung
+26|488.7|ương
+26|510.7|1. Quy hoạch không gian ngầm bao gồm các nội dung chủ yếu sau đây:
+26|532.7|a) Xác định yêu cầu, nội dung theo quy hoạch chung thành phố trực thuộc
+26|550.8|Trung ương đã được phê duyệt;
+26|572.7|b) Đánh giá các điều kiện tự nhiên, địa chất công trình, địa chất thủy văn;
+26|594.7|c) Đánh giá hiện trạng về xây dựng các công trình trên mặt đất và ngầm;
+26|616.7|d) Xác định nhu cầu phát triển và sử dụng không gian ngầm;
+26|638.0|đ) Xác định khu vực khai thác, sử dụng không gian ngầm, khu vực hạn chế,
+26|655.0|khu vực cấm xây dựng công trình ngầm;
+26|676.0|e) Xác định khu vực xây dựng công trình công cộng ngầm được hình thành
+26|693.0|theo dự án độc lập; công trình giao thông ngầm; khu vực xây dựng công trình trên
+26|709.9|mặt đất để sử dụng đấu nối không gian cho mục đích kết nối công trình ngầm; yêu
+26|727.0|cầu về bảo vệ môi trường;
+26|748.7|g) Xác định các giai đoạn thực hiện quy hoạch.
+27|87.7|2. Các bản vẽ thể hiện nội dung của quy hoạch không gian ngầm được lập theo
+27|105.7|tỷ lệ 1/10.000 hoặc 1/5.000 do Bộ trưởng Bộ Xây dựng quy định.
+27|127.7|3. Thời hạn của quy hoạch không gian ngầm được xác định trên cơ sở quy
+27|145.8|hoạch chung thành phố trực thuộc Trung ương.
+27|167.7|Điều 35. Quy hoạch chuyên ngành hạ tầng kỹ thuật đối với thành phố trực
+27|185.7|thuộc Trung ương
+27|208.5|1. Quy hoạch chuyên ngành hạ tầng kỹ thuật được lập riêng cho các chuyên
+27|227.5|ngành: giao thông; cấp nước; cao độ nền và thoát nước; quản lý chất thải rắn và
+27|246.5|nghĩa trang. Phạm vi ranh giới lập quy hoạch chuyên ngành hạ tầng kỹ thuật gồm
+27|265.5|toàn bộ địa giới hành chính của thành phố trực thuộc Trung ương, có tính đến yêu
+27|284.5|cầu, khả năng kết nối với kết cấu hạ tầng liên quan, không gian trên mặt đất, dưới
+27|303.5|mặt đất, dưới nước và phạm vi có liên quan bên ngoài thành phố.
+27|326.5|2. Quy hoạch chuyên ngành hạ tầng kỹ thuật bao gồm các nội dung chủ yếu
+27|345.5|sau đây:
+27|368.5|a) Xác định yêu cầu, nội dung theo quy hoạch chung thành phố trực thuộc
+27|387.5|trung ương đã được phê duyệt;
+27|410.5|b) Đánh giá điều kiện tự nhiên, hiện trạng về xây dựng và phát triển hệ thống
+27|429.5|công trình hạ tầng kỹ thuật;
+27|452.5|c) Xác định mục tiêu quy hoạch, nhu cầu sử dụng; dự báo, xác định chỉ tiêu
+27|471.5|kinh tế - kỹ thuật, nhu cầu sử dụng đất để xây dựng hạ tầng kỹ thuật;
+27|493.7|d) Xác định vị trí, quy mô công suất, hướng tuyến, phạm vi phục vụ của các
+27|511.8|công trình hạ tầng kỹ thuật; yêu cầu về bảo vệ môi trường;
+27|533.7|đ) Xác định các giai đoạn thực hiện quy hoạch.
+27|555.7|3. Các bản vẽ thể hiện nội dung của quy hoạch chuyên ngành hạ tầng kỹ thuật
+27|573.7|được lập theo tỷ lệ 1/10.000 hoặc 1/5.000 do Bộ trưởng Bộ Xây dựng quy định.
+27|595.7|4. Thời hạn của quy hoạch chuyên ngành hạ tầng kỹ thuật được xác định trên
+27|613.8|cơ sở quy hoạch chung thành phố trực thuộc trung ương.
+27|649.8|Mục 6
+27|667.8|LẤY Ý KIẾN VỀ NHIỆM VỤ QUY HOẠCH,
+27|685.8|QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
+27|721.8|Điều 36. Lấy ý kiến về nhiệm vụ quy hoạch đô thị và nông thôn
+27|743.7|1. Trách nhiệm lấy ý kiến được quy định như sau:
+28|87.7|a) Cơ quan, tổ chức có trách nhiệm tổ chức lập nhiệm vụ quy hoạch đô thị và
+28|105.7|nông thôn có trách nhiệm lấy ý kiến trong quá trình lập nhiệm vụ quy hoạch. Đối
+28|123.7|với nhiệm vụ quy hoạch đô thị và nông thôn thuộc trách nhiệm tổ chức lập của Bộ
+28|141.7|Xây dựng, Ủy ban nhân dân cấp tỉnh có trách nhiệm tổ chức lấy ý kiến;
+28|163.7|b) Cơ quan thẩm định nhiệm vụ quy hoạch đô thị và nông thôn có trách nhiệm
+28|181.8|lấy ý kiến trong quá trình thẩm định nhiệm vụ quy hoạch.
+28|203.7|2. Đối tượng lấy ý kiến gồm các cơ quan quản lý nhà nước có liên quan.
+28|225.7|3. Nội dung lấy ý kiến gồm nội dung của nhiệm vụ quy hoạch đô thị và nông
+28|243.7|thôn; đối với những nội dung thuộc bí mật nhà nước phải bảo đảm tuân thủ quy
+28|261.7|định pháp luật về bảo vệ bí mật nhà nước.
+28|283.7|4. Việc lấy ý kiến cơ quan quản lý nhà nước có liên quan về nhiệm vụ quy
+28|301.8|hoạch đô thị và nông thôn được thực hiện theo hình thức gửi hồ sơ để đối tượng
+28|319.8|lấy ý kiến nghiên cứu, có ý kiến bằng văn bản. Các cơ quan được yêu cầu có trách
+28|337.8|nhiệm cho ý kiến bằng văn bản trong thời hạn 07 ngày làm việc kể từ ngày nhận
+28|355.8|được đầy đủ hồ sơ theo quy định.
+28|377.7|5. Cơ quan, tổ chức có trách nhiệm tổ chức lập nhiệm vụ quy hoạch đô thị và
+28|395.7|nông thôn có trách nhiệm tổng hợp, tiếp thu, giải trình và hoàn thiện hồ sơ nhiệm
+28|413.7|vụ quy hoạch trước khi trình thẩm định, trình phê duyệt. Nội dung báo cáo tiếp thu,
+28|431.7|giải trình phải được công bố công khai và bảo đảm quy chế dân chủ, công khai,
+28|449.7|minh bạch.
+28|471.7|Điều 37. Lấy ý kiến về quy hoạch đô thị và nông thôn
+28|493.7|1. Trách nhiệm lấy ý kiến được quy định như sau:
+28|515.7|a) Cơ quan, tổ chức có trách nhiệm tổ chức lập quy hoạch đô thị và nông thôn
+28|533.7|có trách nhiệm lấy ý kiến trong quá trình lập quy hoạch. Đối với quy hoạch đô thị
+28|551.7|và nông thôn thuộc trách nhiệm tổ chức lập của Bộ Xây dựng, Ủy ban nhân dân
+28|569.7|cấp tỉnh có trách nhiệm tổ chức lấy ý kiến;
+28|591.7|b) Cơ quan thẩm định quy hoạch đô thị và nông thôn có trách nhiệm lấy ý kiến
+28|609.7|trong quá trình thẩm định quy hoạch.
+28|631.7|2. Đối tượng lấy ý kiến về quy hoạch đô thị và nông thôn được quy định như sau:
+28|653.7|a) Quy hoạch đô thị và nông thôn phải được lấy ý kiến của cơ quan quản lý
+28|671.7|nhà nước, tổ chức, chuyên gia và cộng đồng dân cư có liên quan;
+28|693.7|b) Đối với quy hoạch chung thành phố thuộc tỉnh, thị xã có quy mô dân số dự
+28|711.7|báo tương đương đô thị loại II, đô thị loại III, quy hoạch chung đô thị mới có quy
+28|729.7|mô dân số dự báo tương đương đô thị loại II, đô thị loại III và quy hoạch không
+28|747.7|gian ngầm, quy hoạch chuyên ngành hạ tầng kỹ thuật của thành phố trực thuộc
+29|87.7|Trung ương, Ủy ban nhân dân cấp tỉnh có trách nhiệm lấy ý kiến bằng văn bản của
+29|105.7|Bộ Xây dựng trước khi họp Hội đồng thẩm định;
+29|127.7|c) Đối với quy hoạch thuộc thẩm quyền phê duyệt của Ủy ban nhân dân cấp
+29|145.8|huyện, Ủy ban nhân dân cấp huyện có trách nhiệm lấy ý kiến bằng văn bản của cơ
+29|163.8|quan chuyên môn về quy hoạch đô thị và nông thôn trực thuộc Ủy ban nhân dân
+29|181.8|cấp tỉnh trước khi họp Hội đồng thẩm định.
+29|203.7|3. Nội dung lấy ý kiến gồm nội dung của quy hoạch đô thị và nông thôn; đối
+29|221.7|với những nội dung thuộc bí mật nhà nước phải bảo đảm tuân thủ quy định pháp
+29|239.7|luật về bảo vệ bí mật nhà nước.
+29|261.7|4. Đối với trường hợp quy định tại điểm b khoản 2 Điều này, Bộ Xây dựng có
+29|279.7|trách nhiệm cho ý kiến về sự bảo đảm phù hợp với yêu cầu về phát triển, kết nối hạ
+29|297.7|tầng kỹ thuật vùng, tỉnh và việc tuân thủ quy chuẩn, tiêu chuẩn áp dụng trong nội
+29|315.7|dung quy hoạch.
+29|337.0|5. Đối với trường hợp quy định tại điểm c khoản 2 Điều này, cơ quan chuyên
+29|354.0|môn về quy hoạch đô thị và nông thôn trực thuộc Ủy ban nhân dân cấp tỉnh có
+29|370.9|trách nhiệm cho ý kiến về sự bảo đảm phù hợp với yêu cầu về phát triển, kết nối hạ
+29|388.0|tầng kỹ thuật tỉnh và việc tuân thủ quy chuẩn, tiêu chuẩn áp dụng trong nội dung
+29|405.0|quy hoạch.
+29|426.7|6. Việc lấy ý kiến cơ quan quản lý nhà nước, tổ chức và chuyên gia có liên
+29|444.7|quan về quy hoạch được thực hiện theo hình thức gửi hồ sơ để đối tượng lấy ý kiến
+29|462.7|nghiên cứu, có ý kiến bằng văn bản. Các cơ quan, tổ chức và chuyên gia được yêu
+29|480.7|cầu cho ý kiến bằng văn bản trong thời hạn 15 ngày kể từ ngày nhận được đầy đủ
+29|498.7|hồ sơ theo quy định.
+29|520.7|7. Việc lấy ý kiến cộng đồng dân cư có liên quan về quy hoạch được thực hiện
+29|538.8|theo quy định sau đây:
+29|560.7|a) Hình thức lấy ý kiến được thực hiện bằng một, một số hoặc các hình thức
+29|578.7|sau: gửi hồ sơ, tài liệu để lấy ý kiến của người dân bằng văn bản; niêm yết, trưng
+29|596.7|bày tại nơi công cộng để tiếp nhận ý kiến của người dân; hình thức khác theo quy
+29|614.7|định của pháp luật về thực hiện dân chủ ở cơ sở;
+29|636.7|b) Thời gian lấy ý kiến ít nhất là 20 ngày và không quá 30 ngày kể từ ngày công
+29|654.7|khai nội dung lấy ý kiến. Trong trường hợp chưa hết thời gian lấy ý kiến mà đã nhận
+29|672.7|được đầy đủ ý kiến của cộng đồng dân cư thì cơ quan, tổ chức có trách nhiệm tổ
+29|690.7|chức lập quy hoạch đô thị và nông thôn được thực hiện các bước tiếp theo;
+29|712.7|c) Trình tự, thủ tục lấy ý kiến cộng đồng dân cư được thực hiện theo quy định
+29|730.8|về việc Nhân dân tham gia ý kiến quy định tại pháp luật về thực hiện dân chủ ở
+29|748.8|cơ sở.
+30|87.7|8. Cơ quan, tổ chức có trách nhiệm tổ chức lập quy hoạch đô thị và nông thôn
+30|105.7|tổng hợp, tiếp thu, giải trình và hoàn thiện hồ sơ quy hoạch trước khi trình thẩm
+30|123.7|định, trình phê duyệt. Nội dung báo cáo tiếp thu, giải trình phải được công bố công
+30|141.7|khai, minh bạch.
+30|177.7|Mục 7
+30|195.7|THẨM ĐỊNH, PHÊ DUYỆT NHIỆM VỤ QUY HOẠCH,
+30|213.7|QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
+30|249.7|Điều 38. Cơ quan thẩm định nhiệm vụ quy hoạch, quy hoạch đô thị và
+30|267.7|nông thôn
+30|289.7|1. Bộ Xây dựng thẩm định nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
+30|307.8|thuộc thẩm quyền phê duyệt của Thủ tướng Chính phủ.
+30|330.2|2. Cơ quan chuyên môn về quy hoạch đô thị và nông thôn trực thuộc Ủy ban
+30|348.7|nhân dân cấp tỉnh thẩm định nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
+30|367.2|thuộc thẩm quyền phê duyệt của Ủy ban nhân dân cấp tỉnh.
+30|389.7|3. Cơ quan chuyên môn về quy hoạch đô thị và nông thôn trực thuộc Ủy ban
+30|408.1|nhân dân cấp huyện thẩm định nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
+30|426.7|thuộc thẩm quyền phê duyệt của Ủy ban nhân dân cấp huyện.
+30|449.2|4. Cơ quan chuyên môn thuộc cơ quan, tổ chức quản lý khu chức năng có thẩm
+30|467.7|quyền phê duyệt nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn thẩm định
+30|486.1|nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn thuộc thẩm quyền phê duyệt.
+30|508.2|Điều 39. Hội đồng thẩm định nhiệm vụ quy hoạch, quy hoạch đô thị và
+30|526.2|nông thôn
+30|548.2|1. Việc thành lập Hội đồng thẩm định được quy định như sau:
+30|570.7|a) Bộ Xây dựng quyết định thành lập Hội đồng thẩm định nhiệm vụ quy
+30|589.2|hoạch, quy hoạch đô thị và nông thôn thuộc thẩm quyền phê duyệt của Thủ tướng
+30|607.6|Chính phủ;
+30|630.2|b) Ủy ban nhân dân có thẩm quyền phê duyệt nhiệm vụ quy hoạch, quy hoạch
+30|648.7|đô thị và nông thôn quyết định thành lập Hội đồng thẩm định nhiệm vụ quy hoạch,
+30|667.2|quy hoạch đô thị và nông thôn thuộc thẩm quyền. Chủ tịch hoặc Phó Chủ tịch Ủy
+30|685.6|ban nhân dân cấp tỉnh, cấp huyện hoặc người được ủy quyền là Chủ tịch Hội đồng
+30|704.2|thẩm định;
+30|726.2|c) Cơ quan, tổ chức quản lý khu chức năng có thẩm quyền phê duyệt nhiệm vụ
+30|744.3|quy hoạch, quy hoạch đô thị và nông thôn quyết định thành lập Hội đồng thẩm
+31|87.7|định nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn thuộc thẩm quyền. Người
+31|105.7|đứng đầu cơ quan đó là chủ tịch Hội đồng thẩm định.
+31|128.4|2. Thành phần của Hội đồng thẩm định gồm có đại diện các cơ quan quản lý
+31|147.2|nhà nước, tổ chức xã hội - nghề nghiệp, chuyên gia chuyên ngành theo lĩnh vực
+31|166.0|liên quan và chuyên gia phản biện.
+31|188.8|3. Hội đồng thẩm định làm việc theo chế độ tập thể và chịu trách nhiệm thẩm
+31|207.6|định nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn theo phân công của cơ
+31|226.4|quan thẩm định.
+31|249.2|4. Trách nhiệm của Chủ tịch Hội đồng thẩm định và các thành viên Hội đồng
+31|268.0|thẩm định được quy định như sau:
+31|290.8|a) Chủ tịch Hội đồng thẩm định điều hành cuộc họp của Hội đồng thẩm định,
+31|309.6|kết luận theo đa số ý kiến tại cuộc họp thẩm định bằng văn bản;
+31|332.4|b) Thành viên Hội đồng thẩm định có trách nhiệm nghiên cứu hồ sơ, cho ý
+31|351.2|kiến về nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn, tham dự, đánh giá và
+31|370.0|chịu trách nhiệm về kết quả đánh giá của mình đối với nội dung nhiệm vụ quy
+31|388.8|hoạch, quy hoạch đô thị và nông thôn tại cuộc họp Hội đồng thẩm định.
+31|410.9|Điều 40. Thẩm định nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
+31|432.9|1. Nội dung thẩm định nhiệm vụ quy hoạch đô thị và nông thôn bao gồm:
+31|455.6|a) Sự đầy đủ, tính hợp lý của nội dung nhiệm vụ quy hoạch đô thị và nông
+31|474.4|thôn quy định tại Điều 21 của Luật này;
+31|497.2|b) Sự phù hợp của nhiệm vụ quy hoạch đô thị và nông thôn với quy hoạch cấp
+31|516.0|quốc gia hoặc quy hoạch vùng hoặc quy hoạch tỉnh hoặc quy hoạch chung hoặc
+31|534.8|quy hoạch phân khu.
+31|557.6|2. Nội dung thẩm định quy hoạch đô thị và nông thôn bao gồm:
+31|580.4|a) Việc tuân thủ trình tự, thủ tục lập quy hoạch đô thị và nông thôn theo quy
+31|599.2|định của Luật này;
+31|622.0|b) Việc đáp ứng điều kiện của tổ chức tư vấn lập quy hoạch đô thị và nông
+31|640.8|thôn quy định tại Điều 18 của Luật này;
+31|663.6|c) Căn cứ lập quy hoạch đô thị và nông thôn quy định tại Điều 15 của Luật này;
+31|686.4|d) Sự phù hợp với nhiệm vụ quy hoạch, quy chuẩn, tiêu chuẩn áp dụng;
+31|709.2|đ) Việc đáp ứng nguyên tắc, yêu cầu về quy hoạch đô thị và nông thôn quy
+31|728.0|định tại Điều 6 và Điều 7 của Luật này và yêu cầu về nội dung đối với từng loại
+31|746.8|quy hoạch đô thị và nông thôn.
+32|87.7|3. Báo cáo thẩm định nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn của
+32|105.7|cơ quan thẩm định phải thể hiện ý kiến của Hội đồng thẩm định đối với nội dung
+32|123.7|thẩm định nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn quy định tại
+32|141.7|khoản 1 và khoản 2 Điều này và kết luận về điều kiện trình phê duyệt. Báo cáo
+32|159.7|thẩm định quy hoạch phải được trình cơ quan có thẩm quyền phê duyệt xem xét để
+32|177.7|quyết định phê duyệt nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn.
+32|199.7|4. Thời gian thẩm định nhiệm vụ quy hoạch là không quá 15 ngày, thời gian
+32|217.8|thẩm định quy hoạch là không quá 30 ngày kể từ ngày cơ quan thẩm định nhận đầy
+32|235.8|đủ hồ sơ theo quy định.
+32|257.7|5. Bộ trưởng Bộ Xây dựng ban hành mẫu Tờ trình thẩm định, Báo cáo kết quả
+32|275.7|thẩm định, Tờ trình phê duyệt, Quyết định phê duyệt nhiệm vụ quy hoạch, quy
+32|293.7|hoạch đô thị và nông thôn của các loại, cấp độ quy hoạch.
+32|315.7|Điều 41. Thẩm quyền phê duyệt nhiệm vụ quy hoạch, quy hoạch đô thị và
+32|333.7|nông thôn
+32|355.7|1. Thủ tướng Chính phủ phê duyệt nhiệm vụ quy hoạch, quy hoạch đô thị và
+32|373.8|nông thôn sau đây:
+32|396.4|a) Quy hoạch chung thành phố trực thuộc Trung ương, quy hoạch chung thành
+32|415.2|phố thuộc tỉnh là đô thị loại I, quy hoạch chung đô thị mới trên địa bàn tỉnh hoặc
+32|434.0|trên địa bàn thành phố trực thuộc Trung ương có quy mô dân số dự báo tương
+32|452.8|đương đô thị loại I, quy hoạch chung đô thị mới có phạm vi quy hoạch liên quan
+32|471.6|đến địa giới đơn vị hành chính của từ 02 tỉnh trở lên;
+32|493.7|b) Quy hoạch chung khu kinh tế, quy hoạch chung khu du lịch quốc gia; quy
+32|511.8|hoạch chung thành phố, thị xã đối với trường hợp quy định tại khoản 3 Điều 5 của
+32|529.8|Luật này;
+32|551.7|c) Quy hoạch chung, quy hoạch phân khu, quy hoạch chi tiết của khu vực có ý
+32|569.7|nghĩa quan trọng quốc gia về chính trị, văn hóa, lịch sử, an ninh, quốc phòng được
+32|587.7|xác định trong quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch chung thành
+32|605.7|phố trực thuộc Trung ương;
+32|627.7|d) Các quy hoạch đô thị và nông thôn do Bộ Xây dựng tổ chức lập theo quy
+32|645.7|định tại khoản 1 Điều 17 của Luật này;
+32|667.7|đ) Quy hoạch chi tiết của dự án quốc phòng, an ninh cần bảo đảm bí mật
+32|685.8|nhà nước.
+32|707.7|2. Ủy ban nhân dân cấp tỉnh phê duyệt các nhiệm vụ quy hoạch, quy hoạch đô
+32|725.7|thị và nông thôn thuộc phạm vi địa giới đơn vị hành chính do mình quản lý trong
+32|743.7|các trường hợp sau đây:
+33|87.7|a) Quy hoạch không gian ngầm, quy hoạch chuyên ngành hạ tầng kỹ thuật của
+33|105.7|thành phố trực thuộc Trung ương;
+33|127.7|b) Quy hoạch chung thành phố, thị xã, thị trấn, đô thị mới, quy hoạch chung
+33|145.8|huyện, trừ các quy hoạch quy định tại điểm a và điểm b khoản 1 Điều này;
+33|167.7|c) Quy hoạch phân khu thuộc đô thị loại đặc biệt, đô thị loại I và đô thị mới có
+33|185.7|quy mô dân số tương đương đô thị loại I; quy hoạch phân khu, quy hoạch chi tiết
+33|203.7|khu chức năng có phạm vi quy hoạch liên quan đến địa giới đơn vị hành chính của
+33|221.7|từ 02 đơn vị hành chính cấp huyện trực thuộc trở lên, trừ các quy hoạch quy định
+33|239.7|tại các điểm c, d, đ khoản 1 và khoản 4 Điều này.
+33|261.7|3. Ủy ban nhân dân cấp huyện phê duyệt nhiệm vụ quy hoạch, quy hoạch
+33|279.7|chung xã, quy hoạch phân khu, quy hoạch chi tiết trong phạm vi địa giới đơn vị
+33|297.7|hành chính do mình quản lý, trừ các quy hoạch quy định tại các khoản 1, 2 và 4
+33|315.7|Điều này.
+33|338.4|4. Cơ quan, tổ chức do Thủ tướng Chính phủ thành lập được giao quản lý khu
+33|357.2|chức năng, cơ quan, tổ chức trực thuộc Ủy ban nhân dân cấp tỉnh được giao quản
+33|376.0|lý khu chức năng có thẩm quyền phê duyệt nhiệm vụ quy hoạch, quy hoạch phân
+33|394.8|khu, quy hoạch chi tiết khu chức năng.
+33|417.6|Đối với quy hoạch phân khu, quy hoạch chi tiết khu chức năng, trước khi phê
+33|436.4|duyệt phải có ý kiến thống nhất bằng văn bản của cơ quan chuyên môn về quy
+33|455.2|hoạch đô thị và nông thôn thuộc Ủy ban nhân dân cấp tỉnh về sự bảo đảm phù hợp
+33|474.0|với yêu cầu kết nối hạ tầng kỹ thuật tỉnh và việc tuân thủ quy chuẩn, tiêu chuẩn áp
+33|492.8|dụng trong nội dung quy hoạch.
+33|514.9|Điều 42. Hình thức, nội dung phê duyệt nhiệm vụ quy hoạch, quy hoạch
+33|532.9|đô thị và nông thôn
+33|554.9|1. Nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn phải được cơ quan, tổ
+33|573.0|chức có thẩm quyền phê duyệt quy định tại Điều 41 của Luật này phê duyệt bằng
+33|591.0|quyết định.
+33|613.6|2. Quyết định phê duyệt nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
+33|632.4|phải có các nội dung chủ yếu quy định tại Điều 21, khoản 1 Điều 22, khoản 1
+33|651.2|Điều 23, khoản 1 Điều 24, khoản 1 Điều 25, khoản 1 Điều 26, khoản 1 Điều 28,
+33|670.0|khoản 2 Điều 29, khoản 1 Điều 30, khoản 1 Điều 31, khoản 1 Điều 32, khoản 1
+33|688.8|Điều 33, khoản 1 Điều 34, khoản 2 Điều 35 của Luật này và hồ sơ quy hoạch được
+33|707.6|phê duyệt kèm theo.
+33|729.7|3. Hồ sơ quy hoạch đô thị và nông thôn phải được đóng dấu xác nhận của cơ
+33|747.7|quan thẩm định.
+34|87.7|Chương III
+34|105.7|RÀ SOÁT, ĐIỀU CHỈNH QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
+34|141.7|Điều 43. Rà soát quy hoạch đô thị và nông thôn
+34|163.7|1. Quy hoạch đô thị và nông thôn phải được rà soát, đánh giá quá trình triển
+34|181.8|khai thực hiện theo định kỳ hoặc khi xuất hiện nhu cầu điều chỉnh quy hoạch đô thị
+34|199.8|và nông thôn trên cơ sở các điều kiện điều chỉnh quy định tại các khoản 1, 2, 3, 4,
+34|217.8|5, 6 và 7 Điều 45 của Luật này.
+34|239.7|2. Thời hạn rà soát định kỳ quy hoạch đô thị và nông thôn là 05 năm kể từ
+34|257.7|ngày quy hoạch đô thị và nông thôn được phê duyệt.
+34|279.7|3. Ủy ban nhân dân các cấp, cơ quan, tổ chức có thẩm quyền phê duyệt quy
+34|297.7|hoạch khu chức năng quy định tại khoản 4 Điều 41 của Luật này có trách nhiệm tổ
+34|315.7|chức rà soát, tổng hợp kết quả rà soát quy hoạch đô thị và nông thôn đã được phê
+34|333.7|duyệt trên phạm vi địa giới đơn vị hành chính do mình quản lý.
+34|356.5|4. Kết quả rà soát quy hoạch đô thị và nông thôn phải được báo cáo cơ quan, tổ
+34|375.5|chức có thẩm quyền phê duyệt quy hoạch đô thị và nông thôn.
+34|397.7|Điều 44. Nội dung báo cáo kết quả rà soát quy hoạch đô thị và nông thôn
+34|419.7|1. Báo cáo kết quả rà soát định kỳ quy hoạch đô thị và nông thôn bao gồm các
+34|437.7|nội dung chủ yếu sau đây:
+34|459.7|a) Tình hình lập các quy hoạch đô thị và nông thôn có liên quan;
+34|481.7|b) Việc triển khai các dự án đầu tư xây dựng theo quy hoạch đô thị và nông
+34|499.8|thôn đã được phê duyệt;
+34|521.7|c) Đánh giá việc thực hiện mục tiêu quy hoạch, tác động, hiệu quả của việc
+34|539.7|thực hiện theo quy hoạch đã được phê duyệt;
+34|561.7|d) Đánh giá sự tuân thủ chỉ tiêu kinh tế - kỹ thuật, chỉ tiêu sử dụng đất quy
+34|579.7|hoạch được xác định trong quy hoạch đô thị và nông thôn đã được phê duyệt;
+34|602.5|đ) Phân tích, đánh giá tác động của những yếu tố mới trong quá trình triển khai
+34|621.5|thực hiện quy hoạch đô thị và nông thôn và phát triển kinh tế - xã hội tại khu vực
+34|640.5|lập quy hoạch;
+34|662.7|e) Kiến nghị và đề xuất.
+34|684.7|2. Báo cáo kết quả rà soát quy hoạch đô thị và nông thôn khi xuất hiện nhu cầu
+34|702.7|điều chỉnh quy hoạch đô thị và nông thôn bao gồm các nội dung chủ yếu sau đây:
+34|724.7|a) Xác định nội dung, phân tích, đánh giá tác động của những yếu tố mới đến
+34|742.8|nội dung quy hoạch đô thị và nông thôn đã được phê duyệt;
+35|87.7|b) Đánh giá chỉ tiêu kinh tế - kỹ thuật, chỉ tiêu sử dụng đất quy hoạch, việc
+35|105.7|triển khai các dự án đầu tư đã được phê duyệt và thực hiện;
+35|127.7|c) Kiến nghị, đề xuất mức độ và nội dung cần điều chỉnh tổng thể hoặc điều
+35|145.8|chỉnh cục bộ.
+35|167.7|3. Báo cáo kết quả rà soát quy hoạch đô thị và nông thôn phải kèm theo các
+35|185.7|bản vẽ và các văn bản pháp lý có liên quan.
+35|207.7|Điều 45. Điều kiện điều chỉnh quy hoạch đô thị và nông thôn
+35|229.7|1. Có sự điều chỉnh về chiến lược phát triển kinh tế - xã hội, quốc phòng, an
+35|247.8|ninh, quy hoạch thuộc hệ thống quy hoạch quốc gia hoặc có sự điều chỉnh của quy
+35|265.8|hoạch đô thị và nông thôn cấp độ cao hơn làm thay đổi nội dung quy hoạch đã
+35|283.8|được phê duyệt.
+35|305.7|2. Có sự điều chỉnh về địa giới đơn vị hành chính hoặc có sự mâu thuẫn giữa
+35|323.7|các quy hoạch đô thị và nông thôn làm ảnh hưởng đến tính chất, chức năng, quy
+35|341.7|mô của đô thị, huyện, xã, khu chức năng hoặc khu vực lập quy hoạch, trừ trường
+35|359.7|hợp quy định tại điểm a khoản 2 Điều 8 của Luật này.
+35|381.7|3. Dự án đã được Quốc hội, Thủ tướng Chính phủ chấp thuận, quyết định chủ
+35|399.7|trương đầu tư, quyết định chấp thuận nhà đầu tư, quyết định chấp thuận chủ trương
+35|417.7|đầu tư đồng thời chấp thuận nhà đầu tư theo quy định của pháp luật về đầu tư
+35|435.7|công, đầu tư theo phương thức đối tác công tư và đầu tư mà làm ảnh hưởng đến sử
+35|453.7|dụng đất, không gian kiến trúc của khu vực đã được lập và phê duyệt quy hoạch.
+35|475.7|4. Có sự biến động về điều kiện khí hậu, địa chất, thủy văn hoặc tác động của
+35|493.8|thiên tai, chiến tranh hoặc yêu cầu bảo đảm quốc phòng, an ninh làm ảnh hưởng đến
+35|511.8|sử dụng đất, không gian kiến trúc của khu vực đã được lập và phê duyệt quy hoạch.
+35|533.7|5. Phục vụ lợi ích quốc gia và lợi ích cộng đồng khi thay đổi nhu cầu sử dụng
+35|551.7|đất dành cho hạ tầng kỹ thuật, hạ tầng xã hội theo chính sách phát triển từng thời
+35|569.7|kỳ hoặc thay đổi chỉ tiêu sử dụng đất quy hoạch, chỉ tiêu diện tích sàn nhà ở bình
+35|587.7|quân đầu người theo kế hoạch phát triển nhà ở của địa phương trên cơ sở bảo đảm
+35|605.7|không làm quá tải hạ tầng kỹ thuật, hạ tầng xã hội của khu vực đã được lập và phê
+35|623.7|duyệt quy hoạch.
+35|645.7|6. Quy hoạch đô thị và nông thôn không thực hiện được hoặc việc triển khai
+35|663.7|thực hiện gây ảnh hưởng tiêu cực đến phát triển kinh tế - xã hội, quốc phòng, an
+35|681.7|ninh, an sinh xã hội và môi trường sinh thái, di tích lịch sử, văn hóa.
+35|704.5|7. Dự án đầu tư xây dựng đã được cấp có thẩm quyền chấp thuận điều chỉnh
+35|723.5|chủ trương đầu tư theo quy định của pháp luật ảnh hưởng đến sử dụng đất, tổ chức
+35|742.5|không gian khu đất dự án.
+36|87.7|8. Cần thiết điều chỉnh về ranh giới hoặc một số chỉ tiêu sử dụng đất quy hoạch
+36|105.7|hoặc điều chỉnh các yêu cầu kỹ thuật chuyên ngành đối với lô đất để thực hiện dự
+36|123.7|án đầu tư xây dựng công trình tập trung hoặc công trình riêng lẻ trong khu vực đã
+36|141.7|được lập, phê duyệt quy hoạch chi tiết.
+36|163.7|Điều 46. Các loại điều chỉnh quy hoạch đô thị và nông thôn và nguyên tắc
+36|181.8|điều chỉnh
+36|203.7|1. Điều chỉnh tổng thể quy hoạch đô thị và nông thôn được quy định như sau:
+36|225.7|a) Điều chỉnh tổng thể quy hoạch đô thị và nông thôn được tiến hành trên cơ sở
+36|243.7|kết quả rà soát quy hoạch đô thị và nông thôn và khi có một trong các điều kiện điều
+36|261.7|chỉnh quy hoạch quy định tại các khoản 1, 2, 3, 4, 5, 6 và 7 Điều 45 của Luật này mà
+36|279.7|có sự thay đổi về vai trò, tính chất, chức năng, quy mô của đô thị, huyện, xã, khu chức
+36|297.7|năng; có sự thay đổi về ranh giới của khu vực lập quy hoạch phân khu, quy hoạch chi
+36|315.7|tiết; có sự thay đổi về cơ cấu, tính chất, chức năng, quy mô và các giải pháp quy
+36|333.7|hoạch, yêu cầu tổ chức không gian của toàn bộ khu vực lập quy hoạch;
+36|355.0|b) Điều chỉnh tổng thể quy hoạch đô thị và nông thôn phải bảo đảm đáp ứng
+36|372.0|được yêu cầu thực tế, phù hợp với xu thế phát triển kinh tế - xã hội và định hướng
+36|388.9|phát triển của đô thị, huyện, xã, khu chức năng trong tương lai, nâng cao chất
+36|406.0|lượng môi trường sống, cơ sở hạ tầng và kiến trúc cảnh quan đô thị, nông thôn;
+36|423.0|bảo đảm tính kế thừa, không gây vướng mắc đối với các dự án đầu tư xây dựng
+36|439.9|đang triển khai.
+36|461.7|2. Điều chỉnh cục bộ quy hoạch đô thị và nông thôn được quy định như sau:
+36|483.7|a) Điều chỉnh cục bộ quy hoạch đô thị và nông thôn được tiến hành trên cơ sở
+36|501.7|kết quả rà soát quy hoạch đô thị và nông thôn và khi có một trong các điều kiện
+36|519.7|điều chỉnh quy hoạch quy định tại các khoản 1, 2, 3, 4, 5, 6 và 7 Điều 45 của Luật
+36|537.7|này mà nội dung dự kiến điều chỉnh không làm thay đổi tính chất, chức năng,
+36|555.7|phạm vi ranh giới, các giải pháp quy hoạch chính của khu vực đã được lập, phê
+36|573.7|duyệt quy hoạch và đánh giá tác động của việc điều chỉnh cục bộ quy hoạch bảo
+36|591.7|đảm không làm quá tải hạ tầng kỹ thuật, hạ tầng xã hội, tuân thủ quy chuẩn về quy
+36|609.7|hoạch đô thị và nông thôn.
+36|631.7|Khi xuất hiện điều kiện quy định tại khoản 8 Điều 45 của Luật này, quy hoạch
+36|649.8|chi tiết được điều chỉnh cục bộ mà không phải thực hiện rà soát quy hoạch;
+36|671.7|b) Việc điều chỉnh cục bộ quy hoạch đô thị và nông thôn không thực hiện trình
+36|689.7|tự lập, thẩm định và phê duyệt nhiệm vụ quy hoạch. Cơ quan, tổ chức có trách
+36|707.7|nhiệm tổ chức lập quy hoạch đô thị và nông thôn được lập hồ sơ điều chỉnh cục bộ
+36|725.7|quy hoạch hoặc lựa chọn tổ chức tư vấn đáp ứng yêu cầu theo quy định của Luật
+36|743.7|này để tổ chức lập hồ sơ điều chỉnh cục bộ quy hoạch.
+37|87.7|Điều 47. Trình tự điều chỉnh quy hoạch đô thị và nông thôn
+37|109.7|1. Trình tự điều chỉnh tổng thể quy hoạch đô thị và nông thôn được quy định
+37|127.8|như sau:
+37|149.0|a) Cơ quan, tổ chức có trách nhiệm tổ chức lập quy hoạch đô thị và nông thôn
+37|166.0|quy định tại Điều 17 của Luật này báo cáo cơ quan có thẩm quyền phê duyệt quy
+37|183.0|hoạch đô thị và nông thôn để xem xét chấp thuận chủ trương điều chỉnh tổng thể
+37|199.9|quy hoạch đô thị và nông thôn trên cơ sở báo cáo kết quả rà soát quy hoạch;
+37|221.0|b) Sau khi được cơ quan có thẩm quyền phê duyệt quy hoạch đô thị và nông
+37|238.0|thôn chấp thuận về chủ trương, việc tổ chức lập, thẩm định, phê duyệt điều chỉnh
+37|255.0|tổng thể quy hoạch và công bố được thực hiện theo trình tự lập, thẩm định, phê
+37|271.9|duyệt, công bố quy hoạch theo quy định của Luật này.
+37|293.0|2. Trình tự điều chỉnh cục bộ quy hoạch đô thị và nông thôn được quy định
+37|310.0|như sau:
+37|331.0|a) Cơ quan, tổ chức có trách nhiệm tổ chức lập quy hoạch đô thị và nông
+37|348.0|thôn quy định tại Điều 17 của Luật này có trách nhiệm lập hồ sơ điều chỉnh cục
+37|364.9|bộ quy hoạch theo quy định của Bộ trưởng Bộ Xây dựng; tổ chức lấy ý kiến về
+37|382.0|nội dung và kế hoạch điều chỉnh cục bộ quy hoạch đối với cơ quan quản lý nhà
+37|399.0|nước có liên quan, cộng đồng dân cư trong khu vực dự kiến điều chỉnh quy
+37|415.9|hoạch và các khu vực xung quanh chịu ảnh hưởng trực tiếp theo quy định tại
+37|433.0|Điều 37 của Luật này;
+37|454.7|b) Cơ quan thẩm định quy định tại Điều 38 của Luật này thực hiện thẩm định về
+37|472.8|căn cứ lập quy hoạch, điều kiện điều chỉnh và nội dung điều chỉnh cục bộ quy hoạch;
+37|494.7|c) Cơ quan, tổ chức có thẩm quyền phê duyệt quy hoạch đô thị và nông thôn
+37|512.7|quy định tại Điều 41 và khoản 2, khoản 3 Điều 48 của Luật này quyết định phê
+37|530.7|duyệt điều chỉnh cục bộ quy hoạch. Quyết định phê duyệt điều chỉnh cục bộ quy
+37|548.7|hoạch đô thị và nông thôn phải thể hiện rõ các nội dung điều chỉnh và kèm theo hồ
+37|566.7|sơ điều chỉnh cục bộ quy hoạch;
+37|588.7|d) Cơ quan, tổ chức có trách nhiệm tổ chức lập quy hoạch đô thị và nông thôn
+37|606.7|có trách nhiệm cập nhật và thể hiện trong hồ sơ quy hoạch những nội dung đã điều
+37|624.7|chỉnh. Nội dung điều chỉnh cục bộ quy hoạch đô thị và nông thôn phải được công
+37|642.7|bố theo quy định tại Điều 50 của Luật này.
+37|664.7|3. Bộ trưởng Bộ Xây dựng quy định chi tiết hồ sơ rà soát, điều chỉnh quy
+37|682.8|hoạch đô thị và nông thôn.
+37|704.7|Điều 48. Thẩm quyền phê duyệt điều chỉnh quy hoạch đô thị và nông thôn
+37|726.7|1. Cơ quan, tổ chức có thẩm quyền phê duyệt nhiệm vụ quy hoạch, quy hoạch đô
+37|744.7|thị và nông thôn quy định tại Điều 41 của Luật này phê duyệt điều chỉnh quy hoạch.
+38|87.7|2. Đối với quy hoạch thuộc thẩm quyền phê duyệt của Thủ tướng Chính phủ
+38|105.7|mà do Ủy ban nhân dân cấp tỉnh tổ chức lập thì Ủy ban nhân dân cấp tỉnh tổ chức
+38|123.7|lập, thẩm định, phê duyệt, công bố điều chỉnh cục bộ quy hoạch theo trình tự, thủ
+38|141.7|tục do Thủ tướng Chính phủ quy định.
+38|163.7|3. Đối với quy hoạch đô thị và nông thôn thuộc thẩm quyền phê duyệt của Ủy
+38|181.8|ban nhân dân cấp tỉnh mà do Ủy ban nhân dân cấp huyện tổ chức lập thì Ủy ban
+38|199.8|nhân dân cấp huyện tổ chức lập, thẩm định, phê duyệt, công bố điều chỉnh cục bộ
+38|217.8|quy hoạch theo trình tự, thủ tục do Ủy ban nhân dân cấp tỉnh quy định.
+38|253.8|Chương IV
+38|271.8|TỔ CHỨC QUẢN LÝ QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN
+38|307.8|Điều 49. Quy định quản lý theo quy hoạch đô thị và nông thôn
+38|329.7|1. Quy định quản lý theo quy hoạch đô thị và nông thôn được cơ quan có thẩm
+38|347.7|quyền phê duyệt quy hoạch ban hành sau khi quy hoạch được phê duyệt.
+38|369.7|Đối với quy hoạch thuộc thẩm quyền phê duyệt của Thủ tướng Chính phủ, Ủy
+38|387.7|ban nhân dân cấp tỉnh ban hành quy định quản lý theo quy hoạch sau khi có ý kiến
+38|405.7|thống nhất bằng văn bản của Bộ Xây dựng. Đối với quy hoạch chung đô thị mới có
+38|423.7|phạm vi liên quan đến địa giới đơn vị hành chính của từ 02 tỉnh trở lên do Bộ Xây
+38|441.7|dựng tổ chức lập thì Bộ Xây dựng ban hành quy định quản lý theo quy hoạch đô
+38|459.7|thị và nông thôn.
+38|481.7|2. Dự thảo quy định quản lý theo quy hoạch đô thị và nông thôn phải kèm theo
+38|499.8|hồ sơ trình thẩm định, phê duyệt quy hoạch, thiết kế đô thị riêng.
+38|521.7|3. Quy định quản lý theo quy hoạch đô thị và nông thôn phải phù hợp với quy
+38|539.7|hoạch, thiết kế đô thị riêng đã được phê duyệt và quy định rõ nguyên tắc để tổ
+38|557.7|chức thực hiện.
+38|579.7|4. Chính phủ quy định chi tiết khoản 3 Điều này.
+38|601.7|Điều 50. Công bố quy hoạch đô thị và nông thôn
+38|623.7|1. Chậm nhất là 15 ngày kể từ ngày quy hoạch đô thị và nông thôn được phê
+38|641.7|duyệt, nội dung của quy hoạch phải được công bố công khai; đối với những nội
+38|659.7|dung thuộc bí mật nhà nước phải bảo đảm tuân thủ quy định pháp luật về bảo vệ bí
+38|677.7|mật nhà nước.
+38|699.7|Nội dung, tài liệu công bố quy hoạch đô thị và nông thôn bao gồm:
+38|721.7|a) Quyết định phê duyệt nhiệm vụ quy hoạch (nếu có);
+38|743.7|b) Quyết định phê duyệt quy hoạch;
+39|87.7|c) Các bản vẽ quy hoạch;
+39|109.7|d) Thuyết minh quy hoạch;
+39|131.7|đ) Quy định quản lý theo quy hoạch đô thị và nông thôn.
+39|153.7|2. Cơ quan, tổ chức có trách nhiệm tổ chức lập quy hoạch đô thị và nông
+39|171.7|thôn tổ chức công bố công khai quy hoạch do mình tổ chức lập, trừ các trường
+39|189.7|hợp sau đây:
+39|212.5|a) Ủy ban nhân dân cấp tỉnh tổ chức công bố công khai quy hoạch do Bộ Xây
+39|231.5|dựng tổ chức lập tại địa bàn do mình quản lý;
+39|254.5|b) Cơ quan có thẩm quyền phê duyệt quy hoạch tổ chức công bố công khai quy
+39|273.5|hoạch do chủ đầu tư tổ chức lập.
+39|296.5|3. Quy hoạch đô thị và nông thôn phải được công bố tại trụ sở và đăng tải
+39|315.5|thường xuyên, liên tục trên cổng thông tin điện tử của cơ quan, tổ chức có trách
+39|334.5|nhiệm tổ chức lập quy hoạch, hệ thống thông tin quốc gia về quy hoạch và kết hợp
+39|353.5|thực hiện theo một, một số hoặc các hình thức sau đây:
+39|376.5|a) Thông tin trên phương tiện thông tin đại chúng;
+39|399.6|b) Trưng bày hệ thống bản vẽ quy hoạch đô thị và nông thôn; trưng bày mô
+39|418.5|hình (nếu có);
+39|440.7|c) Tổ chức hội nghị, hội thảo;
+39|462.7|d) Phát hành ấn phẩm.
+39|484.7|Điều 51. Kế hoạch thực hiện quy hoạch chung
+39|506.7|1. Căn cứ quy hoạch chung đã được phê duyệt, Ủy ban nhân dân có thẩm
+39|524.7|quyền phê duyệt quy hoạch tổ chức lập và ban hành kế hoạch thực hiện quy hoạch
+39|542.7|chung, bảo đảm hiệu quả, khả thi, phù hợp với yêu cầu thực tiễn. Đối với quy
+39|560.7|hoạch chung thuộc thẩm quyền phê duyệt của Thủ tướng Chính phủ, Ủy ban nhân
+39|578.7|dân cấp tỉnh tổ chức lập và ban hành kế hoạch thực hiện quy hoạch chung.
+39|600.7|2. Yêu cầu về kế hoạch thực hiện quy hoạch chung bao gồm:
+39|622.7|a) Phù hợp nội dung quy hoạch đã được phê duyệt, quy định quản lý theo quy
+39|640.8|hoạch đã được ban hành;
+39|662.7|b) Bảo đảm tính khả thi về thời gian, nguồn lực và các điều kiện tổ chức thực hiện;
+39|684.7|c) Xác định rõ, cụ thể về tiến độ, trách nhiệm của các cơ quan trong tổ chức
+39|702.7|thực hiện theo đúng quy định của pháp luật;
+39|724.7|d) Đề xuất các giải pháp tổ chức thực hiện và chế độ báo cáo kết quả công tác
+39|742.8|thực hiện quy hoạch.
+40|87.7|3. Nội dung kế hoạch thực hiện quy hoạch chung bao gồm:
+40|109.7|a) Xác định danh mục, tiến độ triển khai lập các cấp độ quy hoạch đô thị và
+40|127.8|nông thôn, thiết kế đô thị, quy hoạch không gian ngầm và quy hoạch chuyên ngành
+40|145.8|hạ tầng kỹ thuật đối với thành phố trực thuộc trung ương theo kế hoạch 05 năm và
+40|163.8|hằng năm;
+40|185.7|b) Dự kiến nhu cầu vốn hằng năm cho công tác tổ chức thực hiện quy hoạch
+40|203.7|đô thị và nông thôn; đề xuất các cơ chế chính sách bố trí, huy động nguồn lực thực
+40|221.7|hiện theo kế hoạch;
+40|243.7|c) Phân công trách nhiệm các cơ quan thực hiện;
+40|265.7|d) Kế hoạch kiểm tra, giám sát;
+40|287.7|đ) Quy định nội dung, tiêu chí đánh giá kết quả, chế độ báo cáo kết quả công
+40|305.7|tác tổ chức thực hiện quy hoạch;
+40|327.7|e) Nội dung khác có liên quan.
+40|349.7|Điều 52. Cắm mốc theo quy hoạch đô thị và nông thôn
+40|371.7|1. Cắm mốc theo quy hoạch đô thị và nông thôn được thực hiện trong các
+40|389.7|trường hợp sau đây:
+40|411.7|a) Cắm mốc chỉ giới đường đỏ đối với đường giao thông và khu vực công trình
+40|429.7|đầu mối hạ tầng kỹ thuật đối với quy hoạch chung hoặc quy hoạch phân khu;
+40|451.7|b) Cắm mốc chỉ giới đường đỏ, chỉ giới xây dựng, cốt xây dựng, ranh giới khu
+40|469.8|vực cấm xây dựng đối với quy hoạch chi tiết.
+40|491.0|2. Ủy ban nhân dân các cấp, tổ chức, nhà đầu tư có trách nhiệm tổ chức lập
+40|508.0|quy hoạch đô thị và nông thôn quy định tại Điều 17 của Luật này có trách nhiệm
+40|525.0|lập hồ sơ cắm mốc và tổ chức thực hiện cắm mốc ngoài thực địa hoặc áp dụng
+40|541.9|công nghệ thông tin.
+40|563.7|3. Việc cắm mốc được thực hiện theo hồ sơ cắm mốc. Hồ sơ cắm mốc do các
+40|581.7|đơn vị chuyên môn về đo đạc và bản đồ tổ chức lập và phải được cơ quan, tổ chức
+40|599.7|có thẩm quyền phê duyệt quy hoạch đô thị và nông thôn phê duyệt.
+40|621.0|4. Cơ quan chuyên môn về quy hoạch đô thị và nông thôn thuộc Ủy ban nhân
+40|637.9|dân cấp tỉnh, cấp huyện lưu giữ hồ sơ cắm mốc đã được phê duyệt và có trách
+40|655.0|nhiệm cung cấp tài liệu liên quan đến mốc giới cho tổ chức, cá nhân có yêu cầu.
+40|672.0|Tổ chức, nhà đầu tư đã thực hiện việc cắm mốc theo quy định tại khoản 2 Điều này
+40|688.9|phải gửi hồ sơ cắm mốc đến cơ quan chuyên môn về quy hoạch đô thị và nông
+40|706.0|thôn theo quy định của Bộ trưởng Bộ Xây dựng.
+40|727.7|5. Khi quy hoạch đô thị và nông thôn được điều chỉnh thì thực hiện điều chỉnh
+40|745.8|cắm mốc theo quy hoạch đã được điều chỉnh.
+41|87.7|6. Bộ trưởng Bộ Xây dựng quy định chi tiết việc lập, lưu giữ hồ sơ cắm mốc, chi
+41|105.7|phí cắm mốc, tổ chức cắm mốc và quản lý mốc theo quy hoạch đô thị và nông thôn.
+41|127.7|Điều 53. Tổ chức quản lý theo nội dung quy hoạch đô thị và nông thôn
+41|149.7|1. Ủy ban nhân dân các cấp, cơ quan, tổ chức có thẩm quyền phê duyệt quy
+41|167.7|hoạch đô thị và nông thôn quy định tại Điều 41 của Luật này chịu trách nhiệm
+41|185.7|quản lý các nội dung trong quy hoạch được cấp có thẩm quyền phê duyệt trong
+41|203.7|phạm vi địa giới đơn vị hành chính do mình quản lý, trong đó có công viên, cây
+41|221.7|xanh, mặt nước.
+41|243.7|2. Chính phủ quy định chi tiết về quản lý công viên, cây xanh, mặt nước tại đô
+41|261.7|thị, nông thôn.
+41|283.7|Điều 54. Xây dựng cơ sở dữ liệu quy hoạch đô thị và nông thôn
+41|306.6|1. Cơ sở dữ liệu quy hoạch đô thị và nông thôn bao gồm dữ liệu điện tử của hồ
+41|325.5|sơ quy hoạch sau khi phê duyệt, cơ sở dữ liệu địa lý về quy hoạch đô thị và nông
+41|344.5|thôn gắn với hệ thống cơ sở dữ liệu nền địa lý quốc gia đã được chuẩn hóa. Hệ
+41|363.5|thống thông tin và cơ sở dữ liệu được xây dựng, quản lý và chia sẻ thống nhất trên
+41|382.5|cả nước, phục vụ cho hoạt động quy hoạch đô thị và nông thôn.
+41|404.7|2. Cơ sở dữ liệu quy hoạch đô thị và nông thôn phải được triển khai xây dựng
+41|422.7|trong quá trình lập, tổ chức thực hiện quy hoạch và phải được cập nhật thường xuyên;
+41|440.7|bảo đảm kết nối đồng bộ với cơ sở dữ liệu quốc gia về quy hoạch, cơ sở dữ liệu quốc
+41|458.7|gia về đất đai; bảo đảm phục vụ công tác quản lý; đáp ứng yêu cầu về công khai,
+41|476.7|minh bạch, quyền tiếp cận thông tin của các cơ quan, tổ chức và người dân.
+41|498.7|3. Chính phủ quy định việc xây dựng, quản lý, vận hành, khai thác cơ sở dữ
+41|516.7|liệu quy hoạch đô thị và nông thôn.
+41|538.7|Điều 55. Tiếp cận, cung cấp thông tin về quy hoạch đô thị và nông thôn
+41|560.7|1. Cơ quan, tổ chức, cá nhân được quyền tiếp cận các thông tin về quy hoạch
+41|578.7|đô thị và nông thôn sau đây:
+41|600.7|a) Thông tin về các quy hoạch thuộc hệ thống quy hoạch đô thị và nông thôn
+41|618.7|đã được phê duyệt và công bố;
+41|640.7|b) Quy định quản lý theo quy hoạch đô thị và nông thôn, kế hoạch thực hiện
+41|658.8|quy hoạch chung đã được ban hành;
+41|680.7|c) Thông tin về các thủ tục hành chính về quy hoạch đô thị và nông thôn;
+41|702.7|d) Văn bản quy phạm pháp luật về quy hoạch đô thị và nông thôn.
+41|724.7|2. Cơ quan chuyên môn về quy hoạch đô thị và nông thôn thuộc Ủy ban nhân
+41|742.8|dân cấp tỉnh, Ủy ban nhân dân cấp huyện có trách nhiệm cung cấp thông tin về quy
+42|87.7|hoạch đô thị và nông thôn đã được phê duyệt cho cơ quan, tổ chức, cá nhân khi có
+42|105.7|yêu cầu và chịu trách nhiệm về tính chính xác của các tài liệu, số liệu do mình
+42|123.7|cung cấp.
+42|145.7|3. Việc cung cấp thông tin theo yêu cầu về quy hoạch đô thị và nông thôn được
+42|163.8|thực hiện theo hình thức giải thích trực tiếp hoặc bằng văn bản.
+42|185.7|Điều 56. Lưu trữ, lưu giữ hồ sơ, tài liệu về nhiệm vụ quy hoạch, quy hoạch
+42|203.7|đô thị và nông thôn
+42|226.5|1. Hồ sơ, tài liệu nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn đã được
+42|245.5|phê duyệt phải được lưu trữ theo quy định của pháp luật về lưu trữ. Hồ sơ, tài liệu
+42|264.5|được lưu trữ bao gồm:
+42|287.5|a) Hồ sơ trình thẩm định nhiệm vụ quy hoạch, hồ sơ trình thẩm định quy hoạch;
+42|310.5|b) Hồ sơ trình phê duyệt nhiệm vụ quy hoạch, hồ sơ trình phê duyệt quy hoạch;
+42|333.6|c) Báo cáo thẩm định nhiệm vụ quy hoạch, báo cáo thẩm định quy hoạch;
+42|356.5|d) Quyết định phê duyệt nhiệm vụ quy hoạch, quyết định phê duyệt quy hoạch.
+42|379.5|2. Cơ quan, tổ chức thực hiện hoạt động quy hoạch đô thị và nông thôn có
+42|398.5|trách nhiệm lưu giữ hồ sơ xử lý công việc đối với nhiệm vụ quy hoạch, quy hoạch
+42|417.5|đô thị và nông thôn.
+42|453.7|Chương V
+42|471.7|ĐIỀU KHOẢN THI HÀNH
+42|507.7|Điều 57. Sửa đổi, bổ sung, bãi bỏ một số điều, khoản của các luật có liên
+42|525.7|quan đến hoạt động quy hoạch đô thị và nông thôn
+42|548.5|1. Sửa đổi, bổ sung, bãi bỏ một số điều, khoản của Luật Xây dựng số
+42|567.5|50/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 03/2016/QH14,
+42|586.5|Luật số 35/2018/QH14, Luật số 40/2019/QH14 và Luật số 62/2020/QH14 như sau:
+42|609.6|a) Thay thế cụm từ “quy hoạch xây dựng” bằng cụm từ “quy hoạch đô thị và
+42|628.5|nông thôn” tại các khoản 15a, 18, 21 và 24 Điều 3; khoản 4 Điều 12; khoản 1
+42|647.5|Điều 79;
+42|670.5|b) Thay thế cụm từ “quy hoạch xây dựng” bằng cụm từ “quy hoạch theo pháp
+42|689.5|luật về quy hoạch đô thị và nông thôn” tại khoản 1 Điều 51; điểm b khoản 2 Điều 58;
+42|708.5|điểm c khoản 1 Điều 61; điểm b khoản 7 Điều 79; điểm d, điểm e khoản 2 Điều 89;
+42|727.5|điểm d khoản 1 Điều 94; khoản 1 Điều 117; điểm d khoản 1 Điều 118; khoản 5
+42|746.5|Điều 130;
+43|87.7|c) Thay thế cụm từ “quy hoạch xây dựng khu chức năng hoặc quy hoạch chi
+43|105.7|tiết xây dựng điểm dân cư nông thôn” bằng cụm từ “quy hoạch khu chức năng
+43|123.7|hoặc quy hoạch chi tiết khu vực xây dựng được xác định trong quy hoạch chung
+43|141.7|huyện, quy hoạch chung xã” tại điểm d khoản 1 Điều 83a và điểm i khoản 2
+43|159.7|Điều 89;
+43|181.7|d) Thay thế cụm từ “quy hoạch chi tiết xây dựng điểm dân cư nông thôn” bằng
+43|199.8|cụm từ “quy hoạch chi tiết theo pháp luật về quy hoạch đô thị và nông thôn” tại
+43|217.8|khoản 3 Điều 93;
+43|239.7|đ) Thay thế cụm từ “thiết kế quy hoạch xây dựng” bằng cụm từ “quy hoạch đô
+43|257.7|thị và nông thôn” tại khoản 3, khoản 4 Điều 148 và Điều 158;
+43|279.7|e) Bỏ cụm từ “theo kế hoạch thực hiện quy hoạch xây dựng” tại khoản 18 Điều 3;
+43|297.7|bỏ cụm từ “lập và thực hiện quy hoạch xây dựng” tại khoản 9 Điều 4; bỏ cụm từ
+43|315.7|“quy hoạch xây dựng” tại khoản 4 Điều 160, khoản 3 Điều 162, điểm a khoản 2
+43|333.7|Điều 163;
+43|355.7|g) Sửa đổi, bổ sung khoản 1 Điều 91 như sau:
+43|377.7|“1. Phù hợp với quy hoạch theo pháp luật về quy hoạch đô thị và nông thôn đã
+43|395.7|được cơ quan nhà nước có thẩm quyền phê duyệt. Đối với công trình xây dựng ở
+43|413.7|khu vực, tuyến phố trong đô thị đã ổn định nhưng chưa có quy hoạch chi tiết hoặc
+43|431.7|thiết kế đô thị riêng thì phải phù hợp với quy chế quản lý kiến trúc được cơ quan
+43|449.7|nhà nước có thẩm quyền ban hành.”;
+43|471.7|h) Sửa đổi, bổ sung khoản 1 Điều 92 như sau:
+43|493.7|“1. Phù hợp với quy hoạch theo pháp luật về quy hoạch đô thị và nông thôn
+43|511.8|hoặc vị trí và tổng mặt bằng của dự án đã được cơ quan nhà nước có thẩm quyền
+43|529.8|chấp thuận bằng văn bản.”;
+43|551.7|i) Sửa đổi, bổ sung khoản 2 Điều 93 như sau:
+43|573.7|“2. Đối với nhà ở riêng lẻ tại đô thị phải đáp ứng các điều kiện quy định tại
+43|591.7|khoản 1 Điều này và phù hợp với quy hoạch chi tiết theo pháp luật về đô thị và
+43|609.7|nông thôn; đối với nhà ở riêng lẻ thuộc khu vực, tuyến phố trong đô thị đã ổn định
+43|627.7|thì phải phù hợp với quy hoạch chi tiết theo pháp luật về đô thị và nông thôn hoặc
+43|645.7|thiết kế đô thị riêng hoặc quy chế quản lý kiến trúc được cơ quan nhà nước có
+43|663.7|thẩm quyền ban hành.”;
+43|685.7|k) Sửa đổi, bổ sung điểm a khoản 1 Điều 94 như sau:
+43|707.7|“a) Thuộc khu vực có quy hoạch theo pháp luật về quy hoạch đô thị và nông
+43|725.7|thôn đã được cơ quan nhà nước có thẩm quyền phê duyệt, công bố nhưng chưa thực
+43|743.7|hiện và chưa có quyết định thu hồi đất của cơ quan nhà nước có thẩm quyền;”;
+44|87.7|l) Sửa đổi, bổ sung điểm b khoản 1 Điều 94 như sau:
+44|109.7|“b) Phù hợp với quy mô, thời hạn công trình do Ủy ban nhân dân cấp tỉnh quy
+44|127.8|định đối với từng khu vực theo yêu cầu quản lý, phát triển và phù hợp với thời hạn
+44|145.8|quy hoạch;”;
+44|167.7|m) Sửa đổi, bổ sung khoản 4 Điều 94 như sau:
+44|189.7|“4. Đối với công trình xây dựng, nhà ở riêng lẻ được cấp giấy phép xây dựng
+44|207.7|có thời hạn, khi hết thời hạn tồn tại của công trình ghi trong giấy phép xây dựng
+44|225.7|mà quy hoạch theo pháp luật về quy hoạch đô thị và nông thôn có điều chỉnh kéo
+44|243.7|dài thời hạn thì cơ quan đã cấp giấy phép xây dựng có trách nhiệm thông báo về
+44|261.7|việc gia hạn thời gian tồn tại của công trình. Trường hợp chủ đầu tư tiếp tục có nhu
+44|279.7|cầu xây dựng mới hoặc sửa chữa, cải tạo thì thực hiện cấp giấy phép xây dựng có
+44|297.7|thời hạn theo yêu cầu quản lý, phát triển và phù hợp với thời hạn của quy hoạch
+44|315.7|điều chỉnh.”;
+44|337.7|n) Sửa đổi, bổ sung điểm a khoản 1 Điều 164 như sau:
+44|359.7|“a) Thực hiện quản lý nhà nước về hoạt động đầu tư xây dựng theo phân cấp
+44|377.7|của Chính phủ; quản lý trật tự xây dựng trên địa bàn theo quy hoạch, thiết kế xây
+44|395.7|dựng và giấy phép xây dựng theo quy định của Chính phủ; ban hành văn bản theo
+44|413.7|thẩm quyền; chỉ đạo tổ chức thực hiện quy hoạch theo pháp luật về quy hoạch đô thị
+44|431.7|và nông thôn, kế hoạch đầu tư xây dựng; tổ chức hướng dẫn, kiểm tra, giải quyết
+44|449.7|khiếu nại, tố cáo, xử lý vi phạm pháp luật trong hoạt động đầu tư xây dựng;”;
+44|471.7|o) Bãi bỏ các khoản 7, 8, 16, 22, 25, 30, 31, 32, 33, 44 Điều 3, Điều 150 và
+44|489.7|Chương II.
+44|511.7|2. Sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15 đã được
+44|529.8|sửa đổi, bổ sung một số điều theo Luật số 43/2024/QH15 như sau:
+44|551.7|a) Thay thế cụm từ “pháp luật về quy hoạch đô thị” bằng cụm từ “pháp luật về
+44|569.7|quy hoạch đô thị và nông thôn” tại khoản 5 Điều 65, khoản 4 Điều 66, khoản 5
+44|587.7|Điều 116, khoản 2 Điều 216;
+44|609.7|b) Thay thế cụm từ “quy hoạch xây dựng, quy hoạch đô thị, quy hoạch nông
+44|627.7|thôn” bằng cụm từ “quy hoạch theo pháp luật về quy hoạch đô thị và nông thôn”
+44|645.7|tại điểm a khoản 2 và khoản 5 Điều 66;
+44|667.7|c) Thay thế cụm từ “quy hoạch xây dựng, quy hoạch đô thị” bằng cụm từ “quy
+44|685.8|hoạch theo pháp luật về quy hoạch đô thị và nông thôn” tại điểm c khoản 3 Điều 122;
+44|707.7|d) Thay thế cụm từ “quy hoạch chi tiết xây dựng” bằng cụm từ “quy hoạch chi
+44|725.7|tiết theo pháp luật về quy hoạch đô thị và nông thôn” tại điểm c khoản 5 Điều 158,
+44|743.7|điểm i khoản 1 Điều 159;
+45|87.7|đ) Thay thế cụm từ “quy hoạch xây dựng hoặc quy hoạch đô thị” bằng cụm từ
+45|105.7|“quy hoạch theo pháp luật về quy hoạch đô thị và nông thôn” tại điểm c khoản 2
+45|123.7|Điều 190;
+45|145.7|e) Thay thế cụm từ “quy hoạch xây dựng, quy hoạch đô thị” bằng cụm từ
+45|163.8|“quy hoạch theo pháp luật về quy hoạch đô thị và nông thôn” tại điểm b khoản 4
+45|181.8|Điều 216;
+45|204.6|g) Thay thế cụm từ “quy hoạch xây dựng; quy hoạch đô thị” bằng cụm từ “quy
+45|223.5|hoạch theo pháp luật về quy hoạch đô thị và nông thôn” tại điểm a khoản 3 và
+45|242.5|điểm a khoản 7 Điều 219;
+45|265.5|h) Thay thế cụm từ “quy hoạch xây dựng” bằng cụm từ “quy hoạch khu chức
+45|284.5|năng; quy hoạch nông thôn” tại điểm a khoản 1 Điều 67.
+45|306.7|3. Sửa đổi, bổ sung một số điều của Luật Thực hiện dân chủ ở cơ sở số
+45|324.7|10/2022/QH15 như sau:
+45|347.5|a) Thay thế cụm từ “quy hoạch xây dựng vùng huyện, quy hoạch xây dựng xã
+45|366.5|và điểm dân cư nông thôn; quy hoạch chung được lập cho thị trấn, đồ án quy
+45|385.5|hoạch phân khu, quy hoạch chi tiết được lập cho các khu vực thuộc phạm vi thị
+45|404.5|trấn” bằng cụm từ “quy hoạch chung huyện, quy hoạch chung xã và quy hoạch chi
+45|423.5|tiết khu vực xây dựng được xác định trong quy hoạch chung huyện, quy hoạch
+45|442.5|chung xã; quy hoạch chung thị trấn, quy hoạch phân khu, quy hoạch chi tiết được
+45|461.5|lập cho khu vực thuộc phạm vi huyện, xã, thị trấn” tại khoản 3 Điều 11;
+45|483.7|b) Sửa đổi, bổ sung khoản 6 Điều 25 như sau:
+45|505.7|“6. Dự thảo quy hoạch đô thị và nông thôn.”.
+45|527.7|4. Sửa đổi, bổ sung một số điều của Luật Kinh doanh bất động sản số
+45|545.7|29/2023/QH15 đã được sửa đổi, bổ sung một số điều theo Luật số 43/2024/QH15
+45|563.7|như sau:
+45|585.7|a) Thay thế cụm từ “pháp luật về quy hoạch đô thị” bằng cụm từ “pháp luật về
+45|603.7|quy hoạch đô thị và nông thôn” tại khoản 2 Điều 11 và điểm b khoản 1 Điều 29;
+45|626.5|b) Thay thế cụm từ “quy hoạch xây dựng” bằng cụm từ “quy hoạch theo pháp
+45|645.5|luật về quy hoạch đô thị và nông thôn” tại khoản 3 Điều 39;
+45|667.7|c) Thay thế cụm từ “pháp luật về xây dựng và pháp luật về quy hoạch đô thị” bằng
+45|685.8|cụm từ “pháp luật về quy hoạch đô thị và nông thôn” tại điểm b khoản 1 Điều 40;
+45|708.6|d) Thay thế cụm từ “pháp luật về quy hoạch đô thị” bằng cụm từ “pháp luật
+45|727.5|về quy hoạch đô thị và nông thôn” tại điểm c khoản 1 Điều 40, điểm d khoản 1
+45|746.5|Điều 43;
+46|87.7|đ) Thay thế cụm từ “quy hoạch xây dựng” bằng cụm từ “quy hoạch đô thị và
+46|105.7|nông thôn” tại khoản 1 Điều 77 và khoản 1 Điều 78.
+46|127.7|5. Sửa đổi, bổ sung một số điều của Luật Nhà ở số 27/2023/QH15 đã được sửa
+46|145.8|đổi, bổ sung một số điều theo Luật số 43/2024/QH15 như sau:
+46|167.7|a) Thay thế cụm từ “quy hoạch xây dựng, quy hoạch đô thị” bằng cụm từ “quy
+46|185.7|hoạch đô thị và nông thôn” tại khoản 3, khoản 4 Điều 3; khoản 2 Điều 5; điểm b
+46|203.7|khoản 1 Điều 26; khoản 9 Điều 88;
+46|225.7|b) Thay thế cụm từ “quy hoạch xây dựng, quy hoạch đô thị, quy hoạch xây
+46|243.7|dựng khu chức năng” bằng cụm từ “quy hoạch đô thị và nông thôn” tại khoản 2
+46|261.7|Điều 4;
+46|283.7|c) Thay thế cụm từ “quy hoạch xây dựng” bằng cụm từ “quy hoạch theo
+46|301.8|pháp luật về quy hoạch đô thị và nông thôn” tại khoản 1 Điều 40, điểm đ
+46|319.8|khoản 2 Điều 59;
+46|341.7|d) Thay thế cụm từ “quy hoạch phân khu hoặc quy hoạch chi tiết xây dựng tỷ
+46|359.7|lệ 1/500” bằng cụm từ “quy hoạch phân khu hoặc quy hoạch chi tiết theo pháp luật
+46|377.7|về quy hoạch đô thị và nông thôn” tại khoản 2 Điều 50;
+46|399.7|đ) Thay thế cụm từ “quy hoạch xây dựng” bằng cụm từ “quy hoạch đô thị và
+46|417.7|nông thôn” tại khoản 1 Điều 54 và khoản 2 Điều 60;
+46|440.5|e) Thay thế cụm từ “pháp luật về quy hoạch đô thị” bằng cụm từ “pháp luật về
+46|459.5|quy hoạch đô thị và nông thôn” tại khoản 1 Điều 64;
+46|481.7|g) Thay thế cụm từ “chỉ tiêu về sử dụng đất quy hoạch xây dựng” bằng cụm từ
+46|499.8|“chỉ tiêu sử dụng đất quy hoạch” tại khoản 2 Điều 64;
+46|522.6|h) Thay thế cụm từ “quy hoạch chi tiết xây dựng” bằng cụm từ “quy hoạch chi
+46|541.5|tiết theo pháp luật về quy hoạch đô thị và nông thôn” tại khoản 2 Điều 54, khoản 6
+46|560.5|Điều 60, điểm a khoản 1 Điều 82, khoản 1 Điều 96;
+46|582.7|i) Thay thế cụm từ “quy hoạch chi tiết xây dựng” bằng cụm từ “quy hoạch chi
+46|600.7|tiết” tại điểm b khoản 3 và điểm a khoản 4 Điều 88;
+46|623.5|k) Thay thế cụm từ “quy hoạch xây dựng khu công nghiệp” bằng cụm từ “quy
+46|642.5|hoạch khu công nghiệp” tại khoản 1 Điều 94 và điểm a khoản 2 Điều 95;
+46|664.7|l) Sửa đổi, bổ sung khoản 1 Điều 32 như sau:
+46|687.6|“1. Diện tích đất để phát triển nhà ở phải được xác định trong quy hoạch đô
+46|706.5|thị, quy hoạch nông thôn, quy hoạch khu công nghiệp, quy hoạch cơ sở giáo dục
+46|725.5|đại học, quy hoạch khác theo quy định của pháp luật về quy hoạch, pháp luật về
+46|744.5|quy hoạch đô thị và nông thôn và quy định khác của pháp luật có liên quan.”.
+47|87.7|6. Sửa đổi, bổ sung một số điều của Luật Thủ đô số 39/2024/QH15 như sau:
+47|109.7|a) Thay thế cụm từ “quy hoạch chung xây dựng khu chức năng” bằng cụm từ
+47|127.8|“quy hoạch chung khu chức năng” tại khoản 3 Điều 17;
+47|149.7|b) Thay thế cụm từ “pháp luật về xây dựng, pháp luật về quy hoạch đô thị”
+47|167.7|bằng cụm từ “pháp luật về quy hoạch đô thị và nông thôn” tại khoản 4 Điều 17;
+47|189.3|c) Thay thế cụm từ “quy hoạch phân khu xây dựng” thành “quy hoạch phân
+47|206.8|khu theo pháp luật về quy hoạch đô thị và nông thôn” tại điểm b khoản 2 Điều 24;
+47|228.3|d) Thay thế cụm từ “quy hoạch phân khu và quy hoạch chi tiết xây dựng”
+47|245.8|thành “quy hoạch phân khu và quy hoạch chi tiết theo pháp luật về quy hoạch đô
+47|263.3|thị và nông thôn” tại điểm a khoản 3 Điều 24;
+47|284.8|đ) Thay thế cụm từ “quy chuẩn kỹ thuật quốc gia về quy hoạch xây dựng”
+47|302.3|bằng cụm từ “quy chuẩn kỹ thuật quốc gia về quy hoạch đô thị và nông thôn” tại
+47|319.8|điểm b khoản 2 Điều 31;
+47|341.4|e) Thay thế cụm từ “quy hoạch xây dựng” bằng cụm từ “quy hoạch theo pháp
+47|358.8|luật về quy hoạch đô thị và nông thôn” tại điểm a khoản 3 Điều 32;
+47|380.7|g) Thay thế cụm từ “quy hoạch đô thị, quy hoạch xây dựng” bằng cụm từ “quy
+47|398.7|hoạch đô thị và nông thôn” tại khoản 3 Điều 35.
+47|420.3|7. Sửa đổi, bổ sung một số điều của Luật Tổ chức chính quyền địa phương số
+47|437.8|77/2015/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2017/QH14,
+47|455.3|Luật số 47/2019/QH14, Nghị quyết số 96/2023/QH15, Luật số 31/2024/QH15,
+47|472.8|Luật số 34/2024/QH15 và Luật số 43/2024/QH15 như sau:
+47|494.4|a) Thay thế cụm từ “quy hoạch về xây dựng và phát triển đô thị” bằng cụm từ
+47|511.8|“quy hoạch đô thị và nông thôn” tại khoản 3 Điều 40;
+47|533.4|b) Sửa đổi, bổ sung điểm e khoản 3 Điều 19 như sau:
+47|554.8|“e) Quyết định việc liên kết kinh tế vùng giữa các cấp chính quyền địa phương
+47|572.3|phù hợp với tình hình, đặc điểm của địa phương và bảo đảm tính thống nhất của
+47|589.8|nền kinh tế quốc dân;”;
+47|611.4|c) Sửa đổi, bổ sung khoản 2 Điều 54 như sau:
+47|632.8|“2. Quyết định dự án đầu tư công trình đô thị trên địa bàn theo quy định của
+47|650.3|pháp luật.”.
+47|671.8|8. Sửa đổi, thay thế cụm từ “Quy hoạch xây dựng khu đô thị, khu dân cư, khu
+47|689.3|chức năng, cụm công nghiệp quy định tại Luật Xây dựng và pháp luật có liên
+47|706.8|quan” bằng cụm từ “Quy hoạch theo pháp luật về quy hoạch đô thị và nông thôn
+47|724.3|đối với khu đô thị, khu dân cư, khu chức năng, cụm công nghiệp” tại khoản 2
+47|741.8|Điều 63 của Luật Viễn thông số 24/2023/QH15.
+48|87.7|9. Thay thế cụm từ “Quy hoạch xây dựng” bằng cụm từ “Quy hoạch đô thị và
+48|105.7|nông thôn” tại khoản 1 Điều 64 của Luật Bảo vệ môi trường số 72/2020/QH14 đã
+48|123.7|được sửa đổi, bổ sung một số điều theo Luật số 11/2022/QH15, Luật số
+48|141.7|16/2023/QH15 và Luật số 18/2023/QH15.
+48|164.5|10. Thay thế cụm từ “cắm mốc giới theo quy hoạch xây dựng” bằng cụm từ
+48|183.5|“cắm mốc theo quy định của pháp luật về quy hoạch đô thị và nông thôn” tại
+48|202.5|khoản 6 Điều 78 của Luật Đường sắt số 06/2017/QH14 đã được sửa đổi, bổ sung
+48|221.5|một số điều theo Luật số 35/2018/QH14 và Luật số 16/2023/QH15.
+48|243.7|11. Sửa đổi, bổ sung một số điều của Luật Phòng, chống thiên tai số 33/2013/QH13
+48|261.7|đã được sửa đổi, bổ sung một số điều theo Luật số 60/2020/QH14 và Luật số
+48|279.7|18/2023/QH15 như sau:
+48|301.7|a) Thay thế cụm từ “quy hoạch xây dựng” bằng cụm từ “quy hoạch đô thị và
+48|319.8|nông thôn” tại điểm a khoản 9 Điều 42;
+48|341.7|b) Thay thế cụm từ “quy hoạch xây dựng” bằng cụm từ “quy hoạch theo pháp
+48|359.7|luật về quy hoạch đô thị và nông thôn đối với” tại điểm b khoản 12 Điều 42 và
+48|377.7|điểm d khoản 1 Điều 43.
+48|400.5|12. Thay thế cụm từ “quy hoạch xây dựng của địa phương” bằng cụm từ “quy
+48|419.5|hoạch theo pháp luật về quy hoạch đô thị và nông thôn” tại điểm b khoản 2
+48|438.5|Điều 37 của Luật Quảng cáo số 16/2012/QH13 đã được sửa đổi, bổ sung một số
+48|457.5|điều theo Luật số 35/2018/QH14 và Luật số 42/2024/QH15.
+48|480.6|13. Sửa đổi, bổ sung một số điều của Luật Đê điều số 79/2006/QH11 đã được
+48|499.5|sửa đổi, bổ sung một số điều theo Luật số 15/2008/QH12, Luật số 35/2018/QH14,
+48|518.5|Luật số 60/2020/QH14 và Luật số 18/2023/QH15 như sau:
+48|540.7|a) Thay thế cụm từ “quy hoạch xây dựng” bằng cụm từ “quy hoạch theo pháp
+48|558.7|luật về quy hoạch đô thị và nông thôn” tại điểm b khoản 3 Điều 26 và khoản 1
+48|576.7|Điều 27;
+48|598.7|b) Thay thế cụm từ “quy hoạch xây dựng” bằng cụm từ “quy hoạch đô thị và
+48|616.8|nông thôn” tại khoản 6 Điều 42.
+48|638.7|14. Sửa đổi, bổ sung số thứ tự 3.2 của mục II của Phụ lục số 01 về Danh mục
+48|656.7|phí, lệ phí của Luật Phí và lệ phí số 97/2015/QH14 đã được sửa đổi, bổ sung một
+48|674.7|số điều theo Luật số 09/2017/QH14, Luật số 23/2018/QH14, Luật số
+48|692.7|72/2020/QH14, Luật số 16/2023/QH15, Luật số 20/2023/QH15, Luật số
+48|710.7|24/2023/QH15, Luật số 33/2024/QH15 và Luật số 35/2024/QH15 như sau:
+48|738.6|3.2 Phí thẩm định quy hoạch đô thị và nông thôn Bộ Tài chính
+49|87.7|Điều 58. Hiệu lực thi hành
+49|109.7|1. Luật này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2025.
+49|131.7|2. Luật Quy hoạch đô thị số 30/2009/QH12 đã được sửa đổi, bổ sung một số
+49|149.7|điều theo Luật số 77/2015/QH13, Luật số 35/2018/QH14, Luật số 40/2019/QH14,
+49|167.7|Luật số 61/2020/QH14 và Điều 29 của Luật số 35/2018/QH14 hết hiệu lực kể từ
+49|185.7|ngày Luật này có hiệu lực thi hành.
+49|207.7|Điều 59. Quy định chuyển tiếp
+49|229.7|1. Quy hoạch xây dựng, quy hoạch đô thị, thiết kế đô thị riêng đã được phê
+49|247.8|duyệt trước ngày Luật này có hiệu lực thi hành thì được tiếp tục có hiệu lực đến
+49|265.8|hết thời hạn hiệu lực của quy hoạch theo quy định của Luật này.
+49|287.7|2. Quy hoạch xây dựng, quy hoạch đô thị đã được lập trước ngày Luật này có
+49|305.7|hiệu lực thi hành, đang trong quá trình thẩm định, phê duyệt đồ án quy hoạch thuộc
+49|323.7|trường hợp phải có ý kiến thống nhất bằng văn bản của Bộ Xây dựng, cơ quan
+49|341.7|chuyên môn về quy hoạch đô thị và nông thôn thuộc Ủy ban nhân dân cấp tỉnh mà
+49|359.7|theo Luật này không quy định lấy ý kiến thống nhất thì thực hiện theo quy định
+49|377.7|của Luật này.
+49|400.5|3. Quy hoạch xây dựng, quy hoạch đô thị đã được phê duyệt nhiệm vụ quy
+49|419.5|hoạch mà chưa được thẩm định đồ án quy hoạch trước ngày Luật này có hiệu lực
+49|438.5|thi hành thì được lựa chọn tiếp tục thực hiện theo quy định của pháp luật về xây
+49|457.5|dựng, pháp luật về quy hoạch đô thị trước ngày Luật này có hiệu lực thi hành hoặc
+49|476.5|lập, thẩm định và phê duyệt nhiệm vụ quy hoạch, quy hoạch đô thị và nông thôn
+49|495.5|theo quy định của Luật này.
+49|518.5|4. Quy hoạch xây dựng, quy hoạch đô thị đã được thẩm định đồ án quy hoạch
+49|537.5|trước ngày Luật này có hiệu lực thi hành thì được tiếp tục thực hiện việc phê duyệt
+49|556.5|theo quy định của pháp luật về xây dựng, pháp luật về quy hoạch đô thị trước ngày
+49|575.5|Luật này có hiệu lực thi hành.
+49|597.7|5. Trường hợp điều chỉnh cục bộ quy hoạch xây dựng, quy hoạch đô thị đã
+49|615.7|được thẩm định trước ngày Luật này có hiệu lực thi hành mà có sự thay đổi về
+49|633.7|thẩm quyền phê duyệt theo quy định của Luật này thì không phải thẩm định lại.
+49|651.7|Thẩm quyền phê duyệt điều chỉnh cục bộ quy hoạch được thực hiện theo quy định
+49|669.7|của Luật này.
+49|691.7|6. Trường hợp quy hoạch xây dựng, quy hoạch đô thị thuộc thẩm quyền phê
+49|709.8|duyệt của Thủ tướng Chính phủ theo pháp luật về xây dựng, pháp luật về quy
+49|727.8|hoạch đô thị và đã được phê duyệt trước ngày Luật này có hiệu lực thi hành mà
+49|745.8|theo quy định của Luật này thuộc thẩm quyền phê duyệt của Ủy ban nhân dân cấp
+50|87.7|tỉnh thì khi điều chỉnh quy hoạch, Ủy ban nhân dân cấp tỉnh thực hiện theo quy
+50|105.7|định tại Luật này.
+50|127.7|7. Trường hợp quy hoạch xây dựng, quy hoạch đô thị thuộc thẩm quyền phê
+50|145.8|duyệt của Ủy ban nhân dân cấp tỉnh theo pháp luật về xây dựng, pháp luật về quy
+50|163.8|hoạch đô thị và đã được phê duyệt trước ngày Luật này có hiệu lực thi hành mà
+50|181.8|theo quy định của Luật này thuộc thẩm quyền phê duyệt của Ủy ban nhân dân cấp
+50|199.8|huyện thì khi điều chỉnh quy hoạch, Ủy ban nhân dân cấp huyện thực hiện theo
+50|217.8|quy định tại Luật này.
+50|239.7|8. Đối với đô thị loại III, đô thị loại IV, khu kinh tế, khu du lịch quốc gia đã có
+50|257.7|quy hoạch chung được phê duyệt trước ngày Luật này có hiệu lực thi hành, nếu
+50|275.7|chưa hết thời hạn quy hoạch chung mà cần thiết phải lập quy hoạch phân khu thì
+50|293.7|được tiếp tục lập, thẩm định, phê duyệt quy hoạch phân khu trong thời hạn 02 năm
+50|311.7|kể từ ngày Luật này có hiệu lực thi hành. Việc lập, thẩm định, phê duyệt, rà soát,
+50|329.7|điều chỉnh quy hoạch phân khu được tiếp tục thực hiện theo quy định của pháp luật
+50|347.7|về quy hoạch đô thị, pháp luật xây dựng trước ngày Luật này có hiệu lực thi hành.
+50|365.7|Quy hoạch phân khu có hiệu lực cho đến khi quy hoạch chung được lập, điều
+50|383.7|chỉnh tổng thể theo quy định của Luật này. Chính phủ quy định chi tiết khoản này.
+50|405.7|9. Các chứng chỉ năng lực hoạt động xây dựng của tổ chức, chứng chỉ hành
+50|423.7|nghề hoạt động xây dựng của cá nhân đối với lĩnh vực lập thiết kế quy hoạch xây
+50|441.7|dựng được cấp trước ngày Luật này có hiệu lực thi hành mà còn hiệu lực thì được
+50|459.7|tiếp tục có hiệu lực đến hết thời hạn của chứng chỉ./.
+50|495.7|Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV,
+50|513.8|kỳ họp thứ 8 thông qua ngày 26 tháng 11 năm 2024.
+50|549.2|CHỦ TỊCH QUỐC HỘI
+50|579.3|Trần Thanh Mẫn

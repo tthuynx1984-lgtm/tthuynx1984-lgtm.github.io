@@ -1,0 +1,966 @@
+1|2.9|Người ký: CÔNG THÔNG TIN ĐIỆN TỬ CHÍNH PHỦ
+1|11.9|Email: thongtinchinhphu(@chinhphu.vn
+1|17.3|Ẫ 7 Cơ quan: VĂN PHONG CHÍNH PHÙU
+1|27.4|Thời gian ký: 28.01.2026 14:56:18 +07:00
+1|34.9|TTPTÉ)
+1|76.0|CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|95.4|Độc lập - Tự do - Hạnh phúc
+1|123.1|Số: 39/2026/NĐ-CP Hà Nội, ngày 25 tháng 01 năm 2026
+1|139.3|GÔNG THÔNG TIN BIỆN TỬ CHÍNH PHÙ
+1|159.5|ĐẾN GIề:......G...e.ceeeeceecee NGHỊ ĐỊNH
+1|173.2|ngày.2Š/0À14Ô26- Sữa đổi, bổ-sung một số điều của Nghị định số 27/2019/NĐ-CP
+1|193.7|ngày 13 tháng 3 năm 2019 của Chính phủ quy định chỉ tiết một số điều
+1|209.2|của Luật Đo đạc và bản đồ được sửa đổi, bỗ sung bởi Nghị định số
+1|225.7|136/2021/NĐ- CP ngày 31 tháng 12 năm 2021 của Chính phủ và Nghị định
+1|240.5|số 22/2023/NĐ-CP ngày 12 tháng 5 năm 2023 của Chính phủ
+1|277.6|Căn cứ Luật Tổ chúc Chính phủ số 63/2025/QH15;
+1|301.0|Căn cứ Luật Đo đạc và bản đô số 27/2018/QH14,
+1|323.6|Theo đề nghị của Bộ trưởng Bộ Nông nghiệp và Môi trưởng;
+1|347.4|Chính phủ ban hành Nghị định sửa đổi, bồ sung một số điều của Nghị
+1|362.9|định số 27/2019/NĐ-CP ngày 13 tháng 3 năm 2019 của Chính phủ quy định
+1|378.7|chỉ tiết một số điều của Luật Đo đạc và bản đỗ được sửa đổi, bổ sung bởi
+1|395.3|Nghị định số 136/2021/NĐ-CP ngày 31 tháng 12 năm 2021 của Chính phủ và
+1|414.0|Nghị định số 22/2023/NĐ-CP ngày 12 tháng 5Š năm 2023 của Chính phủ.
+1|442.4|Điều 1. Sửa đổi, bỗ sung một số điều của Nghị định số 27/2012/NĐ- CP
+1|459.7|ngày 13 tháng 3 năm 2019 của Chính phủ, quy ‹ định chỉ tiết một số điền
+1|474.8|của Luật Đo đạc và bản đồ được sửa đổi, bố sung bởi Nghị định số
+1|493.6|136/2021/NĐ-CP ngày 31 tháng 12 năm 2021 của Chính phủ
+1|513.4|1. Sửa đổi, bỗ sung Điều 32 Nghị định số 27/2019/NĐ-CP (được sửa
+1|529.2|đổi, bỗ sung bởi khoản 7 Điều I Nghị định số 136/2021/NĐ-CP) như sau:
+1|552.2|“1. Hồ sơ của tổ chức trong nước đề nghị cấp giấy phép hoạt động đo
+1|567.0|đạc và bản đỗ bao gồm:
+1|591.1|a) Đơn đề nghị cấp giấy phép hoạt động đo đạc và bản đỗ theo Mẫu số
+1|609.8|04 Phụ lục LA ban hành kèm theo Nghị định này;
+1|630.0|b) Bản sao hoặc tệp tin bản sao điện tử quyết định quy định chức năng,
+1|646.6|nhiệm vụ đối với các tổ chức đề nghị cấp giấy phép hoạt động đo đạc và bản
+1|662.4|đồ không có giấy chứng nhận đăng ký doanh nghiệp;
+1|687.2|c) Bản sao hoặc tệp tin bản sao điện tử văn bằng tốt nghiệp đại học trở
+1|702.7|lên thuộc chuyên ngành về đo đạc và bản đồ, bản khai quá trình công tác của
+1|719.3|người phụ trách kỹ thuật theo Mẫu số 05 Phụ lục IA ban hành kèm theo Nghị
+1|735.5|định này hoặc chứng chỉ hành nghề đo đạc và bản đồ hạng l; hợp đồng lao
+1|751.0|động hoặc quyết định tuyển dụng: quyết định bỗ nhiệm của người phụ trách
+1|769.7|kỹ thuật;
+2|77.0|đ) Bản sao hoặc tệp tin bản sao điện tử văn bằng, chứng chỉ chuyên môn
+2|92.5|về đo đạc và bản đồ kèm theo hợp đồng lao động hoặc quyết định tuyển dụng
+2|109.1|của các nhân viên kỹ thuật đo đạc và bản đồ; bản khai quá trình công tác của
+2|123.8|ít nhất 01 nhân viên kỹ thuật có thời gian hoạt động thực tế tối thiểu 05 năm
+2|139.7|phù hợp với nội dung đề nghị cấp phép theo Mẫu số 05 Phụ lục [A ban hành
+2|160.6|kèm theo Nghị định này;
+2|182.5|đ) Bản sao hoặc tệp tin bản sao điện tử hóa đơn điện tử hoặc giấy tờ
+2|196.6|chứng minh sở hữu phương tiện đo, thiết bị, chứng minh sở hữu hoặc quyền
+2|214.2|sử dụng phần mềm, công nghệ đo đạc và bản đổ; giấy kiểm định, hiệu chuẩn
+2|229.0|phương tiện đo còn hiệu lực. Danh mục phương tiện đo, thiết bị, phần mềm
+2|246.2|phù hợp với nội dung hoạt động đo đạc và bản đồ của tổ chức đề nghị cấp
+2|265.3|giây phép theo Phụ lục IC ban hành kèm theo Nghị định này;
+2|285.5|e) Trường hợp văn bằng, chứng chỉ được lưu trữ tại cơ sở dữ liệu về giáo
+2|300.2|dục đại học, cơ sở dữ liệu về giáo dục nghề nghiệp được kết nối, chia sẻ thị
+2|319.3|không cần nộp các bản sao văn bằng, chứng chỉ quy định tại khoản này.
+2|343.1|2. Hồ sơ của nhà thầu nước ngoài đề nghị cấp giấy phép hoạt động đọ
+2|359.3|đạc và bản đồ bao gồm:
+2|383.4|a) Đơn đề nghị hoặc tệp tin chứa đơn đề nghị cấp giấy phép hoạt động
+2|399.6|đo đạc và bản đồ theo Mẫu số 11 Phụ lục I ban hành kèm theo Nghị định này;
+2|424.1|b) Bản sao hoặc tệp tin bản sao điện tử quyết định trúng thầu (hoặc quyết
+2|439.6|định được chọn thầu) của chủ đầu tư, trong đó có nội dung về đo đạc và bảh
+2|455.4|đồ thuộc danh mục hoạt động đo đạc và bản đỗ phải có giấy phép;
+2|478.8|©) Bản sao hoặc tệp tin bản sao điện tử văn bằng, chứng chỉ chuyên môn
+2|495.4|về đo đạc và bản đồ, giấy phép lao động do cơ quan có thẩm quyền cập theb
+2|512.6|quy định của pháp luật lao động nước ngoài làm việc tại Việt Nam đối với
+2|526.0|nhân viên kỹ thuật là người nước ngoài; hoặc văn bằng, chứng chỉ chuyên
+2|543.2|môn về đo đạc và bản đô, hợp đồng lao động của các nhân viên kỹ thuật đồ
+2|559.8|đạc và bản đỗ là người Việt Nam phù hợp với số lượng và trình độ chuyên
+2|573.5|môn trong hồ sơ dự thầu đã trúng thầu hoặc hồ sơ được chọn thầu. Trường
+2|592.2|hợp văn bằng, chứng chỉ do cơ sở giáo dục của Việt Nam cấp được lưu trữ tại
+2|608.8|cơ sở dữ liệu về giáo dục đại học, cơ sở dữ liệu về giáo dục nghề nghiệp được
+2|624.2|kết nối, chia sẻ thì không cần nộp các bản sao văn bằng, chứng chỉ quy định
+2|639.0|tại điểm này; /
+2|665.3|d) Bản sao hoặc tệp tin bản sao điện tử hóa đơn điện tử hoặc giấy tờ
+2|681.1|chứng minh sở hữu hoặc quyền sử dụng phương tiện đo, thiết bị, phần
+2|697.0|mêm, công nghệ đo đạc và bản đồ phù hợp với hồ SƠ dự thầu đã trúng
+2|712.4|thầu hoặc hồ sơ được chọn thầu.”
+2|723.6|2. Sửa đổi, bố sung khoản ' Điều 46 Nghị định số 27/2019/NĐ-CP
+2|754.2|(được sửa đổi, bô sung bởi điểm a khoản 16 Điêu 1 Nghị định số
+2|771.5|136/2021/NĐ-CP) như sau:
+3|77.8|“1, Hồ sơ để nghị cấp chứng chỉ hành nghề đo đạc và bản đồ bao gồm:
+3|102.2|a) Đơn đề nghị cấp chứng chỉ hành nghề đo đạc và bản đồ theo Mẫu số 12
+3|121.0|Phụ lục IA ban hành kèm theo Nghị định này kèm theo 01 ảnh màu cỡ 4 x 6 em
+3|134.6|có nền màu trắng;
+3|159.5|b) Bản sao hoặc tệp tin bản sao điện tử văn bằng, chứng chỉ về chuyên
+3|175.7|môn do cơ sở đào tạo hợp pháp cấp; giấy chứng nhận đủ sức khỏe hành nghề
+3|191.9|do cơ sở khám bệnh, chữa bệnh có đủ điều kiện theo quy định. Trường hợp
+3|206.3|văn bằng, chứng chỉ được lưu trữ tại cơ sở dữ liệu về giáo dục đại học, cơ sở
+3|224.3|dữ liệu về giáo dục nghề nghiệp được kết nối, chia sẻ thì không cần nộp các
+3|240.5|bản sao văn bằng, chứng chỉ quy định tại điểm này;
+3|263.5|c) Bản khai kinh nghiệm nghề nghiệp theo Mẫu số 13 Phụ lục IA ban
+3|283.7|hành kèm theo Nghị định này;
+3|305.6|d) Bản sao hoặc tệp tin bản sao điện tử giấy tờ chứng minh là người
+3|324.7|được miền sát hạch kinh nghiệm nghệ nghiệp, kiên thức pháp luật.”.
+3|346.0|3. Sửa đối, bỗ sung khoản 2, khoản 4 Điều 27 Nghị định số 27/2019/NĐ-CP
+3|365.0|ngày 13 tháng 3 nắm 2019 của Chính phú quy định chi tiết một sô điều của
+3|381.2|Luật Đo đạc và bản đô như sau:
+3|401.4|“2. Bộ Nông nghiệp và Môi trường có trách nhiệm tổ chức thực hiện các
+3|421.6|nội dung sau:
+3|443.5|a) Xây dựng dữ liệu khung quy định tại khoản 2 Điều 45 của Luật Đo
+3|461.9|đạc và bản đô;
+3|483.5|b) Xây dựng dữ liệu bản đồ chuyên ngành quy định tại điểm c, điểm d,
+3|499.3|điểm đ và điểm e khoản 3 Điều 45 của Luật Đo đạc và bản đồ, dữ liệu bản đỗ
+3|515.5|chuyên ngành về phòng, chống thiên tai, khắc phục sự cố môi trường, ứng
+3|531.7|phó với biến đổi khí hậu quy định tại điểm k khoản 3 Điều 45 của Luật Đo
+3|547.2|đạc và bản đề;
+3|568.1|c) Xây dựng đữ liệu bản đồ quy hoạch cấp quốc gia, quy hoạch cấp vùng
+3|589.7|thuộc phạm vi quản lý;
+3|611.6|d) Tích hợp đữ liệu không gian địa lý quốc gia.
+3|635.8|4. Bộ Xây dựng có trách nhiệm tô chức xây dựng:
+3|659.9|a) Dữ liệu bản đồ chuyên ngành quy định tại điểm h và điểm 1 khoản 3
+3|675.7|Điều 45 của Luật Đo đạc và bản đỗ;
+3|700.2|b) Dữ liệu hải đồ vùng nước cảng biển và luồng, tuyến hàng hải quy định
+3|714.6|tại điểm ¡ khoản 3 Điều 45 của Luật Đo đạc và bản đỗ;
+3|740.9|c) Dữ liệu bản đồ quy hoạch đô thị, quy hoạch nông thôn thuộc phạm vì
+3|757.1|quản lý quy định tại điểm m khoản 3 Điều 45 của Luật Đo đạc và bản đồ;
+4|74.9|\ , .. . ` ˆ /
+4|80.6|đ) Dữ liệu bản đô quy hoạch cấp quôc gia, quy hoạch vùng thuộc phạm
+4|96.8|vi quản lý.”. /
+4|120.6|Điều 2. Thay thế, bãi bỏ một số quy định và Phụ lục của Nghị định
+4|136.8|số 27/2012/NĐ- CP ngày 13 tháng 3 năm 2019 của Chính phú quy định chỉ
+4|152.6|tiết một số điều của Luật Đo đạc và bản đồ được sửa đỗi, bỗ sung bởi
+4|169.2|Nghị định số 136/2021/NĐ-CP ngày 31 tháng 12 năm 2021 của Chính phú
+4|185.8|và Nghị định số 22/2023/NĐ-CP ngày 12 tháng 5 năm 2023 của Chính phủ
+4|212.0|1. Thay thế một số cụm từ như sau:
+4|238.7|a) Thay thế cụm từ “Bộ Tài nguyên và Môi trường” bằng cụm từ “Bộ
+4|254.9|Nông nghiệp và Môi trường” tại khoản 4 Điều 4 (được sửa đổi, bổ sung bởi
+4|270.7|khoản 1 Điều ! Nghị định số 136/2021/NĐ-CP); khoản 1 và khoản 2 Điều 9;
+4|286.9|khoản 2 Điều 14; điểm b khoản 6 và điểm d khoản 7 Điều 17; khoản 2 và
+4|303.5|khoản 3 Điều 18; khoản 3 Điều 24; khoản 3 Điều 26; khoản 10 Điều 27;
+4|320.0|khoản 3 và khoản 4 Điều 28; khoản 1, khoản 3 và khoản 4 Điều 33 (được sửa
+4|335.2|đổi, bổ sung bởi khoản 8 Điều 1 Nghị định số 136/2021/NĐ- -CP); điểm l
+4|351.7|khoản 2 Điều 34 (được sửa đôi, bỗ sung bởi khoản 9 Điều I1 Nghị định số
+4|368.6|136/2021/NĐ-CP); Điều 36 (được sửa đổi, bổ sung bởi khoản 11 Điều I Nghị
+4|384.1|định số 136/2021/NĐ- -CP); khoản 3 Điều 37 (được sửa đổi, bổ sung bởi điểm
+4|400.7|b khoản 12 Điều 1 Nghị định số 136/2021/NĐ- -CP); khoản 1 Điều 39 (được
+4|414.7|sửa đôi, bỗ sung bởi khoản 14 Điều I Nghị định số 136/2021/NĐ- -CP), khoản
+4|432.7|2 Điều 40; khoản 2 Điều 41; điểm a khoản 2 Điều 43; khoản 2 Điều 45; điểm
+4|448.6|a khoản 3 Điều 46 (được sửa đổi, bổ sung bởi điểm b khoản 16 Điều 1 Nghị
+4|465.1|định số 136/2021/NĐ- -CP); khoản 2 Điều 51; khoản 2 Điều 52 của Nghị định
+4|481.0|số 27/2019/NĐ-CP; khoản 1 Điều 4 Nghị định số 136/2021/NĐ-CP; Phụ lụcI
+4|498.6|ban hành kèm theo Nghị định số 27/2019/NĐ-CP;
+4|524.2|b) Thay thế cụm từ “Bộ Kế hoạch và Đầu tư” bằng cụm từ “Bộ Tài
+4|540.4|chính” tại khoản 2 Điều 4 Nghị định số 136/2021/NĐ-CP; - /
+4|565.9|c) Thay thế cụm từ “tài nguyên và môi trường” bằng cụm từ “nông
+4|583.2|nghiệp và môi trường” tại điểm b khoản 4 và khoản 4a Điều 4 (được sửa đối,
+4|598.0|bố sung bởi khoản 1 Điều 1 Nghị định số 136/2021/NĐ- -CP); khoản 3 Điều
+4|614.9|12; khoản 4, khoản 5 và khoản 6 Điều 17; khoản 4 Điều 18; khoản 10 Điều
+4|630.7|27; điểm b khoản 1, điểm b và điểm đ khoản 3, điểm b khoản 4 Điều 33 (được
+4|646.9|sửa đối, bổ sung bởi khoản 8 Điều 1 Nghị định số 136/2021/NĐ- -CP); khoản/2
+4|663.1|Điều 36; điểm b khoản 3 Điều 37; Điều 39 (được sửa đôi, bố sung bởi khoản
+4|679.3|14 Điều 1 Nghị định số 136/2021/NĐ- -CP); điểm a khoản 2 Điều 43; điểm b
+4|695.5|khoản 3 Điều 46 (được sửa đổi, bổ sung bởi điểm b khoản 16 Điều 1 Nghị
+4|711.0|định số 136/2021/NĐ- -CP); khoản 2 Điều 51; điểm b khoản 2 Điều 532; Phụ
+4|728.3|lục I ban hành kèm theo Nghị định số 27/2019/NĐ-CP;
+4|747.4|Ị
+4|753.1|d) Thay thế cụm từ “cấp huyện” bằng cụm từ “cấp xã” tại điểm a khoản 3
+4|769.0|Điều 18 Nghị định số 27/2019/NĐ-CP;
+5|67.0|đ) Thay thế cụm từ “Mẫu số 07” bằng cụm từ “Mẫu số 06” tại Điều 34
+5|84.6|Nghị định sô 27/2019/NĐ-CP (được sửa đổi, bổ sung bởi khoản 9 Điều 1
+5|99.0|Nghị định số 136/2021/NĐ- -CP).
+5|128.9|2. Bãi bỏ khoản 3, khoản 5 Điều 27 Nghị định số 27/2019/NĐ-CP ngày
+5|145.8|13 tháng 3 năm 2019 của Chính phủ quy định chỉ tiết một số điều của Luật
+5|160.2|Đo đạc và bản đồ.
+5|188.6|3. Thay thế . một số Phụ lục sau:
+5|215.6|a) Thay thể Mẫu số 03 Phụ lục I ban hành kèm theo Nghị định số
+5|231.5|27/2019/NĐ-@ LÒ)? Mãằó 03 Phụ lục I ban hành kèm theo Nghị định này;
+5|247.7|/>⁄, N2
+5|252.0|b) Thiể 3/đốnh: qUÈ. IEB m hành kèm theo Nghị định số 27/2019/NĐ-CP
+5|275.0|bằng Phụ lức II ban hành kèn) Theo Nghị định này;
+5|290.5|2 Mu >>
+5|297.4|V v
+5|302.4|c) Thay 'lụ lục JA đan hành kèm theo Nghị định số 136/2021/NĐ-CP
+5|319.7|bằng Phụ lục Iềxbzh. h hành Kèm theo Nghị định này.
+5|349.9|Điều 3. Điều khoản thi hành
+5|378.7|1. Nghị định này có hiệu lực thi hành kể từ ngày 25 tháng 01 năm 2026.
+5|409.0|2. Bãi bỏ các quy định sau:
+5|434.2|a) Điều 37, Điều 38 Nghị định số 13 1/2025/NĐ-CP ngày 12 tháng 6 năm 2025
+5|451.1|của Chính phủ quy định phân định thẩm quyền của chính quyền địa phương
+5|466.2|02 cấp trong lĩnh vực quản lý nhà nước của Bộ Nông nghiệp và Môi trường;
+5|494.3|b) Điều 56, Điều 57, Điều 60, Điều 61 Nghị định số 136/2025/NĐ-CP
+5|513.0|ngày 12 tháng 6 năm 2025 của Chính phủ quy định phân quyên, phân cấp
+5|528.8|trong lĩnh vực nông nghiệp và môi trường.
+5|554.0|3. Điều khoản chuyền tiếp:
+5|578.9|a) Hồ sơ đề nghị cấp giấy phép hoạt động đo đạc và bản đồ, chứng chỉ
+5|598.0|hành nghề đo đạc và bản đồ đã được cơ quan nhà nước có thẩm quyền tiếp
+5|613.8|nhận để giải quyết theo thủ tục hành chính về đo đạc và bản đồ trước ngày
+5|631.1|Nghị định này có hiệu lực thi hành thì được giải quyết theo quy định tại Nghị
+5|646.2|định số 27/2019/NĐ-CP ngày 13 tháng 3 năm 2019 của Chính phủ quy định
+5|662.0|chỉ tiết một số điều của Luật Đo đạc và bản đồ, Nghị định số 136/2021/NĐ-CP
+5|679.7|ngày 3] tháng 12 năm 2021 của Chính phủ sửa đôi, bổ sung một số điều của
+5|697.3|Nghị định số 27/2019/NĐ-CP ngày 13 tháng 3 năm 2019 của Chính phủ quy
+5|711.0|định chỉ tiết một số điều của Luật Đo đạc và bản đồ, Nghị định số
+5|729.0|22/2023/NĐ-CP ngày 12 tháng 5 năm 2023 của Chính phủ sửa đổi, bỗổ sung
+5|743.4|một số điều của các Nghị định liên quan đến hoạt động kinh doanh trong lĩnh
+5|762.5|vực tài nguyên và môi trường.
+6|65.9|b) Trường hợp tổ chức lại các đơn vị sự nghiệp công lập theo hình thức
+6|81.0|hợp nhất, sáp nhập mà trong đó một hoặc nhiều đơn vị sự nghiệp công lập đã
+6|98.3|được cấp giây phép hoạt động đo đạc và bản đề thì tổ chức sau hợp nhất, sáp
+6|114.5|nhập được tiếp tục sử dụng giấy phép để thực hiện quyền và nghĩa vụ trong
+6|130.7|phạm vi giây phép theo thời hạn của giấy phép hoạt động đo đạc và bản đồ đã
+6|146.9|cấp nhưng không quá 01 năm kế từ ngày tô chức lại đơn vị sự nghiệp công lập.
+6|191.2|Nơi nhận: TM. CHÍNH PHỦ
+6|206.3|Ban Bí thư Trung ương Đảng: KT, THỦ TƯỞNG
+6|220.0|Thủ tướng, các Phó Thủ tướng Chính phủ; ng
+6|221.4|Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ; 8s ẠN THỦ TƯỚNG
+6|243.0|HĐND, UBND các tỉnh, thành phố trực thuộc trung w
+6|257.8|Văn phòng Trung ương và các Ban của Đảng,
+6|270.4|Văn phòng Tông Bí thư;
+6|279.7|Văn phòng Chủ tịch nước; — ..
+6|293.8|Hội đồng Dân tộc và các Ủy ban của Quốc hội; Ta
+6|306.4|Văn phòng Quốc hội;
+6|319.0|Tòa án nhân dân tối cao; Hà H
+6|323.3|Viện kiểm sát nhân dân tối cao; rần Hồng Hà
+6|344.2|Kiểm toán nhà nước;
+6|356.8|Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;
+6|369.7|Cơ quan trung ương của các tổ chức chính trị - xã hội;
+6|382.7|VPCP: BTCN, các PCN, Trợ lý TTg, TGĐ Cổng TTĐIT,
+6|396.7|các Vụ, Cục, đơn vị trực thuộc, Công báo;
+6|409.3|Lưu: VT,NN (@b). 6?
+7|68.0|Phụlụcl
+7|83.5|(tháo Nghị định số 39/2026/NĐ-CP ˆ
+7|98.6|háng 01 năm 2026 của Chính phủ)
+7|129.6|Mẫu số 03
+7|145.4|CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+7|163.1|Độc lập -Tự do - Hạnh phúc
+7|208.4|BIÊN BẢN BÀN GIAO
+7|224.6|Hiện trạng mốc đo đạc, hành lang bảo vệ mốc đo đạc tại thực địa
+7|281.2|Hôm nay, ngày...... tháng.......... năm.......... ;tạI...
+7|297.4|(xã/phường/đặc khu) .................. (tỉnh/thành phô).........................ce..e
+7|317.2|Chúng tôi gồm:
+7|337.3|Chủ đầu tư (Bên giao)..........................-2c thung HH1 eo
+7|361.1|Đại diện chủ đầu tư:.......................... Chức vụ:............................
+7|385.9|Đại diện đơn vị thi công:...................... Chức vụ ..........................
+7|405.0|Ủy ban nhân dân xã/phường/đặc khu (Bên nhận): ............................
+7|429.8|Đại diện là ông/bà:................................... CHỨC VỤ ............... re.
+7|449.3|Người chứng kiến:
+7|471.2|Tên chủ sử dụng đất (1):........... Số thẻ Căn cước công dân/số định danh cá
+7|489.6|nhân:........ ngày cấp, nơi cấp ...........
+7|509.4|Tên chủ sử dụng đất (2):............ Số thẻ Căn cước công đân/số định danh cá
+7|527.4|nhân:........ ngày cấp, nơi cập ...........
+7|546.8|Đã tiến hành bàn giao hiện trạng mốc đo đạc, hành lang bảo vệ mốc đo đạc
+7|562.7|tại thực địa cho Ủy ban nhân dân xã/phường/đặc khu........... với sự có mặt của chủ
+7|581.4|sử dụng đât có liên quan, cụ thê như sau:
+7|600.5|1. Số hiệu mốc đo b0" GOAWAHg ..T..
+7|622.8|3. Vị trí mốc đo đạc được đặt tại............................. liên quan đến các thửa đất
+7|641.9|SỐ............ thuộc tờ bản đô địa chính sô........... thuộc quyên sử dụng đât của
+7|658.1|©5000) 007.6... .....
+7|677.5|Sơ đồ vị trí mốc đo đạc, hành lang bảo vệ mốc đo đạc (lập theo Mẫu số 04
+7|695.9|kèm theo Nghị định này).
+7|715.3|Ủy ban nhân dân xã/phường/đặc khu....... có trách nhiệm công khai vị trí mốc
+7|734.8|đo đạc, hành lang bảo vệ mốc đo đạc đề các tô chức, cá nhân biết để bảo vệ theo quy
+7|750.6|định của pháp luật.
+8|46.1|ự
+8|56.9|Biên bản này được đọc cho mọi người tham dự cùng nghe và được lập thành
+8|74.2|bản có giá trị pháp lý như nhau; 01 bản,, :piao cho Ủy ban: nhân dân xã/
+8|85.3|phường/đặc khu.......; mỗi chủ sử dụng đất có liên.qduạn giữ 01 bản; chủ đầu tư giữ
+8|110.2|03 bản. _
+8|142.9|BÊN GIAO. BÊN NHẬN
+8|160.6|ĐẠI DIỆN CHỦ ĐẦU TƯ „ _ CHỦ TỊCH UBND
+8|177.5|(Chức vụ, ký, họ và tên, đóng dấu) XÃ/PHƯƠNG/ĐẶC KHU .
+8|208.8|(Ký, họ và tên, đóng dấu)
+8|256.0|ĐẠI DIỆN ĐƠN VỊ THỊ CÔNG CHỦ SỬ DỤNG ĐÁT
+8|274.7|(Chức vụ, ký, họ và tên, đóng dâu) (Ký, họ và tên)
+8|321.1|CHỦ SỬ DỤNG ĐẮT
+8|336.2|(Ký, họ và tên) /
+9|58.0|Phụ lục IA
+9|73.8|eo Nghị định số 39/2026/NĐ-CP
+9|79.2|l háng 01 năm 2026 của Chính phú)
+9|140.4|Mẫu số 01 / Báo cáo tình hình hoạt động đo đạc và bản đồ của tổ chức
+9|165.6|Mẫu sề 02 Bản xác nhận nguồn gốc của bản sao thông tin, dữ liệu, sản phẩm
+9|181.8|đo đạc và bản đồ
+9|198.4|Mẫu số 03 tạ Hư câu cung cấp thông tin, dữ liệu, sản phẩm đo đạc và
+9|235.8|Mẫu số 04 / Đơn để nghị cấp giẫy phép hoạt động đo đạc và bản để
+9|265.3|Mẫu số 05 / Bản khai quá trình công tác
+9|294.8|Mẫu số 06 / Đơn đề nghị cấp bổ sung danh mục hoạt động đo đạc và bản đồ
+9|324.4|Mẫu số 07 / Đơn đề nghị gia hạn giấy phép hoạt động đo đạc và bản đề
+9|348.5|Đơn đề nghị cấp lại/cấp đổi giấy phép hoạt động đo đạc và bản
+9|355.3|Mẫu số 08 /
+9|381.6|X. QÁ Biên bản thâm định hô sơ đề nghị cấp/bỏ sung/gia hạn giấy phép
+9|392.8|Mẫu sô 09
+9|397.8|hoạt động đo đạc và bản đồ
+9|419.4|Mẫu số 10 / Giấy phép hoạt động đo đạc và bản đồ
+9|443.9|Tờ khai đăng ký sát hạch cấp chứng chỉ hành nghề đo đạc và bản
+9|454.7|Mẫu sô I1 đề
+9|483.1|Đơn đề nghị cắp/gia hạn/cấp lại/cấp đổi chứng chỉ hành nghề đo
+9|494.3|Mẫu » “ đạc và bản đồ
+9|527.4|Mẫu số 13 / Bản khai kinh nghiệm nghề nghiệp
+10|65.2|Mẫu số 01
+10|87.1|TÊN CƠ QUAN CHỦ QUẢN _ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+10|104.4|TÊN TỎ CHỨC BẢO CÁO - Độc lập - Tự do - Hạnh phúc,
+10|138.6|Số:../BC...... .., Ngày ... tháng ... năm...
+10|169.9|BẢO CÁO TÌNH HÌNH HOẠT ĐỘNG ĐO ĐẠC VÀ BẢN ĐÒ
+10|190.1|Năm:... :
+10|219.2|Kính gửi: Cơ quan chuyên môn về nông nghiệp và môi trường
+10|235.1|thuộc Ủy ban nhân dân cấp tỉnh/Cơ quan chủ quản.
+10|268.2|L THÔNG TIN CHUNG
+10|287.6|1. Tên tổ ChứỨC:............ .. TQ ST S2 ng HH TT nh cv nen
+10|306.4|2. Địa chỉ trụ sở chính: số nhà, thôn/đường phố ......; xã/phường/đặc khu .....
+10|322.9|tỉnh/thành phố.............
+10|343.4|Điện thoại: —-......‹“ a1 ¬—
+10|361.1|3. Số giấy phép hoạt động đo đạc và bản đề:.................. Ngày cấp:..........
+10|380.5|II. CÁC NỘI DUNG ĐO ĐẠC VÀ BẢN ĐÒ ĐÃ THỰC HIỆN
+10|407.9|STT Nội dung đo đạc Thuộc chương trình/ Giá trị
+10|421.6|và bản đồ dự án/nhiệm vụ (triệu đồng)
+10|477.4|II. LỰC LƯỢNG KỸ THUẬT ĐO ĐẠC VÀ BẢN ĐÒ
+10|500.0|An nà 2_ ¿/ Trên R Cao đẳng/ /Công nhân
+10|508.7|STT /Chuyên ngành / Tông số đại học Đại học trung cẤp / kỹ thuật
+10|571.0|IV. NĂNG LỰC THIẾT BỊ, CÔNG NGHỆ ĐANG SỬ DỤNG
+10|595.8|Tên phương tiện đo,
+10|600.8|STT Đơn vị tính / Số lượng/ Ghi chú
+10|609.1|thiết bi, phần mềm
+10|669.6|V. KHÓ KHĂN VƯỚNG MÁC, KIÊN NGHỊ
+10|703.1|Nơi nhận: - THỦ TRƯỞNG
+10|717.5|Như trên; “ Ũ w . 4
+10|720.4|c vụ, ký, họ và tên, đóng d.
+10|721.8|Cơ quan quản lý chuyên ngành về đo đạc và (Chức vụ, ký, họ và ng ả4u)
+10|743.4|bản đô thuộc Bộ Nông nghiệp và Môi trường;
+10|756.4|Lưu:....
+11|65.9|Mẫu số 02
+11|95.0|CƠ QUAN (Cấp Cục, Sở hoặc tương đương) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+11|109.8|CƠ QUAN, TỎ CHỨC CUNG CÁP Độc lập - Tự do - Hạnh phúc
+11|126.4|THÔNG TIN, DỮ LIỆU, SẢN PHẢM
+11|140.4|ĐO ĐẠC VÀ BẢN ĐỎU)
+11|146.5|Ngày... thẳng ... HĂm ...
+11|192.2|BẢN XÁC NHẬN NGUÒN GÓC CỦA BẢN SAO THÔNG TIN,
+11|209.5|DỮ LIỆU, SẢN PHẢM ĐO ĐẠC VÀ BẢN ĐÒ
+11|225.4|Số:...
+11|263.2|(Tên cơ quan, tổ chức cung cấp thông tin, dữ liệu, sản phẩm đo đạc và bản đồ)2)
+11|307.4|Địa chỉ: số nhà, thôn/đường phố .............. xãphường/đặc khu
+11|326.2|+ỉnh/thành phô...............
+11|349.2|ngày cập, nơi
+11|383.8|Xác nhận nguồn gốc của bản sao thông tin/dữ liệu/sản hẳm đo đạc và bản
+11|398.9|đồ đã cấp cho:.................................... (ghi rõ tên tổ chức/cá nhân khai
+11|414.7|thác, sử dụng thông tin, dữ liệu, sản phẩm đo đạc và bản đô).
+11|437.8|Theo Phiếu yêu cầu cung cấp thông tin, dữ liệu, sản phẩm đo đạc và bản đồ
+11|453.6|số.../... ngày ... tháng ... năm...
+11|476.3|Thông tin/dữ liệu/sản phẩm đo đạc và bản đồ đã cung cấp, bao gồm:
+11|514.8|Đơn vị Số Mục đích sử dụng
+11|517.3|Danh mục thông tin,
+11|525.2|ST đữ liệu, sản phẩm IKhu vực
+11|532.4|tính lượng / (Ghirõ tên đêán, dựán)
+11|618.8|THỦ TRƯỞNG
+11|635.0|CƠ QUAN/TÔ CHỨC) -
+11|654.1|(Chức vụ, ký, họ và tên, đóng dâu)
+11|715.7|0) Áp dụng cho cơ quan, tổ chức cung cấp thông tin, dữ liệu, sản phẩm đo đạc và bản đề.
+11|730.1|®) Trường hợp cá nhân cung cắp thông tin, dữ liệu, sản phẩm đo đạc và bản đồ thì ghí họ
+11|743.8|tên người cung cấp.
+11|757.4|(3 Áp dụng cho trường hợp cá nhân cung cấp thông tin, đữ liệu, sản phẩm đo đạc và bản đồ.
+12|64.1|Mu số 03
+12|88.6|CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+12|106.2|Độc lập - Tự do - Hạnh phúc
+12|147.2|PHIẾU YÊU CÀU _ ¬
+12|164.2|CUNG CÁP THÔNG TIN/DỮ LIỆU/SẢN PHẢM ĐO ĐẠC VÀ BẢN ĐÒ
+12|180.0|Sốẽ:...
+12|208.1|Không thuộc Danh mục bí mật nhà nước [_ ] Thuộc Danh mục bí mật nhà nước [_ ]
+12|285.5|Số thẻ Căn cước công dân/Số định danh cá nhân/Hộ chiếu
+12|302.8|ngày.. tháng... năm... tại
+12|304.2|1: Quốc tịch (đôi với người nước ngoài):
+12|318.2|Đại diện cho (Bên yêu cầu cung cấp): ......................... 222cc se
+12|340.6|009,0... theo
+12|370.4|Danh mục thông tin, dữ liệu, sản phẩm đo đạc và bản đỗ yêu cầu cung cấp:
+12|397.4|Danh mục Đơn F
+12|398.9|Mục đích sử dụng
+12|405.4|STT/ thôngdin, dữ /EP%/ vị /, SỐ
+12|406.8|Hình thức
+12|414.7|(Ghi rõ tên đề án,
+12|420.1|cung cấp
+12|421.9|tân cổ Z_ / VỰC lượng
+12|430.9|liệu, sản phẩm I \
+12|430.9|dự án, công trình) -
+12|479.2|Bên yêu cầu cung cấp cam kết thực hiện, đồng thời thông báo cho người có
+12|495.4|liên quan đến quản lý và khai thác, sử dụng thông tin, dữ liệu, sản phẩm đo đạc
+12|511.2|và bản đồ thực hiện những quy định sau:
+12|528.1|Khai thác, sử dụng thông tin, dữ liệu, sản phẩm đúng mục đích khi đề nghị
+12|545.0|cung cấp;
+12|563.0|Không cung cấp, chuyển nhượng cho tổ chức, cá nhân khác đề sử dụng vào
+12|581.8|mục đích khác;
+12|596.9|Cam kết thực hiện theo đúng quy định của Nhà nước về quản lý và sử dụng tài
+12|613.1|liệu thuộc Danh mục bí mật nhà nước (nếu có); không sử dụng thông tin, dữ liệu bản
+12|629.3|đồ được cùng cấp để kết nối thành khu vực thuộc phạm vi bí mật nhà nước.
+12|654.1|Ngày ... tháng ... năm ...
+12|668.5|DUYỆT CUNG CÁP®_ BÊN YÊU CẦU CUNG CÁP
+12|687.2|(Chức vụ, ký, họ tên, đóng dâu) (Ký, họ tên)
+12|711.4|Ghỉ chú:
+12|722.9|©) Thủ trưởng cơ quan, tổ chức cung cấp thông tin, đữ liệu, sản phẩm đo đạc và bản đồ
+12|736.6|duyệt cung cấp thông tin, đữ liệu, sản phẩm đo đạc và bản đồ không thuộc đanh mục bí mật nhà nước.
+12|750.6|) Người có thẩm quyền quy định tại khoản 8 Điều 21 Nghị định này duyệt cung cấp
+12|764.6|thông tin, đữ liệu, sản phẩm đo đạc và bản đỗ thuộc Danh mục bí mật nhà nước khi có văn bản đề nghị
+12|778.7|của cập có thâm quyền.
+13|63.0|Mẫu số 04
+13|92.9|TÊN TỎ CHỨC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+13|112.0|Độc lập - Tự do - Hạnh phúc
+13|144.4|ngày ... tháng ... năm ...
+13|173.5|ĐƠN ĐÈ NGHỊ
+13|189.0|CÁP GIÁY PHÉP HOẠT ĐỘNG ĐO ĐẠC VÀ BẢN ĐỎ
+13|221.8|Kính gửi: - Cơ quan quản lý chuyên ngành về đo đạc và bản đồ
+13|240.1|thuộc Bộ Nông nghiệp và Môi trường;
+13|253.8|Cơ quan chuyên môn về nông nghiệp và môi trường
+13|269.6|thuộc Ủy ban nhân dân cấp tỉnh.
+13|297.4|Phần I
+13|312.8|NHỮNG THÔNG TIN CHUNG
+13|342.4|ha 8... .:‹-‹-1....
+13|360.7|2. Địa chỉ trụ sở chính: số nhà, ,thôn/đường phố s
+13|379.1|xã/phường/đặc khu................. tỉnh/thành phô................
+13|393.1|3. Số điện thoại:......................... cà I0...
+13|415.1|4. E-malÌL.................. eeheieeeriirierre )._........
+13|428.0|5. Mã số doanh nghiệp của Giấy chứng nhận đăng ký doanh nghiệp/Số, ký
+13|444.2|hiệu Quyết định thành lập: .......... ngày câp, nơi câp:............
+13|461.9|6, Tổng số người lao động: ............ Lực lượng kỹ thuật về đo đạc và bản
+13|480.6|đô:............
+13|495.7|7. Giấy phép hoạt động đo đạc và bản đồ đã cấpU (nếu có), số giấy
+13|511.9|phép:......... ; ngày cấp........ , ngày hết hạn .......... Danh mục hoạt động đo đạc
+13|581.8|Căn cứ Nghị định số 27/2019/NĐ-CP ngày 13 tháng 3 năm 2019 của Chính
+13|597.6|phủ quy định chỉ tiết một số điều của Luật Đo đạc và bản đồ; Nghị định số
+13|614.2|¬- /20..../NĐ-CP ngày... .tháng......năm.....của Chính phủ sửa đổi, bỗ sung một
+13|625.3|số điều của Nghị định sô 27/2019/NĐ-CP ngày 13 tháng 3 năm 2019 của Chính
+13|645.8|phủ quy định chỉ tiết một số điều của Luật Đo đạc và bản đồ, đề nghị cơ quan
+13|662.4|quản lý chuyên ngành về đo đạc và bản đồ thuộc Bộ Nông nghiệp và Môi trường
+13|678.6|cấp giây phép hoạt động đo đạc và bản đồ với các Danh mục hoạt động đo đạc và
+13|694.4|bản đồ sau:
+14|61.6|PhằnH
+14|79.6|KẾ KHAI NĂNG LỰC
+14|113.4|I. LỰC LƯỢNG KỸ THUẬT
+14|137.9|1. Lực lượng kỹ thuật đo đạc và bản đồ phân tích theo ngành, nghề
+14|175.0|Đơn vị tính: Người
+14|201.6|F‡ ^ ˆ
+14|204.5|3 A@) : 2A Trung câp, Công nhân
+14|211.0|TT / Ngành, nghề Đại học trở lên cao đẳng kỹ thuật
+14|234.4|1 (Trắc địa) 05 02 0
+14|254.5|2_ [Địa chính)
+14|302.4|2. Người đại diện theo pháp luật và người phụ trách kỹ thuật
+14|335.9|Thời gian
+14|348.5|TT Họ và tên Chức vụ Bằng cấp hoạt động
+14|365.4|thực tế 8)
+14|380.2|1_ /(Nguyễn Văn A) (Giám đốc)
+14|395.6|2_ /(Nguyễn Văn B) / (Phụ trách kỹ thuật) / (Kỹ sư trắc địa) (05 năm)
+14|429.1|3. Danh sách nhân lực kỹ thuật đo đạc và bản đồ
+14|468.4|Mãsố /Thời gian
+14|483.5|TTỊ Họ và tên Chức vụ Bằng cấp bảo hiếm /hoạt động
+14|499.3|xãhội / thực tế
+14|529.6|(Phụ trách
+14|536.8|1 Nguyễn VănB) kỹ thuập (Kỹ sư trắc địa) /............... (05 năm}
+14|574.2|2 Nguyễn VănC) / (Nhân viên) /(Kỹ sư địa chính) /............... (08 năm)
+14|616.3|3. (Nguyễn Văn D)/ (Nhân viên) /(Trung cấp địa chính}.................... (06 năm)
+14|657.4|4 KNguyễn Văn Ð)/ (Nhân viên) /(Trung cấp trắc địa)
+14|696.6|5 (Nguyễn Văn E) / (Nhân viên) /(Cao đẳng trắc địa) (06 năm)
+15|62.3|II. THIẾT BỊ CÔNG NGHỆ
+15|96.5|TT Tên phương tiện đo,/ Đơn vị
+15|101.9|L` ^ (4) .x
+15|104.0|thiết bị, phần mềm /_ tính Số lượng [Tình trạng Ghi chú
+15|129.2|1
+15|145.8|2
+15|162.7|3
+15|204.5|Cam kết: ............... (#ên tổ chức) xin chịu trách nhiệm về toàn bộ nội dung
+15|225.7|kê khai này.
+15|254.5|NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT
+15|273.2|(Chúc vụ, ký, họ và tên, đóng dáu)
+15|662.0|Ghỉ chú:
+15|673.6|© Giấy phép hoạt động đo đạc và bản đồ cấp lần đầu, bổ sung, gia hạn, cấp lại, cấp đổi.
+15|687.6|Ø) Kê khai theo văn bằng chuyên môn.
+15|701.3|È Kê khai tổng thời gian hoạt động thực tế về đo đạc và bản đồ phù bợp với Danh mục
+15|714.6|đề nghị cấp giấy phép.
+15|729.0|® Kê khai giấy kiểm định, hiệu chuẩn phương tiện đo còn hiệu lực.
+16|63.0|Mẫu số 05
+16|92.5|CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+16|109.8|Độc lập - Tự do - Hạnh phúc
+16|151.6|BẢN KHAI QUÁ TRÌNH CÔNG TÁC!
+16|185.0|I. THÔNG TIN CHUNG
+16|291.2|Địa chỉ thường trú: số nhà, thôn/đường phố
+16|310.0|xã/phường/đặc khu
+16|310.3|tỉnh/thành phô
+16|373.3|II. QUÁ TRÌNH ĐÀO TẠO
+16|406.4|Thời gian Cơ sở đào tạo / Bằng cấp được nhận / Năm tốt nghiệp
+16|429.8|Từ đến
+16|500.8|II. QUÁ TRÌNH CÔNG TÁC THAM GIA HOẠT ĐỘNG ĐO ĐẠC VÀ
+16|516.6|BẢN ĐÒ :
+16|539.3|Tên đề án, dự án, thiết kế
+16|551.2|STT kỹ thuật - dự toán Nội dung công việc/ Vị trí Thời gian
+16|567.0|nhiệm vụ đo đạc và bản đề đã tham gia đảm nhiệm/ tham gia
+16|589.3|1 / Đo đạc, thành lập bản đô địa / Đo đạc, thành lập Nhân viên 01/2000 -
+16|605.2|hình tỷ lệ 1:500 khu đô thị... / bản đô địa hình 06/2000
+16|623.2|Đo đạc, thành lập bản đồ địa ` R
+16|630.4|2 SE ở TẠ 1.10 2__ / Đo đạc, thành lập ._ .. / 08/2000 -
+16|639.4|hình tỷ lệ 1:1000 khu công bản đồ địa hình Nhân viên 03/2001
+16|653.0|nghiệp Thắng Lợi
+16|687.6|! Bản khai quá trình công tác cho người phụ trách kỹ thuật về đo đạc và bản đồ, nhân viên
+16|701.3|kỹ thuật có thời gian hoạt động thực tế tối thiểu 05 năm phù hợp với nội dung đề nghị cấp phép.
+16|715.0|? Tả chức xác nhận bản khai quá trình công tác của cá nhân tham gia thực hiện nhiệm vụ
+16|729.0|đo đạc và bản đồ tại đơn vị mình và chịu trách nhiệm về nội dung xác nhận. Trường hợp cá
+16|743.0|nhân đã công tác tại nhiều tô chức thì tại mỗi tổ chức công tác cá nhân phải có một bản kê khai
+16|758.9|được xác nhận. :
+17|65.2|Đo đạc, thành lập bản đồ địa / XÂY đựng lưới tọa
+17|74.5|ộ địa chính; đo vẽ / „...... 2001/ -
+17|81.4|3 / chính, kê khai đăng ký lập sàn li đo vẽ Í Nhân viên r` 200, /
+17|99.0|hỗ sơ địa chính .... tỉnh chỉ tiết, biến tập
+17|114.1|7” `” / bản đỗ địa chính
+17|129.6|4 /Khảo sát công trình nhà / Đo đạc, thành lập Nhân viên 08/2004 -
+17|148.0|chung cư Thăng Long bản đồ công trình 11/2004
+17|163.4|5 _ / Đo đạc, thành lập bản đô địa / Đo đạc, thành lập Nhân viên 03/2005 _
+17|180.7|hình .... bán đô địa hình 09/2005
+17|197.3|Đo đạc, thành lập bản đồ địa / Xây dưng lưới tọa
+17|198.7|â i
+17|213.5|6 ¡ Ð ¬- ; xa. / độ địa chính; đo vẽ 2. :a_ / 01/2005 -
+17|221.8|chính, kê khai đăng ký lập hi tiết: biên tập bả Nhân viên /200i
+17|230.0|hồ sơ địa chính ...., tình .... / Sht tắt biển tập bản 06/2006
+17|245.9|l ” ` / đô địa chính
+17|263.2|7
+17|293.4|3E 1A-xra2- 3È „x;. / Xây dựng lưới tọa
+17|300.2|§ / D0 đạc, thành lập bản đỗ địa / qô địa chính; đo vẽ/ „;...._ / 08/2025-
+17|317.9|chính, kê khai đăng ký lập ;+iẾt ĐA so bv- / LÔ trưởng
+17|325.8|hề sơ địa chính... tỉnh.... / St Hết, biên tập bản 11/2025
+17|343.4|đồ địa chính
+17|370.1|Tôi xin cam đoan nội dung bản khai này là đúng sự thật, nếu sai tôi hoàn
+17|387.0|toàn chịu trách nhiệm trước pháp luật.
+17|424.4|Ngày... thẳng ... nắm...
+17|437.0|XÁC NHẬN CỦA TỎ CHỨC NGƯỜI KHAI
+17|454.3|(Chức vụ, ký, họ và tên, đóng dấu) (Kỹ và ghi rõ họ, tên)
+18|63.7|Mẫu số 06
+18|91.4|TÊN TỎ CHỨC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+18|110.5|Độc lập - Tự do - Hạnh phúc
+18|143.6|Ngày ... tháng ... HĂM...
+18|177.1|ĐƠN ĐÈ NGHỊ CÁP BỖ SUNG DANH MỤC
+18|194.0|HOẠT ĐỘNG ĐO ĐẠC VÀ BẢN ĐÒ
+18|243.7|Kính gửi: - Cơ quan quản lý chuyên ngành về đo đạc và bản đồ
+18|262.1|thuộc Bộ Nông nghiệp và Môi trường;
+18|275.8|Cơ quan chuyên môn về nông nghiệp và môi
+18|294.8|trường thuộc Ủy ban nhân dân cập tỉnh.
+18|324.4|Phần 1
+18|340.9|NHỮNG THỒÔNG TIN CHUNG
+18|378.4|1. Tên tổ chức: ........................ .
+18|401.0|2. Địa chỉ trụ sở chính:số nhà, thôn/đường phố
+18|417.2|xã/phường/đặc khu ..................... tỉnh/thành phố......................
+18|438.1|3. Số điện thoại:........... Fax:.. . E-mail:............ Website:..
+18|449.6|4. Mã số doanh nghiệp của Giấy chứng nhận đăng ký doanh nghiệp/Số, ký
+18|476.6|hiệu Quyết định thành lập:.......... ngày cập, nơi cập: ............
+18|499.0|5. - Giấy phép hoạt động đo đạc và bản đồ đã cáp(, số giấy phép:........ , ngày
+18|513.4|cấp ....., ngày hết hạn...... Danh mục hoạt động đo đạc và bản đồ được cấp phép:
+18|578.5|6. Báo cáo tóm tất tình hình hoạt động của tô chức từ khi được cấp phép: (các
+18|597.2|công trình đo đạc và bản đỗ đã thực hiện từ năm . .. đến năm ...):
+18|622.4|An SA ` Chủ / Thờigian / Địa điểm
+18|631.8|STT / Tên công trình đầu tư / thực hiện thực hiện
+18|635.0|Ghi chú
+18|659.2|1
+18|676.1|2
+18|723.2|Căn cứ Nghị định số 27/2019/NĐ-CP ngày 13 tháng 3 năm 2019 của Chính
+18|739.4|phủ quy định chỉ tiết một số điều của n uậ Đo đạc và bản đô; Nghị định số
+18|756.7|/20.....NĐ-CP ngày....tháng... ..của Chính phủ sửa đổi, bỗ sung một
+18|761.0|số điều của Nghị định số 27/2019/NĐ- 'CP ngày 13 tháng 3 năm 2019 của Chính
+19|31.7|llÌ l
+19|47.5|phủ quy định chỉ tiết một số điều của Luật Đo đạc và bản đỗ, đề nghị cơ quai
+19|74.2|quản lý chuyên ngành về đo đạc và bản đồ thuộc Bộ Nông nghiệp và Môi trường
+19|92.2|cấp bố sung nội dung hoạt động đo đạc và bản đồ như sau: /
+19|160.2|(Ghi rõ các nội dung hoạt động đề nghị cấp bổ sung)
+19|193.0|R Phần II
+19|211.3|KÊ KHAI NĂNG LỰC
+19|247.3|I. LỰC LƯỢNG KỸ THUẬT
+19|270.0|1. Lực lượng kỹ thuật đo đạc và bản đồ phân tích theo ngành nghề
+19|306.7|Đơn vị tính: người
+19|329.4|Thay đi so với
+19|342.4|TT Ngành, / Đại học / Trung cấp, Công nhân thời điểm được
+19|358.6|nghề® trở lên / cao đẳng / kỹ thuật cấp giấy phép
+19|377.6|(số lượng tăng/ giảm)
+19|393.8|Ị (Trắc địa) 07. 01 0 + 02 đại học;
+19|416.5|0I Trung câp
+19|434.9|2
+19|453.6|3
+19|477.0|2. Người đại diện theo pháp luật và người phụ trách kỹ thuật
+19|505.8|3 *A ‹ ề Ẩ Thời gian hoạt
+19|510.1|TT Họ và tên Chức vụ Bằng cập động thực tế)
+19|533.5|1 / Nguyên Văn A) (Giám đô) / ......... /. ............
+19|564.8|ÄÑ_ xx . ". (Kỹ sư x
+19|569.2|2 / (Nguyễn Văn B) / (Phụ trách kỹ thuật) trắc địa) (05 năm) ị
+19|607.7|3. Danh sách nhân lực kỹ thuật đo đạc và bản đồ được bể sung
+19|640.1|Mã số Thời gian
+19|656.6|TT Họ và tên Chức vụ Bằng cấp bảo hiểm / hoạt động
+19|673.2|xã hội thực tế ?
+19|694.8|1 / (Nguyễn Văn C) / (Nhân viên) / (Kỹ sư trắc địa) /............... (05 năm)
+19|719.6|2 / (Nguyễn Văn D) / (Nhân viên) / (Trungoáp / ———Đ- (03 năm)
+19|737.3|địa chính)
+20|60.8|II. THIẾT BỊ CÔNG NGHỆ
+20|98.3|Hm
+20|98.3|Tên phương Đơn Thay đồi so với
+20|110.9|£ `« -Ã
+20|112.3|TT / tiện đo, thiết bi, / vị / Tu uy thời điểm được
+20|129.6|phần mềm tính /- ượng / trạng ưt 6IAy phép
+20|146.5|(Sô lượng tăng/piảm)
+20|160.6|1 / (Toàn đạc điện tử) 03 /.... +02
+20|178.9|2
+20|195.5|3
+20|242.3|Cam kết:................ (rên tổ chức) xin chịu trách nhiệm về toàn bộ nội dung
+20|261.0|kê khai này.
+20|299.5|NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT
+20|318.6|(Chức vụ, ký, họ và tên, đóng dâu)
+20|671.8|Ghỉ chủ:
+20|683.3|{) Giấy phép hoạt động đo đạc và bản đồ cấp lần đầu, bổ sung, gia hạn, cấp lại, cấp đổi.
+20|697.3|# Kê khai theo văn bằng chuyên môn.
+20|710.3|° Kê khai tổng thời gian hoạt động thực tế về đo đạc và bản đồ phù hợp với Danh mục
+20|724.7|đề nghị cấp giấy phép.
+20|739.1|€® Kê khai giấy kiểm định, hiệu chuẩn phương tiện đo còn hiệu lực.
+21|63.7|Mẫu số 07
+21|88.2|TÊN TỎ CHỨC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+21|107.3|Độc lập - Tự do - Hạnh phúc
+21|140.0|ngày ... tháng ... năm ...
+21|169.6|ĐƠN ĐÈ NGHỊ
+21|183.2|GIA HẠN GIẦY PHÉP HOẠT ĐỘNG ĐO ĐẠC VÀ BẢN ĐÒ
+21|218.5|Kính gửi: - Cơ quan quản lý chuyên ngành về đo đạc và bản đỗ
+21|236.5|thuộc Bộ Nông nghiệp và Môi trường;
+21|250.6|Cơ quan chuyên môn về nông nghiệp và môi trường
+21|266.0|thuộc Ủy ban nhân dân cấp tỉnh.
+21|293.8|Phần]
+21|311.8|NHỮNG THÔNG TIN CHUNG
+21|345.2|1. Tên tổ chức:
+21|362.5|2. Địa chỉ trụ sở chính: số nhà, thôn/đường phố ..... xã/phường/đặc khu........
+21|379.8|tỉnh/thành phố..............
+21|397.8|3. Số điện thoại:.............................. lử.)Œẳ
+21|418.7|4. E-maiÏ:...................... «keo „`. ........
+21|432.0|5. Mã số doanh nghiệp của Giấy chứng nhận đăng ký doanh nghiệp/Số, ký
+21|448.2|hiệu Quyết định thành lập: .......... ngày cập, nơi câp:............
+21|466.2|6. Tổng số người. lao động:.......Lực lượng kỹ thuật về đo đạc và bản đồ:..
+21|477.7|7. Báo cáo tóm tắt tình hình hoạt động của tổ chức từ khi được cấp giấy phép.
+21|500.4|Nêu một số công trình đã thực hiện trong thời gian được cấp giấy phép.
+21|518.4|§. - Giấy phép hoạt động đo đạc và bản đồ đã cấp), số giấy phép:........ , ngày
+21|532.8|cấp ....., ngày hết hạn....... Danh mục hoạt động đo đạc và bản đồ được cấp Phép:
+21|589.0|Căn cứ Nghị định số 27/2019/NĐ-CP ngày 13 tháng 3 năm 2019 của Chính
+21|604.4|phủ quy định chỉ tiết một số điều của a Luật Đo đạc và bản đồ; Nghị định số
+21|622.1|¬- /20..../NĐ-CP ngày.. ..tháng... ..của Chính phủ sửa đổi, bỗ sung một
+21|626.0|số điều của Nghị định số 27/2019/NĐ- CP ngày 13 tháng 3 năm 2019 của Chính
+21|653.4|phủ quy định chỉ tiết một số điều của Luật Đo đạc và bản đồ, đề nghị cơ quan
+21|669.6|quản lý chuyên ngành về đo đạc và bản đồ thuộc Bộ Nông nghiệp và Môi trường
+21|686.2|gia hạn giây phép hoạt động đo đạc và bản đồ với các Danh mục hoạt động đo đạc
+21|701.3|và bản đồ sau:
+22|61.2|Phần II
+22|79.9|KÊ KHAI NĂNG LỰC
+22|116.3|I. LỰC LƯỢNG KỸ THUẬT
+22|139.0|1. Lực lượng kỹ thuật đo đạc và bản đồ phân tích theo ngành, nghề
+22|175.0|Đơn vị tính: Người
+22|196.9|Trung cả Công nhân
+22|202.7|À@) R 2Â § cap; Lả
+22|204.5|TT / Ngành, nghề Đại học trở lên cao đẳng kỹ thuật
+22|231.1|1 (Trắc địa) 05 02 0
+22|257.0|2_ (Địa chính)
+22|314.6|2. Người đại diện theo pháp luật và người phụ trách kỹ thuật
+22|348.1|Thời gian
+22|360.7|TT/Ị Họ và tên Chức vụ Bằng cấp hoạt động
+22|378.0|thực tế ®
+22|396.4|1 /(Nguyễn Văn A) (Giám đốc)
+22|418.0|2 /(Nguyễn Văn B) / (Phụ trách kỹ thuật) (Kỹ sư trắc địa) (05 năm)
+22|454.3|3. Danh sách nhân lực kỹ thuật đo đạc và bản đồ
+22|499.7|Mãsế /Thời giản
+22|511.6|TT Họ và tên Chức vụ Bằng cấp I
+22|515.5|hoạt động
+22|518.4|+ .-Ä
+22|521.3|bảo hiểm
+22|529.2|thực tế)
+22|537.1|xã hội ị
+22|556.6|1 / (Nguyễn Văn B) Tá) (Kỹ sư trắc địa) /............ (05 năn)
+22|591.8|2_/ (Nguyễn Văn C) (Nhân viên)/ (Kỹ sư địa chính) /............ (08 năn)
+22|626.4|3 / (Nguyễn Văn D) /(Nhân viên)/(Trung cấp địa chính)/............ (06 nặn)
+22|662.4|4/ (Nguyễn Văn Ð) /(Nhân viên)/ (Trung cấp trắc địa) /............. (04 năn)
+22|704.9|5/ (Nguyễn Văn E) /(Nhân viên)/(Cao đẳng trắc địa)
+23|63.0|II. THIẾT BỊ CÔNG NGHỆ
+23|96.1|Tên phương tiện đo, Đơn vị
+23|103.0|£ ` (4) ˆ y
+23|105.8|thiết bị, phẫn mềm tính Số lượng /Tình trạng Ghi chú
+23|129.6|]
+23|146.2|2
+23|163.1|3
+23|197.6|Lý do đề nghị gia hạn giấy phép: ..
+23|211.0|Cam kết:................ (rên tổ chức) xi xin chịu trách nhiệm về toàn bộ nội dung
+23|240.1|kê khai này.
+23|268.2|NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT
+23|286.9|(Chức vụ, ký, họ và tên, đóng đâu)
+23|675.7|Ghỉ chủ:
+23|680.4|t Giấy phép hoạt động đo đạc và bản đồ cấp lần đầu, bổ sung, gia hạn, cấp lại, cấp đối.
+23|700.2|€ Kê khai theo văn bằng chuyên môn.
+23|715.3|@ Kê khai tổng thời gian hoạt động thực tế về đo đạc và bản đồ phù hợp với Danh mục
+23|729.0|đề nghị cấp giấy phép.
+23|743.4|Kê khai giấy kiểm định, hiệu chuẩn phương tiện đo còn hiệu lực.
+24|34.9|lồ
+24|64.8|Mẫu số 08
+24|94.0|TÊN TỎ CHỨC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+24|113.4|Độc lập - Tự do - Hạnh phúc
+24|146.5|ngày ... tháng ... năm...
+24|175.3|ĐƠN ĐÈ NGHỊ CÁP LẠI/CÁP ĐÔI?)
+24|189.0|GIÁY PHÉP HOẠT ĐỘNG ĐO ĐẠC VÀ BẢN ĐÒ
+24|240.8|Kính gửi: Cơ quan quản lý chuyên ngành về đo đạc và bản đồ
+24|259.2|thuộc Bộ Nông nghiệp và Môi trường.
+24|288.4|1. Tên tổ chức: ..........................cc..
+24|307.8|2. Mã số doanh nghiệp của Giấy chứng nhận đăng ký doanh nghiệp/Số, ký
+24|323.6|hiệu Quyết định thành lập:.......... ngày cập, nơi cập:............
+24|343.4|3. Người đại điện theo pháp luật: ......................... se
+24|363.6|4. Người phụ trách kỹ thuật: . . ¬—
+24|372.6|$. Địa chỉ trụ sở chính: số nhà, _thôn/đường. phố.
+24|398.5|xã/phường/đặc khu ................... tỉnh/thành phố...............
+24|416.5|6. Số điện thoại: ............. FaXx:.............. E-mail:...... Website.......
+24|434.5|7. Giấy phép hoạt động đo đạc và bản đồ được cấp số ..., ngày .... tháng ... năm
+24|455.0|8. Báo cáo tóm tắt tình hình hoạt động của tổ chức từ khi được cấp giấy phép:
+24|474.1|Nêu một số công trình đã thực hiện trong thời gian được cấp giấy phép.
+24|493.2|Thống kê thực trạng nhân lực, thiết bị, công nghệ...
+24|512.6|Căn cứ Nghị định số 27/2019/NĐ-CP ngày 13 tháng 3 năm 2019 của Chính
+24|528.8|phủ quy định chỉ tiết một số điều của Luật Đo đạc và bản đồ; ,Neh định số
+24|545.4|/20../NĐ-CP ngày....tháng...năm... của Chính phủ sửa đổi, bỗ sung một số
+24|554.8|điều của Nghị định số 27/2019/NĐ-CP ngày 13 tháng 3 năm 2019 của Chính phủ
+24|576.4|quy định chỉ tiết một số điều của Luật Đo đạc và bản đồ.
+24|595.1|Đề nghị cơ quan quản lý chuyên ngành về đo đạc và bản đề thuộc Bộ Nông
+24|611.6|nghiệp và Môi trường cấp lại/cấp đôi giây phép hoạt động đo đạc và bản đề cho
+24|627.5|(tên tổ chức). Lý do đề nghị cấp lại/cấp đổi? giây phép:...........
+24|638.3|'Cam kết:................. (tên tổ chức) xin chịu trách nhiệm về toàn bộ nội
+24|665.3|dung kê khai này. h
+24|695.9|NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT
+24|715.3|(Chúc vụ, ký, họ và tên, đóng dâu)
+24|762.5|Ghỉ chủ: „
+24|774.4|©) Ghi theo từng trường hợp cụ thê.
+25|63.0|Mẫu số 09
+25|88.9|CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+25|106.6|Độc lập - Tự do - Hạnh phúc
+25|152.3|BIÊN BẢN THẢM ĐỊNH HÒ SƠ ĐÈ NGHỊ
+25|167.0|CÁP/GIA HẠN/BỎ SUNG GIÁY PHÉP HOẠT ĐỘNG
+25|185.4|ĐO ĐẠC VÀ BẢN ĐÒ
+25|220.3|Ngày... . tháng... .. (Trụ sở chính của tổ chức đề nghị cấp/gia
+25|224.3|hạn/bỗ sung giấy phép), đại điện cơ © ' quan quản lý chuyên ngành về đo đạc và bản
+25|251.3|đồ thuộc Bộ Nông nghiệp và Môi trường/cơ quan chuyên môn về nông nghiệp và
+25|267.5|môi trường thuộc Ủy ban nhân dân cập tỉnh.... đã tiến hành thâm định hồ sơ đề nghị
+25|282.2|cấp/gia hạn/bỗ Sung giấy phép hoạt động đo đạc và bản đồ của............. (tên tổ
+25|299.5|chức đề nghị cắp/gia hạn/bỗổ sung giây phép).
+25|317.9|Thành phần của cơ quan thầm định
+25|339.1|H2 cu... keeaereraereevv..... (GÌhỉ TỔ họ, tên, chức vụ)
+25|357.5|2.. ¬ .. (Ghi rõ họ, tên, chức vụ)
+25|365.4|Thành phần c của tô ä chức đề nghị cắp/gia hạn/bỗ sung giấy phép
+25|393.5|II... . CÔ 051A 6S
+25|411.8|2Q khe... (Ghỉ rố họ, tên, chức VỤ)
+25|427.3|I. NỘI DUNG THẢM ĐỊNH
+25|445.0|1. Thâm định sự đầy đủ, tính hợp lệ, phù hợp của hồ sơ
+25|463.0|Kết luận về sự đầy đủ, hợp lệ, phù hợp với thực tế của các tài liệu trong hồ
+25|482.0|sơ theo quy định của pháp luật.
+25|497.2|2. Thâm định năng lực hoạt động đo đạc và bản đỗ của tổ chức
+25|515.2|a) Thâm định thành phần lực lượng kỹ thuật:
+25|531.7|@®ối chiếu số lượng và trình độ của lực lượng kỹ thuật đo đạc và bản đồ hiện
+25|549.0|có của tổ chức thể hiện trong các tài liệu như bảng lương, hợp đồng lao động, bảo
+25|564.8|hiểm xã hội, các quyết định của cơ quan có thâm quyên liên quan đến nhân sự
+25|582.1|v.v... vỚớI lực lượng kỹ thuật kê khai trong hỗ sơ).
+25|598.7|Kết quả thẩm định lực lượng kỹ thuật đo đạc và bản đồ, nêu cụ thể về:
+25|620.3|Người phụ trách kỹ thuật: Họ và tên, chức vụ, trình độ chuyên môn, thời
+25|634.0|gian hoạt động thực tế, hợp đồng lao động, bản khai quá trình công tác, quá trình
+25|649.4|đóng bảo hiểm xã hội.
+25|667.8|Thống kê cụ thể nhân lực kỹ thuật về đo đạc và bản đề:
+25|685.8|Kết luận về sự phù hợp của bản kê khai trong hồ sơ với lực lượng kỹ thuật
+25|702.4|đo đạc và bản đồ của tổ chức, năng lực chuyên môn thực hiện nội dung hoạt động
+25|718.2|đo đạc và bản đề đề nghị cắp/gia hạn/bỗổ sung giấy phép.
+25|736.2|b) Thâm định năng lực thiết bị, công nghệ:
+25|754.9|(Đối chiếu số lượng và tình trạng của thiết bị, công nghệ đo đạc và bản đồ
+25|771.1|hiện có của tổ chức với kê khai trong hồ sơ).
+26|60.5|Kết quả thẩm định năng lực thiết bị, công nghệ, nêu cụ thể về tên, loại, số
+26|77.8|lượng của thiết bị đo đạc; các phần mềm chuyên ngành:
+26|96.8|Thiết bị phục vụ hoạt động đo đạc và bản đề:
+26|115.9|Thiết bị tin học:
+26|135.4|Phần mềm:
+26|154.8|Kết luận về năng lực thiết bị, công nghệ về đo đạc và bản đề của tổ chức.
+26|173.9|Kết luận về sự phù hợp của bản kê khai trong hồ sơ với năng lực thiết bị
+26|191.2|công nghệ hiện có của tô chức, khả năng đáp ứng yêu cầu thực hiện nội dụng hoạt
+26|207.0|động đo đạc và bản đồ đề nghị cấp/gia hạn/bỗ sung giấy phép.
+26|226.1|H. KẾT LUẬN VÀ KIÊN NGHỊ
+26|245.2|1. Kết luận
+26|264.2|Nêu kết luận về tính hợp lệ, xác thực của hồ Sơ; sự phù hợp giữa năng lực về
+26|280.4|nhân lực, thiết bị, phần mềm, công nghệ thực tế của tô chức với kê khai trong hồ sơ.
+26|299.9|2. Kiến nghị
+26|319.7|Căn cứ Nghị định số 27/2019/NĐ-CP ngày 13 tháng 3 năm 2019 của Chính
+26|335.5|phủ quy định chỉ tiết một số điều của Luật Đo đạc và bản đồ, _Nghị định số
+26|353.2|⁄20../NĐ-CP ngày....tháng...năm... của Chính phủ sửa đổi, bỗổ sung một số
+26|362.5|điều của Nghị định sô 27/2019/NĐ-CP ngày 13 tháng 3 năm 2019 của Chính phủ quy
+26|381.6|định chỉ tiết một số điều của Luật Đo đạc và bản đồ, đề nghị cơ quan quản lý chuyên
+26|398.2|ngành về đo đạc và bản đồ thuộc Bộ Nông nghiệp và Môi trường cấp/gia hạn/bỗ sung
+26|416.9|giấy phép hoạt động đo đạc và bản đồ cho ............ (tên tô chức) với các nội dung hoạt
+26|432.7|động đo đạc và bản đồ sau đây:
+26|490.3|(Ghi rõ các nội dung hoạt động đề nghị cấp phép) :
+26|510.1|Biên bản này được lập thành 03 (ba) bản: 01 bản giao cho tổ chức đề nghị
+26|524.9|cấp/gia hạn/bô sung giấy phép; 01 bản lưu tại cơ quan thâm định hồ sơ; 01 bản
+26|541.8|gửi cơ quan quản lý chuyên ngành về đo đạc và bản đồ thuộc Bộ Nông nghiệp và
+26|557.6|Môi trường kèm theo hồ sơ đề nghị cấp/gia hạn/bỗ sung giấy phép hoạt động đo
+26|573.5|đạc và bản đồ.
+26|607.3|ĐẠI DIỆN ĐẠI DIỆN TỎ CHỨC _
+26|622.8|CƠ QUAN THẢM ĐỊNH 0 (Chức vụ, ký, họ tên,đóng dấu)
+26|641.9|(Chức vụ, ký, họ tên,đóng dâu)
+26|679.3|THỦ TRƯỞNG CƠ QUAN THẢM ĐỊNH®
+26|698.0|(Chức vụ, ký, họ tên đóng đâu)
+26|735.1|Ghỉ chủ:
+26|746.6|© Nếu đại diện cơ quan thẩm định ký tên nhưng không được phép đóng dấu thì phải có
+26|760.7|xác nhận và ký tên, đóng dấu của lãnh đạo cơ quan thâm định.
+27|63.0|Mẫu số 10
+27|80.3|Trang 1, trang 4 l
+27|409.0|1. Giấy phép đo đạc và bản đồ gồm 4 trang, mỗi trang có kích thước 13,5 x 18 cm.
+27|428.4|2. Trang 1 và trang 4 in có tông màu xanh đậm. ‹
+27|444.2|3. Trang 2 và trang 3 màu trăng, ¡n hình trông đông màu vàng nhạt,
+27|468.7|Trang 2, trang 3
+27|498.2|GIÁY PHÉP. HOẠT ĐỘNG ĐO ĐẠC VÀ BẢN ĐÔ SÓ XXXXX
+27|509.4|Cấp phép nội dung hoạt động đo đạc và băn đi
+27|518.8|dung hoạt động đo đạc và bản đồ:
+27|523.4|c
+27|546.5|š
+27|549.4|tà Nội, ngày.... thẳng... ..năm.....
+27|559.1|'THỦ TRƯỞNG
+27|567.0|Ơ QUAN QUẢN LÝ CHUYÊN NGÀNH
+27|571.3|Thời hạn của
+27|574.9|=.} VỀĐO ĐẠC VÀ BẢN ĐỎ THUỘC
+27|580.7|ngày.....tháng......
+27|583.2|+` BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG
+27|591.5|sÁ (Kỹ, họ tên, đồng dâu)
+27|608.0|Người phụ trách kỹ thuật và
+27|615.6|đầ*: h
+27|670.7|h à.Nội, ngày...... thẳng.
+27|678.2|l* f2. THỦ TRƯỞNG
+27|686.2|CƠ QUAN QUẢN LÝ CHUYÊN NGÀNH
+27|694.4|VỆ ĐƠ ĐẠC VẢ BẢN ĐỎ
+27|702.4|BỘ NÔNG NGHIỆP VÀ MỖI TRƯỜNG
+27|711.4|(Kỹ, họ tên, đông dẫu)
+27|765.0|Ghi rõ họ và tên người phụ trách kỹ thuật, nhân viên kỹ thuật có bản khai quá trình công tác.
+28|63.4|Mẫu số 11
+28|94.0|CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+28|111.6|Độc lập - Tự do - Hạnh phúc
+28|144.7|NgÄW ... thẳng ... HĂM...
+28|174.2|Ảnh 4x6 : ca TỜ KHAI ¬ .
+28|192.6|ĐĂNG KÝ SÁT HẠCH CÁP-CHỨNG CHỈ HÀNH.NGHẺ
+28|207.4|ĐO ĐẠC VÀ BẢN ĐÒ
+28|239.8|Kính gửi:............ (Tên cơ quan có thẩm quyên)
+28|295.2|2. Ngày, tháng, năm sinh:
+28|310.0|3. Quốc tịch: .......................---- 22 212111 E111 012122202 ecree
+28|329.8|4. Số thẻ Căn cước công dân/Số định danh cá nhân:........... ngày cấp, nơi
+28|346.0|CẤP ..................................
+28|364.7|5. Địa chỉ thường trú: số nhà, thôn/đường phế ................. xã/phường/đặc
+28|381.2|khu.................. tỉnh/thành phó...............
+28|398.5|6. Số điện thoại: ....................... Địa chỉ Email:..........................
+28|415.4|7. Mã số bảo hiểm xã hội: ........................ Lọ SH
+28|436.0|8. Đơn vị công tác (Tên tô chức, địa chỉ trụ sở):..........................-cc+ccccccce.
+28|456.1|9. Trình độ chuyên môn (ghi rõ chuyên ngành, hệ đào tạo)......................
+28|472.3|10. Đã hoàn thành Chương trình bồi dưỡng kiến thức về hoạt động đo đạc và
+28|490.0|bản đô ngày _... tháng .... năm ......... 0=.
+28|558.4|Danh mục hành nghề đo đạc và bản đồ:........................... on on 2 Enscrrerrreo
+28|577.8|Đăng ký sát hạch cấp chứng chỉ hành nghề hoạt động đo đạc và bản đồ
+28|595.8|với nội dung như sau:
+28|610.6|Danh mục hành nghề đo đạc và bản đề:
+28|760.3|Hạng: ..............................ccccc.ccc.c..
+28|774.4|Địa điểm đăng ký sát hạch:............................-22cccS2gt22110011111 012115 xe
+29|31.3|21.
+29|59.4|12. Kinh nghiệm nghề nghiệp liên quan đến nội dung đăng ký sát hạch(
+29|97.6|n Ẳ z z -Ã F4 n
+29|99.4|qnn (án, dựán thiết kế / Nộidung - Í Vị Lí đảm nhiệm, / Thời gian
+29|115.2|ST T / kỹ thuật - dự toán nhiệm vụ công việc cơ quan thực hiê th -
+29|129.2|đo đạc và bản đồ đã tham gia quan thực hiện / tham gia
+29|222.8|Tôi xin chịu trách nhiệm về tính chính xác và thông nhất của các nội dung tờ
+29|239.0|khai.
+29|282.6|NGƯỜI ĐĂNG KÝ
+29|301.7|(Ký và ghi rõ họ, tên)
+29|741.6|(Đ Nội dung kê khai về kinh nghiệm nghề nghiệp liên quan đến nội dung đăng ký sát
+29|762.8|hạch theo quy định tại điểm b khoán 3 Điều 53 Luật Đo đạc và bản đồ năm 2018.
+30|65.2|Mẫu số 12
+30|96.8|CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+30|114.5|Độc lập - Tự do - Hạnh phúc
+30|146.2|Hgày... thẳng ... năm...
+30|177.5|ĐƠN ĐÈ NGHỊ CÁP/CÁP LẠI/CÁP ĐỎI/GIA HẠN!
+30|194.8|CHỨNG.CHÍ HÀNH NGHẺ ĐO ĐẠC VÀ BẢN ĐÒ
+30|243.0|(Tên cơ quan có thẩm quyên cấp chứng chỉ)
+30|283.7|IS. ch. 686... {ii ..
+30|307.4|2. Ngày, tháng, năm sinh:.........................
+30|327.2|3. Quốc tịCh: ................ ..c 2222222222 22222tEEEE1EESEEEEE.11111.111211101101xe xe.
+30|353.2|4. Số thẻ Căn cước công dân/Số định danh cá nhân:.......... ngày cấp, nơi cấp
+30|394.2|5. Địa chỉ thường trú: số nhà, thôn/đường phố
+30|412.2|xã/phường/đặc khu ................... tỉnh/thành phô........................
+30|456.5|7. Đơn vị công tác (nếu có)............. dc HH Errrrrrrrrrerkes
+30|484.6|§. Trình độ chuyên môn (ghi rõ chuyên ngành đào tạo):.........................
+30|506.9|9. Đã hoàn thành Chương trình bồi dưỡng kiến thức về hoạt động đo đạc và
+30|524.9|bản đô ngày ... tháng .... năm ......... "0
+30|569.5|10. Mã số chứng chỉ hành nghề đã được cấp (nếu có):..............................
+30|594.4|11. Thời hạn có hiệu lực của chứng chỉ hành nghề đã được cấp đến ngày (nếu
+30|633.6|Đềnghị được cắp/cấp lại/cấp đổi/gia hạn chứng chỉ hành nghề đo đạc và bản
+30|652.7|đô như sau:
+30|674.3|a) Cấp chứng chỉ hành nghề ................................
+30|697.7|Hạng: ......... Nội dung hành nghề!:......................... TH HH nh erey
+30|721.4|Kết quả sát hạch theo Quyết định số ..... ngày ..... tháng .... năm .....:
+30|747.0|Điểm kiến thức pháp luật:
+30|771.1|Điểm kinh nghiệm nghề nghiệp:
+31|63.0|b) Cấp lại chứng chỉ hành nghề ......................... L]?
+31|83.5|Lý do đề nghị cấp lại chứng 2... .
+31|108.0|c) Cấp đôi chứng chỉ hành nghề.......................... Ll?
+31|130.7|Lý do đề nghị cấp đổi chứng chỉ: ..........................
+31|151.9|d) Gia hạn chứng chỉ hành nghề....................... E1? /
+31|175.3|Lý do đề nghị gia hạn chứng chỉ:
+31|198.4|Tôi xin chịu trách nhiệm về toàn bộ nội dung đơn nảy và cam kết hành nghề
+31|214.2|đo đạc và bản đồ theo đúng nội dung ghi trong chứng chỉ được cấp và tuân thủ
+31|232.6|các quy định của pháp luật có liên quan.
+31|266.4|NGƯỜI LÀM ĐƠN
+31|285.1|(Ký và ghi rõ họ, tên)
+31|733.0|(1) Ghi phù hợp với từng trường hợp cụ thể. :
+31|748.4|(2) Lựa chọn và chỉ đánh dầu vào một ô phù hợp với đơn đê nghị.
+31|760.7|(3) Trường hợp miễn thi, cá nhân ghi rõ miễn thi kèm theo tài liệu chứng minh.
+32|63.4|Mẫu số 13
+32|95.4|CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+32|114.1|Độc lập - Tự do - Hạnh phúc
+32|160.2|BẢN KHAI KINH NGHIỆM NGH NGHIỆP
+32|195.1|I. THÔNG TIN CHUNG
+32|235.1|Ngày tháng năm sinh: .................:..........c QC HS xu
+32|253.1|Số thẻ Căn cước công dân/Số định danh cá nhân:.........
+32|253.4|ngày cấp, nơi cấp
+32|287.6|Địa chỉ thường trú: số nhà, thôn/đường phố .. ...........„ Xã/phường/đặc
+32|298.4|¬— tỉnh/thành phố..............ccccc
+32|323.6|Mã số bảo hiểm xã ;a)HHdiẢỔỔ.......
+32|341.6|Thời gian đóng bảo hiểm xã hội!: từ tháng ... năm ... đến ... tháng ... năm...
+32|363.2|Trình độ chuyên mÔn:........................ ch HH 0111111111111 810171111111.
+32|379.8|Tổ chức xác nhận:.........................----s-++s++xt921127111131121111127151 11.115.110 112 72.
+32|400.3|Mã số chứng chỉ hành nghề đo đạc và bản đồ đã được cấp:............. ngày
+32|416.5|cấp.. .ẻ a....... .ằ...Ố.ỐỒ
+32|427.7|QUÁ TRÌNH CÔNG TÁC THAM GIA HOẠT ĐỘNG ĐO ĐẠC VÀ
+32|451.4|BẢN ĐỎ
+32|490.3|Tên đề án, dự án, thiết kế
+32|500.0|Nội dung công việc / Vị trí đảm nhiệm, / Thời gian
+32|509.4|STT kỹ thuật - dự toán
+32|518.0|đã tham gia cơ quan thực hiện! tham gia
+32|523.1|nhiệm vụ đo đạc và bản đồ
+32|542.2|1
+32|558.4|2
+32|574.9|3
+32|592.2|Tôi xin cam đoan nội dung bản khai này là đúng sự thật, nếu sai tôi hoàn
+32|610.2|toàn chịu trách nhiệm trước pháp luật.
+32|637.2|ngày ... tháng... năm...
+32|649.8|XÁC NHẬN CỦA TỎ CHỨC NGƯỜI KHAI
+32|668.9|(Chức vụ, ký, họ và tên, đóng dáu) (Kỹ và ghi rõ họ, tên)
+32|698.8|(1) Thời gian đóng bảo hiểm xã hội tại tổ chức xác nhận.
+32|712.4|(2) Tổ chức xác nhận bản khai kinh nghiệm nghề nghiệp của cá nhân tham gia thực hiện
+32|726.8|nhiệm vụ đo đạc và bản đỗ tại đơn vị rnình và ch. trách nhiệm về nội dung xác nhận. Trường
+32|740.5|hợp cá nhân đã công tác tại nhiều tổ chức thì tại mỗi tổ chức công tác cá nhân phải có một bản
+32|756.4|kê khai được xác nhận.
+33|57.2|Phụ lục H
+33|70.6|QUY ĐỊNH KÝ HIỆU CƠ QUAN
+33|86.0|ỨNG CHỈ HÀNH NGHỀ ĐO ĐẠC VÀ BẢN ĐÒ
+33|103.3|(Kèm theo Nghị định số 39/2026/NĐ-CP
+33|121.3|ngày 25 tháng 01 năm 2026 của Chính phủ)
+33|153.0|STT Nơi cấp Kí hiệu / STT Nơi cấp Kí hiệu
+33|179.6|I Đối với chứng chỉ hạng I do cơ quan quản lý chuyên ngành về đo đạc
+33|196.2|và bản đồ thuộc Bộ Nông nghiệp và Môi trường cấp
+33|223.6|Cơ quan quản lý chuyên
+33|238.0|ngành về đo đạc và bản đồ
+33|249.1|BNM
+33|256.0|thuộc Bộ Nông nghiệp và
+33|272.2|Môi trường
+33|294.1|Đối với chứng chỉ hạng H do cơ quan chuyên, môn về nông nghiệp và
+33|305.3|H
+33|311.0|môi trường thuộc Ủy ban nhân dân cấp tỉnh cấp
+33|333.7|1 / AnGiang AGI 18 Khánh Hòa KHO
+33|359.3|2/ Bắc Ninh ._ / BMI 19 Lai Châu LAC
+33|382.3|3 / CàMau CMA / 20 Lâm Đồng LDO
+33|406.1|4 / Cao Bằng CBA 21 Lạng Sơn LAS
+33|431.3|5_/ TP. Cần Thơ CAT 22 Lào Cai LCA
+33|453.2|6 / TP. Đà Nẵng DNA 23 Nghệ An NGA
+33|476.6|7 / ĐắkLắk DLA / 24 / NinhBình NBI
+33|500.4|§ / Điện Biên DIB 25 Phú Thọ PTH
+33|524.5|9 / Đồng Nai DON 26 Quảng Ngãi QNG
+33|547.9|10 / Đồng Tháp DOT / 27 Quảng Ninh QMNI
+33|574.6|11 / Gia Lai GLUA 28 Quảng Trị QTR
+33|595.4|12 / TP. Hà Nội HAN / 29 Sơn La SLA
+33|619.2|13 / Hà Tĩnh HAT / 30 Tây Ninh TMNI
+33|646.2|14 / TP. Hải Phòng HAP 31 Thái Nguyên TNG
+33|667.4|15 / TP. Huế HUE 32 Thanh Hóa THO
+33|691.6|16 / TP. Hồ Chí Minh HCM / 33 Tuyên Quang / TQU
+33|718.2|17 / Hưng Yên HYE 34 Vĩnh Long VLUO

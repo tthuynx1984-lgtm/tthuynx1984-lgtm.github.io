@@ -1,0 +1,1339 @@
+{
+ "ngay": "2026-12-16",
+ "ghichu": "Thư viện văn bản pháp luật dùng chung của Biên Tập BĐĐC. Thư mục \"Thư viện pháp luật\" trong kho GitHub của ứng dụng chỉ là nơi lưu để ứng dụng Cập nhật VB mới tải về; sau khi cập nhật, văn bản được lưu trên máy người dùng. Chỉ gồm văn bản pháp luật ngành nông nghiệp và môi trường và văn bản ngành khác có nội dung liên quan đến ngành; lưu theo loại văn bản, văn bản sửa đổi, bổ sung hoặc hướng dẫn chi tiết văn bản khác có ghi chú. Mỗi văn bản một tệp PDF đủ toàn văn, lấy nguyên bản từ Cổng Thông tin điện tử Chính phủ (vanban.chinhphu.vn, datafiles.chinhphu.vn); văn bản đăng thành nhiều phần được ghép nguyên trang thành một tệp, không sửa nội dung. Kiểm SHA-256. Mục VB sửa đổi, bổ sung tổng hợp từ chính văn bản sửa đổi và các văn bản hợp nhất. Chỉ hiện văn bản còn hiệu lực hoặc sắp có hiệu lực.",
+ "vb": [
+  {
+   "id": "luat-31-2024-qh15",
+   "loai": "luat",
+   "so": "31/2024/QH15",
+   "ten": "Luật Đất đai",
+   "cq": "Quốc hội",
+   "bh": "2024-01-18",
+   "hl": "2024-08-01",
+   "stt": 1,
+   "tt": "motphan",
+   "gc": "Có hiệu lực từ 01/8/2024 (Luật số 43/2024/QH15). Từ 01/7/2027 được thay thế bởi Luật Đất đai số 47/2026/QH16 (bản chính thức chưa đăng trên Cổng TTĐT Chính phủ). Toàn văn một tệp: ghép nguyên trang 3 phần do Cổng TTĐT Chính phủ đăng.",
+   "tep": "1. Luật/Luật Đất đai 31-2024-QH15.pdf",
+   "sha": "a2915296e9b250634405117440544942250370cd5ec4b07a205d1ea2668758b4",
+   "co": 3527247,
+   "trang": 255,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/31-2024-qh15_1.pdf ; https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/31-2024-qh15_2.pdf ; https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/31-2024-qh15_3.pdf",
+   "dau": "cb",
+   "kem": [
+    {
+     "ten": "Văn bản hợp nhất số 133/VBHN-VPQH ngày 03/9/2025",
+     "tep": "1. Luật/Luật Đất đai 31-2024-QH15 - Văn bản hợp nhất 133-VBHN-VPQH.pdf",
+     "sha": "0e0987da290483be644457f136d2647eed75e328d3de71ad4cd7d0075e36f298",
+     "co": 4299045,
+     "trang": 218,
+     "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/133-vbhn-vpqh.pdf",
+     "dau": "do"
+    }
+   ]
+  },
+  {
+   "id": "luat-43-2024-qh15",
+   "loai": "luat",
+   "so": "43/2024/QH15",
+   "ten": "Luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật Kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15",
+   "cq": "Quốc hội",
+   "bh": "2024-06-29",
+   "hl": "2024-08-01",
+   "stt": 3,
+   "lq": [
+    "Sửa đổi, bổ sung Luật Đất đai 31/2024/QH15 (tại Điều 1), Luật Nhà ở 27/2023/QH15, Luật Kinh doanh bất động sản 29/2023/QH15, Luật Các tổ chức tín dụng 32/2024/QH15"
+   ],
+   "tep": "1. Luật/Luật 43-2024-QH15 sửa đổi Luật Đất đai, Luật Nhà ở, Luật KDBĐS, Luật Các TCTD.pdf",
+   "sha": "859d1f08a3a9fd5555ffc4396226cb2c86a4c48c6f577331cdd476071d2e00f4",
+   "co": 323968,
+   "trang": 2,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/43-2024-qh15.pdf",
+   "dau": "cb"
+  },
+  {
+   "id": "luat-27-2018-qh14",
+   "loai": "luat",
+   "so": "27/2018/QH14",
+   "ten": "Luật Đo đạc và bản đồ",
+   "cq": "Quốc hội",
+   "bh": "2018-06-14",
+   "hl": "2019-01-01",
+   "stt": 2,
+   "tt": "motphan",
+   "gc": "Tệp là văn bản hợp nhất số 70/VBHN-VPQH ngày 24/3/2026 (đã gồm các sửa đổi, bổ sung đến ngày hợp nhất).",
+   "tep": "1. Luật/Luật Đo đạc và bản đồ 27-2018-QH14 - Văn bản hợp nhất 70-VBHN-VPQH.pdf",
+   "sha": "595744cb36a22fbf41576d5c9c245a6b16d0b3eb16364b9c3322b9793a5341f3",
+   "co": 18106453,
+   "trang": 38,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/70-vbhn-vpqh.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "luat-146-2025-qh15",
+   "loai": "luat",
+   "so": "146/2025/QH15",
+   "ten": "Luật sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường",
+   "cq": "Quốc hội",
+   "bh": "2025-12-11",
+   "hl": "2026-01-01",
+   "stt": 4,
+   "gc": "Điều 6 sửa đổi, bổ sung Luật Đo đạc và bản đồ; khoản 4 Điều 16 bãi bỏ điểm a khoản 4 Điều 182 Luật Đất đai.",
+   "lq": [
+    "Sửa đổi, bổ sung 15 luật lĩnh vực nông nghiệp và môi trường, trong đó Luật Đất đai 31/2024/QH15 (tại khoản 4 Điều 16), Luật Đo đạc và bản đồ 27/2018/QH14 (tại Điều 6)"
+   ],
+   "tep": "1. Luật/Luật 146-2025-QH15 sửa đổi 15 luật lĩnh vực nông nghiệp và môi trường.pdf",
+   "sha": "a6fa4d71e0eb01cf2843f8bcbf7f50f63dd97dc9fded585ca31bb51302915664",
+   "co": 3752913,
+   "trang": 79,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/146-qh15-2025.signed.pdf",
+   "dau": "den"
+  },
+  {
+   "id": "luat-47-2024-qh15",
+   "loai": "luat",
+   "so": "47/2024/QH15",
+   "ten": "Luật Quy hoạch đô thị và nông thôn",
+   "cq": "Quốc hội",
+   "bh": "2024-11-26",
+   "hl": "2025-07-01",
+   "lq": [
+    "Sửa đổi, bổ sung Luật Đất đai 31/2024/QH15 (tại khoản 2 Điều 57)"
+   ],
+   "tep": "1. Luật/Luật Quy hoạch đô thị và nông thôn 47-2024-QH15.pdf",
+   "sha": "15706e80c1dcb2429338f0bffdc248bb0abebd28e9df7c980efc8f55eaab91a1",
+   "co": 522863,
+   "trang": 50,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat47.pdf",
+   "dau": "cb"
+  },
+  {
+   "id": "luat-58-2024-qh15",
+   "loai": "luat",
+   "so": "58/2024/QH15",
+   "ten": "Luật Đầu tư công",
+   "cq": "Quốc hội",
+   "bh": "2024-11-29",
+   "hl": "2025-01-01",
+   "gc": "Toàn văn một tệp: ghép nguyên trang 2 phần do Cổng TTĐT Chính phủ đăng.",
+   "lq": [
+    "Sửa đổi, bổ sung Luật Đất đai 31/2024/QH15 (tại khoản 4 Điều 102)"
+   ],
+   "tep": "1. Luật/Luật Đầu tư công 58-2024-QH15.pdf",
+   "sha": "3e793e2290df3124555eafb9376a5e1b131a3b2c9e1de73a02d5ccc82a698dcb",
+   "co": 1141703,
+   "trang": 71,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat58.pdf ; https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat58_tiep.pdf",
+   "dau": "cb"
+  },
+  {
+   "id": "luat-71-2025-qh15",
+   "loai": "luat",
+   "so": "71/2025/QH15",
+   "ten": "Luật Công nghiệp công nghệ số",
+   "cq": "Quốc hội",
+   "bh": "2025-06-14",
+   "hl": "2026-01-01",
+   "lq": [
+    "Sửa đổi, bổ sung Luật Đất đai 31/2024/QH15 (tại điểm a khoản 5 Điều 49)"
+   ],
+   "tep": "1. Luật/Luật Công nghiệp công nghệ số 71-2025-QH15.pdf",
+   "sha": "b80b983f152d364e0e3299d20ef967cb646df5d75d02caff661d1dd88ae8df51",
+   "co": 1355976,
+   "trang": 28,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/71qh15.signed.pdf",
+   "dau": "den"
+  },
+  {
+   "id": "luat-84-2025-qh15",
+   "loai": "luat",
+   "so": "84/2025/QH15",
+   "ten": "Luật Thanh tra",
+   "cq": "Quốc hội",
+   "bh": "2025-06-25",
+   "hl": "2025-07-01",
+   "lq": [
+    "Sửa đổi, bổ sung Luật Đất đai 31/2024/QH15 (tại điểm r khoản 1 Điều 62)"
+   ],
+   "tep": "1. Luật/Luật Thanh tra 84-2025-QH15.pdf",
+   "sha": "c19cc97158671888b33d282ba751f1f993f072bac357211e21167d21b4826b3b",
+   "co": 1766321,
+   "trang": 37,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/84qh.signed.pdf",
+   "dau": "den"
+  },
+  {
+   "id": "luat-93-2025-qh15",
+   "loai": "luat",
+   "so": "93/2025/QH15",
+   "ten": "Luật Khoa học, công nghệ và đổi mới sáng tạo",
+   "cq": "Quốc hội",
+   "bh": "2025-06-27",
+   "hl": "2025-10-01",
+   "lq": [
+    "Sửa đổi, bổ sung Luật Đất đai 31/2024/QH15 (tại khoản 4 Điều 71)"
+   ],
+   "tep": "1. Luật/Luật Khoa học, công nghệ và đổi mới sáng tạo 93-2025-QH15.pdf",
+   "sha": "b5654f528610a5c5d5b4dd76dbe367da4503c57981a86dda5de5585273012196",
+   "co": 2712341,
+   "trang": 52,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/93qh.signed.pdf",
+   "dau": "den"
+  },
+  {
+   "id": "luat-95-2025-qh15",
+   "loai": "luat",
+   "so": "95/2025/QH15",
+   "ten": "Luật Đường sắt",
+   "cq": "Quốc hội",
+   "bh": "2025-06-27",
+   "hl": "2026-01-01",
+   "lq": [
+    "Sửa đổi, bổ sung Luật Đất đai 31/2024/QH15 (tại khoản 4 Điều 56)"
+   ],
+   "tep": "1. Luật/Luật Đường sắt 95-2025-QH15.pdf",
+   "sha": "86082c587d57fcfc6fdec8223a998b8f46d943bc4f77f332d01fa22478018788",
+   "co": 1619538,
+   "trang": 31,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/95qh.signed.pdf",
+   "dau": "den"
+  },
+  {
+   "id": "luat-116-2025-qh15",
+   "loai": "luat",
+   "so": "116/2025/QH15",
+   "ten": "Luật An ninh mạng",
+   "cq": "Quốc hội",
+   "bh": "2025-12-10",
+   "hl": "2026-07-01",
+   "lq": [
+    "Sửa đổi, bổ sung Luật Đất đai 31/2024/QH15 (tại khoản 9 Điều 43)"
+   ],
+   "tep": "1. Luật/Luật An ninh mạng 116-2025-QH15.pdf",
+   "sha": "eded93a3e2820913c6d0801a24977b4588d65c7da1838a952e43faed9af78b08",
+   "co": 17202411,
+   "trang": 37,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat116-2025.pdf",
+   "dau": "den"
+  },
+  {
+   "id": "luat-130-2025-qh15",
+   "loai": "luat",
+   "so": "130/2025/QH15",
+   "ten": "Luật Hàng không dân dụng Việt Nam",
+   "cq": "Quốc hội",
+   "bh": "2025-12-10",
+   "hl": "2026-07-01",
+   "lq": [
+    "Sửa đổi, bổ sung Luật Đất đai 31/2024/QH15 (tại khoản 2 Điều 104)"
+   ],
+   "tep": "1. Luật/Luật Hàng không dân dụng Việt Nam 130-2025-QH15.pdf",
+   "sha": "a5c35bacbec6afa4d537dec16ea780ba6fe2b1a95bf15227ff2bc19a9b9e206d",
+   "co": 26977334,
+   "trang": 55,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luatso130.2025.qh15.pdf",
+   "dau": "den"
+  },
+  {
+   "id": "luat-147-2025-qh15",
+   "loai": "luat",
+   "so": "147/2025/QH15",
+   "ten": "Luật sửa đổi, bổ sung một số điều của Luật Địa chất và khoáng sản",
+   "cq": "Quốc hội",
+   "bh": "2025-12-11",
+   "hl": "2026-01-01",
+   "lq": [
+    "Sửa đổi, bổ sung Luật Địa chất và khoáng sản; Luật Đất đai 31/2024/QH15 (tại Điều 2)"
+   ],
+   "tep": "1. Luật/Luật 147-2025-QH15 sửa đổi Luật Địa chất và khoáng sản.pdf",
+   "sha": "bc023ce7f6bc90793604127fbf102770d38868070c2ef29aed846c20c7c033bd",
+   "co": 895307,
+   "trang": 16,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat147.signed.pdf",
+   "dau": "den"
+  },
+  {
+   "id": "nq-29-2026-qh16",
+   "loai": "nghiquyet",
+   "so": "29/2026/QH16",
+   "ten": "Nghị quyết về cơ chế, chính sách đặc thù để xử lý vi phạm pháp luật về đất đai của tổ chức, cá nhân xảy ra trước khi Luật Đất đai năm 2024 có hiệu lực và tháo gỡ khó khăn, vướng mắc cho các dự án tồn đọng, kéo dài",
+   "cq": "Quốc hội",
+   "bh": "2026-04-24",
+   "hl": "2026-05-01",
+   "stt": 1,
+   "tep": "2. Nghị quyết/Nghị quyết 29-2026-QH16 xử lý vi phạm đất đai trước Luật Đất đai 2024.pdf",
+   "sha": "a52759faf8037d773e329523dade708d840bd93657a212ff887fd7f0ac3c4624",
+   "co": 7148423,
+   "trang": 15,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/d20_nq29_nqchechexulyvpdatdai.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "nq-62-2026-qh16",
+   "loai": "nghiquyet",
+   "so": "62/2026/QH16",
+   "ten": "Nghị quyết về việc điều chỉnh địa giới đơn vị hành chính giữa thành phố Hà Nội và tỉnh Phú Thọ",
+   "cq": "Quốc hội",
+   "bh": "2026-11-21",
+   "hl": "2027-01-01",
+   "tep": "2. Nghị quyết/Nghị quyết 62-2026-QH16 điều chỉnh địa giới Hà Nội và Phú Thọ.pdf",
+   "sha": "2be5b292f87a2cae1224dd80f1b9a1ce79edb20f7e9f9de97d4041fe20cfcd81",
+   "co": 1230394,
+   "trang": 2,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/nq62.signed.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "nq-202-2025-qh15",
+   "loai": "nghiquyet",
+   "so": "202/2025/QH15",
+   "ten": "Nghị quyết về việc sắp xếp đơn vị hành chính cấp tỉnh",
+   "cq": "Quốc hội",
+   "bh": "2025-06-12",
+   "hl": "2025-06-12",
+   "stt": 3,
+   "tep": "2. Nghị quyết/Nghị quyết 202-2025-QH15 sắp xếp đơn vị hành chính cấp tỉnh.pdf",
+   "sha": "36e524d2e73f475800cfa1561c2bd5453ae137cde772a2045e5929a3cc0ef93c",
+   "co": 328681,
+   "trang": 5,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+   "dau": "den"
+  },
+  {
+   "id": "nq-1676-2025-ubtvqh15",
+   "loai": "nghiquyet",
+   "so": "1676/NQ-UBTVQH15",
+   "ten": "Nghị quyết về việc sắp xếp các đơn vị hành chính cấp xã của tỉnh Phú Thọ năm 2025",
+   "cq": "Ủy ban Thường vụ Quốc hội",
+   "bh": "2025-06-16",
+   "hl": "2025-06-16",
+   "stt": 2,
+   "tep": "2. Nghị quyết/Nghị quyết 1676-NQ-UBTVQH15 sắp xếp xã tỉnh Phú Thọ 2025.pdf",
+   "sha": "dd3c7c3e6c3df16eeda0c26eb58062e1ab2ea12ccc1ca09ec3f9f491e75d2292",
+   "co": 617147,
+   "trang": 12,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/1676-nq.signed.pdf",
+   "dau": "den"
+  },
+  {
+   "id": "nd-101-2024",
+   "loai": "nghidinh",
+   "so": "101/2024/NĐ-CP",
+   "ten": "Nghị định quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất và Hệ thống thông tin đất đai",
+   "cq": "Chính phủ",
+   "bh": "2024-07-29",
+   "hl": "2024-08-01",
+   "stt": 1,
+   "tt": "motphan",
+   "lq": [
+    "Hướng dẫn chi tiết Luật Đất đai 31/2024/QH15 (điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận; Hệ thống thông tin đất đai)"
+   ],
+   "tep": "3. Nghị định/Nghị định 101-2024-NĐ-CP đăng ký, cấp Giấy chứng nhận, hệ thống thông tin đất đai.pdf",
+   "sha": "dc5764aa9ce1332e044be3b41b74eeb4f5b831af72deb740e8f9975dad96592e",
+   "co": 5546344,
+   "trang": 137,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/7/101-nd.signed.pdf",
+   "dau": "den",
+   "kem": [
+    {
+     "ten": "Văn bản hợp nhất số 83/VBHN-BNNMT ngày 09/12/2025 (chưa gồm sửa đổi của Nghị định 49/2026/NĐ-CP)",
+     "tep": "3. Nghị định/Nghị định 101-2024-NĐ-CP - Văn bản hợp nhất 83-VBHN-BNNMT.pdf",
+     "sha": "74cca3168f787db90067bf509f29f11992e3660861ddcdbcdd449d75db3099a0",
+     "co": 1678174,
+     "trang": 62,
+     "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/83-vbhn-bnnmt.pdf",
+     "dau": "do"
+    }
+   ]
+  },
+  {
+   "id": "nd-102-2024",
+   "loai": "nghidinh",
+   "so": "102/2024/NĐ-CP",
+   "ten": "Nghị định quy định chi tiết thi hành một số điều của Luật Đất đai",
+   "cq": "Chính phủ",
+   "bh": "2024-07-30",
+   "hl": "2024-08-01",
+   "stt": 2,
+   "tt": "motphan",
+   "gc": "Toàn văn một tệp: ghép nguyên trang 2 phần do Cổng TTĐT Chính phủ đăng.",
+   "lq": [
+    "Hướng dẫn chi tiết Luật Đất đai 31/2024/QH15 (một số điều)"
+   ],
+   "tep": "3. Nghị định/Nghị định 102-2024-NĐ-CP quy định chi tiết Luật Đất đai.pdf",
+   "sha": "77a290f4e31bc01bd24bb184cbc747a365d39cfdf519852ab80cfd3ec95652ff",
+   "co": 8248685,
+   "trang": 187,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/10/102-cp.signed.pdf ; https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/10/pl.pdf",
+   "dau": "den",
+   "kem": [
+    {
+     "ten": "Văn bản hợp nhất số 46/VBHN-BNNMT ngày 03/4/2026",
+     "tep": "3. Nghị định/Nghị định 102-2024-NĐ-CP - Văn bản hợp nhất 46-VBHN-BNNMT.pdf",
+     "sha": "933a2de2cdfbd45c8c3fd27a17923930012e8b2167d9ef74820a68279d1aaf28",
+     "co": 2939917,
+     "trang": 148,
+     "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/46-vbhn-bnnmt.pdf",
+     "dau": "do"
+    }
+   ]
+  },
+  {
+   "id": "nd-151-2025",
+   "loai": "nghidinh",
+   "so": "151/2025/NĐ-CP",
+   "ten": "Nghị định quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp, phân quyền, phân cấp trong lĩnh vực đất đai",
+   "cq": "Chính phủ",
+   "bh": "2025-06-12",
+   "hl": "2025-07-01",
+   "stt": 3,
+   "het": "2027-03-01",
+   "tt": "motphan",
+   "gc": "Thực hiện đến trước ngày 01/3/2027 (khoản 2 Điều 21).",
+   "lq": [
+    "Sửa đổi, bổ sung Nghị định 101/2024/NĐ-CP (tại điểm b khoản 4 Điều 21), Nghị định 102/2024/NĐ-CP (tại điểm c khoản 4 Điều 21)"
+   ],
+   "tep": "3. Nghị định/Nghị định 151-2025-NĐ-CP phân định thẩm quyền chính quyền 2 cấp lĩnh vực đất đai.pdf",
+   "sha": "fc534e89997b61b6c8c1538824063c1b2e42c1d2b1da1acdde5aa62eaf1fec52",
+   "co": 8434610,
+   "trang": 214,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/151-ndcp.signed.pdf",
+   "dau": "den",
+   "kem": [
+    {
+     "ten": "Văn bản hợp nhất số 41/VBHN-BNNMT ngày 02/4/2026",
+     "tep": "3. Nghị định/Nghị định 151-2025-NĐ-CP - Văn bản hợp nhất 41-VBHN-BNNMT.pdf",
+     "sha": "6558ed3e3ff12bbd30a1abac5ccfca89a53e6318ba64704cc9eb901783864066",
+     "co": 2479618,
+     "trang": 81,
+     "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/41-vbhn-bnnmt.pdf",
+     "dau": "do"
+    }
+   ]
+  },
+  {
+   "id": "nd-226-2025",
+   "loai": "nghidinh",
+   "so": "226/2025/NĐ-CP",
+   "ten": "Nghị định sửa đổi, bổ sung một số điều của các nghị định quy định chi tiết thi hành Luật Đất đai",
+   "cq": "Chính phủ",
+   "bh": "2025-08-15",
+   "hl": "2025-08-15",
+   "stt": 6,
+   "tt": "motphan",
+   "lq": [
+    "Sửa đổi, bổ sung các nghị định quy định chi tiết thi hành Luật Đất đai, trong đó Nghị định 101/2024/NĐ-CP, Nghị định 102/2024/NĐ-CP, Nghị định 151/2025/NĐ-CP"
+   ],
+   "tep": "3. Nghị định/Nghị định 226-2025-NĐ-CP sửa đổi các nghị định hướng dẫn Luật Đất đai.pdf",
+   "sha": "95b338841599826589af709811e8987ddd8e8daab0f7edf20b4893e01ed16bd4",
+   "co": 1831402,
+   "trang": 41,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/226nd.signed.pdf",
+   "dau": "den"
+  },
+  {
+   "id": "nd-49-2026",
+   "loai": "nghidinh",
+   "so": "49/2026/NĐ-CP",
+   "ten": "Nghị định quy định chi tiết và hướng dẫn một số điều của Nghị quyết số 254/2025/QH15 của Quốc hội quy định một số cơ chế, chính sách tháo gỡ khó khăn, vướng mắc trong tổ chức thi hành Luật Đất đai",
+   "cq": "Chính phủ",
+   "bh": "2026-01-31",
+   "hl": "2026-01-31",
+   "stt": 4,
+   "gc": "Chương IV thực hiện đến trước ngày 01/3/2027 (khoản 2 Điều 16).",
+   "lq": [
+    "Sửa đổi, bổ sung Nghị định 101/2024/NĐ-CP, Nghị định 102/2024/NĐ-CP, Nghị định 151/2025/NĐ-CP, Nghị định 226/2025/NĐ-CP",
+    "Hướng dẫn chi tiết Nghị quyết 254/2025/QH15 (một số điều)"
+   ],
+   "tep": "3. Nghị định/Nghị định 49-2026-NĐ-CP hướng dẫn Nghị quyết 254-2025-QH15.pdf",
+   "sha": "5cc593a9a9861a83784d4b88bec1528b61f6244f2fd2db06c706b3131bf1b332",
+   "co": 1670193,
+   "trang": 37,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/49-2026ndcp.signed.pdf",
+   "dau": "den"
+  },
+  {
+   "id": "nd-50-2026",
+   "loai": "nghidinh",
+   "so": "50/2026/NĐ-CP",
+   "ten": "Nghị định quy định chi tiết một số điều của Nghị quyết số 254/2025/QH15 của Quốc hội quy định một số cơ chế, chính sách tháo gỡ khó khăn, vướng mắc trong tổ chức thi hành Luật Đất đai về tiền sử dụng đất, tiền thuê đất",
+   "cq": "Chính phủ",
+   "bh": "2026-01-31",
+   "hl": "2026-01-31",
+   "stt": 5,
+   "lq": [
+    "Hướng dẫn chi tiết Nghị quyết 254/2025/QH15 (một số điều)"
+   ],
+   "tep": "3. Nghị định/Nghị định 50-2026-NĐ-CP tiền sử dụng đất, tiền thuê đất theo Nghị quyết 254-2025-QH15.pdf",
+   "sha": "7c602d77590866f50a506f1338cc59c96ed7a15846b00d0b7dd96b191c5931a0",
+   "co": 1518795,
+   "trang": 30,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/50-ndcp.signed.pdf",
+   "dau": "den"
+  },
+  {
+   "id": "nd-123-2024",
+   "loai": "nghidinh",
+   "so": "123/2024/NĐ-CP",
+   "ten": "Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực đất đai",
+   "cq": "Chính phủ",
+   "bh": "2024-10-04",
+   "hl": "2024-10-04",
+   "stt": 7,
+   "tt": "motphan",
+   "tep": "3. Nghị định/Nghị định 123-2024-NĐ-CP xử phạt vi phạm hành chính lĩnh vực đất đai.pdf",
+   "sha": "9ea21ac96c37fa31c1f0be3dd7b893f82adf8e63236c87e432c2c1f6e18e48d0",
+   "co": 1538611,
+   "trang": 38,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/123-cp.signed.pdf",
+   "dau": "den",
+   "kem": [
+    {
+     "ten": "Văn bản hợp nhất số 73/2026/VBHN-NĐ-BNNMT ngày 27/7/2026",
+     "tep": "3. Nghị định/Nghị định 123-2024-NĐ-CP - Văn bản hợp nhất 73-2026-VBHN-NĐ-BNNMT.pdf",
+     "sha": "be94a1ee7945bd0fd2b2bf9ea345763e99c27c25088c7412d45177c815fff183",
+     "co": 1531575,
+     "trang": 36,
+     "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/73-vbhn-bnnmt.signed.pdf",
+     "dau": "do"
+    }
+   ]
+  },
+  {
+   "id": "nd-281-2026",
+   "loai": "nghidinh",
+   "so": "281/2026/NĐ-CP",
+   "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 123/2024/NĐ-CP quy định về xử phạt vi phạm hành chính trong lĩnh vực đất đai",
+   "cq": "Chính phủ",
+   "bh": "2026-07-13",
+   "hl": "2026-08-31",
+   "stt": 8,
+   "lq": [
+    "Sửa đổi, bổ sung Nghị định 123/2024/NĐ-CP (tại Điều 1 đến Điều 9)"
+   ],
+   "tep": "3. Nghị định/Nghị định 281-2026-NĐ-CP sửa đổi Nghị định 123-2024-NĐ-CP.pdf",
+   "sha": "4c38d8d94d2d9781d53216c8697bc2c35f09af021f8df38ae1f48e63f5cfc5a5",
+   "co": 327456,
+   "trang": 7,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/281-ndcp.signed.pdf",
+   "dau": "den"
+  },
+  {
+   "id": "nd-27-2019",
+   "loai": "nghidinh",
+   "so": "27/2019/NĐ-CP",
+   "ten": "Nghị định quy định chi tiết một số điều của Luật Đo đạc và bản đồ",
+   "cq": "Chính phủ",
+   "bh": "2019-03-13",
+   "hl": "2019-05-01",
+   "stt": 9,
+   "tt": "motphan",
+   "lq": [
+    "Hướng dẫn chi tiết Luật Đo đạc và bản đồ 27/2018/QH14 (một số điều)"
+   ],
+   "tep": "3. Nghị định/Nghị định 27-2019-NĐ-CP quy định chi tiết Luật Đo đạc và bản đồ.pdf",
+   "sha": "526f4cb00cdc043e616896c62636ecd7f3df5d5cf6fa7927193e9dcf45d647ae",
+   "co": 3786736,
+   "trang": 74,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/03/27.signed.pdf",
+   "dau": "den",
+   "kem": [
+    {
+     "ten": "Văn bản hợp nhất số 22/VBHN-BNNMT ngày 23/02/2026 (đã gồm sửa đổi của các Nghị định 136/2021, 22/2023 và 39/2026)",
+     "tep": "3. Nghị định/Nghị định 27-2019-NĐ-CP - Văn bản hợp nhất 22-VBHN-BNNMT.pdf",
+     "sha": "c195fb0839b29c0d24e4ba2b254b81a2fb7ccf36dc93927d9a7f5a34222f178c",
+     "co": 2057926,
+     "trang": 103,
+     "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/22-vbhn-bnnmt.pdf",
+     "dau": "do"
+    }
+   ]
+  },
+  {
+   "id": "nd-39-2026",
+   "loai": "nghidinh",
+   "so": "39/2026/NĐ-CP",
+   "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 27/2019/NĐ-CP quy định chi tiết một số điều của Luật Đo đạc và bản đồ",
+   "cq": "Chính phủ",
+   "bh": "2026-01-25",
+   "hl": "2026-01-25",
+   "stt": 10,
+   "lq": [
+    "Sửa đổi, bổ sung Nghị định 27/2019/NĐ-CP (tại Điều 1 và Điều 2)"
+   ],
+   "tep": "3. Nghị định/Nghị định 39-2026-NĐ-CP sửa đổi Nghị định 27-2019-NĐ-CP.pdf",
+   "sha": "c6ff5f3fb5d657b0ecc5d488ed512932c85cd3808c68d4754cf8a38a0cb29f0b",
+   "co": 1104349,
+   "trang": 33,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/39-ndcp.signed.pdf",
+   "dau": "den"
+  },
+  {
+   "id": "tt-26-2024",
+   "loai": "thongtu",
+   "so": "26/2024/TT-BTNMT",
+   "ten": "Thông tư quy định kỹ thuật về đo đạc lập bản đồ địa chính",
+   "cq": "Bộ Tài nguyên và Môi trường",
+   "bh": "2024-11-26",
+   "hl": "2025-01-15",
+   "stt": 1,
+   "tt": "motphan",
+   "lq": [
+    "Hướng dẫn chi tiết Nghị định 101/2024/NĐ-CP (điểm b khoản 1 Điều 9); Nghị định 102/2024/NĐ-CP (khoản 5 Điều 68)"
+   ],
+   "tep": "4. Thông tư/Thông tư 26-2024-TT-BTNMT kỹ thuật đo đạc lập bản đồ địa chính.pdf",
+   "sha": "30a195b4ab16f8d47c5470b148fc880995428810d93945892426c1e5aa4b6671",
+   "co": 3103148,
+   "trang": 106,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/26-btnmt.pdf",
+   "dau": "do",
+   "kem": [
+    {
+     "ten": "Văn bản hợp nhất số 34/VBHN-BNNMT ngày 08/8/2025",
+     "tep": "4. Thông tư/Thông tư 26-2024-TT-BTNMT - Văn bản hợp nhất 34-VBHN-BNNMT.pdf",
+     "sha": "f5359fc7464c668f2b955e44fed7956b10df8d0b737194172bdfe86b7c9eae85",
+     "co": 5725304,
+     "trang": 111,
+     "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/34-vbhn-bnnmt.pdf",
+     "dau": "do"
+    }
+   ]
+  },
+  {
+   "id": "tt-10-2024",
+   "loai": "thongtu",
+   "so": "10/2024/TT-BTNMT",
+   "ten": "Thông tư quy định về hồ sơ địa chính, Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất",
+   "cq": "Bộ Tài nguyên và Môi trường",
+   "bh": "2024-07-31",
+   "hl": "2024-08-01",
+   "stt": 2,
+   "tt": "motphan",
+   "lq": [
+    "Hướng dẫn chi tiết Luật Đất đai 31/2024/QH15 (khoản 5 Điều 130, khoản 2 Điều 134)"
+   ],
+   "tep": "4. Thông tư/Thông tư 10-2024-TT-BTNMT hồ sơ địa chính, Giấy chứng nhận.pdf",
+   "sha": "9f3bded266326e9e8d27cf8b4ae66f7a5f454e2b03de771fe8dbd0b67b213b05",
+   "co": 36603396,
+   "trang": 85,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/8/10-btnmt.pdf",
+   "dau": "do",
+   "kem": [
+    {
+     "ten": "Văn bản hợp nhất số 32/VBHN-BNNMT ngày 07/8/2025",
+     "tep": "4. Thông tư/Thông tư 10-2024-TT-BTNMT - Văn bản hợp nhất 32-VBHN-BNNMT.pdf",
+     "sha": "f69d414603bda51d12a55ac37a043e51af86c3ed77bab2db6526c778251c0a9b",
+     "co": 3919935,
+     "trang": 92,
+     "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/32-vbhn-bnnmt.pdf",
+     "dau": "do"
+    }
+   ]
+  },
+  {
+   "id": "tt-09-2024",
+   "loai": "thongtu",
+   "so": "09/2024/TT-BTNMT",
+   "ten": "Thông tư quy định về nội dung, cấu trúc, kiểu thông tin cơ sở dữ liệu quốc gia về đất đai và yêu cầu kỹ thuật đối với phần mềm ứng dụng của Hệ thống thông tin quốc gia về đất đai",
+   "cq": "Bộ Tài nguyên và Môi trường",
+   "bh": "2024-07-31",
+   "hl": "2024-08-01",
+   "stt": 5,
+   "tt": "motphan",
+   "lq": [
+    "Hướng dẫn chi tiết Luật Đất đai 31/2024/QH15 (khoản 3 Điều 164, khoản 3 Điều 165)"
+   ],
+   "tep": "4. Thông tư/Thông tư 09-2024-TT-BTNMT cơ sở dữ liệu quốc gia về đất đai.pdf",
+   "sha": "bc400e304d8ae4af93b01864d9b4146515791f7d0a0b825016e3736c5b058141",
+   "co": 8668150,
+   "trang": 337,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/8/09-btnmt.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "tt-25-2024",
+   "loai": "thongtu",
+   "so": "25/2024/TT-BTNMT",
+   "ten": "Thông tư quy định về quy trình xây dựng cơ sở dữ liệu quốc gia về đất đai",
+   "cq": "Bộ Tài nguyên và Môi trường",
+   "bh": "2024-11-26",
+   "hl": "2025-01-10",
+   "stt": 6,
+   "tt": "motphan",
+   "tep": "4. Thông tư/Thông tư 25-2024-TT-BTNMT quy trình xây dựng cơ sở dữ liệu quốc gia về đất đai.pdf",
+   "sha": "ea3d44eb5a99f2359ce621a5652745e2cf8d6801d2752e8cbfecaad998069c48",
+   "co": 1607221,
+   "trang": 60,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/25-btnmt.pdf",
+   "dau": "do",
+   "kem": [
+    {
+     "ten": "Văn bản hợp nhất số 38/VBHN-BNNMT ngày 11/8/2025",
+     "tep": "4. Thông tư/Thông tư 25-2024-TT-BTNMT - Văn bản hợp nhất 38-VBHN-BNNMT.pdf",
+     "sha": "0f5d3367884ef710da0646ccd132fa21b70a91ab527dcf752f26ba721d89ae84",
+     "co": 2037598,
+     "trang": 65,
+     "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/38-vbhn-bnnmt.pdf",
+     "dau": "do"
+    }
+   ]
+  },
+  {
+   "id": "tt-08-2024",
+   "loai": "thongtu",
+   "so": "08/2024/TT-BTNMT",
+   "ten": "Thông tư quy định về thống kê, kiểm kê đất đai và lập bản đồ hiện trạng sử dụng đất",
+   "cq": "Bộ Tài nguyên và Môi trường",
+   "bh": "2024-07-31",
+   "hl": "2024-08-01",
+   "stt": 7,
+   "tt": "motphan",
+   "gc": "Tệp là văn bản hợp nhất số 37/VBHN-BNNMT ngày 11/8/2025.",
+   "lq": [
+    "Hướng dẫn chi tiết Luật Đất đai 31/2024/QH15 (khoản 8 Điều 59)"
+   ],
+   "tep": "4. Thông tư/Thông tư 08-2024-TT-BTNMT thống kê, kiểm kê đất đai - Văn bản hợp nhất 37-VBHN-BNNMT.pdf",
+   "sha": "97465b9458faa929539792e2fb4a47220536b1b81d9359057664d6b041c89da9",
+   "co": 9872082,
+   "trang": 80,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/37-vbhn-bnnmt.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "tt-23-2025",
+   "loai": "thongtu",
+   "so": "23/2025/TT-BNNMT",
+   "ten": "Thông tư quy định phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực đất đai",
+   "cq": "Bộ Nông nghiệp và Môi trường",
+   "bh": "2025-06-20",
+   "hl": "2025-07-01",
+   "stt": 4,
+   "gc": "Toàn văn một tệp: ghép nguyên trang 2 phần do Cổng TTĐT Chính phủ đăng.",
+   "lq": [
+    "Sửa đổi, bổ sung Thông tư 26/2024/TT-BTNMT, Thông tư 10/2024/TT-BTNMT, Thông tư 08/2024/TT-BTNMT, Thông tư 09/2024/TT-BTNMT, Thông tư 25/2024/TT-BTNMT, Thông tư 11/2024/TT-BTNMT, Thông tư 12/2024/TT-BTNMT, Thông tư 29/2024/TT-BTNMT"
+   ],
+   "tep": "4. Thông tư/Thông tư 23-2025-TT-BNNMT phân cấp, phân định thẩm quyền lĩnh vực đất đai.pdf",
+   "sha": "e3d1a444f0a2cfa3ba550c1ac2b58c38064b74aa14f26d142d0521bf28d8edbf",
+   "co": 4590711,
+   "trang": 72,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/23-bnnmt.pdf ; https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/23-bnnmt-kem.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "tt-24-2025",
+   "loai": "thongtu",
+   "so": "24/2025/TT-BNNMT",
+   "ten": "Thông tư sửa đổi, bổ sung một số điều của các Thông tư trong lĩnh vực đo đạc, bản đồ và thông tin địa lý",
+   "cq": "Bộ Nông nghiệp và Môi trường",
+   "bh": "2025-06-20",
+   "hl": "2025-07-01",
+   "stt": 8,
+   "lq": [
+    "Sửa đổi, bổ sung các thông tư lĩnh vực đo đạc, bản đồ, trong đó Thông tư 24/2018/TT-BTNMT (tại Điều 14)"
+   ],
+   "tep": "4. Thông tư/Thông tư 24-2025-TT-BNNMT sửa đổi các thông tư đo đạc, bản đồ.pdf",
+   "sha": "0f8fd8a192772e74f5728c4ad1e1ce9df0014124e544f2ccf3e1c416eb581af9",
+   "co": 2013863,
+   "trang": 12,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/24-bnnmt.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "tt-19-2026",
+   "loai": "thongtu",
+   "so": "19/2026/TT-BNNMT",
+   "ten": "Thông tư quy định kỹ thuật thực hiện lồng ghép nội dung đo đạc lập bản đồ địa chính, đăng ký đất đai, lập hồ sơ địa chính và xây dựng cơ sở dữ liệu quốc gia về đất đai",
+   "cq": "Bộ Nông nghiệp và Môi trường",
+   "bh": "2026-03-30",
+   "hl": "2026-03-30",
+   "stt": 3,
+   "tep": "4. Thông tư/Thông tư 19-2026-TT-BNNMT lồng ghép đo đạc lập bản đồ địa chính, đăng ký, hồ sơ địa chính.pdf",
+   "sha": "020e0a22f0420b80d91af4ef7f7cb2fe061cd92f26e3686cc8dc27687c420805",
+   "co": 6736292,
+   "trang": 15,
+   "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/19-bnnmt.pdf",
+   "dau": "do"
+  }
+ ],
+ "sd": [
+  {
+   "id": "sd-l43-l31",
+   "moiId": "luat-43-2024-qh15",
+   "moi": "Luật 43/2024/QH15",
+   "cuId": "luat-31-2024-qh15",
+   "cu": "Luật Đất đai 31/2024/QH15",
+   "dieu": "Điều 1",
+   "hl": "2024-08-01",
+   "nd": [
+    "Khoản 1: sửa đổi, bổ sung khoản 2 Điều 251",
+    "Khoản 2: sửa đổi, bổ sung khoản 1 Điều 252 (Luật Đất đai có hiệu lực từ 01/8/2024)",
+    "Khoản 3: sửa đổi, bổ sung khoản 10 Điều 255",
+    "Khoản 4: sửa đổi, bổ sung khổ đầu khoản 4 Điều 260"
+   ]
+  },
+  {
+   "id": "sd-l58-l31",
+   "moiId": "luat-58-2024-qh15",
+   "moi": "Luật Đầu tư công 58/2024/QH15",
+   "cuId": "luat-31-2024-qh15",
+   "cu": "Luật Đất đai 31/2024/QH15",
+   "dieu": "khoản 4 Điều 102",
+   "hl": "2025-01-01",
+   "nd": [
+    "Sửa đổi, bổ sung điểm a khoản 4 Điều 67"
+   ]
+  },
+  {
+   "id": "sd-l47-l31",
+   "moiId": "luat-47-2024-qh15",
+   "moi": "Luật Quy hoạch đô thị và nông thôn 47/2024/QH15",
+   "cuId": "luat-31-2024-qh15",
+   "cu": "Luật Đất đai 31/2024/QH15",
+   "dieu": "khoản 2 Điều 57",
+   "hl": "2025-07-01",
+   "nd": [
+    "Điểm a: thay cụm từ “pháp luật về quy hoạch đô thị” bằng “pháp luật về quy hoạch đô thị và nông thôn” tại khoản 5 Điều 65, khoản 4 Điều 66, khoản 5 Điều 116, khoản 2 Điều 216",
+    "Điểm b: thay cụm từ tại điểm a khoản 2 và khoản 5 Điều 66",
+    "Điểm c: thay cụm từ tại điểm c khoản 3 Điều 122",
+    "Điểm d: thay cụm từ “quy hoạch chi tiết xây dựng” tại điểm c khoản 5 Điều 158, điểm i khoản 1 Điều 159",
+    "Điểm đ: thay cụm từ tại điểm c khoản 2 Điều 190",
+    "Điểm e: thay cụm từ tại điểm b khoản 4 Điều 216",
+    "Điểm g: thay cụm từ tại điểm a khoản 3 và điểm a khoản 7 Điều 219",
+    "Điểm h: thay cụm từ “quy hoạch xây dựng” tại điểm a khoản 1 Điều 67"
+   ]
+  },
+  {
+   "id": "sd-l84-l31",
+   "moiId": "luat-84-2025-qh15",
+   "moi": "Luật Thanh tra 84/2025/QH15",
+   "cuId": "luat-31-2024-qh15",
+   "cu": "Luật Đất đai 31/2024/QH15",
+   "dieu": "điểm r khoản 1 Điều 62",
+   "hl": "2025-07-01",
+   "nd": [
+    "Bỏ cụm từ “thanh tra,” tại Điều 190 và Điều 234"
+   ]
+  },
+  {
+   "id": "sd-l93-l31",
+   "moiId": "luat-93-2025-qh15",
+   "moi": "Luật Khoa học, công nghệ và đổi mới sáng tạo 93/2025/QH15",
+   "cuId": "luat-31-2024-qh15",
+   "cu": "Luật Đất đai 31/2024/QH15",
+   "dieu": "khoản 4 Điều 71",
+   "hl": "2025-10-01",
+   "nd": [
+    "Bổ sung điểm l khoản 1 Điều 157"
+   ]
+  },
+  {
+   "id": "sd-l71-l31",
+   "moiId": "luat-71-2025-qh15",
+   "moi": "Luật Công nghiệp công nghệ số 71/2025/QH15",
+   "cuId": "luat-31-2024-qh15",
+   "cu": "Luật Đất đai 31/2024/QH15",
+   "dieu": "điểm a khoản 5 Điều 49",
+   "hl": "2026-01-01",
+   "nd": [
+    "Thay cụm từ “khu công nghệ thông tin tập trung” bằng “khu công nghệ số tập trung” tại khoản 22 Điều 79 và khoản 1 Điều 202"
+   ]
+  },
+  {
+   "id": "sd-l95-l31",
+   "moiId": "luat-95-2025-qh15",
+   "moi": "Luật Đường sắt 95/2025/QH15",
+   "cuId": "luat-31-2024-qh15",
+   "cu": "Luật Đất đai 31/2024/QH15",
+   "dieu": "khoản 4 Điều 56",
+   "hl": "2026-01-01",
+   "nd": [
+    "Điểm a: sửa đổi, bổ sung điểm a khoản 1 Điều 209",
+    "Điểm b: bổ sung khoản 5 vào sau khoản 4 Điều 209"
+   ]
+  },
+  {
+   "id": "sd-l146-l31",
+   "moiId": "luat-146-2025-qh15",
+   "moi": "Luật 146/2025/QH15",
+   "cuId": "luat-31-2024-qh15",
+   "cu": "Luật Đất đai 31/2024/QH15",
+   "dieu": "khoản 4 Điều 16",
+   "hl": "2026-01-01",
+   "nd": [
+    "Bãi bỏ điểm a khoản 4 Điều 182"
+   ]
+  },
+  {
+   "id": "sd-l147-l31",
+   "moiId": "luat-147-2025-qh15",
+   "moi": "Luật 147/2025/QH15",
+   "cuId": "luat-31-2024-qh15",
+   "cu": "Luật Đất đai 31/2024/QH15",
+   "dieu": "Điều 2",
+   "hl": "2026-01-01",
+   "nd": [
+    "Khoản 1: bổ sung khoản 4 vào sau khoản 3 Điều 205",
+    "Khoản 2: sửa đổi, bổ sung điểm g khoản 1 Điều 218"
+   ]
+  },
+  {
+   "id": "sd-l116-l31",
+   "moiId": "luat-116-2025-qh15",
+   "moi": "Luật An ninh mạng 116/2025/QH15",
+   "cuId": "luat-31-2024-qh15",
+   "cu": "Luật Đất đai 31/2024/QH15",
+   "dieu": "khoản 9 Điều 43",
+   "hl": "2026-07-01",
+   "nd": [
+    "Thay cụm từ “an toàn thông tin mạng” bằng “an ninh mạng” tại khoản 1 Điều 162"
+   ]
+  },
+  {
+   "id": "sd-l130-l31",
+   "moiId": "luat-130-2025-qh15",
+   "moi": "Luật Hàng không dân dụng Việt Nam 130/2025/QH15",
+   "cuId": "luat-31-2024-qh15",
+   "cu": "Luật Đất đai 31/2024/QH15",
+   "dieu": "khoản 2 Điều 104",
+   "hl": "2026-07-01",
+   "nd": [
+    "Điểm a: sửa đổi, bổ sung điểm e khoản 1 Điều 34",
+    "Điểm b: sửa đổi, bổ sung điểm đ khoản 1 Điều 157",
+    "Điểm c: bổ sung điểm c khoản 1 Điều 201",
+    "Điểm d: sửa đổi, bổ sung điểm h khoản 3 Điều 201",
+    "Điểm đ: sửa đổi, bổ sung Điều 208 (đất sử dụng cho cảng hàng không)",
+    "Điểm e: sửa đổi, bổ sung khoản 9 Điều 260"
+   ]
+  },
+  {
+   "id": "sd-l146-l27",
+   "moiId": "luat-146-2025-qh15",
+   "moi": "Luật 146/2025/QH15",
+   "cuId": "luat-27-2018-qh14",
+   "cu": "Luật Đo đạc và bản đồ 27/2018/QH14",
+   "dieu": "Điều 6",
+   "hl": "2026-01-01",
+   "nd": [
+    "Khoản 1: sửa đổi, bổ sung khoản 1 Điều 25",
+    "Khoản 2: sửa đổi, bổ sung các khoản 3, 4 và 5 Điều 36",
+    "Khoản 3: sửa đổi, bổ sung điểm h khoản 2 Điều 57",
+    "Khoản 4: Điều 58 – sửa đổi, bổ sung điểm a khoản 1; bổ sung điểm a1 vào sau điểm a khoản 1; sửa đổi, bổ sung khoản 3",
+    "Khoản 5: bãi bỏ khoản 2 Điều 58, khoản 1 Điều 59; bỏ cụm từ tại khoản 4 Điều 11, điểm d khoản 2 Điều 16, điểm b khoản 4 Điều 19 và tên Điều 59",
+    "Khoản 6: thay một số cụm từ (Bộ Nông nghiệp và Môi trường, Bộ Xây dựng, cấp xã…) tại các điều, khoản liên quan"
+   ]
+  },
+  {
+   "id": "sd-nd226-nd101",
+   "moiId": "nd-226-2025",
+   "moi": "Nghị định 226/2025/NĐ-CP",
+   "cuId": "nd-101-2024",
+   "cu": "Nghị định 101/2024/NĐ-CP",
+   "dieu": "Điều 3",
+   "hl": "2025-08-15",
+   "nd": [
+    "Khoản 1: sửa đổi, bổ sung khoản 7 Điều 9",
+    "Khoản 2: sửa đổi, bổ sung Điều 17",
+    "Khoản 3: sửa đổi, bổ sung điểm a và điểm c khoản 11 Điều 18; bổ sung khoản 12 Điều 18",
+    "Khoản 4: bổ sung khoản 5 vào Điều 26"
+   ]
+  },
+  {
+   "id": "sd-nd226-nd101-cum",
+   "moiId": "nd-226-2025",
+   "moi": "Nghị định 226/2025/NĐ-CP",
+   "cuId": "nd-101-2024",
+   "cu": "Nghị định 101/2024/NĐ-CP",
+   "dieu": "khoản 3 Điều 7",
+   "hl": "2025-08-15",
+   "nd": [
+    "Điểm a: thay thế một số cụm từ",
+    "Điểm b: bổ sung một số cụm từ",
+    "Điểm c: bãi bỏ Điều 7; bãi bỏ một số từ, cụm từ (như cụm từ tại điểm b khoản 1 Điều 8)"
+   ]
+  },
+  {
+   "id": "sd-nd49-nd101",
+   "moiId": "nd-49-2026",
+   "moi": "Nghị định 49/2026/NĐ-CP",
+   "cuId": "nd-101-2024",
+   "cu": "Nghị định 101/2024/NĐ-CP",
+   "dieu": "Điều 12",
+   "hl": "2026-01-31",
+   "nd": [
+    "Khoản 1: sửa đổi, bổ sung điểm a khoản 3 Điều 4",
+    "Khoản 2: Điều 5 – sửa đổi, bổ sung khoản 1 và khoản 3",
+    "Khoản 3: Điều 6 – sửa đổi, bổ sung điểm đ khoản 2; bổ sung khoản 4 vào sau khoản 3",
+    "Khoản 4: Điều 9 – sửa đổi, bổ sung điểm c khoản 4 và khoản 7; bổ sung khoản 4a vào sau khoản 4; bổ sung khoản 10a, 10b vào sau khoản 10",
+    "Khoản 5: Điều 18 – sửa đổi, bổ sung khoản 7; bổ sung khoản 13 và khoản 14 vào sau khoản 12",
+    "Khoản 6: bổ sung khoản 4 vào sau khoản 3 Điều 24",
+    "Khoản 7: sửa đổi, bổ sung điểm a và điểm b khoản 6 Điều 25"
+   ]
+  },
+  {
+   "id": "sd-nd49-nd101-het",
+   "moiId": "nd-49-2026",
+   "moi": "Nghị định 49/2026/NĐ-CP",
+   "cuId": "nd-101-2024",
+   "cu": "Nghị định 101/2024/NĐ-CP",
+   "dieu": "điểm b khoản 3 Điều 16",
+   "hl": "2026-01-31",
+   "nd": [
+    "Hết hiệu lực: khoản 3 Điều 18; điểm d khoản 1 và điểm d khoản 2 Điều 24; khoản 3 và khoản 4 Điều 65"
+   ]
+  },
+  {
+   "id": "sd-nd151-nd101",
+   "moiId": "nd-151-2025",
+   "moi": "Nghị định 151/2025/NĐ-CP",
+   "cuId": "nd-101-2024",
+   "cu": "Nghị định 101/2024/NĐ-CP",
+   "dieu": "điểm b khoản 4 Điều 21",
+   "hl": "2025-07-01",
+   "nd": [
+    "Hết hiệu lực: khoản 5 và khoản 11 Điều 9; khoản 1 Điều 19; khoản 3 Điều 20; các Điều 21, 22, 28 đến 49 và Điều 60",
+    "Hết hiệu lực các Mẫu số 01/ĐK đến 12/ĐK và Mẫu số 14/ĐK"
+   ]
+  },
+  {
+   "id": "sd-nd226-nd102",
+   "moiId": "nd-226-2025",
+   "moi": "Nghị định 226/2025/NĐ-CP",
+   "cuId": "nd-102-2024",
+   "cu": "Nghị định 102/2024/NĐ-CP",
+   "dieu": "Điều 4",
+   "hl": "2025-08-15",
+   "nd": [
+    "Khoản 1: bổ sung Điều 23 vào sau Điều 22",
+    "Khoản 2: Điều 31 – sửa đổi, bổ sung điểm b, điểm c khoản 2 và khoản 4; bổ sung điểm e khoản 2",
+    "Khoản 3: Điều 32 – sửa đổi, bổ sung khoản 3 và điểm a khoản 7",
+    "Khoản 4: bổ sung khoản 4 vào Điều 33",
+    "Khoản 5: sửa đổi, bổ sung điểm b và điểm d khoản 2 Điều 35",
+    "Khoản 6: bổ sung Điều 44 vào sau Điều 43",
+    "Khoản 7: sửa đổi, bổ sung Điều 50",
+    "Khoản 8: bổ sung khoản 5 vào sau khoản 4 Điều 54",
+    "Khoản 9: Điều 55 – sửa đổi, bổ sung điểm e khoản 3, khoản 4, điểm b khoản 5, điểm b khoản 6, khoản 7, điểm a và điểm c khoản 9",
+    "Khoản 10: Điều 56 – sửa đổi, bổ sung khoản 1 và khoản 5",
+    "Khoản 11: bổ sung khoản 3 vào Điều 57",
+    "Khoản 12: sửa đổi, bổ sung khoản 4 và bổ sung khoản 5 vào Điều 77",
+    "Khoản 13: Điều 94 – bổ sung điểm c vào sau điểm b khoản 2; bổ sung điểm a vào trước điểm b khoản 3",
+    "Khoản 14: bổ sung khoản 4 vào trước khoản 5 Điều 99",
+    "Khoản 15: sửa đổi, bổ sung khoản 11 Điều 112"
+   ]
+  },
+  {
+   "id": "sd-nd226-nd102-cum",
+   "moiId": "nd-226-2025",
+   "moi": "Nghị định 226/2025/NĐ-CP",
+   "cuId": "nd-102-2024",
+   "cu": "Nghị định 102/2024/NĐ-CP",
+   "dieu": "khoản 4 Điều 7",
+   "hl": "2025-08-15",
+   "nd": [
+    "Điểm a: thay thế một số từ, cụm từ",
+    "Điểm b: bổ sung một số cụm từ",
+    "Điểm c: bãi bỏ điểm b khoản 1 Điều 69 và một số cụm từ, mẫu"
+   ]
+  },
+  {
+   "id": "sd-nd49-nd102",
+   "moiId": "nd-49-2026",
+   "moi": "Nghị định 49/2026/NĐ-CP",
+   "cuId": "nd-102-2024",
+   "cu": "Nghị định 102/2024/NĐ-CP",
+   "dieu": "Điều 13",
+   "hl": "2026-01-31",
+   "nd": [
+    "Khoản 1: sửa đổi, bổ sung khoản 1 Điều 5",
+    "Khoản 2: Điều 28 – bổ sung điểm g1 vào sau điểm g khoản 1; bổ sung khoản 1a vào sau khoản 1; bổ sung khoản 3 vào sau khoản 2",
+    "Khoản 3: bổ sung khoản 3a vào sau khoản 3 Điều 31",
+    "Khoản 4: bổ sung Điều 44a vào sau Điều 44",
+    "Khoản 5: bổ sung khoản 4a vào sau khoản 4 Điều 54",
+    "Khoản 6: Điều 55 – sửa đổi, bổ sung điểm c khoản 1, điểm đ khoản 3 và khoản 4",
+    "Khoản 7: bổ sung điểm d vào sau điểm c khoản 3 Điều 61",
+    "Khoản 8: sửa đổi, bổ sung khoản 3 Điều 63",
+    "Khoản 9: bổ sung Điều 63a vào sau Điều 63",
+    "Khoản 10: bổ sung Điều 72a vào sau Điều 72",
+    "Khoản 11: Điều 87 – sửa đổi công thức tại khoản 1 và điểm a khoản 1; bổ sung khoản 5 vào sau khoản 4",
+    "Khoản 12: sửa đổi, bổ sung điểm b và điểm d khoản 2 Điều 99"
+   ]
+  },
+  {
+   "id": "sd-nd49-nd102-het",
+   "moiId": "nd-49-2026",
+   "moi": "Nghị định 49/2026/NĐ-CP",
+   "cuId": "nd-102-2024",
+   "cu": "Nghị định 102/2024/NĐ-CP",
+   "dieu": "điểm c, d khoản 3 Điều 16",
+   "hl": "2026-01-31",
+   "nd": [
+    "Hết hiệu lực: khoản 2 Điều 30; các Điều 32, 33, 34, 50 và 65; khoản 5 Điều 54",
+    "Hết hiệu lực: khoản 4 Điều 77 (đã được sửa đổi tại khoản 12 Điều 4 Nghị định 226/2025/NĐ-CP)"
+   ]
+  },
+  {
+   "id": "sd-nd151-nd102",
+   "moiId": "nd-151-2025",
+   "moi": "Nghị định 151/2025/NĐ-CP",
+   "cuId": "nd-102-2024",
+   "cu": "Nghị định 102/2024/NĐ-CP",
+   "dieu": "điểm c khoản 4 Điều 21",
+   "hl": "2025-07-01",
+   "nd": [
+    "Hết hiệu lực: khoản 1 Điều 14; khoản 1 và khoản 5 Điều 54; điểm c khoản 2 và điểm a khoản 3 Điều 94; khoản 4 và khoản 6 Điều 99; khoản 3 Điều 100; điểm b khoản 6 Điều 101",
+    "Hết hiệu lực các Điều 20, 21, 23, 44, 45, 48, 49, 51, 52, 53, 60, 64, 66, 68, 73, 106 và 107"
+   ]
+  },
+  {
+   "id": "sd-nd226-nd151",
+   "moiId": "nd-226-2025",
+   "moi": "Nghị định 226/2025/NĐ-CP",
+   "cuId": "nd-151-2025",
+   "cu": "Nghị định 151/2025/NĐ-CP",
+   "dieu": "Điều 6 và khoản 6 Điều 7",
+   "hl": "2025-08-15",
+   "nd": [
+    "Khoản 1 Điều 6: bổ sung điểm o vào khoản 1 Điều 5",
+    "Khoản 2 Điều 6: bổ sung điểm k vào khoản 1 Điều 9",
+    "Khoản 3 Điều 6: bổ sung khoản 4 vào Điều 10",
+    "Khoản 4 Điều 6: Phụ lục I – bổ sung điểm c1 khoản 2 và khoản 7 Mục I Phần III; sửa đổi, bổ sung khoản 16 Mục I và khoản 2, khoản 10 Mục II Phần IV",
+    "Khoản 6 Điều 7: thay thế, bổ sung một số cụm từ; bãi bỏ khoản 3 Điều 5, khoản 2 Điều 8, điểm o khoản 4 Điều 9, điểm a khoản 6 Mục III Phần IV Phụ lục I và Mẫu số 11 Phụ lục II"
+   ]
+  },
+  {
+   "id": "sd-nd49-nd151",
+   "moiId": "nd-49-2026",
+   "moi": "Nghị định 49/2026/NĐ-CP",
+   "cuId": "nd-151-2025",
+   "cu": "Nghị định 151/2025/NĐ-CP",
+   "dieu": "điểm đ, e khoản 3 và khoản 4 Điều 16",
+   "hl": "2026-01-31",
+   "nd": [
+    "Hết hiệu lực: Điều 4; khoản 3 và điểm c khoản 4 Điều 7; khoản 3 Điều 8; Điều 10; Điều 11; khoản 3 và khoản 5 Điều 12; các điểm b, c, d, e khoản 1 và điểm đ khoản 2 Điều 14; điểm b khoản 1, điểm e và điểm g khoản 2 Điều 17; Điều 19; Điều 20",
+    "Hết hiệu lực Điều 5 và Điều 9 (trừ một số điểm, khoản được giữ lại)",
+    "Hết hiệu lực Phụ lục I (trừ một số nội dung) và Phụ lục II (trừ các mẫu số 14, 14a, 14b, 14c, 14d, 14đ và từ 28 đến 43)",
+    "Khoản 4: thay hai cụm từ tại khoản 1 Mục VI và khoản 1 Mục XI nội dung C Phần V Phụ lục I"
+   ]
+  },
+  {
+   "id": "sd-nd49-nd226",
+   "moiId": "nd-49-2026",
+   "moi": "Nghị định 49/2026/NĐ-CP",
+   "cuId": "nd-226-2025",
+   "cu": "Nghị định 226/2025/NĐ-CP",
+   "dieu": "điểm g khoản 3 Điều 16",
+   "hl": "2026-01-31",
+   "nd": [
+    "Hết hiệu lực: khoản 12 Điều 1; khoản 1 Điều 3; các khoản 3, 4, 7, 8, điểm b khoản 9, khoản 11, 13 và 15 Điều 4; các khoản 1, 2, 3, điểm a và điểm b khoản 4, khoản 5 Điều 6; một số gạch đầu dòng tại khoản 2, 3, 4 và khoản 6 Điều 7; Phụ lục IV"
+   ]
+  },
+  {
+   "id": "sd-nd281-nd123",
+   "moiId": "nd-281-2026",
+   "moi": "Nghị định 281/2026/NĐ-CP",
+   "cuId": "nd-123-2024",
+   "cu": "Nghị định 123/2024/NĐ-CP",
+   "dieu": "Điều 1 đến Điều 9",
+   "hl": "2026-08-31",
+   "nd": [
+    "Điều 1: bổ sung Điều 3a vào sau Điều 3",
+    "Điều 2: sửa đổi, bổ sung điểm b khoản 2; bổ sung các điểm p, q, r, s vào sau điểm o khoản 3 Điều 4",
+    "Điều 3: sửa đổi, bổ sung khoản 1 Điều 6",
+    "Điều 4: sửa đổi, bổ sung khoản 2 Điều 16",
+    "Điều 5: sửa đổi, bổ sung khoản 5 Điều 27",
+    "Điều 6: Điều 30 – sửa đổi, bổ sung khoản 1 và điểm đ khoản 3",
+    "Điều 7: Điều 31 – sửa đổi, bổ sung đoạn dẫn và điểm b khoản 1, đoạn dẫn khoản 3, điểm đ khoản 1, điểm đ khoản 3 và khoản 5",
+    "Điều 8: sửa đổi khoản 1 và điểm b khoản 2 Điều 32",
+    "Điều 9: bổ sung, thay thế, bỏ cụm từ tại các Điều 3, 5, 8, 9, 10, 12, 13, 18, 19, 28, 31, 33, 36",
+    "Điều 9: bãi bỏ điểm a khoản 2, điểm b khoản 3 Điều 4; khoản 4 Điều 27; khoản 1, điểm a khoản 2, khoản 3, khoản 4, điểm a, c, d khoản 5 Điều 29; điểm c khoản 1, khoản 2, điểm c khoản 3 Điều 30 và Điều 31"
+   ]
+  },
+  {
+   "id": "sd-nd39-nd27",
+   "moiId": "nd-39-2026",
+   "moi": "Nghị định 39/2026/NĐ-CP",
+   "cuId": "nd-27-2019",
+   "cu": "Nghị định 27/2019/NĐ-CP",
+   "dieu": "Điều 1 và Điều 2",
+   "hl": "2026-01-25",
+   "nd": [
+    "Khoản 1 Điều 1: sửa đổi, bổ sung Điều 32 (hồ sơ đề nghị cấp giấy phép hoạt động đo đạc và bản đồ)",
+    "Khoản 2 Điều 1: sửa đổi, bổ sung khoản 1 Điều 46",
+    "Khoản 3 Điều 1: sửa đổi, bổ sung khoản 2, khoản 4 Điều 27",
+    "Khoản 1 Điều 2: thay một số cụm từ (Bộ Nông nghiệp và Môi trường; “cấp huyện” bằng “cấp xã” tại điểm a khoản 3 Điều 18; “Mẫu số 07” bằng “Mẫu số 06” tại Điều 34…)",
+    "Khoản 2 Điều 2: bãi bỏ khoản 3, khoản 5 Điều 27",
+    "Khoản 3 Điều 2: thay Mẫu số 03 Phụ lục I và một số Phụ lục"
+   ]
+  },
+  {
+   "id": "sd-tt23-tt26",
+   "moiId": "tt-23-2025",
+   "moi": "Thông tư 23/2025/TT-BNNMT",
+   "cuId": "tt-26-2024",
+   "cu": "Thông tư 26/2024/TT-BTNMT",
+   "dieu": "Điều 8",
+   "hl": "2025-07-01",
+   "nd": [
+    "Khoản 1: sửa đổi, bổ sung khoản 6 Điều 18",
+    "Khoản 2: bổ sung điểm c vào sau điểm b khoản 2 Điều 23",
+    "Khoản 3: sửa đổi, bổ sung khoản 5 Điều 23",
+    "Khoản 4: bổ sung khoản 3 vào sau khoản 2 Điều 27",
+    "Khoản 5: sửa đổi, bổ sung Phụ lục số 01",
+    "Khoản 6: bổ sung điểm 5 vào mục III Phụ lục số 22 (mẫu khung bản đồ)"
+   ]
+  },
+  {
+   "id": "sd-tt23-tt26-cum",
+   "moiId": "tt-23-2025",
+   "moi": "Thông tư 23/2025/TT-BNNMT",
+   "cuId": "tt-26-2024",
+   "cu": "Thông tư 26/2024/TT-BTNMT",
+   "dieu": "khoản 8 Điều 10",
+   "hl": "2025-07-01",
+   "nd": [
+    "Thay “theo từng tỉnh, thành phố trực thuộc Trung ương” bằng “theo tỉnh, thành phố” tại khoản 1 Điều 3",
+    "Thay “xã, phường, thị trấn” bằng “xã, phường, đặc khu” tại điểm b khoản 2 Điều 5, điểm đ khoản 1 Điều 9",
+    "Thay “Huyện”, “Thị trấn” bằng “Xã”; ký tự “H.” bằng “X.” ở mẫu khung tại các điểm 1, 2, 3, 4 mục III Phụ lục số 22",
+    "Thay “Bộ Tài nguyên và Môi trường” bằng “Bộ Nông nghiệp và Môi trường” tại khoản 4 Điều 13, khoản 1 và khoản 2 Điều 25",
+    "Thay “công chức làm công tác địa chính…”, “Công chức địa chính” bằng “đại diện cơ quan có chức năng quản lý đất đai cấp xã” tại điểm b khoản 2 Điều 13",
+    "Thay “Cục Đăng ký và Dữ liệu thông tin đất đai” bằng “Cục Quản lý đất đai” tại điểm đ khoản 1 Điều 25, khoản 2 Điều 29",
+    "Bỏ cụm từ về cấp huyện tại điểm b khoản 2 Điều 5, điểm đ khoản 1 Điều 9, Phụ lục số 12b, mục I và mục III Phụ lục số 21, Phụ lục số 18",
+    "Bỏ cụm từ “thị trấn” tại các phụ lục số 07, 09, 13, 15, 16, 19, 20; “Huyện (quận, thị xã, thành phố)” tại các phụ lục số 16, 19, 20",
+    "Bãi bỏ điểm b khoản 1 Điều 25; mục 4 Phụ lục số 12b"
+   ]
+  },
+  {
+   "id": "sd-tt23-tt10",
+   "moiId": "tt-23-2025",
+   "moi": "Thông tư 23/2025/TT-BNNMT",
+   "cuId": "tt-10-2024",
+   "cu": "Thông tư 10/2024/TT-BTNMT",
+   "dieu": "Điều 5",
+   "hl": "2025-07-01",
+   "nd": [
+    "Khoản 1: sửa đổi, bổ sung điểm b khoản 5 Điều 8",
+    "Khoản 2: bổ sung một khổ vào cuối khoản 3 Điều 10",
+    "Khoản 3: sửa đổi, bổ sung khoản 3 Điều 15",
+    "Khoản 4: sửa đổi, bổ sung khoản 3 Điều 26",
+    "Khoản 5: sửa đổi, bổ sung điểm b và điểm c khoản 1 Điều 38",
+    "Khoản 6: sửa đổi, bổ sung Phụ lục số 02",
+    "Khoản 7: Phụ lục số 03 – sửa đổi, bổ sung nội dung a điểm 1; thay Hình 2 (sơ đồ thửa đất có nhiều cạnh thửa)"
+   ]
+  },
+  {
+   "id": "sd-tt23-tt10-cum",
+   "moiId": "tt-23-2025",
+   "moi": "Thông tư 23/2025/TT-BNNMT",
+   "cuId": "tt-10-2024",
+   "cu": "Thông tư 10/2024/TT-BTNMT",
+   "dieu": "khoản 4 Điều 10",
+   "hl": "2025-07-01",
+   "nd": [
+    "Thay “Bộ/Sở Tài nguyên và Môi trường” bằng “Bộ/Sở Nông nghiệp và Môi trường” tại khoản 6 Điều 15, Điều 23, khoản 1 Điều 25, khoản 1 Điều 27, khoản 3, 4 Điều 28, khoản 1, 2, 3 Điều 30, điểm d khoản 1 Điều 38, khoản 3 Điều 45",
+    "Thay cụm từ tại khoản 5 Điều 15, điểm b khoản 1 Điều 11, điểm c khoản 17 và khoản 21 Điều 13, điểm b và điểm c khoản 2 Điều 23, điểm a khoản 1 Điều 39, khoản 1 Điều 45",
+    "Bỏ từ, cụm từ tại khoản 1 Điều 2; khoản 6 Điều 8; khoản 5 Điều 10; khoản 4 Điều 12; khoản 12 Điều 13; khoản 1 Điều 17; khoản 3 Điều 23; điểm a khoản 2 Điều 35; điểm b khoản 1, 2 Điều 37; điểm a khoản 1 Điều 39; Mẫu số 01/ĐK Phụ lục 06",
+    "Bổ sung cụm từ tại khoản 7 và khoản 11 Điều 8; điểm a khoản 3 Điều 12; khoản 12 Điều 13; điểm b khoản 1 Điều 11; điểm b khoản 1 Điều 36; khoản 16 Điều 41; Phụ lục số 05, 06",
+    "Bãi bỏ khoản 2 Điều 38; nội dung d điểm 1, Hình 5 và Hình 5a Phụ lục số 03"
+   ]
+  },
+  {
+   "id": "sd-tt23-tt08",
+   "moiId": "tt-23-2025",
+   "moi": "Thông tư 23/2025/TT-BNNMT",
+   "cuId": "tt-08-2024",
+   "cu": "Thông tư 08/2024/TT-BTNMT",
+   "dieu": "Điều 3 và khoản 2 Điều 10",
+   "hl": "2025-07-01",
+   "nd": [
+    "Khoản 1 Điều 3: Điều 6 – sửa đổi, bổ sung điểm a khoản 1; tên khoản 2 và điểm a khoản 2",
+    "Khoản 2 Điều 3: sửa đổi, bổ sung điểm a khoản 2 Điều 16",
+    "Khoản 3 Điều 3: sửa đổi, bổ sung điểm d khoản 3 Điều 17",
+    "Khoản 4 Điều 3: sửa đổi, bổ sung khoản 3 Điều 21",
+    "Khoản 5 Điều 3: sửa đổi, bổ sung mục 8 phần I Phụ lục V",
+    "Khoản 2 Điều 10: thay thế, bãi bỏ một số từ, cụm từ, nội dung"
+   ]
+  },
+  {
+   "id": "sd-tt23-tt09",
+   "moiId": "tt-23-2025",
+   "moi": "Thông tư 23/2025/TT-BNNMT",
+   "cuId": "tt-09-2024",
+   "cu": "Thông tư 09/2024/TT-BTNMT",
+   "dieu": "Điều 4 và khoản 3 Điều 10",
+   "hl": "2025-07-01",
+   "nd": [
+    "Khoản 1 Điều 4: bổ sung Bảng “2.2.3.4. Nhóm lớp dữ liệu quy hoạch, kế hoạch sử dụng đất cấp xã” tại Phụ lục I",
+    "Khoản 2 Điều 4: bổ sung Bảng “3.3.4. Nhóm dữ liệu quy hoạch, kế hoạch sử dụng đất cấp xã” tại Phụ lục I",
+    "Khoản 3 Điều 10: thay thế, bãi bỏ một số từ, cụm từ"
+   ]
+  },
+  {
+   "id": "sd-tt23-tt25",
+   "moiId": "tt-23-2025",
+   "moi": "Thông tư 23/2025/TT-BNNMT",
+   "cuId": "tt-25-2024",
+   "cu": "Thông tư 25/2024/TT-BTNMT",
+   "dieu": "Điều 7 và khoản 7 Điều 10",
+   "hl": "2025-07-01",
+   "nd": [
+    "Điều 7: bổ sung Điều 139a vào sau Điều 139",
+    "Khoản 7 Điều 10: thay thế, bãi bỏ một số cụm từ"
+   ]
+  },
+  {
+   "id": "sd-tt23-tt11",
+   "moiId": "tt-23-2025",
+   "moi": "Thông tư 23/2025/TT-BNNMT",
+   "cu": "Thông tư 11/2024/TT-BTNMT",
+   "dieu": "Điều 6 và khoản 5 Điều 10",
+   "hl": "2025-07-01",
+   "nd": [
+    "Khoản 1 Điều 6: sửa đổi, bổ sung điểm c khoản 1 Điều 5",
+    "Khoản 2 Điều 6: sửa đổi, bổ sung chỉ tiêu số 2 Bảng 11/CLĐ tại Phụ lục II",
+    "Khoản 5 Điều 10: thay thế, bãi bỏ một số cụm từ"
+   ]
+  },
+  {
+   "id": "sd-tt23-tt12",
+   "moiId": "tt-23-2025",
+   "moi": "Thông tư 23/2025/TT-BNNMT",
+   "cu": "Thông tư 12/2024/TT-BTNMT",
+   "dieu": "khoản 6 Điều 10",
+   "hl": "2025-07-01",
+   "nd": [
+    "Thay một số cụm từ tại khoản 1, 2, 3 Điều 3, Điều 4, Điều 5, khoản 2 Điều 8; bỏ cụm từ tại khoản 1 Điều 5"
+   ]
+  },
+  {
+   "id": "sd-tt23-tt29",
+   "moiId": "tt-23-2025",
+   "moi": "Thông tư 23/2025/TT-BNNMT",
+   "cu": "Thông tư 29/2024/TT-BTNMT",
+   "dieu": "Điều 9 và khoản 9 Điều 10",
+   "hl": "2025-07-01",
+   "nd": [
+    "Khoản 1 Điều 9: sửa đổi, bổ sung khoản 4 và khoản 5 Điều 1",
+    "Khoản 2 Điều 9: sửa đổi, bổ sung Chương V (Điều 34 đến Điều 42)",
+    "Khoản 3 Điều 9: sửa đổi khoản 3 và khoản 4 Điều 62",
+    "Khoản 9 Điều 10: thay một số cụm từ, phụ lục; bãi bỏ Điều 63"
+   ]
+  },
+  {
+   "id": "sd-tt24-tt24-2018",
+   "moiId": "tt-24-2025",
+   "moi": "Thông tư 24/2025/TT-BNNMT",
+   "cu": "Thông tư 24/2018/TT-BTNMT (kiểm tra, thẩm định, nghiệm thu chất lượng sản phẩm đo đạc và bản đồ)",
+   "dieu": "Điều 14",
+   "hl": "2025-07-01",
+   "nd": [
+    "Khoản 1: thay “cấp huyện” bằng “cấp xã” tại mục XI.3 Phụ lục 1a",
+    "Khoản 2: bỏ “cấp huyện” trong nội dung xác minh địa danh tại mục X Phụ lục 1a",
+    "Khoản 3: bãi bỏ mục XI.2 (hồ sơ địa giới hành chính cấp huyện) Phụ lục 1a",
+    "Khoản 4: bãi bỏ sản phẩm “Kết quả chuẩn hóa địa danh cấp huyện” tại điểm 2 mục VII Phụ lục 2"
+   ]
+  }
+ ],
+ "chimuc": {
+  "tep": "chimuc.json",
+  "sha": "302f8b9816e89542edac28b666dd08ca309ad08889ef704b3ecb0efdfae8fb83",
+  "co": "517431"
+ }
+}

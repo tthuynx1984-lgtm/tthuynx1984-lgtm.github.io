@@ -1,0 +1,1020 @@
+1|3.6|Người ký: CÔNG THÔNG TIN ĐIỆN TỬ CHÍNH PHỦ
+1|12.6|Email: thongtinchinhphu(0chinhphu.vn
+1|19.8|Cơ quan: VĂN PHÒNG CHÍNH PHỦ
+1|27.4|CHINHPHII VNThời gian ký: 16.07.2025 14:29:37 +07:00
+1|46.1|QUÓC HỘI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|60.8|l Độc lập - Tự do - Hạnh phúc
+1|86.4|Luật số: 71/2025/QH15
+1|104.8|Ì VĂN PHÒNG CHÍNH PHÙ
+1|109.8|CÔNG VĂN ĐẾN ị [sễcmbesiriodeni
+1|130.7|¡Giờ.... 1..Ngày..... 46/2... LUẬT ĐẾN 2211751 —.
+1|169.6|Kính chuyển....... _ CÔNG NGHIỆP CÔNG NGHỆ SỐ
+1|205.6|Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam,
+1|236.5|Quốc hội Ban hành Luật Công nghiệp công nghệ số.
+1|282.2|¬ Chương I
+1|302.4|NHỮNG QUY ĐỊNH CHUNG
+1|344.9|Điều 1. Phạm vi điều chỉnh
+1|364.3|1. Luật này quy định về phát triển công nghiệp công nghệ số, công nghiệp
+1|381.6|bán dẫn, trí tuệ nhân tạo, tài sản số, quyền và trách nhiệm của cơ quan, tổ chức,
+1|407.9|cá nhân có liên quan.
+1|421.6|2. Luật này: không điều chỉnh hoạt động công nghiệp công nghệ số chỉ phục
+1|440.3|vụ mục đích quốc phòng, an ninh, hoạt động cơ yếu để bảo vệ thông tin bí mật
+1|465.5|nhà nước.
+1|482.4|Điều 2. Đối tượng áp dựng
+1|503.3|Luật này áp dụng đối với cơ quan, tổ chức, cá nhân trong i nước và ngoài nước
+1|519.5|tham gia hoặc có liên quan đến công nghiệp công nghệ số tại Việt Nam.
+1|544.3|Điều 3. Giải thích từ ngữ
+1|562.3|1. Công nghệ số ; là tập hợp các phương pháp khoa học, quy trình công nghệ,
+1|578.9|công cụ kỹ thuật đề sản xuất, truyền đưa, thu thập, xử lý, lưu trữ, trao đổi thông
+1|600.8|tin, dữ liệu số và số hoá thế giới thực.
+1|617.8|2. Công nghiệp công nghệ số là ngành kinh tế - kỹ thuật dựa trên sự kết hợp
+1|636.5|của khoa học, công nghệ, đổi mới sáng tạo và chuyên đổi số nhằm tạo ra các sản
+1|655.6|phẩm, dịch vụ công nghệ số; là bước phát triển tiếp theo của công nghiệp công
+1|680.4|nghệ thông tin.
+1|693.4|3. Thiết bị công nghệ. số là thiết bị được sử dụng để sản xuất, truyền đưa, thu
+1|712.8|thập, xử lý, lưu trữ, trao đổi thông tin, dữ liệu số, số hóa thế giới thực.
+1|732.6|4. Nhân lực công nghiệp công nghệ số là người có trình độ, kỹ năng, kiến
+1|751.3|thức chuyên môn công nghệ sô tham gia hoạt động sản xuất sản phẩm công nghệ
+2|56.2|số, cung cấp dịch vụ công nghệ số, quản lý hoạt động công nghiệp công nghệ số.
+2|78.8|3. Doanh nghiệp công nghệ số là doanh nghiệp sản xuất sản phẩm công nghệ
+2|95.0|số, „ Cung cấp. dịch vụ công. nghệ số.
+2|115.9|6..Khu cổng nghệ số tập trung là khu chức năng, tập trung các hoạt động
+2|136.4|nghiên: cứu và phát, triển, hỗ trợ, đào tạo, thúc đây đổi mới sáng tạo, ươm tạo công
+2|153.7|nghệ số và doanh nghiệp công nghệ số, sản xuất và kinh doanh sản phẩm, dịch vụ
+2|171.7|công nghệ số, cung cấp hạ tầng, cung ứng dịch vụ cho các tổ chức, doanh nghiệp,
+2|191.9|cá nhân và các hoạt động khác trong khu.
+2|211.3|1. Công nghiệp bán dẫn là ngành công nghiệp thực hiện các hoạt động nghiên
+2|230.4|cứu và phát triển, thiết kế, sản xuất, đóng gói, kiểm thử sản phẩm bán dẫn và sản
+2|247.7|xuất thiết bị, máy móc, công cụ phục vụ cho các hoạt động này. Công nghiệp bán
+2|266.0|dẫn đóng vai trò thiết yếu, nên tảng đối với công nghiệp công nghệ số.
+2|286.9|8. Sản phẩm bán dẫn bao gồm vật liệu bán dẫn, thiết bị hoặc linh kiện điện
+2|305.3|tử được chê tạo từ vật liệu bán dân; là một trong những đầu vào quan trọng để tạo
+2|325.8|ra sản phâm công nghệ sô.
+2|344.2|9. Hệ thống trí tuệ nhân tạo là hệ thống dựa trên máy móc được thiết kế để
+2|364.7|hoạt động với các mức độ tự chủ khác nhau và có khả năng thích ứng sau khi triển
+2|379.8|khai nhằm đạt được những mục tiêu rõ ràng hoặc ngâm định, suy luận từ dữ liệu
+2|397.4|đầu vào mà hệ thông này nhận được đề tạo ra dự đoán, nội dung, khuyên nghị,
+2|417.2|quyết định có thể ảnh hưởng đên môi trường thực hoặc môi trường điện tử. Hệ
+2|433.1|thống trí tuệ nhân tạo là sản phâm công nghệ số tích hợp giữa phần cứng, phần
+2|454.0|mềm và dữ liệu.
+2|470.9|Điều 4. Chính sách phát triển công nghiệp công nghệ số
+2|494.6|1. Huy động nguồn lực đầu tư cho nghiên cứu, phát triển, thiết kế, chuyên
+2|515.2|ø‡ao công nghệ; từng bước làm chủ công nghệ số; xây dựng hạ tầng công nghiệp
+2|532.8|công nghệ sô dùng chung quy mô vùng, quốc gia nhắm thúc đây hoạt động công
+2|551.5|nghiệp công nghệ sô.
+2|569.9|2. Đào tạo, phát triển nguồn nhân lực công nghiệp công nghệ số; phát triển
+2|590.0|cơ sở giáo dục chuyên ngành công nghệ sô; có cơ chê ưu đãi đặc biệt nhằm thu
+2|606.6|hút, trọng dụng nhân lực công nghiệp công nghệ sô chật lượng cao, nhân tài công
+2|625.7|nghệ sô.
+2|644.0|3. Có cơ chế thử nghiệm có kiêm soát đối với sản phẩm, dịch vụ ứng dụng
+2|662.4|công nghệ số trong các ngành, lĩnh vực, trong đó có cơ chế loại trừ trách nhiệm
+2|680.0|đối với cơ quan, tổ chức, doanh nghiệp, cá nhân trong thử nghiệm.
+2|700.6|4. Có cơ chế ưu đãi về đất đai, tín dụng, thuế và các cơ chế ưu đãi khác
+2|721.1|trong nghiên cứu, thử nghiệm, phát triên, sản xuât, ứng dụng sản phâm, dịch vụ
+2|739.1|công nghệ sô.
+2|757.4|5. Phát triển thị trường cho công nghiệp công nghệ số; có cơ chế đặt hàng,
+3|55.4|ưu tiên đầu tư, thuê, mua sắm sản phẩm, dịch vụ công nghệ số sử dụng nguồn vốn
+3|81.0|ngân sách nhà nước.
+3|95.4|6. Phát triển dữ liệu số trong hoạt động công nghiệp công nghệ số trở thành
+3|115.2|tài nguyên, tư liệu sản xuất quan trọng và là nền tảng phục vụ nghiên cứu, thúc
+3|137.2|đây phát triển công nghiệp công nghệ sô.
+3|155.5|7. Đây mạnh phát triển, ứng dụng trí tuệ nhân tạo trong các ngành, lĩnh vực
+3|173.2|và các mặt của đời sống kinh tÊ - xã hội; đưa trí tuệ nhân tạo trở thành phương
+3|189.7|thức sản xuất mới; thúc đây mạnh mẽ năng lực nội sinh quốc gia, tạo ra những mô
+3|207.0|hình kinh tê mới với năng suất và giá trị vượt trội. Nhà nước có chỉnh sách ưu đãi
+3|225.0|cao nhất đề thúc đầy nghiên cứu, phát triên, triển khai, sử đụng trí tuệ nhân tạo.
+3|244.1|8. Có chính sách ưu đãi vượt trội để phát triển công nghiệp bán dẫn, hình
+3|268.2|thành hệ sinh thái bán dân Việt Nam.
+3|281.9|9. Phát triển công nghiệp công nghệ số bền vững, sử dụng năng lượng. tiết
+3|304.9|kiệm và hiệu quả, giảm thiêu tác động xâu đên môi trường.
+3|323.3|Điều 5. Quãn lý nhà nuớc về công nghiệp công nghệ số
+3|350.3|1. Nội dung quản ly nhà nước:
+3|364.3|a) Xây dựng, ban hành, tổ chức thi hành văn bản quy phạm pháp luật, chiến
+3|385.2|lược, quy hoạch, kê hoạch, chương trình, đề án, dự án và chính sách phát triên
+3|402.5|công nghiệp công nghệ số; tiêu chuân, quy chuẩn kỹ thuật, yêu câu kỹ thuật,
+3|419.8|định mức kinh tế - kỹ thuật, chất lượng sản phẩm, dịch vụ trong công nghiệp
+3|443.5|công nghệ sô;
+3|455.4|b) Công tác thống kê, đo lường, báo cáo về công nghiệp công nghệ SỐ;
+3|478.1|c) Quản lý khu công nghệ số tập trung; hệ thống thông tin quốc gia, cơ sở dữ
+3|502.6|Tiệu công nghiệp công nghệ sô; :
+3|515.5|đ) Tuyên truyền, phổ biến chính sách, pháp luật về công nghiệp công nghệ SỐ;
+3|535.7|đ) Quản lý công tác đào tạo, bồi dưỡng, phát triển nguồn nhân lực công
+3|560.9|nghiệp công nghệ sô; .
+3|576.4|e) Cấp, tạm đình chỉ, đình chỉ, thu hồi các loại giấy phép, giấy chứng nhận
+3|601.2|về công nghiệp công nghệ sô;
+3|616.7|gø) Hợp tác quốc tế về công nghiệp công nghệ SỐ;
+3|638.3|h) Thanh tra, kiểm tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm pháp
+3|659.2|luật về công nghiệp công nghệ sô. ˆ .
+3|681.5|2. Trách nhiệm quản lý nhà nước: -
+3|696.2|a) Chính phủ thống nhất quản lý nhà nước về công nghiệp công nghệ SỐ;
+3|720.7|b) Bộ Khoa học và Công nghệ chịu trách nhiệm trước Chính phủ thực hiện
+3|741.6|quản lý nhà nước về công nghiệp công nghệ sô;
+3|758.5|c) Các Bộ, cơ quan ngang Bộ, Bộ trưởng Bộ Quốc phòng, Ủy ban nhân dân
+4|63.0|cấp tỉnh chủ trì, phối hợp với Bộ Khoa học và Công nghệ trong việc quản lý nhà
+4|83.5|nước vỆ công nghiệp công nghệ sô trong các ngành, lĩnh vực, địa bàn thuộc phạm
+4|100.8|vi nhiệm vụ, quyên hạn được phân công.
+4|118.4|Điều 6. Hợp tác quốc tế về công nghiệp công nghệ số
+4|141.5|1. Ký kết, gia nhập điều ước quốc tế, thỏa thuận quốc tế; tham gia tổ chức
+4|159.8|quốc tê, hội, hiệp hội ở nước ngoài về công nghiệp công nghệ số.
+4|180.7|2. Phát triển mạng lưới đại diện công nghiệp công nghệ số Việt Nam ở
+4|201.2|nước ngoài.
+4|220.0|3. Hỗ trợ phát triển thị trường công nghệ số Việt Nam ở nước ngoài; tổ chức
+4|238.0|hoạt động nghiên cứu và phát triền, đào tạo, tư vân, hội nghị, hội thảo quôc tế và
+4|257.8|các hoạt động xúc tiên thương mại quộc tế cho sản phâm, dịch vụ công nghệ số
+4|272.5|Việt Nam; xây dựng và thực hiện chương trình, dự án hợp tác quốc tế về công
+4|292.3|nghiệp công nghệ số trong khuôn khô thỏa thuận song phương, đa phương.
+4|310.7|4. Chuyển giao công nghệ số, sản phẩm, dịch vụ công nghệ số của nước
+4|330.8|ngoài vào Việt Nam và từ Việt Nam ra nước ngoài.
+4|349.2|5. Hỗ trợ các doanh nghiệp công nghệ số của Việt Nam hợp tác với các doanh
+4|369.0|nghiệp công nghệ số nước ngoài, mở rộng thị trường quốc tê, thành lập văn phòng
+4|386.3|đại diện, chị nhánh ở nước ngoài, hướng tới phát triên thành doanh nghiệp đa quốc
+4|403.6|gia, nâng cao năng lực cạnh tranh toàn câu và phát triên thị trường quốc tê.
+4|422.3|6. Chủ động hợp tác, kết nỗi với hệ sinh thái công nghiệp bán dẫn của các
+4|440.3|đối tác chiến lược; thúc đây hoạt động liên doanh giữa doanh nghiệp Việt Nam và
+4|458.3|nhà đầu tư nước ngoài đê thực hiện dự án đâu tư, sản xuất sản phầm bán dẫn tại
+4|477.7|Việt Nam; hợp tác nghiên cứu và phát triên, thiệt kê, sản xuất, thương mại hóa
+4|493.2|sản phẩm bán dẫn.
+4|513.4|Điều 7. Quán lý chất lượng trong hoạt động công nghiệp công nghệ số
+4|535.0|1. Bộ trưởng Bộ Khoa học và Công nghệ ban hành quy chuẩn kỹ thuật; yêu
+4|553.0|cầu kỹ thuật; quy định áp dụng tiêu chuẩn quốc tê, tiêu chuẩn khu vực, tiêu chuẩn
+4|572.0|nước ngoài, tiêu chuẩn quốc gia trong công nghiệp công nghệ sô theo quy định
+4|589.3|của pháp luật về tiêu chuân, quy chuân kỹ thuật.
+4|608.4|2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ xây dựng, ban hành quy chuẩn
+4|627.8|kỹ thuật, đề nghị công bô tiêu chuẩn quôc gia, hướng dân áp dụng tiêu chuẩn về
+4|645.1|công nghiệp công nghệ sô đôi với các sản phâm, dịch vụ công nghệ sô ứng dụng
+4|662.8|trong các ngành, lĩnh vực được phân công.
+4|681.1|3. Bộ, cơ quan ngang Bộ thực hiện quản lý nhà nước về quản lý chất lượng
+4|698.8|sản phẩm, địch vụ công nghệ số theo quy định của pháp luật về chất lượng sản
+4|715.7|phẩm, hàng hóa trong các ngành, lĩnh vực được phân công.
+4|735.8|4. Nhà nước hỗ trợ doanh nghiệp công nghệ số tham gia xây dựng, áp dụng
+4|754.2|các tiêu chuẩn quốc tế trong Chương trình phát triển công nghiệp công nghệ số.
+5|57.6|Điều 8. Thử nghiệm có kiểm soátsản phẩm, dịch vụ ứng dụng công nghệsó
+5|79.6|Tổ chức, doanh nghiệp được triển khai thử nghiệm có kiểm soát đối với sản
+5|99.7|phẩm, dịch vụ ứng dụng công nghệ số theo quy định của pháp luật vê khoa học,
+5|118.1|công nghệ và đổi mới sáng tạo và pháp luật về công nghiệp công nghệ số.
+5|137.2|Điều 9. Chương trình phát triển công nghiệp công nghệ số
+5|160.9|1. Chương trình phát triển công nghiệp công nghệ số là tập hợp các nội dung,
+5|178.9|nhiệm vụ về hoạt động xúc tiến, hỗ trợ, thúc đây phát triển công nghiệp công nghệ
+5|197.3|số do Bộ Khoa học và Công nghệ xây dựng, trình Thủ tướng Chính phủ ban hành
+5|221.4|theo từng thời kỳ.
+5|234.4|2. Kinh phí thực hiện Chương trình phát triển công nghiệp công nghệ số từ
+5|252.7|nguồn tài chính cho phát triển công nghiệp công nghệ sô được quy định tại Điều
+5|279.4|L1 của Luật này. "
+5|290.5|Điều 10. Bảo đảm an toàn,an ninh mạng trong hoạt động công nghiệp công nghệsố
+5|315.4|Cơ quan, tổ chức, cá nhân tham gia hoặc có liên quan đến hoạt động công
+5|333.0|nghiệp công nghệ số phải tuân thủ quy định của pháp luật về an toàn thông tin
+5|352.8|mạng, an ninh mạng, pháp luật về đữ liệu, đữ liệu cá nhân và pháp luật khác có
+5|376.9|liên quan.
+5|391.0|Điều 11. Tài chính cho phát triển công nghiệp công nghệ số
+5|412.2|1. Nguồn tài chính cho phát triển công nghiệp công nghệ số:
+5|434.2|a) Nguồn ngân sách nhà nước cho khoa học, công nghệ, đổi mới sáng tạo và
+5|452.2|chuyên đôi sô theo quy định của pháp luật về ngân sách nhà nước; khoa học, công
+5|472.3|nghệ và đổi mới sáng tạo; chuyên đôi sô;
+5|490.3|b) Nguồn ngân sách nhà nước chi đầu tư phát triển và chỉ thường xuyên cho
+5|506.9|các hoạt động kinh tê theo quy định của pháp luật về ngân sách nhà nước; Quỹ hồ
+5|526.3|trợ đầu tư theo quy định của pháp luật về đâu tư;
+5|542.2|c) Nguồn vốn vay, đóng góp, tài trợ, đầu tư của các doanh nghiệp, tô chức,
+5|560.5|cá nhân trong và ngoài nước bao gôm Quỹ phát triển khoa học và công nghệ
+5|576.7|của doanh nghiệp và các quỹ, nguôn tài chính hợp pháp khác theo quy định của
+5|599.4|pháp luật.
+5|613.8|2. Việc lập kế hoạch, dự toán, phân bô, quản lý, sử dụng ngân sách nhà nước
+5|630.7|hàng năm quy định tại điểm a khoản 1 Điêu này thực hiện theo quy định.của pháp
+5|647.3|luật về ngân sách nhà nước; khoa học, công nghệ và đôi mới sáng tạo; đầu tư
+5|669.2|công; chuyên đôi sô.
+5|684.0|3. Chính phủ quy định nội dung chỉ, lập dự toán, phân bỏ, quản lý, sử dụng
+5|702.0|nguôn tài chính quy định tại điểm a khoản 1 Điều này; hướng dân sử dụng các
+5|718.6|nguôn tài chính cho phát triển công nghiệp công nghệ số quy định tại khoản Ì
+5|741.6|Điều này.
+6|62.3|Điều 12. Các hành vi bị nghiêm cấm
+6|86.0|1. Lợi dụng hoạt động công nghiệp công nghệ số xâm phạm đến lợi ích quốc
+6|103.3|gia, dân tộc, quốc phòng, an ninh quốc gia, trật tự, an toàn xã hội, lợi ích công
+6|120.6|cộng; quyền con người, quyền công dân, quyên và lợi ích hợp pháp của tô chức,
+6|141.1|cá nhân; ảnh hưởng đạo đức xã hội, sức khỏe, tính mạng của con người.
+6|160.2|2. Vi phạm quyền sở hữu trí tuệ trong công nghiệp công nghệ số.
+6|179.6|3. Sử dụng sản phẩm, dịch vụ công nghệ số để thực hiện hành vi vi phạm
+6|201.2|pháp luật.
+6|219.6|4. Giả mạo, gian dối để được hưởng chính sách ưu đãi, hỗ trợ của Nhà nước;
+6|235.8|để được loại trừ trách nhiệm trong thử nghiệm có kiểm soát sản phẩm, dịch vụ
+6|254.9|ứng dụng công nghệ số.
+6|275.8|5. Cân trở hoạt động hợp pháp; hỗ trợ hoạt động bất hợp pháp về công nghiệp
+6|293.4|công nghệ số của tổ chức, cá nhân.
+6|314.6|6. Sử dụng, cung cấp, triển khai hệ thống trí tuệ nhân tạo để xâm phạm lợi
+6|331.9|ích quốc gia, dân tộc, quốc phòng, : an ninh quốc BÌA, trật tự, an toàn xã hội, lợi ích
+6|349.6|công cộng; quyền con người, quyền công dân, quyên và lợi ích hợp pháp của tổ
+6|367.2|chức, cá nhân và phá hoại thuần phong mỹ tục.
+6|412.6|Chương II
+6|426.6|PHÁT TRIÊN CÔNG NGHIỆP CÔNG NGHỆ SÓ
+6|473.4|Mục 1
+6|487.1|HOẠT ĐỘNG CÔNG NGHIỆP CÔNG NGHỆ SÓ
+6|504.4|VÀ SẢN PHẢM, DỊCH VỤ CÔNG NGHỆ SÓ
+6|545.8|Điều 13. Hoạt động công nghiệp công nghệ số
+6|569.2|1. Hoạt động. công nghiệp công nghệ số bao gồm sản xuất sản phẩm công
+6|586.8|nghệ số và cung cấp dịch vụ công nghệ số.
+6|607.7|2. Sản xuất sản phẩm công nghệ số là việc thực hiện một hoặc một số công
+6|624.6|việc nghiên cứu và phát triển, thiết kế, lắp Tắp, chế tạo, thử nghiệm, kiểm thử sản
+6|641.9|phẩm công nghệ số và các công việc khác để sản xuất ra các sản phẩm công nghệ
+6|663.8|SÔ Sau:
+6|680.8|a) Sản phẩm phần cứng là sản phẩm thiết bị công nghệ số, bộ phận ‹ của thiết
+6|697.3|bị công nghệ số, bao gồm: máy tính, thiết bị mạng, thiết bị ngoại vi; thiết bị viễn
+6|713.2|thông; thiết bị đa phương tiện; thiết bị truyền dẫn; thiết bị điện tử; thiết bị điện tử
+6|732.2|tích hợp công nghệ số; bộ phận và cụm linh kiện, linh kiện điện tử, chip bán dẫn
+6|749.9|và các sản phẩm phần cứng khác;
+6|770.8|b) Sản phẩm phần mềm là tập hợp các hướng dẫn, lệnh, đữ liệu số được thiết
+7|55.1|kế để điều khiển thiết bị công nghệ số thực hiện chức năng nhất định, bao gồm:
+7|76.0|phần mềm hệ thống; phần mềm ứng dụng; phân mêm tiện ích; phần mềm công
+7|96.8|cụ; phân mêm nên tảng sô và các phân mềm khác;
+7|111.6|c) Sản phẩm nội dung số là thông tỉn được tạo ra, xử lý, lưu trữ và phân phối
+7|132.1|đưới dạng dữ liệu số, phục vụ mục đích giải trí, giáo dục, truyền thông, thương
+7|149.4|mại hoặc các nhu câu xã hội khác. Sản phẩm nội dung số bao gồm: văn bản, dữ
+7|168.1|liệu số, hình ảnh, bản ghi âm, bản ghi hình hoặc các định dạng số khác.
+7|184.3|3. Cung cấp dịch vụ công nghệ số là việc thực hiện một hoặc một số hoạt
+7|205.2|động: tư vần, thiệt kế, cài đặt, tích hợp, quản lý, vận hành, đào tạo, số hóa, xử lý
+7|222.8|đữ liệu, bảo hành, bảo trì, sửa chữa, tân trang, xuất bản, phân phối sản phẩm công
+7|240.8|nghệ số; cung câp các sản phầm công nghệ số dưới dạng dịch vụ và dịch vụ công
+7|265.3|nghệ số khác.
+7|281.2|4. Chính phủ quy định chỉ tiết Điều này.
+7|300.6|Điều 14. Sản phẩm, dịch vụ công nghệ số trọng điểm
+7|321.5|1. Sản phẩm, dịch vụ công nghệ số trọng điểm là sản phẩm, dịch vụ công
+7|343.4|nghệ số đáp ứng một trong những tiêu chí sau:
+7|363.2|a) Thị trường trong nước có nhu cầu lớn và tạo ra giá trị gia tăng cao;
+7|379.8|b) Thị trường thế giới đang có nhu cầu và có tiềm năng xuất khẩu;
+7|402.5|c) Thực hiện các nhiệm vụ trọng điểm chuyển đôi số quốc gia; có tác động
+7|421.6|tích cực, đột phá về đôi mới công nghệ và hiệu quả kinh tê các ngành, lĩnh vực.
+7|438.5|2. Bộ trưởng Bộ Khoa học và Công nghệ ban hành Danh mục sản phẩm, dịch
+7|459.7|vụ công nghệ số trọng điêm trong từng thời kỳ phù hợp với yêu câu quản lý của
+7|481.0|các ngành, lĩnh vực. ,
+7|496.8|Điều 15. Sản phẩm, dịch vụ công nghệ số hạn chế chuyên giao
+7|515.9|Danh mục sản phẩm, dịch vụ công nghệ số hạn chế chuyển giao; thấm quyên,
+7|537.5|trình tự, thủ tục xem xét chấp thuận chuyển giao đôi với sản phẩm, dịch vụ công
+7|554.0|nghệ số hạn chế chuyên giao được thực hiện theo quy định của pháp luật về
+7|575.6|chuyển giao công nghệ và pháp luật khác có liên quan.
+7|618.8|Mục 2
+7|631.1|NGHIÊN CỨU VÀ PHÁT TRIÊN
+7|647.6|SÂN PHẢM, DỊCH VỤ CÔNG NGHỆ SÓ
+7|688.7|Điều 16. Thúc đẩy nghiên cứu và phát triển sản phẩm, dịch vụ công nghệ số
+7|712.4|1. Hoạt động nghiên cứu và phát triển sản phẩm, dịch vụ công nghệ số được
+7|732.6|hưởng ưu đãi cao nhật theo quy định pháp luật về khoa học, công nghệ và đôi mới
+7|758.2|sáng tạo; chuyển đôi số.
+7|770.0|2. Nhà nước bố trí kinh phí đề thực hiện, hỗ trợ nghiên cứu và phát triển sản
+8|45.7|§
+8|64.1|phẩm, dịch vụ công nghệ số từ nguồn tài chính cho phát triển công nghiệp công
+8|81.7|nghệ số quy định tại Điều 11 của Luật này.
+8|103.7|3. Tổ chức, cá nhân thực hiện hoạt động nghiên cứu và phát triển công nghệ
+8|121.7|số được ưu tiên, tạo điều kiện sử dụng trang thiết bị tại phòng thí nghiệm trọng
+8|139.3|điểm quốc gia, cơ sở ươm tạo công nghệ, cơ sở ươm tạo công nghệ cao, ươm tạo
+8|160.2|doanh nghiệp công nghệ cao, cơ sở ươm tạo doanh nghiệp khoa học và công nghệ,
+8|177.8|cơ sở nghiên cứu khoa học và công nghệ của nhà nước.
+8|198.7|4. Các khoán chi của doanh nghiệp cho nghiên cứu và phát triển công nghệ
+8|214.6|số được tăng mức chỉ bổ sung khi xác định thu nhập chịu thuế thu nhập doanh
+8|232.9|nghiệp theo quy định pháp luật về thuế thu nhập doanh nghiệp.
+8|252.7|Điều 17. Phát triển cơ sở nghiên cứu và phát triển công nghệ số
+8|276.8|1. Bộ, cơ quan ngang Bộ, chính quyền địa phương ưu tiên đầu tư thành lập
+8|293.8|và phát triển các cơ sở thực hiện hoạt động nghiên cứu và phát triển, đỗi mới sáng
+8|311.4|tạo công nghệ số trong các ngành, lĩnh vực, địa bàn thuộc phạm vi, nhiệm vụ,
+8|329.0|quyền hạn được phân công phù hợp với mục tiêu phát triển kinh tế - xã hội, định
+8|346.7|hướng phát triển công nghiệp công nghệ số từng thời kỳ.
+8|369.0|2. Nhà nước ưu tiên bố trí nguồn lực và cân đối ngân sách nhà nước hằng
+8|386.6|năm để hỗ trợ, tài trợ kinh phí cho các chương trình, nhiệm vụ nghiên cứu và phát
+8|404.3|triển, đôi mới sáng tạo công nghệ số của tổ chức, doanh nghiệp từ nguồn tài chính
+8|421.6|cho phát triển công nghiệp công nghệ số quy định tại Điều 11 của Luật này.
+8|468.7|Mục 3
+8|482.8|NHÂN LỰC CÔNG NGHIỆP CÔNG NGHỆ SÓ
+8|524.9|Điều 18. Phát triển nhân lực công nghiệp công nghệ số
+8|547.9|1. Nhà nước có chính sách hỗ trợ phát triển nhân lực công nghiệp công nghệ
+8|565.9|số trong cơ sở giáo đục như sau:
+8|587.5|a) Thúc đây hoạt động đào tạo, đào tạo lại, bồi dưỡng về công nghệ số trong
+8|604.8|hệ thống giáo dục quốc dân;
+8|619.9|b) Có chính sách tín dụng ưu đãi về lãi suất, điều kiện và thời bạn vay tiền
+8|643.7|cho người học ngành đào tạo về công nghệ số theo quy định của pháp luật về giáo
+8|664.6|dục, tài chính;
+8|683.6|c) Có chính sách cấp học bổng, trợ cấp xã hội; miễn, giảm học phí, hỗ trợ
+8|700.9|tiền học phí và chỉ phí sinh hoạt cho người học ngành đào tạo về công nghệ số
+8|718.2|theo quy định của pháp luật về giáo dục, tài chính;
+8|738.0|d) Phát triển nền tảng dạy và học trực tuyến mở, mô hình đào tạo công nghệ
+8|757.1|số thích ứng với quá trình chuyển đổi số, đào tạo liên ngành kết hợp giữa công
+8|774.7|nghệ số và các ngành, lĩnh vực khác;
+9|33.5|9 “*
+9|53.6|đ) Hỗ trợ đầu tư cơ SỞ vật chất bao gồm thiết bị đào tạo, phòng thí nghiệm,
+9|69.5|bản quyền phần mềm, nền tảng số dùng chung và công cụ kỹ thuật cân thiết khác
+9|88.9|phục vụ đào tạo nhân lực công nghiệp công nghệ số.
+9|111.2|2. Nhà nước có chính sách hỗ trợ phát triển nhân lực công nghiệp công nghệ
+9|132.1|số trong doanh nghiệp và cơ quan nhà nước như sau:
+9|150.1|a) Hỗ trợ đánh giá kỹ năng công nghệ số;
+9|173.5|b) Hỗ trợ hợp tác, kết nối giữa doanh nghiệp với viện nghiên cứu, cơ Sở giáo
+9|191.2|dục đại học, cơ sở giáo dục nghề nghiệp trong đào tạo nhân lực công nghiệp công
+9|208.4|nghệ số, trong đó ưu tiên doanh nghiệp nhỏ và vừa;
+9|227.9|c) Tổ chức tập huấn, bồi dưỡng nâng cao kiến thức, kỹ năng công nghệ số
+9|249.1|cho nhân lực công nghiệp công nghệ số; ˆ
+9|267.5|d) Hỗ trợ thu nhập tăng thêm đối với người làm công tác chuyên trách về
+9|285.1|công nghiệp công nghệ số theo vị trí việc làm được cơ quan, người có thẩm quyền
+9|311.4|phê duyệt.
+9|326.9|3. Địa phương có chính sách hỗ trợ phát triển nhân lực công nghiệp công
+9|344.2|nghệ số làm việc tại các dự án nghiên cứu, sản xuất sản phẩm công nghệ số trọng
+9|363.2|điểm, chip bán dẫn, hệ thống trí tuệ nhân tạo như sau:
+9|382.7|a) Hỗ trợ một phần chỉ phí thuê nhân lực công nghiệp công nghệ số chất
+9|409.3|lượng cao; -
+9|420.5|b) Hỗ trợ một phần chi phí đào tạo, đào tạo lại, bồi dưỡng nâng cao chất
+9|445.3|lượng nguồn nhân lực của doanh nghiệp.
+9|462.6|4. Khuyến khích các tổ chức, cá nhân đào tạo, đào tạo lại, bồi dưỡng, đánh
+9|479.2|giá, công nhận kỹ năng công nghệ số của người học theo các chuẩn quốc tế, chuân
+9|501.8|khu vực, chuẩn nước ngoài được công nhận rộng rãi.
+9|518.8|5. Trách nhiệm của Bộ, cơ quan ngang Bộ, Hội đồng nhân dân cấp tỉnh:
+9|540.7|a) Bộ Giáo dục và Đào tạo thực hiện quy định tại khoản 1 Điều này; Bộ Khoa
+9|558.7|học và Công nghệ thực hiện quy định tại khoản 2 Điều này từ nguồn tài chính cho
+9|577.4|phát triển công nghiệp công nghệ số quy định tại Điều 11 của Luật này;
+9|599.4|b) Hội đồng nhân dân cấp tỉnh bố trí ngân sách địa phương, quy định tiêu
+9|617.4|chí, điều kiện, trình tự, thủ tục, nội dung và mức hỗ trợ quy định tại khoản 3
+9|639.0|Điều này.
+9|654.5|Điều 19. Thu hút nguồn nhân lực công nghiệp công nghệsố chất lượng cao
+9|678.6|1. Nhân lực công nghiệp công nghệ số chất lượng cao là người Việt Nam,
+9|696.6|người Việt Nam ở nước ngoài, người nước ngoài đáp ứng tiêu chí theo quy định
+9|720.0|của Chính phủ.
+9|735.5|2. Nhân lực công nghiệp công nghệ số chất lượng cao là người nước ngoài
+9|753.5|được cấp thẻ tạm trú có thời hạn 05 năm và được gia hạn theo quy định pháp luật
+10|57.2|về nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam. Vợ
+10|73.8|hoặc chồng, con dưới 18 tuổi của nhân lực công nghiệp công nghệ số chất lượng
+10|91.4|cao là người nước ngoài được cấp thẻ tạm trú với thời hạn tương ứng với thời hạn
+10|108.4|cấp cho nhân lực công nghiệp công nghệ số chất lượng cao; được chính quyền địa
+10|126.0|phương và các cơ quan chức năng tạo điều kiện, hỗ trợ về thủ tục khi tìm kiếm
+10|144.4|việc làm và tuyển sinh, học tập tại các cơ sở giáo dục tại Việt Nam.
+10|165.2|3. Nhân lực công nghiệp công nghệ số chất lượng cao được hưởng ưu đãi
+10|182.5|thuế thu nhập cá nhân theo quy định của pháp luật về thuế thu nhập cá nhân.
+10|203.8|4. Chính sách thu hút nhân lực công nghiệp công nghệ số trong cơ quan
+10|225.0|nhà nước:
+10|242.6|a) Nhân lực trong tổ chức, doanh nghiệp là công dân Việt Nam, có nguyện
+10|259.6|vọng, đáp ứng tiêu chí nhân lực công nghiệp công nghệ số chất lượng cao thì được
+10|276.8|xem xét, quyết định tiếp nhận vào làm công chức, viên chức mà không cần thông
+10|293.4|qua thi tuyên, xét tuyển; được xem xét bỗ nhiệm chức vụ lãnh đạo quản lý mà
+10|311.4|không cần đáp ứng điều kiện về thời gian công tác, quy hoạch và các điều kiện
+10|328.7|khác theo quy định nếu cơ quan, đơn vị có nhu cầu; được hưởng các chính sách
+10|346.3|thu hút, trọng dụng, đãi ngộ khác của Nhà nước đối với nhân lực chất lượng cao
+10|364.0|theo quy định của pháp luật về cán bộ, công chức, pháp luật về viên chức;
+10|385.6|b) Trường hợp công chức, viên chức đã chuyển sang làm việc tại tổ chức,
+10|402.5|đoanh nghiệp, đáp ứng tiêu chí nhân lực công nghiệp công nghệ số chất lượng
+10|419.8|cao, có nguyện vọng quay lại làm công chức, viên chức thì được ưu tiên tiếp nhận
+10|437.4|vào làm công chức, viên chức, bố trí vị trí việc làm phù hợp với chuyên môn,
+10|453.2|nghiệp vụ, được hưởng chế độ, chính sách về lương, phụ cấp, ngạch công chức,
+10|472.0|hạng chức danh nghề nghiệp viên chức và các chế độ, chính sách khác tương
+10|488.2|đương hoặc cao hơn chế độ, chính sách đã được hưởng trước đây; được xem xét
+10|506.5|là trường hợp đặc biệt khi bổ nhiệm chức vụ lãnh đạo, quản lý nếu cơ quan, đơn
+10|524.5|vị có nhu cầu;
+10|547.2|c) Nhân lực công nghiệp công nghệ số chất lượng cao trong tổ chức, doanh
+10|565.9|nghiệp công nghệ sô được tiệp nhận có thời hạn làm việc tại cơ quan nhà nước
+10|579.2|hoặc đơn vị sự nghiệp công lập trên cơ sở thống nhất của người đứng đầu cơ quan,
+10|595.4|đơn vị và tô chức, doanh nghiệp về hình thức tiếp nhận, thời gian làm việc, vị trí
+10|610.6|việc làm và quyền. lợi của người được tiếp nhận; đồng thời bảo đảm sự đồng thuận
+10|628.2|của người được tiếp nhận;
+10|649.8|d) Công chức, viên chức có năng lực, trình độ chuyên môn, nghiệp vụ về
+10|665.6|công nghệ số có thê được điều động, luân chuyên, biệt phái sang cơ quan, tổ chức
+10|684.4|khác theo quy định của pháp luật về cán bộ, công chức, pháp luật về viên chức.
+10|703.1|Điều 20. Thu hút, trọng đụng nhân tài công nghệ số
+10|724.7|1. Nhân tài công nghệ số là nhân lực công nghiệp công nghệ số chất lượng
+10|742.0|cao đáp ứng tiêu chí nhân tài trong lĩnh vực khoa học, công nghệ và đổi mới sáng
+10|759.6|tạo theo quy định của pháp luật về khoa học, công nghệ và đổi mới sáng tạo.
+11|40.7|HH
+11|58.0|2. Chính sách hỗ trợ, ưu đãi đối với nhân tài công nghệ số:
+11|78.1|a) Được hưởng các ưu đãi đối với nhân lực công nghiệp công nghệ số chất
+11|99.4|lượng cao quy định tại khoản 2 và khoản 3 Điều 19 của Luật này;
+11|121.3|b) Được hưởng cơ chế đặc biệt về lương, thưởng cạnh tranh với mức lương,
+11|137.2|thưởng trên thế giới; được ưu tiên tuyến dụng, sử dụng, bô nhiệm theo quy định
+11|160.2|pháp luật về cán bộ, công chức; viên chức;
+11|176.0|c) Được hỗ trợ về môi trường làm việc, không gian sống, nhà ở, phương tiện
+11|203.0|đi lại; :
+11|216.7|d) Được hỗ trợ tham gia hoạt động hợp tác quốc tế về công nghiệp công
+11|242.6|nghệ sô;
+11|256.0|đ) Được hỗ trợ tài chính và cơ sở vật chất cho nghiên cứu và phát triển trong
+11|277.9|lĩnh vực công nghệ số;
+11|295.6|e) Được tôn vinh, khen thưởng theo quy định của pháp luật về thị đua,
+11|321.5|khen thưởng.
+11|338.0|3. Chính phủ quy định chỉ tiết Điều này.
+11|384.1|Mục 4
+11|396.4|HẠ TÀNG CÔNG NGHIỆP CÔNG NGHỆ SÓ
+11|437.8|Điều 21. Đầu tư; thu hút nguồn lực phát triển hạ tằng công nghiệp công nghệ số
+11|461.9|c1, Hoạt động đầu tư xây dựng hạ tầng công nghiệp công nghệ số là ngành,
+11|481.3|nghề đặc biệt ưu đãi đâu tư, được hưởng ưu đãi, hỗ trợ theo quy định của pháp
+11|500.0|luật về đầu tư; thuế; đất đai và pháp luật khác có liên quan.
+11|514.4|2. Nhà nước ưu tiên bố trí nguồn vốn ngân sách để đầu tư xây dựng hạ tầng
+11|537.8|công nghiệp công nghệ sô thiệt yêu, dùng chung như sau:
+11|553.0|a) Cơ sở nghiên cứu, thiết kế, sản xuất thử nghiệm sản phẩm, dịch vụ công
+11|578.2|nghệ số; :
+11|590.8|b) Phòng thí nghiệm trọng điểm dùng chung quốc gia về công nghệ số;
+11|611.3|c) Cơ sở đo kiểm, thử nghiệm, đánh giá sản phẩm, dịch vụ công nghệ số;
+11|640.4|đd) Trung tâm dữ liệu;
+11|658.4|đ) Khu công nghệ số tập trung;
+11|677.2|e) Hạ tầng công nghiệp công nghệ số thiết yêu, dùng chung khác.
+11|697.0|3. Hạ tầng công nghiệp công nghệ số được nhà nước đầu tư quy định tại
+11|715.3|khoản 2 Điều này là một loại tài sản kêt cấu hạ tầng và được quản lý, khai thác,
+11|733.3|vận hành theo quy định của pháp luật về quản lý, sử dụng tài sản công.
+11|750.6|4. Tổ chức, doanh nghiệp được nhập khẩu dây chuyền công nghệ, thiết bị,
+11|770.4|máy móc, công cụ đã qua sử dụng phục vụ hoạt động đào tạo, nghiên cứu và phát
+12|63.0|triển sản phẩm, dịch vụ công nghệ số đáp ứng tiêu chí do Bộ trưởng Bộ Khoa học
+12|82.8|và Công nghệ quy định.
+12|97.2|5. Chính phủ quy định chỉ tiết Điều này.
+12|120.2|Điều 22. Thành lập, mớ rộng khu công nghệ số tập trung
+12|144.0|1. Điều kiện thành lập, mở rộng khu công nghệ số tập trung:
+12|165.6|a) Phù hợp với chính sách của Nhà nước về phát triển công nghệ số, công
+12|185.0|nghiệp công nghệ số;
+12|203.4|b) Phù hợp với định hướng, mục tiêu của quy hoạch ngành quốc gia, quy
+12|220.0|hoạch vùng, quy. hoạch tỉnh và quy hoạch sử dụng đất của địa phương;
+12|241.2|c) Có quy mô diện tích, phân khu chức năng phù hợp bảo đảm điều kiện
+12|260.6|thuận lợi đê phát triên công nghiệp công nghệ sô;
+12|281.2|d) Có phương án thành lập, mở rộng phù hợp với chức năng của khu công
+12|298.1|nghệ sô tập trung; đáp ứng quy định về bảo đảm quôc phòng, an ninh, bảo vệ môi
+12|312.1|trường và ứng phó với biến đổi khí hậu, bảo vệ tài nguyên thiên nhiên và di tích
+12|331.9|lịch sử, văn hóa, di sản thiên nhiên;
+12|349.9|đ) Điều kiện khác phù hợp với thực tiễn phát triển và yêu cầu quản lý.
+12|371.9|2. Việc thành lập, mở rộng khu công nghệ số tập trung được thực hiện thông
+12|389.5|qua lập dự án đầu tư xây dựng và kinh doanh kết cấu hạ tầng khu công nghệ số
+12|410.4|tập trung theo các phương thức:
+12|428.8|a) Sử dụng ngân sách nhà nước theo quy định của pháp luật về đầu tư công;
+12|450.7|b) Đầu tư theo phương thức đối tác công tư;
+12|473.0|c) Sử dụng vốn doanh nghiệp.
+12|493.6|3. Trình tự, thủ tục lập dự án đầu tư xây dựng và kinh doanh kết cầu hạ tằng
+12|511.9|khu công nghệ số tập trung:
+12|533.5|a) Dự án đầu tư sử dụng ngân sách nhà nước thực hiện theo quy định của
+12|551.2|Luật này, pháp luật về đầu tư công; ngân sách nhà nước; quản lý, sử dụng tài sản
+12|571.3|công và pháp luật khác có liên quan.
+12|590.0|Trường hợp nhà đầu tư thực hiện dự án đầu tư trong khu công nghệ số tập
+12|607.7|trung, Ủy ban nhân dân cấp tỉnh quyết định chấp thuận chủ trương đầu tư đồng
+12|625.3|thời chấp thuận nhà đầu tư không thông qua đấu giá quyền sử dụng đất, đấu thầu
+12|643.0|lựa chọn nhà đầu tư. Trình tự, thủ tục chấp thuận chủ trương đầu tư thực hiện theo
+12|663.5|quy định pháp luật về đâu tư;
+12|682.2|b) Dự án đầu tư theo phương thức đối tác công tư thực hiện theo quy định
+12|700.2|pháp luật về đầu tư theo phương thức đối tác công tư;
+12|721.1|c) Dự án đầu tư sử dụng vốn doanh nghiệp thực hiện theo quy định của pháp
+12|738.7|luật về đầu tư và công nghiệp công nghệ số.
+12|759.6|4. Khu công nghệ số tập trung được xác định là đã được thành lập, mở rộng
+13|40.0|13.
+13|60.8|kể từ ngày cấp có thẩm quyền:
+13|77.4|a) Phê duyệt chủ trương đầu tư dự án đầu tư xây đựng và kinh doanh kết cầu
+13|96.5|hạ tâng khu công nghệ số tập trung đổi với dự án sử dụng vôn đầu tư công quy
+13|118.4|định tại điểm a khoản 2 Điều này;
+13|135.4|b) Phê duyệt chủ trương đầu tư dự án đầu tư xây dựng và kinh doanh kết cấu
+13|153.0|hạ tâng khu công nghệ số tập trung đối với dự án thực hiện theo phương thức đối
+13|174.2|tác công tư quy định tại điểm b khoản 2 Điều này;
+13|192.6|c) Chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư hoặc chấp
+13|210.2|thuận nhà đầu tư thực hiện dự án đầu tư xây dựng và kinh doanh kết cầu hạ tầng
+13|230.4|khu công nghệ số tập trung đối với dự án sử dụng vốn doanh nghiệp quy định tại
+13|251.3|điểm c khoản 2 Điều này. .
+13|268.9|5. Chính phủ quy định chỉ tiết khoản 1 và khoản 3 Điều này.
+13|289.4|Điều 23. Công nhận khu chúc năng là khu công nghệ số tập trung
+13|311.4|1. Khu chức năng đang có hoạt động công nghiệp công nghệ số được xem
+13|332.3|xét công nhận là khu công nghệ số tập trung khi đáp ứng các tiêu chí sau:
+13|351.7|a) Phù hợp với định hướng, mục tiêu của quy hoạch ngành quốc gia có liên
+13|373.3|quan đến khu công nghệ số tập trung và quy hoạch tỉnh;
+13|391.3|b) Đáp ứng các tiêu chí về chức năng, quy mô diện tích, quy hoạch xây dựng,
+13|412.2|nhân lực của khu công nghệ số tập trung.
+13|429.1|2. Ủy ban nhân dân cấp tỉnh quyết định công nhận khu công nghệ số tập
+13|451.4|trung quy định tại khoản l Điều này.
+13|470.9|3. Chính phủ quy định chi tiết khoản 1 Điều này; trình tự, thủ tục công nhận
+13|491.8|khu công nghệ số tập trung. - :
+13|509.4|Điều 24. Ưu đãi đối với khu công nghệ số tập trung
+13|529.2|1. Khu công nghệ số tập trung được áp dụng chính sách ưu đãi đầu tư đối với
+13|549.7|địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn theo quy định của pháp
+13|571.7|luật về đầu tư và pháp luật khác có liên quan.
+13|585.7|2. Dự án đầu tư xây dựng và kinh.doanh kết cấu hạ tầng khu công nghệ số
+13|605.9|tập trung, dự án đầu tư về lĩnh vực công nghiệp công nghệ sô trong khu công nghệ
+13|623.2|số tập trung được áp dụng chính sách ưu đãi đầu tư đối với ngành, nghê đặc biệt
+13|640.8|ưu đãi đầu tư theo quy định của pháp luật về đầu tư và pháp luật khác có liên quan.
+13|658.1|3. Dự án đầu tư xây dựng và kinh doanh kết cấu hạ tầng khu công nghệ số
+13|678.2|tập trung và dự án đầu tư về lĩnh vực công nghiệp công nghệ số có sử dụng đât tại
+13|695.5|khu công nghệ sô tập trung được miễn, giảm tiền thuê đất theo quy định pháp luật
+13|717.8|về đất đai và pháp luật khác có liên quan.
+13|730.8|4. Nhà đầu tư thực hiện dự án đầu tư xây dựng và kinh doanh kết cấu hạ tầng
+13|751.7|khu công nghệ số tập trung có thê được nhà nước hễ trợ:
+14|59.8|a) Đầu tư hệ thống hạ tầng kỹ thuật bên trong khu và các hạ tầng kết nối đến
+14|76.7|khu gồm đường giao thông, điện, nước sạch, cấp nước, thoát nước, thu gom và xử
+14|94.0|lý nước thải, chất thải rắn và công trình khác;
+14|114.5|b) Tổ chức hệ thống giao thông vận chuyên hành khách công cộng đến khu
+14|131.8|công nghệ số tập trung.
+14|152.6|5. Dự án đầu tư xây dựng nhà ở, công trình dịch vụ, tiện ích công cộng cho
+14|169.6|người lao động làm việc trong khu công nghệ số tập trung được hưởng ưu đãi
+14|186.8|theo quy định của pháp luật về nhà ở; kinh doanh bắt động sản và pháp luật khác
+14|207.0|có liên quan.
+14|223.6|Điều 25. Quản lý, vận hành, sử dụng và khai thác tài sản kết cầu hạ tầng khu công
+14|241.2|nghệ số tập trung
+14|264.2|1. Kết câu hạ tầng khu công nghệ số tập trung bao gồm:
+14|285.1|a) Hạ tầng số gồm mạng viễn thông và Internet; hệ thống thông tin, trung
+14|302.0|tâm dữ liệu, hệ thống giám sát và bảo đảm an toàn thông tin;
+14|322.6|b) Cơ sở nghiên cứu, thiết kế, chế tạo, đo kiểm, sản xuất thử nghiệm; phòng
+14|342.7|thí nghiệm;
+14|360.4|c) Các tòa nhà, nhà xưởng sản xuất;
+14|379.8|d) Hệ thông hạ tầng kỹ thuật gồm đường giao thông, điện, nước sạch, cấp
+14|398.2|nước, thoát nước, thu gom và xử lý nước thải, chất thải rắn và hệ thống hạ tầng
+14|418.7|kỹ thuật khác;
+14|436.0|đ) Các công trình khác phục vụ hoạt động của khu công nghệ số tập trung.
+14|456.1|2. Kết cấu hạ tầng khu công nghệ số tập trung được đầu tư bằng nguồn vốn
+14|476.6|ngân sách nhà nước thì được quản lý, sử dụng và khai thắc theo quy định của pháp
+14|491.0|luật về quản lý, sử đụng tài sản công.
+14|511.6|3. Đơn vị quản lý, vận hành và khai thác khu công nghệ số tập trung là tổ
+14|528.5|chức được thành lập hoặc được giao nhiệm vụ để thực hiện công tác quản lý, vận
+14|545.4|hành và khai thác khu công nghệ số tập trung; cung ứng dịch vụ phục vụ cho hoạt
+14|561.2|động đầu tư, sản xuất, kinh doanh sản phẩm công nghệ số và các hoạt động khác
+14|580.0|có liên quan của doanh nghiệp trong khu công nghệ số tập trung.
+14|600.8|4. Chính phủ quy định chỉ tiết Điều này.
+14|647.3|Mục 5
+14|661.3|DỮ LIỆU SÓ TRONG HOẠT ĐỘNG CÔNG NGHIỆP CÔNG NGHỆ SỐ
+14|704.5|Điều 26. Quản lý, thúc đấy phát triển dữ liệu số trong hoạt động công nghiệp công
+14|721.1|nghệ số
+14|743.4|1. Nhà nước có chính sách quản lý, thúc đây phát triển dữ liệu số trong hoạt
+14|763.6|động công nghiệp công nghệ số.
+15|47.9|2. Tổ chức, doanh nghiệp, cá nhân cung cấp sản phẩm, dịch vụ công nghệ số
+15|64.4|không được áp đặt, gây trở ngại thương mại, kỹ thuật và biện pháp khác nhằm
+15|86.4|ngăn cản khách hàng thực hiện lưu trữ đỡữ liệu số được tạo ra khi sử dụng sản
+15|102.2|phẩm, dịch vụ công nghệ số hoặc chuyển sang sử dụng trên sản phẩm, dịch vụ
+15|124.9|công nghệ sô của tô chức, doanh nghiệp, cá nhân khác.
+15|141.8|Điều 27. Bảo đầm chất lượng đữ liệu số trong công nghiệp công nghệ số
+15|163.4|1. Bảo đảm chất lượng dữ liệu số trong công nghiệp công nghệ số là bảo
+15|180.7|đảm tính chính xác, hợp lệ, toàn vẹn, đầy đủ, cập nhật kịp thời, thống nhất của
+15|208.1|dữ liệu số.
+15|220.0|2. Khuyến khích tổ chức, doanh nghiệp, cá nhân tự đánh giá, công bồ về chất
+15|239.4|lượng dữ liệu số trong hoạt động công nghiệp công nghệ số trước khi đưa sản
+15|261.0|phẩm, dịch vụ công nghệ số ra thị trường. ˆ
+15|278.3|3. Bộ trưởng Bộ Khoa học và Công nghệ có trách nhiệm hướng dẫn việc áp
+15|294.1|dụng tiêu chuân, quy chuẩn kỹ thuật quốc gia về bảo đảm chất lượng dữ liệu số
+15|316.1|trong công nghiệp công nghệ số theo quy định của pháp luật về dữ liệu.
+15|363.2|Mục 6
+15|377.3|HỖ TRỢ, ƯU ĐÃI ĐẦU TƯ
+15|392.4|CHO HOẠT ĐỘNG CÔNG NGHIỆP CÔNG NGHỆ SÓ
+15|436.0|Điều 28. Hỗ trợ, ưu đãi đầu tư đối với sản xuất sản phẩm, cung cấp dịch vụ công
+15|459.0|nghệsố
+15|474.1|1. Sản xuất sản phẩm, cung cấp dịch vụ công nghệ số là ngành, nghề ưu đãi
+15|490.7|đầu tư, được hưởng các ưu đãi, hỗ trợ theo quy định của pháp luật về đầu tư; thuế;
+15|516.6|đất đai và pháp luật khác có liên quan.
+15|527.4|2. Sản xuất sản phẩm, cung cấp dịch vụ công nghệ số trọng điểm; sản xuất
+15|546.5|sản phẩm phần mềm; phát triển hệ thống trí tuệ nhân tạo; nghiên cứu và phát triển,
+15|565.2|thiết kế, sản xuất, đóng gói, kiểm thử sản phẩm chip bán dẫn; đầu tư xây dựng
+15|581.4|trung tâm dữ liệu trí tuệ nhân tạo là ngành, nghề đặc biệt ưu đãi đầu tư, được
+15|598.7|hưởng ưu đãi, hỗ trợ theo quy định của pháp luật về đầu tư; thuế; đất đai và pháp
+15|626.0|luật khác có liên quan.
+15|639.0|3. Dự án sản xuất sản phẩm công nghệ số trọng điểm; dự án nghiên cứu và
+15|654.8|phát triển, thiết kế, sản xuất, đóng gói, kiểm thử sản phẩm chip bán dẫn; dự án
+15|671.4|xây dựng trung tâm đữ liệu trí tuệ nhân tạo có quy mô đầu tư lớn thuộc đối tượng
+15|690.1|dự án ưu đãi, hỗ trợ đầu tư đặc biệt theo quy định tại Luật Đầu tư thì được hưởng
+15|706.3|ưu đãi theo quy định của pháp luật về thuế thu nhập doanh nghiệp; đất đại và pháp
+15|734.0|luật khác có liên quan.
+15|746.6|4. Dự án sản xuất sản phẩm công nghệ số trọng điểm; dự án nghiên cứu và
+16|33.8|l6
+16|52.9|phát triển, thiết kế, sản xuất, đóng gói, kiểm thử sản phẩm chip bán dẫn; dự án
+16|71.3|xây dựng trung tâm dữ liệu trí tuệ nhân tạo được nhà nước hỗ trợ trực tiếp chi phí
+16|87.1|đầu tư xây dựng nhà máy, hạ tầng kỹ thuật, trang thiết bị máy móc từ nguồn chỉ
+16|104.0|đầu tư phát triển từ ngân sách địa phương theo quy định của pháp luật về ngân
+16|124.2|sách nhà nước và các quy định pháp luật khác có liên quan.
+16|142.6|Hội đồng nhân dân cấp tỉnh quy định tiêu chí, điều kiện, trình tự, thủ tục, nội
+16|160.2|dung và mức hỗ trợ từ ngân sách địa phương cho các dự án quy định tại khoản
+16|179.3|này phù hợp với điêu kiện của địa phương.
+16|198.4|5. Doanh nghiệp thực hiện dự án sản xuất sản phẩm công nghệ số trọng điểm,
+16|216.4|dự án nghiên cứu và phát triển, thiết kế, sản xuất, đóng gói, kiểm thử sản phẩm
+16|232.6|chip bán dẫn, dự án xây dựng trung tâm dữ liệu trí tuệ nhân tạo được hưởng chế
+16|252.0|độ ưu tiên theo quy định của pháp luật về hải quan.
+16|269.3|Điều 29. Hỗ trợ, ưu đãi dự án khỏi nghiệp sáng tạo trong công nghiệp công nghệ số
+16|293.4|1. Dự án khởi nghiệp sáng tạo trong công nghiệp công nghệ số là ngành,
+16|310.3|nghệ đặc biệt ưu đãi đầu tư, được hưởng ưu đãi, hỗ trợ theo quy định của pháp
+16|328.7|luật về đầu tư; thuê; đât đai và pháp luật khác có liên quan.
+16|348.8|2. Dự án khởi nghiệp sáng tạo trong công nghiệp công nghệ số được hỗ trợ
+16|367.9|kinh phí trực tiêp từ ngần sách địa phương theo theo quy định của Luật Ngân sách
+16|384.1|nhà nước hoặc từ Chương trình phát triển công nghiệp công nghệ số cho các hoạt
+16|400.3|động bao gồm:
+16|421.6|a) Đào tạo phát triển nguồn nhân lực công nghiệp công nghệ số;
+16|443.5|b) Thu hút nguồn nhân lực công nghiệp công nghệ số chất lượng cao, nhân
+16|463.7|tài công nghệ số;
+16|483.1|c) Nghiên cứu và phát triển; sản xuất thử nghiệm;
+16|504.4|d) Tư vấn khởi nghiệp;
+16|526.0|đ) Mua công nghệ và đổi mới công nghệ.
+16|547.2|3. Hội đồng nhân dân cấp tỉnh quy định tiêu chí, điều kiện, trình tự, thủ tục,
+16|565.6|nội dung và mức hỗ trợ từ ngân sách địa phương cho các nội dung quy định tại
+16|582.5|khoản 2 Điều này phù hợp với điều kiện của địa phương.
+16|629.3|Mục 7
+16|643.3|PHÁT TRIÊN THỊ TRƯỜNG CHO CÔNG NGHIỆP CÔNG NGHỆ SÓ
+16|685.1|Điều 30. Hoạt động phát triển thị trường cho doanh nghiệp công nghệ số
+16|708.1|1. Hoạt động phát triển thị trường cho doanh nghiệp công nghệ số:
+16|731.9|a) Cung cập thông tin thị trường, nhu câu, xu hướng phát triên của công nghệ,
+16|748.8|tiêu chuẩn và các chuỗi cung ứng quốc tê về sản phẩm, dịch vụ công nghệ số;
+17|50.8|b) Nâng cao năng lực tổ chức sản xuất, chất lượng sản phẩm, dịch vụ công
+17|69.8|nghệ sô đáp ứng tiêu chuân, quy chuẩn, yêu cầu kỹ thuật trong nước và quốc tê;
+17|90.4|c) Tuyên truyền quảng bá các sản phẩm, dịch vụ công nghệ số Việt Nam trên
+17|112.0|các phương tiện truyền thông;
+17|129.2|d) Thúc đây chuyên đổi số trong hoạt động công nghiệp công nghệ số;
+17|150.1|đ) Tổ chức các hoạt động kết nỗi cung cầu cho doanh nghiệp công nghệ số
+17|168.1|với các tổ chức, cá nhân trong và ngoài nước, ưu tiên các sản phẩm, dịch vụ có
+17|190.1|lợi thê cạnh tranh mà trong nước sản xuất được;
+17|208.1|e) Thúc đẩy hợp tác, liên kết giữa các doanh nghiệp công nghệ số, viện,
+17|228.6|trường để hình thành hệ sinh thái sản xuất sản phẩm, cung cập dịch vụ công
+17|252.0|nghệ số; ï
+17|265.0|g) Hỗ trợ người dân tiếp cận, sử dụng sản phẩm, dịch vụ công nghệ số sản
+17|291.2|xuất trong nước; :
+17|307.4|h) Hỗ trợ doanh nghiệp, cá nhân cung cấp thông tin, quảng bá, giới thiệu,
+17|328.7|trao đỗi, giao dịch sản phẩm, dịch vụ công nghệ sô;
+17|347.4|ï) Các biện pháp khác nhằm phát triển thị trường cho doanh nghiệp công
+17|372.6|nghệ sô.
+17|383.4|2. Các hoạt động phát triển thị trường cho doanh nghiệp công nghệ số quy
+17|403.9|định tại khoản 1 Điều này được thực hiện từ nguồn tài chính cho phát triên công
+17|423.4|nghiệp công nghệ số quy định tại Điều 1 1 của Luật này.
+17|439.6|Điều 31. Ưu đãi thuê, mua sắm sản phẩm, dịch vụ công nghệ số sử dụng vốn ngân
+17|469.1|sách nhà nước :
+17|482.8|1. Các sản phẩm, dịch vụ công nghệ số đáp ứng quy định của Bộ trưởng Bộ
+17|500.8|Khoa học và Công nghệ thì được hưởng ưu đãi về lựa chọn nhà thâu theo quy
+17|520.9|định của pháp luật về đấu thâu.
+17|537.5|2. Đối với gói thầu thuê, mua sắm sản phẩm, dịch vụ công nghệ số sử dụng
+17|554.8|ngân sách nhà nước để thực hiện các nhiệm vụ trọng điểm về chuyển đổi số quốc
+17|572.8|gia hoặc theo yêu cầu tại nghị quyết của Quốc hội, Ủy ban Thường vụ Quốc hội,
+17|592.2|Chính phủ, quyết định của Thủ tướng Chính phủ được thực hiện theo hình thức
+17|610.2|chỉ định thầu hoặc lựa chọn nhà thầu trong trường hợp đặc biệt theo quy định của
+17|632.5|pháp luật về đầu thâu.
+17|652.0|3. Nhà nước đặt hàng cho tổ chức, doanh nghiệp, cá nhân nghiên cứu, sản
+17|666.4|xuất và cung cấp sản phẩm, dịch vụ công nghệ sô trọng điệm; sản phẩm, dịch vụ
+17|684.4|công nghệ sô thuộc các dự án quan trọng quốc gia, dự án có tính chât, yêu câu đặc
+17|700.2|biệt của Chính phủ, Thủ tướng Chính phủ, Bộ, ngành và địa phương thực hiện
+17|716.8|theo quy định pháp luật về khoa học, công nghệ và đổi mới sáng tạo; đầu thâu.
+18|58.3|Mục 8
+18|72.0|PHÁT TRIÊN BÈN VỮNG CÔNG NGHIỆP CÔNG NGHỆ SÓ
+18|114.1|Điều 32. Phát triển bền vững trong công nghiệp công nghệ số
+18|137.2|1. Nhà nước có cơ chế hỗ trợ, ưu tiên thực hiện hoạt động tái sử dụng, tái
+18|154.8|chế, tái sản xuất, tân trang, sửa chữa và chia sẻ nguồn lực đề hình thành chu trình
+18|175.3|khép kín trong công nghiệp công nghệ sô, bảo đảm tiệt kiệm nguồn tài nguyên,
+18|190.4|giảm tác động ô nhiễm môi trường; ưu tiên đầu tư, thuê, nua sắm, đặt hàng sản
+18|207.4|phẩm, dịch vụ công nghệ số thân thiện với môi trường.
+18|229.3|2. Doanh nghiệp công nghệ số có trách nhiệm tuân thủ các quy định pháp
+18|246.6|luật về bảo vệ môi trường; thu hồi, xử lý sản phâm thải bỏ trong công nghiệp công
+18|267.1|nghệ sô; thực hiện nghĩa vụ thuê bảo vệ môi trường theo quy định của pháp luật
+18|282.2|về thuế bảo vệ môi trường, pháp luật về thuế.
+18|303.8|Điều 33. Phát triển sản phẩm, dịch vụ công nghệ số thân thiện môi trường
+18|325.8|1. Sản phẩm, dịch vụ công nghệ số thân thiện môi trường được ưu tiên thực
+18|346.0|hiện mua săm xanh đôi với dự án đầu tư, nhiệm vụ có sử dụng ngân sách nhà nước
+18|364.0|theo quy định của pháp luật về bảo vệ môi trường và pháp luật khác có liên quan.
+18|383.0|2. Nhà nước có cơ chế hỗ trợ tổ chức, doanh nghiệp nghiên cứu, cải tiến,
+18|400.3|chuyên đổi hoạt động công nghiệp công nghệ số đề tạo ra sản phẩm, dịch vụ công
+18|417.6|nghệ số là sân phẩm, dịch vụ thân thiện môi trường theo quy định pháp luật về
+18|436.7|bảo vệ môi trường từ nguôn tài chính cho phát triển công nghiệp công nghệ số
+18|455.0|quy định tại Điêu 11 của Luật này.
+18|499.7|Mục 9
+18|513.4|THÔNG TIN VẺ CÔNG NGHIỆP CÔNG NGHỆ SÓ
+18|555.5|Điều 34. Hệ thống thông tin quốc gia, cơ sở dữ liệu công nghiệp công nghệ số
+18|578.5|1. Hệ thống thông tin quốc gia về công nghiệp công nghệ số do Bộ Khoa học
+18|599.0|và Công nghệ xây dựng, duy trì, nâng câp và quản lý phục vụ công tác quản lý
+18|613.1|nhà nước về công nghiệp công nghệ số; kết nỗi, chia sẻ dữ liệu với các cơ sở dữ
+18|630.4|liệu quốc gia, cơ sở dữ liệu của Bộ, cơ quan ngang Bộ, địa phương.
+18|651.6|2. Cơ sở dữ liệu công nghiệp công nghệ số thuộc Hệ thống thông tin quốc
+18|668.5|gia về công nghiệp công nghệ số, bao gồm các thông tỉn sau:
+18|688.7|a) Thông tin chung, thông tin về nhân lực, sản phẩm, dịch vụ công nghệ số,
+18|709.6|báo cáo tài chính công khai của doanh nghiệp công nghệ sô;
+18|727.9|b) Cơ quan, tổ chức, cá nhân, cơ sở nghiên cứu, cơ sở giáo dục đại học, cơ
+18|747.0|sở giáo dục nghệ nghiệp có hoạt động, liên quan đến công nghiệp công nghệ số,
+18|765.4|doanh nghiệp công nghệ sô;
+19|55.1|c) Sản phẩm, dịch vụ công nghệ số; sản phẩm, dịch vụ công nghệ số trọng
+19|74.9|điệm; sản phẩm, dịch vụ công nghệ số hạn chê chuyển giao; sản phẩm công nghệ
+19|92.5|số đã qua sử dụng thuộc Danh mục hàng hóa cắm nhập khâu; nguyên liệu, vật
+19|106.6|liệu, thiết bị, mắy móc, công cụ cho công nghiệp bán dẫn được khuyến khích đầu
+19|126.4|tư phát triển; sản phẩm, dịch vụ ứng dụng công nghệ số được cấp phép thử nghiệm
+19|151.6|có kiêm soát;
+19|166.0|đ) Thông tin về khu công nghệ số tập trung;
+19|186.8|đ) Hệ thống trí tuệ nhân tạo rủi ro cao; hệ thống trí tuệ nhân tạo tác
+19|202.0|động lớn; sản phẩm công nghệ số tạo ra bởi trí tuệ nhân tạo phải có dấu hiệu
+19|229.3|nhận dạng;
+19|240.1|e) Thông tin về các dự án đầu tư, thuê, mua sắm sản phẩm, dịch vụ công
+19|258.8|nghệ số của cơ quan nhà nước đã triển khai; nhu câu, kê hoạch đầu tư, thuê, mua
+19|276.1|sắm sản phẩm, dịch vụ công nghệ số của cơ quan nhà nước sẽ triển khai;
+19|296.3|g) Kết quả nghiên cứu và phát triển sản phẩm, dịch vụ công nghệ sỐ, đề tài,
+19|316.1|quyền sở hữu trí tuệ trong lĩnh vực công nghệ số trừ thông tin bí mật nhà nước, bí
+19|337.0|mật kinh doanh theo quy định pháp luật;
+19|355.3|h) Nguồn nhân lực, dự báo nhu cầu việc làm trong ngành công nghiệp công
+19|380.5|nghệ số;
+19|392.4|ï) Chính sách, văn bản quy phạm pháp luật liên quan đến công nghiệp công
+19|416.2|nghệ SỐ; .
+19|433.4|k) Thông tin về kỹ năng công nghệ số;
+19|452.2|l) Thông tin khác có liên quan đến công nghiệp công nghệ số.
+19|473.0|3. Nhà nước bảo đảm một phần hoặc toàn bộ kinh phí đầu tư, mua sắm, thuê
+19|492.8|đề xây dựng, duy trì, quản lý, vận hành, bảo trì, nâng cập Hệ thông thông tin quôc
+19|510.8|gia về công nghiệp công nghệ số và xây đựng, duy trì, cập nhật cơ sở đữ liệu công
+19|528.1|nghiệp công nghệ số từ nguồn tài chính cho công nghiệp công nghệ số quy định
+19|549.4|tại Điều 11 của Luật này. :
+19|565.9|Điều 35. Trách nhiệm cung cấp, thu thập, cập nhật và quản lý cơ sở dữ liệu công
+19|587.5|nghiệp công nghệ số
+19|606.6|1. Trách nhiệm cung cấp, thu thập, cập nhật cơ sở dữ liệu công nghiệp công
+19|628.2|nghệ số:
+19|646.2|a) Cơ quan, tổ chức, cá nhân, cơ sở nghiên cứu, cơ sở giáo dục đại học, cơ
+19|663.5|sở giáo dục nghề nghiệp có hoạt động liên quan đến công nghiệp công nghệ sô có
+19|681.5|trách nhiệm cung cấp, cập nhật thông tin trực tuyến hoặc áp dụng phương thức
+19|699.5|kết nối, chia sẻ dữ liệu trực tuyến vào cơ sở dữ liệu công nghiệp công nghệ sô
+19|717.5|định kỳ hằng quý hoặc đột xuất theo yêu câu của cơ quan quản lý nhà nước; bảo
+19|737.6|đảm thông tin được cung cập chính xác, đây đủ, kịp thời;
+19|755.6|b) Cơ quan quản lý nhà nước về công nghiệp công nghệ số có trách nhiệm
+20|60.8|thu thập, cập nhật các thông tin trong cơ sở dữ liệu công nghiệp công nghệ số từ
+20|80.6|cơ sở dữ liệu dùng chung trong cơ quan nhà nước theo quy định của pháp luật.
+20|99.4|2. Quản lý cơ sở dữ liệu công nghiệp công nghệ số:
+20|120.6|a) Cơ sở dữ liệu công nghiệp công nghệ số được kết nối, liên thông với các
+20|138.2|cơ sở dữ liệu quốc gia, cơ sở dữ liệu bộ, ngành, địa phương đề cập nhật, chia sẻ,
+20|158.8|khai thác, sử dụng thông tin, phục vụ quản lý nhà nước về công nghiệp công nghệ
+20|173.5|số theo quy định của Luật này và pháp luật khác có liên quan;
+20|197.6|b) Việc xây dựng, cập nhật, duy trì và khai thác, sử dụng cơ sở dữ liệu công
+20|212.4|nghiệp công nghệ số; chia sẻ cơ sở dữ liệu công nghiệp công nghệ số với các cơ
+20|230.0|quan nhà nước và tổ chức, cá nhân khác theo quy định của Chính phủ;
+20|251.6|c) Bộ Khoa học và Công nghệ quyết định giá sản phẩm, dịch vụ gia tăng sử
+20|269.6|dụng thông tin từ Hệ thống thông tin quốc gia về công nghiệp công nghệ số, cơ
+20|287.3|sở đữ liệu công nghiệp công nghệ số theo quy định của pháp luật về giá.
+20|333.0|Chương HT
+20|347.0|CÔNG NGHIỆP BÁN DẪN
+20|390.2|Điều 36. Nguyên tắc phát triển công nghiệp bán dẫn
+20|411.1|1. Phát triển công nghiệp bán dẫn với trọng tâm là phát triển sản phẩm chip
+20|430.6|bán dân có tính đột phá trong các ngành, lĩnh vực; liên kết chặt chế với hệ sinh
+20|448.2|thái bán dân toàn cầu, bao gôm các công đoạn nghiên cứu, thiết kê, sản xuật, đóng
+20|467.3|gói, kiểm thử.
+20|486.7|2. Phát triển công nghiệp bán dẫn phải đồng bộ với công nghiệp điện tử theo
+20|506.9|hướng tập trung vào thiệt bị điện tử chuyên dụng trong các ngành, lĩnh vực.
+20|525.6|3. Phát triển nguồn nhân lực cho công nghiệp bán dẫn bảo đảm số lượng,
+20|545.8|chất lượng đáp ứng các yêu câu phát triền.
+20|563.0|4. Khuyến khích thu hút đầu tư nước ngoài, huy động nguồn lực trong và
+20|583.6|ngoài nước nhăm thúc đây phát triển công nghiệp bán dẫn, hướng tới làm chủ
+20|599.4|công nghệ, thiết kế và sản xuất chip bán dẫn.
+20|621.0|Điều 37. Chiến lược phát triển công nghiệp bán dẫn
+20|642.2|1. Chiến lược phát triển công nghiệp bán dẫn được xây dựng trên cơ sở các
+20|660.6|nguyên tắc quy định tại Điều 36 của Luật này và căn cứ theo chiến lược phát triển
+20|680.0|kinh tê - xã hội, yêu câu quản lý trong từng thời kỳ.
+20|699.1|2. Nội dung cơ bản của Chiến lược phát triển công nghiệp bán dẫn:
+20|720.7|a) Quan điểm, tầm nhìn và mục tiêu;
+20|744.8|b) Nhiệm vụ;
+20|766.1|c) Giải pháp thực hiện;
+21|58.7|đ) Chương trình, để án, dự án trọng điểm;
+21|82.1|đ) Kế hoạch, nguồn lực thực hiện.
+21|99.7|3. Bộ Khoa học và Công nghệ chủ trì, phối hợp với Bộ, cơ quan ngang
+21|118.8|Bộ, các cơ quan có liên quan, chính quyên địa phương xây đựng, trình Thủ
+21|134.3|tướng Chính phủ ban hành Chiên lược phát triển công nghiệp bán dẫn phù
+21|157.3|hợp với thực tiễn.
+21|176.4|Điều 38. Hoạt động công nghiệp bán dẫn
+21|198.4|1. Nghiên cứu và phát triển về bán dẫn.
+21|217.8|2: Sản xuất nguyên liệu, vật liệu cho công nghiệp bán dẫn.
+21|238.0|3. Sản xuất thiết bị, máy móc, công cụ cho công nghiệp bán dẫn.
+21|263.9|4. Thiết kế sản phẩm bán dẫn.
+21|285.1|5. Sản xuất sản phẩm bán dẫn.
+21|305.3|6. Đóng gói, kiểm thử sản phẩm bán dẫn.
+21|324.4|Điều 39. Cơ chế, chính sách đặc thù cho phát triển công nghiệp bán dẫn
+21|347.4|1. Hoạt động sản xuất nguyên liệu, vật liệu, thiết bị, máy móc, công cụ cho
+21|363.2|công nghiệp bán dẫn thuộc Danh mục nguyên liệu, vật liệu, thiết bị, máy móc,
+21|382.3|công cụ cho công nghiệp bán dẫn được khuyến khích đâu tư phát triên là ngành,
+21|400.0|nghề đặc biệt ưu đãi đầu tư theo quy định của pháp luật về đâu tư và pháp luật
+21|424.8|khác có liên quan.
+21|438.1|2. Doanh nghiệp thực hiện dự án thiết kế chip bán dẫn được hỗ trợ kinh phí
+21|456.8|đào tạo phát triển nguồn nhân lực, nghiên cứu và phát triển, sản xuất thử nghiệm,
+21|474.1|mua săm máy móc, thiết bị, công nghệ và đôi mới công nghệ từ ngân sách địa
+21|489.6|phương theo quy định của pháp luật về ngân sách nhà nước hoặc từ nguôn tài
+21|508.7|chính cho phát triển công nghiệp công nghệ số quy định tại Điêu 11 của Luật này.
+21|529.6|Hội đồng nhân dân cấp tỉnh quy định tiêu chí, điều kiện, trình tự, thủ tục, nội
+21|547.2|dung và mức hỗ trợ từ ngân sách địa phương cho các nội dung quy định tại khoản
+21|568.4|này phù hợp với điêu kiện của địa phương.
+21|584.3|3. Dự án sản xuất, đóng gói, kiểm thử sản phẩm chip bán dẫn được nhập
+21|603.4|khẩu đây chuyên công nghệ, thiết bị, máy móc, công cụ đã qua sử dụng phục vụ
+21|620.3|trực tiếp hoạt động sản xuất đáp ứng các tiêu chí theo quy định của Bộ trưởng Bộ
+21|644.0|Khoa học và Công nghệ.
+21|662.0|4. Bộ trưởng Bộ Khoa học và Công nghệ ban hành:
+21|680.4|a) Danh mục nguyên liệu, vật liệu bán dẫn, thiết bị, máy móc, công cụ cho
+21|698.0|công nghiệp bán dẫn được khuyến khích đầu tư phát triên quy định tại khoản 1
+21|720.7|Điều này;
+21|736.9|b) Tiêu chí đối với dây chuyền công nghệ, thiết bị, máy móc, công cụ đã qua
+21|754.9|sử dụng được nhập khẩu phục vụ trực tiệp dự án sản xuất, đóng gói, kiêm thử sản
+21|775.4|phẩm chip bán dẫn quy định tại khoản 3 Điều này.
+22|62.3|5. Doanh nghiệp tự chứng minh việc đáp ứng các tiêu chí quy định tại khoản
+22|77.4|4 Điều này để được hưởng các cơ chế hã trợ, ưu đãi tại Điều này và chịu trách
+22|95.8|nhiệm về tính chính xác đối với thông tin cung cấp.
+22|116.3|Điều 40. Hỗ trợ, ưu đãi doanh nghiệp tham gia chuỗi cung ứng bán dẫn
+22|139.7|1. Dự án sản xuất sản phẩm phụ trợ trực tiếp trong công nghiệp bán dẫn là
+22|157.7|dự án sản xuất nguyên liệu, vật tư, linh kiện để cung cấp trực tiếp cho dự án sản
+22|174.2|xuất, đóng gói, kiểm thử sản phẩm chip bán dẫn.
+22|199.1|2. Dự án theo quy định tại khoản 1 Điều này được hưởng các hỗ trợ, ưu đãi
+22|216.0|như đối với dự án sản xuất, đóng gói, kiểm thử sản phẩm chip bán dẫn quy định
+22|234.0|tại các khoản 2, 3 và 4 Điều 28 của Luật này.
+22|257.4|3. Doanh nghiệp thực hiện dự án theo quy định tại khoản 1 Điều này được
+22|274.0|hưởng chế độ ưu tiên quy định tại khoản 5 Điều 28 của Luật này.
+22|296.3|4. Thủ tục xuất khâu, nhập khâu tại chỗ giữa các doanh nghiệp chế xuất thực
+22|314.3|hiện dự án sản xuất, đóng gói, kiểm thử sản phẩm chip bán dẫn, doanh nghiệp chế
+22|331.9|xuất thực hiện dự án sản xuất thiết bị điện tử, doanh nghiệp chế xuất thực hiện dự
+22|349.9|án sản xuất sản phẩm phụ trợ trực tiếp trong công nghiệp bán dẫn theo chỉ định
+22|370.8|giao và nhận hàng hóa của các thương nhân nước ngoài thực hiện quy định của
+22|386.3|pháp luật về hải quan.
+22|411.1|Khoản thu nhập phát sinh tại Việt Nam của thương nhân nước ngoài từ hoạt
+22|426.2|động xuất khẩu, nhập khẩu tại chỗ thực hiện theo quy định của pháp luật về thuế
+22|445.7|thu nhập doanh nghiệp và được bảo đảm không bị đánh trùng thuế.
+22|466.6|5. Doanh nghiệp thực hiện dự án sản xuất thiết bị điện tử đáp ứng tiêu chí do
+22|486.4|Bộ trưởng Bộ Khoa học và Công nghệ quy định được hướng hỗ trợ, ưu đãi về
+22|502.2|thuế thu nhập doanh nghiệp theo quy định của pháp luật về thuế thu nhập doanh
+22|523.4|nghiệp.
+22|544.0|"Doanh nghiệp tự chứng minh việc đáp ứng tiêu chí để được hưởng ưu đãi
+22|560.9|quy định tại khoản này và chịu trách nhiệm về tính chính xác đối với thông tin
+22|577.8|cung cấp.
+22|600.1|6. Dự án sản xuất sản phẩm phụ trợ trực tiếp trong công nghiệp bán dẫn và
+22|617.8|dự án sản xuất thiết bị điện tử được hỗ trợ một phần hoặc toàn bộ kinh phí để sản
+22|635.0|xuất mẫu thử, mua công nghệ và đổi mới công nghệ theo quy định của pháp luật
+22|652.7|về chuyển giao công nghệ từ nguồn ngân sách địa phương theo quy định của pháp
+22|670.0|luật về ngân sách nhà nước hoặc từ nguồn tài chính cho phát triển công nghiệp
+22|687.2|công nghệ số quy định tại Điều 11 của Luật này.
+22|708.8|Hội đồng nhân dân cấp tỉnh quy định tiêu chí, điều kiện, trình tự, thủ tục, nội
+22|726.8|dung và mức hỗ trợ từ ngân sách địa phương cho các dự án quy định tại khoản
+22|743.8|này phù hợp với điều kiện của địa phương.
+23|58.7|Chương IV
+23|73.4|TRÍ TUỆ NHÂN TẠO
+23|115.9|Điều 41. Nguyên tíc phát triển, cung cấp, triển khai sử dụng trí tuệ nhân tạo
+23|138.6|1. Nguyên tắc phát triển, cung cấp, triển khai sử dụng trí tuệ nhân tạo:
+23|157.3|a) Phục vụ sự thịnh vượng và hạnh phúc của con người, lấy con người làm
+23|173.2|trung tâm, nâng cao năng suất, hiệu quả công việc, thúc đây thông minh hóa; tiếp
+23|193.0|cận bao trùm, linh hoạt, công băng và không phân biệt đôi xử; tôn trọng các giá
+23|211.0|trị đạo đức, dân tộc; quyên con người, quyền công dân, quyên và lợi ích hợp pháp
+23|234.4|của tô chức, cá nhân; l
+23|249.5|b) Bảo đảm mình bạch, trách nhiệm giải trình, khả năng giải thích được; bảo
+23|270.4|đảm không vượt qua tầm kiêm soát của con người;
+23|294.1|c) Bảo đảm an toàn, an ninh mạng;
+23|310.0|đ) Bảo đảm tuân thủ quy định pháp luật về dữ liệu, bảo vệ dữ liệu cá nhân;
+23|332.3|đ) Bảo đảm khả năng kiểm soát thuật toán, mô hình trí tuệ nhân tạo;
+23|351.7|e) Kiểm soát rủi ro trong suốt vòng đời của hệ thống trí tuệ nhân tạo;
+23|372.6|g) Bảo đảm tuân thủ pháp luật về bảo vệ quyền lợi người tiêu dùng và pháp
+23|398.2|luật khác có liên quan.
+23|408.6|2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ căn cứ tình hình thực tiễn đề
+23|429.8|hướng dẫn nguyên tắc phát triên, cung cấp, triên khai Sử dụng trí tuệ nhân tạo
+23|448.9|trong các ngành, lĩnh vực được phân công quy định tại Điêu này.
+23|469.4|Điều 42. Chiến lược nghiên cúu, phát triển và ứng dụng trí tuệ nhân tạo
+23|490.0|1. Chiến lược nghiên cứu, phát triển và ứng dụng trí tuệ nhân tạo được xây
+23|507.2|dựng trên cơ sở định hướng phát triên kinh tê - xã hội, quốc phòng, an ninh; xu
+23|524.5|thê công nghệ toản. cầu; điều kiện, tiêm năng và thê mạnh của quốc gia nhăm
+23|541.8|nghiên cứu, phát triển và ứng dụng trí tuệ nhân tạo trong ngành, lĩnh vực bảo đảm
+23|564.1|hiệu quả, bên vững và có trách nhiệm. '
+23|578.9|2. Nội dung cơ bản của Chiến lược nghiên cứu, phát triển và ứng đụng trí tuệ
+23|604.4|nhân tạo: ï
+23|622.8|a) Quan điểm, tầm nhìn và mục tiêu;
+23|649.1|b) Nhiệm vụ;
+23|668.5|c) Giải pháp thực hiện;
+23|684.7|d) Chương trình, đề án, dự án trọng điểm;
+23|709.6|8) Kế hoạch, nguồn lực thực hiện.
+23|726.5|3. Chiến lược nghiên cứu, phát triển và ứng dụng trí tuệ nhân tạo được xây
+23|747.0|dựng theo từng thời kỳ và có kê hoạch triên khai hăng năm.
+23|763.6|4. Bộ Khoa học và Công nghệ chủ trì, phối hợp với Bộ, cơ quan ngang Bộ,
+24|56.9|chính quyền địa phương xây dựng, trình Thủ tướng Chính phủ ban hành Chiến
+24|76.7|lược nghiên cứu, phát triên và ứng dụng trí tuệ nhân tạo.
+24|93.2|Điều 43. Quản lý hệ thống trí tuệ nhân tạo
+24|115.9|1. Hệ thống trí tuệ nhân tạo rủi ro cao là hệ thống trí tuệ nhân tạo trong một
+24|132.8|số trường hợp sử dụng có khả năng gây ra rủi ro, tôn hại nghiêm trọng tới sức
+24|150.1|khỏe con người, quyên con người, quyền công dân, quyền và lợi ích hợp pháp của
+24|166.7|tổ chức, cá nhân, lợi ích công cộng và trật tự, an toàn xã hội, trừ một trong các
+24|186.5|trường hợp sau:
+24|204.1|a) Nhằm thực hiện một hoặc một số công việc cụ thể, tác động trong phạm vi hẹp;
+24|225.0|b) Nhằm hỗ trợ con người trong việc tối ưu hóa kết quả công việc;
+24|245.9|c) Nhằm thực hiện kiểm tra lỗi của các công việc do con người hoàn thành
+24|265.7|trước đó và không nhằm mục đích thay thê quyết định của con người.
+24|284.0|2. Hệ thống trí tuệ nhân tạo tác động lớn là hệ thống trí tuệ nhân tạo được sử
+24|301.3|dụng đa mục đích, có số lượng người sử dụng lớn, số lượng tham số lớn, khối
+24|320.4|lượng dữ liệu lớn.
+24|338.4|3. Yêu cầu quản lý: đối với hệ thống trí tuệ nhân tạo quy định tại khoản 1 và
+24|355.3|khoản 2 Điều này bao gồm:
+24|376.2|a) Yêu cầu kỹ thuật;
+24|397.8|b) Minh bạch trong lưu trữ và cung cấp thông tin;
+24|420.5|c) Quản trị dữ liệu;
+24|438.8|d) Giám sát, kiểm tra;
+24|462.2|đ) An toàn, an ninh mạng;
+24|480.2|e) Yêu cầu cân thiết khác.
+24|502.2|4. Chính phủ quy định chỉ tiết khoản 3 Điều này theo yêu cầu quản lý hệ
+24|518.0|thống trí tuệ nhân tạo của từng ngành, lĩnh vực.
+24|537.8|Điều 44. Quy định dấu hiệu nhận dạng đối với hệ thống trí tuệ nhân tạo
+24|560.5|1. Hệ thống trí tuệ nhân tạo tương tác trực tiếp với con người phải có thông
+24|577.8|báo cho người sử dụng biết việc đang tương tác với hệ thống trí tuệ nhân tạo, trừ
+24|595.1|trường hợp người sử dụng hiển nhiên biết về việc đang tương tác với hệ thống trí
+24|613.8|tuệ nhân tạo.
+24|632.2|2. Sản phẩm công nghệ số thuộc Danh mục sản phẩm công nghệ số tạo ra
+24|649.1|bởi trí tuệ nhân tạo phải có dấu hiệu nhận dạng để người sử dụng hoặc máy
+24|665.6|nhận biết.
+24|689.4|3. Bộ trưởng Bộ Khoa học và Công nghệ có trách nhiệm:
+24|707.4|a) Ban hành Danh mục sản phẩm công nghệ số tạo ra bởi trí tuệ nhân tạo quy
+24|724.0|định tại khoản 2 Điều này;
+24|745.2|b) Tổ chức kiểm tra việc thực hiện quy định tại khoản 1 và khoản 2 Điều này.
+25|44.6|Điều 45. Trách nhiệm của các chú thể trong hoạt động phát triển, cũng cấp, triển
+25|69.1|khai sử dụng hệ thống trí tuệ nhân tạo :
+25|83.5|1. Chủ thê trong hoạt động phát triển, cung cấp, triển khai sử dụng hệ thống
+25|109.8|trí tuệ nhân tạo bao gôm: l
+25|125.6|a) Chủ thể phát triển hệ thống trí tuệ nhân tạo là tổ chức, cá nhân thực hiện
+25|146.2|hoạt động nghiên cứu và phát triên hệ thông trí tuệ nhân tạo;
+25|163.8|b) Chủ thể cung cấp hệ thống trí tuệ nhân tạo là tổ chức, cá nhân đưa hệ
+25|181.8|thống trí tuệ nhân tạo ra thị trường dưới tên nhãn hiệu thuộc sở hữu của chính chủ
+25|207.4|thê đó; :
+25|218.9|© Chủ thể triển khai sử dụng hệ thống trí tuệ nhân tạo là tổ chức, cá nhân có
+25|240.8|thẩm quyền quản lý đôi với hệ thông trí tuệ nhân tạo.
+25|257.8|2. Chủ thể phát triển hệ thống trí tuệ nhân tạo có trách nhiệm tuân thủ nguyên
+25|280.1|tắc quy định tại Điều 41 của Luật này.
+25|297.7|3. Chủ thể cung cấp hệ thống trí tuệ nhân tạo có trách nhiệm:
+25|318.6|a) Tuân thủ nguyên tắc quy định tại Điều 41 của Luật này;
+25|340.9|b) Tuân thủ quy định tại Điều 44 của Luật này;
+25|356.4|c) Tuân thủ yêu cầu quản lý quy định tại Điều 43 của Luật này khi cung cấp
+25|377.6|hệ thống trí tuệ nhân tạo rủi ro cao, hệ thống trí tuệ nhân tạo tác động lớn.
+25|398.5|4. Chủ thể triển khai sử dụng hệ thống trí tuệ nhân tạo có trách nhiệm:
+25|419.0|a) Tuân thủ nguyên tắc quy định tại các điểm a, b, c, d, e và øg khoản 1 và
+25|441.7|khoản 2 Điều 41 của Luật này; :
+25|455.0|b) Tuân thủ yêu cầu quản lý quy định tại Điều 43 của Luật này khi triển khai
+25|473.0|sử dụng hệ thông trí tuệ nhân tạo rủi ro cao, hệ thông trí tuệ nhân tạo tác động lớn.
+25|521.6|Chương V
+25|535.7|TÀI SẢN SÓ
+25|581.8|Điều 46. Tàisân số
+25|597.2|Tài sản số là tài sản theo quy định của Bộ luật Dân sự, được thể hiện dưới
+25|617.0|dạng đữ liệu số, được tạo lập, phát hành, lưu trữ, chuyên giao và xác thực bởi
+25|640.1|công nghệ sô trên môi trường điện tử.
+25|659.5|Điều 47. Phân loại tài sản sỐ
+25|677.9|1. Tài sản số được phân loại theo một hoặc một số tiêu chí sau:
+25|707.0|a) Mục đích sử dụng;
+25|729.7|b) Công nghệ;
+25|751.7|c) Tiêu chí khác.
+26|50.4|2. Tài sản số bao gồm:
+26|72.4|a) Tài sản ảo trên môi trường điện tử là một loại tài sản số có thể được dùng
+26|91.8|cho mục đích trao đối hoặc đầu tư. Tài sản ảo không bao gôm chứng khoán, các
+26|105.8|dạng số của tiền pháp định và tài sản tài chính khác theo quy định của pháp luật
+26|125.6|về dân sự; tài chính;
+26|139.0|b) Tài sản mã hóa là một loại tài sản số sử ử dụng công nghệ mã hóa hoặc công
+26|161.6|nghệ số có chức năng tương tự để xác thực đối với tài sản trong quá trình tạo lập,
+26|179.3|phát hành, lưu trữ, chuyển giao. Tài sản mã hoá không bao gồm chứng khoán, các
+26|196.2|dạng số của tiền pháp định và tài sản tài chính khác theo quy định của pháp luật
+26|213.5|về dân sự; tài chính;
+26|235.1|e) Tài sản số khác.
+26|254.2|Điều 48. Quản lý tài sản số
+26|276.8|1. Nội dung quản lý tài sản số:
+26|299.9|a) Việc tạo lập, phát hành, lưu trữ, chuyển giao, xác lập quyền sở hữu tài
+26|321.8|sản số;
+26|337.0|b) Quyền, nghĩa vụ của các bên đối với hoạt động có liên quan đến tải sản số;
+26|360.0|c) Biện pháp bảo đảm an toàn, an ninh mạng; phòng, chống rửa tiền; phòng,
+26|375.1|chống tài trợ khủng bố, tài trợ phổ biến vũ khí hủy diệt hàng loạt;
+26|397.1|d) Thanh tra, kiểm tra, xử lý hành vi vi phạm pháp luật;
+26|418.0|đ) Điều kiện kinh doanh đối với cung cấp dịch vụ tài sản mã hóa;
+26|441.0|e) Nội dung quản lý khác.
+26|459.0|2. Thắm quyền, nội dung quản lý tài sản số tại khoản 1 Điều này; phân
+26|477.7|loại tài sản số tại điểm c khoản 1 và điểm e khoản 2 Điều 47 của Luật này
+26|497.5|được thực hiện theo quy định của Chính phủ phù hợp với thực tiễn, yêu cầu
+26|515.2|quản lý trong ngành, lĩnh vực.
+26|558.0|Chương VỊ
+26|572.0|ĐIÊU KHOẢN THỊ HÀNH
+26|612.7|Điều 49. Sửa đổi, bỗ sung, thay thế, bãi bỏ một số điều của các luật có liên quan
+26|636.8|1. Bãi bỏ các khoản 9, 10, L1 và 12 Điều 4; Mục 3 và Mục 4 Chương II của
+26|653.4|Luật Công nghệ thông tin số 67/2006/QH11 đã được sửa đổi, bổ sung theo Luật
+26|669.6|số 21/2017/QH14, Luật số 20/2023/QH15 và Luật số 24/2023/QH15.
+26|690.8|2. Sửa đổi, bố sung điểm a khoản 1 Điều 5 của Luật Công nghệ cao số
+26|709.2|21/2008/QH12 đã được sửa đôi, bổ sung theo Luật số 32/2013/QH13 và Luật số
+26|729.4|67/2014/QH13 như sau:
+26|749.5|a) Công nghệ thông tin, công nghệ SỐ;”",
+27|62.3|3. Bồ sung khoản 17 vào sau khoản l6 Điều 4 của Luật Thuế thu nhập cá
+27|81.4|nhân số 04/2007/QH12 đã được sửa đổi, bổ sung theo Luật số 26/2012/QH13,
+27|100.4|Luật số 71/2014/QH13, Luật số 31/2024/QH15, Luật số 48/2024/QH15 và Luật
+27|122.0|số 56/2024/QH15 như sau:
+27|141.8|“17. Các khoản thu nhập bao gồm tiền lương, tiền công ‹ của nhân lực công
+27|159.5|nghiệp công nghệ số chất lượng cao là các khoản thu nhập miễn thuế thu nhập cá
+27|177.5|nhân trong thời hạn 05 năm kế từ ngày ký hợp đồng đầu tiên với cơ quan, tổ chức,
+27|201.6|cá nhân Việt Nam thuộc các trường hợp sau:
+27|220.0|a) Thu nhập từ dự án hoạt động công nghiệp công nghệ số trong khu công
+27|241.9|nghệ số tập trung;
+27|260.6|b) Thu nhập từ dự án nghiên cứu và phát triển, sản xuất sản phẩm công nghệ
+27|281.5|số trọng điểm, chip bán dẫn, hệ thống trí tuệ nhân tạo;
+27|301.3|c) Thu nhập từ các hoạt động đào tạo nhân lực công nghiệp công nghệ sỐ.”.
+27|325.1|4. Bồ sung khoản 8a vào sau khoản 8 và trước khoản 9 Điều 154 của Bộ luật
+27|346.3|Lao động số 45/2019/QH14 như sau:
+27|366.5|“8a. Nhân lực công nghiệp công nghệ số chất lượng cao theo quy định của
+27|385.9|pháp luật về công nghiệp công nghệ SỐ.”.
+27|406.8|5. Thay thế cụm từ “khu công nghệ thông tin tập trung” bằng cụm từ “khu
+27|426.2|công nghệ số tập trung” tại các luật, nghị quyết sau đây:
+27|447.5|a) Khoản 22 Điều 79 và khoản l Điều 202 của Luật Đất đại số 31/2024/QH15
+27|465.5|đã được sửa đổi, bỗ sung theo Luật số 43/2024/QH15, Luật số 47/2024/QH15 và
+27|486.7|Luật số 58/2024/QH15;
+27|504.4|b) Khoản I Điều 24 của Luật Thủ đô số 39/2024/QH15 đã được sửa đổi, bổ
+27|522.7|sung theo Luật số 47/2024/QHI5, Luật số 55/2024/QHI5, Luật số
+27|542.5|57/2024/QH15, Luật số 58/2024/QH15 và Luật số 65/2025/QH15;
+27|564.8|c) Khoản Š Điều 2 và khoản 2 Điều 16 của Luật Quy hoạch đô thị và nông
+27|584.3|thôn số 47/2024/QH15;
+27|602.3|bà) Điều 36a của Luật Đầu tư số 61/2020/QH14 đã được sửa đổi, bỗ sung theo
+27|619.9|Luật số 72/2020/QH14, Luật số 03/2022/QH15, Luật số 05/2022/QH15, Luật số
+27|638.3|08/2022/QHI5, Luật số 09/2022/QHI5, Luật số 20/2023/QHI5, Luật số
+27|656.6|26/2023/QH15, Luật số 27/2023/QH15, Luật số 28/2023/QH15, Luật số
+27|674.6|31/2024/QHI5, Luật số 33/2024/QH15, Luật số 43/2024/QHI15 và Luật số
+27|700.2|57/2024/QH15;
+27|715.3|đ) Điểm b khoản Điều 3 và khoản 3 Điều 9 của Nghị quyết số
+27|733.3|81/2023/QH15 ngày 09 tháng. 01 năm 2023 của Quốc hội về Quy hoạch tổng thể
+27|754.2|quốc gia thời kỳ 2021-2030, tầm nhìn đến năm 2050;
+27|775.4|e) Điểm d khoản I Điều 8 của Nghị quyết số 98/2023/QH15 ngày 24 tháng
+28|64.4|6 năm 2023 của Quốc hội vẻ thí điểm cơ chế, chính sách đặc thù phát triển Thành
+28|82.4|phố Hỗ Chí Minh;
+28|105.5|ø) Khoản 3, điểm a khoản 5 Điều 11 và điểm a khoản 2 Điều 14 của Nghị
+28|122.8|quyết số 136/2024/QH15 ngày 26 tháng 6 năm 2024 của Quốc hội về tô chức
+28|141.1|chính quyền đô thị và thí điểm một số cơ chế, chính sách đặc thù phát triển thành
+28|158.8|phố Đà Nẵng. -
+28|181.1|Điều 50. Hiệu lực thi hành
+28|206.3|1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026, trừ trường
+28|222.5|hợp quy định tại khoản 2 Điều này.
+28|244.1|2. Các điều 11, 28 và 29 của Luật này có hiệu lực thi hành từ ngày 01 tháng
+28|265.7|7 năm 2025.
+28|286.2|3. Trường hợp có quy định khác nhau về cùng một vấn đề giữa Luật này
+28|303.8|với luật, nghị quyết khác của Quốc hội thì áp dụng quy định của Luật này. Trừ
+28|324.0|trường hợp văn bản quy phạm pháp luật khác có quy định cơ chế, chính sách ưu
+28|341.3|đãi hoặc thuận lợi hơn Luật này thì đối tượng được ưu đãi được áp dụng mức ưu
+28|359.3|đãi có lợi nhất.
+28|381.6|Điều 51. Quy định chuyên tiếp
+28|406.4|1. Khu công nghệ thông tin tập trung đã được quy hoạch, thành lập, công
+28|424.4|nhận, mở rộng, đang hoạt động theo quy định của pháp luật được tự động chuyển
+28|441.0|thành khu công nghệ số tập trung và thực hiện theo quy định tại Luật này.
+28|463.7|2. Trong thời gian luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của
+28|481.3|Ủy ban Thường vụ Quốc hội chưa được sửa đỗi, bổ sung trong thời bạn 02 năm
+28|501.8|từ ngày Luật này có hiệu lực thi hành, giao Chính phủ ban hành văn bản quy phạm
+28|518.0|pháp luật điều chỉnh để giải quyết khó khăn, vướng mắc cho phát triển công
+28|537.8|nghiệp công nghệ số được quy định tại luật, nghị quyết của Quốc hội, pháp lệnh,
+28|554.4|nghị quyết của Ủy ban Thường vụ Quốc hội để thống nhất áp dụng, định kỳ báo
+28|574.6|cáo Ủy ban Thường vụ Quốc hội; trường hợp liên quan đến luật, nghị quyết của
+28|592.9|Quốc hội thì báo cáo Quốc hội tại kỳ họp gần nhất.
+28|622.1|Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa X,
+28|642.6|Kỳ họp thứ 9 thông qua ngày 14 tháng 6 năm 2025.
