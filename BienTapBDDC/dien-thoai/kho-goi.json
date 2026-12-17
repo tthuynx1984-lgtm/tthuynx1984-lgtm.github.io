@@ -1,0 +1,28 @@
+{
+"ten": "Biên Tập BĐĐC",
+"phienban": "2ef54913c268",
+"kv": 1,
+"tep": {
+"index.html": {
+"g": "index.html.btbk",
+"co": 2058105,
+"sha": "1d8b2db5e494a3da470d2de0de288078343f7a167cab48e9d5b44ef6907b3e19"
+}
+},
+"cong": [
+"PHIEN-BAN.txt",
+"apple-touch-icon.png",
+"ban-dien-thoai.json",
+"icon-192.png",
+"icon-512.png",
+"lib/LICENSE-SheetJS.txt",
+"lib/LICENSE-pdf.js.txt",
+"lib/LICENSE-sql.js.txt",
+"lib/pdf.min.js",
+"lib/pdf.worker.min.js",
+"lib/sql-wasm.js",
+"lib/sql-wasm.wasm",
+"lib/xlsx.full.min.js",
+"manifest.webmanifest"
+]
+}

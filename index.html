@@ -1,2 +1,84 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kho ứng dụng – Nguyễn Xuân Thủy</title></head>
-<body style="font-family:system-ui,sans-serif;margin:2rem;color:#1e293b"><h1 style="font-size:1.3rem">Kho ứng dụng</h1><p>Đang chuẩn bị.</p></body></html>
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kho ứng dụng – Nguyễn Xuân Thủy</title><meta name="theme-color" content="#006d77">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#eef4f5;color:#1e293b}
+header{background:#006d77;color:#fff;padding:18px 16px 16px}header h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:13px;opacity:.9}
+main{max-width:760px;margin:0 auto;padding:14px 12px 40px}
+.the{background:#fff;border-radius:14px;box-shadow:0 3px 14px rgba(0,60,70,.10);padding:14px;margin-bottom:12px}
+.the h2{font-size:15px;margin:0 0 6px;color:#006d77}.mo{font-size:13px;color:#475569;margin:0 0 10px}
+textarea{width:100%;min-height:70px;border:1px solid #b6c8cc;border-radius:10px;padding:9px;font:12.5px ui-monospace,Consolas,monospace}
+button,.nut{display:inline-block;border:0;border-radius:9px;background:#006d77;color:#fff;font-size:14px;font-weight:600;padding:9px 14px;text-decoration:none;margin:4px 6px 0 0;cursor:pointer}
+.nut.phu{background:#e2eef0;color:#0b4f57}button:disabled{opacity:.55}
+#ttma{font-size:13.5px;margin:0 0 8px}.ok{color:#0f5132}.loi{color:#b42318}#bao{font-size:13px;min-height:1.2em;margin:6px 0 0}
+.ds{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.ud b{display:block;font-size:15px;margin-bottom:3px}.ud small{display:block;color:#64748b;font-size:12.5px;margin-bottom:6px}.ud .tt{font-size:12px;color:#0b4f57;min-height:1em}
+footer{text-align:center;font-size:12.5px;color:#475569;padding:10px}
+</style></head><body>
+<header><h1>Kho ứng dụng</h1><p>Ứng dụng của tác giả Nguyễn Xuân Thủy – mở bằng mã kích hoạt</p></header>
+<main>
+<div class="the" id="the-ma"><h2>Mã kích hoạt</h2><p id="ttma">Đang kiểm tra…</p>
+<div id="nhap" hidden><textarea id="ma" placeholder="Dán mã kích hoạt (bắt đầu bằng MAPDGN-…)" autocomplete="off" spellcheck="false"></textarea>
+<button id="luu" type="button">Lưu mã trên máy này</button></div><button id="doi" class="nut phu" type="button" hidden>Đổi mã</button><p id="bao"></p>
+<p class="mo">Nhập mã một lần trên mỗi máy, điện thoại. Mã dùng chung cho mọi ứng dụng trong kho; ứng dụng mở được cả khi không có mạng sau lần đầu.</p></div>
+<div class="ds" id="ds"></div>
+</main>
+<footer>Liên hệ tác giả Nguyễn Xuân Thủy để lấy mã kích hoạt.</footer>
+<script src="/kho/kho.js"></script>
+<script>
+(async function () {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const bao = (s, loi) => { $('bao').textContent = s || ''; $('bao').className = loi ? 'loi' : 'ok'; };
+  let L = null; try { L = await Kho.doc(); } catch (e) {}
+  async function hienMa() {
+    if (L) { $('ttma').innerHTML = 'Đã nhập mã số <b>' + Kho.maSo(L.ma) + '</b> trên máy này.'; $('ttma').className = 'ok'; $('nhap').hidden = true; $('doi').hidden = false; }
+    else { $('ttma').textContent = 'Chưa nhập mã trên máy này.'; $('ttma').className = ''; $('nhap').hidden = false; $('doi').hidden = true; }
+  }
+  // mã đã lưu: kiểm lại khi có mạng (mã bị thu hồi thì hỏi mã mới); chưa có thì thử mã các ứng dụng cũ đã lưu trên máy
+  if (L && navigator.onLine) { const r = await Kho.layKhoa(L.ma); if (r.kq === 'sai') { try { await Kho.ghi(null); } catch (e) {} L = null; bao('Mã đang lưu đã bị thu hồi – nhập mã mới.', true); } else if (r.kq === 'ok') L = r.luu; }
+  if (!L) { let m = ''; try { m = Kho.tach(decodeURIComponent(location.hash)) || Kho.tach(localStorage.getItem('mapdgn_lic')); } catch (e) {}
+    if (m) { const r = await Kho.layKhoa(m); if (r.kq === 'ok') { L = r.luu; try { localStorage.setItem('mapdgn_lic', m); } catch (e) {} } } }
+  hienMa();
+  $('doi').onclick = () => { $('nhap').hidden = false; $('doi').hidden = true; };
+  $('luu').onclick = async () => {
+    const m = Kho.tach($('ma').value); if (!m) { bao('Chưa thấy mã hợp lệ (bắt đầu bằng MAPDGN-).', true); return; }
+    $('luu').disabled = true; bao('Đang kiểm tra mã…', false); const r = await Kho.layKhoa(m); $('luu').disabled = false;
+    if (r.kq !== 'ok') { bao(r.kq === 'mang' ? 'Chưa kết nối được – kiểm tra mạng rồi thử lại.' : 'Mã không đúng hoặc đã bị thu hồi.', true); return; }
+    L = r.luu; try { localStorage.setItem('mapdgn_lic', m); } catch (e) {} $('ma').value = ''; bao('Đã lưu mã số ' + Kho.maSo(m) + '.', false); hienMa();
+  };
+  // tải về: giải mã trên máy, kiểm SHA-256 rồi lưu tệp
+  async function taiVe(nut, url, ten, sha) {
+    if (!L) { bao('Nhập mã kích hoạt trước khi tải.', true); $('the-ma').scrollIntoView({ behavior: 'smooth' }); return; }
+    const tt = nut.closest('.ud').querySelector('.tt'); nut.disabled = true; tt.textContent = 'Đang tải…';
+    try {
+      const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw new Error('máy chủ trả ' + r.status);
+      const b = new Uint8Array(await r.arrayBuffer()); let K = L.ks[Kho.kvTep(b)];
+      if (!K) { const x = await Kho.layKhoa(L.ma); if (x.kq === 'ok') { L = x.luu; K = L.ks[Kho.kvTep(b)]; } }
+      if (!K) throw new Error('mã kích hoạt không mở được gói này');
+      tt.textContent = 'Đang giải mã…'; const d = await Kho.giaiTep(K, b);
+      if (sha && Kho.hex(await Kho.sha(d)) !== sha) throw new Error('tệp giải mã không khớp mã kiểm tra SHA-256');
+      const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([d], { type: 'application/octet-stream' })); a.download = ten; document.body.appendChild(a); a.click();
+      setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 60000); tt.textContent = 'Đã tải ' + ten + ' (' + (d.length / 1048576).toFixed(1) + ' MB).';
+    } catch (e) { tt.textContent = 'Chưa tải được: ' + e.message; }
+    nut.disabled = false;
+  }
+  let dm = null; try { dm = await (await fetch('/ung-dung.json', { cache: 'no-cache' })).json(); } catch (e) {}
+  if (!dm) { $('ds').textContent = 'Chưa tải được danh sách ứng dụng – kiểm tra mạng.'; return; }
+  for (const u of dm.ung_dung) {
+    const d = document.createElement('div'); d.className = 'the ud'; d.id = u.id;
+    d.innerHTML = '<b></b><small></small><div class="nutd"></div><div class="tt"></div>';
+    d.querySelector('b').textContent = u.ten; d.querySelector('small').textContent = u.mo_ta || '';
+    const nd = d.querySelector('.nutd');
+    if (u.loai !== 'tai') { const a = document.createElement('a'); a.className = 'nut'; a.href = '/' + u.duong_dan; a.textContent = u.loai === 'btb' ? 'Mở bản điện thoại' : 'Mở'; nd.appendChild(a); }
+    if (u.loai === 'btb') {
+      const n = document.createElement('button'); n.className = 'nut phu'; n.type = 'button'; n.textContent = 'Tải bộ cài Windows'; nd.appendChild(n);
+      n.onclick = async () => { try { const c = await (await fetch('/BienTapBDDC/capnhat.json?t=' + Date.now(), { cache: 'no-store' })).json();
+        taiVe(n, '/BienTapBDDC/' + c.goi, c.cai_tep, c.cai_sha256); } catch (e) { d.querySelector('.tt').textContent = 'Chưa đọc được phiên bản mới – kiểm tra mạng.'; } };
+    }
+    if (u.loai === 'tai' && u.tai) { const n = document.createElement('button'); n.className = 'nut'; n.type = 'button'; n.textContent = 'Tải về (' + (u.tai.co / 1048576).toFixed(1) + ' MB)'; nd.appendChild(n); n.onclick = () => taiVe(n, '/' + u.tai.tep, u.tai.ten_tep, u.tai.sha256); }
+    $('ds').appendChild(d);
+  }
+  if (location.hash && /^#[\w.-]+$/.test(location.hash) && $(location.hash.slice(1))) $(location.hash.slice(1)).scrollIntoView();
+})();
+</script></body></html>

@@ -1,0 +1,53 @@
+{
+"ten": "Thẩm tra hồ sơ đo đạc",
+"phienban": "e9433cbf7fda",
+"kv": 1,
+"tep": {
+"Thẩm tra hồ sơ đo đạc.zip": {
+"g": "Thẩm tra hồ sơ đo đạc.zip.btbk",
+"co": 1779001,
+"sha": "608f410d3b23cf25784757744e201ae5a62f39849ca6a392bbb2ccb2ba18dace"
+},
+"app.js": {
+"g": "app.js.btbk",
+"co": 106521,
+"sha": "9ebc914230deb67a4b3c7f14f6584b518ac8aa931b42d082e2aa3dc2ccb23533"
+},
+"core.js": {
+"g": "core.js.btbk",
+"co": 19481,
+"sha": "0e82a353f6c68113a55ab1145a1013b22df0e8e4a0513584f437e9ee867454b5"
+},
+"index.html": {
+"g": "index.html.btbk",
+"co": 28057,
+"sha": "b3333debeec897be1eb668d8565d382ae361edb83c5beb611bbdeaff7de2d933"
+},
+"jszip.min.js": {
+"g": "jszip.min.js.btbk",
+"co": 97689,
+"sha": "3a20ad470e56dc20763476e49cde5862034f29619e316ee4ebe0f1ea106557af"
+},
+"kb.js": {
+"g": "kb.js.btbk",
+"co": 28425,
+"sha": "d6af5ea27d0d50bccfbe539594a056e0aab24a0b95a726ba52437a993b7eeb50"
+},
+"pdf.min.js": {
+"g": "pdf.min.js.btbk",
+"co": 320073,
+"sha": "7812decee020e3c24ab94507834ce90f4146eb1766a46ebc104e51d6376a23dc"
+},
+"pdf.worker.min.js": {
+"g": "pdf.worker.min.js.btbk",
+"co": 1087273,
+"sha": "eced1f146ee84857541fabe7d5c9ab10f213af2424871a0b03d8bd3e76f6eeed"
+},
+"proj4.js": {
+"g": "proj4.js.btbk",
+"co": 91129,
+"sha": "d800bb53042eeb51e5b77373a22598795570ab1ff3697a24d5486f1b96acdf29"
+}
+},
+"cong": []
+}

@@ -1,0 +1,45 @@
+{
+"ten": "Chiến Dịch Sa Mạc",
+"phienban": "49f614f03ef8",
+"kv": 1,
+"tep": {
+"anims.json": {
+"g": "anims.json.btbk",
+"co": 72585,
+"sha": "439ffb1f355410e0c09589bc950fb7dd097aa4cc49b5e98510836143ea10605a"
+},
+"anims_f.json": {
+"g": "anims_f.json.btbk",
+"co": 73417,
+"sha": "bb8e28efc30fab7b3bb5ec83d11f142340df3ffe70ac8dcdadced47e065c00e4"
+},
+"cover.jpg": {
+"g": "cover.jpg.btbk",
+"co": 183273,
+"sha": "095ff8e45cbaac8c25e12af587be74b90e3568977419fcd28b393556e8714cd7"
+},
+"index.html": {
+"g": "index.html.btbk",
+"co": 150777,
+"sha": "dbc20eedecbb9485e027e9340c08f564626412e95b36df709b2e009043ef8c6e"
+},
+"logo.png": {
+"g": "logo.png.btbk",
+"co": 110329,
+"sha": "326a10683ad358c3ae4124cc172dfb915dc78692eaec5d5bd5b75a1d610bfd87"
+},
+"michelle.json": {
+"g": "michelle.json.btbk",
+"co": 4333865,
+"sha": "964889801d1e37be65b9dc40db73d661acff8bf2c36c9bca520722ec6f1b9270"
+},
+"rpm.json": {
+"g": "rpm.json.btbk",
+"co": 2441321,
+"sha": "099365ea51eb1cb42024662785dd694fcf8998f8f7a9385fd76209a8671100e2"
+}
+},
+"cong": [
+"icon-180.png"
+]
+}

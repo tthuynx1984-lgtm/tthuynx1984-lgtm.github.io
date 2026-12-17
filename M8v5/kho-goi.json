@@ -1,0 +1,58 @@
+{
+"ten": "M8 Pro – bộ công cụ bản đồ địa chính",
+"phienban": "ff516f105af4",
+"kv": 1,
+"tep": {
+"bando.html": {
+"g": "bando.html.btbk",
+"co": 2585,
+"sha": "09abc2ba906959289d25860b38d525b5ccd419d826f2cafc9cc4fe7b8285cd49"
+},
+"bando.js": {
+"g": "bando.js.btbk",
+"co": 118329,
+"sha": "aa7dcb67a414f054f49f2a86d160e231f8bdcae5114d75bf6c321ace1bd9263f"
+},
+"core.js": {
+"g": "core.js.btbk",
+"co": 131145,
+"sha": "9b44217c349377af850434641428afd585ef862e535b77df1ef476b132db71df"
+},
+"diachinh.html": {
+"g": "diachinh.html.btbk",
+"co": 2521,
+"sha": "72faeb33b8f3d725cd5787225cbe4f8c6f8de1eb28dec786e2dbf07a09d811e5"
+},
+"diachinh.js": {
+"g": "diachinh.js.btbk",
+"co": 70985,
+"sha": "36bee0d86faca3d0e9492adfb8d89fdd85b447257d813ab04ffd0c3089bd87d7"
+},
+"index.html": {
+"g": "index.html.btbk",
+"co": 10921,
+"sha": "4e86501ba0c7079ad6b7301e4611cb4d71936c8e6288c3d90cd50967c822728e"
+},
+"theme.css": {
+"g": "theme.css.btbk",
+"co": 8617,
+"sha": "dc34d9ef9d3d038d626a51fa95bee163c608319df57890ad496f435a200b4244"
+},
+"ui.js": {
+"g": "ui.js.btbk",
+"co": 14569,
+"sha": "efc116a9480d2311973798883c8df4f396b66e2021bb2d1b7c5f4b6670e43f29"
+},
+"win.css": {
+"g": "win.css.btbk",
+"co": 15689,
+"sha": "be0b33d66e17b9af5c26b781659e3490e20b8b24e5ca601c08448c2c0fe5dd32"
+}
+},
+"cong": [
+"m8pro-192.png",
+"m8pro-512.png",
+"m8pro-64.png",
+"manifest.json"
+]
+}

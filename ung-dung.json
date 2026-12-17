@@ -1,0 +1,169 @@
+{
+ "ung_dung": [
+  {
+   "id": "BienTapBDDC",
+   "ten": "Biên Tập BĐĐC",
+   "mo_ta": "Biên tập bản đồ địa chính trong chương trình bản vẽ (Windows) và bản điện thoại",
+   "loai": "btb",
+   "duong_dan": "BienTapBDDC/dien-thoai/"
+  },
+  {
+   "id": "M8v30",
+   "ten": "M8 Mobile",
+   "mo_ta": "Xem, sửa bản đồ địa chính DGN trên điện thoại",
+   "loai": "web",
+   "duong_dan": "M8v30/",
+   "phienban": "97546f866b00"
+  },
+  {
+   "id": "VPDK-v18",
+   "ten": "VPĐK Tam Dương",
+   "mo_ta": "Hồ sơ BPKT, tra cứu pháp luật đất đai, bản đồ",
+   "loai": "web",
+   "duong_dan": "VPDK-v18/",
+   "phienban": "ac8b76413f1a"
+  },
+  {
+   "id": "TD1",
+   "ten": "Thẩm tra hồ sơ đo đạc",
+   "mo_ta": "Soát hồ sơ đo đạc đã quét, đánh giá sơ bộ",
+   "loai": "web",
+   "duong_dan": "TD1/",
+   "phienban": "e9433cbf7fda"
+  },
+  {
+   "id": "Data2",
+   "ten": "Gộp tệp thuộc tính .gtp",
+   "mo_ta": "Gộp tệp thuộc tính hiện tại và dữ liệu cũ, không trùng, không sót thửa",
+   "loai": "web",
+   "duong_dan": "Data2/",
+   "phienban": "586961c82b33"
+  },
+  {
+   "id": "KG",
+   "ten": "Cập nhật không gian ILIS",
+   "mo_ta": "Tìm thửa thiếu không gian, xuất sơ đồ, gộp, nén gửi ILIS",
+   "loai": "web",
+   "duong_dan": "KG/",
+   "phienban": "33d596fe4c9a"
+  },
+  {
+   "id": "M8v5",
+   "ten": "M8 Pro – bộ công cụ bản đồ địa chính",
+   "mo_ta": "Bản đồ và địa chính trên trình duyệt",
+   "loai": "web",
+   "duong_dan": "M8v5/",
+   "phienban": "ff516f105af4"
+  },
+  {
+   "id": "V7",
+   "ten": "M8 Pro Địa chính (bản trình duyệt)",
+   "mo_ta": "Biên tập địa chính một tệp trên trình duyệt",
+   "loai": "web",
+   "duong_dan": "V7/",
+   "phienban": "49cf977de527"
+  },
+  {
+   "id": "PL23",
+   "ten": "Cổng nghiệp vụ Địa chính Phú Thọ",
+   "mo_ta": "Tra cứu, thẩm định pháp luật đất đai",
+   "loai": "web",
+   "duong_dan": "PL23/",
+   "phienban": "aba0fa2aa672"
+  },
+  {
+   "id": "TD2",
+   "ten": "Đất Đai Hub – tra cứu pháp luật",
+   "mo_ta": "Tra cứu văn bản pháp luật đất đai",
+   "loai": "web",
+   "duong_dan": "TD2/",
+   "phienban": "6bf2f1a672d0"
+  },
+  {
+   "id": "DC8",
+   "ten": "Hỗ trợ nghiệp vụ đăng ký đất đai và kỹ thuật",
+   "mo_ta": "Công cụ nghiệp vụ đăng ký, kỹ thuật địa chính",
+   "loai": "web",
+   "duong_dan": "DC8/",
+   "phienban": "7a615fef39f1"
+  },
+  {
+   "id": "BPKT-2026",
+   "ten": "Quản lý hồ sơ BPKT",
+   "mo_ta": "Quản lý hồ sơ – Chi nhánh VPĐKĐĐ Tam Dương",
+   "loai": "web",
+   "duong_dan": "BPKT-2026/",
+   "phienban": "161fd2d459b0"
+  },
+  {
+   "id": "Dgn4",
+   "ten": "Xử lý, định danh thửa đất DGN – GIS",
+   "mo_ta": "Đọc DGN, định danh thửa, xuất GIS",
+   "loai": "web",
+   "duong_dan": "Dgn4/",
+   "phienban": "d03cf8625378"
+  },
+  {
+   "id": "T1",
+   "ten": "Biên Tập BĐĐC – bộ công cụ, hộp thoại (bản mẫu)",
+   "mo_ta": "Bản mẫu giao diện công cụ và hộp thoại",
+   "loai": "web",
+   "duong_dan": "T1/",
+   "phienban": "c5ab06604c19"
+  },
+  {
+   "id": "Thong-ke-2026",
+   "ten": "Thống kê Vietlott",
+   "mo_ta": "Kết quả và thống kê các trò chơi Vietlott",
+   "loai": "web",
+   "duong_dan": "Thong-ke-2026/",
+   "phienban": "384ff0e1070d"
+  },
+  {
+   "id": "Game7",
+   "ten": "Chiến Dịch Sa Mạc",
+   "mo_ta": "Trò chơi bắn súng 3D",
+   "loai": "web",
+   "duong_dan": "Game7/",
+   "phienban": "49f614f03ef8"
+  },
+  {
+   "id": "Sach",
+   "ten": "Sách điện tử – Claude AI trợ lý số",
+   "mo_ta": "Sách điện tử",
+   "loai": "web",
+   "duong_dan": "Sach/",
+   "phienban": "94faf676500a"
+  },
+  {
+   "id": "PC2",
+   "ten": "Điều khiển PC (DieuKhienPC)",
+   "mo_ta": "Điều khiển máy tính Windows từ điện thoại – tải gói về máy tính",
+   "loai": "tai",
+   "tai": {
+    "tep": "PC2/DieuKhienPC.zip.btbk",
+    "ten_tep": "DieuKhienPC.zip",
+    "co": 50640,
+    "sha256": "6ff343f153ffa91d433e956074512dc304f79677518c06dbb90ac35c2c4be25c",
+    "goi_co": 50713,
+    "goi_sha256": "bd91002a862e978fc3e468e96fc4911329029fc444b2c179ac38ef28d88afac9",
+    "kv": 1
+   }
+  },
+  {
+   "id": "VPDKD-AI-Enterprise",
+   "ten": "VPDKD AI Enterprise (mã nguồn)",
+   "mo_ta": "Gói mã nguồn dự án – tải về máy tính",
+   "loai": "tai",
+   "tai": {
+    "tep": "VPDKD-AI-Enterprise/VPDKD-AI-Enterprise.zip.btbk",
+    "ten_tep": "VPDKD-AI-Enterprise.zip",
+    "co": 28602548,
+    "sha256": "4660a98fc3ddcc107503bbda315bfc2cf6d50b39204529ae5512f845e777962a",
+    "goi_co": 28602617,
+    "goi_sha256": "e76bdaaf071927a2683d7a133a0c76331289e49f7cbaa25e59a7b7d6b28bb2e6",
+    "kv": 1
+   }
+  }
+ ]
+}
