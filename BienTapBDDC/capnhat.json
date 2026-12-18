@@ -1,23 +1,22 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.18.3",
+  "phienban": "2026.12.18.4",
   "ngay": "18/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.18.3.exe",
-  "kichthuoc": 651002,
-  "sha256": "ba0b82f56897ea34246cf5f3d5dec10ef9af5c456e30ea0d7df5a921ed2336de",
+  "tep": "CauNoi_BienTapBDDC_2026.12.18.4.exe",
+  "kichthuoc": 655689,
+  "sha256": "f6c77bb7753b20c82da159690bb673357c27f833478efb0c721a10a59d22fed5",
   "thaydoi": [
-    "VB Pháp Luật → VB cấp xã: danh sách thu gọn theo từng xã – mỗi xã một dòng có mũi tên ▼, bấm tên xã hoặc mũi tên mới hiện các văn bản của xã, bấm lại (▲) để thu gọn",
-    "Đang tìm số hiệu, tên: các xã có văn bản khớp tự hiện văn bản; xoá chữ tìm thì các xã về như trước",
-    "Xã đang hiện được giữ khi đóng, mở lại bảng VB Pháp Luật; Thêm VB cấp xã xong thì tự hiện xã đó, chọn văn bản vừa thêm",
-    "Bản điện thoại: chạm tên xã để hiện hoặc thu gọn như trên máy tính",
-    "Giữ các điểm mới của bản 2026.12.18.2: VB Pháp Luật có mục VB cấp xã (văn bản HĐND, UBND các xã thuộc huyện Tam Dương, Yên Lạc cũ, ngành nông nghiệp và môi trường); đợt đầu 21 văn bản của 5 xã"
+    "Dữ liệu của Biên Tập BĐĐC (thiết lập, nhật ký, mã kích hoạt, thư viện pháp luật, báo lỗi, chỉnh lý, ảnh vệ tinh tạm…) chuyển từ ổ C (%APPDATA%\\M8Pro) sang D:\\BienTap-BDDC để giải phóng ổ C",
+    "Lần đầu mở sau khi cập nhật tự chuyển một lần (hộp tiến độ, xong báo số MB ổ C đã giải phóng); từ đó mọi thứ lưu ở D:\\BienTap-BDDC",
+    "Tệp đang được dùng thì lần mở sau tự chuyển nốt; máy không có ổ D là ổ cứng hoặc ổ D thiếu chỗ thì giữ như cũ",
+    "Giữ các điểm mới của bản 2026.12.18.3: VB Pháp Luật → VB cấp xã thu gọn theo từng xã, bấm tên xã hoặc mũi tên ▼ mới hiện văn bản (cả bản điện thoại)"
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.18.3.exe.btbk",
-  "goi_kichthuoc": 2884745,
-  "goi_sha256": "26f5222dedeae76b74558699114efa3b019de19e143f766a43f6e0ff4961912c",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.18.3.exe",
-  "cai_kichthuoc": 2884679,
-  "cai_sha256": "7b56318c556dfdebd3aefa126e66498037f225f6cfd673b4956710ffe0a78c8f",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.18.4.exe.btbk",
+  "goi_kichthuoc": 2893273,
+  "goi_sha256": "49a03c78191fdc91100fc4cc05386f273d04e720d271a7a6cb101cc6068d636c",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.18.4.exe",
+  "cai_kichthuoc": 2893202,
+  "cai_sha256": "07bc8d38a09bde5fe75ebc5cd559aafeb884c6b1d8fbc4b9a1cc4ad44c45cd19",
   "khoa": "../khoa.json",
   "kv": 3
 }
