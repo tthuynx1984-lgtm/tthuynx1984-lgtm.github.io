@@ -141,13 +141,13 @@
    "mo_ta": "Điều khiển máy tính Windows từ điện thoại – tải gói về máy tính",
    "loai": "tai",
    "tai": {
-    "tep": "PC2/DieuKhienPC.zip.bd91002a862e.btbk",
+    "tep": "PC2/DieuKhienPC.zip.3821d06cfdf1.btbk",
     "ten_tep": "DieuKhienPC.zip",
     "co": 50640,
     "sha256": "6ff343f153ffa91d433e956074512dc304f79677518c06dbb90ac35c2c4be25c",
     "goi_co": 50713,
-    "goi_sha256": "bd91002a862e978fc3e468e96fc4911329029fc444b2c179ac38ef28d88afac9",
-    "kv": 1
+    "goi_sha256": "3821d06cfdf1e5e046ff932dde7f623c346c99f2acded6bd04a5eee1f0d3856d",
+    "kv": 3
    }
   },
   {
@@ -156,13 +156,13 @@
    "mo_ta": "Gói mã nguồn dự án – tải về máy tính",
    "loai": "tai",
    "tai": {
-    "tep": "VPDKD-AI-Enterprise/VPDKD-AI-Enterprise.zip.btbk",
+    "tep": "VPDKD-AI-Enterprise/VPDKD-AI-Enterprise.zip.6dfb1a334b39.btbk",
     "ten_tep": "VPDKD-AI-Enterprise.zip",
     "co": 28602548,
     "sha256": "4660a98fc3ddcc107503bbda315bfc2cf6d50b39204529ae5512f845e777962a",
     "goi_co": 28602617,
-    "goi_sha256": "e76bdaaf071927a2683d7a133a0c76331289e49f7cbaa25e59a7b7d6b28bb2e6",
-    "kv": 1
+    "goi_sha256": "6dfb1a334b3945928507452fd7b1d97f53aa93f8d9346379179e010ba7dc0715",
+    "kv": 3
    }
   }
  ]

@@ -1,52 +1,52 @@
 {
 "ten": "M8 Pro – bộ công cụ bản đồ địa chính",
 "phienban": "ff516f105af4",
-"kv": 1,
+"kv": 2,
 "tep": {
 "bando.html": {
 "g": "bando.html.btbk",
 "co": 2585,
-"sha": "09abc2ba906959289d25860b38d525b5ccd419d826f2cafc9cc4fe7b8285cd49"
+"sha": "ddf78c9a15b5b8c97143af794254b9a5e9386875d0c7eb2987d5377ca1d9d768"
 },
 "bando.js": {
 "g": "bando.js.btbk",
 "co": 118329,
-"sha": "aa7dcb67a414f054f49f2a86d160e231f8bdcae5114d75bf6c321ace1bd9263f"
+"sha": "0c448fc28470cfb2269df859ef133f371b6ca34354dbf98c62a5aa624e54ec9c"
 },
 "core.js": {
 "g": "core.js.btbk",
 "co": 131145,
-"sha": "9b44217c349377af850434641428afd585ef862e535b77df1ef476b132db71df"
+"sha": "56db4a46a9e977e841225a7542b0b7123c5edfe9cba95091396e4333dcb94b6f"
 },
 "diachinh.html": {
 "g": "diachinh.html.btbk",
 "co": 2521,
-"sha": "72faeb33b8f3d725cd5787225cbe4f8c6f8de1eb28dec786e2dbf07a09d811e5"
+"sha": "e67e79acd40ecd7883afbe2e93959ce8c2ce732555ceccf1091c2c359f9942b2"
 },
 "diachinh.js": {
 "g": "diachinh.js.btbk",
 "co": 70985,
-"sha": "36bee0d86faca3d0e9492adfb8d89fdd85b447257d813ab04ffd0c3089bd87d7"
+"sha": "99f1d7053d43f940f4ce4c808438aec9a7d1a8dc5b0176b93b5accf0b3c5215e"
 },
 "index.html": {
 "g": "index.html.btbk",
 "co": 10921,
-"sha": "4e86501ba0c7079ad6b7301e4611cb4d71936c8e6288c3d90cd50967c822728e"
+"sha": "70ddd082dd00c0adbc0f849f9a72b1a9ea6046920298b1f331ce5b489c8d7e75"
 },
 "theme.css": {
 "g": "theme.css.btbk",
 "co": 8617,
-"sha": "dc34d9ef9d3d038d626a51fa95bee163c608319df57890ad496f435a200b4244"
+"sha": "74a2745b56130ad228495d8c3c63b36d1ab6d136457202be17970481876c7759"
 },
 "ui.js": {
 "g": "ui.js.btbk",
 "co": 14569,
-"sha": "efc116a9480d2311973798883c8df4f396b66e2021bb2d1b7c5f4b6670e43f29"
+"sha": "f8623306e36b6cf28ac9c67e55770b961dbe0776b441b4c5291a9b20e9153b83"
 },
 "win.css": {
 "g": "win.css.btbk",
 "co": 15689,
-"sha": "be0b33d66e17b9af5c26b781659e3490e20b8b24e5ca601c08448c2c0fe5dd32"
+"sha": "a2614970719bbfa667247c392a29f3a4e6a24e413f87bb1f940455d5ecec6ccc"
 }
 },
 "cong": [

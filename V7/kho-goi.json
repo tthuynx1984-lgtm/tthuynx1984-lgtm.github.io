@@ -1,17 +1,17 @@
 {
 "ten": "M8 Pro Địa chính (bản trình duyệt)",
 "phienban": "49cf977de527",
-"kv": 1,
+"kv": 2,
 "tep": {
 "M8Pro-DiaChinh.html": {
 "g": "M8Pro-DiaChinh.html.btbk",
 "co": 2078073,
-"sha": "1a066efe05002c692d9b419e3ed8bac45baee272cbf27386397900912b809eda"
+"sha": "6bb3b5cf92a80d2bc06879b3ed50794d9971aceaead646524d3c0dba7e890354"
 },
 "index.html": {
 "g": "index.html.btbk",
 "co": 2078073,
-"sha": "1a066efe05002c692d9b419e3ed8bac45baee272cbf27386397900912b809eda"
+"sha": "6bb3b5cf92a80d2bc06879b3ed50794d9971aceaead646524d3c0dba7e890354"
 }
 },
 "cong": []

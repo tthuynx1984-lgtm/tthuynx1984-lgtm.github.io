@@ -1,52 +1,52 @@
 {
 "ten": "Thẩm tra hồ sơ đo đạc",
 "phienban": "e9433cbf7fda",
-"kv": 1,
+"kv": 2,
 "tep": {
 "Thẩm tra hồ sơ đo đạc.zip": {
 "g": "Thẩm tra hồ sơ đo đạc.zip.btbk",
 "co": 1779001,
-"sha": "608f410d3b23cf25784757744e201ae5a62f39849ca6a392bbb2ccb2ba18dace"
+"sha": "abb86310a275fb6acbd953c41c35adf3ac9286ecf7257a2b6720d9dfcb7ef958"
 },
 "app.js": {
 "g": "app.js.btbk",
 "co": 106521,
-"sha": "9ebc914230deb67a4b3c7f14f6584b518ac8aa931b42d082e2aa3dc2ccb23533"
+"sha": "063b51b26732ff650335a169e44c503df2f69eebbf57f87f75dd4b7addb5f2ac"
 },
 "core.js": {
 "g": "core.js.btbk",
 "co": 19481,
-"sha": "0e82a353f6c68113a55ab1145a1013b22df0e8e4a0513584f437e9ee867454b5"
+"sha": "51068e2baa985bdea1868a7d69683cc4ab6e6c29c79105aa9450883368def8a7"
 },
 "index.html": {
 "g": "index.html.btbk",
 "co": 28057,
-"sha": "b3333debeec897be1eb668d8565d382ae361edb83c5beb611bbdeaff7de2d933"
+"sha": "6f260f945b7c26c844379d47eff42b47a3031e14caba2f2d1e9622c8bdadc93d"
 },
 "jszip.min.js": {
 "g": "jszip.min.js.btbk",
 "co": 97689,
-"sha": "3a20ad470e56dc20763476e49cde5862034f29619e316ee4ebe0f1ea106557af"
+"sha": "991402e6ec417958811e304c6b6c23df4e35d301ea7bb9f726c635f425f700a1"
 },
 "kb.js": {
 "g": "kb.js.btbk",
 "co": 28425,
-"sha": "d6af5ea27d0d50bccfbe539594a056e0aab24a0b95a726ba52437a993b7eeb50"
+"sha": "a83244439d28ccbf207bb2493fdfb2378b06a2c39f2defdca99ba4627fdf403a"
 },
 "pdf.min.js": {
 "g": "pdf.min.js.btbk",
 "co": 320073,
-"sha": "7812decee020e3c24ab94507834ce90f4146eb1766a46ebc104e51d6376a23dc"
+"sha": "6e58d1bda9efce86194154a0d1c3717ef069a1bedb47459f76eb47dfd5132cc4"
 },
 "pdf.worker.min.js": {
 "g": "pdf.worker.min.js.btbk",
 "co": 1087273,
-"sha": "eced1f146ee84857541fabe7d5c9ab10f213af2424871a0b03d8bd3e76f6eeed"
+"sha": "b4f2bc3c7b9f7bfbb3dd44a992e1647a1544930717862cfa3d95fc29cc550b2e"
 },
 "proj4.js": {
 "g": "proj4.js.btbk",
 "co": 91129,
-"sha": "d800bb53042eeb51e5b77373a22598795570ab1ff3697a24d5486f1b96acdf29"
+"sha": "c4c20429d3fa79bc417457336679bc28ecd79140818e4aaee632d8c5418f2887"
 }
 },
 "cong": []

@@ -1,23 +1,23 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.17.4",
-  "ngay": "17/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.17.4.exe",
-  "kichthuoc": 652372,
-  "sha256": "241d5dec33bdcf85ddedae00205a34b0ae6548ea7a955469009f589daf1a1f4a",
+  "phienban": "2026.12.18",
+  "ngay": "18/12/2026",
+  "tep": "CauNoi_BienTapBDDC_2026.12.18.exe",
+  "kichthuoc": 651398,
+  "sha256": "87ddb4521baccc221651ff7d4deccf0257461c7ededcb2f24e091e68881b5687",
   "thaydoi": [
-    "Bản phát hành không còn công khai: từ nay bộ cài, bản điện thoại nằm trên kho ứng dụng ở dạng mã hoá, cập nhật bằng mã kích hoạt (dán một lần trên máy) – ở đâu có mạng cũng cập nhật được",
-    "Thu hồi mọi mã kích hoạt cấp trước ngày 17/12/2026: máy cần mã kích hoạt mới (mã số BTB-0001 … BTB-0500) – liên hệ tác giả Nguyễn Xuân Thủy",
-    "Tệp thuộc tính .gtp: ứng dụng không còn giữ khoá cố định – khoá suy ra từ chính tệp, kiểm đúng từng byte trước khi đọc và trước khi ghi; tệp sửa xong phần mềm địa chính gốc vẫn mở bình thường",
-    "Máy đang dùng bản cũ: Cập nhật phiên bản mới như mọi lần (bước 1 thay trình khởi động) → Mở Biên Tập BĐĐC → dán mã kích hoạt mới → Cập nhật ngay",
-    "Giữ các điểm mới của bản 2026.12.17.3: ô ngày tháng của tệp .gtp luôn ghi đúng dạng phần mềm địa chính gốc đọc được"
+    "Mỗi mã kích hoạt dùng trên 1 máy tính (Biên Tập BĐĐC trên Windows) và 1 điện thoại (các ứng dụng mở trên trình duyệt); kích hoạt cần mạng",
+    "Kích hoạt bằng mã đang dùng trên máy tính khác: công cụ hỏi có chuyển mã về máy này không – chuyển thì máy kia trở về bản dùng thử (không giới hạn số lần chuyển)",
+    "Mở công cụ khi có mạng: tự kiểm ngầm máy này còn giữ mã không; mã đã chuyển sang máy khác thì báo một lần và về bản dùng thử",
+    "Máy đang dùng bản trước: cập nhật xong mở công cụ (có mạng) là tự giữ mã cho máy này, không phải nhập lại",
+    "Giữ các điểm mới của bản 2026.12.17.4: kho ứng dụng mã hoá, mã kích hoạt mới BTB-0001 … BTB-0500, tệp .gtp không còn khoá cố định"
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.17.4.exe.btbk",
-  "goi_kichthuoc": 2836313,
-  "goi_sha256": "a0b0058db97d425b8cfb38e2181590a544b707435a3e68cc6399fbe93d89a34c",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.17.4.exe",
-  "cai_kichthuoc": 2836249,
-  "cai_sha256": "d3b02ecc1a41bc55e9bdab7034a0834593076a4699f4782c7595a58adfbb8810",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.18.exe.btbk",
+  "goi_kichthuoc": 2881321,
+  "goi_sha256": "b964afe8dde3626f46e46f979dd2a37034ff7656ab12c48c0ffa13696e92dde7",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.18.exe",
+  "cai_kichthuoc": 2881256,
+  "cai_sha256": "e91337cfcf1355665864c51fe3120dd8238484c1a4b3879a0e0bb1a624b17730",
   "khoa": "../khoa.json",
-  "kv": 1
+  "kv": 3
 }

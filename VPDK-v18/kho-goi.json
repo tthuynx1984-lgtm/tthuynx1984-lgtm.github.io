@@ -1,17 +1,17 @@
 {
 "ten": "VPĐK Tam Dương",
 "phienban": "ac8b76413f1a",
-"kv": 1,
+"kv": 2,
 "tep": {
 "HUONG_DAN_DIEN_THOAI.txt": {
 "g": "HUONG_DAN_DIEN_THOAI.txt.btbk",
 "co": 1481,
-"sha": "5f3c72779057dbab9c382112e8f52dc5ee420dd33cd76f3a3cc9ea9fa948be14"
+"sha": "e4d057810e729f229b5ef8639751b2c6454e03e0801f679fa1cd9fc062775efd"
 },
 "index.html": {
 "g": "index.html.btbk",
 "co": 1015449,
-"sha": "19ad0e742da73dcab5a67cf3d911ff3b3337fde8bb783d7429a9343cd98770e9"
+"sha": "0e83510657409365db07e5cae1b8e517b5ae038547d9f0e82282fce1b09be5b4"
 }
 },
 "cong": [
