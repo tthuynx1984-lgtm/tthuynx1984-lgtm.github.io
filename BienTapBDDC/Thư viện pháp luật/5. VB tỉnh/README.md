@@ -1,6 +1,6 @@
 # 5. VB tỉnh – Thư viện pháp luật
 
-[← Thư viện pháp luật](..) · cập nhật 17/12/2026
+[← Thư viện pháp luật](..) · cập nhật 18/12/2026
 
 Văn bản quy phạm pháp luật của Hội đồng nhân dân, Ủy ban nhân dân tỉnh Phú Thọ ban hành từ 01/7/2025 (sau hợp nhất tỉnh), ngành nông nghiệp và môi trường và văn bản ngành khác có nội dung liên quan đến ngành; kèm các quyết định bãi bỏ văn bản quy phạm pháp luật của ba tỉnh cũ. Bản ký số lấy từ Công báo tỉnh Phú Thọ (congbao.phutho.gov.vn, có văn bản từ 04/11/2025), Cổng TTĐT tỉnh (phutho.gov.vn) và CSDL quốc gia về pháp luật (vbpl.vn). Văn bản đã bị thay thế, hết hiệu lực không đưa vào.
 

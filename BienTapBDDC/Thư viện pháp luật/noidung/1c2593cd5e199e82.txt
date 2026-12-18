@@ -1,0 +1,328 @@
+1|58.8|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|73.8|XÃ TAM DƯƠNG Độc lập - Tự do - Hạnh phúc
+1|104.6|Số: /KH-UBND Tam Dương, ngày tháng 10 năm 2026
+1|152.1|KẾ HOẠCH
+1|168.2|Thu hồi đất, điều tra, khảo sát, đo đạc, kiểm đếm phục vụ GPMB
+1|184.3|dự án Cải tạo, sửa chữa Nghĩa trang liệt sỹ Hợp Hòa, xã Tam Dương
+1|222.1|Căn cứ Luật Tổ chức chính quyền địa phương ngày 16 tháng 6 năm 2025;
+1|245.0|Căn cứ Luật Đất đai ngày 18 tháng 01 năm 2024; Luật sửa đổi, bổ sung
+1|261.9|một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15,
+1|278.8|Luật Kinh doanh bất động sản số 29/2023/QH15 và Luật các Tổ chức tín dụng
+1|295.8|số 33/2024/QH15 ngày 29 tháng 6 năm 2024; Luật sửa đổi, bổ sung một số điều
+1|312.7|của Luật ban hành văn bản quy phạm pháp luật ngày 25 tháng 6 năm 2025;
+1|335.6|Căn cứ Nghị quyết số 254/2025/QH15 của Quốc hội quy định về tháo gỡ
+1|352.4|khó khăn, vướng mắc trong tổ chức thi hành Luật Đất đai;
+1|375.3|Căn cứ Nghị định số 102/2024/NĐ-CP ngày 29/7/2024 của Chính phủ Quy
+1|392.2|định chi tiết thi hành một số điều của Luật Đất đai; Nghị định số 88/2024/NĐ-CP
+1|409.2|ngày 15/7/2024 của Chính phủ Quy định về bồi thường, hỗ trợ, tái định cư khi
+1|426.1|Nhà nước thu hồi đất; Nghị định số 151/2025/NĐ-CP ngày 12/6/2025 của Chính
+1|443.0|phủ Quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp, phần
+1|459.9|quyền, phân cấp trong lĩnh vực đất đai; Nghị định số 226/2025/NĐ-CP ngày
+1|476.7|15/8/2025 của Chính phủ Sửa đổi, bổ sung một số điều của các nghị định quy
+1|493.7|định chi tiết thi hành Luật Đất đai; Nghị định số 49/2026/NĐ-CP của Chính phủ
+1|510.6|hướng dẫn Nghị quyết 254 và sửa đổi, bổ sung quy định về phân cấp, phân quyền,
+1|527.5|phân định thẩm quyền trong lĩnh vực đất đai;
+1|550.5|Căn cứ Nghị quyết số 40/NQ-HĐND ngày 14/10/2026 về việc thông qua
+1|569.0|danh mục các dự án cần thu hồi để phát triển kinh tế - xã hội, lợi ích quốc gia,
+1|587.6|công cộng trên địa bàn tỉnh Phú Thọ;
+1|612.1|Căn cứ Công văn số 916/UBND-KT ngày 24/3/2026 của UBND xã Tam
+1|630.6|Dương về việc chấp thuận, điều chỉnh phạm vi mốc giới địa điểm mở rộng dự
+1|649.1|án Cải tạo, sửa chữa nghĩa trang Liệt sỹ Hợp Hòa, xã Tam Dương
+1|667.7|Căn cứ Quyết định số 1285/QĐ-UBND ngày 27/10/2025 của UBND xã
+1|686.2|Tam Dương về việc phê duyệt nhiệm vụ và dự toán kinh phí thực hiện dự án
+1|704.7|Cải tạo, sửa chữa nghĩa trang Liệt sỹ Hợp Hòa, xã Tam Dương
+1|729.0|Trên cơ sở đề nghị của Hội đồng BT, HT, TĐC dự án tại Tờ trình số
+1|745.9|109/TTr-HĐBT ngày 21/10/2026 về việc đề nghị ban hành Kế hoạch thu hồi đất,
+1|762.8|điều tra, khảo sát, đo đạc, kiểm đếm phục vụ GPMB dự án Cải tạo, sửa chữa
+2|58.5|nghĩa trang Liệt sỹ Hợp Hòa, xã Tam Dương;
+2|81.4|UBND xã Tam Dương ban hành Kế hoạch thu hồi đất, điều tra, khảo sát,
+2|98.3|đo đạc, kiểm đếm phục vụ GPMB dự án Cải tạo, sửa chữa nghĩa trang Liệt sỹ
+2|115.3|Hợp Hòa, xã Tam Dương như sau:
+2|138.4|I. Thông tin dự án
+2|161.1|1. Tên dự án: Cải tạo, sửa chữa nghĩa trang Liệt sỹ Hợp Hòa, xã Tam Dương
+2|185.7|2. Chủ đầu tư: Ban Quản lý dự án xã Tam Dương;
+2|210.2|3. Địa điểm: xã Tam Dương, tỉnh Phú Thọ
+2|234.9|4. Diện tích, vị trí khu đất thu hồi
+2|258.2|- Tổng diện tích thu hồi để thực hiện công trình là 1496,0m2.
+2|283.8|- Vị trí thu hồi: Thể hiện chi tiết tại Bản vẽ xác định phạm vi thu hồi đất
+2|302.2|và thể hiện thông tin thửa đất phục vụ công tác thu hồi đất trong phạm vi chỉ
+2|320.7|giới, mốc giới thực hiện dự án Cải tạo, sửa chữa nghĩa trang Liệt sỹ Hợp Hòa,
+2|339.3|xã Tam Dương được Chi cục QLĐĐ Đo đạc, Bản đồ và Viễn thám nghiệm thu
+2|357.8|ngày 21/4/2026;
+2|382.4|5. Mục tiêu đầu tư dự án
+2|405.1|Xây dựng cải tạo, sửa chữa nghĩa trang Liệt sỹ Hợp Hòa, xã Tam Dương
+2|428.0|6. Thời gian thực hiện: Từ tháng 10/2026
+2|451.3|II. Kế hoạch thực hiện
+2|473.4|1. Tổ chức họp với người có đất trong khu vực thu hồi để phổ biến,
+2|489.5|tiếp nhận ý kiến
+2|511.3|Ủy ban nhân dân xã Tam Dương chủ trì phối hợp với Ủy ban Mặt trận Tổ
+2|527.4|quốc Việt Nam xã Tam Dương, Ban QLDA xã Tam Dương và các cơ quan có
+2|543.6|liên quan, tổ chức họp với người có đất trong khu vực thu hồi để phổ biến, tiếp
+2|559.7|nhận ý kiến về các nội dung liên quan đến việc thu hồi đất bồi thường, hỗ trợ, tái
+2|575.7|định cư của dự án.
+2|597.8|- Mục đích, ý nghĩa, tầm quan trọng của dự án, công trình được triển khai
+2|613.9|trên vùng đất dự kiến thu hồi;
+2|636.0|- Các quy định của Nhà nước về chính sách bồi thường, hỗ trợ, tái định cư
+2|652.2|khi thu hồi đất;
+2|674.3|- Dự kiến nội dung kế hoạch bồi thường, hỗ trợ, tái định cư;
+2|696.4|- Dự kiến khu vực tái định cư trong trường hợp người có đất thu hồi được
+2|712.5|bố trí tái định cư.
+2|734.5|- Tiếp nhận ý kiến, tuyên truyền, đối thoại, giải đáp các ý kiến khác theo
+2|750.6|quy định.
+3|58.8|2. Thông báo thu hồi đất
+3|80.7|a. Ban QLDA xã Tam Dương hoàn thiện hồ sơ đề nghị phòng Nông
+3|96.8|nghiệp và môi trường xã trình Chủ tịch UBND xã Tam Dương ban hành thông
+3|113.0|báo thu hồi đất;
+3|135.1|b. UBND xã Tam Dương gửi thông báo thu hồi đất đến từng người có đất
+3|151.1|thu hồi, chủ sở hữu tài sản gắn liền với đất, người có quyền lợi và nghĩa vụ liên
+3|167.2|quan (nếu có), đồng thời niêm yết thông báo thu hồi đất và danh sách người có
+3|183.3|đất thu hồi trên địa bàn quản lý.
+3|205.4|Trường hợp không liên lạc được, không gửi được thông báo thu hồi đất
+3|221.6|cho người có đất thu hồi, chủ sở hữu tài sản gắn liền với đất, người có quyền lợi
+3|237.7|và nghĩa vụ liên quan (nếu có) thì thông báo trên một trong các báo hàng ngày
+3|253.7|của trung ương và cấp tỉnh trong 03 số liên tiếp và phát sóng trên đài phát thanh
+3|269.8|hoặc truyền hình của trung ương và cấp tỉnh 03 lần trong 03 ngày liên tiếp; niêm
+3|285.9|yết tại trụ sở Ủy ban nhân dân xã, địa điểm sinh hoạt chung của khu dân cư nơi
+3|302.0|có đất thu hồi, đăng tải lên cổng thông tin điện tử của Ủy ban nhân dân xã trong
+3|318.1|suốt thời gian bồi thường, hỗ trợ, tái định cư mà không phải gửi thông báo thu
+3|334.3|hồi đất lại.
+3|356.6|3. Điều tra, khảo sát đo đạc kiểm đếm
+3|378.4|a. Ban QLDA xã Tam Dương chủ trì, phối hợp với UBND xã Tam Dương
+3|394.5|(phòng Nông nghiệp và môi trường xã), các cơ quan có liên quan và người có
+3|410.6|đất thu hồi thực hiện việc điều tra, khảo sát, ghi nhận hiện trạng, đo đạc, kiểm
+3|426.7|đếm, thống kê, phân loại diện tích đất thu hồi và tài sản gắn liền với đất thu hồi;
+3|442.9|xác định nguồn gốc đất thu hồi và tài sản gắn liền với đất thu hồi;
+3|465.0|b. Ban QLDA xã Tam Dương chủ trì, phối hợp với UBND xã Tam Dương
+3|481.1|(phòng Nông nghiệp và môi trường xã ) điều tra, xác định, thống kê đầy đủ các
+3|497.1|thiệt hại thực tế về quyền sử dụng đất và tài sản gắn liền với đất thu hồi; xác
+3|513.2|định người có quyền lợi và nghĩa vụ liên quan; thu nhập từ việc sử dụng đất, tài
+3|529.3|sản gắn liền với đất thu hồi, nguyện vọng tái định cư, chuyển đổi nghề;
+3|551.5|c. Trường hợp người có đất thu hồi, chủ sở hữu tài sản không phối hợp
+3|567.6|trong việc điều tra, khảo sát, đo đạc, kiểm đếm thì thực hiện như sau:
+3|589.7|- UBND xã Tam Dương chủ trì, phối hợp với Ủy ban Mặt trận Tổ quốc
+3|605.7|Việt Nam xã Tam Dương và Ban QLDA xã Tam Dương vận động, thuyết phục
+3|621.8|để tạo sự đồng thuận trong thực hiện điều tra, khảo sát, đo đạc, kiểm đếm. Việc
+3|637.9|tổ chức vận động, thuyết phục được tiến hành trong thời gian 15 ngày và phải
+3|654.0|được thể hiện bằng văn bản.
+3|676.2|- Quá thời hạn 10 ngày kể từ ngày kết thúc vận động, thuyết phục mà
+3|692.3|người có đất thu hồi vẫn không phối hợp điều tra, khảo sát, đo đạc, kiểm đếm thì
+3|708.4|Chủ tịch UBND xã ban hành quyết định kiểm đếm bắt buộc. Người có đất thu
+3|724.5|hồi có trách nhiệm thực hiện quyết định kiểm đếm bắt buộc.
+3|746.5|- Chủ tịch UBND xã ban hành quyết định cưỡng chế thực hiện quyết định
+3|762.6|kiểm đếm bắt buộc đối với trường hợp người có đất thu hồi, chủ sở hữu tài sản
+4|58.6|không chấp hành quyết định kiểm đếm bắt buộc và tổ chức thực hiện cưỡng chế
+4|74.7|theo quy định.
+4|97.0|4. Lập, thẩm định, phê duyệt, công khai phương án bồi thường, hỗ
+4|113.2|trợ, tái định cư
+4|135.1|a. Lập phương án bồi thường, hỗ trợ, tái định cư:
+4|157.1|Ban QLDA xã Tam Dương có trách nhiệm lập phương án bồi thường, hỗ
+4|173.2|trợ, tái định cư.
+4|195.3|b. Niêm yết công khai phương án bồi thường, hỗ trợ, tái định cư:
+4|217.4|Ban QLDA xã Tam Dương phối hợp với UBND xã Tam Dương niêm yết
+4|233.6|công khai phương án bồi thường, hỗ trợ, tái định cư tại trụ sở UBND xã, địa
+4|249.7|điểm sinh hoạt chung của khu dân cư nơi có đất thu hồi trong thời hạn 30 ngày.
+4|271.8|c. Lấy ý kiến về phương án bồi thường, hỗ trợ, tái định cư:
+4|293.8|Ngay sau khi hết thời hạn niêm yết công khai, tổ chức lấy ý kiến về
+4|309.9|phương án bồi thường, hỗ trợ, tái định cư theo hình thức tổ chức họp trực tiếp
+4|326.0|với người dân trong khu vực có đất thu hồi. Trường hợp người có đất thu hồi,
+4|342.1|chủ sở hữu tài sản không tham gia họp trực tiếp có lý do chính đáng thì gửi ý
+4|358.3|kiến bằng văn bản.
+4|380.4|Việc tổ chức lấy ý kiến phải được lập thành biên bản, ghi rõ số lượng ý
+4|396.4|kiến đồng ý, số lượng ý kiến không đồng ý, số lượng ý kiến khác đối với
+4|412.5|phương án bồi thường, hỗ trợ, tái định cư; tiếp thu, giải trình ý kiến góp ý; có
+4|428.6|xác nhận của đại diện UBND xã, đại diện những người có đất thu hồi.
+4|450.7|Trong thời hạn 60 ngày kể từ ngày tổ chức lấy ý kiến, Ban QLDA xã Tam
+4|466.9|Dương có trách nhiệm phối hợp với UBND xã Tam Dương tổ chức đối thoại
+4|483.0|trong trường hợp còn có ý kiến không đồng ý về phương án bồi thường, hỗ trợ,
+4|499.1|tái định cư; Ban QLDA xã Tam Dương tiếp thu, giải trình ý kiến góp ý về dự
+4|515.1|thảo phương án bồi thường, hỗ trợ tái định cư; hoàn chỉnh phương án để trình
+4|531.2|chủ tịch UBND xã.
+4|553.3|d. Thẩm định phương án bồi thường, hỗ trợ, tái định cư:
+4|575.5|Trong thời hạn không quá 30 ngày kể từ ngày nhận đủ hồ sơ của Ban
+4|591.6|QLDA xã Tam Dương gửi đến, Phòng Nông nghiệp và môi trường xã chủ trì,
+4|607.7|phối hợp với các cơ quan có liên quan thẩm định phương án bồi thường, hỗ trợ,
+4|623.7|tái định cư trước khi trình Chủ tịch UBND xã phê duyệt phương án bồi thường,
+4|639.8|hỗ trợ, tái định cư;
+4|661.9|e. Quyết định phê duyệt phương án bồi thường, hỗ trợ, tái định cư:
+4|684.0|Phòng Nông nghiệp và môi trường xã trình Chủ tịch UBND xã quyết định
+4|700.2|phê duyệt phương án bồi thường, hỗ trợ, tái định cư.
+4|722.3|f. Phổ biến, niêm yết công khai quyết định phê duyệt phương án bồi
+4|738.4|thường, hỗ trợ, tái định cư:
+5|58.6|Ban QLDA xã Tam Dương với UBND xã phổ biến, niêm yết công khai
+5|74.7|quyết định phê duyệt phương án bồi thường, hỗ trợ, tái định cư tại trụ sở UBND
+5|90.8|xã và địa điểm sinh hoạt chung của khu dân cư nơi có đất thu hồi.
+5|113.0|g. Gửi phương án bồi thường, hỗ trợ, tái định cư:
+5|135.1|Ban QLDA xã Tam Dương gửi phương án bồi thường, hỗ trợ, tái định cư
+5|151.1|đã được phê duyệt đến từng người có đất thu hồi, chủ sở hữu tài sản gắn liền với
+5|167.2|đất, người có quyền lợi và nghĩa vụ liên quan trong đó ghi rõ về mức bồi thường,
+5|183.3|hỗ trợ, bố trí nhà hoặc đất tái định cư (nếu có), thời gian, địa điểm chi trả tiền
+5|199.4|bồi thường, hỗ trợ; thời gian bố trí nhà hoặc đất tái định cư (nếu có) và thời gian
+5|215.6|bàn giao đất đã thu hồi cho đơn vị, tổ chức thực hiện nhiệm vụ bồi thường, hỗ
+5|231.7|trợ, tái định cư.
+5|254.0|5. Việc thực hiện phương án bồi thường, hỗ trợ, tái định cư
+5|275.8|Ban QLDA xã Tam Dương thực hiện việc bồi thường, hỗ trợ, bố trí tái
+5|291.9|định cư theo phương án bồi thường, hỗ trợ, tái định cư đã được phê duyệt.
+5|314.2|6. Việc thực hiện quyết định thu hồi đất
+5|336.1|Chủ tịch UBND xã ban hành quyết định thu hồi đất theo quy định.
+5|358.3|Trường hợp người có đất thu hồi, chủ sở hữu tài sản gắn liền với đất
+5|374.4|không đồng ý hoặc không phối hợp thực hiện phương án bồi thường, hỗ trợ, tái
+5|390.4|định cư đã phê duyệt thì thực hiện như sau:
+5|412.5|a. UBND xã chủ trì, phối hợp với Ủy ban Mặt trận Tổ quốc Việt Nam xã
+5|428.6|và Ban QLDA xã vận động, thuyết phục để tạo sự đồng thuận trong thực hiện
+5|444.7|phương án bồi thường, hỗ trợ, tái định cư. Việc tổ chức vận động, thuyết phục
+5|460.9|được tiến hành trong thời gian 10 ngày và phải được thể hiện bằng văn bản;
+5|483.0|b. Quá thời hạn 10 ngày kể từ ngày kết thúc vận động, thuyết phục mà
+5|499.1|người có đất thu hồi vẫn không đồng ý hoặc không phối hợp thực hiện thì Chủ
+5|515.1|tịch Ủy ban nhân dân xã ban hành quyết định thu hồi đất.
+5|537.2|Trường hợp người có đất thu hồi, chủ sở hữu tài sản gắn liền với đất,
+5|553.3|người có quyền lợi và nghĩa vụ liên quan không bàn giao đất cho đơn vị, tổ chức
+5|569.5|thực hiện nhiệm vụ bồi thường, hỗ trợ, tái định cư thì thực hiện như sau:
+5|591.6|a. Ủy ban nhân dân xã chủ trì, phối hợp với Ủy ban Mặt trận Tổ quốc Việt
+5|607.7|Nam xã và Ban QLDA xã Tam Dương vận động, thuyết phục để người có đất
+5|623.7|thu hồi, chủ sở hữu tài sản gắn liền với đất, người có quyền lợi và nghĩa vụ liên
+5|639.8|quan bàn giao đất cho đơn vị, tổ chức thực hiện nhiệm vụ bồi thường, hỗ trợ, tái
+5|655.9|định cư. Việc tổ chức vận động, thuyết phục được tiến hành trong thời gian 10
+5|672.0|ngày và phải được thể hiện bằng văn bản;
+5|694.2|b. Quá thời hạn 10 ngày kể từ ngày kết thúc vận động, thuyết phục mà
+5|710.3|người có đất thu hồi vẫn không chấp hành việc bàn giao đất cho đơn vị, tổ chức
+5|726.4|thực hiện nhiệm vụ bồi thường, hỗ trợ, tái định cư thì Chủ tịch Ủy ban nhân dân
+5|742.4|xã ban hành quyết định cưỡng chế thu hồi đất và tổ chức thực hiện việc cưỡng
+5|758.5|chế theo quy định tại Điều 89 của Luật Đất đai.
+6|58.8|7. Việc bàn giao quỹ đất đã thu hồi cho nhà đầu tư hoặc giao quản lý
+6|74.9|quỹ đất đã thu hồi
+6|96.8|- Ủy ban nhân dân xã có trách nhiệm quản lý đất đã được thu hồi trong
+6|113.0|khi chưa giao đất, cho thuê đất theo quy định tại khoản 5 Điều 86 của Luật Đất
+6|129.1|đai.
+6|151.1|- Sau khi hoàn thành xong công tác bồi thường, hỗ trợ, tái định cư, thu hồi
+6|167.2|đất theo kế hoạch, tiến độ thu hồi của dự án, Chủ Đầu tư lập hồ sơ xin giao đất,
+6|183.3|Ban QLDA xã có trách nhiệm phối hợp trong công tác lập hồ sơ xin giao đất và
+6|199.4|bàn giao đất cho Chủ đầu tư theo quy định.
+6|221.8|8. Phân công tổ chức, đơn vị thực hiện đối với các nội dung trong kế
+6|237.9|hoạch thu hồi đất
+6|260.0|8.1. Phòng Nông nghiệp và môi trường xã
+6|281.8|- Tham mưu, trình Chủ tịch UBND xã ban hành Thông báo thu hồi đất
+6|297.9|theo quy định;
+6|320.0|- Chủ trì, tham mưu, tổ chức việc xác định giá đất cụ thể làm căn cứ tính
+6|336.1|tiền bồi thường khi Nhà nước thu hồi đất;
+6|358.3|- Chủ trì tham mưu xây dựng quy chế giao đất tái định cư theo quy định
+6|374.4|(nếu có);
+6|396.4|- Chủ trì và phối hợp với các cơ quan liên quan tổ chức thẩm định phương
+6|412.5|án bồi thường, hỗ trợ, tái định cư theo quy định;
+6|434.6|- Chủ trì, phối hợp với các cơ quan liên quan tham mưu cho UBND xã
+6|450.7|ban hành các Quyết định có liên quan đến việc bồi thường, hỗ trợ, tái định cư,
+6|466.9|thu hồi đất dự án, Quyết định kiểm đếm bắt buộc, cưỡng chế kiểm đếm bắt buộc,
+6|483.0|cưỡng chế thu hồi đất (nếu có) theo quy định;
+6|505.1|- Phối hợp với Ban QLDA xã và các đơn vị có liên quan giải quyết khiếu
+6|521.1|nại, kiến nghị và tranh chấp đất đai phát sinh liên quan đến công tác bồi thường,
+6|537.2|hỗ trợ, tái định cư, thu hồi đất dự án (nếu có). Phối hợp giải quyết các khó khăn,
+6|553.3|vướng mắc trong quá trình thực hiện dự án;
+6|575.5|- Phối hợp với Ban QLDA xã và các đơn vị liên quan tuyên truyền, vận
+6|591.6|động người có đất, tài sản trong phạm vi thu hồi chấp hành quy định pháp luật,
+6|607.7|bàn giao đất để thực hiện dự án; phối hợp thực hiện các thủ tục về giao đất, bàn
+6|623.7|giao đất cho Nhà đầu tư theo quy định của pháp luật;
+6|645.9|- Tham mưu cho UBND xã quản lý đất đã được thu hồi trong khi chưa
+6|661.9|giao đất, cho thuê đất theo quy định.
+6|684.3|8.2. Phòng Kinh tế xã
+6|706.2|- Thẩm định, trình UBND xã phê duyệt dự toán chi phí bảo đảm cho việc
+6|722.3|tổ chức thực hiện bồi thường, hỗ trợ, tái định cư dự án theo quy định;
+6|744.4|- Thực hiện chức năng, nhiệm vụ có liên quan khác theo quy định của
+6|760.4|pháp luật.
+7|58.8|8.3. Ban QLDA xã
+7|80.7|- Chủ trì, phối hợp với phòng Nông nghiệp và môi trường xã và các đơn
+7|96.8|vị liên quan rà soát, xác định chủ sử dụng đất, chuẩn bị hồ sơ để trình Chủ tịch
+7|113.0|UBND xã ban hành Thông báo thu hồi đất theo quy định;
+7|135.1|- Phối hợp với UBND xã và các cơ quan có liên quan thực hiện tuyên
+7|151.1|truyền chủ trương thu hồi đất, thông báo thu hồi đất, tuyên truyền, vận động
+7|167.2|người có đất thu hồi, chủ sở hữu tài sản gắn liền với đất thu hồi, người có liên
+7|183.3|quan chấp hành chủ trương thu hồi đất. Phổ biến các quy định của pháp luật về
+7|199.4|bồi thường, hỗ trợ, tái định cư, thu hồi đất cho người có đất thu hồi, chủ sở hữu
+7|215.6|tài sản bị thiệt hại;
+7|237.7|- Chủ trì, phối hợp với UBND xã thực hiện việc điều tra, đo đạc, kiểm
+7|253.7|đếm đất đai, tài sản gắn liền trên đất thu hồi và hướng dẫn người có đất thu hồi
+7|269.8|kê khai, lập hồ sơ bồi thường, hỗ trợ, tái định cư, thu hồi đất, đồng thời phối hợp
+7|285.9|xác minh nguồn gốc, quá trình quản lý, sử dụng đất, người sử dụng đất để làm
+7|302.0|cơ sở lập phương án theo quy định;
+7|324.1|- Tính toán giá trị thiệt hại, lập phương án bồi thường, hỗ trợ, tái định cư,
+7|340.3|tổ chức niêm yết công khai, lấy ý kiến, đối thoại, hoàn chỉnh phương án và
+7|356.4|chuyển cơ quan thẩm định và trình Chủ tịch UBND xã phê duyệt theo quy định;
+7|378.4|- Thực hiện chi trả tiền bồi thường, hỗ trợ, tái định cư cho người có đất,
+7|394.5|tài sản bị thu hồi đất sau khi phương án bồi thường, hỗ trợ, tái định cư được phê
+7|410.6|duyệt; đồng thời giải đáp các kiến nghị, thắc mắc của người có đất, tài sản thu
+7|426.7|hồi liên quan đến công tác bồi thường, hỗ trợ, tái định cư của dự án;
+7|448.9|- Tham mưu Báo cáo kết quả bồi thường, hỗ trợ, tái định cư, thu hồi đất
+7|465.0|dự án đến cấp có thẩm quyền theo quy định;
+7|487.1|- Phối hợp với các đơn vị, Chủ đầu tư thực hiện các thủ tục về công tác
+7|503.1|giao đất của Chủ đầu tư; phối hợp thực hiện bàn giao đất đã thu hồi cho Chủ đầu
+7|519.2|tư khi đủ điều kiện theo quy định;
+7|541.3|- Chủ trì lập dự toán, sử dụng và thanh, quyết toán chi phí bảo đảm cho
+7|557.5|việc tổ chức thực hiện bồi thường, hỗ trợ, tái định cư theo quy định;
+7|579.6|- Báo cáo, tham mưu UBND xã ban hành kịp thời các văn bản để chỉ đạo
+7|595.7|thực hiện công tác thu hồi đất, trình tự bồi thường, hỗ trợ, tái định cư dự án theo
+7|611.7|quy định;
+7|633.8|- Phối hợp với các cơ quan, đơn vị có liên quan để tham mưu giải quyết
+7|649.9|khiếu nại, kiến nghị liên quan đến công tác bồi thường, hỗ trợ, tái định cư dự án;
+7|672.0|- Phối hợp với các đơn vị liên quan, UBND xã tuyên truyền, vận động
+7|688.2|người có đất, tài sản trong phạm vi thu hồi chấp hành quy định pháp luật, bàn
+7|704.3|giao mặt bằng để thực hiện dự án;
+7|726.4|- Lưu trữ, quản lý hồ sơ, tài liệu, phương án bồi thường, hỗ trợ, tái định cư
+7|742.4|đã thực hiện. Thực hiện chế độ báo cáo định kỳ và đột xuất về công tác thu hồi
+7|758.5|đất, bồi thường, hỗ trợ, tái định cư dự án theo quy định.
+8|58.8|8.4. Văn phòng HĐND và UBND xã
+8|80.6|- Phát hành các văn bản liên quan đến dự án, các văn bản, quyết định liên
+8|97.5|quan đến công tác bồi thường, hỗ trợ, tái định cư, thu hồi đất dự án, niêm yết
+8|114.4|công khai các văn bản, thông báo, phương án bồi thường, hỗ trợ, tái định cư tại
+8|131.3|trụ sở HĐND&UBND xã theo quy định.
+8|154.4|- Phối hợp với Ban QLDA xã chuẩn bị các điều kiện liên quan đến các
+8|170.5|cuộc họp của UBND xã về công tác bồi thường, hỗ trợ, tái định cư, thu hồi đất
+8|186.5|dự án.
+8|208.7|8.5. Trung tâm Dịch vụ sự nghiệp công xã
+8|231.4|- Có trách nhiệm đăng tải kế hoạch thu hồi đất, thông báo thu hồi đất trên
+8|248.3|trang cổng thông tin điện tử xã trong suốt thời gian thực hiện bồi thường, hỗ trợ,
+8|265.3|tái định cư.
+8|288.2|8.6. Ủy ban MTTQ Việt Nam xã và các tổ chức chính trị - xã hội
+8|311.1|- Phối hợp với UBND xã, Ban Quản lý dự án xã, Phòng NN&MT xã và các
+8|327.9|thôn tổ chức tuyên truyền, vận động nhân dân chấp hành chủ trương thu hồi đất,
+8|344.8|phối hợp kiểm kê, nhận tiền bồi thường, hỗ trợ và bàn giao mặt bằng theo quy định.
+8|367.8|- Tham gia giám sát quá trình công khai thông tin, niêm yết phương án,
+8|384.7|tiếp nhận ý kiến, giải trình ý kiến và tổ chức thực hiện chính sách bồi thường, hỗ
+8|401.6|trợ, tái định cư.
+8|424.5|- Phối hợp vận động, thuyết phục đối với các trường hợp chưa đồng thuận,
+8|441.4|chưa phối hợp kiểm kê, chưa nhận tiền hoặc chưa bàn giao mặt bằng.
+8|464.5|8.7 Các ông (bà) trưởng thôn nơi có đất thu hồi
+8|487.2|- Phối hợp thông báo, tuyên truyền, vận động người có đất thu hồi tham
+8|504.1|dự các cuộc họp, phối hợp điều tra, khảo sát, đo đạc, kiểm đếm và thực hiện các
+8|521.0|quyền, nghĩa vụ theo quy định.
+8|543.9|- Phối hợp xác minh sử dụng đất, tài sản gắn liền với đất, nhân khẩu, tình
+8|560.9|trạng cư trú, sản xuất, canh tác và các thông tin liên quan phục vụ công tác bồi
+8|577.8|thường, hỗ trợ, tái định cư.
+8|600.6|- Phối hợp niêm yết công khai các văn bản, thông báo, phương án bồi
+8|617.5|thường, hỗ trợ, tái định cư tại nhà văn hóa thôn.
+8|640.4|- Kịp thời phản ánh các khó khăn, vướng mắc phát sinh về UBND xã, Ban
+8|657.4|Quản lý dự án xã và Phòng NN&MT xã.
+8|680.5|8.8 Chủ sử dụng đất, tài sản và người có quyền lợi liên quan
+8|703.2|Chủ sử dụng đất, tài sản và người có quyền lợi liên quan có trách nhiệm
+8|720.1|phối hợp với UBND xã, Tổ chức làm nhiệm vụ bồi thường GPMB công trình,
+8|737.0|Chủ đầu tư dự án và các đơn vị liên quan thực hiện công tác kiểm kê phục vụ
+8|753.8|công tác bồi thường, GPMB theo đúng kế hoạch; Chuẩn bị giấy tờ liên quan đến
+9|58.5|quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất phục vụ việc kiểm kê,
+9|75.4|kê khai theo quy định.
+9|98.7|III. TỔ CHỨC THỰC HIỆN
+9|120.5|Các cơ quan, đơn vị được giao nhiệm vụ, các tổ chức và cá nhân có liên
+9|136.6|quan, trên cơ sở Kế hoạch này khẩn trương triển khai, thực hiện các nhiệm vụ
+9|152.7|được giao.
+9|174.9|Trong quá trình tổ chức triển khai thực hiện, nếu có khó khăn, vướng mắc
+9|191.0|hoặc phát sinh các nội dung cần thiết phải sửa đổi, bổ sung Kế hoạch thu hồi đất
+9|207.1|cho phù hợp với tình hình thực tế, giao Ban QLDA xã chủ trì, là đầu mối tổng
+9|223.1|hợp những nội dung có phát sinh từ các đơn vị, tổ chức có liên quan chuyển đến,
+9|239.2|chủ động đề xuất, báo cáo UBND xã để xem xét, quyết định điều chỉnh Kế
+9|255.3|hoạch thu hồi đất (nếu có) theo quy định.
+9|277.4|UBND xã yêu cầu các cơ quan, đơn vị, tổ chức và các cá nhân có liên
+9|293.6|quan khẩn trương triển khai Kế hoạch thu hồi đất để thực hiện dự án đảm bảo
+9|309.7|thời gian, tiến độ, hiệu quả, đúng quy định./.
+9|332.0|Nơi nhận: TM. ỦY BAN NHÂN DÂN
+9|346.9|- Chủ tịch & các PCT UBND xã; KT. CHỦ TỊCH
+9|359.8|- Uỷ ban MTTQ Việt Nam xã; PHÓ CHỦ TỊCH
+9|372.4|- Các phòng, ban trực thuộc UBND xã;
+9|385.1|- Các ông (bà) trưởng thôn nơi có đất thu hồi;
+9|397.7|- Lưu: VT.
+9|457.3|Lỗ Tiến Sỹ

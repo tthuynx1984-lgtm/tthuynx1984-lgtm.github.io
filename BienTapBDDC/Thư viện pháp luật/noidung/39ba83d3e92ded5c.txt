@@ -1,0 +1,238 @@
+1|58.7|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|73.7|XÃ HỘI THỊNH Độc lập - Tự do - Hạnh phúc
+1|104.6|Số: /KH-UBND Hội Thịnh, ngày tháng 7 năm 2026
+1|143.1|KẾ HOẠCH
+1|159.2|Về việc thu hồi đất, điều tra, khảo sát, đo đạc, kiểm đếm phục vụ
+1|175.3|GPMB công trình Xây mới các trạm biến áp phân phối trên địa bàn
+1|191.5|huyện Tam Dương năm 2026 (địa phận xã Hội Thịnh, tỉnh Phú Thọ)
+1|229.1|Căn cứ Luật Tổ chức chính quyền địa phương ngày 16/6/2025;
+1|251.3|Căn cứ Luật Đất đai số 31/2024/QH15 ngày 18/01/2024;
+1|273.4|Căn cứ Nghị định số 102/2024/NĐ-CP ngày 30/7/2024 của Chính phủ quy
+1|289.5|định chi tiết thi hành một số điều của Luật Đất đai 2024;
+1|311.6|Căn cứ Văn bản số 53/VNHN-BNNMT ngày 05/5/2026 của Bộ Nông
+1|327.8|nghiệp và Môi trường về việc hợp nhất nghị định Quy định về bồi thường, hỗ trợ,
+1|343.9|tái định cư khi Nhà nước thu hồi đất;
+1|366.0|Căn cứ Văn bản số 2415/2026/UBND-NN3 ngày 11/02/2026 của UBND
+1|382.0|tỉnh Phú Thọ về việc thực hiện Nghị định số 49/2026/NĐ-CP ngày 31/01/2026
+1|398.1|của Chính phủ về phân cấp thẩm quyền trong lĩnh vực đất đai trên địa bàn tỉnh
+1|414.2|Phú Thọ;
+1|436.4|Căn cứ Văn bản số 633/UBND-NN3 ngày 17/7/2025 của UBND tỉnh Phú
+1|452.5|Thọ về việc chỉ đạo việc áp dụng hệ thống văn bản quy phạm pháp luật khi thực
+1|468.6|hiện mô hình chính quyền địa phương 2 cấp;
+1|490.7|Căn cứ Quyết định số 84/2025/QĐ-UBND ngày 03/11/2025 của UBND
+1|506.7|tỉnh Phú Thọ ban hành Quy định một số nội dung về bồi thường, hỗ trợ, tái định
+1|522.8|cư khi Nhà nước thu hồi đất trên địa bàn tỉnh Phú Thọ;
+1|544.9|Căn cứ Quyết định số 92/2025/QĐ-UBND ngày 06/11/2025 của UBND
+1|561.1|tỉnh Phú Thọ ban hành Quy định về bồi thường nhà, công trình xây dựng gắn
+1|577.2|liền với đất; bồi thường chi phí tự cải tạo, sửa chữa nhà ở thuộc sở hữu nhà
+1|593.3|nước; bồi thường, hỗ trợ chi phí di chuyển tài sản và bồi thường, hỗ trợ di dời
+1|609.3|mồ mả; ban hành đơn giá bồi thường thiệt hại về nhà, nhà ở, công trình xây
+1|625.4|dựng gắn liền với đất khi Nhà nước thu hồi đất trên địa bàn tỉnh Phú Thọ;
+1|647.5|Căn cứ Quyết định số 1696/QĐ-UBND ngày 10/11/2025 của UBND tỉnh
+1|663.7|Phú Thọ về việc ban hành đơn giá các loại cây trồng trên địa bàn tỉnh Phú Thọ;
+1|685.8|Căn cứ Quyết định số 5431/UBND-CN3 ngày 27/6/2025 của UBND tỉnh
+1|701.9|Vĩnh Phúc về việc phê duyệt hướng tuyến các công trình điện đầu tư xây dựng
+1|718.0|trên địa bàn tỉnh năm 2026 của công ty Điện lực Vĩnh Phúc;
+2|62.4|Căn cứ Quyết định số 1399/QĐ-PCPT ngày 31/8/2025 của công ty Điện
+2|78.5|lực Phú Thọ về việc phê duyệt dự án Xây dựng mới các trạm biến áp phân phối
+2|94.6|trên địa bàn huyện Tam Dương năm 2026;
+2|116.7|Căn cứ Quyết định số 747/QĐ-EVNNPC ngày 14/4/2025 của Tổng công ty
+2|132.8|điện lực miền Bắc về việc duyệt danh mục và tạm giao KHV công trình ĐTXD
+2|148.9|năm 2026 cho Công ty Điện lực Vĩnh Phúc;
+2|170.9|Căn cứ Quyết định số 2794/QĐ-PCPT ngày 16/7/2026 của Tổng công ty
+2|187.1|điện lực Phú Thọ về việc phê duyệt gia hạn thời gian thực hiện các dự án trên
+2|203.2|địa bàn tỉnh Phú Thọ;
+2|225.3|Căn cứ Quyết định số 02/2025/QĐ-UBND ngày 01/7/2025 của UBND xã
+2|241.4|Hội Thịnh về việc thành lập Ban Quản lý dự án thuộc UBND xã Hội Thịnh;
+2|263.5|Căn cứ Quyết định số 574/QĐ-UBND ngày 22/6/2026 của UBND xã Hội
+2|279.6|Thịnh về việc thành lập Hội đồng bồi thường, hỗ trợ, tái định cư công trình Xây
+2|295.8|dựng mới các trạm biến áp phân phối trên địa bàn huyện Tam Dương năm 2026
+2|311.8|(Trạm biến áp Thanh Vân 19 tại xã Hội Thịnh, tỉnh Phú Thọ);
+2|333.9|Căn cứ Mảnh trích đo đạc chỉnh lý bản đồ địa chính số: 01+02 - 2026 thu
+2|350.0|hồi đất, bồi thường, GPMB dự án Xây dựng mới các trạm biến áp phân phối
+2|366.1|trên địa bàn huyện Tam Dương năm 2026 (Hệ tọa độ VN-2000, khu vực Đồng
+2|382.2|Sau, Cổng Dưới Tờ số 57,58,74,75) do Công ty cổ phần đo đạc và tư vấn đầu tư
+2|398.4|Vĩnh Phúc lập được Chi cục quản lý đất đai, đo đạc, bản đồ và viễn thám thẩm
+2|414.4|định ngày 08/4/2026.
+2|436.5|UBND xã Hội Thịnh ban hành Kế hoạch thu hồi đất, điều tra, khảo sát, đo
+2|452.6|đạc, kiểm đếm phục vụ GPMB công trình Xây mới các trạm biến áp phân phối
+2|468.7|trên địa bàn huyện Tam Dương năm 2026 (địa phận xã Hội Thịnh, tỉnh Phú
+2|484.8|Thọ) với các nội dung như sau:
+2|513.0|I. MỤC ĐÍCH, YÊU CẦU
+2|535.4|1. Mục đích
+2|557.1|- Việc xây dựng Kế hoạch nhằm mục đích đảm bảo công tác thu hồi đất,
+2|573.2|bồi thường GPMB dự án được thực hiện đúng trình tự, thủ tục theo quy định của
+2|589.3|pháp luật.
+2|611.4|- Giúp Chủ đầu tư, Tổ chức làm nhiệm vụ bồi thường GPMB và các đơn vị
+2|627.5|chủ động thực hiện các nhiệm vụ liên quan đến công tác giải phóng mặt bằng
+2|643.7|cho dự án theo đúng thời gian, tiến độ dự án.
+2|665.8|- Đảm bảo các quyền và lợi ích của hộ gia đình, cá nhân có đất bị thu hồi
+2|681.9|theo chế độ, chính sách hiện hành.
+2|704.3|2. Yêu cầu
+2|726.0|- Công tác thu hồi đất, điều tra, khảo sát, đo đạc, kiểm đếm phục vụ GPMB
+2|742.1|công trình Xây mới các trạm biến áp phân phối trên địa bàn huyện Tam Dương
+2|758.2|năm 2026 (địa phận xã Hội Thịnh, tỉnh Phú Thọ), phải được thực hiện theo đúng
+3|62.4|theo quy định của Luật Đất đai 2024, Nghị định số 88/2024/NĐ-CP, Quyết định
+3|78.5|số 84/2025/QĐ-UBND ngày 03/11/2025 của UBND tỉnh Phú Thọ đảm bảo tiến
+3|94.6|độ của dự án và quyền lợi chính đáng của các hộ dân có đất thu hồi.
+3|116.7|- Tập trung sự lãnh đạo chỉ đạo và tổ chức thực hiện của các cấp ủy đảng,
+3|132.8|chính quyền, Mặt trận tổ quốc và các đoàn thể nhân dân. Đảm bảo sự phối kết
+3|148.9|hợp đồng bộ giữa các cấp, ngành có liên quan để thực hiện hiệu quả.
+3|170.9|- Làm tốt công tác tuyên truyền, phổ biến chính sách pháp luật về thu hồi
+3|187.1|đất, bồi thường, hỗ trợ, tái định cư cho các đối tượng có liên quan, tạo sự đồng
+3|203.2|thuận để người có đất, tài sản trên đất bị thu hồi chấp hành chủ trương, chính
+3|219.3|sách của pháp luật, bàn giao mặt bằng để thực hiện dự án.
+3|247.5|II. NỘI DUNG
+3|269.5|Kế hoạch thu hồi đất, điều tra, khảo sát, đo đạc, kiểm đếm, phục vụ GPMB
+3|285.6|công trình gồm các nội dung cơ bản sau đây:
+3|307.8|1. Tên dự án: Xây mới các trạm biến áp phân phối trên địa bàn huyện Tam
+3|323.8|Dương năm 2026 (địa phận xã Hội Thịnh, tỉnh Phú Thọ).
+3|345.9|2. Chủ đầu tư: Công ty điện lực Phú Thọ.
+3|368.0|3. Địa điểm: Xã Hội Thịnh, tỉnh Phú Thọ.
+3|390.4|4. Diện tích, vị trí khu đất thu hồi
+3|411.2|- Tổng diện tích thu hồi để thực hiện công trình là 54,5m2.
+3|434.2|- Vị trí thu hồi: Xã Hội Thịnh, tỉnh Phú Thọ. Thể hiện chi tiết tại Mảnh
+3|450.9|trích đo đạc chỉnh lý bản đồ địa chính số: 01+02 - 2026 thu hồi đất, bồi thường,
+3|467.0|GPMB dự án Xây dựng mới các trạm biến áp phân phối trên địa bàn huyện Tam
+3|483.1|Dương năm 2026 (Hệ tọa độ VN-2000, khu vực Đồng Sau, Cổng Dưới Tờ số
+3|499.2|57,58,74,75) do Công ty cổ phần đo đạc và tư vấn đầu tư Vĩnh Phúc lập được
+3|515.3|Chi cục quản lý đất đai, đo đạc, bản đồ và viễn thám thẩm định ngày 08/4/2026.
+3|537.8|5. Mục tiêu đầu tư dự án
+3|559.5|Dự án được đầu tư nhằm đảm bảo giao thông thuận tiện, an toàn, hoàn
+3|575.6|thiện hệ thống thoát nước mặt, nước thải sinh hoạt, góp phần hoàn thiện tạo hạ
+3|591.7|tầng giao thông nông thôn, cải thiện môi trường khu dân cư.
+3|614.1|6. Việc tổ chức họp với người có đất trong khu vực
+3|635.9|Căn cứ khoản 1 điều 87 Luật đất đai ngày 18/01/2024, thực hiện trước khi
+3|652.1|thông báo thu hồi đất được ban hành.
+3|674.5|7. Việc thông báo thu hồi đất
+3|696.3|Thông báo thu hồi đất được gửi đến từng người có đất thu hồi, chủ sở hữu
+3|712.3|có tài sản gắn liền với đất, người có quyền lợi và nghĩa vụ liên quan (nếu có),
+3|728.4|đồng thời niêm yết thông báo thu hồi đất và danh sách người có đất thu hồi trên
+3|744.5|địa bàn quản lý tại trụ sở UBND cấp xã và địa điểm sinh hoạt của khu dân cư
+3|760.6|nơi có đất thu hồi trong suốt thời gian bồi thường, hỗ trợ, tái định cư.
+4|62.8|8. Điều tra, khảo sát đo đạc, kiểm đếm
+4|84.5|Sau khi thông báo thu hồi đất được gửi đến tổ chức, hộ gia đình, cá nhân có
+4|100.6|quyền lợi và nghĩa vụ liên quan, Tổ chức làm nhiệm vụ bồi thường GPMB chủ
+4|116.7|động làm việc với các đơn vị liên quan để thống nhất về thời gian điều tra, khảo
+4|132.8|sát đo đạc, kiểm đếm đảm bảo phù hợp với tiến độ thực hiện dự án và tình hình
+4|148.9|thực tế, đồng thời thông báo thời gian cụ thể đến người có đất thu hồi được biết,
+4|164.9|thực hiện.
+4|187.5|9. Việc lập, thẩm định, phê duyệt công khai phương án bồi thường, hỗ
+4|203.6|trợ tái định cư
+4|225.5|- Việc lập, công khai phương án bồi thường, hỗ trợ, tái định cư
+4|247.4|Tổ chức làm nhiệm vụ bồi thường, hỗ trợ tái định cư có trách nhiệm lập
+4|263.5|phương án bồi thường, hỗ trợ, tái định cư và phối hợp với UBND xã Hội Thịnh
+4|279.6|niêm yết công khai phương án tại trụ sở UBND xã, nhà văn hóa các thôn nơi có
+4|295.8|đất thu hồi trong thời hạn 10 ngày.
+4|318.1|- Việc thẩm định, phê duyệt phương án bồi thường
+4|339.9|Tổ chức làm nhiệm vụ bồi thường, hỗ trợ, tái định cư hoàn thiện hồ sơ gửi
+4|356.0|cơ quan thẩm định trình UBND xã phê duyệt phương án bồi thường.
+4|378.4|10. Việc thực hiện phương án bồi thường, hỗ trợ, tái định cư, quyết
+4|394.5|định thu hồi đất
+4|416.4|- Tổ chức niêm yết công khai quyết định phê duyệt phương án bồi thường,
+4|432.4|hỗ trợ tái định cư tại trụ sở UBND xã Hội Thịnh và nhà văn hóa các thôn có đất
+4|448.5|thu hồi.
+4|470.6|- Gửi phương án bồi thường, hỗ trợ, tái định cư đã được cơ quan có thẩm
+4|486.7|quyền phê duyệt đến từng người có đất thu hồi, chủ sở hữu tài sản gắn liền với
+4|502.8|đất, người có quyền lợi và nghĩa vụ liên quan trong đó ghi rõ về mức bồi thường,
+4|518.9|hỗ trợ, bố trí nhà hoặc đất tái định cư (nếu có), thời gian, địa điểm chi trả tiền
+4|535.1|bồi thường, hỗ trợ; thời gian bố trí nhà hoặc đất tái định cư (nếu có) và thời gian
+4|551.1|bàn giao đất đã thu hồi cho đơn vị, tổ chức thực hiện nhiệm vụ bồi thường, hỗ
+4|567.2|trợ, tái định cư.
+4|589.3|- Thực hiện việc bồi thường, hỗ trợ, bố trí tái định cư theo phương án bồi
+4|605.4|thường, hỗ trợ, tái định cư đã được cơ quan có thẩm quyền phê duyệt.
+4|627.5|- UBND cấp xã ban hành quyết định thu hồi đất.
+4|650.1|11. Việc bàn giao quỹ đất đã thu hồi cho chủ đầu tư
+4|671.8|Sau khi người có đất thu hồi nhận tiền và bàn giao mặt bằng, tổ chức làm
+4|687.9|nhiệm vụ bồi thường, hỗ trợ, tái định cư sẽ thực hiện bàn giao quỹ đất đã thu hồi
+4|703.9|cho nhà đầu tư thực hiện các nội dung theo quy định.
+4|726.4|12. Dự kiến về kế hoạch di chuyển và bố trí tái định cư
+4|748.0|- Tổ chức làm nhiệm vụ bồi thường GPMB chủ trì phối hợp với chủ đầu tư,
+4|764.0|UBND cấp xã rà soát và lập phương án tái định cư cho các trường hợp phải bố
+5|62.3|trí tái định cư và bồi thường bằng đất ở trình UBND xã phê duyệt trước khi
+5|78.4|UBND xã ban hành quyết định thu hồi đất (nếu có). Thông báo cho các tổ chức,
+5|94.5|hộ gia đình, cá nhân quản lý, sử dụng đất thời gian tổ chức di chuyển tài sản trên
+5|110.6|đất, bàn giao thửa đất đã thu hồi cho tổ chức làm nhiệm vụ bồi thường để thực
+5|126.7|hiện dự án theo quy định.
+5|148.9|13. Dự kiến thực hiện: Từ tháng 8/2026.
+5|177.1|III. TỔ CHỨC THỰC HIỆN
+5|199.5|1. Ban Quản lý dự án xã Hội Thịnh
+5|221.2|- Phối hợp với UBND xã Hội Thịnh tổ chức họp với người có đất trong khu
+5|237.3|vực thu hồi để phổ biến, tiếp nhận ý kiến về của các hộ dân.
+5|259.4|- Chủ trì thực hiện công tác điều tra, khảo sát, đo đạc kiểm đếm, lập, công
+5|275.5|khai, trình thẩm định, phê duyệt phương án bồi thường, hỗ trợ, tái định cư bố trí
+5|291.6|di chuyển, bố trí tái định cư (nếu có) đảm bảo đầy đủ đúng theo quy định của
+5|307.8|pháp luật và tiến độ, thời gian tại kế hoạch này.
+5|329.8|- Phổ biến, niêm yết công khai Quyết định phê duyệt phương án bồi thường,
+5|345.9|hỗ trợ, tái định tại trụ sở UBND xã Hội Thịnh và các Nhà văn hóa nơi có đất thu
+5|362.0|hồi. Gửi phương án bồi thường, hỗ trợ, tái định cư đã được cơ quan có thẩm
+5|378.1|quyền phê duyệt đến từng người có đất thu hồi, chủ sở hữu tài sản gắn liền với
+5|394.2|đất, người có quyền lợi và nghĩa vụ liên quan trong đó ghi rõ về mức bồi thường,
+5|410.4|hỗ trợ, bố trí nhà hoặc đất tái định cư (nếu có), thời gian, địa điểm chi trả tiền
+5|426.4|bồi thường, hỗ trợ; thời gian bố trí nhà hoặc đất tái định cư (nếu có) và thời gian
+5|442.5|bàn giao đất đã thu hồi cho đơn vị, tổ chức thực hiện nhiệm vụ bồi thường, hỗ
+5|458.6|trợ, tái định cư.
+5|480.7|- Thực hiện việc bồi thường, hỗ trợ, bố trí tái định cư theo phương án bồi
+5|496.8|thường, hỗ trợ, tái định cư đã được cơ quan có thẩm quyền phê duyệt.
+5|518.9|- Tổ chức bàn giao quỹ đất đã thu hồi cho chủ đầu tư dự án thực hiện các
+5|535.1|nội dung tiếp theo theo quy định.
+5|557.0|- Thực hiện các nhiệm vụ theo Quyết định số 574/QĐ-UBND ngày
+5|573.7|22/6/2026 của UBND xã Hội Thịnh về việc thành lập Hội đồng bồi thường, hỗ
+5|589.8|trợ, tái định cư công trình Xây dựng mới các trạm biến áp phân phối trên địa bàn
+5|605.9|huyện Tam Dương năm 2026 (Trạm biến áp Thanh Vân 19 tại xã Hội Thịnh,
+5|622.1|tỉnh Phú Thọ).
+5|644.5|2. UBND xã Hội Thịnh
+5|666.3|- Chủ trì phối hợp với UB MTTQ xã, tổ chức làm nhiệm vụ bồi thường, hỗ
+5|682.3|trợ, tái định cư và các đơn vị liên quan tổ chức họp với người có đất trong khu
+5|698.4|vực thu hồi để phổ biến, tiếp nhận các ý kiến của người có đất thu hồi.
+5|720.5|- Gửi đến từng người có đất thu hồi, chủ sở hữu có tài sản gắn liền với đất,
+5|736.6|người có quyền lợi và nghĩa vụ liên quan (nếu có), đồng thời niêm yết thông báo
+5|752.8|thu hồi đất và danh sách người có đất thu hồi trên địa bàn quản lý tại trụ sở
+6|62.4|UBND cấp xã và địa điểm sinh hoạt của khu dân cư nơi có đất thu hồi trong suốt
+6|78.5|thời gian bồi thường, hỗ trợ, tái định cư. Trường hợp không liên lạc được không
+6|94.6|gửi được thông báo thu hồi đất thực hiện theo quy định tại điểm b khoản 2 điều
+6|110.7|87 Luật Đất đai 2024.
+6|132.8|- Phối hợp thực hiện việc điều tra, khảo sát, ghi nhận hiện trạng, đo đạc,
+6|148.9|kiểm đếm thống kê, phân loại diện tích đất thu hồi và tài sản gắn liền với đất thu
+6|164.9|hồi; xác định nguồn gốc đất thu hồi và tài sản gắn liền với đất thu hồi. Trường
+6|181.1|hợp người có đất thu hồi không phối hợp thực hiện theo quy định tại điểm đ,
+6|197.2|khoản 2 điều 87 Luật Đất đai 2024.
+6|219.3|- Phối hợp với niêm yết công khai phương án, tổ chức lấy ý kiến về phương
+6|235.4|án bồi thường theo hình thưc họp trực tiếp với người dân trong khu vực có đất
+6|251.5|thu hồi.
+6|273.6|- Phổ biến, niêm yết công khai Quyết định phê duyệt phương án bồi thường,
+6|289.8|hỗ trợ, tái định cư tại trụ sở UBND xã và các Nhà văn hóa nơi có đất thu hồi.
+6|311.8|- Thực hiện các nhiệm vụ liên quan khác theo quy định của pháp luật.
+6|334.3|3. Phòng Nông nghiệp và Môi trường xã
+6|356.0|- Tham mưu UBND xã ban hành thông báo thu hồi đất.
+6|378.0|- Thẩm định phương án bồi thường, hỗ trợ, tái định cư, hồ sơ thu hồi đất
+6|394.0|trình UBND xã phê duyệt, Quyết định thu hồi đất đảm bảo đúng quy định của
+6|410.2|pháp luật.
+6|432.8|4. Văn phòng HĐND&UBND xã
+6|454.4|Chủ trì, phối hợp với phòng Văn hóa - Xã hội xã, Ban QLDA xã, Phòng
+6|470.5|NN&MT xã, Trung tâm Dịch vụ sự nghiệp công xã trong việc tổ chức, thực hiện
+6|486.6|đăng tải kế hoạch thu hồi đất, thông báo thu hồi đất dự án trên cổng thông tin
+6|502.7|điện tử của UBND cấp xã trong suốt thời gian thực hiện bồi thường, hỗ trợ, tái
+6|518.7|định cư và gửi các văn bản do UBND xã ban hành tới tổ chức, hộ gia đình, cá
+6|534.9|nhân có đất bị thu hồi.
+6|557.5|5. Trung tâm Dịch vụ sự nghiệp công xã
+6|579.2|Có trách nhiệm phối hợp với Văn phòng HĐND&UBND xã đăng tải kế
+6|595.3|hoạch thu hồi đất, thông báo thu hồi đất trên trang cổng thông tin điện tử xã
+6|611.4|trong suốt thời gian thực hiện bồi thường, hỗ trợ, tái định cư.
+6|633.8|6. Chủ sử dụng đất
+6|655.7|Chủ sử dụng đất có trách nhiệm phối hợp với UBND xã, Tổ chức làm
+6|671.8|nhiệm vụ bồi thường GPMB công trình, Chủ đầu tư dự án thực hiện công tác
+6|687.9|kiểm kê phục vụ công tác bồi thường, GPMB theo đúng kế hoạch; Chuẩn bị giấy
+6|703.9|tờ liên quan đến quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất phục
+6|720.0|vụ việc kiểm kê, kê khai theo quy định.
+7|62.8|7. Các cơ quan, đơn vị liên quan
+7|84.5|Căn cứ nội dung kế hoạch để thực hiện các nhiệm vụ liên quan theo chức
+7|100.6|năng, nhiệm vụ.
+7|122.6|UBND xã Hội Thịnh đề nghị các phòng, ban, cơ quan, đơn vị liên quan
+7|138.7|khẩn trương triển khai thực hiện./.
+7|166.7|Nơi nhận: TM. ỦY BAN NHÂN DÂN
+7|182.2|- TT Đảng ủy, HĐND xã (b/c); KT. CHỦ TỊCH
+7|196.9|- Chủ tịch, các PCT UBND xã; PHÓ CHỦ TỊCH
+7|211.6|- Các phòng, ban, đơn thuộc UBND xã;
+7|226.2|- Lưu: VT, QLDA.
+7|296.1|Nguyễn Văn Thanh

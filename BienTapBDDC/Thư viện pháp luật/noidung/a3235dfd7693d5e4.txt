@@ -1,0 +1,318 @@
+1|43.0|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|58.0|XÃ LIÊN CHÂU Độc lập - Tự do - Hạnh phúc
+1|88.0|Số: /KH-UBND Liên Châu, ngày tháng 7 năm 2026
+1|120.4|KẾ HOẠCH
+1|138.2|Thực hiện cao điểm 180 ngày công tác làm giàu, làm sạch dữ liệu đất đai;
+1|154.3|đo đạc, chỉnh lý bản đồ địa chính; kê khai, đăng ký đất đai; lập hồ sơ địa
+1|170.4|chính và xây dựng cơ sở dữ liệu đất đai trên địa bàn Xã Liên Châu, tỉnh
+1|186.5|Phú Thọ theo Chỉ thị số 05/CT-TTg của Thủ tướng Chính phủ
+1|230.7|Thực hiện Chỉ thị số 05/CT-TTg ngày 13/02/2025 của Thủ tướng Chính phủ
+1|246.8|về việc khẩn trương tập trung nguồn lực đẩy nhanh tiến độ đo đạc lập bản đồ địa
+1|262.9|chính, đăng ký đất đai, lập hồ sơ địa chính và xây dựng cơ sở dữ liệu quốc gia về
+1|279.0|đất đai; Kế hoạch số 2959/KH-BNNMT-BCA ngày 29/3/2026 của Bộ Nông nghiệp
+1|295.1|và Môi trường - Bộ Công an; Chỉ thị số 16-CT/TU ngày 24/4/2026 của Ban Thường
+1|311.2|vụ Tỉnh ủy; Kế hoạch số 117/KH-UBND ngày 07/4/2026 của UBND tỉnh Phú Thọ
+1|327.3|và Kế hoạch số 247/KH-UBND ngày 30/6/2026 của UBND tỉnh Phú Thọ về thực
+1|343.4|hiện cao điểm 180 ngày công tác làm giàu, làm sạch dữ liệu đất đai; đo đạc, chỉnh
+1|359.5|lý bản đồ địa chính; kê khai, đăng ký đất đai; lập hồ sơ địa chính và xây dựng cơ
+1|375.6|sở dữ liệu đất đai trên địa bàn tỉnh Phú Thọ (sau đây gọi tắt là Kế hoạch 180 ngày
+1|391.7|của tỉnh); Quyết định số 1930/QĐ-UBND ngày 17/6/2026 của UBND tỉnh về phê
+1|407.8|duyệt Đề án đo đạc, đo đạc chỉnh lý, đăng ký đất đai, lập hồ sơ địa chính, xây dựng
+1|423.9|cơ sở dữ liệu đất đai tỉnh Phú Thọ giai đoạn 2026 - 2030 và các năm tiếp theo; Căn
+1|440.0|cứ Kế hoạch số 247/KH-UBND ngày 30/6/2026 của UBND tỉnh Phú Thọ về thực
+1|456.1|hiện cao điểm 180 ngày công tác làm giàu, làm sạch dữ liệu đất đai; đo đạc, chỉnh
+1|472.2|lý bản đồ địa chính; kê khai, đăng ký đất đai; lập hồ sơ địa chính và xây dựng cơ
+1|488.3|sở dữ liệu đất đai trên địa bàn Xã Liên Châu, tỉnh Phú Thọ theo Chỉ thị số 05/CT-
+1|504.4|TTg của Thủ tướng Chính phủ; UBND xã Liên Châu ban hành Kế hoạch thực hiện
+1|520.5|cao điểm 180 ngày công tác làm giàu, làm sạch dữ liệu đất đai; đo đạc, chỉnh lý
+1|536.6|bản đồ địa chính; kê khai, đăng ký đất đai; lập hồ sơ địa chính và xây dựng cơ sở
+1|552.7|dữ liệu đất đai trên địa bàn Xã Liên Châu theo Chỉ thị số 05/CT-TTg như sau:
+1|571.6|I. MỤC TIÊU, YÊU CẦU
+1|589.7|1. Mục tiêu tổng quát:
+1|608.8|- Tổ chức đợt cao điểm 180 ngày nhằm huy động đồng bộ cả hệ thống chính
+1|624.9|trị trên địa bàn xã, phối hợp với Chi nhánh Văn phòng đăng ký đất đai Yên Lạc,
+1|641.0|Công an xã, các cơ quan, đơn vị và toàn dân tham gia làm giàu, làm sạch, chuẩn
+1|657.1|hóa, đối khớp và hoàn thiện cơ sở dữ liệu đất đai địa bàn xã. Trong đó hoàn thành
+1|673.2|cơ bản việc rà soát, phân nhóm, chuẩn hóa, làm giàu, làm sạch dữ liệu đất đai hiện
+1|689.3|có; tổ chức đồng bộ việc thu thập hồ sơ, kê khai, đăng ký đất đai toàn xã để từng
+1|705.4|bước hình thành cơ sở dữ liệu đất đai hiện trạng và cơ sở dữ liệu đất đai pháp lý
+1|721.5|thống nhất, dùng chung, phục vụ quản lý nhà nước, giải quyết thủ tục hành chính,
+1|737.6|kết nối với cơ sở dữ liệu quốc gia về dân cư, cơ sở dữ liệu ngành thuế và các cơ sở
+1|753.7|dữ liệu chuyên ngành khác.
+2|65.7|Tập trung vào các mục tiêu nguồn dữ liệu hiện có trên địa bàn xã: (i) Nguồn
+2|81.8|dữ liệu số đang quản lý, vận hành tại Chi nhánh Văn phòng Đăng ký đất đai Yên
+2|97.9|Lạc phục vụ giải quyết thủ tục hành chính về đất đai (ii) Nguồn dữ liệu đo đạc, bản
+2|114.0|đồ địa chính qua các thời kỳ và dữ liệu đo đạc của các đơn vị đang thi công, bao
+2|130.1|gồm dữ liệu đã nghiệm thu, chưa nghiệm thu, đang chỉnh lý, đang kê khai, đang
+2|146.2|hoàn thiện hồ sơ địa chính…
+2|165.3|2. Mục tiêu cụ thể
+2|184.4|- Tổ chức đợt cao điểm thu thập tài liệu, kê khai, đăng ký đất đai với sự phối
+2|200.5|hợp của Công an, các cơ quan, đơn vị xã và người dân đồng thời hoàn thành rà
+2|216.6|soát, thống nhất 01 bộ tài liệu, dữ liệu đầu vào.
+2|235.7|- Phối hợp với Chi nhánh Văn phòng đăng ký đất đai Yên Lạc hoàn thành
+2|251.8|kiểm kê dữ liệu đang vận hành, dữ liệu tồn đọng, dữ liệu thiếu, dữ liệu sai, dữ liệu
+2|267.9|chưa đồng bộ. Tối đa hóa số lượng thửa đất được đối khớp thông tin chủ sử dụng
+2|284.0|đất với cơ sở dữ liệu quốc gia về dân cư. Hình thành bộ dữ liệu hiện trạng đất đai
+2|300.1|từ đo đạc, chỉnh lý, đối soát thửa đất, bộ dữ liệu pháp lý từ hồ sơ đăng ký, GCN,
+2|316.2|hồ sơ quét, hồ sơ biến động.
+2|335.3|- Hoàn thành báo cáo tổng hợp kết quả, danh mục tồn tại, danh mục nhiệm vụ
+2|351.4|chuyển tiếp và kế hoạch duy trì, cập nhật cơ sở dữ liệu đất đai thường xuyên.
+2|370.5|3. Yêu cầu
+2|389.6|- Triển khai thực hiện nhiệm vụ thuộc cơ quan, đơn vị nào quản lý thì cơ
+2|405.7|quan, đơn vị đó có trách nhiệm phối hợp rà soát, xác nhận và chịu trách nhiệm về
+2|421.8|chất lượng thông tin thuộc phạm vi quản lý.
+2|440.9|- Lấy thửa đất làm đơn vị quản lý cơ bản, lấy người sử dụng đất làm đối
+2|457.0|tượng phục vụ; thực hiện đồng bộ giữa dữ liệu hiện trạng và dữ liệu pháp lý; không
+2|473.1|tách rời công tác đo đạc, chỉnh lý bản đồ, kê khai, đăng ký, lập hồ sơ địa chính và
+2|489.2|xây dựng cơ sở dữ liệu đất đai.
+2|508.3|- Thông tin thu thập phải đúng, đủ, sạch, thống nhất, dùng chung; bảo đảm
+2|524.4|an ninh, an toàn, bảo mật dữ liệu, chỉ sử dụng hồ sơ, giấy tờ theo đúng mục đích
+2|540.5|và thẩm quyền; không làm phát sinh thủ tục hành chính trái quy định cho người
+2|556.6|dân, tổ chức.
+2|575.7|- Ưu tiên tận dụng hồ sơ, bản đồ, dữ liệu số, tài liệu hiện có; hạn chế thu
+2|591.8|thập trùng lặp, bảo đảm dữ liệu được cập nhật ngay vào hệ thống sau khi được
+2|607.9|chuẩn hóa và kiểm tra.
+2|627.0|4. Thời gian, đối tượng và phạm vi triển khai
+2|646.1|4.1. Thời gian thực hiện: 180 ngày
+2|665.2|4.2. Đối tượng dữ liệu
+2|684.3|- Dữ liệu không gian thửa đất.
+2|703.4|- Dữ liệu thuộc tính địa chính.
+2|722.5|- Dữ liệu hồ sơ quét, dữ liệu phi cấu trúc.
+2|741.6|- Dữ liệu Giấy chứng nhận quyền sử dụng đất.
+2|760.7|- Dữ liệu đăng ký biến động đất đai.
+3|65.7|- Dữ liệu kê khai, đăng ký đất đai của hộ gia đình, cá nhân, tổ chức, cộng
+3|81.8|đồng dân cư.
+3|100.9|- Dữ liệu đất công ích, đất công, đất do Nhà nước quản lý, đất rừng, đất thủy
+3|117.0|lợi, đất khu công nghiệp, cụm công nghiệp, đất dự án, đất giao thông, đất xây dựng
+3|133.1|công trình.
+3|152.2|- Dữ liệu liên quan đến nghĩa vụ tài chính về đất đai.
+3|171.3|- Dữ liệu GCN đang thế chấp tại ngân hàng, tổ chức tín dụng.
+3|190.4|- Dữ liệu đối khớp với cơ sở dữ liệu quốc gia về dân cư, dữ liệu ngành thuế,
+3|206.5|dữ liệu địa chỉ số, dữ liệu công trình xây dựng, dữ liệu nền địa lý, ảnh LiDAR.
+3|225.6|4.3 Phạm vi triển khai: Trên địa bàn toàn Xã Liên Châu.
+3|244.5|II. NỘI DUNG TRIỂN KHAI
+3|262.6|1. Quan điểm thực hiện
+3|281.7|Lấy dữ liệu làm trung tâm, lấy thửa đất làm đơn vị quản lý cơ bản, lấy
+3|297.8|người sử dụng đất làm đối tượng phục vụ. Vừa làm, vừa chuẩn hóa, vừa đối khớp,
+3|313.9|vừa cập nhật, vừa hoàn thiện.
+3|333.0|Không tách rời đo đạc, chỉnh lý bản đồ địa chính, kê khai, đăng ký đất đai,
+3|349.1|lập hồ sơ địa chính và xây dựng cơ sở dữ liệu đất đai. Mọi hoạt động triển khai
+3|365.2|phải hướng tới sản phẩm cuối cùng là cơ sở dữ liệu đất đai vận hành được, khai
+3|381.3|thác được, cập nhật thường xuyên được.
+3|400.4|Bảo đảm đồng bộ giữa dữ liệu hiện trạng và dữ liệu pháp lý. Dữ liệu hiện
+3|416.5|trạng được hình thành từ bản đồ địa chính, đo đạc, chỉnh lý, đối soát thực địa; dữ
+3|432.6|liệu pháp lý được hình thành từ hồ sơ đăng ký, giấy chứng nhận, hồ sơ biến động,
+3|448.7|hồ sơ giao đất, cho thuê đất, chuyển mục đích sử dụng đất, thu hồi đất, bồi
+3|464.8|thường, hỗ trợ, tái định cư và các hồ sơ có liên quan.
+3|483.9|Phân công nhiệm vụ theo chức năng, thẩm quyền và nguồn dữ liệu đang
+3|500.0|quản lý. Cơ quan, đơn vị nào đang quản lý dữ liệu, quản lý hồ sơ, quản lý quỹ đất,
+3|516.1|quản lý đối tượng sử dụng đất thì cơ quan, đơn vị đó có trách nhiệm phối hợp rà
+3|532.2|soát, kê khai, đối khớp, xác nhận và chịu trách nhiệm về chất lượng thông tin
+3|548.3|thuộc phạm vi quản lý.
+3|567.4|2. Phân nhóm dữ liệu và hướng xử lý
+3|586.5|2.1. Nguồn 1: Dữ liệu số đang vận hành tại Văn phòng đăng ký đất đai
+3|605.6|Đây là dữ liệu phục vụ giải quyết thủ tục hành chính về đất đai, đang được
+3|621.7|quản lý, cập nhật, chỉnh lý, khai thác thường xuyên. Nhiệm vụ trọng tâm gồm:
+3|640.8|- Rà soát toàn bộ dữ liệu đang vận hành.
+3|659.9|- Phân loại dữ liệu đạt chuẩn, dữ liệu thiếu trường thông tin, dữ liệu sai
+3|676.0|thuộc tính, dữ liệu thiếu hồ sơ quét, dữ liệu chưa đối khớp dân cư, dữ liệu chưa
+3|692.1|đồng bộ.
+3|711.2|- Chuẩn hóa thông tin chủ sử dụng đất, số giấy chứng nhận, số phát hành,
+3|727.3|số vào sổ, địa chỉ thửa đất, loại đất, diện tích, nguồn gốc sử dụng đất, thời hạn sử
+3|743.4|dụng đất, nghĩa vụ tài chính.
+3|762.5|- Đối khớp thông tin người sử dụng đất với cơ sở dữ liệu quốc gia về dân cư.
+4|65.7|- Đối khớp với dữ liệu thuế, dữ liệu thế chấp ngân hàng, dữ liệu công
+4|81.8|chứng, dữ liệu dịch vụ công, dữ liệu địa chỉ số.
+4|100.9|- Hoàn thiện hồ sơ quét, ký số, gắn với từng thửa đất, từng chủ sử dụng đất.
+4|120.0|- Đưa kết quả xử lý vào vận hành chính thức trên phần mềm dùng chung.
+4|139.1|2.2. Nguồn 2: Dữ liệu đo đạc, bản đồ địa chính qua các thời kỳ và dữ liệu
+4|155.2|của các đơn vị đang thi công
+4|174.3|Đây là nguồn dữ liệu quan trọng, có khối lượng lớn, hình thành qua nhiều
+4|190.4|giai đoạn, nhiều đơn vị, nhiều chuẩn kỹ thuật khác nhau. Nhiệm vụ trọng tâm gồm:
+4|209.5|- Kiểm kê toàn bộ sản phẩm đo đạc, bản đồ địa chính qua các thời kỳ trên
+4|225.6|địa bàn xã
+4|244.7|- Rà soát dữ liệu đã nghiệm thu, chưa nghiệm thu, đang chỉnh lý, đang kê
+4|260.8|khai, đang lập hồ sơ địa chính.
+4|279.9|- Xác định dữ liệu có thể sử dụng ngay, dữ liệu cần chỉnh lý, dữ liệu cần đo
+4|296.0|bổ sung, dữ liệu không còn đủ điều kiện sử dụng.
+4|315.1|- Yêu cầu các đơn vị tư vấn, đơn vị thi công bàn giao dữ liệu số, bản đồ, hồ
+4|331.2|sơ, nhật ký kỹ thuật, sản phẩm trung gian, sản phẩm hoàn thành.
+4|350.3|- Đối soát bản đồ với hồ sơ pháp lý, hồ sơ kê khai, dữ liệu giấy chứng nhận
+4|366.4|và hiện trạng sử dụng đất.
+4|385.5|- Tăng tốc các dự án đang triển khai; hoàn thiện hồ sơ, nghiệm thu, bàn
+4|401.6|giao, cập nhật vào cơ sở dữ liệu đất đai.
+4|420.7|- Xử lý các khu vực đã đo nhưng chưa kê khai, đã kê khai nhưng chưa hoàn
+4|436.8|thiện hồ sơ, đã cấp giấy chứng nhận nhưng chưa chuẩn hóa dữ liệu hoặc còn sai
+4|452.9|khác giữa hồ sơ và hiện trạng.
+4|472.0|2.3. Nguồn 3: Dữ liệu thu thập từ kê khai, đăng ký, xác minh thực địa và
+4|488.1|dữ liệu liên ngành.
+4|507.2|- Nguồn dữ liệu này được hình thành trong quá trình tổ chức cao điểm tại
+4|523.3|các thôn, gồm phiếu kê khai, bản sao giấy chứng nhận, giấy tờ về quyền sử dụng
+4|539.4|đất, giấy tờ nhân thân, hồ sơ biến động, hồ sơ tổ chức sử dụng đất, hồ sơ đất công
+4|555.5|ích, đất công, đất do Nhà nước quản lý, dữ liệu thuế, dữ liệu ngân hàng, dữ liệu
+4|571.6|công chứng và các dữ liệu chuyên ngành khác.
+4|590.7|- Nhiệm vụ trọng tâm là thu thập, số hóa, phân loại, đối khớp, xác minh,
+4|606.8|chuẩn hóa và cập nhật vào kho dữ liệu dùng chung; đồng thời xác định rõ trường
+4|622.9|hợp đủ điều kiện cập nhật ngay, trường hợp cần người dân bổ sung hồ sơ, trường
+4|639.0|hợp cần xác minh nguồn gốc, trường hợp có tranh chấp, khiếu nại hoặc vướng
+4|655.1|mắc pháp lý cần xử lý theo quy định
+4|674.0|III. KINH PHÍ THỰC HIỆN:
+4|692.1|Kinh phí thực hiện Kế hoạch theo quy định. Phòng Kinh tế xã phối hợp với
+4|708.2|Phòng Nông nghiệp và Môi trường tham mưu UBND xã bố trí, quản lý và thanh
+4|724.3|quyết toán kinh phí bảo đảm đúng quy định.
+4|743.4|IV. THỜI GIAN, TIẾN ĐỘ THỰC HIỆN
+4|762.5|Tiến độ thực hiện chi tiết theo Phụ lục kèm theo Kế hoạch này. Trong quá
+5|65.7|trình thực hiện, căn cứ hướng dẫn, biểu mẫu và chỉ tiêu cập nhật của UBND tỉnh,
+5|81.8|Sở Nông nghiệp và Môi trường, Chi nhánh Văn phòng Đăng ký đất đai Yên Lạc,
+5|97.9|Phòng Nông nghiệp và Môi trường tham mưu UBND xã điều chỉnh tiến độ nội bộ
+5|114.0|cho phù hợp, bảo đảm không làm thay đổi mục tiêu, yêu cầu chung của Kế hoạch
+5|130.1|180 ngày của tỉnh.
+5|149.2|V. CHẾ ĐỘ THEO DÕI, BÁO CÁO, KIỂM TRA
+5|168.3|- Thực hiện cập nhật tiến độ hằng ngày theo dashboard, biểu mẫu do cơ quan
+5|184.4|cấp trên hướng dẫn. Phòng Nông nghiệp và Môi trường xã là đầu mối tổng hợp,
+5|200.5|cập nhật và báo cáo trước 17 giờ hằng ngày; các thôn, bộ phận, đơn vị phối hợp
+5|216.6|gửi số liệu về đầu mối đúng thời gian quy định.
+5|235.7|- Báo cáo hằng tuần, giữa tháng, cuối tháng và đột xuất về kết quả thực hiện,
+5|251.8|khối lượng đã xử lý, những tồn tại, vướng mắc, kiến nghị; bảo đảm số liệu báo cáo
+5|267.9|có đối chiếu, xác nhận và thống nhất với Chi nhánh Văn phòng Đăng ký đất đai
+5|284.0|Yên Lạc khi cần thiết.
+5|303.1|- Tổ chức kiểm tra tiến độ, kiểm tra xác suất hồ sơ, dữ liệu đã cập nhật; kịp
+5|319.2|thời chấn chỉnh trường hợp chậm tiến độ, thiếu trách nhiệm hoặc xác nhận thông
+5|335.3|tin không bảo đảm chất lượng.
+5|354.2|VI. TỔ CHỨC THỰC HIỆN
+5|372.3|1. Phòng Nông nghiệp và Môi trường:
+5|391.4|- Là cơ quan thường trực, chủ trì tham mưu UBND xã triển khai thực hiện
+5|407.5|Kế hoạch cao điểm 180 ngày trên địa bàn; tham mưu thành lập Tổ công tác, tổ hỗ
+5|423.6|trợ cộng đồng, phân công nhiệm vụ cho các bộ phận chuyên môn và các thôn; theo
+5|439.7|dõi, đôn đốc, kiểm tra tiến độ thực hiện, kịp thời tham mưu UBND xã chỉ đạo tháo
+5|455.8|gỡ những khó khăn, vướng mắc phát sinh.
+5|474.9|- Thực hiện các nhiệm vụ được giao tại Kế hoạch số 117/KH-UBND ngày
+5|491.0|07/4/2026 của UBND tỉnh Phú Thọ và Kế hoạch số 247/KH-UBND ngày
+5|507.1|30/6/2026 của UBND tỉnh Phú Thọ về việc triển khai thực hiện chiến dịch làm
+5|523.2|giàu, làm sạch cơ sở dữ liệu đất đai trên địa bàn tỉnh Phú Thọ.
+5|542.3|- Tổ chức thực hiện các nhiệm vụ được giao tại Kế hoạch, phối hợp với Chi
+5|558.4|nhánh Văn phòng Đăng ký đất đai Yên Lạc để rà soát, tổng hợp hồ sơ, tài liệu liên
+5|574.5|quan đến công tác cấp GCN QSD đất, công tác đăng ký biến động QSD đất của hộ
+5|590.6|gia đình, cá nhân trên địa bàn xã.
+5|609.7|- Phối hợp với các thôn, các tổ chức chính trị - xã hội tổ chức tuyên truyền,
+5|625.8|hướng dẫn người sử dụng đất chấp hành việc kê khai, đăng ký đất đai, cung cấp hồ
+5|641.9|sơ, giấy tờ liên quan, phối hợp xác định ranh giới, mốc giới sử dụng đất, tạo điều
+5|658.0|kiện thuận lợi cho đơn vị đo đạc và cơ quan chuyên môn thực hiện nhiệm vụ.
+5|677.1|- Rà soát, xây dựng dự toán, kinh phí (nếu có) để triển khai thực hiện các
+5|693.2|nhiệm vụ của Chiến dịch.
+5|712.3|- Chuẩn bị nhân lực, trang thiết bị trong quá trình xây dựng, thu thập dữ
+5|728.4|liệu, cập nhật, chuẩn hóa, “làm giàu, làm sạch” dữ liệu.
+5|747.5|- Tổng hợp kết quả thực hiện, xây dựng báo cáo định kỳ và báo cáo đột xuất
+5|763.6|về tiến độ, kết quả thực hiện Kế hoạch; tham mưu UBND xã báo cáo UBND tỉnh,
+6|65.7|Sở Nông nghiệp và Môi trường, các cơ quan chuyên môn cấp trên theo quy định.
+6|84.8|- Thực hiện các nhiệm vụ khác do UBND xã, Chủ tịch UBND xã và Ban
+6|100.9|Chỉ đạo giao trong quá trình triển khai thực hiện đợt cao điểm 180 ngày.
+6|120.0|- Bố trí lịch họp, đề xuất tháo gỡ những khó khăn, vướng mắc trên cơ sở đề
+6|136.1|xuất của các cơ quan, đơn vị trong suốt quá trình thực hiện; Lập biên bản, ban
+6|152.2|hành kết luận, chỉ đạo các cuộc họp làm cơ sở triển khai thực hiện.
+6|171.3|2. Công an xã:
+6|190.4|- Chủ trì, phối hợp với Phòng Nông nghiệp và Môi trường, các cơ quan chuyên
+6|206.5|môn và các đơn vị có liên quan triển khai thực hiện các nhiệm vụ thuộc lĩnh vực Công
+6|222.6|an trong đợt cao điểm 180 ngày; bảo đảm việc kết nối, chia sẻ, xác thực dữ liệu giữa
+6|238.7|Cơ sở dữ liệu quốc gia về dân cư với Cơ sở dữ liệu đất đai theo quy định.
+6|257.8|- Phối hợp rà soát, đối chiếu, xác minh và chuẩn hóa thông tin về chủ sử
+6|273.9|dụng đất, người được giao quản lý đất, người được cấp Giấy chứng nhận quyền
+6|290.0|sử dụng đất với thông tin trong Cơ sở dữ liệu quốc gia về dân cư; kịp thời phát
+6|306.1|hiện, xử lý hoặc kiến nghị xử lý các trường hợp thông tin không thống nhất, thiếu
+6|322.2|hoặc sai lệch.
+6|341.3|- Bảo đảm an ninh, an toàn, bảo mật thông tin dữ liệu trong quá trình thu
+6|357.4|thập, quản lý, sử dụng dữ liệu; phối hợp xử lý các trường hợp cản trở, gây mất trật
+6|373.5|tự hoặc có dấu hiệu vi phạm pháp luật.
+6|392.6|- Phối hợp với các cơ quan, đơn vị liên quan đến việc tuyên truyền, vận động
+6|408.7|người dân tham gia kê khai, cung cấp thông tin.
+6|427.8|- Thực hiện chế độ phối hợp, trao đổi thông tin, báo cáo định kỳ và đột
+6|443.9|xuất với UBND xã, Ban Chỉ đạo về tình hình, kết quả thực hiện các nhiệm vụ
+6|460.0|được giao; kịp thời đề xuất các giải pháp tháo gỡ khó khăn, vướng mắc trong
+6|476.1|quá trình triển khai.
+6|495.2|- Thực hiện các nhiệm vụ khác do UBND xã, Chủ tịch UBND xã và Ban
+6|511.3|Chỉ đạo giao trong quá trình triển khai thực hiện đợt cao điểm 180 ngày.
+6|530.4|3. Phòng Kinh tế xã:
+6|549.5|- Chủ trì tham mưu nguồn kinh phí theo quy định; hướng dẫn, kiểm tra việc
+6|565.6|sử dụng, thanh quyết toán kinh phí; phối hợp rà soát, cung cấp các thông tin tài sản
+6|581.7|công, nhà đất công thuộc phạm vi quản lý khi có yêu cầu.
+6|600.8|- Thực hiện các nhiệm vụ khác do UBND xã, Chủ tịch UBND xã và Ban
+6|616.9|Chỉ đạo giao trong quá trình triển khai thực hiện đợt cao điểm 180 ngày.
+6|636.0|4. Phòng Văn hóa - Xã hội
+6|655.1|- Chỉ đạo tăng cường công tác thông tin, tuyên truyền thực hiện nhiệm vụ
+6|671.2|đo đạc lập bản đồ địa chính, đăng ký đất đai, lập hồ sơ địa chính và xây dựng cơ
+6|687.3|sở dữ liệu quốc gia về đất đai để người sử dụng đất hiểu, phối hợp thực hiện.
+6|706.4|- Huy động các nguồn nhân lực cho tổ công tác (từ các trường học, cơ quan,
+6|722.5|đơn vị thuộc UBND xã..) cùng tham gia thực hiện chiến dịch.
+6|741.6|- Theo dõi, tham mưu Chủ tịch UBND xã tổ chức khen thưởng các tổ chức,
+6|757.7|cá nhân có thành tích xuất sắc trong quá trình thực hiện nhiệm vụ.
+7|65.7|5. Văn phòng HĐND&UBND
+7|84.8|Theo dõi, đôn đốc các phòng chuyên môn thực hiện Kế hoạch theo đúng
+7|100.9|tiến độ. Phối hợp với phòng Nông nghiệp và Môi trường ban hành các văn bản,
+7|117.0|đảm bảo điều kiện cần thiết phục vụ các hội nghị.
+7|136.1|6. Trung tâm Phục vụ hành chính công
+7|155.2|- Tuyên truyền thực hiện Kế hoạch chiến dịch đối với người sử dụng đất.
+7|174.3|- Phối hợp với Phòng Nông nghiệp và Môi trường hướng dẫn kê khai lập
+7|190.4|hồ sơ đăng ký đất đai, cấp Giấy chứng nhận (lần đầu); thực hiện việc giải quyết
+7|206.5|TTHC về đất đai thuộc thẩm quyền của UBND cấp xã gắn liền với việc khai thác
+7|222.6|sử dụng và vận hành cập nhật hệ thống cơ sở dữ liệu đất đai.
+7|241.7|7. Trung tâm Dịch vụ sự nghiệp công xã
+7|260.8|- Nghiên cứu, xây dựng các bản tin tuyên truyền, đồng thời tổ chức phát
+7|276.9|thanh trên hệ thống loa truyền thanh của xã vận động nhân dân hưởng ứng tham
+7|293.0|gia chiến dịch cao điểm 180 ngày công tác làm giàu, làm sạch dữ liệu đất đai; đo
+7|309.1|đạc, chỉnh lý bản đồ địa chính; kê khai, đăng ký đất đai; lập hồ sơ địa chính và xây
+7|325.2|dựng cơ sở dữ liệu đất đai trên địa bàn toàn xã.
+7|344.3|- Thực hiện các nhiệm vụ khác do UBND xã, Chủ tịch UBND xã và Ban
+7|360.4|Chỉ đạo giao trong quá trình triển khai thực hiện đợt cao điểm 180 ngày.
+7|379.5|8. Đề nghị UB MTTQ Việt Nam xã:
+7|398.6|- Chỉ đạo các tổ chức hội viên, đoàn thể tại địa bàn các thôn dân cư tuyên truyền
+7|414.7|vận động Nhân dân nắm bắt được kế hoạch triển khai thực hiện của UBND xã, các
+7|430.8|quyền lợi khi tham gia thực hiện các thủ tục hành chính thuộc lĩnh vực đất đai.
+7|449.9|- Tăng cường công tác tuyên truyền, vận động cộng đồng dân cư, hộ gia đình,
+7|466.0|cá nhân trên địa bàn xã rà soát lại thông tin dữ liệu đất đai của gia đình mình, cung
+7|482.1|cấp đầy đủ hồ sơ, tài liệu, Giấy chứng nhận, thông tin giấy tờ về nhân thân (Chứng
+7|498.2|minh nhân dân, căn cước, căn cước công dân…)
+7|517.3|9. Thủ trưởng các cơ quan, đơn vị:
+7|536.4|Căn cứ chức năng, nhiệm vụ tổ chức triển khai thực hiện các nội dung của
+7|552.5|Kế hoạch theo yêu cầu.
+7|571.6|10. Trưởng thôn và tổ hỗ trợ cộng đồng tại các thôn:
+7|590.7|- Phối hợp với phòng Nông nghiệp và Môi trường xã và các đơn vị liên quan
+7|606.8|tổ chức tuyên truyền về mục đích, ý nghĩa của chiến dịch cao điểm 180 ngày làm giàu,
+7|622.9|làm sạch dữ liệu đất đai đến toàn thể nhân dân và các chủ sử dụng đất trong thôn.
+7|642.0|- Trực tiếp đến từng hộ gia đình, cá nhân để vận động, hướng dẫn hộ gia
+7|658.1|đình, cá nhân cung cấp bản phô tô Giấy chứng nhận quyền sử dụng đất, Căn cước
+7|674.2|công dân và các giấy tờ khác có liên quan để thực hiện quét (scan) tạo lập dữ liệu.
+7|693.3|- Tiến hành hướng dẫn, rà soát, lập danh sách chi tiết các thửa đất của các
+7|709.4|hộ gia đình, cá nhân chưa được kê khai, đăng ký đất đai hoặc chưa được cấp Giấy
+7|725.5|chứng nhận quyền sử dụng đất trên địa bàn thôn.
+8|65.7|- Phối hợp với cán bộ phòng Nông nghiệp và Môi trường đo đạc địa chính
+8|81.8|xác định ranh giới, mốc giới đối với thửa đất phải lập hồ sơ Đăng ký đất đai, tài
+8|97.9|sản gắn liền với đất khi có thông báo.
+8|117.0|- Tổng hợp báo cáo kết quả thực hiện theo tuần hoặc đột xuất khi có yêu cầu
+8|133.1|và báo cáo kịp thời các khó khăn, vướng mắc phát sinh trong quá trình triển khai
+8|149.2|thực hiện về Ban Chỉ đạo, Tổ công tác của xã để xem xét, giải quyết.
+8|168.3|11. Các hộ gia đình, cá nhân và các tổ chức sử dụng đất
+8|187.4|- Cung cấp bản phô tô Giấy chứng nhận quyền sử dụng đất, Căn cước công
+8|203.5|dân và các giấy tờ khác có liên quan; thực hiện kê khai, đăng ký đất đai đối với các
+8|219.6|thửa đất đang quản lý, sử dụng chưa được cấp giấy chứng nhận QSD đất.
+8|238.7|- Cung cấp hồ sơ pháp lý dự án, quyết định giao đất, thuê đất, chuyển mục
+8|254.8|đích, hồ sơ bồi thường, GPMB.
+8|273.9|- Phối hợp kiểm tra, xác nhận dữ liệu. Chịu trách nhiệm về tính chính xác
+8|290.0|của thông tin cung cấp.
+8|309.1|UBND Xã Liên Châu yêu cầu các cơ quan, đơn vị căn cứ chức năng, nhiệm
+8|325.2|vụ được giao tổ chức triển khai thực hiện nghiêm túc Kế hoạch này. Trong quá
+8|341.3|trình triển khai thực hiện Kế hoạch này, nếu có khó khăn, vướng mắc, đề nghị các
+8|357.4|cơ quan, đơn vị kịp thời báo cáo UBND xã (Qua Phòng Nông nghiệp và Môi trường
+8|373.5|xã) để tổng hợp, xem xét, giải quyết hoặc báo cáo cấp có thẩm quyền theo
+8|389.6|quy định./.
+8|426.1|Nơi nhận: TM. ỦY BAN NHÂN DÂN
+8|439.8|- UBND tỉnh Phú Thọ; KT. CHỦ TỊCH
+8|452.4|- Sở NN&MT tỉnh Phú Thọ;
+8|456.2|PHÓ CHỦ TỊCH
+8|465.1|- TT. Đảng ủy, TT. HĐND xã;
+8|477.7|- UB Mặt trận Tổ quốc Việt Nam xã và các tổ
+8|490.4|chức chính trị - xã hội;
+8|503.0|- CT, các PCT UBND xã;
+8|515.7|- Thủ trưởng các cơ quan, đơn vị xã;
+8|528.3|- Các thôn dân cư trên địa bàn xã;
+8|541.0|- Lưu: VT.
+8|571.3|Cao Quang Minh

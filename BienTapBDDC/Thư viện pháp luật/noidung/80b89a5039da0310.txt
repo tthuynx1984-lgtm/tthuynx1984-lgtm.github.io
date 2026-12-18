@@ -1,0 +1,352 @@
+1|51.8|UỶ BAN NHÂN DÂN CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|68.1|XÃ YÊN LẠC Độc lập - Tự do - Hạnh phúc
+1|103.3|Số: /KH-UBND Yên Lạc, ngày tháng 01 năm 2026
+1|140.5|KẾ HOẠCH
+1|159.2|Phòng, chống thiên tai và tìm kiếm cứu nạn (PCTT&TKCN) năm 2026.
+1|206.0|Để chủ động phòng chống, giảm thiểu thiệt hại do thiên tai gây ra, bảo vệ
+1|226.9|an toàn tính mạng, tài sản của Nhà nước và nhân dân, đảm bảo phát triển Kinh tế
+1|247.9|- Xã hội. UBND xã Yên Lạc xây dựng Kế hoạch Phòng chống thiên tai và Tìm
+1|268.8|kiếm cứu nạn (PCTT&TKCN) năm 2026 như sau:
+1|294.1|I. MỤC ĐÍCH, YÊU CẦU.
+1|317.4|1. Mục đích.
+1|342.1|- Chủ động phòng, chống, ứng phó kịp thời hạn chế thấp nhất thiệt hại do
+1|363.0|thiên tai gây ra như: lũ lụt, bão lốc, mưa lớn,....…đảm bảo an toàn hệ thống công
+1|384.0|trình phòng, chống thiên tai, giảm thiểu mức độ úng ngập và thiệt hại dân sinh,
+1|404.8|kinh tế, bảo đảm phát triển Kinh tế - Xã hội.
+1|429.8|- Nâng cao nhận thức cộng đồng và quản lý rủi ro thiên tai dựa vào cộng
+1|450.7|đồng để phát huy tinh thần tự giác, chủ động trong phòng, tránh, khắc phục hậu
+1|471.7|quả thiên tai của cộng đồng dân cư.
+1|496.8|2. Yêu cầu.
+1|521.5|- Thực hiện nghiêm chỉ đạo của Ban chỉ huy BCHPTDS tỉnh Phú Thọ. Việc
+1|542.4|tổ chức thực hiện BCHPTDS phải có sự phối hợp, hiệp đồng chặt chẽ, thống nhất
+1|563.4|giữa các lực lượng tham gia, các ngành, cơ sở theo phương châm “bốn tại chỗ” (chỉ
+1|584.3|huy tại chỗ, lực lượng tại chỗ, vật tư, phương tiện tại chỗ, hậu cần tại chỗ) và
+1|605.3|phương châm “Chủ động phòng tránh, đối phó kịp thời, khắc phục khẩn trương và
+1|626.1|có hiệu quả”. Không chủ quan, lơ là, xem nhẹ công tác phòng, chống thiên tai.
+1|647.1|Chuẩn bị đầy đủ các điều kiện cần thiết về nhân lực, phương tiện, vật tư để triển
+1|668.1|khai kế hoạch phòng chống thiên tai và tìm kiếm cứu nạn.
+1|693.0|- Xây dựng hệ thống thông tin liên lạc từ xã đến thôn đảm bảo thông suốt,
+1|713.9|kịp thời cảnh báo các diễn biến bất thường của thời tiết để nhân dân biết và có
+1|734.8|biện pháp phòng, tránh.
+2|53.8|II. TÌNH HÌNH KHÍ TƯỢNG, THUỶ VĂN VÀ HIỆN TRẠNG CÔNG
+2|73.2|TRÌNH PHÒNG CHỐNG THIÊN TAI.
+2|95.7|1. Khí tượng, thủy văn.
+2|119.3|- Theo dự báo của Trung tâm Dự báo Khí tượng thủy văn Quốc gia, thời tiết
+2|140.2|năm 2026 có khả năng diễn biến phức tạp khó lường, các hiện tượng thời tiết nguy
+2|161.2|hiểm, cực đoan có thể xảy ra, rét đậm ở đầu năm, nắng nóng gay gắt và khốc liệt
+2|182.1|vào mùa hè, ảnh hưởng đến sản xuất nông nghiệp, sinh hoạt của nhân dân. Dưới
+2|203.1|tác động của La Nina, khả năng bão, áp thấp nhiệt đới hoạt động trên Biển
+2|224.0|Đông xấp xỉ ở mức trung bình nhiều năm. Bão lớn có xu hướng xuất hiện
+2|244.9|kèm mưa lớn, kéo dài nhiều ngày.
+2|268.9|- Vị trí địa lý: Xã Yên Lạc, tỉnh Phú Thọ (được sắp xếp toàn bộ diện tích tự
+2|289.8|nhiên của các xã: thị trấn Yên Lạc, xã Bình Định, xã Đồng Cương cũ theo Nghị quyết
+2|310.8|số 1676/NQ-UBTVQH15 của Ủy ban Thường vụ Quốc hội) phía Đông giáp xã
+2|331.6|Nguyệt Đức; phía Tây giáp xã Tề Lỗ; phía Nam tiếp giáp xã Tam Hồng, phía Bắc
+2|351.4|giáp Phường Vĩnh Phúc. Xã Yên Lạc có tổng diện tích đất tự nhiên trên 21,7 km2, dân
+2|373.5|số 39.933 người với 9.654 hộ, được chia thành 25 thôn dân cư. Xã Yên Lạc nằm
+2|394.4|trong vùng Trung du, Miền núi phía Bắc và Đồng bằng châu thổ Sông Hồng bị ảnh
+2|415.4|hưởng tiêu cực đến sản xuất và đời sống của nhân dân.
+2|439.3|2. Hiện trạng công trình phục vụ phòng chống thiên tai.
+2|463.2|2.1. Về Giao thông.
+2|487.2|Các tuyến giao thông trong địa bàn xã cơ bản đã được đầu tư cải tạo, nâng cấp
+2|508.1|mở rộng, đảm bảo thuận lợi cho công tác PCTT&TKCN và đi lại của nhân dân.
+2|532.1|2.2. Về tiêu úng.
+2|555.9|- Các luồng tiêu úng chính của xã hàng năm đã được Nhà nước đầu tư kinh
+2|576.8|phí để vệ sinh, vớt bèo rác, khơi thông dòng chảy, cơ bản đáp ứng việc tiêu úng
+2|597.8|đối với sản xuất và dân sinh. Từ năm 2021 đã bàn giao cho tỉnh để giao cho Công
+2|618.7|ty TNHH MTV Thủy lợi Liễn Sơn quản lý theo quy định tại Quyết định số
+2|639.7|01/2021/QĐ-UBND ngày 25/01/2021 của UBND tỉnh Vĩnh Phúc về việc ban
+2|660.6|hành Quy định phân cấp quản lý công trình thủy lợi trên địa bàn tỉnh Vĩnh Phúc
+2|681.5|và Quyết định số 18/2024/QĐ-UBND ngày 02/5/2024 của UBND tỉnh Vĩnh Phúc
+2|702.5|về việc sửa đổi một số điều của quy định phân cấp quản lý công trình thủy lợi trên
+2|723.4|địa bàn tỉnh Vĩnh Phúc ban hành kèm theo Quyết định số 01/2021/QĐ-UBND
+2|744.4|ngày 25/01/2021 của UBND tỉnh Vĩnh Phúc.
+3|53.6|- Hệ thống chống tràn bờ bao đầm Sáu vó, đầm Khanh đã được Nhà nước
+3|74.4|đầu tư các đầm nuôi trồng thủy sản, các vùng sản xuất tập trung bờ đã được củng
+3|95.3|cố chống chàn, nhiều chỗ bị xuống cấp do sụt lún đã được tu sửa. Có trạm bơm
+3|116.3|tiêu úng và các trạm bơm dã chiến khi có tình huống mưa úng xảy ra.
+3|140.2|- Dự án quản lý nguồn nước và ngập lụt tỉnh Vĩnh Phúc (cũ) một số hạng
+3|161.2|mục vẫn chưa hoàn thiện, chưa đưa vào vận hành, hoạt động chính thức do đó
+3|182.1|làm ảnh hưởng đến công tác tiêu thoát nước trên địa bàn khi có mưa lớn xảy ra
+3|206.2|III. NHIỆM VỤ TRỌNG TÂM.
+3|228.7|1. Xây dựng hệ thống thông tin cảnh báo.
+3|252.4|- Thiết lập hệ thống thông tin liên lạc bằng điện thoại bàn, di động giữa
+3|273.3|Ban Chỉ huy phòng thủ dân sự tỉnh, Ban Chỉ huy phòng thủ dân sự xã, các thôn
+3|294.3|đảm bảo thông suốt, an toàn trong mọi tình huống.
+3|318.2|- Khai thác hiệu quả hệ thống Internet, Facebook, Zalo, Cài đặt App phòng
+3|339.1|chống thiên tai của Cục PCTT&TKCN; Cổng thông tin giao tiếp điện tử của xã
+3|360.1|trong công tác ban hành chỉ thị, công điện, văn bản chỉ đạo, hướng dẫn và cập
+3|381.0|nhật diễn biến mới nhất về thời tiết có thể ảnh hưởng đến địa bàn xã.
+3|405.0|- Tuyên truyền tốt mọi cảnh báo, diễn biến và cách phòng chống thiên tai
+3|425.8|trên hệ thống truyền thanh của xã đến mọi người dân trên địa bàn.
+3|450.0|2. Công tác phòng ngừa.
+3|473.7|2.1. Công tác chỉ huy, điều hành.
+3|497.6|- Thành lập Ban Chỉ huy phòng Phòng thủ dân sự gồm các ông (bà) trong
+3|518.6|UBND xã, Trưởng các phòng ban, Trưởng đoàn thể, Trưởng các thôn dân cư và
+3|539.5|các đơn vị liên quan do chủ tịch UBND xã làm Trưởng ban.
+3|563.4|- Ban Chỉ huy Phòng thủ dân sự xã phân công nhiệm vụ cụ thể cho các
+3|584.4|thành viên; tổ chức đôn đốc, kiểm tra công tác PCTT, trực tiếp điều hành, chỉ
+3|605.3|huy các hoạt động PCTT khi có tình huống xảy ra.
+3|629.3|- Ban Chỉ huy Phòng thủ dân sự xã phân công lịch trực, đôn đốc thực
+3|650.2|hiện theo cấp báo động của Ban Chỉ huy Phòng thủ dân sự tỉnh và yêu cầu
+3|671.1|nhiệm vụ của địa phương.
+3|695.1|2.2. Chuẩn bị lực lượng PCTT &TKCN
+3|718.9|- Các cơ quan, đơn vị: Huy động lực lượng cán bộ, công chức, viên chức, người
+3|739.9|lao động của các cơ quan, đơn vị trên địa bàn xã tham gia PCTT theo cấp báo động và
+3|760.8|lệnh của Chủ tịch UBND xã - Trưởng Ban Chỉ huy Phòng thủ dân sự xã.
+4|53.6|- Thành lập Đội xung kích đảm bảo số lượng, cơ cấu, thành phần theo quy
+4|74.4|định, có sức khỏe, nhiệt tình, trách nhiệm, sẵn sàng tham gia PCTT khi có lệnh
+4|95.3|huy động làm nhiệm vụ xử lý các tình huống chống úng ngập, bão lốc và tìm
+4|116.3|kiếm cứ hộ, cứu nạn.
+4|140.2|- Lực lượng của tỉnh tăng cường: Xây dựng Kế hoạch hiệp đồng cụ thể với
+4|161.2|các đơn vị quân sự ở tỉnh đảm bảo số lượng, thành phần phối hợp tổ chức phòng,
+4|182.1|chống thiên tai và tìm kiếm cứu nạn khi có tình huống xảy ra.
+4|206.0|2.3 Chuẩn bị vật tư phục vụ PCTT: Chuẩn bị các loại vật tư, phương tiện dự
+4|227.0|phòng, sẵn sàng huy động theo quy định như: cuốc, xẻng, bao tải,...; vật tư dụng cụ
+4|247.9|phục vụ PCTT cho Ban Chỉ huy Phòng thủ dân sự: Đèn pin, áo mưa.......
+4|271.9|(Danh mục vật tư có biểu chi tiết kèm theo)
+4|295.8|2.4. Hậu cần phục vụ PCTT&TKCN: UBND xã đảm bảo hậu cần cho Ban
+4|316.6|Chỉ huy Phòng thủ dân sự xã, cán bộ các cơ quan, đơn vị của xã tham gia thực hiện
+4|337.6|công tác PCTT theo cấp báo động. Chuẩn bị dụng cụ vật tư dự trữ phục vụ PCTT để
+4|358.5|tại xã. Bố trí lương thực, thực phẩm dự trữ từ 7 đến 10 ngày và kinh phí mua sắm vật
+4|379.5|tư PCTT cho cán bộ và lực lượng xung kích xã tham gia công tác PCTT.
+4|403.4|- Kinh phí: Công tác PCTT&TKCN từ nguồn ngân sách nhà nước các cấp.
+4|427.5|3. Công tác ứng phó lũ lụt, bão, mưa lớn, úng ngập.
+4|451.3|3.1. Tổ chức chỉ huy điều hành ứng phó thiên tai.
+4|475.2|- Ban Chỉ huy phòng thủ dân sự xã chịu trách nhiệm chỉ huy điều hành toàn
+4|496.2|bộ mọi hoạt động ứng phó thiên tai trên địa bàn quản lý; đồng thời là cơ quan
+4|517.1|tham mưu giúp UBND xã huy động nguồn lực và quyết định biện pháp ứng phó
+4|537.9|kịp thời và hiệu quả.
+4|561.9|- Các thành viên Ban Chỉ huy, các cơ quan, đơn vị theo phân công nhiệm vụ phải
+4|582.8|chủ động triển khai theo phương án ứng phó nhằm hạn chế đến mức thấp nhất thiệt hại,
+4|603.8|bảo vệ tính mạng, tài sản, công trình của Nhà nước và nhân dân; thực hiện có hiệu quả
+4|624.7|phương châm “4 tại chỗ”, chủ động ứng phó với các tình huống thiên tai gây ra. Báo cáo
+4|645.6|kịp thời với UBND xã, Ban Chỉ huy phòng thủ dân sự xã để điều hành, chỉ đạo.
+4|669.6|- Ban Chỉ huy Phòng thủ dân sự chỉ đạo các cơ quan, đơn vị, các HTXNN, Tổ
+4|690.5|hợp tác dịch vụ thủy lợi xã phối hợp với Xí nghiệp Thủy lợi Yên Lạc thường xuyên
+4|711.5|kiểm tra, giải tỏa đăng đó, giải phóng các vật cản, vớt bèo rác, nạo vét và xử lý
+4|732.4|những ách tắc cục bộ xảy ra trên luồng tiêu liên xã và nội đồng trên địa bàn xã.
+5|53.6|- Tổ chức tuyên truyền vận động nhân dân chủ động chằng chống nhà
+5|74.4|cửa, chuồng trại chăn nuôi, cắt tỉa cây cối và các tài sản khác trước khi mưa,
+5|95.3|bão, ngập úng xảy ra.
+5|119.3|- Thực hiện tháo nước đệm, mở hết các cống tiêu úng, vệ sinh thông thoáng các
+5|140.2|luồng tiêu trước khi mưa bão đến. Xây dựng và tổ chức thực hiện các phương án PCTT.
+5|164.2|3.2. Biện pháp ứng phó lũ lụt, bão, mưa lớn, úng ngập.
+5|188.1|3.2.1. Các hoạt động ứng phó.
+5|212.0|- Chủ động sơ tán người, tài sản của nhà nước và nhân dân ra khỏi khu vực
+5|233.0|nguy hiểm, nơi không đảm bảo an toàn; tập trung triển khai các biện pháp bảo
+5|253.9|đảm an toàn cho người, đặc biệt là đối tượng dễ bị tổn thương.
+5|277.9|- Thực hiện các biện pháp đảm bảo an toàn đối với nhà cửa, công sở, bệnh viện,
+5|298.8|trường học, kho tàng, công trình phát triển Kinh tế - Xã hội, an ninh, quốc phòng.
+5|322.6|- Kiểm tra, phát hiện và xử lý sự cố công trình phòng, chống thiên tai.
+5|346.6|- Giám sát, hướng dẫn và chủ động thực hiện đồng bộ các biện pháp ngăn
+5|367.5|chặn người, phương tiện đi vào khu vực nguy hiểm trên kè sông, nơi xung yếu;
+5|388.5|các tuyến đường bị ngập, khu vực có nguy cơ sạt lở đất…
+5|412.4|- Thực hiện hoạt động tìm kiếm cứu nạn, cứu hộ theo phương châm “Cứu
+5|433.3|người trước cứu tài sản sau”; cứu chữa người bị thương, hỗ trợ lương thực, thuốc
+5|454.3|chữa bệnh, nước uống và nhu yếu phẩm khác tại khu vực xảy ra thiên tai, khu vực
+5|475.2|ngập lụt nghiêm trọng và địa điểm sơ tán.
+5|499.2|- Huy động khẩn cấp về nhân lực, vật tư, phương tiện, trang thiết bị, nhu
+5|520.1|yếu phẩm để kịp thời ứng phó với thiên tai.
+5|543.9|3.2.2. Nhiệm vụ cụ thể.
+5|567.9|- Quản lý giao thông trên các tuyến bờ bao:
+5|591.8|- Tuyến bờ bao Sáu vó: Giao đội giao thông hỏa tốc thường xuyên tuần tra, canh
+5|612.8|gác theo địa giới hành chính của xã. Địa điểm cụ thể do Chỉ huy trưởng Ban chỉ huy
+5|633.7|Quân sự xã bố trí. Khi có lệnh báo động, cử lực lượng kiểm tra, bảo vệ đảm bảo an toàn
+5|654.6|thuộc địa bàn.
+5|678.6|- Các thôn có nhiệm vụ quản lý, theo dõi, khắc phục sự cố của các cống bờ
+5|699.5|bao, tổ chức vận hành theo sự chỉ đạo của UBND xã.
+5|723.5|- Đối với bão, gió lốc, mưa lớn, ngập úng:
+5|747.4|- Thường trực BCH PTDS bố trí lực lượng trực 24/24 giờ tại trụ sở UBND
+5|768.4|xã. Tùy theo tình hình thực tế các thành viên Ban chỉ huy phụ trách các thôn báo
+6|53.6|cáo tình hình các thôn về Ban chỉ huy BCH PTDS xã thường xuyên để được chỉ
+6|74.4|đạo thực hiện.
+6|98.3|+ Báo động số 1: UBND xã bố trí 01 lãnh đạo và 01 cán bộ thường trực
+6|119.3|24/24 giờ tại trụ sở làm việc.
+6|143.2|+ Báo động số 2: UBND các xã bố trí 01 lãnh đạo và 30% cán bộ thường trực
+6|164.2|24/24 giờ tại trụ sở làm việc. Thường trực có trách nhiệm báo cáo tình hình công tác
+6|185.1|PCTT&TKCN về Ban Chỉ huy phòng thủ dân sự tỉnh vào 7h00' và 17h00' hàng ngày.
+6|209.0|+ Báo động số 3 trở lên: UBND xã bố trí 50% lãnh đạo (thuộc Ban thường vụ
+6|230.0|xã quản lý) và 50% cán bộ thường trực 24/24 giờ tại trụ sở làm việc. Thường trực có
+6|250.9|trách nhiệm báo cáo tình hình công tác PCTT&TKCN về Ban Chỉ huy phòng thủ dân
+6|271.9|sự tỉnh 4 lần/ngày (7 giờ, 10 giờ, 13 giờ và 17 hàng ngày).
+6|295.8|* Đối với bão, gió lốc, mưa lớn, úng ngập: UBND các xã bố trí 01 lãnh đạo và
+6|316.6|01 cán bộ thường trực 24/24 giờ tại trụ sở làm việc. Tùy theo tình hình cụ thể thành viên
+6|337.6|Ban chỉ huy xã thực hiện thường trực theo chỉ đạo của Trưởng Ban Chỉ huy phòng thủ
+6|358.5|dân sự tỉnh. Trưởng Ban chỉ huy xã có trách nhiệm báo cáo tình hình công tác
+6|379.5|PCTT&TKCN về Ban chỉ huy PTDS tỉnh tần suất như khi báo động 2.
+6|403.4|* Khi có tình huống đặc biệt: Huy động 100% lãnh đạo và cán bộ để làm
+6|424.3|nhiệm vụ PCTT&TKCN. Toàn bộ thành viên Ban chỉ huy PTDS xã về vị trí được
+6|445.3|phân công làm nhiệm vụ. Khi có sự cố, báo cáo kịp thời về Ban Chỉ huy phòng
+6|466.2|thủ dân sự tỉnh xin ý kiến chỉ đạo. Trưởng Ban chỉ huy, UBND xã báo cáo về Ban
+6|487.2|Chỉ huy phòng thủ dân sự tỉnh thường xuyên một giờ một lần.
+6|511.3|4. Công tác khắc phục hậu quả thiên tai.
+6|534.9|- Triển khai công tác khắc phục hậu quả thiên tai, tìm kiếm cứu nạn, cứu
+6|555.9|hộ, hỗ trợ lương thực, thực phẩm, thuốc chữa bệnh, nhu cầu thiết yếu khác cho
+6|576.8|người dân. Thống kê, đánh giá thiệt hại do thiên tai gây ra, tổ chức thăm hỏi,
+6|597.8|động viên các gia đình có người bị nạn kịp thời để ổn định đời sống.
+6|621.7|- Triển khai kịp thời vệ sinh môi trường, khử trùng tiêu độc, phòng chống
+6|642.6|dịch bệnh, xử lý nguồn nước cho người dân ở khu vực bị tác động của thiên tai.
+6|666.6|- Thực hiện khắc phục, sửa chữa các công trình bị ảnh hưởng do thiên tai để có
+6|687.5|biện pháp xử lý đảm bảo an toàn phục vụ nhu cầu sinh hoạt và sản xuất của nhân dân.
+6|711.5|- Huy động nguồn lực cứu trợ, hỗ trợ khắc phục hậu quả thiên tai từ ngân
+6|732.4|sách nhà nước, cộng đồng, doanh nghiệp và các nhà hảo tâm. Quản lý và sử dụng
+6|753.4|nguồn lực hỗ trợ đảm bảo đúng mục đích, đúng đối tượng, công bằng, công khai,
+6|774.2|minh bạch và hiệu quả.
+7|53.8|IV. KINH PHÍ THỰC HIỆN.
+7|76.0|- Sử dụng kinh phí từ nguồn thu quỹ PCTT được trích lại của xã, từ nguồn
+7|96.9|dự phòng ngân sách xã và các nguồn kinh phí hợp pháp khác theo quy định.
+7|121.0|V. TỔ CHỨC THỰC HIỆN.
+7|143.5|1. Ban chỉ huy Phòng thủ dân sự xã.
+7|167.2|- Chỉ đạo điều hành toàn diện công tác PCTT&TKCN trên địa bàn xã. Phân
+7|188.1|công nhiệm vụ cụ thể cho các thành viên, chủ động chỉ đạo, kiểm tra, đôn đốc
+7|209.1|thường xuyên công tác BCHPTDS các thôn trong mùa mưa bão để phòng ngừa, ứng
+7|230.0|phó kịp thời mọi diễn biến bất thường của thiên tai.
+7|253.9|- Xây dựng phương án ứng phó sự cố cháy nổ, phương án sơ tán người và
+7|274.9|di dời gia súc, gia cầm, tài liệu, tài sản lên vị trí an toàn khi lũ lụt, ngập úng, bão
+7|295.8|lốc xảy ra. Sẵn sàng tiếp nhận lực lượng quân đội ở các đơn vị tăng cường phối
+7|316.8|hợp cho công tác PCTT &TKCN.
+7|340.6|- Tăng cường kiểm tra, giải tỏa đăng đó, giải phóng các vật cản, nạo vét và
+7|361.5|xử lý những ách tắc cục bộ xảy ra trên luồng tiêu Đầm hồn đi Sáu vó, xây dựng
+7|382.5|kế hoạch khôi phục sản xuất nông nghiệp sau ngập úng, bão lốc.
+7|406.6|2. Các đơn vị, phòng ban chuyên môn.
+7|430.4|2.1. Nhiệm vụ chung: Các đơn vị, phòng ban trên địa bàn xã theo chức
+7|451.3|năng nhiệm vụ được giao, có trách nhiệm chỉ đạo thực hiện tốt công tác
+7|472.2|PCTT&TKCN trong phạm vi, chức trách của đơn vị mình; đồng thời chuẩn bị sẵn
+7|493.2|sàng lực lượng, phương tiện, vật tư cần thiết để tham gia việc PCTT&TKCN theo
+7|514.1|điều động của Chủ tịch UBND xã - Trưởng Ban Chỉ huy Phòng thủ dân sự xã;
+7|535.1|chủ động phương án sơ tán người, tài liệu, tài sản, gia súc, gia cầm lên vị trí an
+7|555.9|toàn khi lũ lụt, ngập úng, bão lốc xảy ra.
+7|579.8|2.2. Nhiệm vụ cụ thể.
+7|603.8|2.2.2. Ban Chỉ huy Quân sự xã (Cơ quan thường trực của Ban Chỉ huy
+7|624.7|Phòng thủ dân sự xã).
+7|648.7|- Tham mưu UBND xã kiện toàn, phân công nhiệm vụ Ban Chỉ huy Phòng
+7|669.6|thủ dân sự xã.
+7|693.5|- Tham mưu giúp Ban Chỉ huy Phòng thủ dân sự xã xây dựng Kế hoạch
+7|714.5|hiệp đồng các lực lượng về hỗ trợ công tác PCTT&TKCN của xã; Chủ động hiệp
+7|735.4|đồng với các đơn vị bộ đội về tăng cường tham gia PCTT&TKCN; Chỉ đạo lực
+7|756.4|lượng tăng cường cứu hộ, cứu nạn và khắc phục khi có thiên tai xảy ra; Xây dựng
+7|777.2|phương án sẵn sàng tiếp nhận lực lượng quân đội ở các đơn vị đến tăng cường
+8|53.6|phối hợp về công tác PCTT&TKCN của xã.
+8|77.5|2.2.1. Phòng Kinh tế (Cơ quan quản lý nhà nước về công tác PCTT).
+8|101.3|- Tham mưu UBND xã thành lập đội xung kích, xây dựng các phương án
+8|122.3|trong công tác PCTT.
+8|146.2|- Thường trực tiếp nhận thông tin về PCTT, theo dõi diễn biến thời tiết, m-
+8|167.2|ưa lũ, bão lốc, ngập úng và các thiên tai khác; tham mưu, đề xuất Ban Chỉ huy
+8|188.1|Phòng thủ dân sự xã có biện pháp chỉ đạo, xử lý kịp thời.
+8|212.0|- Phối hợp với các phòng, ban, đơn vị liên quan tổ chức tập huấn cho lực
+8|233.0|lượng PCTT xã; kiểm tra, hướng dẫn, kẻ vẽ, khẩu hiệu, băng zôn tuyên truyền về
+8|253.9|PCTT; hướng dẫn nhân dân khắc phục hậu quả thiên tai.
+8|277.9|- Tham mưu UBND xã chỉ đạo, xử lý nghiêm những hành vi vi phạm Luật
+8|298.8|Thủy lợi, Luật đê điều theo đúng quy định của pháp luật; lập kế hoạch dự trù kinh
+8|319.6|phí trang bị các vật tư, hậu cần, chuẩn bị vật tư cần thiết tại kho dự trữ của xã,
+8|340.6|phục vụ công tác PCTT tại xã.
+8|364.5|- Rà soát và quản lý quỹ đất dự phòng có thể sử dụng làm nơi tránh trú, tập
+8|385.5|kết vật tư, phương tiện cứu hộ. Tham mưu UBND xã tạm giao hoặc bố trí đất để
+8|406.4|dựng công trình khẩn cấp phục vụ hộ cứu nạn.
+8|430.3|- Có phương án dự trù, bố trí nguồn kinh phí đảm bảo phục vụ công tác
+8|451.3|PCTT trên địa bàn xã.
+8|475.2|- Thực hiện công tác thu quỹ PCTT trên địa bàn xã theo quy định.
+8|499.2|2.2.3. Công an xã.
+8|523.1|- Xây dựng kế hoạch bảo vệ An ninh trật tự trong mùa mưa bão và an ninh
+8|543.9|trật tự, an toàn xã hội trong mọi tình huống trên địa bàn; phương án phòng chống
+8|564.9|cháy nổ, huy động lực lượng, phương tiện đặc chủng của ngành và hiệp đồng với
+8|585.8|Ban Chỉ huy Quân sự xã trong công tác cứu hộ, cứu nạn và khắc phục các sự cố do
+8|606.8|thiên tai gây ra (gãy đổ nhà cửa, cột điện, cây cối,…). Xây dựng phương án đảm bảo
+8|627.7|giao thông thông suốt khi có thiên tai xảy ra. Ngăn chặn kịp thời những dư luận xấu
+8|648.6|gây hoang mang, mất trật tự trị an khi thiên tai xảy ra.
+8|672.6|2.2.4. Văn phòng HĐND&UBND xã.
+8|696.5|Phối hợp với phòng Kinh tế xã đảm bảo các điều kiện hoạt động của Ban Chỉ
+8|717.5|huy Phòng thủ dân sự xã, kịp thời tham mưu ban hành các văn bản chỉ đạo của UBND
+8|738.4|xã, Ban Chỉ huy Phòng thủ dân sự xã.
+8|762.4|2.2.5. Phòng Văn hóa - Xã hội xã.
+9|53.6|- Xây dựng kế hoạch tạo việc làm và triển khai thực hiện chế độ chính sách
+9|74.4|cứu trợ cho các hộ gia đình bị thiệt hại về người và tài sản do thiên tai gây ra.
+9|95.3|Tham mưu cho UBND xã chỉ đạo, thực hiện công tác phòng chống đuối nước, tổ
+9|116.3|chức tập huấn, tuyên truyền về phòng chống đuối nước cho nhân dân.
+9|140.2|- Rà soát, kiểm tra các công trình văn hóa, di tích lịch sử văn hóa và thông
+9|161.2|tin cơ sở, hạ tầng thông tin,... trên địa bàn để có phương án xử lý trước, trong và
+9|182.1|sau mùa mưa bão.
+9|206.0|- Chỉ đạo, hướng dẫn các cơ sở y tế trên địa bàn tổ chức lực lượng, chuẩn
+9|227.0|bị phương tiện, thuốc men để phòng, chống dịch bệnh cho người trước, trong và
+9|247.9|sau thiên tai; chủ trì xây dựng và tham mưu thực hiện kế hoạch ứng phó thảm
+9|268.9|họa: sinh học, dịch bệnh; kế hoạch bảo đảm y tế ứng phó các thảm họa.
+9|292.8|- Tham mưu giúp UBND xã giải quyết, trợ giúp kịp thời cho các gia
+9|313.6|đình bị thiệt hại nặng do thiên tai gây ra, ổn định đời sống cho nhân dân
+9|334.6|theo quy định hiện hành.
+9|358.5|2.2.6. Trạm Y tế xã.
+9|382.5|Phối hợp cùng Phòng Kinh tế xây dựng kế hoạch phòng dịch và vệ sinh môi tr-
+9|403.4|ường trong khu vực thiên tai xảy ra, không để dịch bệnh xuất hiện sau thiên tai; chuẩn
+9|424.3|bị lực lượng y, bác sỹ và cơ số thuốc đầy đủ phục vụ công tác PCTT&TKCN.
+9|448.3|2.2.7. Trung tâm Dịch vụ sự nghiệp công xã.
+9|472.2|Phối hợp chặt chẽ với Phòng Kinh tế xây dựng kế hoạch tuyên truyền công tác
+9|493.2|PCTT&TKCN của xã, tuyên truyền Luật Phòng, chống thiên tai, Luật Thủy lợi, Luật đê
+9|514.1|điều, các chỉ thị, công điện, văn bản về chủ trương, chính sách pháp luật của Nhà nước về
+9|534.9|công tác PCTT&TKCN. Phối hợp với Phòng Kinh tế kẻ vẽ các khẩu hiệu tuyên truyền
+9|555.9|về PCTT&TKCN; thông tin kịp thời những diễn biến về lũ, bão, sạt lở đất và các thiên tai
+9|576.8|khác để các cơ quan liên quan và nhân dân chủ động phòng chống.
+9|600.8|2.2.8. Ban Quản lý dự án xã.
+9|624.7|- Bố trí lực lượng phối hợp với Công an, Quân sự,...chặt tỉa cành cây có
+9|645.6|khả năng gẫy, đổ, thực hiện nạo vét toàn bộ hệ thống cống, rãnh thoát nước trên
+9|666.6|các tuyến đường giao thông chính. Bố trí lực lượng trực khi có mưa to xảy ra để
+9|687.5|kịp thời khơi thông các cửa thu nước đảm bảo việc tiêu thoát nước. Đặc biệt là
+9|708.5|những tuyến đường thường xuyên ngập úng để đảm bảo giao thông.
+9|732.4|- Phối hợp đề xuất đầu tư, sửa chữa, nâng cấp các công trình hạ tầng phòng, chống
+9|753.4|thiên tai. Tham mưu phương án sử dụng quỹ đất để bố trí khu sơ tán dân khi thiên tai xảy
+9|774.2|ra. Cập nhật dữ liệu vị trí các công trình phòng chống thiên tai (Bờ bao đầm Sáu Vó, kè,
+10|53.6|mương thoát nước, trạm bơm, hồ chứa...) trên địa bàn để quản lý, bảo vệ.
+10|77.5|2.2.9. Các HTXNN, Tổ hợp tác dịch vụ thuỷ lợi xã.
+10|101.3|- Xây dựng phương án phòng, chống úng, ngập, hạn hán; thường xuyên kiểm tra
+10|122.3|các luồng tiêu úng được giao quản lý, khơi thông các dòng chảy, tháo dỡ triệt để các vật
+10|143.2|cản, đảm bảo tiêu thoát nước nhanh nhất, hạn chế úng ngập xảy ra trên địa bàn.
+10|167.2|2.2.10. Bưu điện văn hóa xã.
+10|191.1|- Xây dựng kế hoạch PCTT&TKCN, đảm bảo thông tin liên lạc thông suốt
+10|212.0|phục vụ tốt công tác PCTT&TKCN trong mọi tình huống.
+10|236.0|- Bưu điện xã thành lập và điều hành lực lượng đội giao thông hoả tốc đảm
+10|256.9|bảo hoàn thành tốt nhiệm vụ.
+10|280.9|2.2.11. Các Công ty, HTX dịch vụ điện.
+10|304.8|- Chủ động kiểm tra, phát quang cây cối, vật cảm đảm bảo an toàn hành
+10|325.6|lang lưới điện, nhất là trong mùa mưa bão. Xây dựng kế hoạch đảm bảo cung cấp
+10|346.6|đủ điện năng phục vụ chống lụt bão, tiêu úng, sản xuất của các doanh nghiệp và
+10|367.5|sinh hoạt của nhân dân. Đảm bảo an toàn cho hệ thống đường dây và các trạm
+10|388.5|biến áp trong mùa mưa bão.
+10|412.4|2.2.12. Đề nghị Uỷ ban MTTQ và các Tổ chức chính trị - Xã hội xã.
+10|436.3|- Căn cứ chức năng, nhiệm vụ thực hiện tốt công tác tuyên truyền, vận động hội
+10|457.3|viên, đoàn viên nhận thức sâu sắc về sự nguy hiểm của thiên tai. Khi có mưa bão xảy ra,
+10|478.2|huy động lực lượng là cán bộ, hội viên, phương tiện phối hợp cùng các lực lượng
+10|499.2|PCTT&TKCN khắc phục hậu quả thiên tai theo chức năng nhiệm vụ.
+10|523.1|- Tổ chức kêu gọi sự đóng góp của các tổ chức, cá nhân cứu trợ cho nhân
+10|543.9|dân vùng bị thiệt hại do thiên tai gây ra.
+10|567.9|2.2.13. Các Trưởng thôn dân cư, tổ chức khác và nhân dân.
+10|591.8|- Thường xuyên theo dõi các thông tin trên các phương tiện thông tin về
+10|612.8|tình hình thiên tai, chủ động phòng chống; chuẩn bị sẵn sàng phương tiện, vật tư,
+10|633.7|lực lượng để tham gia vào công tác phòng, chống và khắc phục hậu quả thiên tai
+10|654.6|khi được sự huy động của UBND xã, Ban Chỉ huy Phòng thủ dân sự xã.
+10|678.6|- Phối hợp với các phòng, ban chuyên môn tuyên truyền, vận động, hướng dẫn
+10|699.5|nhân dân trên địa bàn các biện pháp gia cố nhà cửa an toàn; tự kiểm tra, xử lý hệ thống
+10|720.5|điện sinh hoạt trong nhà, chặt tỉa cây cối trong khuôn viên cơ quan, gia đình đề phòng
+10|741.4|sự cố, tai nạn điện. Huy động lực lượng, phương tiện ứng cứu tại chỗ khi có sự cố xảy
+10|762.4|ra tại thôn. Thống kê các vị trí cây có nguy cơ gãy, đổ báo về UBND xã để có kế
+11|53.6|hoạch chặt tỉa theo quy định. Xác định các điểm cần khơi thông, các vật cản trên các
+11|74.4|trục tiêu báo cáo UBND xã để có kế hoạch khơi thông đảm bảo tiêu thoát nước nhanh,
+11|95.3|tránh ngập úng khi mưa, bão. Thống kê thiệt hại trên địa bàn quản lý khi xảy thiên tai.
+11|119.6|3. Thời gian thực hiện.
+11|143.2|- Thời gian tổ chức thực hiện Kế hoạch PCTT kể từ ngày ký đến khi có kế
+11|164.2|hoạch mới thay thế.
+11|188.1|- Các cơ quan, đơn vị báo cáo kịp thời các diễn biến liên quan đến công tác
+11|209.0|PCTT về Ban Chỉ huy Phòng thủ dân sự xã (qua Phòng Kinh tế - Cơ quan quản lý
+11|230.0|nhà nước về phòng chống thiên tai) để tổng hợp báo cáo các cấp theo quy định.
+11|253.9|Trên đây là Kế hoạch PCTT&TKCN năm 2026 trên địa bàn xã Yên Lạc,
+11|274.9|yêu cầu các Phòng, ban, đơn vị, thôn dân cư trên địa bàn xã tổ chức triển khai
+11|295.8|thực hiện tốt nội dung kế hoạch này./.
+11|338.8|Nơi nhận: TM. UỶ BAN NHÂN DÂN
+11|352.2|- UBND tỉnh (b/c); CHỦ TỊCH
+11|364.8|- BCH PCTT&TKCN tỉnh (b/c);
+11|377.4|- Sở NN&MT tỉnh (b/c);
+11|390.2|- TT: ĐU, HĐND xã (b/c);
+11|402.8|- BTV Đảng ủy xã (b/c);
+11|415.5|- CT, Các PCT UBND xã;
+11|428.1|- Thành viên BCH PTDS xã;
+11|440.7|- CVP HĐND&UBND xã;
+11|453.4|- Các cơ quan, đơn vị trên địa bàn; Nguyễn Mạnh Tuấn
+11|466.0|- Lưu: VT.

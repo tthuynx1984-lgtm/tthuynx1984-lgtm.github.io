@@ -1,0 +1,306 @@
+1|86.2|ỦY BAN NHÂN DÂN CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|101.0|XÃ TAM DƯƠNG Độc lập - Tự do - Hạnh phúc
+1|130.9|Số: /KH-UBND Tam Dương, ngày tháng 9 năm 2026
+1|166.7|KẾ HOẠCH
+1|182.8|Đấu giá quyền sử dụng đất giai đoạn 2026-2030
+1|199.0|trên địa bàn Tam Dương, tỉnh Phú Thọ
+1|239.3|Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15 ngày
+1|255.4|16/6/2025;
+1|275.6|Căn cứ Luật Đất đai ngày 18 tháng 1 năm 2024; Luật sửa đổi, bổ sung
+1|291.7|một số điều của Luật Đất đai, Luật Nhà ở, Luật Kinh doanh bất động sản và
+1|307.8|Luật các tổ chức tín dụng ngày 29/6/2024;
+1|327.8|Căn cứ Luật đấu giá tài sản năm 2016 số 01/2016/QH14 ngày 17/11/2016;
+1|344.0|Luật số 37/2024/QH15 ngày 27/6/2024 sửa đổi, bổ sung mốt số điều của Luật
+1|360.1|Đấu giá tài sản;
+1|380.1|Căn cứ Nghị định số 101/2024/NĐ-CP ngày 29/7/2024 của Chính phủ
+1|396.3|Quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử
+1|412.4|dụng đất, quyền sở hữu tài sản gắn liền với đất và Hệ thống thông tin đất
+1|428.5|đai;Nghị định số 102/2024/NĐ-CP ngày 30/7/2024 của Chính phủ quy định chi
+1|444.6|tiết thi hành một số điều của Luật đất đai;Nghị định số 103/2024/NĐ-CP ngày
+1|460.7|30/7/2024 của Chính phủ quy định về tiền sử dụng đất, tiền thu đất;
+1|482.7|Căn cứ Nghị định 151/2025/NĐ-CP ngày 12/6/2025 của Chính phủ quy
+1|498.9|định về phân định thẩm quyền của chính quyền địa phương 02 cấp, phân quyền,
+1|515.0|phân cấp trong lĩnh vực đất đai.
+1|535.1|Căn cứ Nghị định 226/2025/NĐ-CP ngày 15/8/2025 của Chính phủ sửa đổi,
+1|551.1|bổ sung một số điều của các Nghị định quy định chi tiết thi hành Luật đất đai;
+1|571.2|Căn cứ Nghị quyết 254/2025/QH15 ngày 11/12/2025 của Quốc Hội quy
+1|587.4|định một số cơ chế tháo gỡ khó khăn, vướng mắc trong tổ chức thi hành Luật đất
+1|603.5|đai;
+1|623.5|Căn cứ Nghị quyết số 66.11/2026/NQ-CP ngày 06/01/2026 của Chính
+1|639.7|Phủ quy định xử lý khó khăn, vướng mắc về đấu giá quyền sử dụng đất trong
+1|655.8|trường hợp giao đất ở theo quy định Luật đất đai;
+1|675.9|Căn cứ Thông tư số 20/2024/TT-BTP ngày 31/12/2024 của Bộ Tư pháp
+1|692.1|Quy định cơ chế, chính sách về giá dịch vụ đấu giá tài sản mà pháp luật quy
+1|708.1|định phải bản thông qua đấu giá; chi phí đăng thông báo lựa chọn tổ chức hành
+1|724.2|nghề đấu giá tài sản, chi phí thông báo công khai việc đấu giá trên Cổng Đấu giá
+1|740.3|tài sản quốc gia, chi phí sử dụng Cổng Đấu giá tài sản quốc gia để đấu giá bằng
+1|756.4|hình thức trực tuyến;
+1|776.4|Căn cứ Thông tư số 03/2025/TT-BTC ngày 22/01/2025 của Bộ Tài chính
+1|792.6|Hướng dẫn về chế độ tài chính trong hoạt động đấu giá tài sản quy định việc thu,
+1|808.7|chi, quản lý và sử dụng tiền bán hồ sơ mời tham gia đấu giá, tiền đặt trước của
+2|69.9|người tham gia đấu giá không được nhận lại theo quy định của pháp luật về đấu
+2|86.0|giá tài sản;
+2|106.1|Căn cứ Quyết định số 1311/QĐ-UBND ngày 22/4/2025 của Bộ Tư pháp
+2|122.2|Ban hành khung giá dịch vụ đấu giá tài sản mà pháp luật quy định phải bán
+2|138.3|thông qua đấu giá;
+2|158.3|Căn cứ Quyết định số 25/2018/QĐ-UBND ngày 31/10/2018 của UBND tỉnh
+2|174.5|Vĩnh Phúc ban hành đơn giá đo đạc, lập bản đồ địa chính; đăng ký đất đai, tài sản
+2|190.6|gắn liền với đất; lập hồ sơ địa chính, cấp giấy chứng nhận quyền sử dụng đất, quét hồ
+2|206.7|sơ đăng ký đất đai trên địa bàn tỉnh Vĩnh Phúc; Sửa đổi, bổ sung tại Quyết định số
+2|222.8|08/2024/QĐ-UBND ngày 16/02/2024 của UBND tỉnh Vĩnh Phúc cũ;
+2|242.9|Căn Nghị quyết số 85/2025/NQ-HĐND ngày 30 tháng 12 năm 2025 của
+2|259.0|Hội đồng nhân dân tỉnh Phú Thọ quyết định bảng giá đất lần đầu áp dụng từ
+2|275.1|01/01/2026 trên địa bàn tỉnh Phú Thọ;
+2|295.2|Căn cứ văn bản số 5123/UBND-NN1 ngày 01/4/2026 của UBND tỉnh
+2|311.4|Phú Thọ về việc xác định giá khởi điểm để đấu giá quyền sử dụng đất đối với
+2|327.4|khu đất đã được đầu tư xây dựng hạ tầng theo quy hoạch chi tiết;
+2|347.5|Căn cứ Quyết định số 25/QĐ-UBND ngày 25/8/2025 của UBND xã Tam
+2|363.7|Dương về việc giao tổ chức thực hiện đấu giá quyền sử dụng đất;
+2|383.7|Căn cứ kế hoạch số 118/KH-UBND ngày 14/4/2026 của UBND xã Tam
+2|399.8|Dương V/v đấu giá quyền sử dụng đất năm 2026 trên địa bàn xã Tam Dương.
+2|419.8|Để thực hiện tổ chức đấu giá QSDĐ và giao đất có thu tiền sử dụng đất,
+2|436.0|tạo nguồn thu cho ngân sách cấp tỉnh, cấp xã phục vụ các nhiệm vụ phát triển
+2|452.1|Kinh tế - Xã hội của địa phương, UBND xã Tam Dương xây dựng Kế hoạch
+2|468.2|đấu giá quyền sử dụng đất trên địa bàn xã giai đoạn 2026-2030 với các nội
+2|484.3|dung như sau:
+2|504.7|I. MỤC ĐÍCH, YÊU CẦU:
+2|524.7|1. Mục đích:
+2|544.7|Đấu giá quyền sử dụng đất giúp địa phương huy động tối đa nguồn thu
+2|560.7|cho ngân sách, tạo vốn đầu tư xây dựng cơ sở hạ tầng, phát triển kinh tế - xã
+2|576.8|hội; Khai thác có hiệu quả quỹ đất, góp phần giải quyết nhu cầu về đất ở, nhà ở,
+2|592.9|của nhân dân, doanh nghiệp; Xây dựng hệ thống hạ tầng kỹ thuật các khu đất
+2|609.0|đấu giá góp phần hoàn chỉnh các khu đô thị, khu đất ở tại khu vực nông thôn
+2|625.2|theo hướng văn minh, hiện đại.
+2|645.5|2. Yêu cầu:
+2|665.3|- Việc đấu giá QSDĐ phải được thực hiện theo nguyên tắc công khai,
+2|681.5|minh bạch, khách quan, đúng quy định của pháp luật.
+2|701.5|- Tổ chức được giao thực hiện đấu giá quyền sử dụng đất trong quá trình
+2|717.6|tham mưu xây dựng phương án đấu giá phải đảm bảo quỹ đất đủ điều kiện để tổ
+2|733.8|chức đấu giá theo quy định của Luật Đất đai; thể hiện đầy đủ thông tin về các
+2|749.9|chỉ tiêu quy hoạch sử dụng đất, quy hoạch xây dựng để đơn vị trúng đấu giá
+2|766.0|triển khai thực hiện dự án theo quy định; lựa chọn hình thức đấu giá, bước giá
+3|69.9|phù hợp với từng cuộc đấu giá.
+3|89.9|- Chấp hành nghiêm, tuân thủ Luật Đấu giá tài sản và các văn bản pháp
+3|106.1|luật có liên quan trong xác định giá khởi điểm tài sản đấu giá, lựa chọn tổ chức
+3|122.2|đấu giá tài sản, giám sát quá trình tổ chức đấu giá, tham dự cuộc đấu giá, giao
+3|138.3|tài sản cho người trúng đấu giá hoặc đề nghị cơ quan có thẩm quyền hủy kết
+3|154.4|quả trúng đấu giá theo quy định.
+3|174.5|- Xác định rõ vai trò, trách nhiệm của mỗi cơ quan, đơn vị, tổ chức trong
+3|190.6|việc thực hiện nhiệm vụ đấu giá QSDĐ; các cơ quan, đơn vị chủ động phối hợp
+3|206.7|chặt chẽ trong thực hiện công tác đấu giá QSDĐ. Tăng cường công tác quản lý
+3|222.8|nhà nước về đất đai, xây dựng, nâng cao hiệu quả công tác đấu giá quyền sử
+3|239.0|dụng đất trên địa bàn. Quản lý chặt chẽ phạm vi ranh giới các khu đất đấu giá,
+3|255.1|các thửa đất đấu giá; Quản lý đất đai, cấp GCN QSDĐ cho người trúng đấu giá
+3|271.2|và quản lý nghiêm trật tự xây dựng, không để chồng lấn, lấn chiếm, tranh chấp
+3|287.2|ở các khu đất đấu giá.
+3|307.5|II. KẾ HOẠCH THỰC HIỆN:
+3|327.7|1. Kế hoạch đấu giá theo các năm
+3|347.5|Tổng kinh phí đấu giá QSDĐ thu ngân sách dự kiến giai đoạn 2026-2030
+3|363.7|trên địa bàn xã là 699.757.900.000 đồng. Trong đó, Ngân sách xã hưởng theo
+3|379.8|cơ chế (80%) tương ứng là: 559.806.320.000 đồng. Cụ thể các năm như sau:
+3|400.0|1.1. Năm 2026:
+3|418.8|- Tổng số ô đất dự kiến đấu giá QSDĐ: 77 ô đất/ 8.291,6 m2.
+3|440.0|- Địa điểm các vị trí ô đất dự kiến đấu giá: Tại 05 vị trí như sau:
+3|460.1|+ Khu đất đấu giá QSDĐ, giãn dân, tái định cư tại khu Đình Nội, TDP Liên
+3|476.3|Bình và đồng Xay, TDP Đồi, thị trấn Hợp Hòa, huyện Tam Dương, tỉnh Vĩnh Phúc
+3|491.3|cũ (nay là xã Tam Dương, tỉnh Phú Thọ): Dự kiến 09 ô đất/ 1.144.1 m2.
+3|512.4|+ Khu đấu giá QSDĐ và giao đất thôn Bồ Yên, xã Hướng Đạo (cũ): Dự
+3|527.5|kiến 11 ô đất/ 1.147,3 m2.
+3|548.6|+ Khu đấu giá quyền sử dụng đất và giao đất ở tại Khu đồng Tướng, xã
+3|563.6|Hướng Đạo, huyện Tam Dương: Dự kiến 03 ô đất/ 303,0 m2.
+3|584.7|+ Khu TĐC Đồng Tâm, Đồng Ăng, TT Kim Long (cũ), dự kiến xin điều
+3|600.9|chỉnh chuyển từ đất tái định cư sang đấu giá QSD đất: Dự kiến 54 ô đất/
+3|615.9|5.697,2 m2.
+3|637.3|1.2. Năm 2027:
+3|656.2|- Tổng số ô đất dự kiến đấu giá QSDĐ: 61 ô đất/ 5.186,2 m2.
+3|677.3|- Địa điểm các vị trí ô đất dự kiến đấu giá: Tại 05 vị trí như sau:
+3|697.5|+ Khu đất dịch vụ, đấu giá QSDĐ đồng Cổng Cái, thị trấn Hợp Hòa, TT Hợp
+3|713.5|Hòa, huyện Tam Dương, tỉnh Vĩnh Phúc cũ (nay là xã Tam Dương, tỉnh Phú Thọ):
+3|728.5|Dự kiến 07 ô đất/ 700 m2.
+3|749.8|+ Khu đất dịch vụ, đấu giá QSDĐ đồng Quao, thị trấn Hợp Hòa, huyện
+3|765.8|Tam Dương, tỉnh Vĩnh Phúc cũ (nay là xã Tam Dương, tỉnh Phú Thọ): Dự kiến
+4|68.8|01 ô đất/ 157,0 m2.
+4|89.9|+ Khu đất đấu giá QSDĐ, giãn dân, tái định cư tại khu Đồng Xay, Tổ dân
+4|106.1|phố Đồi, thị trấn Hợp Hòa, huyện Tam Dương, tỉnh Vĩnh Phúc cũ (nay là xã
+4|121.1|Tam Dương, tỉnh Phú Thọ): Dự kiến 04 ô đất/ 625,9 m2.
+4|142.3|+ Khu đất đấu giá QSDĐ tại thị trấn Hợp Hòa và một phần xã Hướng
+4|158.5|Đạo, huyện Tam Dương (nay là xã Tam Dương, tỉnh Phú Thọ): Dự kiến 33 ô
+4|173.4|đất/ 2.203,3 m2.
+4|194.6|+ Khu đất đấu giá QSDĐ, đất dịch vụ và giao đất ở khu đồng Cầu Đỏ,
+4|210.8|thôn Hủng 2, xã Đạo Tú, huyện Tam Dương, tỉnh Vĩnh Phúc cũ (nay là xã Tam
+4|225.8|Dương, tỉnh Phú Thọ). Dự kiến 15 ô đất/ 1.500,0 m2.
+4|247.1|1.3. Năm 2028:
+4|265.8|- Tổng số ô đất dự kiến đấu giá QSDĐ: 80 ô đất/ 8.316,0 m2.
+4|287.1|- Địa điểm các vị trí ô đất dự kiến đấu giá: Tại 02 vị trí như sau:
+4|307.2|+ Khu đất đấu giá QSDĐ, đất dịch vụ và giao đất ở khu đồng Cầu Đỏ,
+4|323.4|thôn Hủng 2, xã Đạo Tú, huyện Tam Dương, tỉnh Vĩnh Phúc cũ (nay là xã Tam
+4|338.4|Dương, tỉnh Phú Thọ). Dự kiến 11 ô đất/ 1.224,0 m2.
+4|359.5|+ Khu đất đấu giá QSDĐ và giao đất ở tại thôn Bồ Yên xã Hướng Đạo,
+4|375.7|huyện Tam Dương, tỉnh Vĩnh Phúc cũ (nay là xã Tam Dương, tỉnh Phú Thọ).
+4|390.7|Dự kiến 69 ô đất/ 7.092,0 m2.
+4|412.0|1.4. Năm 2029:
+4|430.8|- Tổng số ô đất dự kiến đấu giá QSDĐ: 95 ô đất/ 10.581,5 m2.
+4|452.0|- Địa điểm các vị trí ô đất dự kiến đấu giá: Tại các vị trí như sau:
+4|472.1|+ Khu đất đấu giá QSDĐ tại thị trấn Hợp Hòa và một phần xã Hướng
+4|488.3|Đạo, huyện Tam Dương (nay là xã Tam Dương, tỉnh Phú Thọ). Dự kiến 45 ô
+4|503.3|đất/ 5.581,5 m2.
+4|524.4|+ Đấu giá QSDĐ quỹ đất dôi dư tại các khu TĐC của đường Cao tốc và
+4|540.6|đường dây 500KV: dự kiến 50 ô, diện tích 5.000 m2.
+4|560.9|1.5. Năm 2030:
+4|579.6|- Tổng số ô đất dự kiến đấu giá QSDĐ: 60 ô đất/ 6.375,4 m2.
+4|600.8|- Địa điểm các vị trí ô đất dự kiến đấu giá: Tại 01 vị trí như sau:
+4|620.9|+ Khu đất đấu giá QSDĐ và giao đất ở tại thôn Bồ Yên xã Hướng Đạo,
+4|637.1|huyện Tam Dương, tỉnh Vĩnh Phúc cũ (nay là xã Tam Dương, tỉnh Phú Thọ).
+4|652.1|Dự kiến 60 ô đất/ 6.375,4 m2.
+4|673.2|(Chi tiết thể hiện tại các biểu 01,02,03,04,05,06 kèm theo)
+4|693.6|2. Các nội dung thực hiện
+4|713.4|Để bảo đảm công tác đấu giá quyền sử dụng đất trên địa bàn xã Tam
+4|729.6|Dương giai đoạn 2026 - 2030 được triển khai đồng bộ, đúng quy định, UBND
+4|745.7|xã giao cho các cơ quan chuyên môn tập trung thực hiện các nội dung sau:
+4|766.0|2.1. Rà soát, phân loại quỹ đất dự kiến đấu giá
+5|69.9|- Tổ chức rà soát toàn bộ các khu đất, thửa đất dự kiến đấu giá; xác định
+5|86.0|rõ hiện trạng sử dụng đất, hồ sơ pháp lý, quy hoạch, tình trạng giải phóng mặt
+5|102.2|bằng, hạ tầng kỹ thuật và các điều kiện cần thiết để tổ chức đấu giá.
+5|122.2|- Trên cơ sở rà soát, phân loại thành:
+5|142.3|+ Khu đất đã có mặt bằng sạch, đủ điều kiện tổ chức đấu giá;
+5|162.4|+ Khu đất đã có mặt bằng sạch nhưng còn phải hoàn thiện thủ tục về quy
+5|178.5|hoạch, đất đai hoặc các điều kiện pháp lý khác;
+5|198.5|+ Khu đất chưa hoàn thành giải phóng mặt bằng hoặc chưa hoàn thiện hạ
+5|214.7|tầng kỹ thuật;
+5|234.8|+ Khu đất có khó khăn, vướng mắc cần báo cáo cấp có thẩm quyền xem
+5|251.0|xét, giải quyết.
+5|271.3|2.2. Hoàn thiện quy hoạch, đất đai và đầu tư hạ tầng
+5|291.1|Đối với các khu đất chưa đủ điều kiện tổ chức đấu giá, tập trung thực hiện
+5|307.3|các thủ tục về điều chỉnh quy hoạch, hoàn thiện hồ sơ đất đai, thu hồi đất, bồi
+5|323.4|thường, hỗ trợ, giải phóng mặt bằng, đầu tư xây dựng hạ tầng kỹ thuật và các thủ
+5|339.4|tục có liên quan.
+5|359.5|Ưu tiên hoàn thiện trước đối với các khu đất có khả năng đưa ra đấu giá
+5|375.7|trong năm kế hoạch; đối với những nội dung vượt thẩm quyền, kịp thời tổng
+5|391.8|hợp, báo cáo, đề xuất cơ quan có thẩm quyền xem xét, giải quyết.
+5|412.0|2.3. Hoàn thiện hồ sơ và tổ chức đấu giá quyền sử dụng đất
+5|431.8|Đối với các khu đất đủ điều kiện, thực hiện lập, thẩm định và phê duyệt
+5|448.0|phương án đấu giá; xác định, phê duyệt giá khởi điểm; lập dự toán chi phí; lựa
+5|464.1|chọn tổ chức hành nghề đấu giá tài sản; tổ chức công khai thông tin và thực hiện
+5|480.2|đấu giá theo đúng quy định của pháp luật.
+5|500.3|Việc tổ chức đấu giá phải bảo đảm công khai, minh bạch, khách quan,
+5|516.5|đúng trình tự, thủ tục và tiến độ đề ra.
+5|536.7|2.4. Hoàn thiện thủ tục sau đấu giá
+5|556.7|Sau khi có kết quả đấu giá, thực hiện công nhận kết quả trúng đấu giá; xác
+5|572.7|định và thông báo nghĩa vụ tài chính; đôn đốc người trúng đấu giá hoàn thành
+5|588.8|nghĩa vụ tài chính; ban hành quyết định giao đất, hoàn thiện thủ tục cấp Giấy
+5|604.9|chứng nhận quyền sử dụng đất, bàn giao đất tại thực địa và cập nhật, chỉnh lý hồ
+5|621.0|sơ địa chính theo quy định.
+5|641.4|2.5. Theo dõi, kiểm tra và điều chỉnh kế hoạch
+5|661.2|Thường xuyên theo dõi tiến độ thực hiện từng khu đất; kịp thời tháo gỡ
+5|677.4|khó khăn, vướng mắc phát sinh.
+5|697.5|Hằng năm, căn cứ kết quả thực hiện, tình hình giải phóng mặt bằng, khả
+5|713.5|năng hoàn thiện hạ tầng và điều kiện thực tế, UBND xã xem xét điều chỉnh, bổ
+5|729.6|sung danh mục, tiến độ đấu giá quyền sử dụng đất cho phù hợp.
+5|750.0|III. TỔ CHỨC THỰC HIỆN:
+5|770.0|1. Ban Quản lý dự án xã
+6|69.9|Là đơn vị chủ trì tổ chức triển khai các dự án đầu tư xây dựng hạ tầng,
+6|86.0|giải phóng mặt bằng phục vụ đấu giá quyền sử dụng đất theo nhiệm vụ được
+6|102.2|UBND xã giao.
+6|122.2|Chủ trì, phối hợp với Phòng Nông nghiệp và Môi trường, Phòng Kinh tế
+6|138.3|và các cơ quan, đơn vị liên quan rà soát hiện trạng các khu đất dự kiến đấu giá;
+6|154.4|xác định cụ thể mức độ hoàn thiện mặt bằng, hạ tầng kỹ thuật và các công việc
+6|170.6|cần tiếp tục triển khai.
+6|190.6|Đối với các khu đất chưa có mặt bằng sạch, chủ trì tổ chức thực hiện các
+6|206.7|thủ tục, nhiệm vụ liên quan đến bồi thường, hỗ trợ, giải phóng mặt bằng theo
+6|222.8|quy định và theo phân công của UBND xã.
+6|242.9|Tổ chức triển khai các dự án đầu tư xây dựng hạ tầng kỹ thuật khu đất đấu
+6|259.0|giá; bảo đảm tiến độ, chất lượng, đồng bộ với quy hoạch được duyệt.
+6|279.1|Phối hợp với Phòng Nông nghiệp và Môi trường hoàn thiện hồ sơ, tài liệu
+6|295.3|phục vụ xây dựng phương án đấu giá quyền sử dụng đất.
+6|315.3|Thực hiện các nội dung liên quan đến lựa chọn tổ chức hành nghề đấu giá tài
+6|331.4|sản và tổ chức phiên đấu giá theo phương án được cấp có thẩm quyền phê duyệt.
+6|351.4|Thường xuyên tổng hợp tiến độ thực hiện đối với từng khu đất; kịp thời
+6|367.6|báo cáo UBND xã những khó khăn, vướng mắc, nội dung vượt thẩm quyền và
+6|383.7|đề xuất phương án xử lý.
+6|404.0|2. Phòng Nông nghiệp và Môi trường xã
+6|423.9|Là cơ quan chuyên môn chủ trì tham mưu UBND xã thực hiện các nội
+6|440.0|dung quản lý nhà nước về đất đai liên quan đến việc đấu giá quyền sử dụng đất.
+6|460.1|Chủ trì rà soát nguồn gốc, hiện trạng, hồ sơ pháp lý, mục đích sử dụng
+6|476.3|đất, điều kiện đưa đất ra đấu giá đối với từng khu đất, thửa đất dự kiến đấu giá.
+6|496.3|Rà soát sự phù hợp của khu đất với quy hoạch, kế hoạch sử dụng đất và
+6|512.5|các hồ sơ quản lý đất đai có liên quan; tham mưu xử lý hoặc đề xuất xử lý đối
+6|528.6|với trường hợp hồ sơ đất đai chưa đầy đủ, chưa thống nhất hoặc còn khó khăn,
+6|544.7|vướng mắc.
+6|564.7|Phối hợp với Ban Quản lý dự án xã trong công tác thu hồi đất, bồi thường, hỗ
+6|580.8|trợ, giải phóng mặt bằng; xác định ranh giới, mốc giới, diện tích khu đất đấu giá.
+6|600.9|Chủ trì tham mưu UBND xã lập, hoàn thiện và trình phê duyệt phương án
+6|617.0|đấu giá quyền sử dụng đất theo quy định.
+6|637.1|Chủ trì tham mưu thực hiện các thủ tục xác định, phê duyệt giá khởi điểm
+6|653.3|theo thẩm quyền và quy định của pháp luật.
+6|673.3|Tham mưu UBND xã ban hành quyết định công nhận kết quả trúng đấu
+6|689.4|giá; tham mưu xử lý hoặc hủy kết quả trúng đấu giá đối với trường hợp người
+6|705.6|trúng đấu giá vi phạm nghĩa vụ theo quy định.
+6|725.7|Hoàn thiện hồ sơ xác định nghĩa vụ tài chính chuyển cơ quan thuế; theo
+6|741.7|dõi, phối hợp xử lý các vấn đề phát sinh trong quá trình thực hiện nghĩa vụ tài
+6|757.8|chính của người trúng đấu giá.
+7|69.9|Tham mưu Chủ tịch UBND xã ban hành quyết định giao đất cho người
+7|86.0|trúng đấu giá theo thẩm quyền.
+7|106.1|Phối hợp với Chi nhánh Văn phòng Đăng ký đất đai Tam Dương hoàn
+7|122.2|thiện thủ tục đăng ký đất đai, cấp Giấy chứng nhận quyền sử dụng đất và bàn
+7|138.3|giao đất tại thực địa cho người trúng đấu giá.
+7|158.3|Chủ trì theo dõi tình hình quản lý, sử dụng đất sau đấu giá; tham mưu xử
+7|174.5|lý các trường hợp sử dụng đất không đúng mục đích, lấn chiếm, tranh chấp hoặc
+7|190.6|vi phạm pháp luật về đất đai.
+7|210.7|Tổng hợp tiến độ, kết quả thực hiện Kế hoạch; định kỳ hoặc đột xuất báo
+7|226.9|cáo UBND xã theo yêu cầu.
+7|247.1|3. Phòng Kinh tế xã
+7|267.0|Chủ trì tham mưu UBND xã các nội dung thuộc lĩnh vực quy hoạch xây
+7|283.2|dựng, đầu tư xây dựng, hạ tầng kỹ thuật và các nội dung kinh tế - kỹ thuật liên
+7|299.2|quan đến các khu đất đấu giá.
+7|319.3|Rà soát quy hoạch xây dựng tại các khu đất dự kiến đấu giá; tham mưu
+7|335.5|điều chỉnh cục bộ hoặc tổ chức lập, điều chỉnh quy hoạch chi tiết tỷ lệ 1/500 đối
+7|351.6|với những khu vực cần điều chỉnh theo quy định.
+7|371.6|Phối hợp với Phòng Nông nghiệp và Môi trường xác định sự phù hợp
+7|387.7|giữa quy hoạch xây dựng và mục đích sử dụng đất đối với từng khu đất đấu giá.
+7|407.8|Phối hợp với Ban Quản lý dự án xã rà soát nhu cầu đầu tư, quy mô, tiêu
+7|423.9|chuẩn hạ tầng kỹ thuật, bảo đảm các khu đất đủ điều kiện đưa ra đấu giá.
+7|444.0|Tham mưu UBND xã bố trí, cân đối và đề xuất nguồn kinh phí để thực
+7|460.2|hiện công tác giải phóng mặt bằng, đầu tư hạ tầng và các nhiệm vụ phục vụ tổ
+7|476.3|chức đấu giá theo quy định.
+7|496.3|Phối hợp thẩm định dự toán các nội dung thuộc lĩnh vực chuyên môn
+7|512.5|được giao.
+7|532.5|Theo dõi việc thực hiện quy hoạch, trật tự xây dựng tại các khu đất sau
+7|548.6|đấu giá; phối hợp xử lý các trường hợp xây dựng không đúng quy hoạch, giấy
+7|564.7|phép hoặc các quy định có liên quan.
+7|585.0|4. Đề nghị Thuế cơ sở 10:
+7|604.9|- Thông báo nộp tiền sử dụng đất và các lệ phí liên quan bằng văn bản
+7|621.0|cho người trúng đấu giá sau khi có Quyết định phê duyệt kết quả trúng đấu giá.
+7|641.1|- Thông báo xác nhận việc hoàn thành nghĩa vụ tài chính về thu tiền sử
+7|657.3|dụng thửa đất trúng đấu giá.
+7|677.3|- Theo dõi, đôn đốc, tổng hợp, báo cáo việc thực hiện nghĩa vụ tài chính
+7|693.5|của người trúng đấu giá về UBND xã và thực hiện các công việc khác theo quy
+7|709.6|định của pháp luật.
+7|729.9|5. Chi nhánh Văn phòng Đăng ký đất đai Tam Dương:
+7|749.8|Thực hiện cập nhật, chỉnh lý hồ sơ địa chính, quản lý hồ sơ và các nhiệm
+7|765.8|vụ khác có liên quan.
+8|70.1|6. Công an xã:
+8|89.9|- Phối hợp với Phòng Kinh tế xã và các đơn vị liên quan đảm bảo an ninh
+8|106.1|trật tự, an toàn trong quá trình tổ chức thực hiện việc đấu giá QSDĐ;
+8|126.2|- Nắm bắt tình hình, xử lý nghiêm các trường hợp gây rối trong quá trình
+8|142.4|tổ chức thực hiện việc đấu giá QSDĐ.
+8|162.7|7. Trung tâm dịch vụ sự nghiệp công:
+8|182.5|- Thực hiện đăng tải công khai thông tin về quy hoạch, hạ tầng kỹ thuật
+8|198.7|khu đất đấu giá, thông tin lựa chọn đơn vị thực hiện phiên đấu giá, thông tin
+8|214.7|mời tham gia đấu giá trên cổng thông tin điện tử của xã.
+8|235.0|8. Trưởng thôn :
+8|254.9|- Tuyên truyền đến người dân qua loa truyền thanh của thôn, các hội nghị
+8|271.0|thôn về công tác đấu giá QSD đất, giải phóng mặt bằng, thu hồi đất.
+8|291.1|- Phối hợp với UBND xã quản lý chặt chẽ trật tự xây dựng, đất đai đảm
+8|307.3|bảo các thửa đất sử dụng đúng mốc giới quy định, xây dựng đúng giấy phép
+8|323.4|được cấp; kịp thời xử lý nghiêm các trường hợp lấn, chiếm, xây dựng không
+8|339.4|đúng mốc giới quy định.
+8|359.5|Trên đây là Kế hoạch đấu giá quyền sử dụng đất trên địa bàn xã Tam
+8|375.7|Dương giai đoạn 2026-2030 2026. Đề nghị các cơ quan, đơn vị, cá nhân có liên
+8|391.8|quan căn cứ kế hoạch triển khai thực hiện./.
+8|424.9|Nơi nhận: TM. ỦY BAN NHÂN DÂN
+8|438.6|- TT Đảng uỷ xã (b/c); KT. CHỦ TỊCH
+8|451.4|- CT, các PCT UBND xã;
+8|455.4|PHÓ CHỦ TỊCH
+8|464.0|- Trưởng các phòng, ban thuộc UBND xã;
+8|476.7|- Lưu: VT.
+8|533.5|Lỗ Tiến Sỹ

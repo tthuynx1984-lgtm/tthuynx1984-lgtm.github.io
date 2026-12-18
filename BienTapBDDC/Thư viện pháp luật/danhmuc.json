@@ -1,6 +1,62 @@
 {
- "ngay": "2026-12-17",
- "ghichu": "Thư viện văn bản pháp luật dùng chung của Biên Tập BĐĐC. Thư mục \"Thư viện pháp luật\" trong kho GitHub của ứng dụng chỉ là nơi lưu để ứng dụng Cập nhật VB mới tải về; sau khi cập nhật, văn bản được lưu trên máy người dùng. Chỉ gồm văn bản pháp luật ngành nông nghiệp và môi trường và văn bản ngành khác có nội dung liên quan đến ngành; lưu theo loại văn bản, văn bản sửa đổi, bổ sung hoặc hướng dẫn chi tiết văn bản khác có ghi chú. Mỗi văn bản một tệp PDF đủ toàn văn, lấy nguyên bản từ Cổng Thông tin điện tử Chính phủ (vanban.chinhphu.vn, datafiles.chinhphu.vn); văn bản đăng thành nhiều phần được ghép nguyên trang thành một tệp, không sửa nội dung. Kiểm SHA-256. Mục VB sửa đổi, bổ sung tổng hợp từ chính văn bản sửa đổi và các văn bản hợp nhất. Chỉ hiện văn bản còn hiệu lực hoặc sắp có hiệu lực. Văn bản của tỉnh Phú Thọ (từ 01/7/2025, ngành nông nghiệp và môi trường và văn bản liên quan): bản ký số lấy từ Công báo tỉnh Phú Thọ (congbao.phutho.gov.vn), Cổng TTĐT tỉnh Phú Thọ (phutho.gov.vn) và CSDL quốc gia về pháp luật (vbpl.vn) cho văn bản Công báo tỉnh chưa đăng.",
+ "ngay": "2026-12-18",
+ "ghichu": "Thư viện văn bản pháp luật dùng chung của Biên Tập BĐĐC. Thư mục \"Thư viện pháp luật\" trong kho GitHub của ứng dụng chỉ là nơi lưu để ứng dụng Cập nhật VB mới tải về; sau khi cập nhật, văn bản được lưu trên máy người dùng. Chỉ gồm văn bản pháp luật ngành nông nghiệp và môi trường và văn bản ngành khác có nội dung liên quan đến ngành; lưu theo loại văn bản, văn bản sửa đổi, bổ sung hoặc hướng dẫn chi tiết văn bản khác có ghi chú. Mỗi văn bản một tệp PDF đủ toàn văn, lấy nguyên bản từ Cổng Thông tin điện tử Chính phủ (vanban.chinhphu.vn, datafiles.chinhphu.vn); văn bản đăng thành nhiều phần được ghép nguyên trang thành một tệp, không sửa nội dung. Kiểm SHA-256. Mục VB sửa đổi, bổ sung tổng hợp từ chính văn bản sửa đổi và các văn bản hợp nhất. Chỉ hiện văn bản còn hiệu lực hoặc sắp có hiệu lực. Văn bản của tỉnh Phú Thọ (từ 01/7/2025, ngành nông nghiệp và môi trường và văn bản liên quan): bản ký số lấy từ Công báo tỉnh Phú Thọ (congbao.phutho.gov.vn), Cổng TTĐT tỉnh Phú Thọ (phutho.gov.vn) và CSDL quốc gia về pháp luật (vbpl.vn) cho văn bản Công báo tỉnh chưa đăng. Văn bản cấp xã (HĐND, UBND các xã thuộc huyện Tam Dương, Yên Lạc cũ, từ 01/7/2025, ngành nông nghiệp và môi trường): bản đăng trên Trang thông tin điện tử của từng xã (<xã>.phutho.gov.vn) và Công báo tỉnh; không đưa văn bản nêu tên cá nhân, hộ gia đình, dự thảo.",
+ "dsxa": [
+  {
+   "ten": "Xã Tam Dương",
+   "ma": "08869",
+   "cu": "huyện Tam Dương cũ",
+   "trang": "https://tamduong.phutho.gov.vn/"
+  },
+  {
+   "ten": "Xã Tam Dương Bắc",
+   "ma": "08872",
+   "cu": "huyện Tam Dương cũ",
+   "trang": "https://tamduongbac.phutho.gov.vn/"
+  },
+  {
+   "ten": "Xã Hoàng An",
+   "ma": "08896",
+   "cu": "huyện Tam Dương cũ",
+   "trang": "https://hoangan.phutho.gov.vn/"
+  },
+  {
+   "ten": "Xã Hội Thịnh",
+   "ma": "08905",
+   "cu": "huyện Tam Dương cũ",
+   "trang": "https://hoithinh.phutho.gov.vn/"
+  },
+  {
+   "ten": "Xã Yên Lạc",
+   "ma": "09025",
+   "cu": "huyện Yên Lạc cũ",
+   "trang": "https://yenlac.phutho.gov.vn/"
+  },
+  {
+   "ten": "Xã Tề Lỗ",
+   "ma": "09040",
+   "cu": "huyện Yên Lạc cũ",
+   "trang": "https://telo.phutho.gov.vn/"
+  },
+  {
+   "ten": "Xã Tam Hồng",
+   "ma": "09043",
+   "cu": "huyện Yên Lạc cũ",
+   "trang": "https://tamhong.phutho.gov.vn/"
+  },
+  {
+   "ten": "Xã Nguyệt Đức",
+   "ma": "09052",
+   "cu": "huyện Yên Lạc cũ",
+   "trang": "https://nguyetduc.phutho.gov.vn/"
+  },
+  {
+   "ten": "Xã Liên Châu",
+   "ma": "09064",
+   "cu": "huyện Yên Lạc cũ",
+   "trang": "https://lienchau.phutho.gov.vn/"
+  }
+ ],
  "vb": [
   {
    "id": "luat-31-2024-qh15",
@@ -3581,6 +3637,466 @@
    "trang": 12,
    "nguon": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/minio/buckets/vbpl/185956/VanBanGoc_Q%C4%90%20139%20ng%C3%A0y%2023.12.2025.signed.pdf/download",
    "dau": "do"
+  },
+  {
+   "id": "xa-tamduong-qd-238-2026",
+   "loai": "xa",
+   "so": "238/QĐ-UBND",
+   "ten": "Quyết định phê duyệt điều chỉnh cục bộ quy hoạch chi tiết tỷ lệ 1/500 Khu tái định cư phục vụ giải phóng mặt bằng khu công nghiệp Tam Dương II, khu vực I (nay là KCN Tam Dương II – Khu A) tại xã Kim Long, huyện Tam Dương (nay là xã Tam Dương)",
+   "cq": "UBND xã Tam Dương",
+   "bh": "2026-09-21",
+   "hl": "2026-09-21",
+   "xa": "Xã Tam Dương",
+   "tep": "6. VB cấp xã/Xã Tam Dương/238-QĐ-UBND điều chỉnh cục bộ QHCT 1-500 Khu tái định cư KCN Tam Dương II khu vực I.pdf",
+   "sha": "37dbc21b30ae49e2cfb2abc46e98c2ff6163bcfd70f33c0bc3c33314c275b604",
+   "co": 750603,
+   "trang": 4,
+   "nguon": "https://tamduong.phutho.gov.vn/images/QD%20238%20UB%20phe%20duyet%20dieu%20chinh%20cuc%20bo%20KCN%20TDII%20khu%20A.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "xa-tamduong-kh-339-2026",
+   "loai": "xa",
+   "so": "339/KH-UBND",
+   "ten": "Kế hoạch đấu giá quyền sử dụng đất giai đoạn 2026-2030 trên địa bàn xã Tam Dương",
+   "cq": "UBND xã Tam Dương",
+   "bh": "2026-09-10",
+   "hl": "2026-09-10",
+   "xa": "Xã Tam Dương",
+   "het": "2031-01-01",
+   "tep": "6. VB cấp xã/Xã Tam Dương/339-KH-UBND đấu giá quyền sử dụng đất giai đoạn 2026-2030.pdf",
+   "sha": "b666e1cf74710b274f84a0b8da7d9ab2c5e4e92fd381abb4fe3a6021db412520",
+   "co": 761039,
+   "trang": 8,
+   "nguon": "https://tamduong.phutho.gov.vn/images/Bai%20viet/KH%20339%20UB%20ve%20dau%20gia%20QSDD%20xa%20Tam%20Duong%20giai%20doan%202026%20den%202030.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "xa-tamduong-kh-338-2026",
+   "loai": "xa",
+   "so": "338/KH-UBND",
+   "ten": "Kế hoạch thu hồi đất thực hiện dự án Đầu tư phát triển đô thị phía Bắc đường từ QL2C đi cầu Bì La, thị trấn Hợp Hòa, huyện Tam Dương (nay là xã Tam Dương)",
+   "cq": "UBND xã Tam Dương",
+   "bh": "2026-09-09",
+   "hl": "2026-09-09",
+   "xa": "Xã Tam Dương",
+   "tep": "6. VB cấp xã/Xã Tam Dương/338-KH-UBND thu hồi đất dự án phát triển đô thị phía Bắc đường QL2C đi cầu Bì La.pdf",
+   "sha": "12c232d9e9c58a92b15eb213cf1ea72fe0050e5408c1521d2ab48d823c76b0b9",
+   "co": 879140,
+   "trang": 10,
+   "nguon": "https://tamduong.phutho.gov.vn/images/Bai%20viet/KH%20338%20UB%20ve%20thuc%20hien%20Du%20an%20dau%20tu%20phat%20trien%20do%20thi%20phia%20Bac.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "xa-tamduong-kh-340-2026",
+   "loai": "xa",
+   "so": "340/KH-UBND",
+   "ten": "Kế hoạch thu hồi đất, điều tra, khảo sát, đo đạc, kiểm đếm phục vụ giải phóng mặt bằng dự án Khu đất đấu giá QSDĐ, đất dịch vụ và giao đất ở tại khu đồng Cầu Đỏ, thôn Hủng 2, xã Đạo Tú, huyện Tam Dương (nay là xã Tam Dương)",
+   "cq": "UBND xã Tam Dương",
+   "bh": "2026-09-11",
+   "hl": "2026-09-11",
+   "xa": "Xã Tam Dương",
+   "tep": "6. VB cấp xã/Xã Tam Dương/340-KH-UBND thu hồi đất, kiểm đếm dự án khu đất đấu giá khu đồng Cầu Đỏ thôn Hủng 2.pdf",
+   "sha": "477d6c82d258cdb6fc5a5496f1181467db12f5d83e928d802999659a6a06a700",
+   "co": 502882,
+   "trang": 8,
+   "nguon": "https://tamduong.phutho.gov.vn/images/Bai%20viet/KH%20340%20UB%20du%20an%20tai%20khu%20dong%20Cau%20Do.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "xa-tamduong-kh-359-2026",
+   "loai": "xa",
+   "so": "359/KH-UBND",
+   "ten": "Kế hoạch thu hồi đất, điều tra, khảo sát, đo đạc, kiểm đếm phục vụ giải phóng mặt bằng dự án Khu đất đấu giá QSDĐ và giao đất ở tại thị trấn Hợp Hòa và xã Hướng Đạo, huyện Tam Dương (nay là xã Tam Dương)",
+   "cq": "UBND xã Tam Dương",
+   "bh": "2026-09-25",
+   "hl": "2026-09-25",
+   "xa": "Xã Tam Dương",
+   "tep": "6. VB cấp xã/Xã Tam Dương/359-KH-UBND thu hồi đất, kiểm đếm dự án khu đất đấu giá tại Hợp Hòa và Hướng Đạo.pdf",
+   "sha": "01271468891905399147bd4337107b382fd96d3e4903b0c848e17c94c56bdb14",
+   "co": 1077595,
+   "trang": 9,
+   "nguon": "https://tamduong.phutho.gov.vn/images/KH%20359%20UB%20thu%20hoi%20dat%20dau%20gia%20va%20giao%20dat%20tai%20Hop%20Hoa%20va%20Huong%20Dao.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "xa-tamduong-kh-360-2026",
+   "loai": "xa",
+   "so": "360/KH-UBND",
+   "ten": "Kế hoạch thu hồi đất, điều tra, khảo sát, đo đạc, kiểm đếm phục vụ giải phóng mặt bằng dự án Đường dây và TBA 110kV Tam Dương 2",
+   "cq": "UBND xã Tam Dương",
+   "bh": "2026-09-26",
+   "hl": "2026-09-26",
+   "xa": "Xã Tam Dương",
+   "tep": "6. VB cấp xã/Xã Tam Dương/360-KH-UBND thu hồi đất, kiểm đếm dự án Đường dây và TBA 110kV Tam Dương 2.pdf",
+   "sha": "86e9e7209593971bab8a7b786d63578a3a277122aa9ec459e2b4ca8c0cae24c6",
+   "co": 819290,
+   "trang": 8,
+   "nguon": "https://tamduong.phutho.gov.vn/images/KH%20360%20UB%20thu%20hoi%20dat%20TBA%20va%20duong%20day%20110Kv.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "xa-tamduong-kh-402-2026",
+   "loai": "xa",
+   "so": "402/KH-UBND",
+   "ten": "Kế hoạch thu hồi đất, điều tra, khảo sát, đo đạc, kiểm đếm phục vụ giải phóng mặt bằng dự án Cải tạo, sửa chữa Nghĩa trang liệt sỹ Hợp Hòa, xã Tam Dương",
+   "cq": "UBND xã Tam Dương",
+   "bh": "2026-10-23",
+   "hl": "2026-10-23",
+   "xa": "Xã Tam Dương",
+   "tep": "6. VB cấp xã/Xã Tam Dương/402-KH-UBND thu hồi đất, kiểm đếm dự án cải tạo Nghĩa trang liệt sỹ Hợp Hòa.pdf",
+   "sha": "1c2593cd5e199e826a4853f5a2f77e8a30fb5987b1ca53610342d89831851bc1",
+   "co": 883730,
+   "trang": 9,
+   "nguon": "https://tamduong.phutho.gov.vn/images/KH%20402%20UB%20ve%20thuc%20hien%20DA%20Nghia%20trang%20liet%20si%20Hop%20Hoa.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "xa-hoithinh-tb-232-2026",
+   "loai": "xa",
+   "so": "232/TB-UBND",
+   "ten": "Thông báo công bố, công khai Điều chỉnh quy hoạch chi tiết tỷ lệ 1/500 Cụm công nghiệp Hợp Thịnh, xã Hội Thịnh (lần 1)",
+   "cq": "UBND xã Hội Thịnh",
+   "bh": "2026-09-28",
+   "hl": "2026-09-28",
+   "xa": "Xã Hội Thịnh",
+   "lq": [
+    "Công bố Quyết định 185/QĐ-UBND ngày 16/9/2026 của UBND xã Hội Thịnh phê duyệt điều chỉnh quy hoạch chi tiết; kèm hồ sơ bản vẽ"
+   ],
+   "tep": "6. VB cấp xã/Xã Hội Thịnh/232-TB-UBND công bố điều chỉnh QHCT 1-500 Cụm công nghiệp Hợp Thịnh (lần 1).pdf",
+   "sha": "805a9f42658304ba1a10ac6e0d44253bd2eee1095de79d3c54168eba8725bac4",
+   "co": 918395,
+   "trang": 3,
+   "nguon": "https://hoithinh.phutho.gov.vn/images/TB_cong_bo_QH_CCN_Hop_Thinh.signed.signed.pdf",
+   "dau": "do",
+   "kem": [
+    {
+     "ten": "Bản vẽ QH-01: Sơ đồ vị trí và giới hạn khu đất",
+     "tep": "6. VB cấp xã/Xã Hội Thịnh/232-TB-UBND - bản vẽ QH-01 sơ đồ vị trí và giới hạn khu đất.pdf",
+     "sha": "74468e1f300a39969d1b94697984bd739b57975c04934ddfa9441f21983fbe24",
+     "co": 4916706,
+     "trang": 1,
+     "nguon": "https://hoithinh.phutho.gov.vn/images/HS_cong_khai/QH_01.pdf",
+     "dau": "do"
+    },
+    {
+     "ten": "Bản vẽ QH-02: Bản đồ hiện trạng kiến trúc cảnh quan và đánh giá đất xây dựng",
+     "tep": "6. VB cấp xã/Xã Hội Thịnh/232-TB-UBND - bản vẽ QH-02 bản đồ hiện trạng kiến trúc cảnh quan, đánh giá đất xây dựng.pdf",
+     "sha": "7fd60c03852b8079d90151736e53877604a0f4c264c258c3af25ed689330a950",
+     "co": 6986935,
+     "trang": 1,
+     "nguon": "https://hoithinh.phutho.gov.vn/images/HS_cong_khai/QH_02.pdf",
+     "dau": "do"
+    },
+    {
+     "ten": "Bản vẽ QH-04: Bản đồ sử dụng đất quy hoạch",
+     "tep": "6. VB cấp xã/Xã Hội Thịnh/232-TB-UBND - bản vẽ QH-04 bản đồ sử dụng đất quy hoạch.pdf",
+     "sha": "ed6ca52e048fe93c94dadfd53f16d5784946a21e2d0d71babab889eeeec84496",
+     "co": 7008375,
+     "trang": 1,
+     "nguon": "https://hoithinh.phutho.gov.vn/images/HS_cong_khai/QH_04.pdf",
+     "dau": "do"
+    },
+    {
+     "ten": "Bản vẽ QH-05: Sơ đồ tổ chức không gian kiến trúc cảnh quan",
+     "tep": "6. VB cấp xã/Xã Hội Thịnh/232-TB-UBND - bản vẽ QH-05 sơ đồ tổ chức không gian kiến trúc cảnh quan.pdf",
+     "sha": "877fef778c757f9d31039250de9f8a51d5ddd111a6ea8063c5579cef289d4177",
+     "co": 6175096,
+     "trang": 1,
+     "nguon": "https://hoithinh.phutho.gov.vn/images/HS_cong_khai/QH_05.pdf",
+     "dau": "do"
+    },
+    {
+     "ten": "Bản vẽ QH-06: Bản đồ quy hoạch giao thông, chỉ giới xây dựng, chỉ giới đường đỏ và hành lang bảo vệ các tuyến hạ tầng kỹ thuật",
+     "tep": "6. VB cấp xã/Xã Hội Thịnh/232-TB-UBND - bản vẽ QH-06 bản đồ quy hoạch giao thông, chỉ giới đường đỏ, chỉ giới xây dựng.pdf",
+     "sha": "cacbdd45e0849e86e095ff50bd8bf7e108d40faac12809c2c254daf84410f87e",
+     "co": 5703421,
+     "trang": 1,
+     "nguon": "https://hoithinh.phutho.gov.vn/images/HS_cong_khai/QH_06.pdf",
+     "dau": "do"
+    },
+    {
+     "ten": "Bản vẽ QH-08: Bản đồ quy hoạch hệ thống hạ tầng cấp nước",
+     "tep": "6. VB cấp xã/Xã Hội Thịnh/232-TB-UBND - bản vẽ QH-08 bản đồ quy hoạch hạ tầng cấp nước.pdf",
+     "sha": "a089e0c29a5545bcd907ba73b32707106665a79fda2624c0556112c00371e54d",
+     "co": 6015213,
+     "trang": 1,
+     "nguon": "https://hoithinh.phutho.gov.vn/images/HS_cong_khai/QH_08.pdf",
+     "dau": "do"
+    },
+    {
+     "ten": "Bản vẽ QH-10: Bản đồ quy hoạch hệ thống hạ tầng thoát nước thải",
+     "tep": "6. VB cấp xã/Xã Hội Thịnh/232-TB-UBND - bản vẽ QH-10 bản đồ quy hoạch hạ tầng thoát nước thải.pdf",
+     "sha": "ca07f86dc4721bf1cad7d43fde2ea7df970487bcbbf670d809fd9ca39b06a1ec",
+     "co": 6044488,
+     "trang": 1,
+     "nguon": "https://hoithinh.phutho.gov.vn/images/HS_cong_khai/QH_10.pdf",
+     "dau": "do"
+    },
+    {
+     "ten": "Bản vẽ QH-11: Bản đồ đất quy hoạch hạ tầng viễn thông thụ động",
+     "tep": "6. VB cấp xã/Xã Hội Thịnh/232-TB-UBND - bản vẽ QH-11 bản đồ quy hoạch hạ tầng viễn thông thụ động.pdf",
+     "sha": "85480413fb925e87c7abe5af8b334697afd00944ba0758e94b5f0ab31c9e1ecd",
+     "co": 5693148,
+     "trang": 1,
+     "nguon": "https://hoithinh.phutho.gov.vn/images/HS_cong_khai/QH_11.pdf",
+     "dau": "do"
+    },
+    {
+     "ten": "Bản vẽ QH-13A: Phương án kiến trúc – phối cảnh tổng thể",
+     "tep": "6. VB cấp xã/Xã Hội Thịnh/232-TB-UBND - bản vẽ QH-13A phương án kiến trúc, phối cảnh tổng thể.pdf",
+     "sha": "729cb4e01815263abd393931e2376546e296e18fd8aada3294a0ab979dc9dd3f",
+     "co": 7023099,
+     "trang": 1,
+     "nguon": "https://hoithinh.phutho.gov.vn/images/HS_cong_khai/QH_13A.pdf",
+     "dau": "do"
+    },
+    {
+     "ten": "Bản vẽ QH-13B: Phương án kiến trúc – kiến trúc nhà xưởng điển hình",
+     "tep": "6. VB cấp xã/Xã Hội Thịnh/232-TB-UBND - bản vẽ QH-13B phương án kiến trúc nhà xưởng điển hình.pdf",
+     "sha": "39a6ea38413fa1b9795214eb5852d54a252b26aafac32d12aa5654eb17508ebb",
+     "co": 4131772,
+     "trang": 1,
+     "nguon": "https://hoithinh.phutho.gov.vn/images/HS_cong_khai/QH_13B.pdf",
+     "dau": "do"
+    }
+   ]
+  },
+  {
+   "id": "xa-hoithinh-kh-230-2026",
+   "loai": "xa",
+   "so": "230/KH-UBND",
+   "ten": "Kế hoạch thu hồi đất, điều tra, khảo sát, đo đạc, kiểm đếm phục vụ giải phóng mặt bằng công trình Xây mới các trạm biến áp phân phối trên địa bàn huyện Tam Dương năm 2026 (địa phận xã Hội Thịnh)",
+   "cq": "UBND xã Hội Thịnh",
+   "bh": "2026-07-27",
+   "hl": "2026-07-27",
+   "xa": "Xã Hội Thịnh",
+   "tep": "6. VB cấp xã/Xã Hội Thịnh/230-KH-UBND thu hồi đất, kiểm đếm công trình xây mới các trạm biến áp phân phối.pdf",
+   "sha": "39ba83d3e92ded5cddea3f813d02f8d579ac514a83d22f51cc6201eca958975b",
+   "co": 943961,
+   "trang": 7,
+   "nguon": "https://hoithinh.phutho.gov.vn/images/ke_hoach_thu_hoi_dat_.signed.signed.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "xa-hoithinh-cv-2363-2026",
+   "loai": "xa",
+   "so": "2363/UBND-DVSNC",
+   "ten": "Công văn định hướng cơ cấu giống cây trồng và thời vụ năm 2027",
+   "cq": "UBND xã Hội Thịnh",
+   "bh": "2026-11-13",
+   "hl": "2026-11-13",
+   "xa": "Xã Hội Thịnh",
+   "het": "2028-01-01",
+   "tep": "6. VB cấp xã/Xã Hội Thịnh/2363-UBND-DVSNC định hướng cơ cấu giống cây trồng và thời vụ năm 2027.pdf",
+   "sha": "382ac0daf5a661185eb187897c4a4064aa2f20bbb3dee6ba46c4504dcb9f6f37",
+   "co": 732693,
+   "trang": 6,
+   "nguon": "https://hoithinh.phutho.gov.vn/images/2363_ngay_13.11.2026_Ve_viec_dinh_huong_co_cau_giong_cay_trong_va_thoi_vu_nam_2027.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "xa-yenlac-qd-1158-2026",
+   "loai": "xa",
+   "so": "1158/QĐ-UBND",
+   "ten": "Quyết định phê duyệt điều chỉnh cục bộ quy hoạch chi tiết tỷ lệ 1/500 Khu nhà ở đô thị, thị trấn Yên Lạc, huyện Yên Lạc (nay thuộc xã Yên Lạc)",
+   "cq": "UBND xã Yên Lạc",
+   "bh": "2026-06-30",
+   "hl": "2026-06-30",
+   "xa": "Xã Yên Lạc",
+   "tep": "6. VB cấp xã/Xã Yên Lạc/1158-QĐ-UBND điều chỉnh cục bộ QHCT 1-500 Khu nhà ở đô thị thị trấn Yên Lạc.pdf",
+   "sha": "aea89f787392e97264755afe85f8179df0bd0b702fc1dab24fd384d19fd09d2c",
+   "co": 2441187,
+   "trang": 3,
+   "nguon": "https://yenlac.phutho.gov.vn/index.php/van-ban-phap-quy?task=download.send&id=48&catid=3&m=0",
+   "dau": "den",
+   "kem": [
+    {
+     "ten": "Bản vẽ điều chỉnh cục bộ quy hoạch chi tiết tỷ lệ 1/500 (lần 3)",
+     "tep": "6. VB cấp xã/Xã Yên Lạc/1158-QĐ-UBND - bản vẽ điều chỉnh cục bộ QHCT 1-500 Khu nhà ở đô thị (lần 3).pdf",
+     "sha": "25245a2f3d702665b972421b7ac8a85ab8062283d406b82b46e0735b200762d0",
+     "co": 8180155,
+     "trang": 1,
+     "nguon": "https://yenlac.phutho.gov.vn/index.php/van-ban-phap-quy?task=download.send&id=47&catid=3&m=0",
+     "dau": "den"
+    }
+   ]
+  },
+  {
+   "id": "xa-yenlac-tb-179-2026",
+   "loai": "xa",
+   "so": "179/TB-UBND",
+   "ten": "Thông báo công bố, công khai đồ án điều chỉnh cục bộ quy hoạch chi tiết tỷ lệ 1/500 Khu nhà ở đô thị, thị trấn Yên Lạc, huyện Yên Lạc (nay thuộc xã Yên Lạc)",
+   "cq": "UBND xã Yên Lạc",
+   "bh": "2026-07-10",
+   "hl": "2026-07-10",
+   "xa": "Xã Yên Lạc",
+   "lq": [
+    "Công bố Quyết định 1158/QĐ-UBND ngày 30/6/2026 của UBND xã Yên Lạc"
+   ],
+   "tep": "6. VB cấp xã/Xã Yên Lạc/179-TB-UBND công bố điều chỉnh cục bộ QHCT 1-500 Khu nhà ở đô thị thị trấn Yên Lạc.pdf",
+   "sha": "a29805180b25c56b145b7c1aee37d3e122635056a60a805b33f7590cccd66e32",
+   "co": 1877894,
+   "trang": 2,
+   "nguon": "https://yenlac.phutho.gov.vn/index.php/van-ban-phap-quy?task=download.send&id=46&catid=3&m=0",
+   "dau": "do"
+  },
+  {
+   "id": "xa-yenlac-kh-83-2026",
+   "loai": "xa",
+   "so": "83/KH-UBND",
+   "ten": "Kế hoạch triển khai thực hiện Đề án xây dựng và quản lý hệ thống thông tin và cơ sở dữ liệu quốc gia về quy hoạch của tỉnh Phú Thọ trên địa bàn xã Yên Lạc",
+   "cq": "UBND xã Yên Lạc",
+   "bh": "2026-02-25",
+   "hl": "2026-02-25",
+   "xa": "Xã Yên Lạc",
+   "tep": "6. VB cấp xã/Xã Yên Lạc/83-KH-UBND triển khai Đề án hệ thống thông tin, cơ sở dữ liệu quốc gia về quy hoạch.pdf",
+   "sha": "47f5d3ebbf1fe439b018df9720afc78f42d8bf95787d8d94e8b73e907d9787da",
+   "co": 815386,
+   "trang": 5,
+   "nguon": "https://yenlac.phutho.gov.vn/index.php/van-ban-phap-quy?task=download.send&id=35&catid=3&m=0",
+   "dau": "do"
+  },
+  {
+   "id": "xa-yenlac-kh-34-2026",
+   "loai": "xa",
+   "so": "34/KH-UBND",
+   "ten": "Kế hoạch phòng, chống thiên tai và tìm kiếm cứu nạn năm 2026",
+   "cq": "UBND xã Yên Lạc",
+   "bh": "2026-01-23",
+   "hl": "2026-01-23",
+   "xa": "Xã Yên Lạc",
+   "het": "2027-01-01",
+   "tep": "6. VB cấp xã/Xã Yên Lạc/34-KH-UBND phòng, chống thiên tai và tìm kiếm cứu nạn năm 2026.pdf",
+   "sha": "80b89a5039da0310b772ea3146cd62c253ea1de548cfeac9d8e2a649e73ce99d",
+   "co": 1105484,
+   "trang": 11,
+   "nguon": "https://yenlac.phutho.gov.vn/index.php/van-ban-phap-quy?task=download.send&id=31&catid=3&m=0",
+   "dau": "do"
+  },
+  {
+   "id": "xa-lienchau-kh-1692-2026",
+   "loai": "xa",
+   "so": "1692/KH-UBND",
+   "ten": "Kế hoạch thực hiện cao điểm 180 ngày làm giàu, làm sạch dữ liệu đất đai; đo đạc, chỉnh lý bản đồ địa chính; kê khai, đăng ký đất đai; lập hồ sơ địa chính và xây dựng cơ sở dữ liệu đất đai trên địa bàn xã Liên Châu",
+   "cq": "UBND xã Liên Châu",
+   "bh": "2026-07-09",
+   "hl": "2026-07-09",
+   "xa": "Xã Liên Châu",
+   "tep": "6. VB cấp xã/Xã Liên Châu/1692-KH-UBND cao điểm 180 ngày làm giàu, làm sạch dữ liệu đất đai, chỉnh lý bản đồ địa chính.pdf",
+   "sha": "a3235dfd7693d5e4aba218bc722c065aa59f25613c5af8158092ff850aa852b0",
+   "co": 626658,
+   "trang": 8,
+   "nguon": "https://lienchau.phutho.gov.vn/images/n%C4%83m_2026/%E1%BA%A3nh_th%C3%A1ng_7/1._Ke_hoach_180_ngay_lam_giau_lam_sach.signed.signed.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "xa-lienchau-cv-978-2026",
+   "loai": "xa",
+   "so": "978/UBND-KT",
+   "ten": "Công văn tiếp tục tăng cường phối hợp bảo vệ động vật hoang dã, bảo tồn đa dạng sinh học và nguồn lợi thủy sản trên địa bàn xã",
+   "cq": "UBND xã Liên Châu",
+   "bh": "2026-05-08",
+   "hl": "2026-05-08",
+   "xa": "Xã Liên Châu",
+   "tep": "6. VB cấp xã/Xã Liên Châu/978-UBND-KT bảo vệ động vật hoang dã, đa dạng sinh học và nguồn lợi thủy sản.pdf",
+   "sha": "cc9baddf07c58b522fb876ce1cfd203fb2cf4b39b6f256bfaea45bf188b0ae82",
+   "co": 1603567,
+   "trang": 3,
+   "nguon": "https://lienchau.phutho.gov.vn/images/n%C4%83m_2026/%E1%BA%A3nh_th%C3%A1ng_5/1.Ti%E1%BA%BFp_tuc_t%C4%83ng_c%C6%B0%E1%BB%9Dng_ph%E1%BB%91i_h%E1%BB%A3p_b%E1%BA%A3o_v%E1%BB%87_%C4%91%E1%BB%99ng_v%E1%BA%ADt_hoang_d%C3%A3_-_Copy.signed.signed.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "xa-lienchau-cv-959-2026",
+   "loai": "xa",
+   "so": "959/UBND-KT",
+   "ten": "Công văn tập trung chỉ đạo thực hiện nghiêm các quy định của pháp luật về nuôi trồng thủy sản trên địa bàn xã Liên Châu",
+   "cq": "UBND xã Liên Châu",
+   "bh": "2026-05-05",
+   "hl": "2026-05-05",
+   "xa": "Xã Liên Châu",
+   "tep": "6. VB cấp xã/Xã Liên Châu/959-UBND-KT thực hiện nghiêm quy định về nuôi trồng thủy sản.pdf",
+   "sha": "8ce475d28b63853992dd87ada422d78cbd2a38ba588afbac72f18a66832ebba6",
+   "co": 1626677,
+   "trang": 4,
+   "nguon": "https://lienchau.phutho.gov.vn/images/n%C4%83m_2026/%E1%BA%A3nh_th%C3%A1ng_5/4._c%C3%B4ng_v%C4%83n_T%C4%83ng_c%C6%B0%E1%BB%9Dng_tri%E1%BB%83n_khai_th%E1%BB%B1c_hi%E1%BB%87n_quy_%C4%91%E1%BB%8Bnh_c%E1%BB%A7a_ph%C3%A1p_lu%E1%BA%ADt_v%E1%BB%81_nu%C3%B4i_tr%E1%BB%93ng_thuy_san_-_Copy.signed.signed.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "xa-nguyetduc-tb-281-2026",
+   "loai": "xa",
+   "so": "281/TB-UBND",
+   "ten": "Thông báo công bố, công khai đồ án điều chỉnh cục bộ Quy hoạch chung đô thị Nguyệt Đức, huyện Yên Lạc đến năm 2030, tỷ lệ 1/5000 (nay là xã Nguyệt Đức)",
+   "cq": "UBND xã Nguyệt Đức",
+   "bh": "2026-10-13",
+   "hl": "2026-10-13",
+   "xa": "Xã Nguyệt Đức",
+   "lq": [
+    "Công bố Quyết định 2124/QĐ-UBND ngày 02/10/2026 của UBND xã Nguyệt Đức phê duyệt điều chỉnh cục bộ quy hoạch"
+   ],
+   "tep": "6. VB cấp xã/Xã Nguyệt Đức/281-TB-UBND công bố điều chỉnh cục bộ Quy hoạch chung đô thị Nguyệt Đức.pdf",
+   "sha": "4daa9fd89dcb10231c9f016cacbfe71452b79bb654a58a9d9b20edec494c3d84",
+   "co": 973698,
+   "trang": 2,
+   "nguon": "https://nguyetduc.phutho.gov.vn/wp-content/uploads/2026/10/Nguyet-Duc.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "xa-nguyetduc-tb-280-2026",
+   "loai": "xa",
+   "so": "280/TB-UBND",
+   "ten": "Thông báo công bố, công khai đồ án điều chỉnh cục bộ Quy hoạch chung xây dựng xã Trung Hà, huyện Yên Lạc đến năm 2030 (nay là xã Nguyệt Đức)",
+   "cq": "UBND xã Nguyệt Đức",
+   "bh": "2026-10-13",
+   "hl": "2026-10-13",
+   "xa": "Xã Nguyệt Đức",
+   "lq": [
+    "Công bố Quyết định 2122/QĐ-UBND ngày 02/10/2026 của UBND xã Nguyệt Đức phê duyệt điều chỉnh cục bộ quy hoạch"
+   ],
+   "tep": "6. VB cấp xã/Xã Nguyệt Đức/280-TB-UBND công bố điều chỉnh cục bộ Quy hoạch chung xây dựng xã Trung Hà.pdf",
+   "sha": "957e08c5d0f58f1d03e1e2c3aae29c5d76150f3765ab91286943056de0e39564",
+   "co": 1023229,
+   "trang": 2,
+   "nguon": "https://nguyetduc.phutho.gov.vn/wp-content/uploads/2026/10/Trung-Ha.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "xa-nguyetduc-tb-279-2026",
+   "loai": "xa",
+   "so": "279/TB-UBND",
+   "ten": "Thông báo công bố, công khai đồ án điều chỉnh cục bộ Quy hoạch chung xây dựng xã Trung Kiên, huyện Yên Lạc đến năm 2030 (nay là xã Nguyệt Đức)",
+   "cq": "UBND xã Nguyệt Đức",
+   "bh": "2026-10-13",
+   "hl": "2026-10-13",
+   "xa": "Xã Nguyệt Đức",
+   "lq": [
+    "Công bố Quyết định 2121/QĐ-UBND ngày 02/10/2026 của UBND xã Nguyệt Đức phê duyệt điều chỉnh cục bộ quy hoạch"
+   ],
+   "tep": "6. VB cấp xã/Xã Nguyệt Đức/279-TB-UBND công bố điều chỉnh cục bộ Quy hoạch chung xây dựng xã Trung Kiên.pdf",
+   "sha": "3c45473c1706f0becb53472fc91658b04a0aa6c295340c24779f2b5316e1686f",
+   "co": 1023682,
+   "trang": 2,
+   "nguon": "https://nguyetduc.phutho.gov.vn/wp-content/uploads/2026/10/Trung-Kien.pdf",
+   "dau": "do"
+  },
+  {
+   "id": "xa-nguyetduc-tb-278-2026",
+   "loai": "xa",
+   "so": "278/TB-UBND",
+   "ten": "Thông báo công bố, công khai đồ án điều chỉnh cục bộ Quy hoạch chung xây dựng xã Văn Tiến, huyện Yên Lạc đến năm 2030 (nay là xã Nguyệt Đức)",
+   "cq": "UBND xã Nguyệt Đức",
+   "bh": "2026-10-13",
+   "hl": "2026-10-13",
+   "xa": "Xã Nguyệt Đức",
+   "lq": [
+    "Công bố Quyết định 2123/QĐ-UBND ngày 02/10/2026 của UBND xã Nguyệt Đức phê duyệt điều chỉnh cục bộ quy hoạch"
+   ],
+   "tep": "6. VB cấp xã/Xã Nguyệt Đức/278-TB-UBND công bố điều chỉnh cục bộ Quy hoạch chung xây dựng xã Văn Tiến.pdf",
+   "sha": "654734174f3179a084f28c4514441abcbdf416a3df7f66528714eb4a92dc5233",
+   "co": 1022340,
+   "trang": 2,
+   "nguon": "https://nguyetduc.phutho.gov.vn/wp-content/uploads/2026/10/document-50.pdf",
+   "dau": "do"
   }
  ],
  "sd": [
@@ -4244,7 +4760,7 @@
  ],
  "chimuc": {
   "tep": "chimuc.json",
-  "sha": "69a31397a61fae8ec03f0d92751ca1470b697526b0b0c2db3cfb8cb0d12fc171",
-  "co": "723054"
+  "sha": "56cddb6dc98aba96a78131d0d7147ca499cf4500b89574e9e561df477e89375b",
+  "co": "733272"
  }
 }

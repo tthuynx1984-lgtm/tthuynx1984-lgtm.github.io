@@ -1,0 +1,170 @@
+1|58.6|ỦY BAN NHÂN DÂN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+1|73.6|XÃ YÊN LẠC Độc lập – Tự do – Hạnh phúc
+1|96.7|Số: /KH-UBND Yên Lạc, ngày tháng năm 2026
+1|138.5|KẾ HOẠCH
+1|154.6|Triển khai thực hiện Đề án xây dựng và quản lý hệ thống thông tin và cơ sở
+1|170.7|dữ liệu quốc gia về quy hoạch của tỉnh Phú Thọ trên địa bàn xã Yên Lạc
+1|222.8|Căn cứ Kế hoạch số 48/KH-UBND ngày 12/02/2026 của UBND tỉnh Phú
+1|238.9|Thọ triển khai thực hiện Đề án xây dựng và quản lý hệ thống thôn tin và cơ sở dữ
+1|255.0|liệu quốc gia về quy hoạch tỉnh Phú Thọ.
+1|274.1|UBND xã Yên Lạc ban hành Kế hoạch Triển khai thực hiện Đề án xây dựng
+1|290.2|và quản lý hệ thống thông tin và cơ sở dữ liệu quốc gia về quy hoạch của tỉnh Phú
+1|306.3|Thọ trên địa bàn xã Yên Lạc, cụ thể như sau:
+1|325.2|I. MỤC ĐÍCH, YÊU CẦU
+1|343.3|1. Mục đích:
+1|362.4|- Tổ chức triển khai thực hiện thống nhất, đồng bộ Đề án trên địa bàn xã.
+1|381.5|- Thu thập, rà soát, chuẩn hóa, số hóa và quản lý hồ sơ quy hoạch thuộc phạm vi
+1|397.6|quản lý của UBND xã theo phân cấp.
+1|416.7|- Từng bước ứng dụng công nghệ thông tin, thực hiện cập nhật và cung cấp dữ
+1|432.8|liệu theo hướng dẫn của cơ quan chuyên môn cấp tỉnh.
+1|451.9|- Nâng cao hiệu lực, hiệu quả quản lý nhà nước; bảo đảm công khai, minh bạch
+1|468.0|thông tin quy hoạch phục vụ tổ chức, cá nhân.
+1|487.1|- Tăng cường ứng dụng công nghệ thông tin, khai thác hiệu quả cơ sở dữ
+1|503.2|liệu quy hoạch phục vụ công tác quản lý nhà nước tại địa phương; góp phần đơn
+1|519.3|giản hóa thủ tục hành chính, nâng cao chất lượng cung cấp dịch vụ công trực tuyến
+1|535.4|trong lĩnh vực quy hoạch, tạo thuận lợi cho tổ chức và công dân tiếp cận thông tin
+1|551.5|theo quy định pháp luật.
+1|570.6|2. Yêu cầu
+1|589.7|- Bám sát mục tiêu, nhiệm vụ và giải pháp tại Quyết định số 06/QĐ-TTg ngày
+1|605.8|02 tháng 01 năm 2025 của Thủ tướng Chính phủ về việc phê duyệt Đề án xây dựng
+1|621.9|và quản lý hệ thống thông tin và cơ sở dữ liệu quốc gia về quy hoạch và Quyết định
+1|638.0|số 3103/QĐ-BTC ngày 05/9/2025 của Bộ trưởng Bộ Tài chính về việc ban hành Kế
+1|654.1|hoạch tổng thể triển khai quyết định số 06/QĐ-TTG ngày 02 tháng 01 năm 2025 của
+1|670.2|Thủ tướng Chính phủ phê duyệt đề án xây dựng và quản lý hệ thống thông tin và cơ
+1|686.3|sở dữ liệu quốc gia về quy hoạch, của tỉnh để tổ chức thực hiện.
+1|705.4|- Phân công rõ trách nhiệm của từng cán bộ, công chức trong việc thu thập,
+1|721.5|rà soát, cập nhật, quản lý và chia sẻ dữ liệu quy hoạch thuộc phạm vi quản lý; bảo
+1|737.6|đảm tính đầy đủ, chính xác, kịp thời của thông tin, đồng thời tuân thủ quy định về
+1|753.7|bảo mật, an toàn thông tin và an ninh mạng.
+2|76.4|- Chủ động phối hợp với các sở, ngành cấp tỉnh và cơ quan liên quan trong
+2|92.5|quá trình chuẩn hóa, số hóa (GIS hóa), đồng bộ và kết nối dữ liệu; bảo đảm điều
+2|108.6|kiện hạ tầng kỹ thuật, nhân lực đáp ứng yêu cầu khai thác, sử dụng hiệu quả Hệ
+2|124.7|thống thông tin và cơ sở dữ liệu quốc gia về quy hoạch.
+2|143.8|3. Phạm vi
+2|162.9|3.1. Phạm vi: Thực hiện đối với các hồ sơ quy hoạch thuộc phạm vi quản
+2|179.0|lý của UBND xã theo phân cấp, bao gồm: Quy hoạch sử dụng đất cấp xã; Quy
+2|195.1|hoạch đô thị và nông thôn; Các quy hoạch, kế hoạch có liên quan theo quy định
+2|211.2|pháp luật.
+2|230.3|3.2. Đối tượng thực hiện: Cơ quan chuyên môn thuộc UBND xã; các tổ
+2|246.4|chức, cá nhân có liên quan đến hoạt động lập, quản lý và cung cấp thông tin quy
+2|262.5|hoạch trên địa bàn.
+2|281.6|II. MỤC TIÊU PHẤN ĐẤU
+2|300.7|1. Năm 2026
+2|319.8|- 100% hồ sơ quy hoạch thuộc phạm vi quản lý được rà soát, thống kê, phân loại.
+2|338.9|- 100% hồ sơ quy hoạch mới ban hành được số hóa và lưu trữ điện tử.
+2|358.0|- Phấn đấu từng bước chuẩn hóa dữ liệu theo định dạng phục vụ tích hợp
+2|374.1|hệ thống thông tin theo hướng dẫn của tỉnh.
+2|393.2|2. Đến năm 2030
+2|412.3|- Hoàn thành số hóa toàn bộ hồ sơ quy hoạch thuộc phạm vi quản lý của
+2|428.4|UBND xã.
+2|447.5|- Bảo đảm khả năng cung cấp, chia sẻ dữ liệu theo yêu cầu của cơ quan
+2|463.6|chuyên môn cấp tỉnh.
+2|482.7|- Từng bước chuẩn hóa, cập nhật dữ liệu theo nền tảng ứng dụng hệ thống
+2|498.8|thông tin địa lý (GIS) theo lộ trình của tỉnh.
+2|517.9|3. Đến năm 2035
+2|537.0|- 100% dữ liệu quy hoạch thuộc phạm vi UBND xã quản lý được cập nhật
+2|553.1|đầy đủ, thường xuyên;
+2|572.2|- Bảo đảm khai thác hiệu quả phục vụ công tác quản lý nhà nước và giải
+2|588.3|quyết thủ tục hành chính.
+2|607.4|III. NỘI DUNG NHIỆM VỤ
+2|626.5|1. Nhiệm vụ chung
+2|645.6|- Các cơ quan, đơn vị căn cứ chức năng, nhiệm vụ tổ chức phổ biến, quán triệt
+2|661.7|các nội dung Quyết định số 06/QĐ-TTg ngày 02/01/2025 của Thủ tướng Chính phủ,
+2|677.8|Quyết định số 3103/QĐ-BTC ngày 05/9/2025 của Bộ trưởng Bộ Tài chính và nội
+2|693.9|dung Kế hoạch này đến toàn thể cán bộ, công chức, viên chức, người lao động và
+2|710.0|nhân dân trên địa bàn thuộc phạm vi quản lý bằng các hình thức phù hợp.
+2|729.1|* Thời gian thực hiện: Thường xuyên.
+2|748.2|- Các cơ quan, đơn vị căn cứ chức năng, nhiệm vụ tổ chức triển khai thực hiện:
+3|76.4|+ Tổ chức thu thập, rà soát, chuẩn hóa, số hóa (GIS hóa), cập nhật và quản
+3|92.5|lý cơ sở dữ liệu hồ sơ quy hoạch thuộc phạm vi quản lý, trách nhiệm của UBND
+3|108.6|cấp xã theo phân cấp; bảo đảm tính đầy đủ, chính xác, kịp thời và đúng quy định.
+3|127.7|+ Thực hiện chia sẻ, đồng bộ dữ liệu quy hoạch với Hệ thống cơ sở dữ liệu
+3|143.8|quốc gia về quy hoạch; khai thác, sử dụng hiệu quả dữ liệu phục vụ công tác quản
+3|159.9|lý nhà nước, chỉ đạo, điều hành và giải quyết thủ tục hành chính tại địa phương.
+3|179.0|+ Bảo đảm hạ tầng công nghệ thông tin, trang thiết bị, phần mềm và các
+3|195.1|điều kiện kỹ thuật cần thiết để kết nối, vận hành, khai thác an toàn, ổn định Hệ
+3|211.2|thống cơ sở dữ liệu quốc gia về quy hoạch; tuân thủ quy định về bảo mật nhà
+3|227.3|nước, an toàn thông tin và an ninh mạng.
+3|246.4|+ Rà soát, đề xuất đơn giản hóa thủ tục hành chính liên quan đến quy hoạch
+3|262.5|trên cơ sở khai thác, tái sử dụng dữ liệu đã được số hóa; thực hiện công khai, minh
+3|278.6|bạch thông tin quy hoạch theo quy định của pháp luật.
+3|297.7|+ Phân công rõ trách nhiệm, bố trí công chức có năng lực thực hiện nhiệm
+3|313.8|vụ; chủ động phối hợp với các cơ quan chuyên môn cấp tỉnh trong quá trình triển
+3|329.9|khai, bảo đảm tiến độ và chất lượng theo yêu cầu.
+3|349.0|* Thời gian thực hiện: Thường xuyên, bám sát lộ trình mục tiêu phấn đấu
+3|365.1|cụ thể nêu tại mục II, Kế hoạch này; đồng thời đảm bảo kịp thời tiến độ khi có
+3|381.2|yêu cầu đột xuất của cơ quan có thẩm quyền.
+3|400.3|2. Nhiệm vụ cụ thể: Phân công theo phụ lục gửi kèm.
+3|419.3|IV. TỔ CHỨC THỰC HIỆN
+3|436.4|1. Phòng Kinh tế xã
+3|456.5|- Là đầu mối tham mưu tổ chức thực hiện Kế hoạch này.
+3|476.6|- Tổ chức thu thập, rà soát, chuẩn hóa, số hóa (GIS hóa) và cập nhật cơ sở
+3|492.7|dữ liệu hồ sơ quy hoạch thuộc phạm vi quản lý của xã; bảo đảm tính đầy đủ, chính
+3|508.8|xác, kịp thời theo quy định.
+3|528.9|- Tham mưu bố trí, quản lý và sử dụng kinh phí từ ngân sách xã và các
+3|545.0|nguồn hợp pháp khác để thực hiện nhiệm vụ xây dựng, cập nhật, vận hành cơ sở
+3|561.1|dữ liệu quy hoạch; bảo đảm tiết kiệm, hiệu quả, đúng quy định của pháp luật về
+3|577.2|ngân sách nhà nước.
+3|597.3|- Phối hợp với các Sở ngành trong việc kết nối, chia sẻ, đồng bộ dữ liệu với
+3|613.4|Hệ thống cơ sở dữ liệu quốc gia về quy hoạch; bảo đảm điều kiện hạ tầng kỹ thuật,
+3|629.5|phần mềm phục vụ khai thác, sử dụng an toàn, hiệu quả.
+3|649.6|- Theo dõi, tổng hợp, báo cáo định kỳ hoặc đột xuất về tình hình triển khai, kết
+3|665.7|quả thực hiện nhiệm vụ xây dựng và quản lý cơ sở dữ liệu quy hoạch trên địa bàn.
+3|685.8|2. Phòng Văn hóa-xã hội; Trung tâm Dịch vụ Sự nghiệp công xã
+3|705.9|Căn cứ chức năng, nhiệm vụ phối hợp với Phòng Kinh tế và các cơ quan,
+3|722.0|đơn vị liên quan tổ chức tuyên truyền, phổ biến nội dung Kế hoạch và các quy
+3|738.1|định về xây dựng, quản lý, khai thác Hệ thống thông tin và cơ sở dữ liệu quốc gia
+3|754.2|về quy hoạch đến cán bộ, công chức và Nhân dân trên địa bàn bằng các hình thức
+3|770.3|phù hợp (hội nghị, hệ thống truyền thanh, trang thông tin điện tử, sinh hoạt cộng
+4|76.4|đồng); đồng thời lồng ghép tuyên truyền về chuyển đổi số, công khai, minh bạch
+4|92.5|thông tin quy hoạch, nâng cao nhận thức và trách nhiệm của tổ chức, cá nhân
+4|108.6|trong việc khai thác, sử dụng thông tin quy hoạch theo đúng quy định pháp luật.
+4|126.7|3. Chủ đầu tư lập quy hoạch trên địa bàn xã
+4|144.8|- Tổ chức lập quy hoạch theo đúng nhiệm vụ được giao, bảo đảm tuân thủ
+4|160.9|quy định của pháp luật về quy hoạch và pháp luật chuyên ngành có liên quan; chịu
+4|177.0|trách nhiệm về chất lượng, tiến độ và tính chính xác của hồ sơ.
+4|195.1|- Thực hiện chuẩn hóa, số hóa (GIS hóa) đầy đủ hồ sơ, bản vẽ, bản đồ và
+4|211.2|dữ liệu quy hoạch; bàn giao sản phẩm (bản giấy và bản điện tử) cho UBND cấp
+4|227.3|xã để quản lý, cập nhật vào Hệ thống cơ sở dữ liệu quốc gia về quy hoạch theo
+4|243.4|quy định.
+4|261.5|- Phối hợp với phòng Kinh tế xã trong việc lấy ý kiến, công bố, công khai
+4|277.6|quy hoạch; thực hiện chế độ báo cáo, lưu trữ hồ sơ và quản lý, sử dụng kinh phí
+4|293.7|đúng quy định.
+4|311.8|Trên đây là Kế hoạch triển khai thực hiện Đề án xây dựng và quản lý hệ
+4|327.9|thống thông tin và cơ sở dữ liệu quốc gia về quy hoạch của tỉnh Phú Thọ trên địa
+4|344.0|bàn xã Yên Lạc. UBND xã yêu cầu các cơ quan, đơn vị nghiêm túc triển khai thực
+4|360.1|hiện hiệu quả các mục tiêu, nhiệm vụ được giao tại Kế hoạch này đảm bảo hiệu
+4|376.2|quả, chất lượng, kịp tiến độ./.
+4|399.8|Nơi nhận: TM. ỦY BAN NHÂN DÂN
+4|413.4|- Chủ tịch, các PCT UBND xã; CHỦ TỊCH
+4|426.1|- Các cơ quan, đơn vị thuộc UBND xã;
+4|438.7|- CVP HĐND&UBND xã;
+4|451.4|- Lưu VT.
+4|511.8|Nguyễn Mạnh Tuấn
+5|60.8|PHỤ LỤC
+5|82.9|Phân công nhiệm vụ cơ quan, đơn vị triển khai thực hiện Đề án xây dựng và quản lý hệ thống thông tin và cơ sở dữ
+5|99.0|liệu quốc gia về quy hoạch của tỉnh Phú Thọ trên địa bàn xã Yên Lạc
+5|120.8|(Kèm theo Kế hoạch số /KH-UBND ngày tháng năm 2026 của UBND xã Yên Lạc)
+5|147.1|Thời gian
+5|160.9|STT Nhiệm vụ Cơ quan chủ trì Cơ quan phối hợp dự kiến Kết quả dự kiến Ghi chú
+5|174.7|hoàn thành
+5|195.1|Từ Quý
+5|210.1|Chuẩn hóa, cập nhật và chia sẻ dữ liệu quy hoạch IV/2026 và Dữ liệu được đồng
+5|217.6|Cơ quan chuyên
+5|225.0|1 với Hệ thống cơ sở dữ liệu quốc gia theo hướng Phòng Kinh tế thực hiện bộ, cập nhật theo
+5|232.5|môn của tỉnh
+5|240.0|dẫn của cấp trên thường quy định
+5|254.9|xuyên
+5|290.0|Khai thác dữ liệu quy hoạch phục vụ giải quyết thủ Giảm thời gian tra
+5|297.5|Các cơ quan, đơn Từ Quý
+5|304.9|2 tục hành chính, công khai thông tin cho tổ chức, cá Phòng Kinh tế cứu, nâng cao minh
+5|312.4|vị liên quan IV/2026
+5|319.9|nhân bạch thông tin
+5|361.1|Văn phòng
+5|376.0|Rà soát, đề xuất đơn giản hóa thủ tục hành chính HĐND&UBND, Danh mục, bộ hồ
+5|383.5|3 Phòng Kinh tế Quý II/2027
+5|391.0|lĩnh vực quy hoạch trên cơ sở khai thác dữ liệu số các cơ quan, đơn sơ quy hoạch
+5|405.9|vị liên quan
+5|442.4|Số hóa các hồ sơ, văn bản, bản đồ quy hoạch hiện có Các cơ quan, đơn
+5|449.9|4 Phòng Kinh tế Quý I/2027 Hồ sơ điện tử
+5|457.4|để tạo lập dữ liệu điện tử vị liên quan
