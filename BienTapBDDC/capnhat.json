@@ -1,23 +1,22 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.19",
+  "phienban": "2026.12.19.2",
   "ngay": "19/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.19.exe",
-  "kichthuoc": 655674,
-  "sha256": "968787838caad1177dc37af652bc006957d01758485cce9350305471357f4dbd",
+  "tep": "CauNoi_BienTapBDDC_2026.12.19.2.exe",
+  "kichthuoc": 655844,
+  "sha256": "6018e35fc0473e46e9fc598a123060f5608b05172150cdccf48aa4c8d5eacedc",
   "thaydoi": [
-    "Ảnh vệ tinh nền lấy từ Esri World Imagery bằng khoá ArcGIS của bạn (theo điều khoản Esri): Bản đồ → Thiết lập ảnh vệ tinh… → dán khoá; góc ảnh ghi Powered by Esri và nguồn ảnh",
-    "Bỏ ảnh vệ tinh Google (điều khoản Google không cho dùng ảnh để trích xuất dữ liệu bản đồ); mở Google Maps tại thửa, chỉ đường vẫn như cũ",
-    "Kê khai đăng ký (Excel): điền dữ liệu vào tệp mẫu kê khai do phần mềm địa chính trên máy bạn xuất ra (chọn một lần) – công cụ không còn kèm mẫu của hãng khác",
-    "Thêm tệp giấy phép bên thứ ba, nguồn dữ liệu, nhãn hiệu; hộp Giới thiệu ghi rõ công cụ độc lập",
-    "Giữ các điểm mới của bản 2026.12.18.4: dữ liệu lưu ở D:\\BienTap-BDDC (giải phóng ổ C)"
+    "Ảnh hàng không của đơn vị (406 tờ, lưới VN-2000 kinh tuyến trục 105°) hiện dưới bản đồ khi bật Ảnh vệ tinh nền – máy đã kích hoạt dùng được ngay, không chọn đường dẫn, không cần khoá ArcGIS",
+    "Giữ nguyên vị trí từng tờ ảnh gốc (không nắn lại); năm chụp ghi mờ giữa từng tờ, vẫn nhìn rõ ảnh",
+    "Bản đồ → Thiết lập ảnh vệ tinh…: chọn Ảnh hàng không trên ảnh vệ tinh Esri / Chỉ ảnh hàng không / Tắt ảnh hàng không",
+    "Giữ các điểm mới của bản 2026.12.19: ảnh vệ tinh Esri bằng khoá ArcGIS của bạn, bỏ ảnh Google, kê khai theo mẫu của máy, giấy phép bên thứ ba"
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.19.exe.btbk",
-  "goi_kichthuoc": 2890697,
-  "goi_sha256": "b177b1646cc5da27976fe023efba3ad91443987a3d17e9bec2484d23f2d6fba2",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.19.exe",
-  "cai_kichthuoc": 2890632,
-  "cai_sha256": "b40d38cd61e5172ac3be02b54226dc04ac3d7e9ef01e05505a44a59472ff7dab",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.19.2.exe.btbk",
+  "goi_kichthuoc": 2900393,
+  "goi_sha256": "b5a34c2acfd135825fa72a1e6eb63c37c3438bf80f8ba0c15b0eeffd236c3b94",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.19.2.exe",
+  "cai_kichthuoc": 2900321,
+  "cai_sha256": "f9ff8297c3478611a467a09379344ae3b4815c9fd019d3ea2c78407cd13fc0fd",
   "khoa": "../khoa.json",
   "kv": 3
 }
