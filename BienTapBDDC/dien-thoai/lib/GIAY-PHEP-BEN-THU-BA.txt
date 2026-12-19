@@ -1,0 +1,40 @@
+GIẤY PHÉP BÊN THỨ BA, NGUỒN DỮ LIỆU VÀ NHÃN HIỆU – BIÊN TẬP BĐĐC
+© Nguyễn Xuân Thủy. Cập nhật 19/12/2026.
+
+Biên Tập BĐĐC là phần mềm độc lập, không liên kết với và không được bảo trợ bởi các hãng có tên dưới đây.
+Công cụ không kèm, không sửa và không bẻ khoá phần mềm của hãng nào. Mỗi máy dùng công cụ phải có bản quyền
+chương trình bản vẽ (MicroStation V8i) và các phần mềm khác mà máy đó dùng.
+
+1. THƯ VIỆN MÃ NGUỒN MỞ ĐI KÈM (trong thư mục lib, mỗi thư viện kèm nguyên văn giấy phép)
+   - PDF.js 3.11.174 (pdfjs-dist, bản legacy) – Mozilla Foundation – giấy phép Apache 2.0 – tệp LICENSE-pdf.js.txt.
+     Dùng để vẽ trang PDF trong khung xem văn bản pháp luật.
+   - SheetJS Community Edition (xlsx 0.18.5) – SheetJS LLC – giấy phép Apache 2.0 – tệp LICENSE-SheetJS.txt.
+     Dùng để đọc, ghi tệp Excel.
+   - sql.js 1.10.3 – các tác giả sql.js – giấy phép MIT – tệp LICENSE-sql.js.txt. Kèm SQLite (phạm vi công cộng).
+     Dùng để đọc tệp cơ sở dữ liệu SQLite trên điện thoại và trình duyệt.
+   - Danh mục đơn vị hành chính (bộ "vietnamese-provinces-database" v5.2.0) – © 2021 Thang Le Quoc – giấy phép MIT,
+     nguyên văn giấy phép ở đầu tệp mã nguồn src/DvhcDanhSach.cs. Dữ liệu gốc là danh mục do cơ quan nhà nước ban hành.
+   - Phông chữ Tinos (Google Fonts) – giấy phép Apache 2.0 – chỉ tải từ fonts.googleapis.com khi dựng trang hồ sơ
+     trên trình duyệt, không đi kèm bộ cài.
+
+2. HÌNH ẢNH, DỮ LIỆU
+   - Ảnh vệ tinh nền: Esri World Imagery, lấy qua ArcGIS Location Platform bằng khoá ArcGIS (API key) của chính người
+     dùng, theo điều khoản của Esri. Góc ảnh luôn ghi "Powered by Esri" và nguồn ảnh (Esri, Maxar, Earthstar Geographics,
+     GIS User Community). Ảnh chỉ hiện dưới nền bản đồ, không in ra, tự xoá khi tắt.
+   - Nền ảnh hàng không (bản điện thoại): ảnh OpenAerialMap, giấy phép mở CC BY 4.0 – ghi nguồn từng ảnh khi hiện.
+   - Từ 19/12/2026 công cụ không còn lấy ảnh Google (điều khoản của Google không cho phân tích ảnh, trích xuất dữ liệu
+     địa lý, lưu ảnh). Lệnh "Mở Google Maps tại thửa", "Chỉ đường" chỉ mở trang Google Maps trong trình duyệt; tệp KML
+     xuất ra để mở bằng Google Earth của người dùng.
+   - Quốc huy trên sổ địa chính, sổ cấp giấy chứng nhận: hình vectơ "Emblem of Vietnam.svg" (Wikimedia Commons, phạm vi
+     công cộng), dùng đúng theo mẫu sổ do pháp luật quy định.
+   - Thư viện văn bản pháp luật: chỉ văn bản lấy từ cổng thông tin chính thức (Chính phủ, Công báo tỉnh, Cơ sở dữ liệu
+     quốc gia về pháp luật, trang thông tin điện tử của xã). Văn bản quy phạm pháp luật, văn bản hành chính không thuộc
+     phạm vi bảo hộ quyền tác giả (khoản 2 Điều 15 Luật Sở hữu trí tuệ).
+   - Mẫu đơn, sổ, phiếu, bản vẽ, trích đo: theo mẫu ban hành kèm thông tư, nghị định; tệp mẫu DGN đi kèm do công cụ tự dựng.
+   - Kê khai đăng ký (Excel): công cụ không kèm mẫu Excel của hãng khác; dữ liệu được điền vào tệp mẫu do phần mềm địa
+     chính trên máy người dùng xuất ra.
+
+3. NHÃN HIỆU
+   MicroStation là nhãn hiệu của Bentley Systems, Incorporated. Esri, ArcGIS là nhãn hiệu của Esri. Google Maps, Google
+   Earth là nhãn hiệu của Google LLC. Các tên phần mềm, dịch vụ khác nhắc tới trong công cụ và hướng dẫn thuộc chủ sở
+   hữu tương ứng; tên được nhắc chỉ để nói công cụ làm việc cùng phần mềm, dịch vụ đó.
