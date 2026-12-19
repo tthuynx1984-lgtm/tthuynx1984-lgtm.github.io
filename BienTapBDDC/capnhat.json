@@ -1,22 +1,24 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.19.3",
+  "phienban": "2026.12.19.4",
   "ngay": "19/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.19.3.exe",
-  "kichthuoc": 655483,
-  "sha256": "526615be1cbb5edffbda059e2f79f77ad98f71e01fee32de9220ac5ec1d34041",
+  "tep": "CauNoi_BienTapBDDC_2026.12.19.4.exe",
+  "kichthuoc": 655814,
+  "sha256": "71753a52731932078c1dab2f9de2d4084d173ff1f39aed12fec8b710853a9660",
   "thaydoi": [
-    "Ảnh nền mặc định là ảnh vệ tinh Esri (máy đã dùng bản 2026.12.19.2 cũng tự về ảnh Esri)",
-    "Bấm biểu tượng ảnh nền trên thanh nút nhanh: hiện hộp Ảnh nền để chọn Ảnh vệ tinh Esri hay Ảnh hàng không (tham khảo), Cập nhật ảnh vệ tinh (tải lại ảnh Esri mới nhất), Tắt ảnh nền",
-    "Ảnh hàng không: năm chụp ghi mờ giữa từng tờ; ngoài vùng có ảnh để nền xám, không lẫn ảnh Esri",
-    "Giữ các điểm mới của bản 2026.12.19.2: ảnh hàng không của đơn vị (406 tờ, VN-2000), máy đã kích hoạt dùng được ngay"
+    "Ghi / Ghi tất cả trong hộp Thông tin thửa đất nhanh hơn khoảng 4 lần, hộp chỉ nạp lại một lần – hết đơ, hết nhấp nháy, không còn hiện thửa khác rồi mới hiện lại đúng",
+    "Sau khi ghi chỉ đọc lại các bản ghi vừa sửa (thửa đang ghi và các thửa cùng người sử dụng đất), không đọc lại cả tệp thuộc tính",
+    "Bảng thông tin thuộc tính đang mở: ghi xong chỉ cập nhật đúng dòng vừa ghi, giữ dòng đang chọn và vị trí cuộn; lệnh khác nạp lại cả bảng cũng chọn lại đúng dòng",
+    "Tô sáng lại đúng thửa đang sáng thì giữ nguyên, bản vẽ không phải vẽ lại – có ảnh nền thao tác nhanh hơn, không nhấp nháy",
+    "Ảnh nền nhẹ hơn: dựng ảnh chừa một nhân xử lý cho chương trình bản vẽ; thu phóng sang chỗ khác thì bỏ ảnh đang dựng dở cho chỗ cũ, dựng ngay cho chỗ mới",
+    "Giữ các điểm mới của bản 2026.12.19.3: ảnh nền mặc định ảnh vệ tinh Esri; bấm biểu tượng ảnh nền để chọn Ảnh Esri / Ảnh hàng không / Cập nhật ảnh vệ tinh / Tắt"
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.19.3.exe.btbk",
-  "goi_kichthuoc": 2902249,
-  "goi_sha256": "e23ff6965f768ccca45436a3ffdbec68af7c279b8cf6e5bb5f953d28ffdb26e8",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.19.3.exe",
-  "cai_kichthuoc": 2902184,
-  "cai_sha256": "0b750592fb597f84957abd27edf34f5c93337cfaf77795b20f4ecfdb4ed8757d",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.19.4.exe.btbk",
+  "goi_kichthuoc": 2906233,
+  "goi_sha256": "caf92bf3b220d2da1c81a0ae582bff89bd333000e7b027a297186b9f95effab8",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.19.4.exe",
+  "cai_kichthuoc": 2906171,
+  "cai_sha256": "502a936f9de36a1bf51e13e3189fd998ccd8275fc54d9006789f370b9e9d841e",
   "khoa": "../khoa.json",
   "kv": 3
 }
