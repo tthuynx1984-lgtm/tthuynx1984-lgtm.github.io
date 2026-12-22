@@ -1,23 +1,21 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.22",
+  "phienban": "2026.12.22.2",
   "ngay": "22/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.22.exe",
-  "kichthuoc": 655559,
-  "sha256": "776c21554774581f19cbe71a97f9e1df50fab29197371f4564f1cf189ea03010",
+  "tep": "CauNoi_BienTapBDDC_2026.12.22.2.exe",
+  "kichthuoc": 655552,
+  "sha256": "63669c61900d23768bd0f1d816ac49a84cbe1e101cea3b986c919457dab76501",
   "thaydoi": [
-    "Hộp Thông tin thửa đất hết giật, nháy: khi ghi, chuyển thửa hộp không vẽ các bước giữa chừng (lưới xoá trắng, ô nhảy chỗ) – xong vẽ lại cả hộp một lần",
-    "Mọi lưới trong các hộp thoại vẽ đệm: nạp lại, cuộn không nhấp nháy; bảng thông tin thuộc tính nạp lại cả bảng cũng không vẽ giữa chừng",
-    "Thông báo Đã lưu thành công không hiện ngay dưới con trỏ chuột – bấm Ghi tất cả lần nữa không trúng nút Mở thư mục của thông báo",
-    "Ghi một lần nhiều trường: dữ liệu thửa trên máy ghi một lần; nhật ký ghi thời gian từng bước mỗi lần ghi thông tin thửa",
-    "Giữ các điểm mới của bản 2026.12.19.4: ghi thông tin thửa chỉ đọc lại bản ghi vừa sửa, bảng thuộc tính chỉ cập nhật dòng vừa ghi, giữ dòng đang chọn; ảnh nền chừa một nhân xử lý"
+    "Hộp Thông tin thửa đất: khi ghi dừng vẽ cả các trang thẻ (Thửa đất, Toạ độ đỉnh, cạnh) – vùng mục đích sử dụng, người sử dụng đất không còn xoá trắng, vẽ lại từng phần",
+    "Nhật ký mỗi lần ghi thông tin thửa ghi thời gian từng bước khi nạp lại, vẽ lại hộp – để tìm chỗ còn chậm",
+    "Giữ các điểm mới của bản 2026.12.22: hộp không vẽ các bước giữa chừng khi ghi, chuyển thửa; mọi lưới vẽ đệm; thông báo đã lưu không hiện dưới con trỏ chuột"
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.22.exe.btbk",
-  "goi_kichthuoc": 2907929,
-  "goi_sha256": "1bce776d0f6fa6817a7f8303b46279344da091cbd7d7167c90039dc9196afa9b",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.22.exe",
-  "cai_kichthuoc": 2907868,
-  "cai_sha256": "58b62dfb38694478d643bdd943d1ac98338ba5480391446478457d1a16f25046",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.22.2.exe.btbk",
+  "goi_kichthuoc": 2908713,
+  "goi_sha256": "492ef97828dd72a103cd622cadab6438a6921526a722af5702ea96e59b9b3401",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.22.2.exe",
+  "cai_kichthuoc": 2908655,
+  "cai_sha256": "850de04808a58d1a7930e58a28a163e4605f5f7d1d1548e4200921e3a13d708a",
   "khoa": "../khoa.json",
   "kv": 3
 }
