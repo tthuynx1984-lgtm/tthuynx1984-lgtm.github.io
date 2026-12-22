@@ -1,22 +1,21 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.22.4",
+  "phienban": "2026.12.22.5",
   "ngay": "22/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.22.4.exe",
-  "kichthuoc": 655468,
-  "sha256": "4c7942e4bf8403ee2f38705ff9ce0aaaac79a3fcdaf76628cedbd045179ac1a8",
+  "tep": "CauNoi_BienTapBDDC_2026.12.22.5.exe",
+  "kichthuoc": 655368,
+  "sha256": "e1b3b3feea730e327f706779795857f7f56240b02cd09437ed25901647a45df4",
   "thaydoi": [
-    "Ghi thông tin thửa đất mà không đổi số thửa: chỉ đồng bộ chữ loại đất, diện tích của nhãn đang có với dữ liệu – không vẽ lại nhãn, không chuyển sang level 49",
-    "Đổi số thửa: vẽ lại nhãn, nhãn cũ chuyển sang level 49 như trước; thửa chưa có nhãn: vẽ nhãn",
-    "Ô tích cuối hộp: \"Cập nhật nhãn sau khi ghi (đổi số thửa: vẽ lại, nhãn cũ sang level 49)\"; bản điện thoại làm giống hệt",
-    "Giữ các điểm mới của bản 2026.12.22.3: hộp Thông tin thửa đất ghi nhanh, không giật, không nháy"
+    "Đồng bộ nhãn khi ghi thông tin thửa: nhận cả chữ trong ô nhãn ở level khác level nhãn đang thiết lập (trừ level nhãn cũ) – nhãn dạng ô đổi đúng chữ loại đất",
+    "Nhật ký ghi chi tiết từng lần đồng bộ nhãn (để kiểm tra khi nhãn chưa đổi)",
+    "Giữ các điểm mới của bản 2026.12.22.4: ghi thông tin thửa không đổi số thửa thì chỉ đồng bộ chữ nhãn đang có – không vẽ lại, không chuyển sang level 49"
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.22.4.exe.btbk",
-  "goi_kichthuoc": 2915465,
-  "goi_sha256": "3b6477db9fc298cdd706a18181cb12f4ec435fcd8d5495402953f7291612f489",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.22.4.exe",
-  "cai_kichthuoc": 2915402,
-  "cai_sha256": "c2e49c65da8a3164c723a6080dba33a3838f51d0fb7932261ec679ddb9b0df4e",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.22.5.exe.btbk",
+  "goi_kichthuoc": 2913673,
+  "goi_sha256": "44e4b2762d5001e32586a89acfb9578d542f33f287620b85be0b804e7c73e053",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.22.5.exe",
+  "cai_kichthuoc": 2913602,
+  "cai_sha256": "2cbf0b804c6bff8829b0c6427255b8ed25501b38dd9379db6f87ebadd0896da9",
   "khoa": "../khoa.json",
   "kv": 3
 }
