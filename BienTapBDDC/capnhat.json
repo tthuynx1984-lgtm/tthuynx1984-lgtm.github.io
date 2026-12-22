@@ -1,22 +1,22 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.22.3",
+  "phienban": "2026.12.22.4",
   "ngay": "22/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.22.3.exe",
-  "kichthuoc": 655501,
-  "sha256": "a2ad0a890b8fc5ed277b5d5166ec36809c859bda8c7a1a25c1b5eb309395fe1a",
+  "tep": "CauNoi_BienTapBDDC_2026.12.22.4.exe",
+  "kichthuoc": 655468,
+  "sha256": "4c7942e4bf8403ee2f38705ff9ce0aaaac79a3fcdaf76628cedbd045179ac1a8",
   "thaydoi": [
-    "Hộp Thông tin thửa đất: ghi nhanh, không giật, không nháy – dòng trạng thái cuối hộp không còn đổi cỡ qua lại (trước: mỗi lần đổi chữ, cả hộp dàn lại 4 lần, dòng nút nhảy)",
-    "Trong lúc ghi, hộp dừng dàn trang tới khi nạp xong – không vẽ lại dở dang giữa chừng",
-    "Ghi mà số thửa, loại đất không đổi thì không vẽ lại nhãn thửa (trước: thửa nhiều mục đích ghi lần nào cũng vẽ lại nhãn, thêm khoảng 1 giây)",
-    "Giữ các điểm mới của bản 2026.12.22.2: dừng vẽ cả các trang thẻ khi ghi; nhật ký thời gian từng bước khi ghi"
+    "Ghi thông tin thửa đất mà không đổi số thửa: chỉ đồng bộ chữ loại đất, diện tích của nhãn đang có với dữ liệu – không vẽ lại nhãn, không chuyển sang level 49",
+    "Đổi số thửa: vẽ lại nhãn, nhãn cũ chuyển sang level 49 như trước; thửa chưa có nhãn: vẽ nhãn",
+    "Ô tích cuối hộp: \"Cập nhật nhãn sau khi ghi (đổi số thửa: vẽ lại, nhãn cũ sang level 49)\"; bản điện thoại làm giống hệt",
+    "Giữ các điểm mới của bản 2026.12.22.3: hộp Thông tin thửa đất ghi nhanh, không giật, không nháy"
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.22.3.exe.btbk",
-  "goi_kichthuoc": 2909769,
-  "goi_sha256": "5d990eb1606fea1405e98727c5f73b8b13a61bdc354ab4415df266f260c11f0d",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.22.3.exe",
-  "cai_kichthuoc": 2909708,
-  "cai_sha256": "f78ff37d2bd99aaf3d431f8ad1e7183bd31c81e35993d9e423dc6ae7e49e762e",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.22.4.exe.btbk",
+  "goi_kichthuoc": 2915465,
+  "goi_sha256": "3b6477db9fc298cdd706a18181cb12f4ec435fcd8d5495402953f7291612f489",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.22.4.exe",
+  "cai_kichthuoc": 2915402,
+  "cai_sha256": "c2e49c65da8a3164c723a6080dba33a3838f51d0fb7932261ec679ddb9b0df4e",
   "khoa": "../khoa.json",
   "kv": 3
 }
