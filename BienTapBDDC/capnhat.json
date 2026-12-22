@@ -1,21 +1,22 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.22.2",
+  "phienban": "2026.12.22.3",
   "ngay": "22/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.22.2.exe",
-  "kichthuoc": 655552,
-  "sha256": "63669c61900d23768bd0f1d816ac49a84cbe1e101cea3b986c919457dab76501",
+  "tep": "CauNoi_BienTapBDDC_2026.12.22.3.exe",
+  "kichthuoc": 655501,
+  "sha256": "a2ad0a890b8fc5ed277b5d5166ec36809c859bda8c7a1a25c1b5eb309395fe1a",
   "thaydoi": [
-    "Hộp Thông tin thửa đất: khi ghi dừng vẽ cả các trang thẻ (Thửa đất, Toạ độ đỉnh, cạnh) – vùng mục đích sử dụng, người sử dụng đất không còn xoá trắng, vẽ lại từng phần",
-    "Nhật ký mỗi lần ghi thông tin thửa ghi thời gian từng bước khi nạp lại, vẽ lại hộp – để tìm chỗ còn chậm",
-    "Giữ các điểm mới của bản 2026.12.22: hộp không vẽ các bước giữa chừng khi ghi, chuyển thửa; mọi lưới vẽ đệm; thông báo đã lưu không hiện dưới con trỏ chuột"
+    "Hộp Thông tin thửa đất: ghi nhanh, không giật, không nháy – dòng trạng thái cuối hộp không còn đổi cỡ qua lại (trước: mỗi lần đổi chữ, cả hộp dàn lại 4 lần, dòng nút nhảy)",
+    "Trong lúc ghi, hộp dừng dàn trang tới khi nạp xong – không vẽ lại dở dang giữa chừng",
+    "Ghi mà số thửa, loại đất không đổi thì không vẽ lại nhãn thửa (trước: thửa nhiều mục đích ghi lần nào cũng vẽ lại nhãn, thêm khoảng 1 giây)",
+    "Giữ các điểm mới của bản 2026.12.22.2: dừng vẽ cả các trang thẻ khi ghi; nhật ký thời gian từng bước khi ghi"
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.22.2.exe.btbk",
-  "goi_kichthuoc": 2908713,
-  "goi_sha256": "492ef97828dd72a103cd622cadab6438a6921526a722af5702ea96e59b9b3401",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.22.2.exe",
-  "cai_kichthuoc": 2908655,
-  "cai_sha256": "850de04808a58d1a7930e58a28a163e4605f5f7d1d1548e4200921e3a13d708a",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.22.3.exe.btbk",
+  "goi_kichthuoc": 2909769,
+  "goi_sha256": "5d990eb1606fea1405e98727c5f73b8b13a61bdc354ab4415df266f260c11f0d",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.22.3.exe",
+  "cai_kichthuoc": 2909708,
+  "cai_sha256": "f78ff37d2bd99aaf3d431f8ad1e7183bd31c81e35993d9e423dc6ae7e49e762e",
   "khoa": "../khoa.json",
   "kv": 3
 }
