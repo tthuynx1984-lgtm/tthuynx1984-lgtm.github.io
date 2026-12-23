@@ -1,11 +1,12 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.23.2",
-  "ngay": "23/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.23.2.exe",
-  "kichthuoc": 669543,
-  "sha256": "d6e986fbaa6c7f4f5e333a558b027d5832b4f4014c5d089b142b3c9f4a378cc1",
+  "phienban": "2026.12.24",
+  "ngay": "24/12/2026",
+  "tep": "CauNoi_BienTapBDDC_2026.12.24.exe",
+  "kichthuoc": 669434,
+  "sha256": "7093adf93215319c4fe7f3ff37ec3eb30270cee07664b4fe44fb46c7d07967d3",
   "thaydoi": [
+    "Cửa sổ khởi động và Giới thiệu: tiêu đề đổi thành \"Thông báo\"",
     "Đồng bộ thuộc tính .ttpt và .gtp: ghi nhanh hơn trên ổ cứng thường",
     "Phần mềm địa chính gốc xoá trống địa chỉ, ghi chú, tên chủ: công cụ để trống theo, không còn hiện và ghi ngược giá trị cũ",
     "Sửa ở phần mềm địa chính gốc không còn bị hỏi nhầm \"máy khác lưu đè\"",
@@ -13,14 +14,14 @@
     "Diện tích loại đất không sửa thì giữ đủ số lẻ, không ghi số đã làm tròn",
     "Hai tờ bản đồ cùng tên ở hai xã: dữ liệu giữ trên máy không còn lẫn nhau",
     "Cập nhật phiên bản không tạo lại biểu tượng trên màn hình nền nếu bạn đã bỏ",
-    "Giữ các điểm mới của bản 2026.12.23: tệp thuộc tính .ttpt, đồng bộ hai chiều với .gtp, hộp chọn tờ bản đồ mới, thông báo bản quyền"
+    "Giữ các điểm mới của bản 2026.12.23 và 2026.12.23.2: tệp thuộc tính .ttpt, đồng bộ hai chiều với .gtp, hộp chọn tờ bản đồ mới"
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.23.2.exe.btbk",
-  "goi_kichthuoc": 3088297,
-  "goi_sha256": "271bdfe18a197540d82d9fd1556f3dd5978c95e927f9925e345ff9fde904c54c",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.23.2.exe",
-  "cai_kichthuoc": 3088230,
-  "cai_sha256": "fc63a18c13e24fe424152bb40852f7b869df9e74132d313b988091c84b3040b3",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.24.exe.btbk",
+  "goi_kichthuoc": 3088041,
+  "goi_sha256": "0ebf106a9a3f87baade5bd33aaa86bd8cc640b868080d7b9bb8d38a3496c5915",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.24.exe",
+  "cai_kichthuoc": 3087983,
+  "cai_sha256": "61b2328a840221c0cebe0cd4dd2a8d848c212718b5ac3e1d98969145cfaf5f64",
   "khoa": "../khoa.json",
   "kv": 3
 }

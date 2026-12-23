@@ -33,3 +33,4 @@ Kích hoạt bằng mã MAPDGN-… như bản máy tính (chưa kích hoạt ch�
 22/12/2026 (5) (2026.12.22.5): cùng phiên bản với bản Windows 2026.12.22.5 – bản Windows: đồng bộ nhãn khi ghi thông tin thửa nhận cả chữ trong ô nhãn ở level khác, nhật ký chi tiết; bản điện thoại giữ nguyên cách dùng của bản 22/12/2026 (4).
 23/12/2026 (2026.12.23): cùng phiên bản với bản Windows 2026.12.23 – bản Windows: thuộc tính tự đồng bộ sang tệp .gtp ngay khi chỉnh lý; thông báo bản quyền trong Giới thiệu; bản điện thoại giữ nguyên cách lưu, cách dùng của bản trước.
 23/12/2026 (2) (2026.12.23.2): cùng phiên bản với bản Windows 2026.12.23.2 – bản Windows: đồng bộ thuộc tính với phần mềm địa chính gốc nhanh hơn, sửa các lỗi thấy khi thử trên máy thật; bản điện thoại giữ nguyên cách lưu, cách dùng của bản trước.
+24/12/2026 (2026.12.24): tiêu đề trong Giới thiệu đổi thành "Thông báo", cùng phiên bản với bản Windows 2026.12.24.
