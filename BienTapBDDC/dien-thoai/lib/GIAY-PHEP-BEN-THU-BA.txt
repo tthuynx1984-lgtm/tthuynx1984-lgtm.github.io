@@ -1,5 +1,5 @@
 GIẤY PHÉP BÊN THỨ BA, NGUỒN DỮ LIỆU VÀ NHÃN HIỆU – BIÊN TẬP BĐĐC
-© Nguyễn Xuân Thủy. Cập nhật 19/12/2026.
+© Nguyễn Xuân Thủy. Cập nhật 23/12/2026.
 
 Biên Tập BĐĐC là phần mềm độc lập, không liên kết với và không được bảo trợ bởi các hãng có tên dưới đây.
 Công cụ không kèm, không sửa và không bẻ khoá phần mềm của hãng nào. Mỗi máy dùng công cụ phải có bản quyền
@@ -34,7 +34,22 @@ chương trình bản vẽ (MicroStation V8i) và các phần mềm khác mà m�
    - Kê khai đăng ký (Excel): công cụ không kèm mẫu Excel của hãng khác; dữ liệu được điền vào tệp mẫu do phần mềm địa
      chính trên máy người dùng xuất ra.
 
-3. NHÃN HIỆU
-   MicroStation là nhãn hiệu của Bentley Systems, Incorporated. Esri, ArcGIS là nhãn hiệu của Esri. Google Maps, Google
+3. TỆP THUỘC TÍNH .TTPT, TỆP .GTP VÀ PHẦN MỀM GCADAS
+   - gCadas là phần mềm của Công ty Cổ phần Công nghệ thông tin Địa lý eK (eKGIS), Giấy chứng nhận đăng ký quyền tác giả
+     số 6184/2016/QTG ngày 10/11/2016 do Cục Bản quyền tác giả cấp. Mọi quyền đối với gCadas thuộc về eKGIS.
+   - Biên Tập BĐĐC là sản phẩm độc lập, không do eKGIS phát hành, bảo trợ hay xác nhận; không kèm chương trình, mã nguồn,
+     biểu tượng, tệp mẫu của gCadas; không thay thế bản quyền gCadas và không can thiệp vào khoá bản quyền của gCadas.
+   - Dữ liệu thuộc tính của ứng dụng được kế thừa từ dữ liệu thuộc tính tạo lập ban đầu.
+   - Tệp .ttpt là tệp của công cụ, cách sắp xếp dữ liệu do công cụ tự đặt. Dữ liệu trong tệp (thửa đất, người sử dụng đất,
+     giấy tờ…) do đơn vị sử dụng lập và quản lý; đơn vị tự bảo quản tệp vì trong đó có thông tin cá nhân.
+   - Công cụ đọc và ghi trực tiếp tệp .gtp để đồng bộ dữ liệu của chính đơn vị sử dụng, phục vụ công tác đo đạc, chỉnh lý
+     bản đồ địa chính. Chỉ dùng với tệp .gtp mà đơn vị có quyền quản lý, sử dụng.
+   - Máy, đơn vị dùng gCadas phải có bản quyền hợp lệ và tuân thủ hợp đồng, điều khoản của eKGIS. Thông báo này không phải
+     là sự cho phép của eKGIS: hợp đồng, điều khoản có yêu cầu thì đơn vị phải được eKGIS đồng ý trước khi đồng bộ sang
+     tệp .gtp. Khi chưa được đồng ý, dùng chức năng xuất, nhập Excel có sẵn của gCadas để trao đổi dữ liệu.
+   - eKGIS hoặc chủ sở hữu quyền có ý kiến về nội dung này: liên hệ tác giả Nguyễn Xuân Thủy để được xem xét, điều chỉnh.
+
+4. NHÃN HIỆU
+   MicroStation là nhãn hiệu của Bentley Systems, Incorporated. gCadas là tên phần mềm của eKGIS. Esri, ArcGIS là nhãn hiệu của Esri. Google Maps, Google
    Earth là nhãn hiệu của Google LLC. Các tên phần mềm, dịch vụ khác nhắc tới trong công cụ và hướng dẫn thuộc chủ sở
    hữu tương ứng; tên được nhắc chỉ để nói công cụ làm việc cùng phần mềm, dịch vụ đó.
