@@ -36,3 +36,4 @@ Kích hoạt bằng mã MAPDGN-… như bản máy tính (chưa kích hoạt ch�
 24/12/2026 (2026.12.24): tiêu đề trong Giới thiệu đổi thành "Thông báo", cùng phiên bản với bản Windows 2026.12.24.
 24/12/2026 (2) (2026.12.24): màn hình đầu luôn hiện Thông báo; mở bản đồ tự tạo tệp thuộc tính .ttpt cùng tên, kết nối thuộc tính ban đầu là nạp nguyên trạng, sửa đến đâu ghi cả hai tệp đến đó; iPhone lưu cả hai tệp ra Tệp một lần; tự tải bản mới khi mở ứng dụng.
 24/12/2026 (2026.12.24.2): kết nối thẳng được tệp .ttpt, không cần thuộc tính ban đầu; sửa trên .ttpt tự đưa vào thuộc tính ban đầu khi kết nối tệp cùng tên; giao diện ghi “thuộc tính ban đầu” thay cho đuôi tệp; hộp chọn tệp trên iPhone không còn làm mờ tệp .ttpt.
+24/12/2026 (2026.12.24.3): hỏi rồi điền số thửa còn trống hoặc số 0 theo nhãn bản đồ; .ttpt đủ mọi thửa; cột Ký hiệu, Loại đất lấy theo bảng mục đích sử dụng; gạch nhãn thửa không bị báo đầu đường hở.
