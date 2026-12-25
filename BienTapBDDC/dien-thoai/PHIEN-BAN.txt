@@ -38,3 +38,4 @@ Kích hoạt bằng mã MAPDGN-… như bản máy tính (chưa kích hoạt ch�
 24/12/2026 (2026.12.24.2): kết nối thẳng được tệp .ttpt, không cần thuộc tính ban đầu; sửa trên .ttpt tự đưa vào thuộc tính ban đầu khi kết nối tệp cùng tên; giao diện ghi “thuộc tính ban đầu” thay cho đuôi tệp; hộp chọn tệp trên iPhone không còn làm mờ tệp .ttpt.
 24/12/2026 (2026.12.24.3): hỏi rồi điền số thửa còn trống hoặc số 0 theo nhãn bản đồ; .ttpt đủ mọi thửa; cột Ký hiệu, Loại đất lấy theo bảng mục đích sử dụng; gạch nhãn thửa không bị báo đầu đường hở.
 25/12/2026 (2026.12.25): nhập, xuất kê khai đăng ký Excel (.xls) đủ trang, đủ cột như tệp của phần mềm địa chính; hộp Kết nối có nút Tạo tệp mới tạo tệp .ttpt của tờ đang mở.
+25/12/2026 (2026.12.25.2): sửa năm chụp của ảnh hàng không trên từng tờ (ảnh màu năm 2011, ảnh đen trắng năm 2005); hộp Ảnh nền ghi đúng năm.
