@@ -1,22 +1,23 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.26.3",
+  "phienban": "2026.12.26.4",
   "ngay": "26/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.26.3.exe",
-  "kichthuoc": 668977,
-  "sha256": "aa4c968bd72b13846761eefee27d1c7c903a5e29376b43593666eb95ff9029f2",
+  "tep": "CauNoi_BienTapBDDC_2026.12.26.4.exe",
+  "kichthuoc": 669269,
+  "sha256": "8c28d06aca96404d3d5cd63d024fdb774f5a420c90ad8f110e5ec6ec502a75b4",
   "thaydoi": [
-    "Ảnh các năm: ghi mờ năm chụp ngay trên ảnh nền, đúng năm chụp thật của từng chỗ (có đợt ảnh ghép từ nhiều năm)",
-    "Ảnh các năm: chỉ giữ 11 năm thấy rõ nhà, ranh thửa: 2002, 2005, 2010, 2011, 2017, 2019, 2020, 2021, 2022, 2025, 2026",
-    "Năm 2005 và 2011 dùng ảnh hàng không của đơn vị, nét hơn trước nhiều",
-    "Giữ các điểm mới của bản 2026.12.26.2: nút Ảnh vệ tinh các năm… ở menu Bản đồ và thanh công cụ"
+    "Tìm và sửa lỗi: đầu ranh thửa chạm mép đường, mương (level 23, 31, 32) không còn bị báo nhầm là đầu hở khi tờ đã kết nối tệp thuộc tính",
+    "Ảnh các năm: vùng thiếu được bù bằng năm rõ nét gần nhất, năm chụp thật ghi mờ ngay trên ảnh",
+    "Ảnh các năm: tên năm theo đúng năm chụp, ảnh ghép nhiều năm ghi dạng 2025-2026",
+    "Điện thoại: tạo thửa đủ các thửa giáp đường, mương như bản máy tính; hết vạch đen giữa các ô ảnh",
+    "Giữ các điểm mới của bản 2026.12.26.3: chỉ còn 11 mục ảnh thấy rõ nhà, ranh thửa"
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.26.3.exe.btbk",
-  "goi_kichthuoc": 3119737,
-  "goi_sha256": "5e1e8cfd2a4c6e0b6dc7b0673e158ab0e2472a0b47fe7c07dd65d173dda4fa8a",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.26.3.exe",
-  "cai_kichthuoc": 3119679,
-  "cai_sha256": "522a71670343710b418041a797585fedf985483b666249ab1a1571bf994cb244",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.26.4.exe.btbk",
+  "goi_kichthuoc": 3122217,
+  "goi_sha256": "380b8c92f4f8413c4a018ec76c3e0457c4519eb7b4fc37e0a9e14f61f54b2552",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.26.4.exe",
+  "cai_kichthuoc": 3122159,
+  "cai_sha256": "b38b0bb5d2cb59649cf4bb77e1dad675665ece274e8e55827095ccd6e1ca0456",
   "khoa": "../khoa.json",
   "kv": 3
 }

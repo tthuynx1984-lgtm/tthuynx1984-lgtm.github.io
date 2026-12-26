@@ -42,3 +42,4 @@ Kích hoạt bằng mã MAPDGN-… như bản máy tính (chưa kích hoạt ch�
 26/12/2026 (2026.12.26): Ảnh nền thêm Ảnh vệ tinh 1980 (đen trắng, chụp 05/10/1980, khoảng 10 m mỗi điểm ảnh) để xem hiện trạng cũ; lấp đoạn trắng ở 32 tờ ảnh hàng không.
 26/12/2026 (2026.12.26.2): Ảnh nền → Các năm: xem ảnh vệ tinh từng năm từ 1972 đến 2026 bằng thanh trượt; bỏ ảnh 1980.
 26/12/2026 (2026.12.26.3): Ảnh nền → Các năm: ghi mờ năm chụp ngay trên ảnh; chỉ giữ 11 năm thấy rõ nhà, ranh thửa.
+26/12/2026 (2026.12.26.4): hết báo nhầm đầu hở ở chỗ ranh chạm đường, mương; ảnh các năm bù vùng thiếu bằng năm nét gần nhất, tên năm theo đúng năm chụp (vd 2025-2026); hết vạch đen giữa các ô ảnh.
