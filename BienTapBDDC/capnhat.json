@@ -1,22 +1,23 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.26.6",
+  "phienban": "2026.12.26.7",
   "ngay": "26/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.26.6.exe",
-  "kichthuoc": 669449,
-  "sha256": "cd9a5b99642243327a2d07e91c6954ea7595013abe94fbe0c346f8bc31dd2319",
+  "tep": "CauNoi_BienTapBDDC_2026.12.26.7.exe",
+  "kichthuoc": 669162,
+  "sha256": "b432ac168550a23ef09d03456d385d76bb38d61945eacd216dba015f3d385a47",
   "thaydoi": [
+    "Đổi năm khi so sánh nhanh hơn nhiều: ảnh thô hiện ngay rồi nét dần, hai bên tải cùng lúc, các năm đã xem và năm kề giữ sẵn.",
     "So sánh ảnh hai năm: hai danh sách năm luôn hiện ở hai bên, bấm năm nào đổi ngay năm đó.",
     "So sánh ảnh hai năm (menu Bản đồ, cạnh Ảnh vệ tinh các năm): hai ảnh thật chồng lên nhau, kéo vạch giữa để thấy nhà, đường nào mới xuất hiện.",
     "Tự báo chỗ mới: nhãn \"Mới 2026\" (theo năm chụp thật) có mũi tên chỉ vào, nút Chỗ mới trước / sau để xem lần lượt. Đây là gợi ý, cần kiểm lại bằng mắt.",
     "Ảnh các năm được bù chỗ mờ bằng năm nét gần nhất, ghi đúng năm chụp."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.26.6.exe.btbk",
-  "goi_kichthuoc": 3135417,
-  "goi_sha256": "f9dc997396b41f86adcf35a2e1be28561dc16a7e0c2819d68ee73a2ef51b9606",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.26.6.exe",
-  "cai_kichthuoc": 3135357,
-  "cai_sha256": "871a1c6d00d8e064eb507ee3509acddd8ff0016a0ab87f58b5c0bfbed1b45c58",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.26.7.exe.btbk",
+  "goi_kichthuoc": 3138313,
+  "goi_sha256": "f43880175f23d0ecd3f9fda9d71e5e347dd3643de4876a2736ca51218393d618",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.26.7.exe",
+  "cai_kichthuoc": 3138246,
+  "cai_sha256": "ab4a202ec972abadd663b9ae53680a428bbe2bc8528d70488c4b50373a20c238",
   "khoa": "../khoa.json",
   "kv": 3
 }
