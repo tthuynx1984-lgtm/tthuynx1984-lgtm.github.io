@@ -1,21 +1,21 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.25.2",
-  "ngay": "25/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.25.2.exe",
-  "kichthuoc": 669128,
-  "sha256": "3acf9c1b0f765f46954f123e22d03b71b255464438811870d04a4b4e79559230",
+  "phienban": "2026.12.26",
+  "ngay": "26/12/2026",
+  "tep": "CauNoi_BienTapBDDC_2026.12.26.exe",
+  "kichthuoc": 669115,
+  "sha256": "77db3516ec4b5aa8a01201516840076499abb79db84c18d1a5da0f5e6df100f7",
   "thaydoi": [
-    "Ảnh hàng không của đơn vị: sửa năm chụp ghi trên từng tờ cho đúng – 324 tờ màu là năm 2011, 82 tờ đen trắng là năm 2005 (trước đây ghi nhầm theo ngày lưu tệp)",
-    "Hộp Ảnh nền ghi đúng năm của bộ ảnh hàng không",
-    "Giữ các điểm mới của bản 2026.12.25: nhập, xuất kê khai đăng ký Excel đủ trang, đủ cột; Tạo tệp mới là tạo tệp .ttpt"
+    "Ảnh nền có thêm Ảnh vệ tinh 1980 (tham khảo): ảnh đen trắng chụp ngày 05/10/1980 phủ cả 31 mảnh chưa có ảnh hàng không, để xem hiện trạng cũ, đối chiếu với bản đồ 299 – khoảng 10 m mỗi điểm ảnh, sai số vị trí 10–20 m, có chỗ bị mây che",
+    "Ảnh hàng không: lấp các đoạn trắng bị khoét nhầm ở 32 tờ",
+    "Giữ các điểm mới của bản 2026.12.25.2: năm chụp ghi đúng trên từng tờ ảnh hàng không"
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.25.2.exe.btbk",
-  "goi_kichthuoc": 3114457,
-  "goi_sha256": "0d58de388a84b42bb40c9d8d6e1d21fbdb08ffaa0e2d53457db3f9adff4897db",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.25.2.exe",
-  "cai_kichthuoc": 3114388,
-  "cai_sha256": "671b529ae428deffb217a8e0b299fdfeea5d0fa72bc348eb2b3311cf7283c46d",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.26.exe.btbk",
+  "goi_kichthuoc": 3115145,
+  "goi_sha256": "91aa580cfe3ff1e79e210220d36a5b874ac1f38753306ca2b0ecd71c3efee7ae",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.26.exe",
+  "cai_kichthuoc": 3115085,
+  "cai_sha256": "0f8d30519d2d2e1a7bcc39bf501bd61c9d1039947134ea01be4757de8b188f6a",
   "khoa": "../khoa.json",
   "kv": 3
 }
