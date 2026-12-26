@@ -40,3 +40,4 @@ Kích hoạt bằng mã MAPDGN-… như bản máy tính (chưa kích hoạt ch�
 25/12/2026 (2026.12.25): nhập, xuất kê khai đăng ký Excel (.xls) đủ trang, đủ cột như tệp của phần mềm địa chính; hộp Kết nối có nút Tạo tệp mới tạo tệp .ttpt của tờ đang mở.
 25/12/2026 (2026.12.25.2): sửa năm chụp của ảnh hàng không trên từng tờ (ảnh màu năm 2011, ảnh đen trắng năm 2005); hộp Ảnh nền ghi đúng năm.
 26/12/2026 (2026.12.26): Ảnh nền thêm Ảnh vệ tinh 1980 (đen trắng, chụp 05/10/1980, khoảng 10 m mỗi điểm ảnh) để xem hiện trạng cũ; lấp đoạn trắng ở 32 tờ ảnh hàng không.
+26/12/2026 (2026.12.26.2): Ảnh nền → Các năm: xem ảnh vệ tinh từng năm từ 1972 đến 2026 bằng thanh trượt; bỏ ảnh 1980.

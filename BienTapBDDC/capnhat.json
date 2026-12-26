@@ -1,21 +1,23 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.26",
+  "phienban": "2026.12.26.2",
   "ngay": "26/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.26.exe",
-  "kichthuoc": 669115,
-  "sha256": "77db3516ec4b5aa8a01201516840076499abb79db84c18d1a5da0f5e6df100f7",
+  "tep": "CauNoi_BienTapBDDC_2026.12.26.2.exe",
+  "kichthuoc": 669167,
+  "sha256": "580052c86e4b45e398ce0bcbe6619c4b0a03692a4cc99792797ca7b38f3f7fe8",
   "thaydoi": [
-    "Ảnh nền có thêm Ảnh vệ tinh 1980 (tham khảo): ảnh đen trắng chụp ngày 05/10/1980 phủ cả 31 mảnh chưa có ảnh hàng không, để xem hiện trạng cũ, đối chiếu với bản đồ 299 – khoảng 10 m mỗi điểm ảnh, sai số vị trí 10–20 m, có chỗ bị mây che",
-    "Ảnh hàng không: lấp các đoạn trắng bị khoét nhầm ở 32 tờ",
-    "Giữ các điểm mới của bản 2026.12.25.2: năm chụp ghi đúng trên từng tờ ảnh hàng không"
+    "Nút mới Ảnh vệ tinh các năm… (menu Bản đồ và thanh công cụ): kéo thanh trượt hoặc chọn năm từ 1972 đến 2026, ảnh nền đổi theo năm đó",
+    "Năm có ảnh nét, thấy nhà và bờ ruộng: 2002, 2010, 2017, 2019, 2020, 2021, 2022, 2025, 2026 (cần mạng, xem trực tiếp từ Esri)",
+    "Các năm còn lại từ 1986 là ảnh Landsat, Sentinel-2, mỗi điểm ảnh 10–30 m: xem được sông, đường, làng, khu đất san lấp; không thấy bờ thửa. Chỉ để tham khảo",
+    "Bỏ ảnh nền 1980 vì quá mờ",
+    "Giữ các điểm mới của bản 2026.12.26: lấp các đoạn trắng ở 32 tờ ảnh hàng không"
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.26.exe.btbk",
-  "goi_kichthuoc": 3115145,
-  "goi_sha256": "91aa580cfe3ff1e79e210220d36a5b874ac1f38753306ca2b0ecd71c3efee7ae",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.26.exe",
-  "cai_kichthuoc": 3115085,
-  "cai_sha256": "0f8d30519d2d2e1a7bcc39bf501bd61c9d1039947134ea01be4757de8b188f6a",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.26.2.exe.btbk",
+  "goi_kichthuoc": 3119001,
+  "goi_sha256": "6454c1b5924169eda28bb9938100a67b149c130decd91b41d8704078d0b671e0",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.26.2.exe",
+  "cai_kichthuoc": 3118932,
+  "cai_sha256": "88a0cc569e92673941363921ce7296e79fd3ae11509899baf06020641a05253a",
   "khoa": "../khoa.json",
   "kv": 3
 }
