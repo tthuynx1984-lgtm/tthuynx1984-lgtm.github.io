@@ -1,23 +1,23 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.28",
+  "phienban": "2026.12.28.2",
   "ngay": "28/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.28.exe",
-  "kichthuoc": 669179,
-  "sha256": "706f3ddb5e94f2780f3ece3b4bf986e94f3436eba572c0149977f3f1908488f4",
+  "tep": "CauNoi_BienTapBDDC_2026.12.28.2.exe",
+  "kichthuoc": 669123,
+  "sha256": "2ba8c9fe2fbc352e031aae0ad85858f050ad47805f4033078ff09ab69435cff2",
   "thaydoi": [
-    "Menu chính mới \"So ảnh vệ tinh\" (sau VB Pháp Luật): So sánh ảnh hai năm và Ảnh vệ tinh các năm chuyển từ menu Bản đồ sang đây.",
-    "So sánh ảnh hai năm: bật / tắt từng lớp bản đồ ngay trong cửa sổ so sánh (nút Lớp bản đồ), không ảnh hưởng bản vẽ chính.",
-    "Nhãn \"Mới\" thu nhỏ còn 1/3, tự co giãn theo mức phóng, chỉ hiện ở phía ảnh mới.",
-    "Bản điện thoại: nút Ảnh nền xổ xuống danh sách dọc, chọn xong tự ẩn.",
-    "Giữ các điểm mới của bản 2026.12.26.7: so sánh ảnh hai năm, tự chỉ chỗ mới, đổi năm nhanh."
+    "So ảnh vệ tinh: bấm menu là mở ngay cửa sổ so sánh. Bỏ Ảnh vệ tinh các năm (chọn năm ngay trong cửa sổ so sánh).",
+    "Cửa sổ so sánh gọn hơn: bảng lớp hẹp vừa ô tích và số; bỏ Theo bản vẽ, Về khung bản vẽ, Chỗ mới trước / sau; thêm nút Tắt so sánh.",
+    "Xử lý ảnh nhanh hơn nhiều: đang rảnh thì dựng sẵn mọi năm của khung đang xem, bấm năm là hiện ngay.",
+    "Sửa lỗi nhãn \"Mới\" bị mất khi phóng to.",
+    "Giữ các điểm mới của bản 2026.12.28: bật / tắt lớp bản đồ khi so sánh, nhãn Mới nhỏ gọn chỉ hiện ở phía ảnh mới."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.28.exe.btbk",
-  "goi_kichthuoc": 3142553,
-  "goi_sha256": "816e9f0df454eb2cb283502664a08a6a0cc33940b3c0eb53c69195e9105a7d32",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.28.exe",
-  "cai_kichthuoc": 3142488,
-  "cai_sha256": "1a8777e46cd5c92efdd12b02d03ffb137625d92b04a136c97636580fee52ef7e",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.28.2.exe.btbk",
+  "goi_kichthuoc": 3144201,
+  "goi_sha256": "336a011964033f1d5c558257be759b619766fe1a207f06087ff0c6b99b0628e7",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.28.2.exe",
+  "cai_kichthuoc": 3144135,
+  "cai_sha256": "db3e7167d5fbab72674773341042b6e0c551d7b2a0725ad268fa80c4aaae3800",
   "khoa": "../khoa.json",
   "kv": 3
 }
