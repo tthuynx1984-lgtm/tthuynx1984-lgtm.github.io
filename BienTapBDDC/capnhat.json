@@ -1,23 +1,22 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.28.3",
+  "phienban": "2026.12.28.4",
   "ngay": "28/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.28.3.exe",
-  "kichthuoc": 669220,
-  "sha256": "5ba9fec3e38a765aba138c28caff9cf786ac9d4c5f921be425ba18044912108a",
+  "tep": "CauNoi_BienTapBDDC_2026.12.28.4.exe",
+  "kichthuoc": 669114,
+  "sha256": "0c50b0a7c1e0b13a8676a715e1af91113c859f6edab98176672604d316258dad",
   "thaydoi": [
-    "So ảnh vệ tinh – nút Vẽ ranh: bấm từng đỉnh trên ảnh (tự bắt vào đỉnh có sẵn), vẽ xong chọn lớp rồi đưa vào bản đồ.",
-    "Bấm vào một chỗ trên ảnh: hiện ngày tháng năm chụp của ảnh trái và ảnh phải đúng chỗ đó.",
-    "Nút Cập nhật ảnh mới: hỏi Esri đợt ảnh mới nhất, có ảnh chụp mới hơn thì thêm vào danh sách năm.",
-    "Nhãn \"Mới\" chỉ còn ở nhà, đường, khu đất san lấp; bỏ phần lớn ruộng thu hoạch, ruộng khô. Chỗ mới nằm qua ranh thửa ghi thêm chữ \"ranh\".",
-    "Phóng to sát mép vùng đã soi: giữ nhãn \"Mới\" đã có."
+    "Sửa lỗi MicroStation dừng khi bấm Đưa vào bản đồ sau khi mở lại đúng tệp đang mở (các lệnh vẽ khác cũng có thể gặp).",
+    "Mở lại chính tệp đang mở: ứng dụng coi như mở mới, hỏi kết nối tệp thuộc tính và cần Tạo thửa lại.",
+    "Đường ranh từ 3 đỉnh trở lên ghi đủ mọi đoạn.",
+    "Giữ các điểm mới của bản 2026.12.28.3: Vẽ ranh trên ảnh, bấm xem ngày chụp, Cập nhật ảnh mới, nhãn Mới chọn lọc."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.28.3.exe.btbk",
-  "goi_kichthuoc": 3171385,
-  "goi_sha256": "e4a8d9229a0b30251cf07b93793bdc727580bb276795f2a95e1ccb14bbedeaa6",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.28.3.exe",
-  "cai_kichthuoc": 3171315,
-  "cai_sha256": "36301e43b248d491fe3e361fd6c6924cd9ade1a145ae4910c2e1377c0c33f437",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.28.4.exe.btbk",
+  "goi_kichthuoc": 3171417,
+  "goi_sha256": "e604dd10eace54286d67405e0c29dd30580c596d82773835d18b7be6c818d72d",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.28.4.exe",
+  "cai_kichthuoc": 3171344,
+  "cai_sha256": "bb2880586d42b32a3c21756d077f45bafc9debaaf17009a68a3a5b2fcb5ea984",
   "khoa": "../khoa.json",
   "kv": 3
 }
