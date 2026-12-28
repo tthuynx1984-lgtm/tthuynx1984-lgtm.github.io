@@ -46,3 +46,4 @@ Kích hoạt bằng mã MAPDGN-… như bản máy tính (chưa kích hoạt ch�
 26/12/2026 (2026.12.26.5): So sánh hai năm: hai ảnh thật chồng lên nhau, kéo vạch để thấy nhà, đường mới; nhãn "Mới 2026" có mũi tên chỉ vào, nút ◀ ▶ xem từng chỗ.
 26/12/2026 (2026.12.26.6): So sánh hai năm: hai hàng năm Trái / Phải luôn hiện, chạm năm nào đổi ngay năm đó.
 26/12/2026 (2026.12.26.7): So sánh hai năm: đổi năm nhanh hơn nhiều – ảnh thô hiện ngay rồi nét dần, tải sẵn các năm khác khi đang rảnh.
+28/12/2026 (2026.12.28): Nút Ảnh nền xổ xuống danh sách dọc, chọn xong tự ẩn; thêm mục So sánh ảnh hai năm. So sánh hai năm: nút Lớp bật / tắt lớp bản đồ; nhãn Mới nhỏ còn 1/3, co giãn theo mức phóng, chỉ hiện ở phía ảnh mới.
