@@ -1,23 +1,23 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.28.5",
+  "phienban": "2026.12.28.6",
   "ngay": "28/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.28.5.exe",
-  "kichthuoc": 669173,
-  "sha256": "96de28c03f9fe34898d4851d2a39a6e47e261460a4a767f7a4ff6547cc5f7bb2",
+  "tep": "CauNoi_BienTapBDDC_2026.12.28.6.exe",
+  "kichthuoc": 669171,
+  "sha256": "a0292e61bf3ab24081c88d7e5c963e4a2cd6f94f67ab573a11d56b91b4fcbb0e",
   "thaydoi": [
-    "So ảnh vệ tinh – nút Thêm nền: chọn bản đồ quy hoạch dạng số (DGN, DWG, DXF) hoặc PDF, đặt đúng VN-2000 trên ảnh vệ tinh, chỉnh được độ đậm.",
-    "PDF tự khớp: đọc lưới toạ độ trên bản vẽ, so với ranh bản đồ đang mở rồi nắn cho trùng; bản quét không có lưới thì dò theo nét ranh.",
-    "Bản dạng số tự nhận kinh tuyến trục (105°00′, 104°45′, 106°00′, múi 6°) và đổi về 105°00′.",
-    "Bấm xem ngày chụp hiện ngay, không phải chờ hỏi mạng.",
-    "Giữ các điểm mới của bản 2026.12.28.4: sửa lỗi MicroStation dừng khi đưa ranh vào bản đồ."
+    "So ảnh vệ tinh – bản đồ quy hoạch mở nhanh hơn nhiều: PDF hiện ngay khi khớp xong, phần nét nhất làm tiếp phía sau; bản quét và DGN, DXF cũng nhanh hơn, cửa sổ không bị treo.",
+    "Thanh trượt Độ đậm nền quy hoạch nằm ngay trên khung bản đồ, kéo là thấy ngay.",
+    "Nhãn \"Mới\" ghi đúng năm chỗ đó xuất hiện (nhà có từ ảnh 2019 thì ghi Mới 2019), dòng báo có số chỗ theo từng năm.",
+    "Chữ năm trên nền ảnh ghi theo đúng ranh từng cảnh chụp.",
+    "Giữ các điểm mới của bản 2026.12.28.5: Thêm nền quy hoạch, PDF tự khớp VN-2000."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.28.5.exe.btbk",
-  "goi_kichthuoc": 3200537,
-  "goi_sha256": "8fada15564785b5c930667398ca6d7a0fbff5a9a35c265195fe5f6190d4b1d1f",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.28.5.exe",
-  "cai_kichthuoc": 3200479,
-  "cai_sha256": "f70dc46fd1ea9882c846a2f83c6ecd34a71ee9dce779903c36ea6e1b17143b28",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.28.6.exe.btbk",
+  "goi_kichthuoc": 3208409,
+  "goi_sha256": "53bd43c9d99c4cd784b69c923bd37af79ff3fd2b8d08e3e415cd210162f2df1d",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.28.6.exe",
+  "cai_kichthuoc": 3208341,
+  "cai_sha256": "3dd0157369314bba1ba4c2a771b5bd822447c0958a1db686f6531a1a2771833e",
   "khoa": "../khoa.json",
   "kv": 3
 }
