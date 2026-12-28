@@ -1,22 +1,23 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.28.4",
+  "phienban": "2026.12.28.5",
   "ngay": "28/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.28.4.exe",
-  "kichthuoc": 669114,
-  "sha256": "0c50b0a7c1e0b13a8676a715e1af91113c859f6edab98176672604d316258dad",
+  "tep": "CauNoi_BienTapBDDC_2026.12.28.5.exe",
+  "kichthuoc": 669173,
+  "sha256": "96de28c03f9fe34898d4851d2a39a6e47e261460a4a767f7a4ff6547cc5f7bb2",
   "thaydoi": [
-    "Sửa lỗi MicroStation dừng khi bấm Đưa vào bản đồ sau khi mở lại đúng tệp đang mở (các lệnh vẽ khác cũng có thể gặp).",
-    "Mở lại chính tệp đang mở: ứng dụng coi như mở mới, hỏi kết nối tệp thuộc tính và cần Tạo thửa lại.",
-    "Đường ranh từ 3 đỉnh trở lên ghi đủ mọi đoạn.",
-    "Giữ các điểm mới của bản 2026.12.28.3: Vẽ ranh trên ảnh, bấm xem ngày chụp, Cập nhật ảnh mới, nhãn Mới chọn lọc."
+    "So ảnh vệ tinh – nút Thêm nền: chọn bản đồ quy hoạch dạng số (DGN, DWG, DXF) hoặc PDF, đặt đúng VN-2000 trên ảnh vệ tinh, chỉnh được độ đậm.",
+    "PDF tự khớp: đọc lưới toạ độ trên bản vẽ, so với ranh bản đồ đang mở rồi nắn cho trùng; bản quét không có lưới thì dò theo nét ranh.",
+    "Bản dạng số tự nhận kinh tuyến trục (105°00′, 104°45′, 106°00′, múi 6°) và đổi về 105°00′.",
+    "Bấm xem ngày chụp hiện ngay, không phải chờ hỏi mạng.",
+    "Giữ các điểm mới của bản 2026.12.28.4: sửa lỗi MicroStation dừng khi đưa ranh vào bản đồ."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.28.4.exe.btbk",
-  "goi_kichthuoc": 3171417,
-  "goi_sha256": "e604dd10eace54286d67405e0c29dd30580c596d82773835d18b7be6c818d72d",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.28.4.exe",
-  "cai_kichthuoc": 3171344,
-  "cai_sha256": "bb2880586d42b32a3c21756d077f45bafc9debaaf17009a68a3a5b2fcb5ea984",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.28.5.exe.btbk",
+  "goi_kichthuoc": 3200537,
+  "goi_sha256": "8fada15564785b5c930667398ca6d7a0fbff5a9a35c265195fe5f6190d4b1d1f",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.28.5.exe",
+  "cai_kichthuoc": 3200479,
+  "cai_sha256": "f70dc46fd1ea9882c846a2f83c6ecd34a71ee9dce779903c36ea6e1b17143b28",
   "khoa": "../khoa.json",
   "kv": 3
 }

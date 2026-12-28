@@ -50,3 +50,4 @@ Kích hoạt bằng mã MAPDGN-… như bản máy tính (chưa kích hoạt ch�
 28/12/2026 (2026.12.28.2): So sánh ảnh hai năm nhanh hơn nhiều (tải sẵn các năm khi đang rảnh); hết mất nhãn Mới khi phóng to; bỏ mục Ảnh vệ tinh các năm; Tắt so sánh thì về ảnh nền trước đó.
 28/12/2026 (2026.12.28.3): So sánh ảnh hai năm: nút Vẽ ranh trên ảnh rồi chọn lớp đưa vào bản đồ; chạm một chỗ xem ngày chụp của hai ảnh; nút Ảnh mới lấy đợt ảnh mới nhất của Esri; nhãn Mới chỉ còn ở nhà, đường, đất san lấp, thêm chữ ranh khi nằm qua ranh thửa.
 28/12/2026 (2026.12.28.4): Cùng số bản với máy tính (bản máy tính sửa lỗi dừng khi đưa ranh vào bản đồ); bản điện thoại không đổi chức năng.
+28/12/2026 (2026.12.28.5): So sánh ảnh hai năm: nút ＋ Nền thêm bản đồ quy hoạch DGN, DXF, PDF, đặt đúng VN-2000; PDF tự khớp theo lưới toạ độ và ranh bản đồ đang mở; ngày chụp hiện ngay.
