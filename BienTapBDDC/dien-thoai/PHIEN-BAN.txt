@@ -52,3 +52,4 @@ Kích hoạt bằng mã MAPDGN-… như bản máy tính (chưa kích hoạt ch�
 28/12/2026 (2026.12.28.4): Cùng số bản với máy tính (bản máy tính sửa lỗi dừng khi đưa ranh vào bản đồ); bản điện thoại không đổi chức năng.
 28/12/2026 (2026.12.28.5): So sánh ảnh hai năm: nút ＋ Nền thêm bản đồ quy hoạch DGN, DXF, PDF, đặt đúng VN-2000; PDF tự khớp theo lưới toạ độ và ranh bản đồ đang mở; ngày chụp hiện ngay.
 28/12/2026 (2026.12.28.6): So sánh ảnh hai năm: bản đồ quy hoạch mở nhanh hơn, thanh Độ đậm ngay trên khung bản đồ, nhãn Mới ghi đúng năm xuất hiện.
+28/12/2026 (2026.12.28.7): Nền quy hoạch dạng số hiện đúng bản gốc, hết thủng màu; chỉ lấy ranh khoanh, màu, nhãn loại đất, tên dự án và đối tượng; đọc nhanh hơn.
