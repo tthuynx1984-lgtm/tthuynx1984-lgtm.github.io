@@ -1,23 +1,23 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.28.2",
+  "phienban": "2026.12.28.3",
   "ngay": "28/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.28.2.exe",
-  "kichthuoc": 669123,
-  "sha256": "2ba8c9fe2fbc352e031aae0ad85858f050ad47805f4033078ff09ab69435cff2",
+  "tep": "CauNoi_BienTapBDDC_2026.12.28.3.exe",
+  "kichthuoc": 669220,
+  "sha256": "5ba9fec3e38a765aba138c28caff9cf786ac9d4c5f921be425ba18044912108a",
   "thaydoi": [
-    "So ảnh vệ tinh: bấm menu là mở ngay cửa sổ so sánh. Bỏ Ảnh vệ tinh các năm (chọn năm ngay trong cửa sổ so sánh).",
-    "Cửa sổ so sánh gọn hơn: bảng lớp hẹp vừa ô tích và số; bỏ Theo bản vẽ, Về khung bản vẽ, Chỗ mới trước / sau; thêm nút Tắt so sánh.",
-    "Xử lý ảnh nhanh hơn nhiều: đang rảnh thì dựng sẵn mọi năm của khung đang xem, bấm năm là hiện ngay.",
-    "Sửa lỗi nhãn \"Mới\" bị mất khi phóng to.",
-    "Giữ các điểm mới của bản 2026.12.28: bật / tắt lớp bản đồ khi so sánh, nhãn Mới nhỏ gọn chỉ hiện ở phía ảnh mới."
+    "So ảnh vệ tinh – nút Vẽ ranh: bấm từng đỉnh trên ảnh (tự bắt vào đỉnh có sẵn), vẽ xong chọn lớp rồi đưa vào bản đồ.",
+    "Bấm vào một chỗ trên ảnh: hiện ngày tháng năm chụp của ảnh trái và ảnh phải đúng chỗ đó.",
+    "Nút Cập nhật ảnh mới: hỏi Esri đợt ảnh mới nhất, có ảnh chụp mới hơn thì thêm vào danh sách năm.",
+    "Nhãn \"Mới\" chỉ còn ở nhà, đường, khu đất san lấp; bỏ phần lớn ruộng thu hoạch, ruộng khô. Chỗ mới nằm qua ranh thửa ghi thêm chữ \"ranh\".",
+    "Phóng to sát mép vùng đã soi: giữ nhãn \"Mới\" đã có."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.28.2.exe.btbk",
-  "goi_kichthuoc": 3144201,
-  "goi_sha256": "336a011964033f1d5c558257be759b619766fe1a207f06087ff0c6b99b0628e7",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.28.2.exe",
-  "cai_kichthuoc": 3144135,
-  "cai_sha256": "db3e7167d5fbab72674773341042b6e0c551d7b2a0725ad268fa80c4aaae3800",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.28.3.exe.btbk",
+  "goi_kichthuoc": 3171385,
+  "goi_sha256": "e4a8d9229a0b30251cf07b93793bdc727580bb276795f2a95e1ccb14bbedeaa6",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.28.3.exe",
+  "cai_kichthuoc": 3171315,
+  "cai_sha256": "36301e43b248d491fe3e361fd6c6924cd9ade1a145ae4910c2e1377c0c33f437",
   "khoa": "../khoa.json",
   "kv": 3
 }

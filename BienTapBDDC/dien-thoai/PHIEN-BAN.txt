@@ -48,3 +48,4 @@ Kích hoạt bằng mã MAPDGN-… như bản máy tính (chưa kích hoạt ch�
 26/12/2026 (2026.12.26.7): So sánh hai năm: đổi năm nhanh hơn nhiều – ảnh thô hiện ngay rồi nét dần, tải sẵn các năm khác khi đang rảnh.
 28/12/2026 (2026.12.28): Nút Ảnh nền xổ xuống danh sách dọc, chọn xong tự ẩn; thêm mục So sánh ảnh hai năm. So sánh hai năm: nút Lớp bật / tắt lớp bản đồ; nhãn Mới nhỏ còn 1/3, co giãn theo mức phóng, chỉ hiện ở phía ảnh mới.
 28/12/2026 (2026.12.28.2): So sánh ảnh hai năm nhanh hơn nhiều (tải sẵn các năm khi đang rảnh); hết mất nhãn Mới khi phóng to; bỏ mục Ảnh vệ tinh các năm; Tắt so sánh thì về ảnh nền trước đó.
+28/12/2026 (2026.12.28.3): So sánh ảnh hai năm: nút Vẽ ranh trên ảnh rồi chọn lớp đưa vào bản đồ; chạm một chỗ xem ngày chụp của hai ảnh; nút Ảnh mới lấy đợt ảnh mới nhất của Esri; nhãn Mới chỉ còn ở nhà, đường, đất san lấp, thêm chữ ranh khi nằm qua ranh thửa.
