@@ -54,3 +54,4 @@ Kích hoạt bằng mã MAPDGN-… như bản máy tính (chưa kích hoạt ch�
 28/12/2026 (2026.12.28.6): So sánh ảnh hai năm: bản đồ quy hoạch mở nhanh hơn, thanh Độ đậm ngay trên khung bản đồ, nhãn Mới ghi đúng năm xuất hiện.
 28/12/2026 (2026.12.28.7): Nền quy hoạch dạng số hiện đúng bản gốc, hết thủng màu; chỉ lấy ranh khoanh, màu, nhãn loại đất, tên dự án và đối tượng; đọc nhanh hơn.
 28/12/2026 (2026.12.28.8): Tìm lỗi: bấm dòng lỗi thì bản đồ dịch đúng chỗ, chỉ tô sáng cạnh lỗi, bỏ dấu báo lỗi trên bản đồ.
+29/12/2026 (2026.12.29): Thêm nền: bản DGN seedfile 100 tự về đúng tỷ lệ, đúng VN-2000 105°00′; PDF quy hoạch chữ hoá nét tự khớp theo vạch lưới.
