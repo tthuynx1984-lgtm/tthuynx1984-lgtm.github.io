@@ -1,23 +1,22 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.29",
+  "phienban": "2026.12.29.2",
   "ngay": "29/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.29.exe",
-  "kichthuoc": 669358,
-  "sha256": "b65173de1a503a6de98c2c2235c9285429515286db29f44b1e4dae442958bfdb",
+  "tep": "CauNoi_BienTapBDDC_2026.12.29.2.exe",
+  "kichthuoc": 669174,
+  "sha256": "d30331767712276c35420aba07e4ff78fb4b6a432228347cc896c73d39522a3b",
   "thaydoi": [
-    "Thêm nền trong So ảnh vệ tinh: bản đồ DGN vẽ trên seedfile 100 tự đổi về tỷ lệ seedfile 1000, đặt đúng VN-2000 kinh tuyến trục 105°00′.",
-    "Đơn vị đọc từ chính tệp nên các seedfile khác cũng vào đúng chỗ; tệp gốc không bị sửa.",
-    "Bản quy hoạch PDF chữ đã hoá nét (không đọc được số lưới): tự khớp theo các vạch lưới toạ độ và ranh của tờ đang mở.",
-    "Tệp không nhận được thì thông báo ghi rõ đơn vị và toạ độ đọc được trong tệp.",
-    "Giữ các điểm mới của bản 2026.12.28.8: duyệt lỗi dịch đúng vị trí, chỉ tô sáng cạnh lỗi."
+    "Đường, mương có nhãn viết gộp (như DGT 240/6224.4) nối đúng số thửa ghi trên nhãn, không còn nối nhầm sang thửa nhỏ đã nhập vào đường.",
+    "Nhiều dòng trong tệp cùng rơi vào một thửa: lấy dòng đúng số trên nhãn, không có nhãn thì lấy dòng gần diện tích nhất.",
+    "Hộp Thông tin thửa đất có thêm nút Xoá thửa (có hỏi lại): xoá thửa khỏi tệp thuộc tính, ranh và nhãn trên bản đồ giữ nguyên.",
+    "Giữ các điểm mới của bản 2026.12.29: nền quy hoạch từ seedfile 100, PDF chữ hoá nét tự khớp."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.29.exe.btbk",
-  "goi_kichthuoc": 3216841,
-  "goi_sha256": "75c6b99029f3449145fa4611b2b85da4995d50e29be03c6a8ea4cec45f78b6e0",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.29.exe",
-  "cai_kichthuoc": 3216774,
-  "cai_sha256": "95e4f708cfdb062895487eb3abeaec315ab827682b2f55b71b253369ffa00605",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.29.2.exe.btbk",
+  "goi_kichthuoc": 3218713,
+  "goi_sha256": "98c0e00b6b295f3e826fde771f6b722466c139548c90f3b77688bd5cab4ba2ea",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.29.2.exe",
+  "cai_kichthuoc": 3218655,
+  "cai_sha256": "c7fb3621bb2cda90ba2117a2890fe7cce7997f38c8d6df7518b4711fdd5df189",
   "khoa": "../khoa.json",
   "kv": 3
 }
