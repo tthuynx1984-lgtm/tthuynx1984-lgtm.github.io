@@ -1,22 +1,21 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.29.4",
+  "phienban": "2026.12.29.5",
   "ngay": "29/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.29.4.exe",
-  "kichthuoc": 669065,
-  "sha256": "69b5a8fab44f4652daded7c36167098835599799d639bdd2030ba62b34250f59",
+  "tep": "CauNoi_BienTapBDDC_2026.12.29.5.exe",
+  "kichthuoc": 669087,
+  "sha256": "7741606dbaf92fbb864b601aa0bd2e94ff7ad1c1971d2279d8b57b3d7f8c3656",
   "thaydoi": [
-    "So ảnh vệ tinh: nút Google Earth ngay trên khung ảnh, mở Google Earth trong trình duyệt đúng vị trí, đúng mức phóng đang xem.",
-    "Tệp ranh thửa của tờ được ghi sẵn (và chép đường dẫn) để nạp vào Google Earth.",
-    "Bấm xem ngày chụp có thêm dòng ảnh 360° / Street View: bấm Xem ảnh để mở, bấm Có hoặc Không để ứng dụng nhớ và báo lại lần sau.",
-    "Giữ các điểm mới của bản 2026.12.29.3: Xem đường phố, kinh tuyến trục 34 tỉnh, thành phố."
+    "So ảnh vệ tinh → Google Earth: ranh thửa của cả tờ tự hiện trên Google Earth bản Web, đúng chỗ, đúng mức phóng; không cần đăng nhập, không phải tự mở tệp.",
+    "Google Earth mở ở cửa sổ Edge (hoặc Chrome) riêng của công cụ; mất khoảng 10 đến 20 giây để ranh hiện.",
+    "Giữ các điểm mới của bản 2026.12.29.4: nút Google Earth, dòng ảnh 360° / Street View khi xem ngày chụp."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.29.4.exe.btbk",
-  "goi_kichthuoc": 3224873,
-  "goi_sha256": "1b2d30604674565359c0fb5d52955edba6479d2db0f398e7c9fcaf65455a7b1f",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.29.4.exe",
-  "cai_kichthuoc": 3224812,
-  "cai_sha256": "535110a4377443f043f776e061df835f179baab6c663aabd48646bf0b3610800",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.29.5.exe.btbk",
+  "goi_kichthuoc": 3228457,
+  "goi_sha256": "31c11deff28923554c0f9e2cb264266e7861bf5952496d219f6800a33906c47b",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.29.5.exe",
+  "cai_kichthuoc": 3228397,
+  "cai_sha256": "faaaa91293891a6b997319d20e0eb67bff625cb03dfc2d230f4272df2f1627f3",
   "khoa": "../khoa.json",
   "kv": 3
 }
