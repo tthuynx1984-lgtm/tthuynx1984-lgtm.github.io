@@ -60,3 +60,4 @@ Kích hoạt bằng mã MAPDGN-… như bản máy tính (chưa kích hoạt ch�
 29/12/2026 (2026.12.29.4): So ảnh vệ tinh có nút Google Earth (đúng vị trí, mức phóng, kèm tệp ranh thửa); bấm xem ngày chụp có thêm dòng ảnh 360° / Street View.
 29/12/2026 (2026.12.29.5): Google Earth: tệp ranh giữ đúng chỗ, đúng mức phóng đang xem; iPhone, iPad gửi tệp ranh qua bảng chia sẻ. Bản máy tính tự đưa ranh vào Google Earth.
 29/12/2026 (2026.12.29.6): Tệp gửi sang Google Earth có thêm lớp nhãn thửa (loại đất, số thửa, diện tích). Bản máy tính mở Google Earth nhanh hơn.
+29/12/2026 (2026.12.29.7): Bản máy tính: cửa sổ Google Earth nạp sẵn tự tắt khi đóng So ảnh vệ tinh.

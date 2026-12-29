@@ -1,22 +1,21 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.29.6",
+  "phienban": "2026.12.29.7",
   "ngay": "29/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.29.6.exe",
-  "kichthuoc": 669295,
-  "sha256": "bf3e12eed649e64a9eb2503a07a4e871d5e4699a8bc32290a7fe97cdf94f8180",
+  "tep": "CauNoi_BienTapBDDC_2026.12.29.7.exe",
+  "kichthuoc": 668957,
+  "sha256": "bfb5416b9e938912dc8499b0cebeecd7e97ab95439fb7db32538c79254fb7f7a",
   "thaydoi": [
-    "Google Earth có thêm lớp nhãn thửa: loại đất, số thửa, diện tích đúng chỗ, đúng góc xoay, đúng màu như trên bản đồ; bật / tắt riêng với lớp ranh.",
-    "Nhanh hơn nhiều: trang Google Earth được nạp sẵn phía sau khi mở So ảnh vệ tinh, các lần bấm sau dùng lại cửa sổ đang mở.",
-    "Sửa lỗi trang lạc về trang chủ rồi mới quay lại thửa.",
-    "Giữ các điểm mới của bản 2026.12.29.5: ranh thửa tự hiện trên Google Earth."
+    "Sửa lỗi cửa sổ Google Earth nạp sẵn không tự tắt khi đóng So ảnh vệ tinh; cửa sổ còn sót từ lần trước cũng được dọn.",
+    "Cửa sổ nạp sẵn không còn hiện biểu tượng trên thanh tác vụ.",
+    "Giữ các điểm mới của bản 2026.12.29.6: nhãn thửa trên Google Earth, mở nhanh hơn."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.29.6.exe.btbk",
-  "goi_kichthuoc": 3232825,
-  "goi_sha256": "a4bf75529dcd7ab15b244be29edf9f5a847afe70cbf465ce00829b0ca6004c04",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.29.6.exe",
-  "cai_kichthuoc": 3232764,
-  "cai_sha256": "ffef230790b84d9dec515f91ce0c10287a4c76a197e04efc1d3ac775758c2472",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.29.7.exe.btbk",
+  "goi_kichthuoc": 3233961,
+  "goi_sha256": "418a68b5f48d12a0c08a43e49b4c9b1c068c3f45a961572796797d5c635bd12d",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.29.7.exe",
+  "cai_kichthuoc": 3233894,
+  "cai_sha256": "a87de566d074f762835cf73b7db2932dcaf4f01b4a66245b345396702c2617fa",
   "khoa": "../khoa.json",
   "kv": 3
 }
