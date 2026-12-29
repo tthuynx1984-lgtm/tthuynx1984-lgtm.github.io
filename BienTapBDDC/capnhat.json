@@ -1,22 +1,22 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.29.3",
+  "phienban": "2026.12.29.4",
   "ngay": "29/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.29.3.exe",
-  "kichthuoc": 669135,
-  "sha256": "a5883fc557fe21409cd82ba4fd296757f9a78c21c0e07e66679f1501c16a9cee",
+  "tep": "CauNoi_BienTapBDDC_2026.12.29.4.exe",
+  "kichthuoc": 669065,
+  "sha256": "69b5a8fab44f4652daded7c36167098835599799d639bdd2030ba62b34250f59",
   "thaydoi": [
-    "Bản đồ → Xem đường phố (Google, trình duyệt): chạm vào mặt đường trên bản đồ là mở ảnh đường phố 360° tại đúng chỗ đó.",
-    "Dùng được ở cả 34 tỉnh, thành phố: Thiết lập đơn vị hành chính có sẵn kinh tuyến trục của tỉnh mới và các tỉnh cũ để chọn.",
-    "Đổi tỉnh thì kinh tuyến trục tự đổi theo; Phú Thọ đang dùng 105 (Vĩnh Phúc cũ) giữ nguyên.",
-    "Giữ các điểm mới của bản 2026.12.29.2: nối đúng thửa đường theo nhãn, nút Xoá thửa."
+    "So ảnh vệ tinh: nút Google Earth ngay trên khung ảnh, mở Google Earth trong trình duyệt đúng vị trí, đúng mức phóng đang xem.",
+    "Tệp ranh thửa của tờ được ghi sẵn (và chép đường dẫn) để nạp vào Google Earth.",
+    "Bấm xem ngày chụp có thêm dòng ảnh 360° / Street View: bấm Xem ảnh để mở, bấm Có hoặc Không để ứng dụng nhớ và báo lại lần sau.",
+    "Giữ các điểm mới của bản 2026.12.29.3: Xem đường phố, kinh tuyến trục 34 tỉnh, thành phố."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.29.3.exe.btbk",
-  "goi_kichthuoc": 3221033,
-  "goi_sha256": "0503fa5f97f1ae3fc5e70918e43c1704ce9e45dde5077b08fd2ad2d18078f799",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.29.3.exe",
-  "cai_kichthuoc": 3220974,
-  "cai_sha256": "6d1e20dbfe9f238fa3d22c5e0ddd917fdd75464c593547a3220413dbd67242d7",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.29.4.exe.btbk",
+  "goi_kichthuoc": 3224873,
+  "goi_sha256": "1b2d30604674565359c0fb5d52955edba6479d2db0f398e7c9fcaf65455a7b1f",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.29.4.exe",
+  "cai_kichthuoc": 3224812,
+  "cai_sha256": "535110a4377443f043f776e061df835f179baab6c663aabd48646bf0b3610800",
   "khoa": "../khoa.json",
   "kv": 3
 }
