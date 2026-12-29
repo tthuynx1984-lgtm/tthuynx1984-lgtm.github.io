@@ -56,3 +56,4 @@ Kích hoạt bằng mã MAPDGN-… như bản máy tính (chưa kích hoạt ch�
 28/12/2026 (2026.12.28.8): Tìm lỗi: bấm dòng lỗi thì bản đồ dịch đúng chỗ, chỉ tô sáng cạnh lỗi, bỏ dấu báo lỗi trên bản đồ.
 29/12/2026 (2026.12.29): Thêm nền: bản DGN seedfile 100 tự về đúng tỷ lệ, đúng VN-2000 105°00′; PDF quy hoạch chữ hoá nét tự khớp theo vạch lưới.
 29/12/2026 (2026.12.29.2): Đường có nhãn gộp nối đúng số thửa; thêm nút Xoá thửa trong Thông tin thửa đất (↶ để lấy lại).
+29/12/2026 (2026.12.29.3): Bản đồ → Xem đường phố (Google); kinh tuyến trục của 34 tỉnh, thành phố và các tỉnh cũ để chọn trong Thiết lập đơn vị hành chính.

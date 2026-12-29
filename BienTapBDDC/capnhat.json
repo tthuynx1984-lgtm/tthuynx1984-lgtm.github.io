@@ -1,22 +1,22 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.29.2",
+  "phienban": "2026.12.29.3",
   "ngay": "29/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.29.2.exe",
-  "kichthuoc": 669174,
-  "sha256": "d30331767712276c35420aba07e4ff78fb4b6a432228347cc896c73d39522a3b",
+  "tep": "CauNoi_BienTapBDDC_2026.12.29.3.exe",
+  "kichthuoc": 669135,
+  "sha256": "a5883fc557fe21409cd82ba4fd296757f9a78c21c0e07e66679f1501c16a9cee",
   "thaydoi": [
-    "Đường, mương có nhãn viết gộp (như DGT 240/6224.4) nối đúng số thửa ghi trên nhãn, không còn nối nhầm sang thửa nhỏ đã nhập vào đường.",
-    "Nhiều dòng trong tệp cùng rơi vào một thửa: lấy dòng đúng số trên nhãn, không có nhãn thì lấy dòng gần diện tích nhất.",
-    "Hộp Thông tin thửa đất có thêm nút Xoá thửa (có hỏi lại): xoá thửa khỏi tệp thuộc tính, ranh và nhãn trên bản đồ giữ nguyên.",
-    "Giữ các điểm mới của bản 2026.12.29: nền quy hoạch từ seedfile 100, PDF chữ hoá nét tự khớp."
+    "Bản đồ → Xem đường phố (Google, trình duyệt): chạm vào mặt đường trên bản đồ là mở ảnh đường phố 360° tại đúng chỗ đó.",
+    "Dùng được ở cả 34 tỉnh, thành phố: Thiết lập đơn vị hành chính có sẵn kinh tuyến trục của tỉnh mới và các tỉnh cũ để chọn.",
+    "Đổi tỉnh thì kinh tuyến trục tự đổi theo; Phú Thọ đang dùng 105 (Vĩnh Phúc cũ) giữ nguyên.",
+    "Giữ các điểm mới của bản 2026.12.29.2: nối đúng thửa đường theo nhãn, nút Xoá thửa."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.29.2.exe.btbk",
-  "goi_kichthuoc": 3218713,
-  "goi_sha256": "98c0e00b6b295f3e826fde771f6b722466c139548c90f3b77688bd5cab4ba2ea",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.29.2.exe",
-  "cai_kichthuoc": 3218655,
-  "cai_sha256": "c7fb3621bb2cda90ba2117a2890fe7cce7997f38c8d6df7518b4711fdd5df189",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.29.3.exe.btbk",
+  "goi_kichthuoc": 3221033,
+  "goi_sha256": "0503fa5f97f1ae3fc5e70918e43c1704ce9e45dde5077b08fd2ad2d18078f799",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.29.3.exe",
+  "cai_kichthuoc": 3220974,
+  "cai_sha256": "6d1e20dbfe9f238fa3d22c5e0ddd917fdd75464c593547a3220413dbd67242d7",
   "khoa": "../khoa.json",
   "kv": 3
 }
