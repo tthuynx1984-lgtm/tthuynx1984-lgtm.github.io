@@ -1,20 +1,21 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.31.7",
+  "phienban": "2026.12.31.8",
   "ngay": "31/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.31.7.exe",
-  "kichthuoc": 669259,
-  "sha256": "84b1e8c942416c826d8c2a26ff39dc12cff6922bd13c5bdab4310ab122df246e",
+  "tep": "CauNoi_BienTapBDDC_2026.12.31.8.exe",
+  "kichthuoc": 669139,
+  "sha256": "9df8284da413a2bf91aab88392757500a054be08d2a9384baf829e01934299a2",
   "thaydoi": [
-    "Bản điện thoại: xem ảnh đường phố 360° ngay trong ứng dụng, bản đồ ranh thửa ở nửa trên, ảnh ở nửa dưới. Chạm mặt đường hoặc kéo chấm xanh để đi tới chỗ khác.",
-    "Bản máy tính không đổi chức năng, giữ các điểm mới của bản 2026.12.31.6: tìm ảnh 360° nhanh hơn."
+    "Bản điện thoại: ảnh đường phố có nút Tiến, Lùi, Quay. Mỗi lần bấm, chấm xanh trên bản đồ và ảnh cùng đi một bước, bám theo lòng đường.",
+    "Chạm vào một thửa thì chấm ra mặt đường gần nhất và ảnh nhìn về thửa đó.",
+    "Bản máy tính không đổi chức năng. Giữ các điểm mới của bản 2026.12.31.7: xem ảnh đường phố ngay trong ứng dụng điện thoại."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.31.7.exe.btbk",
-  "goi_kichthuoc": 3244393,
-  "goi_sha256": "03b4aa176d6af510e89c7a0bb1a192ac38b2cf01415260532baf2382232b072b",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.31.7.exe",
-  "cai_kichthuoc": 3244335,
-  "cai_sha256": "622140477e7e1e9828592d2a881ff6068c736cbf11b0e6bfdbdefc2b23efdf7b",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.31.8.exe.btbk",
+  "goi_kichthuoc": 3246553,
+  "goi_sha256": "1a18f3c7eca95408784f2155462923238614536c1459d7fa9adc5b1595f1594f",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.31.8.exe",
+  "cai_kichthuoc": 3246494,
+  "cai_sha256": "c66fbcfd411c8413c6b7ed95a04caeeef009510856b5cae7951d78abaf125117",
   "khoa": "../khoa.json",
   "kv": 3
 }

@@ -68,3 +68,4 @@ Kích hoạt bằng mã MAPDGN-… như bản máy tính (chưa kích hoạt ch�
 31/12/2026 (2026.12.31.5): Bản máy tính: So ảnh vệ tinh tự tìm ảnh 360° ở chỗ bấm, có ảnh mới hiện nút Xem.
 31/12/2026 (2026.12.31.6): Bản máy tính: So ảnh vệ tinh tìm ảnh 360° nhanh hơn khoảng hai lần.
 31/12/2026 (2026.12.31.7): Xem ảnh đường phố 360° ngay trong ứng dụng, bản đồ ranh thửa ở nửa trên; chạm hoặc kéo chấm xanh để đi.
+31/12/2026 (2026.12.31.8): Ảnh đường phố có nút Tiến, Lùi, Quay: chấm xanh trên bản đồ và ảnh cùng đi từng bước theo lòng đường.
