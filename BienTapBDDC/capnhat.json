@@ -1,21 +1,22 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.29.7",
-  "ngay": "29/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.29.7.exe",
-  "kichthuoc": 668957,
-  "sha256": "bfb5416b9e938912dc8499b0cebeecd7e97ab95439fb7db32538c79254fb7f7a",
+  "phienban": "2026.12.31",
+  "ngay": "31/12/2026",
+  "tep": "CauNoi_BienTapBDDC_2026.12.31.exe",
+  "kichthuoc": 669420,
+  "sha256": "8896bcd81b6c674f41c586989b6bdf75b467bf836aafa06bcfc9235842ad7107",
   "thaydoi": [
-    "Sửa lỗi cửa sổ Google Earth nạp sẵn không tự tắt khi đóng So ảnh vệ tinh; cửa sổ còn sót từ lần trước cũng được dọn.",
-    "Cửa sổ nạp sẵn không còn hiện biểu tượng trên thanh tác vụ.",
-    "Giữ các điểm mới của bản 2026.12.29.6: nhãn thửa trên Google Earth, mở nhanh hơn."
+    "So ảnh vệ tinh có nút Đường phố: gắn cửa sổ đường phố Google ở bên phải, bấm vào mặt đường trên ảnh là bên phải hiện ảnh đường phố chỗ đó.",
+    "Nút Đường có ảnh: bên phải hiện bản đồ có vệt xanh ở những đường đã chụp.",
+    "Nút Xem ảnh 360° trong khung ngày chụp cũng mở ở cửa sổ gắn cạnh.",
+    "Giữ các điểm mới của bản 2026.12.29.7: ranh, nhãn thửa trên Google Earth, cửa sổ nạp sẵn tự tắt."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.29.7.exe.btbk",
-  "goi_kichthuoc": 3233961,
-  "goi_sha256": "418a68b5f48d12a0c08a43e49b4c9b1c068c3f45a961572796797d5c635bd12d",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.29.7.exe",
-  "cai_kichthuoc": 3233894,
-  "cai_sha256": "a87de566d074f762835cf73b7db2932dcaf4f01b4a66245b345396702c2617fa",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.31.exe.btbk",
+  "goi_kichthuoc": 3235865,
+  "goi_sha256": "70107b27f84ec9b5a3fd78734574266d3f544e8caadb578a48d58eb26cc908a2",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.31.exe",
+  "cai_kichthuoc": 3235803,
+  "cai_sha256": "0e1e309ef7658c71d1ba1e0b8c64ca408603056381fa270fc56af0f43032cc58",
   "khoa": "../khoa.json",
   "kv": 3
 }
