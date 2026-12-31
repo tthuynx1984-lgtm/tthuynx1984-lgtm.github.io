@@ -1,21 +1,21 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.31.3",
+  "phienban": "2026.12.31.4",
   "ngay": "31/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.31.3.exe",
-  "kichthuoc": 669041,
-  "sha256": "c6120c9aa81e6dd51db83f21b347ea1ad12ba2d572a293b1ab794bcc6e858492",
+  "tep": "CauNoi_BienTapBDDC_2026.12.31.4.exe",
+  "kichthuoc": 669349,
+  "sha256": "79c706fd214676c6b83a4e414fe7854974cdfc8ea611130d42bde43034fa3f7a",
   "thaydoi": [
-    "So ảnh vệ tinh: gộp nút Google Earth vào nút Đường phố. Bấm Đường phố là mở toàn màn hình, có sẵn ranh thửa, nhãn thửa và vệt xanh ở đường có ảnh đường phố.",
-    "Trong lúc xem đường phố, hộp So ảnh vệ tinh tự ẩn; đóng cửa sổ đường phố thì tự hiện lại.",
-    "Giữ các điểm mới của bản 2026.12.31.2: kết nối thuộc tính nhanh hơn trên ổ mạng."
+    "So ảnh vệ tinh: khi xem ảnh đường phố, chấm xanh kèm hướng nhìn hiện trên ảnh vệ tinh và chạy theo từng bước đi, từng lần xoay.",
+    "Xem đường phố toàn màn hình: vào ảnh thì hộp So ảnh hiện thu nhỏ ở góc trái dưới, có ranh thửa và chấm vị trí; về bản đồ thì tự ẩn.",
+    "Giữ các điểm mới của bản 2026.12.31.3: một nút Đường phố, mở toàn màn hình có ranh, nhãn thửa."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.31.3.exe.btbk",
-  "goi_kichthuoc": 3239257,
-  "goi_sha256": "1d435564ce5745bab80b342366961f0d3b35797d027569f65719bb157f453a88",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.31.3.exe",
-  "cai_kichthuoc": 3239197,
-  "cai_sha256": "a9f2dd07f512065d7a53d01bb40fa77f3bd20ca20b9925595acd315c84a78665",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.31.4.exe.btbk",
+  "goi_kichthuoc": 3240889,
+  "goi_sha256": "cc06da602cd295599aa80d41c44d2c90a1174484ff9387265a4015c1325f4535",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.31.4.exe",
+  "cai_kichthuoc": 3240829,
+  "cai_sha256": "8e9d4d2c6f4a4428c25727086bbb621b83ecd5b1a7fc6bd2500ba39036d854e0",
   "khoa": "../khoa.json",
   "kv": 3
 }
