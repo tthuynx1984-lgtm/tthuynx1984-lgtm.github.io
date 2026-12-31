@@ -1,21 +1,21 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.31.4",
+  "phienban": "2026.12.31.5",
   "ngay": "31/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.31.4.exe",
-  "kichthuoc": 669349,
-  "sha256": "79c706fd214676c6b83a4e414fe7854974cdfc8ea611130d42bde43034fa3f7a",
+  "tep": "CauNoi_BienTapBDDC_2026.12.31.5.exe",
+  "kichthuoc": 669013,
+  "sha256": "ff5ddb07cc852a5cd986953398818fc99b46643c263609d2d5c507e22c711e98",
   "thaydoi": [
-    "So ảnh vệ tinh: khi xem ảnh đường phố, chấm xanh kèm hướng nhìn hiện trên ảnh vệ tinh và chạy theo từng bước đi, từng lần xoay.",
-    "Xem đường phố toàn màn hình: vào ảnh thì hộp So ảnh hiện thu nhỏ ở góc trái dưới, có ranh thửa và chấm vị trí; về bản đồ thì tự ẩn.",
-    "Giữ các điểm mới của bản 2026.12.31.3: một nút Đường phố, mở toàn màn hình có ranh, nhãn thửa."
+    "So ảnh vệ tinh: bấm một chỗ trên ảnh, công cụ tự tìm ảnh đường phố 360°. Có thì hiện nút Xem ảnh 360° và ghi cách bao nhiêu mét; không có thì không hiện nút.",
+    "Bấm Xem ảnh 360° là ảnh hiện gần như ngay, vì trang đã được mở sẵn. Không còn hỏi Có / Không.",
+    "Giữ các điểm mới của bản 2026.12.31.4: chấm xanh vị trí và hướng nhìn chạy theo ảnh đường phố."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.31.4.exe.btbk",
-  "goi_kichthuoc": 3240889,
-  "goi_sha256": "cc06da602cd295599aa80d41c44d2c90a1174484ff9387265a4015c1325f4535",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.31.4.exe",
-  "cai_kichthuoc": 3240829,
-  "cai_sha256": "8e9d4d2c6f4a4428c25727086bbb621b83ecd5b1a7fc6bd2500ba39036d854e0",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.31.5.exe.btbk",
+  "goi_kichthuoc": 3241993,
+  "goi_sha256": "0df368cda108934ea9b5b94ce5d41969c8e753e36eb53383b8dd40252837323c",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.31.5.exe",
+  "cai_kichthuoc": 3241929,
+  "cai_sha256": "e47e86acf01e671bc10f04d29106ce0d2a8f1770567e5136d016352b5e11e39f",
   "khoa": "../khoa.json",
   "kv": 3
 }
