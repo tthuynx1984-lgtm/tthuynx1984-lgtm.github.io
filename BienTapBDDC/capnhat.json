@@ -1,21 +1,21 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.31.5",
+  "phienban": "2026.12.31.6",
   "ngay": "31/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.31.5.exe",
-  "kichthuoc": 669013,
-  "sha256": "ff5ddb07cc852a5cd986953398818fc99b46643c263609d2d5c507e22c711e98",
+  "tep": "CauNoi_BienTapBDDC_2026.12.31.6.exe",
+  "kichthuoc": 669090,
+  "sha256": "d92332cd8134999448527018193fe3207c57a43ac8115b20397af211fb9e3674",
   "thaydoi": [
-    "So ảnh vệ tinh: bấm một chỗ trên ảnh, công cụ tự tìm ảnh đường phố 360°. Có thì hiện nút Xem ảnh 360° và ghi cách bao nhiêu mét; không có thì không hiện nút.",
-    "Bấm Xem ảnh 360° là ảnh hiện gần như ngay, vì trang đã được mở sẵn. Không còn hỏi Có / Không.",
-    "Giữ các điểm mới của bản 2026.12.31.4: chấm xanh vị trí và hướng nhìn chạy theo ảnh đường phố."
+    "So ảnh vệ tinh: tìm ảnh 360° ở chỗ bấm nhanh hơn khoảng hai lần.",
+    "Bấm gần chỗ đã tìm thấy ảnh thì báo ngay, không phải chờ.",
+    "Giữ các điểm mới của bản 2026.12.31.5: chỗ có ảnh 360° mới hiện nút Xem ảnh 360°."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.31.5.exe.btbk",
-  "goi_kichthuoc": 3241993,
-  "goi_sha256": "0df368cda108934ea9b5b94ce5d41969c8e753e36eb53383b8dd40252837323c",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.31.5.exe",
-  "cai_kichthuoc": 3241929,
-  "cai_sha256": "e47e86acf01e671bc10f04d29106ce0d2a8f1770567e5136d016352b5e11e39f",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.31.6.exe.btbk",
+  "goi_kichthuoc": 3242761,
+  "goi_sha256": "b1ee9c7df54bcbc124ee923ade028eb25f95c805437970b076d6367212aafe1d",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.31.6.exe",
+  "cai_kichthuoc": 3242703,
+  "cai_sha256": "5aa292318d3dab5e3ce0387eb268cb67563ddeb41d39e5ee451eb6f824f79e02",
   "khoa": "../khoa.json",
   "kv": 3
 }
