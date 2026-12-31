@@ -62,3 +62,4 @@ Kích hoạt bằng mã MAPDGN-… như bản máy tính (chưa kích hoạt ch�
 29/12/2026 (2026.12.29.6): Tệp gửi sang Google Earth có thêm lớp nhãn thửa (loại đất, số thửa, diện tích). Bản máy tính mở Google Earth nhanh hơn.
 29/12/2026 (2026.12.29.7): Bản máy tính: cửa sổ Google Earth nạp sẵn tự tắt khi đóng So ảnh vệ tinh.
 31/12/2026 (2026.12.31): Bản máy tính: đường phố Google gắn cạnh So ảnh vệ tinh, bấm trên ảnh là hiện đường phố chỗ đó.
+31/12/2026 (2026.12.31.2): Bản máy tính: kết nối tệp thuộc tính trên ổ mạng nhanh hơn nhiều.

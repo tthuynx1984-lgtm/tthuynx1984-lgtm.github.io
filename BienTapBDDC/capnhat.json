@@ -1,22 +1,22 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.31",
+  "phienban": "2026.12.31.2",
   "ngay": "31/12/2026",
-  "tep": "CauNoi_BienTapBDDC_2026.12.31.exe",
-  "kichthuoc": 669420,
-  "sha256": "8896bcd81b6c674f41c586989b6bdf75b467bf836aafa06bcfc9235842ad7107",
+  "tep": "CauNoi_BienTapBDDC_2026.12.31.2.exe",
+  "kichthuoc": 669344,
+  "sha256": "465961db0ec10186bc3d45ff9b8fd5f635976e6be0e65b06ab75f7523cccc4ef",
   "thaydoi": [
-    "So ảnh vệ tinh có nút Đường phố: gắn cửa sổ đường phố Google ở bên phải, bấm vào mặt đường trên ảnh là bên phải hiện ảnh đường phố chỗ đó.",
-    "Nút Đường có ảnh: bên phải hiện bản đồ có vệt xanh ở những đường đã chụp.",
-    "Nút Xem ảnh 360° trong khung ngày chụp cũng mở ở cửa sổ gắn cạnh.",
-    "Giữ các điểm mới của bản 2026.12.29.7: ranh, nhãn thửa trên Google Earth, cửa sổ nạp sẵn tự tắt."
+    "Kết nối thuộc tính nhanh hơn nhiều khi bản đồ để trên ổ mạng: tệp thuộc tính của công cụ được dựng trong máy rồi chép một lượt, chạy ở phía sau, không phải chờ.",
+    "Bảng kết nối không còn đọc hết tệp trên ổ mạng chỉ để đếm số dòng.",
+    "Lưu nhiều thửa một lúc cũng nhanh hơn.",
+    "Giữ các điểm mới của bản 2026.12.31: đường phố gắn cạnh So ảnh vệ tinh."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2026.12.31.exe.btbk",
-  "goi_kichthuoc": 3235865,
-  "goi_sha256": "70107b27f84ec9b5a3fd78734574266d3f544e8caadb578a48d58eb26cc908a2",
-  "cai_tep": "CaiDat_BienTapBDDC_2026.12.31.exe",
-  "cai_kichthuoc": 3235803,
-  "cai_sha256": "0e1e309ef7658c71d1ba1e0b8c64ca408603056381fa270fc56af0f43032cc58",
+  "goi": "goi/CaiDat_BienTapBDDC_2026.12.31.2.exe.btbk",
+  "goi_kichthuoc": 3237833,
+  "goi_sha256": "59938e73324e69e112fb0e3bbaa051bbb2a8074ae69147ee9217fe2c86ba1c55",
+  "cai_tep": "CaiDat_BienTapBDDC_2026.12.31.2.exe",
+  "cai_kichthuoc": 3237769,
+  "cai_sha256": "526d2096a8baf8cbf544a2fd2b2b08b35dd15b19af608e91c36b57e609f8a5fe",
   "khoa": "../khoa.json",
   "kv": 3
 }
