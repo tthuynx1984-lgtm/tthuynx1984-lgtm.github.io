@@ -4,7 +4,11 @@
 <title>Biên Tập BĐĐC</title><link rel="icon" href="../dien-thoai/icon-192.png"><link rel="apple-touch-icon" href="../dien-thoai/apple-touch-icon.png">
 <script>
 // mở từ biểu tượng: vào thẳng ứng dụng. Mở từ bảng hướng dẫn (#huong-dan): hiện cách thêm biểu tượng, bỏ dấu # để biểu tượng lưu đúng địa chỉ vào thẳng
-if (location.hash === '#huong-dan') history.replaceState(null, '', location.pathname); else location.replace('../dien-thoai/');
+try { localStorage.setItem('moSafari', '1'); } catch (e) {}
+var ngoai = navigator.standalone === true || /CriOS|FxiOS|EdgiOS|OPiOS|OPT\/|coc_coc/i.test(navigator.userAgent), app = new URL('../dien-thoai/', location.href).href, sf = app.replace(/^https:/, 'x-safari-https:');
+if (location.hash === '#huong-dan') history.replaceState(null, '', location.pathname);
+else if (ngoai) { addEventListener('DOMContentLoaded', function () { document.querySelector('a.m').href = sf; document.querySelector('a.m').textContent = 'Mở trong Safari'; document.querySelector('ol').style.display = document.querySelector('.n').style.display = 'none'; document.querySelector('h1').textContent = 'Biên Tập BĐĐC'; }); location.href = sf; }
+else location.replace(app);
 </script>
 <style>*{box-sizing:border-box}body{margin:0;min-height:100vh;font:16px/1.5 -apple-system,system-ui,Arial,sans-serif;background:#eef4f5;color:#1e293b;padding:20px 16px}
 .h{background:#fff;border-radius:16px;max-width:440px;margin:0 auto;padding:20px}img{width:64px;height:64px;border-radius:14px;display:block;margin:0 auto 8px}h1{font-size:19px;margin:0 0 8px;text-align:center;color:#006d77}li{margin:9px 0}ol{padding-left:22px;margin:8px 0}.n{font-size:14px;color:#475569}a.m{display:block;text-align:center;background:#006d77;color:#fff;text-decoration:none;border-radius:10px;padding:12px;font-weight:600;margin-top:14px}</style></head>
