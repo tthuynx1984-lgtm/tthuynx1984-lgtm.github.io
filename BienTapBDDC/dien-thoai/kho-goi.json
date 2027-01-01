@@ -1,12 +1,12 @@
 {
 "ten": "Biên Tập BĐĐC",
-"phienban": "ca4258108bfc",
+"phienban": "2eb5a3c68c0b",
 "kv": 2,
 "tep": {
 "index.html": {
 "g": "index.html.btbk",
-"co": 2389897,
-"sha": "a9043622f01d7f631edc7fada8dd1fe1b80c64baed4b5f91a0a455c1d7c6a933"
+"co": 2395369,
+"sha": "1e371521994227fb583a04dcd80a05becb32afe8a192553d6c3735ca7c46a605"
 }
 },
 "cong": [
@@ -24,6 +24,7 @@
 "lib/sql-wasm.js",
 "lib/sql-wasm.wasm",
 "lib/xlsx.full.min.js",
-"manifest.webmanifest"
+"manifest.webmanifest",
+"vi-tri-that.user.js"
 ]
 }
