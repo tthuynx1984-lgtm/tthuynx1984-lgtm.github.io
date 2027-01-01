@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- Biểu tượng màn hình chính mở ứng dụng trong Safari (phần mở rộng Userscripts chạy được). KHÔNG thêm manifest, apple-mobile-web-app-capable: có là iPhone mở thành ứng dụng riêng, phần mở rộng không chạy. -->
+<title>Biên Tập BĐĐC</title><link rel="icon" href="../dien-thoai/icon-192.png"><link rel="apple-touch-icon" href="../dien-thoai/apple-touch-icon.png">
+<script>
+// mở từ biểu tượng: vào thẳng ứng dụng. Mở từ bảng hướng dẫn (#huong-dan): hiện cách thêm biểu tượng, bỏ dấu # để biểu tượng lưu đúng địa chỉ vào thẳng
+if (location.hash === '#huong-dan') history.replaceState(null, '', location.pathname); else location.replace('../dien-thoai/');
+</script>
+<style>*{box-sizing:border-box}body{margin:0;min-height:100vh;font:16px/1.5 -apple-system,system-ui,Arial,sans-serif;background:#eef4f5;color:#1e293b;padding:20px 16px}
+.h{background:#fff;border-radius:16px;max-width:440px;margin:0 auto;padding:20px}img{width:64px;height:64px;border-radius:14px;display:block;margin:0 auto 8px}h1{font-size:19px;margin:0 0 8px;text-align:center;color:#006d77}li{margin:9px 0}ol{padding-left:22px;margin:8px 0}.n{font-size:14px;color:#475569}a.m{display:block;text-align:center;background:#006d77;color:#fff;text-decoration:none;border-radius:10px;padding:12px;font-weight:600;margin-top:14px}</style></head>
+<body><div class="h"><img src="../dien-thoai/icon-192.png" alt=""><h1>Thêm biểu tượng mở bằng Safari</h1>
+<ol><li>Chạm nút <b>Chia sẻ</b> của Safari (ô vuông có mũi tên lên).</li><li>Kéo xuống, chọn <b>Thêm vào MH chính</b>.</li><li>Nếu có dòng <b>Mở dưới dạng ứng dụng web</b> thì tắt đi.</li><li>Chạm <b>Thêm</b>.</li></ol>
+<p class="n">Từ nay mở ứng dụng bằng biểu tượng mới này: ảnh đường phố có chấm xanh và hướng nhìn đúng vị trí thật. Biểu tượng cũ vẫn dùng được nhưng không có phần đó.</p>
+<a class="m" href="../dien-thoai/">Mở ứng dụng</a></div></body></html>
