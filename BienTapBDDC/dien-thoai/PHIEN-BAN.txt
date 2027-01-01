@@ -72,3 +72,4 @@ Kích hoạt bằng mã MAPDGN-… như bản máy tính (chưa kích hoạt ch�
 31/12/2026 (2026.12.31.9): Ảnh đường phố: bỏ bộ nút, chạm ảnh để đi, giữ và kéo để xoay; chấm và hướng nhìn trên bản đồ chạy cùng lúc.
 31/12/2026 (2026.12.31.10): Ảnh đường phố: sửa lỗi ảnh và chấm xanh không cùng đường; bản đồ ghép vẫn nhận ra đường.
 01/01/2027 (2027.01.01): Ảnh đường phố: chế độ đúng vị trí thật như bản máy tính (bật một lần bằng nút Đúng vị trí).
+01/01/2027 (2027.01.01.2): Ảnh đường phố: trả lại ảnh 360° nguyên bản của Google, bỏ cách ghép ảnh và đoán vị trí.
