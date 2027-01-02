@@ -1,22 +1,21 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2027.01.02.3",
+  "phienban": "2027.01.02.4",
   "ngay": "02/01/2027",
-  "tep": "CauNoi_BienTapBDDC_2027.01.02.3.exe",
-  "kichthuoc": 669590,
-  "sha256": "52f3e64e95355774f2a837d09cff543186ac9c10441f091ebfb21efa5f224d1e",
+  "tep": "CauNoi_BienTapBDDC_2027.01.02.4.exe",
+  "kichthuoc": 668271,
+  "sha256": "307009b50ced9b444b147490fe34af66ce9314bf77527baedbf9f039714bccaf",
   "thaydoi": [
-    "Điện thoại, So ảnh vệ tinh: vạch kéo chỉ chạy giữa hai cột năm, núm nằm dưới hai cột nên không bị che và không bị hiểu nhầm là vuốt về trang trước.",
-    "Điện thoại: bỏ nút Google Earth; nút đường phố chỉ còn hình người màu cam, nằm cạnh các nút phóng.",
-    "Điện thoại: bảng lệnh, dòng thông báo và các nút phóng xuống sát đáy; dòng ghi nguồn ảnh nhỏ, mờ, không đè lên nút.",
-    "Giữ các điểm mới của bản 2027.01.02.2: bấm một năm để xem, bấm lại để tắt, chọn cả hai bên mới có vạch so sánh."
+    "iPhone, mở bằng Safari: vuốt lên ở hàng menu trên cùng là thanh công cụ của Safari thu lại, vuốt xuống là hiện lại. Bản đồ cao thêm.",
+    "Bản máy tính không đổi chức năng.",
+    "Giữ các điểm mới của bản 2027.01.02.3 và 2027.01.02.2."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2027.01.02.3.exe.btbk",
-  "goi_kichthuoc": 3252665,
-  "goi_sha256": "f423f3f39819dd0c92da11fb9d9fcfa7cbb5fae1dccfbdbc94696d54a0da2ca0",
-  "cai_tep": "CaiDat_BienTapBDDC_2027.01.02.3.exe",
-  "cai_kichthuoc": 3252602,
-  "cai_sha256": "428df113b8acd227b03929b3800acf15222fe77e2719ea3f77ec1e081a3f1313",
+  "goi": "goi/CaiDat_BienTapBDDC_2027.01.02.4.exe.btbk",
+  "goi_kichthuoc": 3252713,
+  "goi_sha256": "9fa132763a38dc78a73d483973927aa752e87252834a40e1221c106b8a80ac1e",
+  "cai_tep": "CaiDat_BienTapBDDC_2027.01.02.4.exe",
+  "cai_kichthuoc": 3252644,
+  "cai_sha256": "9c71b118aafec517e8f2e4b00d67e79c999986bca4b0aa95d914667101bd2207",
   "khoa": "../khoa.json",
   "kv": 3
 }
