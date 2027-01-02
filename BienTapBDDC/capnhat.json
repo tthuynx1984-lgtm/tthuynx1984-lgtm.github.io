@@ -1,23 +1,22 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2027.01.02.2",
+  "phienban": "2027.01.02.3",
   "ngay": "02/01/2027",
-  "tep": "CauNoi_BienTapBDDC_2027.01.02.2.exe",
-  "kichthuoc": 668453,
-  "sha256": "b5995bd3e28182981156bda46aeadf8ccb6cd8a9bc943bab4116cb9881b4513f",
+  "tep": "CauNoi_BienTapBDDC_2027.01.02.3.exe",
+  "kichthuoc": 669590,
+  "sha256": "52f3e64e95355774f2a837d09cff543186ac9c10441f091ebfb21efa5f224d1e",
   "thaydoi": [
-    "So ảnh vệ tinh: bấm một năm để xem ảnh năm đó, bấm lại năm đang chọn để tắt ảnh nền.",
-    "Chọn năm ở cả hai bên mới hiện vạch kéo so sánh hai năm. Chọn một bên thì ảnh phủ cả khung.",
-    "Nút Đường phố và Xem ảnh 360° có biểu tượng, màu cam cho dễ thấy. Cột năm thu hẹp vừa nút.",
-    "Điện thoại: năm xếp hai cột hai bên như bản Windows, thêm nút Đường phố, bảng lớp và các nút phóng xếp gọn lại.",
-    "Giữ các điểm mới của bản 2027.01.02."
+    "Điện thoại, So ảnh vệ tinh: vạch kéo chỉ chạy giữa hai cột năm, núm nằm dưới hai cột nên không bị che và không bị hiểu nhầm là vuốt về trang trước.",
+    "Điện thoại: bỏ nút Google Earth; nút đường phố chỉ còn hình người màu cam, nằm cạnh các nút phóng.",
+    "Điện thoại: bảng lệnh, dòng thông báo và các nút phóng xuống sát đáy; dòng ghi nguồn ảnh nhỏ, mờ, không đè lên nút.",
+    "Giữ các điểm mới của bản 2027.01.02.2: bấm một năm để xem, bấm lại để tắt, chọn cả hai bên mới có vạch so sánh."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2027.01.02.2.exe.btbk",
-  "goi_kichthuoc": 3253401,
-  "goi_sha256": "ee2dc849fe29f63729fd4e19973c2428497d052af3e583ac16d9e13f02dc7f31",
-  "cai_tep": "CaiDat_BienTapBDDC_2027.01.02.2.exe",
-  "cai_kichthuoc": 3253338,
-  "cai_sha256": "4fc0d2c62f0db7e4dafa290ca22162ca8de5d9145a159aca4bc470ab38ee7975",
+  "goi": "goi/CaiDat_BienTapBDDC_2027.01.02.3.exe.btbk",
+  "goi_kichthuoc": 3252665,
+  "goi_sha256": "f423f3f39819dd0c92da11fb9d9fcfa7cbb5fae1dccfbdbc94696d54a0da2ca0",
+  "cai_tep": "CaiDat_BienTapBDDC_2027.01.02.3.exe",
+  "cai_kichthuoc": 3252602,
+  "cai_sha256": "428df113b8acd227b03929b3800acf15222fe77e2719ea3f77ec1e081a3f1313",
   "khoa": "../khoa.json",
   "kv": 3
 }

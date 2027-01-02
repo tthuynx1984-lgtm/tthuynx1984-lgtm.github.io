@@ -79,3 +79,4 @@ Kích hoạt bằng mã MAPDGN-… như bản máy tính (chưa kích hoạt ch�
 01/01/2027 (2027.01.01.6): iPhone: biểu tượng thêm mới luôn mở bằng Safari; báo khi Safari duyệt riêng tư.
 02/01/2027 (2027.01.02): So ảnh vệ tinh: mỗi mục đúng một năm, thêm năm 2018; năm chụp thật vẫn ghi mờ trên ảnh.
 02/01/2027 (2027.01.02.2): So ảnh vệ tinh: hai cột năm hai bên, bấm chọn, bấm lại để tắt; nút Đường phố; bảng lớp, nút phóng gọn lại.
+02/01/2027 (2027.01.02.3): So ảnh vệ tinh: vạch kéo không bị cột năm che; bỏ nút Google Earth; nút, thông báo xuống sát đáy; dòng nguồn ảnh nhỏ, mờ.
