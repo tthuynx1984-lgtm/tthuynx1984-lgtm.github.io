@@ -1,22 +1,22 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2027.01.01.6",
-  "ngay": "01/01/2027",
-  "tep": "CauNoi_BienTapBDDC_2027.01.01.6.exe",
-  "kichthuoc": 669601,
-  "sha256": "5486132a450c59ef48c95ca8b0cd2663cfe8e8c22c8750ce0dd756ad554202ee",
+  "phienban": "2027.01.02",
+  "ngay": "02/01/2027",
+  "tep": "CauNoi_BienTapBDDC_2027.01.02.exe",
+  "kichthuoc": 669063,
+  "sha256": "57f4ca3ee6867964e5aab2b9da5b9be361503924ecaad53d3fd89ab623b0842d",
   "thaydoi": [
-    "Bản điện thoại: trên iPhone, biểu tượng thêm mới từ Safari luôn mở bằng Safari, chấm xanh đi theo ảnh đường phố.",
-    "Báo khi Safari đang duyệt riêng tư, vì chế độ này làm mất mã kích hoạt và bản đồ đã mở.",
-    "Giữ các điểm mới của bản 2027.01.01.5.",
-    "Bản máy tính không đổi chức năng."
+    "So ảnh vệ tinh: danh sách mỗi mục đúng một năm, không còn khoảng năm như 2002-2005, 2025-2026.",
+    "Thêm năm 2018.",
+    "Chữ mờ trên ảnh vẫn ghi năm chụp thật của từng chỗ: mục 2026 có chỗ ghi 2025 vì chỗ đó chưa có ảnh 2026.",
+    "Giữ các điểm mới của bản 2027.01.01.6."
   ],
-  "goi": "goi/CaiDat_BienTapBDDC_2027.01.01.6.exe.btbk",
-  "goi_kichthuoc": 3250105,
-  "goi_sha256": "f94952f6db3c638a858e7786e4060aea78a4d2ad564e583711aa1c0e60791a4d",
-  "cai_tep": "CaiDat_BienTapBDDC_2027.01.01.6.exe",
-  "cai_kichthuoc": 3250047,
-  "cai_sha256": "05b2eb56579caa105a64358c6a52418126244dfa7d0b909ae1e9c6827be9910c",
+  "goi": "goi/CaiDat_BienTapBDDC_2027.01.02.exe.btbk",
+  "goi_kichthuoc": 3250601,
+  "goi_sha256": "373ee868e7af51cd14dc99ff9690e5361f0b3456359aa2be4a97f59137e25ab3",
+  "cai_tep": "CaiDat_BienTapBDDC_2027.01.02.exe",
+  "cai_kichthuoc": 3250542,
+  "cai_sha256": "eb69f9bfa7b80c967de8263b31ba563a3eefddc62ecafcc3c219e3d1c7f4dbba",
   "khoa": "../khoa.json",
   "kv": 3
 }

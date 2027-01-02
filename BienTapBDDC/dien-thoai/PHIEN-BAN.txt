@@ -77,3 +77,4 @@ Kích hoạt bằng mã MAPDGN-… như bản máy tính (chưa kích hoạt ch�
 01/01/2027 (2027.01.01.4): Biểu tượng màn hình chính mở bằng Safari ngay từ trang ứng dụng; chỗ có ảnh 360° mới hiện nút Xem.
 01/01/2027 (2027.01.01.5): iPhone mặc định Chrome: biểu tượng tự chuyển sang Safari.
 01/01/2027 (2027.01.01.6): iPhone: biểu tượng thêm mới luôn mở bằng Safari; báo khi Safari duyệt riêng tư.
+02/01/2027 (2027.01.02): So ảnh vệ tinh: mỗi mục đúng một năm, thêm năm 2018; năm chụp thật vẫn ghi mờ trên ảnh.
